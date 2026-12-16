@@ -47609,381 +47609,7593 @@ export const chichewaLessons: Lesson[] = [
     ]
   },
   // <<< stage-6
-  // <<< new course end
-  // Stage 1, Mission 1: Basic Greetings
+  // >>> stage-7 (art/lessons/chichewa_stage7.py)
   {
-    id: 'ny-vocab-1-1',
-    stageId: 'chichewa-stage-1',
-    lessonNumber: 1,
-    type: 'vocabulary',
-    title: 'Basic Greetings',
-    titleFr: 'Salutations de base',
-    xpReward: 10,
-    exercises: [
+    "id": "ny-k7a-1",
+    "stageId": "chichewa-stage-7",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Ufulu: the festival",
+    "titleFr": "Ufulu : la fête",
+    "xpReward": 15,
+    "exercises": [
       {
-        id: 'ny-v1-1-1',
-        type: 'multiple-choice',
-        question: 'How do you say "Hello" in Chichewa?',
-        questionFr: 'Comment dit-on "Bonjour" en Chichewa?',
-        correctAnswer: 'Moni',
-        correctAnswerFr: 'Moni',
-        options: ['Moni', 'Pitani bwino', 'Pepani', 'Gonani bwino']
+        "id": "ny-k7a1-q1",
+        "type": "multiple-choice",
+        "question": "Every 6 July the whole country has a big festival. What does it celebrate?",
+        "questionFr": "Chaque 6 juillet tout le pays fait une grande fête. Que célèbre-t-on ?",
+        "correctAnswer": "Ufulu",
+        "options": [
+          "Ufulu",
+          "Msika",
+          "Sukulu",
+          "Chipatala"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Lero ndi tsiku la Ufulu!",
+          "wave": true,
+          "reply": "Chabwino!"
+        }
       },
       {
-        id: 'ny-v1-1-2',
-        type: 'multiple-choice',
-        question: 'What does "Moni" mean?',
-        questionFr: 'Que signifie "Moni"?',
-        correctAnswer: 'Hello',
-        correctAnswerFr: 'Bonjour',
-        options: ['Hello', 'Goodbye', 'Thank you', 'Please'],
-        optionsFr: ['Bonjour', 'Au revoir', 'Merci', 'S\'il vous plaît']
+        "id": "ny-k7a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ufulu\" mean?",
+        "questionFr": "Que veut dire « Ufulu » ?",
+        "correctAnswer": "Independence, freedom",
+        "options": [
+          "Country, nation",
+          "Festival, celebration",
+          "Line, row (of a parade)",
+          "Independence, freedom"
+        ],
+        "correctAnswerFr": "Indépendance, liberté",
+        "optionsFr": [
+          "Pays, nation",
+          "Fête, célébration",
+          "Rang, file (du défilé)",
+          "Indépendance, liberté"
+        ],
+        "explain": "\"Ufulu\" = freedom: Malawi became independent on 6 July 1964, and the day is a big festival.",
+        "explainFr": "« Ufulu » = la liberté : le Malawi est indépendant depuis le 6 juillet 1964, et ce jour est une grande fête."
       },
       {
-        id: 'ny-v1-1-3',
-        type: 'type-answer',
-        question: 'Type the Chichewa word for "Goodbye"',
-        questionFr: 'Tapez le mot Chichewa pour "Au revoir"',
-        correctAnswer: 'Pitani bwino',
-        correctAnswerFr: 'Pitani bwino',
-        acceptedAnswers: ['Tsalani bwino']
+        "id": "ny-k7a1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Phwando\" mean?",
+        "questionFr": "Que veut dire « Phwando » ?",
+        "correctAnswer": "Festival, celebration",
+        "options": [
+          "Festival, celebration",
+          "Country, nation",
+          "Independence, freedom",
+          "Flag"
+        ],
+        "correctAnswerFr": "Fête, célébration",
+        "optionsFr": [
+          "Fête, célébration",
+          "Pays, nation",
+          "Indépendance, liberté",
+          "Drapeau"
+        ],
+        "explain": "\"Phwando\" = Festival, celebration.",
+        "explainFr": "« Phwando » = Fête, célébration."
       },
       {
-        id: 'ny-v1-1-4',
-        type: 'multiple-choice',
-        question: 'What is "Good morning" in Chichewa?',
-        questionFr: 'Comment dit-on "Bonjour" (matin) en Chichewa?',
-        correctAnswer: 'Mwadzuka bwanji?',
-        correctAnswerFr: 'Mwadzuka bwanji?',
-        options: ['Mwadzuka bwanji?', 'Pepani', 'Gonani bwino', 'Sindikudziwa']
+        "id": "ny-k7a1-q4",
+        "type": "multiple-choice",
+        "question": "Do what Agogo Banda says: \"Takulandirani! Khalani pansi nafe.\"",
+        "questionFr": "Fais ce que dit Agogo Banda : « Takulandirani! Khalani pansi nafe. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Agogo welcomes you to the festival: sit with us.",
+        "explainFr": "Agogo t'accueille à la fête : assieds-toi avec nous.",
+        "act": {
+          "scene": "obi",
+          "line": "Takulandirani! Khalani pansi nafe.",
+          "npc": "elder"
+        }
       },
       {
-        id: 'ny-v1-1-5',
-        type: 'multiple-choice',
-        question: '"Muli bwanji?" means:',
-        questionFr: '"Muli bwanji?" signifie:',
-        correctAnswer: 'How are you?',
-        correctAnswerFr: 'Comment allez-vous?',
-        options: ['Hello', 'How are you?', 'Thank you', 'Goodbye'],
-        optionsFr: ['Bonjour', 'Comment allez-vous?', 'Merci', 'Au revoir']
+        "id": "ny-k7a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Mbendera\" mean?",
+        "questionFr": "Que veut dire « Mbendera » ?",
+        "correctAnswer": "Flag",
+        "options": [
+          "Flag",
+          "Leader",
+          "Country, nation",
+          "Line, row (of a parade)"
+        ],
+        "correctAnswerFr": "Drapeau",
+        "optionsFr": [
+          "Drapeau",
+          "Dirigeant",
+          "Pays, nation",
+          "Rang, file (du défilé)"
+        ],
+        "explain": "\"Mbendera\" = Flag.",
+        "explainFr": "« Mbendera » = Drapeau."
       },
       {
-        id: 'ny-v1-1-6',
-        type: 'type-answer',
-        question: 'Type "Thank you" in Chichewa',
-        questionFr: 'Tapez "Merci" en Chichewa',
-        correctAnswer: 'Zikomo',
-        correctAnswerFr: 'Zikomo'
+        "id": "ny-k7a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Dziko\" mean?",
+        "questionFr": "Que veut dire « Dziko » ?",
+        "correctAnswer": "Country, nation",
+        "options": [
+          "Flag",
+          "Line, row (of a parade)",
+          "Country, nation",
+          "Leader"
+        ],
+        "correctAnswerFr": "Pays, nation",
+        "optionsFr": [
+          "Drapeau",
+          "Rang, file (du défilé)",
+          "Pays, nation",
+          "Dirigeant"
+        ],
+        "explain": "\"Dziko\" = Country, nation.",
+        "explainFr": "« Dziko » = Pays, nation."
       },
       {
-        id: 'ny-v1-1-7',
-        type: 'multiple-choice',
-        question: 'What is "Please" in Chichewa?',
-        questionFr: 'Comment dit-on "S\'il vous plaît" en Chichewa?',
-        correctAnswer: 'Chonde',
-        correctAnswerFr: 'Chonde',
-        options: ['Chonde', 'Gonani bwino', 'Sindikudziwa', 'Ndili bwino']
+        "id": "ny-k7a1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Mtsogoleri\" mean?",
+        "questionFr": "Que veut dire « Mtsogoleri » ?",
+        "correctAnswer": "Leader",
+        "options": [
+          "Country, nation",
+          "Leader",
+          "Line, row (of a parade)",
+          "Independence, freedom"
+        ],
+        "correctAnswerFr": "Dirigeant",
+        "optionsFr": [
+          "Pays, nation",
+          "Dirigeant",
+          "Rang, file (du défilé)",
+          "Indépendance, liberté"
+        ],
+        "explain": "\"Mtsogoleri\" = Leader.",
+        "explainFr": "« Mtsogoleri » = Dirigeant."
       },
       {
-        id: 'ny-v1-1-8',
-        type: 'multiple-choice',
-        question: 'How do you respond to "Muli bwanji?"?',
-        questionFr: 'Comment répondez-vous à "Muli bwanji?"?',
-        correctAnswer: 'Ndili bwino',
-        correctAnswerFr: 'Ndili bwino',
-        options: ['Ndili bwino', 'Pitani bwino', 'Ndakondwa kukudziwani', 'Inde']
+        "id": "ny-k7a1-q8",
+        "type": "multiple-choice",
+        "question": "Black, red and green stripes, a red rising sun. What is it?",
+        "questionFr": "Des bandes noire, rouge et verte, un soleil levant rouge. Qu'est-ce que c'est ?",
+        "correctAnswer": "Mbendera",
+        "options": [
+          "Mbendera",
+          "Chitenje",
+          "Ng'oma",
+          "Nyali"
+        ],
+        "explain": "\"Mbendera ya dziko\" = the national flag. The rising sun is the dawn of hope and freedom for Africa.",
+        "explainFr": "« Mbendera ya dziko » = le drapeau national. Le soleil levant est l'aube de l'espoir et de la liberté pour l'Afrique."
       },
       {
-        id: 'ny-v1-1-9',
-        type: 'type-answer',
-        question: 'Type "Excuse me" in Chichewa',
-        questionFr: 'Tapez "Excusez-moi" en Chichewa',
-        correctAnswer: 'Pepani',
-        correctAnswerFr: 'Pepani'
+        "id": "ny-k7a1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Mzere\" mean?",
+        "questionFr": "Que veut dire « Mzere » ?",
+        "correctAnswer": "Line, row (of a parade)",
+        "options": [
+          "Line, row (of a parade)",
+          "Festival, celebration",
+          "Independence, freedom",
+          "Country, nation"
+        ],
+        "correctAnswerFr": "Rang, file (du défilé)",
+        "optionsFr": [
+          "Rang, file (du défilé)",
+          "Fête, célébration",
+          "Indépendance, liberté",
+          "Pays, nation"
+        ],
+        "explain": "\"Mzere\" = Line, row (of a parade).",
+        "explainFr": "« Mzere » = Rang, file (du défilé)."
       },
       {
-        id: 'ny-v1-1-10',
-        type: 'multiple-choice',
-        question: 'What is "Sorry" in Chichewa?',
-        questionFr: 'Comment dit-on "Désolé" en Chichewa?',
-        correctAnswer: 'Pepani',
-        correctAnswerFr: 'Pepani',
-        options: ['Pepani', 'Sindikudziwa', 'Chonde', 'Mwaswera bwanji?']
+        "id": "ny-k7a1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Independence, freedom\" in Chichewa?",
+        "questionFr": "Comment dit-on « Indépendance, liberté » en chichewa ?",
+        "correctAnswer": "Ufulu",
+        "options": [
+          "Dziko",
+          "Ufulu",
+          "Phwando",
+          "Mzere"
+        ],
+        "explain": "\"Ufulu\" = freedom: Malawi became independent on 6 July 1964, and the day is a big festival.",
+        "explainFr": "« Ufulu » = la liberté : le Malawi est indépendant depuis le 6 juillet 1964, et ce jour est une grande fête."
       },
       {
-        id: 'ny-v1-1-11',
-        type: 'multiple-choice',
-        question: 'How do you say "Nice to meet you" in Chichewa?',
-        questionFr: 'Comment dit-on "Ravi de vous rencontrer" en Chichewa?',
-        correctAnswer: 'Ndakondwa kukudziwani',
-        correctAnswerFr: 'Ndakondwa kukudziwani',
-        options: ['Ndakondwa kukudziwani', 'Pepani', 'Inde', 'Moni']
+        "id": "ny-k7a1-q11",
+        "type": "type-answer",
+        "question": "Type \"Independence, freedom\" in Chichewa",
+        "questionFr": "Écris « Indépendance, liberté » en chichewa",
+        "correctAnswer": "Ufulu",
+        "explain": "\"Ufulu\" = freedom: Malawi became independent on 6 July 1964, and the day is a big festival.",
+        "explainFr": "« Ufulu » = la liberté : le Malawi est indépendant depuis le 6 juillet 1964, et ce jour est une grande fête."
       },
       {
-        id: 'ny-v1-1-12',
-        type: 'type-answer',
-        question: 'Type "See you later" in Chichewa',
-        questionFr: 'Tapez "À bientôt" en Chichewa',
-        correctAnswer: 'Tionana',
-        correctAnswerFr: 'Tionana',
-        acceptedAnswers: ['Tiwonana']
+        "id": "ny-k7a1-q12",
+        "type": "multiple-choice",
+        "question": "\"Dziko\" means ...?",
+        "questionFr": "« Dziko » veut dire ... ?",
+        "correctAnswer": "Country",
+        "options": [
+          "Country",
+          "Flag",
+          "Drum",
+          "Market"
+        ],
+        "correctAnswerFr": "Pays",
+        "optionsFr": [
+          "Pays",
+          "Drapeau",
+          "Tambour",
+          "Marché"
+        ]
       },
       {
-        id: 'ny-v1-1-13',
-        type: 'multiple-choice',
-        question: 'What is "You\'re welcome" in Chichewa?',
-        questionFr: 'Comment dit-on "De rien" en Chichewa?',
-        correctAnswer: 'Palibe vuto',
-        correctAnswerFr: 'Palibe vuto',
-        options: ['Palibe vuto', 'Chonde', 'Mwaswera bwanji?', 'Sindikumvetsa']
+        "id": "ny-k7a1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Flag\" in Chichewa?",
+        "questionFr": "Comment dit-on « Drapeau » en chichewa ?",
+        "correctAnswer": "Mbendera",
+        "options": [
+          "Mtsogoleri",
+          "Mzere",
+          "Mbendera",
+          "Phwando"
+        ],
+        "explain": "\"Mbendera\" = Flag.",
+        "explainFr": "« Mbendera » = Drapeau."
       },
       {
-        id: 'ny-v1-1-14',
-        type: 'multiple-choice',
-        question: 'How do you say "Good evening" in Chichewa?',
-        questionFr: 'Comment dit-on "Bonsoir" en Chichewa?',
-        correctAnswer: 'Mwaswera bwanji?',
-        correctAnswerFr: 'Mwaswera bwanji?',
-        options: ['Mwaswera bwanji?', 'Inde', 'Moni', 'Ndili bwino']
+        "id": "ny-k7a1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Festival, celebration\" in Chichewa?",
+        "questionFr": "Comment dit-on « Fête, célébration » en chichewa ?",
+        "correctAnswer": "Phwando",
+        "options": [
+          "Mtsogoleri",
+          "Phwando",
+          "Ufulu",
+          "Mbendera"
+        ],
+        "explain": "\"Phwando\" = Festival, celebration.",
+        "explainFr": "« Phwando » = Fête, célébration."
       },
       {
-        id: 'ny-v1-1-15',
-        type: 'type-answer',
-        question: 'Type "Good night" in Chichewa',
-        questionFr: 'Tapez "Bonne nuit" en Chichewa',
-        correctAnswer: 'Gonani bwino',
-        correctAnswerFr: 'Gonani bwino'
+        "id": "ny-k7a1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Leader\" in Chichewa?",
+        "questionFr": "Comment dit-on « Dirigeant » en chichewa ?",
+        "correctAnswer": "Mtsogoleri",
+        "options": [
+          "Ufulu",
+          "Dziko",
+          "Phwando",
+          "Mtsogoleri"
+        ],
+        "explain": "\"Mtsogoleri\" = Leader.",
+        "explainFr": "« Mtsogoleri » = Dirigeant."
       },
       {
-        id: 'ny-v1-1-16',
-        type: 'multiple-choice',
-        question: 'What is "Yes" in Chichewa?',
-        questionFr: 'Comment dit-on "Oui" en Chichewa?',
-        correctAnswer: 'Inde',
-        correctAnswerFr: 'Inde',
-        options: ['Inde', 'Palibe vuto', 'Sindikumvetsa', 'Zikomo']
+        "id": "ny-k7a1-q16",
+        "type": "multiple-choice",
+        "question": "Do what Agogo Banda says: \"Imirirani! Mbendera ikukwera!\"",
+        "questionFr": "Fais ce que dit Agogo Banda : « Imirirani! Mbendera ikukwera! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Dance"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Danse"
+        ],
+        "explain": "\"Mbendera ikukwera\" = the flag is going up: stand.",
+        "explainFr": "« Mbendera ikukwera » = le drapeau monte : lève-toi.",
+        "act": {
+          "scene": "obi",
+          "line": "Imirirani! Mbendera ikukwera!",
+          "npc": "elder",
+          "start": {
+            "seated": true
+          }
+        }
       },
       {
-        id: 'ny-v1-1-17',
-        type: 'multiple-choice',
-        question: 'How do you say "No" in Chichewa?',
-        questionFr: 'Comment dit-on "Non" en Chichewa?',
-        correctAnswer: 'Ayi',
-        correctAnswerFr: 'Ayi',
-        options: ['Ayi', 'Moni', 'Ndili bwino', 'Mwaswera bwanji?']
+        "id": "ny-k7a1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Country, nation\" in Chichewa?",
+        "questionFr": "Comment dit-on « Pays, nation » en chichewa ?",
+        "correctAnswer": "Dziko",
+        "options": [
+          "Ufulu",
+          "Phwando",
+          "Dziko",
+          "Mbendera"
+        ],
+        "explain": "\"Dziko\" = Country, nation.",
+        "explainFr": "« Dziko » = Pays, nation."
       },
       {
-        id: 'ny-v1-1-18',
-        type: 'type-answer',
-        question: 'Type "Maybe" in Chichewa',
-        questionFr: 'Tapez "Peut-être" en Chichewa',
-        correctAnswer: 'Mwina',
-        correctAnswerFr: 'Mwina'
+        "id": "ny-k7a1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Line, row (of a parade)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Rang, file (du défilé) » en chichewa ?",
+        "correctAnswer": "Mzere",
+        "options": [
+          "Mtsogoleri",
+          "Ufulu",
+          "Mbendera",
+          "Mzere"
+        ],
+        "explain": "\"Mzere\" = Line, row (of a parade).",
+        "explainFr": "« Mzere » = Rang, file (du défilé)."
       },
       {
-        id: 'ny-v1-1-19',
-        type: 'multiple-choice',
-        question: 'What is "I don\'t understand" in Chichewa?',
-        questionFr: 'Comment dit-on "Je ne comprends pas" en Chichewa?',
-        correctAnswer: 'Sindikumvetsa',
-        correctAnswerFr: 'Sindikumvetsa',
-        acceptedAnswers: ['Sindimvetsa'],
-        options: ['Sindikumvetsa', 'Mwina', 'Zikomo', 'Tionana']
+        "id": "ny-k7a1-q19",
+        "type": "multiple-choice",
+        "question": "Everyone wears their best cloth. Which one?",
+        "questionFr": "Tout le monde porte son plus beau tissu. Lequel ?",
+        "correctAnswer": "Chitenje",
+        "options": [
+          "Chitenje",
+          "Nsima",
+          "Sopo",
+          "Kapu"
+        ]
       },
       {
-        id: 'ny-v1-1-20',
-        type: 'multiple-choice',
-        question: 'How do you say "I don\'t know" in Chichewa?',
-        questionFr: 'Comment dit-on "Je ne sais pas" en Chichewa?',
-        correctAnswer: 'Sindikudziwa',
-        correctAnswerFr: 'Sindikudziwa',
-        options: ['Sindikudziwa', 'Ndili bwino', 'Mwaswera bwanji?', 'Sindikumvetsa']
+        "id": "ny-k7a1-q20",
+        "type": "type-answer",
+        "question": "Type \"Festival, celebration\" in Chichewa",
+        "questionFr": "Écris « Fête, célébration » en chichewa",
+        "correctAnswer": "Phwando",
+        "explain": "\"Phwando\" = Festival, celebration.",
+        "explainFr": "« Phwando » = Fête, célébration."
       }
     ]
   },
-  // Stage 1, Mission 2: Common Phrases
   {
-    id: 'ny-vocab-1-2',
-    stageId: 'chichewa-stage-1',
-    lessonNumber: 2,
-    type: 'vocabulary',
-    title: 'Common Phrases',
-    titleFr: 'Phrases courantes',
-    xpReward: 10,
-    exercises: [
+    "id": "ny-k7a-2",
+    "stageId": "chichewa-stage-7",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Ng'oma, gule wamkulu: music and dance",
+    "titleFr": "Ng'oma, gule wamkulu : musique et danse",
+    "xpReward": 15,
+    "exercises": [
       {
-        id: 'ny-v1-2-1',
-        type: 'multiple-choice',
-        question: 'How do you say "What is your name?" in Chichewa?',
-        questionFr: 'Comment dit-on "Comment vous appelez-vous?" en Chichewa?',
-        correctAnswer: 'Dzina lako ndani?',
-        correctAnswerFr: 'Dzina lako ndani?',
-        options: ['Dzina lako ndani?', 'Mumachita chiyani?', 'Mungandithandize?', 'Ndikumvetsa']
+        "id": "ny-k7a2-q1",
+        "type": "multiple-choice",
+        "question": "Which Chewa masked dance is on the UNESCO heritage list?",
+        "questionFr": "Quelle danse masquée chewa est au patrimoine de l'UNESCO ?",
+        "correctAnswer": "Gule wamkulu",
+        "options": [
+          "Gule wamkulu",
+          "Ng'oma",
+          "Nthano",
+          "Phwando"
+        ]
       },
       {
-        id: 'ny-v1-2-2',
-        type: 'type-answer',
-        question: 'Type "My name is..." in Chichewa',
-        questionFr: 'Tapez "Je m\'appelle..." en Chichewa',
-        correctAnswer: 'Dzina langa ndi...',
-        correctAnswerFr: 'Dzina langa ndi...'
+        "id": "ny-k7a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Gule wamkulu\" mean?",
+        "questionFr": "Que veut dire « Gule wamkulu » ?",
+        "correctAnswer": "The great dance",
+        "options": [
+          "Clap your hands",
+          "To dance",
+          "The great dance",
+          "Drum"
+        ],
+        "correctAnswerFr": "La grande danse",
+        "optionsFr": [
+          "Tapez des mains",
+          "Danser",
+          "La grande danse",
+          "Tambour"
+        ],
+        "explain": "\"Gule wamkulu\" = the great dance of the Chewa: masked dancers of the Nyau society. On the UNESCO heritage list since 2005.",
+        "explainFr": "« Gule wamkulu » = la grande danse des Chewa : des danseurs masqués de la société Nyau. Au patrimoine de l'UNESCO depuis 2005."
       },
       {
-        id: 'ny-v1-2-3',
-        type: 'multiple-choice',
-        question: 'What is "Where are you from?" in Chichewa?',
-        questionFr: 'Comment dit-on "D\'où venez-vous?" en Chichewa?',
-        correctAnswer: 'Mumachokera kuti?',
-        correctAnswerFr: 'Mumachokera kuti?',
-        options: ['Mumachokera kuti?', 'Ndachokera...', 'Mumachita chiyani?', 'Mungandithandize?']
+        "id": "ny-k7a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ng'oma\" mean?",
+        "questionFr": "Que veut dire « Ng'oma » ?",
+        "correctAnswer": "Drum",
+        "options": [
+          "Play the drum",
+          "The great dance",
+          "Sing (polite)",
+          "Drum"
+        ],
+        "correctAnswerFr": "Tambour",
+        "optionsFr": [
+          "Jouez du tambour",
+          "La grande danse",
+          "Chantez",
+          "Tambour"
+        ],
+        "explain": "\"Ng'oma\" = Drum.",
+        "explainFr": "« Ng'oma » = Tambour."
       },
       {
-        id: 'ny-v1-2-4',
-        type: 'type-answer',
-        question: 'Type "I am from..." in Chichewa',
-        questionFr: 'Tapez "Je viens de..." en Chichewa',
-        correctAnswer: 'Ndachokera...',
-        correctAnswerFr: 'Ndachokera...'
+        "id": "ny-k7a2-q4",
+        "type": "multiple-choice",
+        "question": "Do what Mphatso says: \"Vina! Vina nafe!\"",
+        "questionFr": "Fais ce que dit Mphatso : « Vina! Vina nafe! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "\"Vina nafe\" = dance with us.",
+        "explainFr": "« Vina nafe » = danse avec nous.",
+        "act": {
+          "scene": "obi",
+          "line": "Vina! Vina nafe!",
+          "npc": "obinna"
+        }
       },
       {
-        id: 'ny-v1-2-5',
-        type: 'multiple-choice',
-        question: 'How do you say "How old are you?" in Chichewa?',
-        questionFr: 'Comment dit-on "Quel âge avez-vous?" en Chichewa?',
-        correctAnswer: 'Muli ndi zaka zingati?',
-        correctAnswerFr: 'Muli ndi zaka zingati?',
-        options: ['Muli ndi zaka zingati?', 'Lankhulani pang\'onopang\'ono', 'Mumachokera kuti?', 'Mumachita chiyani?']
+        "id": "ny-k7a2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Kuvina\" mean?",
+        "questionFr": "Que veut dire « Kuvina » ?",
+        "correctAnswer": "To dance",
+        "options": [
+          "Clap your hands",
+          "To dance",
+          "Play the drum",
+          "Drum"
+        ],
+        "correctAnswerFr": "Danser",
+        "optionsFr": [
+          "Tapez des mains",
+          "Danser",
+          "Jouez du tambour",
+          "Tambour"
+        ],
+        "explain": "\"Kuvina\" = To dance.",
+        "explainFr": "« Kuvina » = Danser."
       },
       {
-        id: 'ny-v1-2-6',
-        type: 'type-answer',
-        question: 'Type "I am ... years old" in Chichewa',
-        questionFr: 'Tapez "J\'ai ... ans" en Chichewa',
-        correctAnswer: 'Ndili ndi zaka...',
-        correctAnswerFr: 'Ndili ndi zaka...'
+        "id": "ny-k7a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Imbani ng'oma\" mean?",
+        "questionFr": "Que veut dire « Imbani ng'oma » ?",
+        "correctAnswer": "Play the drum",
+        "options": [
+          "The great dance",
+          "Play the drum",
+          "To dance",
+          "Sing (polite)"
+        ],
+        "correctAnswerFr": "Jouez du tambour",
+        "optionsFr": [
+          "La grande danse",
+          "Jouez du tambour",
+          "Danser",
+          "Chantez"
+        ],
+        "explain": "\"Kuimba ng'oma\" = to play the drum; \"kuimba\" alone = to sing.",
+        "explainFr": "« Kuimba ng'oma » = jouer du tambour ; « kuimba » seul = chanter."
       },
       {
-        id: 'ny-v1-2-7',
-        type: 'multiple-choice',
-        question: 'What is "Where do you live?" in Chichewa?',
-        questionFr: 'Comment dit-on "Où habitez-vous?" en Chichewa?',
-        correctAnswer: 'Mumakhala kuti?',
-        correctAnswerFr: 'Mumakhala kuti?',
-        options: ['Mumakhala kuti?', 'Sindilankhula Chichewa bwino', 'Lankhulani pang\'onopang\'ono', 'Mumachokera kuti?']
+        "id": "ny-k7a2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Imbani\" mean?",
+        "questionFr": "Que veut dire « Imbani » ?",
+        "correctAnswer": "Sing (polite)",
+        "options": [
+          "To dance",
+          "Clap your hands",
+          "Drum",
+          "Sing (polite)"
+        ],
+        "correctAnswerFr": "Chantez",
+        "optionsFr": [
+          "Danser",
+          "Tapez des mains",
+          "Tambour",
+          "Chantez"
+        ],
+        "explain": "\"Imbani\" = Sing (polite).",
+        "explainFr": "« Imbani » = Chantez."
       },
       {
-        id: 'ny-v1-2-8',
-        type: 'type-answer',
-        question: 'Type "I live in..." in Chichewa',
-        questionFr: 'Tapez "J\'habite à..." en Chichewa',
-        correctAnswer: 'Ndimakhala...',
-        correctAnswerFr: 'Ndimakhala...'
+        "id": "ny-k7a2-q8",
+        "type": "multiple-choice",
+        "question": "Mphatso beats it with his hands at every festival. What is it?",
+        "questionFr": "Mphatso le frappe avec les mains à chaque fête. Qu'est-ce que c'est ?",
+        "correctAnswer": "Ng'oma",
+        "options": [
+          "Ng'oma",
+          "Mbendera",
+          "Chitenje",
+          "Mphika"
+        ]
       },
       {
-        id: 'ny-v1-2-9',
-        type: 'multiple-choice',
-        question: 'How do you say "What do you do?" in Chichewa?',
-        questionFr: 'Comment dit-on "Que faites-vous?" en Chichewa?',
-        correctAnswer: 'Mumachita chiyani?',
-        correctAnswerFr: 'Mumachita chiyani?',
-        options: ['Mumachita chiyani?', 'Mumakhala kuti?', 'Sindilankhula Chichewa bwino', 'Lankhulani pang\'onopang\'ono']
+        "id": "ny-k7a2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ombani m'manja\" mean?",
+        "questionFr": "Que veut dire « Ombani m'manja » ?",
+        "correctAnswer": "Clap your hands",
+        "options": [
+          "The great dance",
+          "To dance",
+          "Clap your hands",
+          "Play the drum"
+        ],
+        "correctAnswerFr": "Tapez des mains",
+        "optionsFr": [
+          "La grande danse",
+          "Danser",
+          "Tapez des mains",
+          "Jouez du tambour"
+        ],
+        "explain": "\"Ombani m'manja\" = Clap your hands.",
+        "explainFr": "« Ombani m'manja » = Tapez des mains."
       },
       {
-        id: 'ny-v1-2-10',
-        type: 'type-answer',
-        question: 'Type "I am a student" in Chichewa',
-        questionFr: 'Tapez "Je suis étudiant" en Chichewa',
-        correctAnswer: 'Ndine wophunzira',
-        correctAnswerFr: 'Ndine wophunzira'
+        "id": "ny-k7a2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sing (polite)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Chantez » en chichewa ?",
+        "correctAnswer": "Imbani",
+        "options": [
+          "Imbani",
+          "Ng'oma",
+          "Imbani ng'oma",
+          "Ombani m'manja"
+        ],
+        "explain": "\"Imbani\" = Sing (polite).",
+        "explainFr": "« Imbani » = Chantez."
       },
       {
-        id: 'ny-v1-2-11',
-        type: 'multiple-choice',
-        question: 'What is "I am learning Chichewa" in Chichewa?',
-        questionFr: 'Comment dit-on "J\'apprends le Chichewa" en Chichewa?',
-        correctAnswer: 'Ndikuphunzira Chichewa',
-        correctAnswerFr: 'Ndikuphunzira Chichewa',
-        options: ['Ndikuphunzira Chichewa', 'Dzina langa ndi...', 'Mumakhala kuti?', 'Sindilankhula Chichewa bwino']
+        "id": "ny-k7a2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Drum\" in Chichewa?",
+        "questionFr": "Comment dit-on « Tambour » en chichewa ?",
+        "correctAnswer": "Ng'oma",
+        "options": [
+          "Ng'oma",
+          "Gule wamkulu",
+          "Imbani",
+          "Kuvina"
+        ],
+        "explain": "\"Ng'oma\" = Drum.",
+        "explainFr": "« Ng'oma » = Tambour."
       },
       {
-        id: 'ny-v1-2-12',
-        type: 'type-answer',
-        question: 'Type "I speak a little Chichewa" in Chichewa',
-        questionFr: 'Tapez "Je parle un peu Chichewa" en Chichewa',
-        correctAnswer: 'Ndimalankhula Chichewa pang\'ono',
-        correctAnswerFr: 'Ndimalankhula Chichewa pang\'ono',
-        acceptedAnswers: ['Ndimayankhula Chichewa pang\'ono']
+        "id": "ny-k7a2-q12",
+        "type": "multiple-choice",
+        "question": "Do what Mphatso says: \"Pita kumanja, Mphatso akuimba ng'oma!\"",
+        "questionFr": "Fais ce que dit Mphatso : « Pita kumanja, Mphatso akuimba ng'oma! »",
+        "correctAnswer": "Go right",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Go right, Mphatso is drumming.",
+        "explainFr": "Va à droite, Mphatso joue du tambour.",
+        "act": {
+          "scene": "obi",
+          "line": "Pita kumanja, Mphatso akuimba ng'oma!",
+          "npc": "obinna"
+        }
       },
       {
-        id: 'ny-v1-2-13',
-        type: 'multiple-choice',
-        question: 'How do you say "I don\'t speak Chichewa well" in Chichewa?',
-        questionFr: 'Comment dit-on "Je ne parle pas bien Chichewa" en Chichewa?',
-        correctAnswer: 'Sindilankhula Chichewa bwino',
-        correctAnswerFr: 'Sindilankhula Chichewa bwino',
-        acceptedAnswers: ['Sindimayankhula Chichewa bwino'],
-        options: ['Sindilankhula Chichewa bwino', 'Mungabwerezenso?', 'Dzina langa ndi...', 'Mumakhala kuti?']
+        "id": "ny-k7a2-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"The great dance\" in Chichewa?",
+        "questionFr": "Comment dit-on « La grande danse » en chichewa ?",
+        "correctAnswer": "Gule wamkulu",
+        "options": [
+          "Gule wamkulu",
+          "Imbani",
+          "Kuvina",
+          "Ombani m'manja"
+        ],
+        "explain": "\"Gule wamkulu\" = the great dance of the Chewa: masked dancers of the Nyau society. On the UNESCO heritage list since 2005.",
+        "explainFr": "« Gule wamkulu » = la grande danse des Chewa : des danseurs masqués de la société Nyau. Au patrimoine de l'UNESCO depuis 2005."
       },
       {
-        id: 'ny-v1-2-14',
-        type: 'type-answer',
-        question: 'Type "Can you help me?" in Chichewa',
-        questionFr: 'Tapez "Pouvez-vous m\'aider?" en Chichewa',
-        correctAnswer: 'Mungandithandize?',
-        correctAnswerFr: 'Mungandithandize?'
+        "id": "ny-k7a2-q14",
+        "type": "type-answer",
+        "question": "Type \"Drum\" in Chichewa",
+        "questionFr": "Écris « Tambour » en chichewa",
+        "correctAnswer": "Ng'oma",
+        "explain": "\"Ng'oma\" = Drum.",
+        "explainFr": "« Ng'oma » = Tambour."
       },
       {
-        id: 'ny-v1-2-15',
-        type: 'multiple-choice',
-        question: 'What is "Of course" in Chichewa?',
-        questionFr: 'Comment dit-on "Bien sûr" en Chichewa?',
-        correctAnswer: 'Ndithudi',
-        correctAnswerFr: 'Ndithudi',
-        options: ['Ndithudi', 'Ndikuphunzira Chichewa', 'Mungabwerezenso?', 'Dzina langa ndi...']
+        "id": "ny-k7a2-q15",
+        "type": "type-answer",
+        "question": "Type \"The great dance\" in Chichewa",
+        "questionFr": "Écris « La grande danse » en chichewa",
+        "correctAnswer": "Gule wamkulu",
+        "explain": "\"Gule wamkulu\" = the great dance of the Chewa: masked dancers of the Nyau society. On the UNESCO heritage list since 2005.",
+        "explainFr": "« Gule wamkulu » = la grande danse des Chewa : des danseurs masqués de la société Nyau. Au patrimoine de l'UNESCO depuis 2005."
       },
       {
-        id: 'ny-v1-2-16',
-        type: 'multiple-choice',
-        question: 'How do you say "I need help" in Chichewa?',
-        questionFr: 'Comment dit-on "J\'ai besoin d\'aide" en Chichewa?',
-        correctAnswer: 'Ndikufuna thandizo',
-        correctAnswerFr: 'Ndikufuna thandizo',
-        options: ['Ndikufuna thandizo', 'Ndikumvetsa', 'Ndachokera...', 'Mumachita chiyani?']
+        "id": "ny-k7a2-q16",
+        "type": "multiple-choice",
+        "question": "Do what Agogo Banda says: \"Tiyeni tiimbe! Khalani pansi.\"",
+        "questionFr": "Fais ce que dit Agogo Banda : « Tiyeni tiimbe! Khalani pansi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "\"Tiyeni tiimbe\" = let us sing: sit down for the song.",
+        "explainFr": "« Tiyeni tiimbe » = chantons : assieds-toi pour le chant.",
+        "act": {
+          "scene": "obi",
+          "line": "Tiyeni tiimbe! Khalani pansi.",
+          "npc": "elder"
+        }
       },
       {
-        id: 'ny-v1-2-17',
-        type: 'type-answer',
-        question: 'Type "Can you repeat that?" in Chichewa',
-        questionFr: 'Tapez "Pouvez-vous répéter?" en Chichewa',
-        correctAnswer: 'Mungabwerezenso?',
-        correctAnswerFr: 'Mungabwerezenso?'
+        "id": "ny-k7a2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Play the drum\" in Chichewa?",
+        "questionFr": "Comment dit-on « Jouez du tambour » en chichewa ?",
+        "correctAnswer": "Imbani ng'oma",
+        "options": [
+          "Imbani ng'oma",
+          "Ng'oma",
+          "Kuvina",
+          "Imbani"
+        ],
+        "explain": "\"Kuimba ng'oma\" = to play the drum; \"kuimba\" alone = to sing.",
+        "explainFr": "« Kuimba ng'oma » = jouer du tambour ; « kuimba » seul = chanter."
       },
       {
-        id: 'ny-v1-2-18',
-        type: 'multiple-choice',
-        question: 'What is "Speak slowly" in Chichewa?',
-        questionFr: 'Comment dit-on "Parlez lentement" en Chichewa?',
-        correctAnswer: 'Lankhulani pang\'onopang\'ono',
-        correctAnswerFr: 'Lankhulani pang\'onopang\'ono',
-        options: ['Lankhulani pang\'onopang\'ono', 'Sindilankhula Chichewa bwino', 'Ndikumvetsa', 'Ndachokera...']
+        "id": "ny-k7a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Clap your hands\" in Chichewa?",
+        "questionFr": "Comment dit-on « Tapez des mains » en chichewa ?",
+        "correctAnswer": "Ombani m'manja",
+        "options": [
+          "Kuvina",
+          "Ombani m'manja",
+          "Imbani",
+          "Imbani ng'oma"
+        ],
+        "explain": "\"Ombani m'manja\" = Clap your hands.",
+        "explainFr": "« Ombani m'manja » = Tapez des mains."
       },
       {
-        id: 'ny-v1-2-19',
-        type: 'type-answer',
-        question: 'Type "I understand" in Chichewa',
-        questionFr: 'Tapez "Je comprends" en Chichewa',
-        correctAnswer: 'Ndikumvetsa',
-        correctAnswerFr: 'Ndikumvetsa'
+        "id": "ny-k7a2-q19",
+        "type": "type-answer",
+        "question": "Say \"play the drum\".",
+        "questionFr": "Dis « jouez du tambour ».",
+        "correctAnswer": "Imbani ng'oma"
       },
       {
-        id: 'ny-v1-2-20',
-        type: 'multiple-choice',
-        question: 'How do you say "That\'s correct" in Chichewa?',
-        questionFr: 'Comment dit-on "C\'est correct" en Chichewa?',
-        correctAnswer: 'Ndizolondola',
-        correctAnswerFr: 'Ndizolondola',
-        options: ['Ndizolondola', 'Ndimakhala...', 'Sindilankhula Chichewa bwino', 'Lankhulani pang\'onopang\'ono']
+        "id": "ny-k7a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"To dance\" in Chichewa?",
+        "questionFr": "Comment dit-on « Danser » en chichewa ?",
+        "correctAnswer": "Kuvina",
+        "options": [
+          "Gule wamkulu",
+          "Kuvina",
+          "Ombani m'manja",
+          "Imbani"
+        ],
+        "explain": "\"Kuvina\" = To dance.",
+        "explainFr": "« Kuvina » = Danser."
       }
     ]
-  }
+  },
+  {
+    "id": "ny-k7a-3",
+    "stageId": "chichewa-stage-7",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Phwando labwino! Festival wishes",
+    "titleFr": "Phwando labwino ! Les vœux de fête",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k7a3-q1",
+        "type": "multiple-choice",
+        "question": "Agogo greets you on the festival day: \"Phwando labwino!\" What do you answer?",
+        "questionFr": "Agogo te salue le jour de fête : « Phwando labwino ! » Que réponds-tu ?",
+        "correctAnswer": "Inunso",
+        "options": [
+          "Inunso",
+          "Zikomo kwambiri",
+          "Gonani bwino",
+          "Ulendo wabwino"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Phwando labwino!",
+          "wave": true,
+          "reply": "Inunso!"
+        }
+      },
+      {
+        "id": "ny-k7a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Phwando labwino\" mean?",
+        "questionFr": "Que veut dire « Phwando labwino » ?",
+        "correctAnswer": "Happy festival",
+        "options": [
+          "You too",
+          "Blessing",
+          "Well done",
+          "Happy festival"
+        ],
+        "correctAnswerFr": "Bonne fête",
+        "optionsFr": [
+          "Vous aussi",
+          "Bénédiction",
+          "Bravo",
+          "Bonne fête"
+        ],
+        "explain": "\"Phwando labwino\" = Happy festival.",
+        "explainFr": "« Phwando labwino » = Bonne fête."
+      },
+      {
+        "id": "ny-k7a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Inunso\" mean?",
+        "questionFr": "Que veut dire « Inunso » ?",
+        "correctAnswer": "You too",
+        "options": [
+          "Happy festival",
+          "Let's clap",
+          "Joy",
+          "You too"
+        ],
+        "correctAnswerFr": "Vous aussi",
+        "optionsFr": [
+          "Bonne fête",
+          "Applaudissons",
+          "Joie",
+          "Vous aussi"
+        ],
+        "explain": "\"Inunso\" = and you too (polite): \"Phwando labwino!\" \"Inunso!\"",
+        "explainFr": "« Inunso » = et vous aussi (poli) : « Phwando labwino ! » « Inunso ! »"
+      },
+      {
+        "id": "ny-k7a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Mwachita bwino\" mean?",
+        "questionFr": "Que veut dire « Mwachita bwino » ?",
+        "correctAnswer": "Well done",
+        "options": [
+          "Well done",
+          "Blessing",
+          "Happy festival",
+          "Let's clap"
+        ],
+        "correctAnswerFr": "Bravo",
+        "optionsFr": [
+          "Bravo",
+          "Bénédiction",
+          "Bonne fête",
+          "Applaudissons"
+        ],
+        "explain": "\"Mwachita bwino\" = Well done.",
+        "explainFr": "« Mwachita bwino » = Bravo."
+      },
+      {
+        "id": "ny-k7a3-q5",
+        "type": "multiple-choice",
+        "question": "Do what Mphatso says: \"Mwachita bwino! Bwera kuno!\"",
+        "questionFr": "Fais ce que dit Mphatso : « Mwachita bwino! Bwera kuno! »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Mphatso drummed well: come and congratulate him.",
+        "explainFr": "Mphatso a bien joué : viens le féliciter.",
+        "act": {
+          "scene": "obi",
+          "line": "Mwachita bwino! Bwera kuno!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "ny-k7a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Tiombe m'manja\" mean?",
+        "questionFr": "Que veut dire « Tiombe m'manja » ?",
+        "correctAnswer": "Let's clap",
+        "options": [
+          "Let's clap",
+          "Happy festival",
+          "Joy",
+          "Blessing"
+        ],
+        "correctAnswerFr": "Applaudissons",
+        "optionsFr": [
+          "Applaudissons",
+          "Bonne fête",
+          "Joie",
+          "Bénédiction"
+        ],
+        "explain": "\"Tiombe m'manja\" = Let's clap.",
+        "explainFr": "« Tiombe m'manja » = Applaudissons."
+      },
+      {
+        "id": "ny-k7a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Chisangalalo\" mean?",
+        "questionFr": "Que veut dire « Chisangalalo » ?",
+        "correctAnswer": "Joy",
+        "options": [
+          "You too",
+          "Happy festival",
+          "Joy",
+          "Well done"
+        ],
+        "correctAnswerFr": "Joie",
+        "optionsFr": [
+          "Vous aussi",
+          "Bonne fête",
+          "Joie",
+          "Bravo"
+        ],
+        "explain": "\"Chisangalalo\" = Joy.",
+        "explainFr": "« Chisangalalo » = Joie."
+      },
+      {
+        "id": "ny-k7a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Madalitso\" mean?",
+        "questionFr": "Que veut dire « Madalitso » ?",
+        "correctAnswer": "Blessing",
+        "options": [
+          "You too",
+          "Joy",
+          "Happy festival",
+          "Blessing"
+        ],
+        "correctAnswerFr": "Bénédiction",
+        "optionsFr": [
+          "Vous aussi",
+          "Joie",
+          "Bonne fête",
+          "Bénédiction"
+        ],
+        "explain": "\"Madalitso\" = Blessing.",
+        "explainFr": "« Madalitso » = Bénédiction."
+      },
+      {
+        "id": "ny-k7a3-q9",
+        "type": "multiple-choice",
+        "question": "Mphatso's drumming was great. What does everyone do?",
+        "questionFr": "Mphatso a très bien joué. Que fait tout le monde ?",
+        "correctAnswer": "Tiombe m'manja!",
+        "options": [
+          "Tiombe m'manja!",
+          "Ndikutsika pano!",
+          "Ndidikireni!",
+          "Ndakhuta!"
+        ]
+      },
+      {
+        "id": "ny-k7a3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Well done\" in Chichewa?",
+        "questionFr": "Comment dit-on « Bravo » en chichewa ?",
+        "correctAnswer": "Mwachita bwino",
+        "options": [
+          "Inunso",
+          "Phwando labwino",
+          "Mwachita bwino",
+          "Chisangalalo"
+        ],
+        "explain": "\"Mwachita bwino\" = Well done.",
+        "explainFr": "« Mwachita bwino » = Bravo."
+      },
+      {
+        "id": "ny-k7a3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Joy\" in Chichewa?",
+        "questionFr": "Comment dit-on « Joie » en chichewa ?",
+        "correctAnswer": "Chisangalalo",
+        "options": [
+          "Mwachita bwino",
+          "Chisangalalo",
+          "Tiombe m'manja",
+          "Inunso"
+        ],
+        "explain": "\"Chisangalalo\" = Joy.",
+        "explainFr": "« Chisangalalo » = Joie."
+      },
+      {
+        "id": "ny-k7a3-q12",
+        "type": "type-answer",
+        "question": "Type \"Happy festival\" in Chichewa",
+        "questionFr": "Écris « Bonne fête » en chichewa",
+        "correctAnswer": "Phwando labwino",
+        "explain": "\"Phwando labwino\" = Happy festival.",
+        "explainFr": "« Phwando labwino » = Bonne fête."
+      },
+      {
+        "id": "ny-k7a3-q13",
+        "type": "multiple-choice",
+        "question": "Agogo: \"Mulungu akudalitseni!\" What does he give you?",
+        "questionFr": "Agogo : « Mulungu akudalitseni ! » Que te donne-t-il ?",
+        "correctAnswer": "A blessing",
+        "options": [
+          "A blessing",
+          "Money",
+          "A drum",
+          "Food"
+        ],
+        "correctAnswerFr": "Une bénédiction",
+        "optionsFr": [
+          "Une bénédiction",
+          "De l'argent",
+          "Un tambour",
+          "De la nourriture"
+        ]
+      },
+      {
+        "id": "ny-k7a3-q14",
+        "type": "type-answer",
+        "question": "Type \"Well done\" in Chichewa",
+        "questionFr": "Écris « Bravo » en chichewa",
+        "correctAnswer": "Mwachita bwino",
+        "explain": "\"Mwachita bwino\" = Well done.",
+        "explainFr": "« Mwachita bwino » = Bravo."
+      },
+      {
+        "id": "ny-k7a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Blessing\" in Chichewa?",
+        "questionFr": "Comment dit-on « Bénédiction » en chichewa ?",
+        "correctAnswer": "Madalitso",
+        "options": [
+          "Madalitso",
+          "Inunso",
+          "Tiombe m'manja",
+          "Chisangalalo"
+        ],
+        "explain": "\"Madalitso\" = Blessing.",
+        "explainFr": "« Madalitso » = Bénédiction."
+      },
+      {
+        "id": "ny-k7a3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Happy festival\" in Chichewa?",
+        "questionFr": "Comment dit-on « Bonne fête » en chichewa ?",
+        "correctAnswer": "Phwando labwino",
+        "options": [
+          "Mwachita bwino",
+          "Phwando labwino",
+          "Chisangalalo",
+          "Tiombe m'manja"
+        ],
+        "explain": "\"Phwando labwino\" = Happy festival.",
+        "explainFr": "« Phwando labwino » = Bonne fête."
+      },
+      {
+        "id": "ny-k7a3-q17",
+        "type": "type-answer",
+        "question": "Wish everyone a happy festival.",
+        "questionFr": "Souhaite une bonne fête à tous.",
+        "correctAnswer": "Phwando labwino"
+      },
+      {
+        "id": "ny-k7a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Let's clap\" in Chichewa?",
+        "questionFr": "Comment dit-on « Applaudissons » en chichewa ?",
+        "correctAnswer": "Tiombe m'manja",
+        "options": [
+          "Phwando labwino",
+          "Madalitso",
+          "Mwachita bwino",
+          "Tiombe m'manja"
+        ],
+        "explain": "\"Tiombe m'manja\" = Let's clap.",
+        "explainFr": "« Tiombe m'manja » = Applaudissons."
+      },
+      {
+        "id": "ny-k7a3-q19",
+        "type": "type-answer",
+        "question": "Type \"You too\" in Chichewa",
+        "questionFr": "Écris « Vous aussi » en chichewa",
+        "correctAnswer": "Inunso",
+        "explain": "\"Inunso\" = and you too (polite): \"Phwando labwino!\" \"Inunso!\"",
+        "explainFr": "« Inunso » = et vous aussi (poli) : « Phwando labwino ! » « Inunso ! »"
+      },
+      {
+        "id": "ny-k7a3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"You too\" in Chichewa?",
+        "questionFr": "Comment dit-on « Vous aussi » en chichewa ?",
+        "correctAnswer": "Inunso",
+        "options": [
+          "Mwachita bwino",
+          "Phwando labwino",
+          "Chisangalalo",
+          "Inunso"
+        ],
+        "explain": "\"Inunso\" = and you too (polite): \"Phwando labwino!\" \"Inunso!\"",
+        "explainFr": "« Inunso » = et vous aussi (poli) : « Phwando labwino ! » « Inunso ! »"
+      }
+    ]
+  },
+  {
+    "id": "ny-k7a-4",
+    "stageId": "chichewa-stage-7",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Nsima ndi nyama: the feast",
+    "titleFr": "Nsima ndi nyama : le festin",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k7a4-q1",
+        "type": "multiple-choice",
+        "question": "The feast plate: nsima with meat stew. What is it?",
+        "questionFr": "L'assiette de fête : de la nsima avec un ragoût de viande. Qu'est-ce ?",
+        "correctAnswer": "Nsima ndi nyama",
+        "options": [
+          "Nsima ndi nyama",
+          "Tiyi ndi buledi",
+          "Ndiwo",
+          "Buledi"
+        ]
+      },
+      {
+        "id": "ny-k7a4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Nsima ndi nyama\" mean?",
+        "questionFr": "Que veut dire « Nsima ndi nyama » ?",
+        "correctAnswer": "Nsima with meat",
+        "options": [
+          "Fish",
+          "Chicken",
+          "Meat",
+          "Nsima with meat"
+        ],
+        "correctAnswerFr": "Nsima avec de la viande",
+        "optionsFr": [
+          "Poisson",
+          "Poulet",
+          "Viande",
+          "Nsima avec de la viande"
+        ],
+        "explain": "\"Nsima ndi nyama\" = nsima with meat stew: the feast plate on a big day.",
+        "explainFr": "« Nsima ndi nyama » = de la nsima avec un ragoût de viande : l'assiette de fête des grands jours."
+      },
+      {
+        "id": "ny-k7a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Nyama\" mean?",
+        "questionFr": "Que veut dire « Nyama » ?",
+        "correctAnswer": "Meat",
+        "options": [
+          "Meat",
+          "All of us",
+          "Chicken",
+          "Drinks"
+        ],
+        "correctAnswerFr": "Viande",
+        "optionsFr": [
+          "Viande",
+          "Nous tous",
+          "Poulet",
+          "Boissons"
+        ],
+        "explain": "\"Nyama\" = Meat.",
+        "explainFr": "« Nyama » = Viande."
+      },
+      {
+        "id": "ny-k7a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Nsomba\" mean?",
+        "questionFr": "Que veut dire « Nsomba » ?",
+        "correctAnswer": "Fish",
+        "options": [
+          "Fish",
+          "Chicken",
+          "Drinks",
+          "All of us"
+        ],
+        "correctAnswerFr": "Poisson",
+        "optionsFr": [
+          "Poisson",
+          "Poulet",
+          "Boissons",
+          "Nous tous"
+        ],
+        "explain": "\"Nsomba\" = Fish.",
+        "explainFr": "« Nsomba » = Poisson."
+      },
+      {
+        "id": "ny-k7a4-q5",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Ika nkhuni pamoto, tikuphika nyama.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Ika nkhuni pamoto, tikuphika nyama. »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the firewood in the fire",
+          "Put the salt in the fire",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le bois dans le feu",
+          "Mets le sel dans le feu",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "Wood on the fire for the meat.",
+        "explainFr": "Du bois sur le feu pour la viande.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ika nkhuni pamoto, tikuphika nyama.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ny-k7a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Nkhuku\" mean?",
+        "questionFr": "Que veut dire « Nkhuku » ?",
+        "correctAnswer": "Chicken",
+        "options": [
+          "Chicken",
+          "Drinks",
+          "Fish",
+          "Meat"
+        ],
+        "correctAnswerFr": "Poulet",
+        "optionsFr": [
+          "Poulet",
+          "Boissons",
+          "Poisson",
+          "Viande"
+        ],
+        "explain": "\"Nkhuku\" = Chicken.",
+        "explainFr": "« Nkhuku » = Poulet."
+      },
+      {
+        "id": "ny-k7a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Zakumwa\" mean?",
+        "questionFr": "Que veut dire « Zakumwa » ?",
+        "correctAnswer": "Drinks",
+        "options": [
+          "Chicken",
+          "Drinks",
+          "Nsima with meat",
+          "All of us"
+        ],
+        "correctAnswerFr": "Boissons",
+        "optionsFr": [
+          "Poulet",
+          "Boissons",
+          "Nsima avec de la viande",
+          "Nous tous"
+        ],
+        "explain": "\"Zakumwa\" = Drinks.",
+        "explainFr": "« Zakumwa » = Boissons."
+      },
+      {
+        "id": "ny-k7a4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Tonse\" mean?",
+        "questionFr": "Que veut dire « Tonse » ?",
+        "correctAnswer": "All of us",
+        "options": [
+          "All of us",
+          "Nsima with meat",
+          "Meat",
+          "Fish"
+        ],
+        "correctAnswerFr": "Nous tous",
+        "optionsFr": [
+          "Nous tous",
+          "Nsima avec de la viande",
+          "Viande",
+          "Poisson"
+        ],
+        "explain": "\"Tonse\" = All of us.",
+        "explainFr": "« Tonse » = Nous tous."
+      },
+      {
+        "id": "ny-k7a4-q9",
+        "type": "multiple-choice",
+        "question": "Chikondi asks: \"Tonse tikubwera! Bweretsani mbale zisanu ndi zitatu.\" Give the right number.",
+        "questionFr": "Chikondi demande : « Tonse tikubwera! Bweretsani mbale zisanu ndi zitatu. » Donne le bon nombre.",
+        "correctAnswer": "8",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Everyone is coming: eight plates (\"zisanu ndi zitatu\" = five and three).",
+        "explainFr": "Tout le monde vient : huit assiettes (« zisanu ndi zitatu » = cinq et trois).",
+        "act": {
+          "scene": "kitchen",
+          "line": "Tonse tikubwera! Bweretsani mbale zisanu ndi zitatu.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "ny-k7a4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nsima with meat\" in Chichewa?",
+        "questionFr": "Comment dit-on « Nsima avec de la viande » en chichewa ?",
+        "correctAnswer": "Nsima ndi nyama",
+        "options": [
+          "Nsomba",
+          "Nyama",
+          "Nsima ndi nyama",
+          "Nkhuku"
+        ],
+        "explain": "\"Nsima ndi nyama\" = nsima with meat stew: the feast plate on a big day.",
+        "explainFr": "« Nsima ndi nyama » = de la nsima avec un ragoût de viande : l'assiette de fête des grands jours."
+      },
+      {
+        "id": "ny-k7a4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"All of us\" in Chichewa?",
+        "questionFr": "Comment dit-on « Nous tous » en chichewa ?",
+        "correctAnswer": "Tonse",
+        "options": [
+          "Tonse",
+          "Nkhuku",
+          "Nsima ndi nyama",
+          "Nsomba"
+        ],
+        "explain": "\"Tonse\" = All of us.",
+        "explainFr": "« Tonse » = Nous tous."
+      },
+      {
+        "id": "ny-k7a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chicken\" in Chichewa?",
+        "questionFr": "Comment dit-on « Poulet » en chichewa ?",
+        "correctAnswer": "Nkhuku",
+        "options": [
+          "Nkhuku",
+          "Nsomba",
+          "Nyama",
+          "Zakumwa"
+        ],
+        "explain": "\"Nkhuku\" = Chicken.",
+        "explainFr": "« Nkhuku » = Poulet."
+      },
+      {
+        "id": "ny-k7a4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Nsima ndi nyama zapsa. Bweretsani.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Nsima ndi nyama zapsa. Bweretsani. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "Bring the nsima and meat.",
+        "explainFr": "Apporte la nsima et la viande.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Nsima ndi nyama zapsa. Bweretsani.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k7a4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fish\" in Chichewa?",
+        "questionFr": "Comment dit-on « Poisson » en chichewa ?",
+        "correctAnswer": "Nsomba",
+        "options": [
+          "Nyama",
+          "Nsima ndi nyama",
+          "Zakumwa",
+          "Nsomba"
+        ],
+        "explain": "\"Nsomba\" = Fish.",
+        "explainFr": "« Nsomba » = Poisson."
+      },
+      {
+        "id": "ny-k7a4-q15",
+        "type": "type-answer",
+        "question": "Type \"Nsima with meat\" in Chichewa",
+        "questionFr": "Écris « Nsima avec de la viande » en chichewa",
+        "correctAnswer": "Nsima ndi nyama",
+        "explain": "\"Nsima ndi nyama\" = nsima with meat stew: the feast plate on a big day.",
+        "explainFr": "« Nsima ndi nyama » = de la nsima avec un ragoût de viande : l'assiette de fête des grands jours."
+      },
+      {
+        "id": "ny-k7a4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Meat\" in Chichewa?",
+        "questionFr": "Comment dit-on « Viande » en chichewa ?",
+        "correctAnswer": "Nyama",
+        "options": [
+          "Nkhuku",
+          "Nsomba",
+          "Tonse",
+          "Nyama"
+        ],
+        "explain": "\"Nyama\" = Meat.",
+        "explainFr": "« Nyama » = Viande."
+      },
+      {
+        "id": "ny-k7a4-q17",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Bwerani tidye! Tonse!\"",
+        "questionFr": "Fais ce que demande Chikondi : « Bwerani tidye! Tonse! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "The feast: all of us, come and eat!",
+        "explainFr": "Le festin : nous tous, venez manger !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Bwerani tidye! Tonse!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k7a4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Drinks\" in Chichewa?",
+        "questionFr": "Comment dit-on « Boissons » en chichewa ?",
+        "correctAnswer": "Zakumwa",
+        "options": [
+          "Tonse",
+          "Nsomba",
+          "Nsima ndi nyama",
+          "Zakumwa"
+        ],
+        "explain": "\"Zakumwa\" = Drinks.",
+        "explainFr": "« Zakumwa » = Boissons."
+      },
+      {
+        "id": "ny-k7a4-q19",
+        "type": "type-answer",
+        "question": "Type \"Meat\" in Chichewa",
+        "questionFr": "Écris « Viande » en chichewa",
+        "correctAnswer": "Nyama",
+        "explain": "\"Nyama\" = Meat.",
+        "explainFr": "« Nyama » = Viande."
+      },
+      {
+        "id": "ny-k7a4-q20",
+        "type": "type-answer",
+        "question": "Type \"Fish\" in Chichewa",
+        "questionFr": "Écris « Poisson » en chichewa",
+        "correctAnswer": "Nsomba",
+        "explain": "\"Nsomba\" = Fish.",
+        "explainFr": "« Nsomba » = Poisson."
+      }
+    ]
+  },
+  {
+    "id": "ny-k7a-5",
+    "stageId": "chichewa-stage-7",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the festival chest",
+    "titleFr": "Révision : le coffre de la fête",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k7a5-q1",
+        "type": "type-answer",
+        "question": "Type \"You too\" in Chichewa",
+        "questionFr": "Écris « Vous aussi » en chichewa",
+        "correctAnswer": "Inunso",
+        "explain": "\"Inunso\" = and you too (polite): \"Phwando labwino!\" \"Inunso!\"",
+        "explainFr": "« Inunso » = et vous aussi (poli) : « Phwando labwino ! » « Inunso ! »"
+      },
+      {
+        "id": "ny-k7a5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fish\" in Chichewa?",
+        "questionFr": "Comment dit-on « Poisson » en chichewa ?",
+        "correctAnswer": "Nsomba",
+        "options": [
+          "Nyama",
+          "Nsima ndi nyama",
+          "Zakumwa",
+          "Nsomba"
+        ],
+        "explain": "\"Nsomba\" = Fish.",
+        "explainFr": "« Nsomba » = Poisson."
+      },
+      {
+        "id": "ny-k7a5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Line, row (of a parade)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Rang, file (du défilé) » en chichewa ?",
+        "correctAnswer": "Mzere",
+        "options": [
+          "Mtsogoleri",
+          "Ufulu",
+          "Mbendera",
+          "Mzere"
+        ],
+        "explain": "\"Mzere\" = Line, row (of a parade).",
+        "explainFr": "« Mzere » = Rang, file (du défilé)."
+      },
+      {
+        "id": "ny-k7a5-q4",
+        "type": "type-answer",
+        "question": "Type \"Nsima with meat\" in Chichewa",
+        "questionFr": "Écris « Nsima avec de la viande » en chichewa",
+        "correctAnswer": "Nsima ndi nyama",
+        "explain": "\"Nsima ndi nyama\" = nsima with meat stew: the feast plate on a big day.",
+        "explainFr": "« Nsima ndi nyama » = de la nsima avec un ragoût de viande : l'assiette de fête des grands jours."
+      },
+      {
+        "id": "ny-k7a5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Let's clap\" in Chichewa?",
+        "questionFr": "Comment dit-on « Applaudissons » en chichewa ?",
+        "correctAnswer": "Tiombe m'manja",
+        "options": [
+          "Phwando labwino",
+          "Madalitso",
+          "Mwachita bwino",
+          "Tiombe m'manja"
+        ],
+        "explain": "\"Tiombe m'manja\" = Let's clap.",
+        "explainFr": "« Tiombe m'manja » = Applaudissons."
+      },
+      {
+        "id": "ny-k7a5-q6",
+        "type": "type-answer",
+        "question": "Type \"Drum\" in Chichewa",
+        "questionFr": "Écris « Tambour » en chichewa",
+        "correctAnswer": "Ng'oma",
+        "explain": "\"Ng'oma\" = Drum.",
+        "explainFr": "« Ng'oma » = Tambour."
+      },
+      {
+        "id": "ny-k7a5-q7",
+        "type": "multiple-choice",
+        "question": "Do what Mphatso says: \"Mwachita bwino! Bwera kuno!\"",
+        "questionFr": "Fais ce que dit Mphatso : « Mwachita bwino! Bwera kuno! »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Mphatso drummed well: come and congratulate him.",
+        "explainFr": "Mphatso a bien joué : viens le féliciter.",
+        "act": {
+          "scene": "obi",
+          "line": "Mwachita bwino! Bwera kuno!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "ny-k7a5-q8",
+        "type": "multiple-choice",
+        "question": "The feast plate: nsima with meat stew. What is it?",
+        "questionFr": "L'assiette de fête : de la nsima avec un ragoût de viande. Qu'est-ce ?",
+        "correctAnswer": "Nsima ndi nyama",
+        "options": [
+          "Nsima ndi nyama",
+          "Tiyi ndi buledi",
+          "Ndiwo",
+          "Buledi"
+        ]
+      },
+      {
+        "id": "ny-k7a5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Tiombe m'manja\" mean?",
+        "questionFr": "Que veut dire « Tiombe m'manja » ?",
+        "correctAnswer": "Let's clap",
+        "options": [
+          "Let's clap",
+          "Happy festival",
+          "Joy",
+          "Blessing"
+        ],
+        "correctAnswerFr": "Applaudissons",
+        "optionsFr": [
+          "Applaudissons",
+          "Bonne fête",
+          "Joie",
+          "Bénédiction"
+        ],
+        "explain": "\"Tiombe m'manja\" = Let's clap.",
+        "explainFr": "« Tiombe m'manja » = Applaudissons."
+      },
+      {
+        "id": "ny-k7a5-q10",
+        "type": "type-answer",
+        "question": "Type \"Independence, freedom\" in Chichewa",
+        "questionFr": "Écris « Indépendance, liberté » en chichewa",
+        "correctAnswer": "Ufulu",
+        "explain": "\"Ufulu\" = freedom: Malawi became independent on 6 July 1964, and the day is a big festival.",
+        "explainFr": "« Ufulu » = la liberté : le Malawi est indépendant depuis le 6 juillet 1964, et ce jour est une grande fête."
+      },
+      {
+        "id": "ny-k7a5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Dziko\" mean?",
+        "questionFr": "Que veut dire « Dziko » ?",
+        "correctAnswer": "Country, nation",
+        "options": [
+          "Flag",
+          "Line, row (of a parade)",
+          "Country, nation",
+          "Leader"
+        ],
+        "correctAnswerFr": "Pays, nation",
+        "optionsFr": [
+          "Drapeau",
+          "Rang, file (du défilé)",
+          "Pays, nation",
+          "Dirigeant"
+        ],
+        "explain": "\"Dziko\" = Country, nation.",
+        "explainFr": "« Dziko » = Pays, nation."
+      },
+      {
+        "id": "ny-k7a5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Gule wamkulu\" mean?",
+        "questionFr": "Que veut dire « Gule wamkulu » ?",
+        "correctAnswer": "The great dance",
+        "options": [
+          "Clap your hands",
+          "To dance",
+          "The great dance",
+          "Drum"
+        ],
+        "correctAnswerFr": "La grande danse",
+        "optionsFr": [
+          "Tapez des mains",
+          "Danser",
+          "La grande danse",
+          "Tambour"
+        ],
+        "explain": "\"Gule wamkulu\" = the great dance of the Chewa: masked dancers of the Nyau society. On the UNESCO heritage list since 2005.",
+        "explainFr": "« Gule wamkulu » = la grande danse des Chewa : des danseurs masqués de la société Nyau. Au patrimoine de l'UNESCO depuis 2005."
+      },
+      {
+        "id": "ny-k7a5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"The great dance\" in Chichewa?",
+        "questionFr": "Comment dit-on « La grande danse » en chichewa ?",
+        "correctAnswer": "Gule wamkulu",
+        "options": [
+          "Gule wamkulu",
+          "Imbani",
+          "Kuvina",
+          "Ombani m'manja"
+        ],
+        "explain": "\"Gule wamkulu\" = the great dance of the Chewa: masked dancers of the Nyau society. On the UNESCO heritage list since 2005.",
+        "explainFr": "« Gule wamkulu » = la grande danse des Chewa : des danseurs masqués de la société Nyau. Au patrimoine de l'UNESCO depuis 2005."
+      },
+      {
+        "id": "ny-k7a5-q14",
+        "type": "multiple-choice",
+        "question": "Do what Mphatso says: \"Pita kumanja, Mphatso akuimba ng'oma!\"",
+        "questionFr": "Fais ce que dit Mphatso : « Pita kumanja, Mphatso akuimba ng'oma! »",
+        "correctAnswer": "Go right",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Go right, Mphatso is drumming.",
+        "explainFr": "Va à droite, Mphatso joue du tambour.",
+        "act": {
+          "scene": "obi",
+          "line": "Pita kumanja, Mphatso akuimba ng'oma!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "ny-k7a5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Leader\" in Chichewa?",
+        "questionFr": "Comment dit-on « Dirigeant » en chichewa ?",
+        "correctAnswer": "Mtsogoleri",
+        "options": [
+          "Ufulu",
+          "Dziko",
+          "Phwando",
+          "Mtsogoleri"
+        ],
+        "explain": "\"Mtsogoleri\" = Leader.",
+        "explainFr": "« Mtsogoleri » = Dirigeant."
+      },
+      {
+        "id": "ny-k7a5-q16",
+        "type": "type-answer",
+        "question": "Wish everyone a happy festival.",
+        "questionFr": "Souhaite une bonne fête à tous.",
+        "correctAnswer": "Phwando labwino"
+      },
+      {
+        "id": "ny-k7a5-q17",
+        "type": "type-answer",
+        "question": "Say \"play the drum\".",
+        "questionFr": "Dis « jouez du tambour ».",
+        "correctAnswer": "Imbani ng'oma"
+      },
+      {
+        "id": "ny-k7a5-q18",
+        "type": "multiple-choice",
+        "question": "Do what Agogo Banda says: \"Imirirani! Mbendera ikukwera!\"",
+        "questionFr": "Fais ce que dit Agogo Banda : « Imirirani! Mbendera ikukwera! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Dance"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Danse"
+        ],
+        "explain": "\"Mbendera ikukwera\" = the flag is going up: stand.",
+        "explainFr": "« Mbendera ikukwera » = le drapeau monte : lève-toi.",
+        "act": {
+          "scene": "obi",
+          "line": "Imirirani! Mbendera ikukwera!",
+          "npc": "elder",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "ny-k7a5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nsima with meat\" in Chichewa?",
+        "questionFr": "Comment dit-on « Nsima avec de la viande » en chichewa ?",
+        "correctAnswer": "Nsima ndi nyama",
+        "options": [
+          "Nsomba",
+          "Nyama",
+          "Nsima ndi nyama",
+          "Nkhuku"
+        ],
+        "explain": "\"Nsima ndi nyama\" = nsima with meat stew: the feast plate on a big day.",
+        "explainFr": "« Nsima ndi nyama » = de la nsima avec un ragoût de viande : l'assiette de fête des grands jours."
+      },
+      {
+        "id": "ny-k7a5-q20",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Nsima ndi nyama zapsa. Bweretsani.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Nsima ndi nyama zapsa. Bweretsani. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "Bring the nsima and meat.",
+        "explainFr": "Apporte la nsima et la viande.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Nsima ndi nyama zapsa. Bweretsani.",
+          "npc": "woman"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ny-k7a-6",
+    "stageId": "chichewa-stage-7",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Ufulu day",
+    "titleFr": "Le jour d'Ufulu",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k7a6-q1",
+        "type": "multiple-choice",
+        "question": "Ufulu morning. Chikondi greets you. What does she say?",
+        "questionFr": "Le matin d'Ufulu. Chikondi te salue. Que dit-elle ?",
+        "correctAnswer": "Phwando labwino!",
+        "options": [
+          "Phwando labwino!",
+          "Gonani bwino!",
+          "Ndikutsika pano!",
+          "Tsitsani mtengo!"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Phwando labwino!",
+          "wave": true,
+          "reply": "Inunso!"
+        }
+      },
+      {
+        "id": "ny-k7a6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"To dance\" in Chichewa?",
+        "questionFr": "Comment dit-on « Danser » en chichewa ?",
+        "correctAnswer": "Kuvina",
+        "options": [
+          "Gule wamkulu",
+          "Kuvina",
+          "Ombani m'manja",
+          "Imbani"
+        ],
+        "explain": "\"Kuvina\" = To dance.",
+        "explainFr": "« Kuvina » = Danser."
+      },
+      {
+        "id": "ny-k7a6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"You too\" in Chichewa?",
+        "questionFr": "Comment dit-on « Vous aussi » en chichewa ?",
+        "correctAnswer": "Inunso",
+        "options": [
+          "Mwachita bwino",
+          "Phwando labwino",
+          "Chisangalalo",
+          "Inunso"
+        ],
+        "explain": "\"Inunso\" = and you too (polite): \"Phwando labwino!\" \"Inunso!\"",
+        "explainFr": "« Inunso » = et vous aussi (poli) : « Phwando labwino ! » « Inunso ! »"
+      },
+      {
+        "id": "ny-k7a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Ndipatseni chitenje, lero ndi phwando!\"",
+        "questionFr": "Fais ce que demande Chikondi : « Ndipatseni chitenje, lero ndi phwando! »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "The chitenje for the festival.",
+        "explainFr": "Le chitenje pour la fête.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ndipatseni chitenje, lero ndi phwando!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k7a6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Zakumwa\" mean?",
+        "questionFr": "Que veut dire « Zakumwa » ?",
+        "correctAnswer": "Drinks",
+        "options": [
+          "Chicken",
+          "Drinks",
+          "Nsima with meat",
+          "All of us"
+        ],
+        "correctAnswerFr": "Boissons",
+        "optionsFr": [
+          "Poulet",
+          "Boissons",
+          "Nsima avec de la viande",
+          "Nous tous"
+        ],
+        "explain": "\"Zakumwa\" = Drinks.",
+        "explainFr": "« Zakumwa » = Boissons."
+      },
+      {
+        "id": "ny-k7a6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ng'oma\" mean?",
+        "questionFr": "Que veut dire « Ng'oma » ?",
+        "correctAnswer": "Drum",
+        "options": [
+          "Play the drum",
+          "The great dance",
+          "Sing (polite)",
+          "Drum"
+        ],
+        "correctAnswerFr": "Tambour",
+        "optionsFr": [
+          "Jouez du tambour",
+          "La grande danse",
+          "Chantez",
+          "Tambour"
+        ],
+        "explain": "\"Ng'oma\" = Drum.",
+        "explainFr": "« Ng'oma » = Tambour."
+      },
+      {
+        "id": "ny-k7a6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Agogo Banda says: \"Imirirani! Mbendera ikukwera!\"",
+        "questionFr": "Fais ce que dit Agogo Banda : « Imirirani! Mbendera ikukwera! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Dance"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Danse"
+        ],
+        "explain": "Stand, the flag is going up.",
+        "explainFr": "Lève-toi, le drapeau monte.",
+        "act": {
+          "scene": "obi",
+          "line": "Imirirani! Mbendera ikukwera!",
+          "npc": "elder",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "ny-k7a6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Nkhuku\" mean?",
+        "questionFr": "Que veut dire « Nkhuku » ?",
+        "correctAnswer": "Chicken",
+        "options": [
+          "Chicken",
+          "Drinks",
+          "Fish",
+          "Meat"
+        ],
+        "correctAnswerFr": "Poulet",
+        "optionsFr": [
+          "Poulet",
+          "Boissons",
+          "Poisson",
+          "Viande"
+        ],
+        "explain": "\"Nkhuku\" = Chicken.",
+        "explainFr": "« Nkhuku » = Poulet."
+      },
+      {
+        "id": "ny-k7a6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fish\" in Chichewa?",
+        "questionFr": "Comment dit-on « Poisson » en chichewa ?",
+        "correctAnswer": "Nsomba",
+        "options": [
+          "Nyama",
+          "Nsima ndi nyama",
+          "Zakumwa",
+          "Nsomba"
+        ],
+        "explain": "\"Nsomba\" = Fish.",
+        "explainFr": "« Nsomba » = Poisson."
+      },
+      {
+        "id": "ny-k7a6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Mphatso says: \"Vina nafe!\"",
+        "questionFr": "Fais ce que dit Mphatso : « Vina nafe! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Dance with Mphatso.",
+        "explainFr": "Danse avec Mphatso.",
+        "act": {
+          "scene": "obi",
+          "line": "Vina nafe!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "ny-k7a6-q11",
+        "type": "type-answer",
+        "question": "Type \"Well done\" in Chichewa",
+        "questionFr": "Écris « Bravo » en chichewa",
+        "correctAnswer": "Mwachita bwino",
+        "explain": "\"Mwachita bwino\" = Well done.",
+        "explainFr": "« Mwachita bwino » = Bravo."
+      },
+      {
+        "id": "ny-k7a6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Country, nation\" in Chichewa?",
+        "questionFr": "Comment dit-on « Pays, nation » en chichewa ?",
+        "correctAnswer": "Dziko",
+        "options": [
+          "Ufulu",
+          "Phwando",
+          "Dziko",
+          "Mbendera"
+        ],
+        "explain": "\"Dziko\" = Country, nation.",
+        "explainFr": "« Dziko » = Pays, nation."
+      },
+      {
+        "id": "ny-k7a6-q13",
+        "type": "multiple-choice",
+        "question": "Chikondi asks: \"Bweretsani mbale zisanu ndi imodzi.\" Give the right number.",
+        "questionFr": "Chikondi demande : « Bweretsani mbale zisanu ndi imodzi. » Donne le bon nombre.",
+        "correctAnswer": "6",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "explain": "Six plates for the feast.",
+        "explainFr": "Six assiettes pour le festin.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Bweretsani mbale zisanu ndi imodzi.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "ny-k7a6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Well done\" in Chichewa?",
+        "questionFr": "Comment dit-on « Bravo » en chichewa ?",
+        "correctAnswer": "Mwachita bwino",
+        "options": [
+          "Inunso",
+          "Phwando labwino",
+          "Mwachita bwino",
+          "Chisangalalo"
+        ],
+        "explain": "\"Mwachita bwino\" = Well done.",
+        "explainFr": "« Mwachita bwino » = Bravo."
+      },
+      {
+        "id": "ny-k7a6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Mtsogoleri\" mean?",
+        "questionFr": "Que veut dire « Mtsogoleri » ?",
+        "correctAnswer": "Leader",
+        "options": [
+          "Country, nation",
+          "Leader",
+          "Line, row (of a parade)",
+          "Independence, freedom"
+        ],
+        "correctAnswerFr": "Dirigeant",
+        "optionsFr": [
+          "Pays, nation",
+          "Dirigeant",
+          "Rang, file (du défilé)",
+          "Indépendance, liberté"
+        ],
+        "explain": "\"Mtsogoleri\" = Leader.",
+        "explainFr": "« Mtsogoleri » = Dirigeant."
+      },
+      {
+        "id": "ny-k7a6-q16",
+        "type": "multiple-choice",
+        "question": "Mphatso stops drumming. What do you shout?",
+        "questionFr": "Mphatso arrête de jouer. Que cries-tu ?",
+        "correctAnswer": "Mwachita bwino!",
+        "options": [
+          "Mwachita bwino!",
+          "Ndakhuta!",
+          "Ndidikireni!",
+          "Sindingathe!"
+        ]
+      },
+      {
+        "id": "ny-k7a6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Play the drum\" in Chichewa?",
+        "questionFr": "Comment dit-on « Jouez du tambour » en chichewa ?",
+        "correctAnswer": "Imbani ng'oma",
+        "options": [
+          "Imbani ng'oma",
+          "Ng'oma",
+          "Kuvina",
+          "Imbani"
+        ],
+        "explain": "\"Kuimba ng'oma\" = to play the drum; \"kuimba\" alone = to sing.",
+        "explainFr": "« Kuimba ng'oma » = jouer du tambour ; « kuimba » seul = chanter."
+      },
+      {
+        "id": "ny-k7a6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Nsomba\" mean?",
+        "questionFr": "Que veut dire « Nsomba » ?",
+        "correctAnswer": "Fish",
+        "options": [
+          "Fish",
+          "Chicken",
+          "Drinks",
+          "All of us"
+        ],
+        "correctAnswerFr": "Poisson",
+        "optionsFr": [
+          "Poisson",
+          "Poulet",
+          "Boissons",
+          "Nous tous"
+        ],
+        "explain": "\"Nsomba\" = Fish.",
+        "explainFr": "« Nsomba » = Poisson."
+      },
+      {
+        "id": "ny-k7a6-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Kuvina\" mean?",
+        "questionFr": "Que veut dire « Kuvina » ?",
+        "correctAnswer": "To dance",
+        "options": [
+          "Clap your hands",
+          "To dance",
+          "Play the drum",
+          "Drum"
+        ],
+        "correctAnswerFr": "Danser",
+        "optionsFr": [
+          "Tapez des mains",
+          "Danser",
+          "Jouez du tambour",
+          "Tambour"
+        ],
+        "explain": "\"Kuvina\" = To dance.",
+        "explainFr": "« Kuvina » = Danser."
+      },
+      {
+        "id": "ny-k7a6-q20",
+        "type": "type-answer",
+        "question": "Type \"Festival, celebration\" in Chichewa",
+        "questionFr": "Écris « Fête, célébration » en chichewa",
+        "correctAnswer": "Phwando",
+        "explain": "\"Phwando\" = Festival, celebration.",
+        "explainFr": "« Phwando » = Fête, célébration."
+      }
+    ]
+  },
+  {
+    "id": "ny-k7a-7",
+    "stageId": "chichewa-stage-7",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The final test",
+    "titleFr": "L'épreuve finale",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k7a7-q1",
+        "type": "multiple-choice",
+        "question": "The final test. Agogo greets you: \"Phwando labwino!\" The right answer?",
+        "questionFr": "L'épreuve finale. Agogo te salue : « Phwando labwino ! » La bonne réponse ?",
+        "correctAnswer": "Inunso",
+        "options": [
+          "Inunso",
+          "Zikomo kwambiri",
+          "Palibe vuto",
+          "Mwachita bwino"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Phwando labwino, mwana wanga!",
+          "wave": true
+        }
+      },
+      {
+        "id": "ny-k7a7-m1",
+        "type": "type-answer",
+        "question": "Type \"Well done\" in Chichewa",
+        "questionFr": "Écris « Bravo » en chichewa",
+        "correctAnswer": "Mwachita bwino",
+        "explain": "\"Mwachita bwino\" = Well done.",
+        "explainFr": "« Mwachita bwino » = Bravo."
+      },
+      {
+        "id": "ny-k7a7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Mzere\" mean?",
+        "questionFr": "Que veut dire « Mzere » ?",
+        "correctAnswer": "Line, row (of a parade)",
+        "options": [
+          "Line, row (of a parade)",
+          "Festival, celebration",
+          "Independence, freedom",
+          "Country, nation"
+        ],
+        "correctAnswerFr": "Rang, file (du défilé)",
+        "optionsFr": [
+          "Rang, file (du défilé)",
+          "Fête, célébration",
+          "Indépendance, liberté",
+          "Pays, nation"
+        ],
+        "explain": "\"Mzere\" = Line, row (of a parade).",
+        "explainFr": "« Mzere » = Rang, file (du défilé)."
+      },
+      {
+        "id": "ny-k7a7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chicken\" in Chichewa?",
+        "questionFr": "Comment dit-on « Poulet » en chichewa ?",
+        "correctAnswer": "Nkhuku",
+        "options": [
+          "Nkhuku",
+          "Nsomba",
+          "Nyama",
+          "Zakumwa"
+        ],
+        "explain": "\"Nkhuku\" = Chicken.",
+        "explainFr": "« Nkhuku » = Poulet."
+      },
+      {
+        "id": "ny-k7a7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Flag\" in Chichewa?",
+        "questionFr": "Comment dit-on « Drapeau » en chichewa ?",
+        "correctAnswer": "Mbendera",
+        "options": [
+          "Mtsogoleri",
+          "Mzere",
+          "Mbendera",
+          "Phwando"
+        ],
+        "explain": "\"Mbendera\" = Flag.",
+        "explainFr": "« Mbendera » = Drapeau."
+      },
+      {
+        "id": "ny-k7a7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Festival, celebration\" in Chichewa?",
+        "questionFr": "Comment dit-on « Fête, célébration » en chichewa ?",
+        "correctAnswer": "Phwando",
+        "options": [
+          "Mtsogoleri",
+          "Phwando",
+          "Ufulu",
+          "Mbendera"
+        ],
+        "explain": "\"Phwando\" = Festival, celebration.",
+        "explainFr": "« Phwando » = Fête, célébration."
+      },
+      {
+        "id": "ny-k7a7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Well done\" in Chichewa?",
+        "questionFr": "Comment dit-on « Bravo » en chichewa ?",
+        "correctAnswer": "Mwachita bwino",
+        "options": [
+          "Inunso",
+          "Phwando labwino",
+          "Mwachita bwino",
+          "Chisangalalo"
+        ],
+        "explain": "\"Mwachita bwino\" = Well done.",
+        "explainFr": "« Mwachita bwino » = Bravo."
+      },
+      {
+        "id": "ny-k7a7-m7",
+        "type": "type-answer",
+        "question": "Type \"Fish\" in Chichewa",
+        "questionFr": "Écris « Poisson » en chichewa",
+        "correctAnswer": "Nsomba",
+        "explain": "\"Nsomba\" = Fish.",
+        "explainFr": "« Nsomba » = Poisson."
+      },
+      {
+        "id": "ny-k7a7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Ng'oma\" mean?",
+        "questionFr": "Que veut dire « Ng'oma » ?",
+        "correctAnswer": "Drum",
+        "options": [
+          "Play the drum",
+          "The great dance",
+          "Sing (polite)",
+          "Drum"
+        ],
+        "correctAnswerFr": "Tambour",
+        "optionsFr": [
+          "Jouez du tambour",
+          "La grande danse",
+          "Chantez",
+          "Tambour"
+        ],
+        "explain": "\"Ng'oma\" = Drum.",
+        "explainFr": "« Ng'oma » = Tambour."
+      },
+      {
+        "id": "ny-k7a7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Country, nation\" in Chichewa?",
+        "questionFr": "Comment dit-on « Pays, nation » en chichewa ?",
+        "correctAnswer": "Dziko",
+        "options": [
+          "Ufulu",
+          "Phwando",
+          "Dziko",
+          "Mbendera"
+        ],
+        "explain": "\"Dziko\" = Country, nation.",
+        "explainFr": "« Dziko » = Pays, nation."
+      },
+      {
+        "id": "ny-k7a7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Imbani\" mean?",
+        "questionFr": "Que veut dire « Imbani » ?",
+        "correctAnswer": "Sing (polite)",
+        "options": [
+          "To dance",
+          "Clap your hands",
+          "Drum",
+          "Sing (polite)"
+        ],
+        "correctAnswerFr": "Chantez",
+        "optionsFr": [
+          "Danser",
+          "Tapez des mains",
+          "Tambour",
+          "Chantez"
+        ],
+        "explain": "\"Imbani\" = Sing (polite).",
+        "explainFr": "« Imbani » = Chantez."
+      },
+      {
+        "id": "ny-k7a7-m11",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Ndipatseni chitenje, lero ndi phwando!\"",
+        "questionFr": "Fais ce que demande Chikondi : « Ndipatseni chitenje, lero ndi phwando! »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "The chitenje for the festival.",
+        "explainFr": "Le chitenje pour la fête.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ndipatseni chitenje, lero ndi phwando!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k7a7-m12",
+        "type": "type-answer",
+        "question": "Wish everyone a happy festival.",
+        "questionFr": "Souhaite une bonne fête à tous.",
+        "correctAnswer": "Phwando labwino"
+      },
+      {
+        "id": "ny-k7a7-m13",
+        "type": "multiple-choice",
+        "question": "Mphatso's drumming was great. What does everyone do?",
+        "questionFr": "Mphatso a très bien joué. Que fait tout le monde ?",
+        "correctAnswer": "Tiombe m'manja!",
+        "options": [
+          "Tiombe m'manja!",
+          "Ndikutsika pano!",
+          "Ndidikireni!",
+          "Ndakhuta!"
+        ]
+      },
+      {
+        "id": "ny-k7a7-m14",
+        "type": "type-answer",
+        "question": "Type \"Meat\" in Chichewa",
+        "questionFr": "Écris « Viande » en chichewa",
+        "correctAnswer": "Nyama",
+        "explain": "\"Nyama\" = Meat.",
+        "explainFr": "« Nyama » = Viande."
+      },
+      {
+        "id": "ny-k7a7-m15",
+        "type": "multiple-choice",
+        "question": "Which Chewa masked dance is on the UNESCO heritage list?",
+        "questionFr": "Quelle danse masquée chewa est au patrimoine de l'UNESCO ?",
+        "correctAnswer": "Gule wamkulu",
+        "options": [
+          "Gule wamkulu",
+          "Ng'oma",
+          "Nthano",
+          "Phwando"
+        ]
+      },
+      {
+        "id": "ny-k7a7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Tonse\" mean?",
+        "questionFr": "Que veut dire « Tonse » ?",
+        "correctAnswer": "All of us",
+        "options": [
+          "All of us",
+          "Nsima with meat",
+          "Meat",
+          "Fish"
+        ],
+        "correctAnswerFr": "Nous tous",
+        "optionsFr": [
+          "Nous tous",
+          "Nsima avec de la viande",
+          "Viande",
+          "Poisson"
+        ],
+        "explain": "\"Tonse\" = All of us.",
+        "explainFr": "« Tonse » = Nous tous."
+      },
+      {
+        "id": "ny-k7a7-m17",
+        "type": "multiple-choice",
+        "question": "Do what Agogo Banda says: \"Imirirani! Mbendera ikukwera!\"",
+        "questionFr": "Fais ce que dit Agogo Banda : « Imirirani! Mbendera ikukwera! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Dance"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Danse"
+        ],
+        "explain": "Stand, the flag is going up.",
+        "explainFr": "Lève-toi, le drapeau monte.",
+        "act": {
+          "scene": "obi",
+          "line": "Imirirani! Mbendera ikukwera!",
+          "npc": "elder",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "ny-k7a7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"The great dance\" in Chichewa?",
+        "questionFr": "Comment dit-on « La grande danse » en chichewa ?",
+        "correctAnswer": "Gule wamkulu",
+        "options": [
+          "Gule wamkulu",
+          "Imbani",
+          "Kuvina",
+          "Ombani m'manja"
+        ],
+        "explain": "\"Gule wamkulu\" = the great dance of the Chewa: masked dancers of the Nyau society. On the UNESCO heritage list since 2005.",
+        "explainFr": "« Gule wamkulu » = la grande danse des Chewa : des danseurs masqués de la société Nyau. Au patrimoine de l'UNESCO depuis 2005."
+      },
+      {
+        "id": "ny-k7a7-q20",
+        "type": "multiple-choice",
+        "question": "Agogo stands: \"Tsopano ndinu katswiri wa Chichewa!\" What are you now?",
+        "questionFr": "Agogo se lève : « Tsopano ndinu katswiri wa Chichewa ! » Que es-tu maintenant ?",
+        "correctAnswer": "A Chichewa expert",
+        "options": [
+          "A Chichewa expert",
+          "A visitor",
+          "A trader",
+          "A drummer"
+        ],
+        "correctAnswerFr": "Un expert du chichewa",
+        "optionsFr": [
+          "Un expert du chichewa",
+          "Un visiteur",
+          "Un commerçant",
+          "Un tambourineur"
+        ],
+        "explain": "\"Katswiri wa Chichewa\" = Chichewa expert: the highest title!",
+        "explainFr": "« Katswiri wa Chichewa » = expert du chichewa : le plus haut titre !",
+        "talk": {
+          "who": "elder",
+          "line": "Tsopano ndinu katswiri wa Chichewa!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "ny-k7b-1",
+    "stageId": "chichewa-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Chikondi, Mphatso: names with meanings",
+    "titleFr": "Chikondi, Mphatso : des prénoms qui ont un sens",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k7b1-q1",
+        "type": "multiple-choice",
+        "question": "Many Chichewa names are words with a meaning. What does the name Yamikani mean?",
+        "questionFr": "Beaucoup de prénoms chichewa sont des mots. Que veut dire le prénom Yamikani ?",
+        "correctAnswer": "Give thanks",
+        "options": [
+          "Give thanks",
+          "Love",
+          "Grace",
+          "Gift"
+        ],
+        "correctAnswerFr": "Rendez grâce",
+        "optionsFr": [
+          "Rendez grâce",
+          "Amour",
+          "Grâce",
+          "Cadeau"
+        ]
+      },
+      {
+        "id": "ny-k7b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Yamikani\" mean?",
+        "questionFr": "Que veut dire « Yamikani » ?",
+        "correctAnswer": "Give thanks, praise (a name)",
+        "options": [
+          "Name",
+          "Gift (a name)",
+          "Grace (a name)",
+          "Give thanks, praise (a name)"
+        ],
+        "correctAnswerFr": "Rendez grâce (un prénom)",
+        "optionsFr": [
+          "Nom",
+          "Cadeau (un prénom)",
+          "Grâce (un prénom)",
+          "Rendez grâce (un prénom)"
+        ],
+        "explain": "\"Yamikani\" = Give thanks, praise (a name).",
+        "explainFr": "« Yamikani » = Rendez grâce (un prénom)."
+      },
+      {
+        "id": "ny-k7b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Mphatso\" mean?",
+        "questionFr": "Que veut dire « Mphatso » ?",
+        "correctAnswer": "Gift (a name)",
+        "options": [
+          "Love (a name)",
+          "Name",
+          "Give thanks, praise (a name)",
+          "Gift (a name)"
+        ],
+        "correctAnswerFr": "Cadeau (un prénom)",
+        "optionsFr": [
+          "Amour (un prénom)",
+          "Nom",
+          "Rendez grâce (un prénom)",
+          "Cadeau (un prénom)"
+        ],
+        "explain": "\"Mphatso\" = Gift (a name).",
+        "explainFr": "« Mphatso » = Cadeau (un prénom)."
+      },
+      {
+        "id": "ny-k7b1-q4",
+        "type": "multiple-choice",
+        "question": "Our Kondwani has a name that means ...?",
+        "questionFr": "Le prénom de notre Kondwani veut dire ... ?",
+        "correctAnswer": "Be glad",
+        "options": [
+          "Be glad",
+          "Gift",
+          "Grace",
+          "Night"
+        ],
+        "correctAnswerFr": "Réjouissez-vous",
+        "optionsFr": [
+          "Réjouissez-vous",
+          "Cadeau",
+          "Grâce",
+          "Nuit"
+        ]
+      },
+      {
+        "id": "ny-k7b1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Chisomo\" mean?",
+        "questionFr": "Que veut dire « Chisomo » ?",
+        "correctAnswer": "Grace (a name)",
+        "options": [
+          "Grace (a name)",
+          "Love (a name)",
+          "Gift (a name)",
+          "Give thanks, praise (a name)"
+        ],
+        "correctAnswerFr": "Grâce (un prénom)",
+        "optionsFr": [
+          "Grâce (un prénom)",
+          "Amour (un prénom)",
+          "Cadeau (un prénom)",
+          "Rendez grâce (un prénom)"
+        ],
+        "explain": "\"Chisomo\" = Grace (a name).",
+        "explainFr": "« Chisomo » = Grâce (un prénom)."
+      },
+      {
+        "id": "ny-k7b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Chikondi\" mean?",
+        "questionFr": "Que veut dire « Chikondi » ?",
+        "correctAnswer": "Love (a name)",
+        "options": [
+          "Love (a name)",
+          "Name",
+          "Grace (a name)",
+          "Give thanks, praise (a name)"
+        ],
+        "correctAnswerFr": "Amour (un prénom)",
+        "optionsFr": [
+          "Amour (un prénom)",
+          "Nom",
+          "Grâce (un prénom)",
+          "Rendez grâce (un prénom)"
+        ],
+        "explain": "\"Chikondi\" = Love (a name).",
+        "explainFr": "« Chikondi » = Amour (un prénom)."
+      },
+      {
+        "id": "ny-k7b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Kondwani\" mean?",
+        "questionFr": "Que veut dire « Kondwani » ?",
+        "correctAnswer": "Be glad (a name)",
+        "options": [
+          "Give thanks, praise (a name)",
+          "Be glad (a name)",
+          "Grace (a name)",
+          "Love (a name)"
+        ],
+        "correctAnswerFr": "Réjouissez-vous (un prénom)",
+        "optionsFr": [
+          "Rendez grâce (un prénom)",
+          "Réjouissez-vous (un prénom)",
+          "Grâce (un prénom)",
+          "Amour (un prénom)"
+        ],
+        "explain": "\"Kondwani\" = Be glad (a name).",
+        "explainFr": "« Kondwani » = Réjouissez-vous (un prénom)."
+      },
+      {
+        "id": "ny-k7b1-q8",
+        "type": "multiple-choice",
+        "question": "A baby came after a long wait and the parents are thankful. Which name fits best?",
+        "questionFr": "Un bébé est arrivé après une longue attente et les parents remercient. Quel prénom convient le mieux ?",
+        "correctAnswer": "Yamikani",
+        "options": [
+          "Yamikani",
+          "Chikondi",
+          "Chisomo",
+          "Nsomba"
+        ],
+        "explain": "\"Yamikani\" = give thanks: the parents thank God for the child.",
+        "explainFr": "« Yamikani » = rendez grâce : les parents remercient Dieu pour l'enfant."
+      },
+      {
+        "id": "ny-k7b1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Dzina\" mean?",
+        "questionFr": "Que veut dire « Dzina » ?",
+        "correctAnswer": "Name",
+        "options": [
+          "Name",
+          "Love (a name)",
+          "Grace (a name)",
+          "Be glad (a name)"
+        ],
+        "correctAnswerFr": "Nom",
+        "optionsFr": [
+          "Nom",
+          "Amour (un prénom)",
+          "Grâce (un prénom)",
+          "Réjouissez-vous (un prénom)"
+        ],
+        "explain": "\"Dzina\" = Name.",
+        "explainFr": "« Dzina » = Nom."
+      },
+      {
+        "id": "ny-k7b1-q10",
+        "type": "type-answer",
+        "question": "Type \"Give thanks, praise (a name)\" in Chichewa",
+        "questionFr": "Écris « Rendez grâce (un prénom) » en chichewa",
+        "correctAnswer": "Yamikani",
+        "explain": "\"Yamikani\" = Give thanks, praise (a name).",
+        "explainFr": "« Yamikani » = Rendez grâce (un prénom)."
+      },
+      {
+        "id": "ny-k7b1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Grace (a name)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Grâce (un prénom) » en chichewa ?",
+        "correctAnswer": "Chisomo",
+        "options": [
+          "Dzina",
+          "Yamikani",
+          "Mphatso",
+          "Chisomo"
+        ],
+        "explain": "\"Chisomo\" = Grace (a name).",
+        "explainFr": "« Chisomo » = Grâce (un prénom)."
+      },
+      {
+        "id": "ny-k7b1-q12",
+        "type": "multiple-choice",
+        "question": "The name Chikondi means ...?",
+        "questionFr": "Le prénom Chikondi veut dire ... ?",
+        "correctAnswer": "Love",
+        "options": [
+          "Love",
+          "Grace",
+          "Gift",
+          "Strength"
+        ],
+        "correctAnswerFr": "Amour",
+        "optionsFr": [
+          "Amour",
+          "Grâce",
+          "Cadeau",
+          "Force"
+        ]
+      },
+      {
+        "id": "ny-k7b1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Give thanks, praise (a name)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Rendez grâce (un prénom) » en chichewa ?",
+        "correctAnswer": "Yamikani",
+        "options": [
+          "Chisomo",
+          "Mphatso",
+          "Yamikani",
+          "Chikondi"
+        ],
+        "explain": "\"Yamikani\" = Give thanks, praise (a name).",
+        "explainFr": "« Yamikani » = Rendez grâce (un prénom)."
+      },
+      {
+        "id": "ny-k7b1-q14",
+        "type": "type-answer",
+        "question": "Type \"Gift (a name)\" in Chichewa",
+        "questionFr": "Écris « Cadeau (un prénom) » en chichewa",
+        "correctAnswer": "Mphatso",
+        "explain": "\"Mphatso\" = Gift (a name).",
+        "explainFr": "« Mphatso » = Cadeau (un prénom)."
+      },
+      {
+        "id": "ny-k7b1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Gift (a name)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Cadeau (un prénom) » en chichewa ?",
+        "correctAnswer": "Mphatso",
+        "options": [
+          "Chikondi",
+          "Kondwani",
+          "Dzina",
+          "Mphatso"
+        ],
+        "explain": "\"Mphatso\" = Gift (a name).",
+        "explainFr": "« Mphatso » = Cadeau (un prénom)."
+      },
+      {
+        "id": "ny-k7b1-q16",
+        "type": "multiple-choice",
+        "question": "A child is a gift from God. Which name fits?",
+        "questionFr": "Un enfant est un cadeau de Dieu. Quel prénom convient ?",
+        "correctAnswer": "Mphatso",
+        "options": [
+          "Mphatso",
+          "Dzina",
+          "Moto",
+          "Kalulu"
+        ]
+      },
+      {
+        "id": "ny-k7b1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Be glad (a name)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Réjouissez-vous (un prénom) » en chichewa ?",
+        "correctAnswer": "Kondwani",
+        "options": [
+          "Chisomo",
+          "Kondwani",
+          "Mphatso",
+          "Dzina"
+        ],
+        "explain": "\"Kondwani\" = Be glad (a name).",
+        "explainFr": "« Kondwani » = Réjouissez-vous (un prénom)."
+      },
+      {
+        "id": "ny-k7b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Name\" in Chichewa?",
+        "questionFr": "Comment dit-on « Nom » en chichewa ?",
+        "correctAnswer": "Dzina",
+        "options": [
+          "Mphatso",
+          "Kondwani",
+          "Dzina",
+          "Chisomo"
+        ],
+        "explain": "\"Dzina\" = Name.",
+        "explainFr": "« Dzina » = Nom."
+      },
+      {
+        "id": "ny-k7b1-q19",
+        "type": "type-answer",
+        "question": "Type the name that means \"grace\".",
+        "questionFr": "Écris le prénom qui veut dire « grâce ».",
+        "correctAnswer": "Chisomo"
+      },
+      {
+        "id": "ny-k7b1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Love (a name)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Amour (un prénom) » en chichewa ?",
+        "correctAnswer": "Chikondi",
+        "options": [
+          "Chikondi",
+          "Kondwani",
+          "Yamikani",
+          "Chisomo"
+        ],
+        "explain": "\"Chikondi\" = Love (a name).",
+        "explainFr": "« Chikondi » = Amour (un prénom)."
+      }
+    ]
+  },
+  {
+    "id": "ny-k7b-2",
+    "stageId": "chichewa-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Mapasa and mfunda: twins and clan names",
+    "titleFr": "Mapasa et mfunda : jumeaux et noms de clan",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k7b2-q1",
+        "type": "multiple-choice",
+        "question": "Two babies are born together. What are twins called?",
+        "questionFr": "Deux bébés naissent ensemble. Comment dit-on jumeaux ?",
+        "correctAnswer": "Mapasa",
+        "options": [
+          "Mapasa",
+          "Achibale",
+          "Agogo",
+          "Alendo"
+        ]
+      },
+      {
+        "id": "ny-k7b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Mapasa\" mean?",
+        "questionFr": "Que veut dire « Mapasa » ?",
+        "correctAnswer": "Twins",
+        "options": [
+          "Hill (a clan name)",
+          "What is your name?",
+          "Clan name",
+          "Twins"
+        ],
+        "correctAnswerFr": "Jumeaux",
+        "optionsFr": [
+          "Colline (un nom de clan)",
+          "Comment vous appelez-vous ?",
+          "Nom de clan",
+          "Jumeaux"
+        ],
+        "explain": "\"Mapasa\" = Twins.",
+        "explainFr": "« Mapasa » = Jumeaux."
+      },
+      {
+        "id": "ny-k7b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Mkulu\" mean?",
+        "questionFr": "Que veut dire « Mkulu » ?",
+        "correctAnswer": "Older sibling",
+        "options": [
+          "Younger sibling",
+          "Clan name",
+          "What is your name?",
+          "Older sibling"
+        ],
+        "correctAnswerFr": "Aîné(e)",
+        "optionsFr": [
+          "Cadet(te)",
+          "Nom de clan",
+          "Comment vous appelez-vous ?",
+          "Aîné(e)"
+        ],
+        "explain": "\"Mkulu\" = Older sibling.",
+        "explainFr": "« Mkulu » = Aîné(e)."
+      },
+      {
+        "id": "ny-k7b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Mng'ono\" mean?",
+        "questionFr": "Que veut dire « Mng'ono » ?",
+        "correctAnswer": "Younger sibling",
+        "options": [
+          "What is your name?",
+          "Twins",
+          "Older sibling",
+          "Younger sibling"
+        ],
+        "correctAnswerFr": "Cadet(te)",
+        "optionsFr": [
+          "Comment vous appelez-vous ?",
+          "Jumeaux",
+          "Aîné(e)",
+          "Cadet(te)"
+        ],
+        "explain": "\"Mng'ono\" = Younger sibling.",
+        "explainFr": "« Mng'ono » = Cadet(te)."
+      },
+      {
+        "id": "ny-k7b2-q5",
+        "type": "multiple-choice",
+        "question": "Mayi Phiri's clan name means hill. What is her mfunda?",
+        "questionFr": "Le nom de clan de Mayi Phiri veut dire colline. Quel est son mfunda ?",
+        "correctAnswer": "Phiri",
+        "options": [
+          "Phiri",
+          "Kalulu",
+          "Nsomba",
+          "Nkhuku"
+        ]
+      },
+      {
+        "id": "ny-k7b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mfunda\" mean?",
+        "questionFr": "Que veut dire « Mfunda » ?",
+        "correctAnswer": "Clan name",
+        "options": [
+          "Twins",
+          "Clan name",
+          "What is your name?",
+          "Hill (a clan name)"
+        ],
+        "correctAnswerFr": "Nom de clan",
+        "optionsFr": [
+          "Jumeaux",
+          "Nom de clan",
+          "Comment vous appelez-vous ?",
+          "Colline (un nom de clan)"
+        ],
+        "explain": "\"Mfunda\" = the clan name a family carries, like Phiri, Banda or Mwale. People of one clan call each other by it.",
+        "explainFr": "« Mfunda » = le nom de clan d'une famille, comme Phiri, Banda ou Mwale. Les gens d'un même clan s'appellent ainsi."
+      },
+      {
+        "id": "ny-k7b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Phiri\" mean?",
+        "questionFr": "Que veut dire « Phiri » ?",
+        "correctAnswer": "Hill (a clan name)",
+        "options": [
+          "What is your name?",
+          "Hill (a clan name)",
+          "Older sibling",
+          "Clan name"
+        ],
+        "correctAnswerFr": "Colline (un nom de clan)",
+        "optionsFr": [
+          "Comment vous appelez-vous ?",
+          "Colline (un nom de clan)",
+          "Aîné(e)",
+          "Nom de clan"
+        ],
+        "explain": "\"Phiri\" = Hill (a clan name).",
+        "explainFr": "« Phiri » = Colline (un nom de clan)."
+      },
+      {
+        "id": "ny-k7b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Dzina lanu ndani?\" mean?",
+        "questionFr": "Que veut dire « Dzina lanu ndani? » ?",
+        "correctAnswer": "What is your name?",
+        "options": [
+          "Younger sibling",
+          "Clan name",
+          "What is your name?",
+          "Twins"
+        ],
+        "correctAnswerFr": "Comment vous appelez-vous ?",
+        "optionsFr": [
+          "Cadet(te)",
+          "Nom de clan",
+          "Comment vous appelez-vous ?",
+          "Jumeaux"
+        ],
+        "explain": "\"Dzina lanu ndani?\" = What is your name?",
+        "explainFr": "« Dzina lanu ndani? » = Comment vous appelez-vous ?"
+      },
+      {
+        "id": "ny-k7b2-q9",
+        "type": "multiple-choice",
+        "question": "Chikondi is 14, Kondwani 12. Kondwani is her ...?",
+        "questionFr": "Chikondi a 14 ans, Kondwani 12. Kondwani est son ... ?",
+        "correctAnswer": "Mng'ono",
+        "options": [
+          "Mng'ono",
+          "Mkulu",
+          "Agogo",
+          "Bambo"
+        ]
+      },
+      {
+        "id": "ny-k7b2-q10",
+        "type": "type-answer",
+        "question": "Type \"Twins\" in Chichewa",
+        "questionFr": "Écris « Jumeaux » en chichewa",
+        "correctAnswer": "Mapasa",
+        "explain": "\"Mapasa\" = Twins.",
+        "explainFr": "« Mapasa » = Jumeaux."
+      },
+      {
+        "id": "ny-k7b2-q11",
+        "type": "type-answer",
+        "question": "Type \"Older sibling\" in Chichewa",
+        "questionFr": "Écris « Aîné(e) » en chichewa",
+        "correctAnswer": "Mkulu",
+        "explain": "\"Mkulu\" = Older sibling.",
+        "explainFr": "« Mkulu » = Aîné(e)."
+      },
+      {
+        "id": "ny-k7b2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twins\" in Chichewa?",
+        "questionFr": "Comment dit-on « Jumeaux » en chichewa ?",
+        "correctAnswer": "Mapasa",
+        "options": [
+          "Phiri",
+          "Dzina lanu ndani?",
+          "Mkulu",
+          "Mapasa"
+        ],
+        "explain": "\"Mapasa\" = Twins.",
+        "explainFr": "« Mapasa » = Jumeaux."
+      },
+      {
+        "id": "ny-k7b2-q13",
+        "type": "multiple-choice",
+        "question": "Chikondi: \"Dzina lanu ndani?\" What does she ask?",
+        "questionFr": "Chikondi : « Dzina lanu ndani ? » Que demande-t-elle ?",
+        "correctAnswer": "What is your name?",
+        "options": [
+          "What is your name?",
+          "How old are you?",
+          "Where do you live?",
+          "When were you born?"
+        ],
+        "correctAnswerFr": "Comment tu t'appelles ?",
+        "optionsFr": [
+          "Comment tu t'appelles ?",
+          "Quel âge as-tu ?",
+          "Où habites-tu ?",
+          "Quand es-tu né ?"
+        ]
+      },
+      {
+        "id": "ny-k7b2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Younger sibling\" in Chichewa?",
+        "questionFr": "Comment dit-on « Cadet(te) » en chichewa ?",
+        "correctAnswer": "Mng'ono",
+        "options": [
+          "Mapasa",
+          "Mfunda",
+          "Mng'ono",
+          "Mkulu"
+        ],
+        "explain": "\"Mng'ono\" = Younger sibling.",
+        "explainFr": "« Mng'ono » = Cadet(te)."
+      },
+      {
+        "id": "ny-k7b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Older sibling\" in Chichewa?",
+        "questionFr": "Comment dit-on « Aîné(e) » en chichewa ?",
+        "correctAnswer": "Mkulu",
+        "options": [
+          "Dzina lanu ndani?",
+          "Mng'ono",
+          "Mkulu",
+          "Phiri"
+        ],
+        "explain": "\"Mkulu\" = Older sibling.",
+        "explainFr": "« Mkulu » = Aîné(e)."
+      },
+      {
+        "id": "ny-k7b2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hill (a clan name)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Colline (un nom de clan) » en chichewa ?",
+        "correctAnswer": "Phiri",
+        "options": [
+          "Mng'ono",
+          "Mkulu",
+          "Mfunda",
+          "Phiri"
+        ],
+        "explain": "\"Phiri\" = Hill (a clan name).",
+        "explainFr": "« Phiri » = Colline (un nom de clan)."
+      },
+      {
+        "id": "ny-k7b2-q17",
+        "type": "multiple-choice",
+        "question": "What is a mfunda?",
+        "questionFr": "Qu'est-ce qu'un mfunda ?",
+        "correctAnswer": "A clan name",
+        "options": [
+          "A clan name",
+          "A drum",
+          "A dish",
+          "A cloth"
+        ],
+        "correctAnswerFr": "Un nom de clan",
+        "optionsFr": [
+          "Un nom de clan",
+          "Un tambour",
+          "Un plat",
+          "Un tissu"
+        ]
+      },
+      {
+        "id": "ny-k7b2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Clan name\" in Chichewa?",
+        "questionFr": "Comment dit-on « Nom de clan » en chichewa ?",
+        "correctAnswer": "Mfunda",
+        "options": [
+          "Mkulu",
+          "Mapasa",
+          "Mfunda",
+          "Dzina lanu ndani?"
+        ],
+        "explain": "\"Mfunda\" = the clan name a family carries, like Phiri, Banda or Mwale. People of one clan call each other by it.",
+        "explainFr": "« Mfunda » = le nom de clan d'une famille, comme Phiri, Banda ou Mwale. Les gens d'un même clan s'appellent ainsi."
+      },
+      {
+        "id": "ny-k7b2-q19",
+        "type": "type-answer",
+        "question": "Type \"Younger sibling\" in Chichewa",
+        "questionFr": "Écris « Cadet(te) » en chichewa",
+        "correctAnswer": "Mng'ono",
+        "explain": "\"Mng'ono\" = Younger sibling.",
+        "explainFr": "« Mng'ono » = Cadet(te)."
+      },
+      {
+        "id": "ny-k7b2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"What is your name?\" in Chichewa?",
+        "questionFr": "Comment dit-on « Comment vous appelez-vous ? » en chichewa ?",
+        "correctAnswer": "Dzina lanu ndani?",
+        "options": [
+          "Dzina lanu ndani?",
+          "Phiri",
+          "Mkulu",
+          "Mng'ono"
+        ],
+        "explain": "\"Dzina lanu ndani?\" = What is your name?",
+        "explainFr": "« Dzina lanu ndani? » = Comment vous appelez-vous ?"
+      }
+    ]
+  },
+  {
+    "id": "ny-k7b-3",
+    "stageId": "chichewa-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Kupatsa dzina: the naming day",
+    "titleFr": "Kupatsa dzina : le jour du nom",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k7b3-q1",
+        "type": "multiple-choice",
+        "question": "The family gathers to give the baby its name. What is this called?",
+        "questionFr": "La famille se réunit pour donner son nom au bébé. Comment ça s'appelle ?",
+        "correctAnswer": "Kupatsa dzina",
+        "options": [
+          "Kupatsa dzina",
+          "Ufulu",
+          "Msika",
+          "Ulendo"
+        ]
+      },
+      {
+        "id": "ny-k7b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kupatsa dzina\" mean?",
+        "questionFr": "Que veut dire « Kupatsa dzina » ?",
+        "correctAnswer": "To give a name",
+        "options": [
+          "To give a name",
+          "Family",
+          "Relatives",
+          "Baby"
+        ],
+        "correctAnswerFr": "Donner un nom",
+        "optionsFr": [
+          "Donner un nom",
+          "Famille",
+          "Les proches",
+          "Bébé"
+        ],
+        "explain": "\"Kupatsa dzina\" = to give a name: the family meets and the baby gets its name.",
+        "explainFr": "« Kupatsa dzina » = donner un nom : la famille se réunit et le bébé reçoit son nom."
+      },
+      {
+        "id": "ny-k7b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Khanda\" mean?",
+        "questionFr": "Que veut dire « Khanda » ?",
+        "correctAnswer": "Baby",
+        "options": [
+          "Relatives",
+          "Baby",
+          "Gift",
+          "To give a name"
+        ],
+        "correctAnswerFr": "Bébé",
+        "optionsFr": [
+          "Les proches",
+          "Bébé",
+          "Cadeau",
+          "Donner un nom"
+        ],
+        "explain": "\"Khanda\" = Baby.",
+        "explainFr": "« Khanda » = Bébé."
+      },
+      {
+        "id": "ny-k7b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Mphatso\" mean?",
+        "questionFr": "Que veut dire « Mphatso » ?",
+        "correctAnswer": "Gift",
+        "options": [
+          "Family",
+          "Relatives",
+          "To give a name",
+          "Gift"
+        ],
+        "correctAnswerFr": "Cadeau",
+        "optionsFr": [
+          "Famille",
+          "Les proches",
+          "Donner un nom",
+          "Cadeau"
+        ],
+        "explain": "\"Mphatso\" = Gift.",
+        "explainFr": "« Mphatso » = Cadeau."
+      },
+      {
+        "id": "ny-k7b3-q5",
+        "type": "multiple-choice",
+        "question": "Agogo holds the baby: \"Mulungu akudalitse, khanda.\" What does he give?",
+        "questionFr": "Agogo tient le bébé : « Mulungu akudalitse, khanda. » Que donne-t-il ?",
+        "correctAnswer": "A blessing",
+        "options": [
+          "A blessing",
+          "A name tag",
+          "Money",
+          "A drum"
+        ],
+        "correctAnswerFr": "Une bénédiction",
+        "optionsFr": [
+          "Une bénédiction",
+          "Une étiquette",
+          "De l'argent",
+          "Un tambour"
+        ]
+      },
+      {
+        "id": "ny-k7b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Banja\" mean?",
+        "questionFr": "Que veut dire « Banja » ?",
+        "correctAnswer": "Family",
+        "options": [
+          "Blessing",
+          "Relatives",
+          "Family",
+          "To give a name"
+        ],
+        "correctAnswerFr": "Famille",
+        "optionsFr": [
+          "Bénédiction",
+          "Les proches",
+          "Famille",
+          "Donner un nom"
+        ],
+        "explain": "\"Banja\" = Family.",
+        "explainFr": "« Banja » = Famille."
+      },
+      {
+        "id": "ny-k7b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Madalitso\" mean?",
+        "questionFr": "Que veut dire « Madalitso » ?",
+        "correctAnswer": "Blessing",
+        "options": [
+          "Family",
+          "Baby",
+          "To give a name",
+          "Blessing"
+        ],
+        "correctAnswerFr": "Bénédiction",
+        "optionsFr": [
+          "Famille",
+          "Bébé",
+          "Donner un nom",
+          "Bénédiction"
+        ],
+        "explain": "\"Madalitso\" = Blessing.",
+        "explainFr": "« Madalitso » = Bénédiction."
+      },
+      {
+        "id": "ny-k7b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Achibale\" mean?",
+        "questionFr": "Que veut dire « Achibale » ?",
+        "correctAnswer": "Relatives",
+        "options": [
+          "To give a name",
+          "Relatives",
+          "Baby",
+          "Blessing"
+        ],
+        "correctAnswerFr": "Les proches",
+        "optionsFr": [
+          "Donner un nom",
+          "Les proches",
+          "Bébé",
+          "Bénédiction"
+        ],
+        "explain": "\"Achibale\" = Relatives.",
+        "explainFr": "« Achibale » = Les proches."
+      },
+      {
+        "id": "ny-k7b3-q9",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Nyamula dengu la mphatso za mayi wa khanda.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Nyamula dengu la mphatso za mayi wa khanda. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Carry the basket of gifts for the baby's mother.",
+        "explainFr": "Porte le panier de cadeaux pour la mère du bébé.",
+        "act": {
+          "scene": "obi",
+          "line": "Nyamula dengu la mphatso za mayi wa khanda.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k7b3-q10",
+        "type": "type-answer",
+        "question": "Type \"To give a name\" in Chichewa",
+        "questionFr": "Écris « Donner un nom » en chichewa",
+        "correctAnswer": "Kupatsa dzina",
+        "explain": "\"Kupatsa dzina\" = to give a name: the family meets and the baby gets its name.",
+        "explainFr": "« Kupatsa dzina » = donner un nom : la famille se réunit et le bébé reçoit son nom."
+      },
+      {
+        "id": "ny-k7b3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"To give a name\" in Chichewa?",
+        "questionFr": "Comment dit-on « Donner un nom » en chichewa ?",
+        "correctAnswer": "Kupatsa dzina",
+        "options": [
+          "Banja",
+          "Mphatso",
+          "Kupatsa dzina",
+          "Khanda"
+        ],
+        "explain": "\"Kupatsa dzina\" = to give a name: the family meets and the baby gets its name.",
+        "explainFr": "« Kupatsa dzina » = donner un nom : la famille se réunit et le bébé reçoit son nom."
+      },
+      {
+        "id": "ny-k7b3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Family\" in Chichewa?",
+        "questionFr": "Comment dit-on « Famille » en chichewa ?",
+        "correctAnswer": "Banja",
+        "options": [
+          "Banja",
+          "Achibale",
+          "Madalitso",
+          "Khanda"
+        ],
+        "explain": "\"Banja\" = Family.",
+        "explainFr": "« Banja » = Famille."
+      },
+      {
+        "id": "ny-k7b3-q13",
+        "type": "multiple-choice",
+        "question": "What is \"banja\"?",
+        "questionFr": "Qu'est-ce que « banja » ?",
+        "correctAnswer": "Family",
+        "options": [
+          "Family",
+          "Water",
+          "Name",
+          "Baby"
+        ],
+        "correctAnswerFr": "Famille",
+        "optionsFr": [
+          "Famille",
+          "Eau",
+          "Nom",
+          "Bébé"
+        ]
+      },
+      {
+        "id": "ny-k7b3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Baby\" in Chichewa?",
+        "questionFr": "Comment dit-on « Bébé » en chichewa ?",
+        "correctAnswer": "Khanda",
+        "options": [
+          "Achibale",
+          "Kupatsa dzina",
+          "Khanda",
+          "Banja"
+        ],
+        "explain": "\"Khanda\" = Baby.",
+        "explainFr": "« Khanda » = Bébé."
+      },
+      {
+        "id": "ny-k7b3-q15",
+        "type": "type-answer",
+        "question": "Type \"Gift\" in Chichewa",
+        "questionFr": "Écris « Cadeau » en chichewa",
+        "correctAnswer": "Mphatso",
+        "explain": "\"Mphatso\" = Gift.",
+        "explainFr": "« Mphatso » = Cadeau."
+      },
+      {
+        "id": "ny-k7b3-q16",
+        "type": "type-answer",
+        "question": "Type \"Baby\" in Chichewa",
+        "questionFr": "Écris « Bébé » en chichewa",
+        "correctAnswer": "Khanda",
+        "explain": "\"Khanda\" = Baby.",
+        "explainFr": "« Khanda » = Bébé."
+      },
+      {
+        "id": "ny-k7b3-q17",
+        "type": "multiple-choice",
+        "question": "Do what Agogo Banda says: \"Lowani, khalani pansi.\"",
+        "questionFr": "Fais ce que dit Agogo Banda : « Lowani, khalani pansi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Come in and sit.",
+        "explainFr": "Entre et assieds-toi.",
+        "act": {
+          "scene": "obi",
+          "line": "Lowani, khalani pansi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ny-k7b3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Gift\" in Chichewa?",
+        "questionFr": "Comment dit-on « Cadeau » en chichewa ?",
+        "correctAnswer": "Mphatso",
+        "options": [
+          "Achibale",
+          "Banja",
+          "Mphatso",
+          "Madalitso"
+        ],
+        "explain": "\"Mphatso\" = Gift.",
+        "explainFr": "« Mphatso » = Cadeau."
+      },
+      {
+        "id": "ny-k7b3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Blessing\" in Chichewa?",
+        "questionFr": "Comment dit-on « Bénédiction » en chichewa ?",
+        "correctAnswer": "Madalitso",
+        "options": [
+          "Achibale",
+          "Khanda",
+          "Kupatsa dzina",
+          "Madalitso"
+        ],
+        "explain": "\"Madalitso\" = Blessing.",
+        "explainFr": "« Madalitso » = Bénédiction."
+      },
+      {
+        "id": "ny-k7b3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Relatives\" in Chichewa?",
+        "questionFr": "Comment dit-on « Les proches » en chichewa ?",
+        "correctAnswer": "Achibale",
+        "options": [
+          "Achibale",
+          "Banja",
+          "Khanda",
+          "Mphatso"
+        ],
+        "explain": "\"Achibale\" = Relatives.",
+        "explainFr": "« Achibale » = Les proches."
+      }
+    ]
+  },
+  {
+    "id": "ny-k7b-4",
+    "stageId": "chichewa-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Dzina langa: telling your name",
+    "titleFr": "Dzina langa : dire son nom",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k7b4-q1",
+        "type": "multiple-choice",
+        "question": "Mphatso introduces himself. What does he say first?",
+        "questionFr": "Mphatso se présente. Que dit-il d'abord ?",
+        "correctAnswer": "Dzina langa ndine Mphatso",
+        "options": [
+          "Dzina langa ndine Mphatso",
+          "Dzina lanu ndi Mphatso",
+          "Mphatso ndani",
+          "Moni Mphatso"
+        ]
+      },
+      {
+        "id": "ny-k7b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Dzina langa ndine\" mean?",
+        "questionFr": "Que veut dire « Dzina langa ndine » ?",
+        "correctAnswer": "My name is",
+        "options": [
+          "Father",
+          "My relatives",
+          "Mother",
+          "My name is"
+        ],
+        "correctAnswerFr": "Je m'appelle",
+        "optionsFr": [
+          "Père",
+          "Mes proches",
+          "Mère",
+          "Je m'appelle"
+        ],
+        "explain": "\"Dzina langa ndine\" = My name is.",
+        "explainFr": "« Dzina langa ndine » = Je m'appelle."
+      },
+      {
+        "id": "ny-k7b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ndinabadwa\" mean?",
+        "questionFr": "Que veut dire « Ndinabadwa » ?",
+        "correctAnswer": "I was born",
+        "options": [
+          "Mother",
+          "I was born on Friday",
+          "Father",
+          "I was born"
+        ],
+        "correctAnswerFr": "Je suis né",
+        "optionsFr": [
+          "Mère",
+          "Je suis né un vendredi",
+          "Père",
+          "Je suis né"
+        ],
+        "explain": "\"Ndinabadwa\" = I was born.",
+        "explainFr": "« Ndinabadwa » = Je suis né."
+      },
+      {
+        "id": "ny-k7b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ndinabadwa Lachisanu\" mean?",
+        "questionFr": "Que veut dire « Ndinabadwa Lachisanu » ?",
+        "correctAnswer": "I was born on Friday",
+        "options": [
+          "I was born",
+          "Mother",
+          "I was born on Friday",
+          "My name is"
+        ],
+        "correctAnswerFr": "Je suis né un vendredi",
+        "optionsFr": [
+          "Je suis né",
+          "Mère",
+          "Je suis né un vendredi",
+          "Je m'appelle"
+        ],
+        "explain": "\"Ndinabadwa Lachisanu\" = I was born on Friday.",
+        "explainFr": "« Ndinabadwa Lachisanu » = Je suis né un vendredi."
+      },
+      {
+        "id": "ny-k7b4-q5",
+        "type": "multiple-choice",
+        "question": "Mphatso: \"Ndinabadwa Lachisanu.\" When was he born?",
+        "questionFr": "Mphatso : « Ndinabadwa Lachisanu. » Quand est-il né ?",
+        "correctAnswer": "Friday",
+        "options": [
+          "Friday",
+          "Monday",
+          "Sunday",
+          "Saturday"
+        ],
+        "correctAnswerFr": "Vendredi",
+        "optionsFr": [
+          "Vendredi",
+          "Lundi",
+          "Dimanche",
+          "Samedi"
+        ]
+      },
+      {
+        "id": "ny-k7b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Achibale anga\" mean?",
+        "questionFr": "Que veut dire « Achibale anga » ?",
+        "correctAnswer": "My relatives",
+        "options": [
+          "Father",
+          "My name is",
+          "My relatives",
+          "I was born on Friday"
+        ],
+        "correctAnswerFr": "Mes proches",
+        "optionsFr": [
+          "Père",
+          "Je m'appelle",
+          "Mes proches",
+          "Je suis né un vendredi"
+        ],
+        "explain": "\"Achibale anga\" = My relatives.",
+        "explainFr": "« Achibale anga » = Mes proches."
+      },
+      {
+        "id": "ny-k7b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Bambo\" mean?",
+        "questionFr": "Que veut dire « Bambo » ?",
+        "correctAnswer": "Father",
+        "options": [
+          "Father",
+          "My name is",
+          "Mother",
+          "I was born"
+        ],
+        "correctAnswerFr": "Père",
+        "optionsFr": [
+          "Père",
+          "Je m'appelle",
+          "Mère",
+          "Je suis né"
+        ],
+        "explain": "\"Bambo\" = Father.",
+        "explainFr": "« Bambo » = Père."
+      },
+      {
+        "id": "ny-k7b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Mayi\" mean?",
+        "questionFr": "Que veut dire « Mayi » ?",
+        "correctAnswer": "Mother",
+        "options": [
+          "My name is",
+          "Mother",
+          "My relatives",
+          "Father"
+        ],
+        "correctAnswerFr": "Mère",
+        "optionsFr": [
+          "Je m'appelle",
+          "Mère",
+          "Mes proches",
+          "Père"
+        ],
+        "explain": "\"Mayi\" = Mother.",
+        "explainFr": "« Mayi » = Mère."
+      },
+      {
+        "id": "ny-k7b4-q9",
+        "type": "multiple-choice",
+        "question": "Cousins, aunts and uncles are all your ...?",
+        "questionFr": "Les cousins, tantes et oncles sont tous tes ... ?",
+        "correctAnswer": "Achibale",
+        "options": [
+          "Achibale",
+          "Alendo",
+          "Mapasa",
+          "Mphatso"
+        ]
+      },
+      {
+        "id": "ny-k7b4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Father\" in Chichewa?",
+        "questionFr": "Comment dit-on « Père » en chichewa ?",
+        "correctAnswer": "Bambo",
+        "options": [
+          "Ndinabadwa Lachisanu",
+          "Dzina langa ndine",
+          "Mayi",
+          "Bambo"
+        ],
+        "explain": "\"Bambo\" = Father.",
+        "explainFr": "« Bambo » = Père."
+      },
+      {
+        "id": "ny-k7b4-q11",
+        "type": "type-answer",
+        "question": "Type \"I was born\" in Chichewa",
+        "questionFr": "Écris « Je suis né » en chichewa",
+        "correctAnswer": "Ndinabadwa",
+        "explain": "\"Ndinabadwa\" = I was born.",
+        "explainFr": "« Ndinabadwa » = Je suis né."
+      },
+      {
+        "id": "ny-k7b4-q12",
+        "type": "type-answer",
+        "question": "Type \"I was born on Friday\" in Chichewa",
+        "questionFr": "Écris « Je suis né un vendredi » en chichewa",
+        "correctAnswer": "Ndinabadwa Lachisanu",
+        "explain": "\"Ndinabadwa Lachisanu\" = I was born on Friday.",
+        "explainFr": "« Ndinabadwa Lachisanu » = Je suis né un vendredi."
+      },
+      {
+        "id": "ny-k7b4-q13",
+        "type": "multiple-choice",
+        "question": "Which word is \"father\"?",
+        "questionFr": "Quel mot veut dire « père » ?",
+        "correctAnswer": "Bambo",
+        "options": [
+          "Bambo",
+          "Mayi",
+          "Agogo",
+          "Mkulu"
+        ]
+      },
+      {
+        "id": "ny-k7b4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I was born\" in Chichewa?",
+        "questionFr": "Comment dit-on « Je suis né » en chichewa ?",
+        "correctAnswer": "Ndinabadwa",
+        "options": [
+          "Bambo",
+          "Achibale anga",
+          "Ndinabadwa",
+          "Dzina langa ndine"
+        ],
+        "explain": "\"Ndinabadwa\" = I was born.",
+        "explainFr": "« Ndinabadwa » = Je suis né."
+      },
+      {
+        "id": "ny-k7b4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"My name is\" in Chichewa?",
+        "questionFr": "Comment dit-on « Je m'appelle » en chichewa ?",
+        "correctAnswer": "Dzina langa ndine",
+        "options": [
+          "Dzina langa ndine",
+          "Ndinabadwa Lachisanu",
+          "Mayi",
+          "Achibale anga"
+        ],
+        "explain": "\"Dzina langa ndine\" = My name is.",
+        "explainFr": "« Dzina langa ndine » = Je m'appelle."
+      },
+      {
+        "id": "ny-k7b4-q16",
+        "type": "type-answer",
+        "question": "Type \"My name is\" in Chichewa",
+        "questionFr": "Écris « Je m'appelle » en chichewa",
+        "correctAnswer": "Dzina langa ndine",
+        "explain": "\"Dzina langa ndine\" = My name is.",
+        "explainFr": "« Dzina langa ndine » = Je m'appelle."
+      },
+      {
+        "id": "ny-k7b4-q17",
+        "type": "type-answer",
+        "question": "Say you were born on Saturday.",
+        "questionFr": "Dis que tu es né un samedi.",
+        "correctAnswer": "Ndinabadwa Loweruka"
+      },
+      {
+        "id": "ny-k7b4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mother\" in Chichewa?",
+        "questionFr": "Comment dit-on « Mère » en chichewa ?",
+        "correctAnswer": "Mayi",
+        "options": [
+          "Mayi",
+          "Achibale anga",
+          "Ndinabadwa Lachisanu",
+          "Bambo"
+        ],
+        "explain": "\"Mayi\" = Mother.",
+        "explainFr": "« Mayi » = Mère."
+      },
+      {
+        "id": "ny-k7b4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"I was born on Friday\" in Chichewa?",
+        "questionFr": "Comment dit-on « Je suis né un vendredi » en chichewa ?",
+        "correctAnswer": "Ndinabadwa Lachisanu",
+        "options": [
+          "Bambo",
+          "Ndinabadwa Lachisanu",
+          "Ndinabadwa",
+          "Mayi"
+        ],
+        "explain": "\"Ndinabadwa Lachisanu\" = I was born on Friday.",
+        "explainFr": "« Ndinabadwa Lachisanu » = Je suis né un vendredi."
+      },
+      {
+        "id": "ny-k7b4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"My relatives\" in Chichewa?",
+        "questionFr": "Comment dit-on « Mes proches » en chichewa ?",
+        "correctAnswer": "Achibale anga",
+        "options": [
+          "Ndinabadwa Lachisanu",
+          "Achibale anga",
+          "Bambo",
+          "Ndinabadwa"
+        ],
+        "explain": "\"Achibale anga\" = My relatives.",
+        "explainFr": "« Achibale anga » = Mes proches."
+      }
+    ]
+  },
+  {
+    "id": "ny-k7b-5",
+    "stageId": "chichewa-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the names chest",
+    "titleFr": "Révision : le coffre des noms",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k7b5-q1",
+        "type": "multiple-choice",
+        "question": "Do what Agogo Banda says: \"Lowani, khalani pansi.\"",
+        "questionFr": "Fais ce que dit Agogo Banda : « Lowani, khalani pansi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Come in and sit.",
+        "explainFr": "Entre et assieds-toi.",
+        "act": {
+          "scene": "obi",
+          "line": "Lowani, khalani pansi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ny-k7b5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"My relatives\" in Chichewa?",
+        "questionFr": "Comment dit-on « Mes proches » en chichewa ?",
+        "correctAnswer": "Achibale anga",
+        "options": [
+          "Ndinabadwa Lachisanu",
+          "Achibale anga",
+          "Bambo",
+          "Ndinabadwa"
+        ],
+        "explain": "\"Achibale anga\" = My relatives.",
+        "explainFr": "« Achibale anga » = Mes proches."
+      },
+      {
+        "id": "ny-k7b5-q3",
+        "type": "multiple-choice",
+        "question": "Chikondi: \"Dzina lanu ndani?\" What does she ask?",
+        "questionFr": "Chikondi : « Dzina lanu ndani ? » Que demande-t-elle ?",
+        "correctAnswer": "What is your name?",
+        "options": [
+          "What is your name?",
+          "How old are you?",
+          "Where do you live?",
+          "When were you born?"
+        ],
+        "correctAnswerFr": "Comment tu t'appelles ?",
+        "optionsFr": [
+          "Comment tu t'appelles ?",
+          "Quel âge as-tu ?",
+          "Où habites-tu ?",
+          "Quand es-tu né ?"
+        ]
+      },
+      {
+        "id": "ny-k7b5-q4",
+        "type": "type-answer",
+        "question": "Type the name that means \"grace\".",
+        "questionFr": "Écris le prénom qui veut dire « grâce ».",
+        "correctAnswer": "Chisomo"
+      },
+      {
+        "id": "ny-k7b5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Be glad (a name)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Réjouissez-vous (un prénom) » en chichewa ?",
+        "correctAnswer": "Kondwani",
+        "options": [
+          "Chisomo",
+          "Kondwani",
+          "Mphatso",
+          "Dzina"
+        ],
+        "explain": "\"Kondwani\" = Be glad (a name).",
+        "explainFr": "« Kondwani » = Réjouissez-vous (un prénom)."
+      },
+      {
+        "id": "ny-k7b5-q6",
+        "type": "multiple-choice",
+        "question": "Mphatso introduces himself. What does he say first?",
+        "questionFr": "Mphatso se présente. Que dit-il d'abord ?",
+        "correctAnswer": "Dzina langa ndine Mphatso",
+        "options": [
+          "Dzina langa ndine Mphatso",
+          "Dzina lanu ndi Mphatso",
+          "Mphatso ndani",
+          "Moni Mphatso"
+        ]
+      },
+      {
+        "id": "ny-k7b5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Mapasa\" mean?",
+        "questionFr": "Que veut dire « Mapasa » ?",
+        "correctAnswer": "Twins",
+        "options": [
+          "Hill (a clan name)",
+          "What is your name?",
+          "Clan name",
+          "Twins"
+        ],
+        "correctAnswerFr": "Jumeaux",
+        "optionsFr": [
+          "Colline (un nom de clan)",
+          "Comment vous appelez-vous ?",
+          "Nom de clan",
+          "Jumeaux"
+        ],
+        "explain": "\"Mapasa\" = Twins.",
+        "explainFr": "« Mapasa » = Jumeaux."
+      },
+      {
+        "id": "ny-k7b5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twins\" in Chichewa?",
+        "questionFr": "Comment dit-on « Jumeaux » en chichewa ?",
+        "correctAnswer": "Mapasa",
+        "options": [
+          "Phiri",
+          "Dzina lanu ndani?",
+          "Mkulu",
+          "Mapasa"
+        ],
+        "explain": "\"Mapasa\" = Twins.",
+        "explainFr": "« Mapasa » = Jumeaux."
+      },
+      {
+        "id": "ny-k7b5-q9",
+        "type": "type-answer",
+        "question": "Say you were born on Saturday.",
+        "questionFr": "Dis que tu es né un samedi.",
+        "correctAnswer": "Ndinabadwa Loweruka"
+      },
+      {
+        "id": "ny-k7b5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Achibale\" mean?",
+        "questionFr": "Que veut dire « Achibale » ?",
+        "correctAnswer": "Relatives",
+        "options": [
+          "To give a name",
+          "Relatives",
+          "Baby",
+          "Blessing"
+        ],
+        "correctAnswerFr": "Les proches",
+        "optionsFr": [
+          "Donner un nom",
+          "Les proches",
+          "Bébé",
+          "Bénédiction"
+        ],
+        "explain": "\"Achibale\" = Relatives.",
+        "explainFr": "« Achibale » = Les proches."
+      },
+      {
+        "id": "ny-k7b5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Madalitso\" mean?",
+        "questionFr": "Que veut dire « Madalitso » ?",
+        "correctAnswer": "Blessing",
+        "options": [
+          "Family",
+          "Baby",
+          "To give a name",
+          "Blessing"
+        ],
+        "correctAnswerFr": "Bénédiction",
+        "optionsFr": [
+          "Famille",
+          "Bébé",
+          "Donner un nom",
+          "Bénédiction"
+        ],
+        "explain": "\"Madalitso\" = Blessing.",
+        "explainFr": "« Madalitso » = Bénédiction."
+      },
+      {
+        "id": "ny-k7b5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Ndinabadwa Lachisanu\" mean?",
+        "questionFr": "Que veut dire « Ndinabadwa Lachisanu » ?",
+        "correctAnswer": "I was born on Friday",
+        "options": [
+          "I was born",
+          "Mother",
+          "I was born on Friday",
+          "My name is"
+        ],
+        "correctAnswerFr": "Je suis né un vendredi",
+        "optionsFr": [
+          "Je suis né",
+          "Mère",
+          "Je suis né un vendredi",
+          "Je m'appelle"
+        ],
+        "explain": "\"Ndinabadwa Lachisanu\" = I was born on Friday.",
+        "explainFr": "« Ndinabadwa Lachisanu » = Je suis né un vendredi."
+      },
+      {
+        "id": "ny-k7b5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Grace (a name)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Grâce (un prénom) » en chichewa ?",
+        "correctAnswer": "Chisomo",
+        "options": [
+          "Dzina",
+          "Yamikani",
+          "Mphatso",
+          "Chisomo"
+        ],
+        "explain": "\"Chisomo\" = Grace (a name).",
+        "explainFr": "« Chisomo » = Grâce (un prénom)."
+      },
+      {
+        "id": "ny-k7b5-q14",
+        "type": "multiple-choice",
+        "question": "A baby came after a long wait and the parents are thankful. Which name fits best?",
+        "questionFr": "Un bébé est arrivé après une longue attente et les parents remercient. Quel prénom convient le mieux ?",
+        "correctAnswer": "Yamikani",
+        "options": [
+          "Yamikani",
+          "Chikondi",
+          "Chisomo",
+          "Nsomba"
+        ],
+        "explain": "\"Yamikani\" = give thanks: the parents thank God for the child.",
+        "explainFr": "« Yamikani » = rendez grâce : les parents remercient Dieu pour l'enfant."
+      },
+      {
+        "id": "ny-k7b5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Family\" in Chichewa?",
+        "questionFr": "Comment dit-on « Famille » en chichewa ?",
+        "correctAnswer": "Banja",
+        "options": [
+          "Banja",
+          "Achibale",
+          "Madalitso",
+          "Khanda"
+        ],
+        "explain": "\"Banja\" = Family.",
+        "explainFr": "« Banja » = Famille."
+      },
+      {
+        "id": "ny-k7b5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Blessing\" in Chichewa?",
+        "questionFr": "Comment dit-on « Bénédiction » en chichewa ?",
+        "correctAnswer": "Madalitso",
+        "options": [
+          "Achibale",
+          "Khanda",
+          "Kupatsa dzina",
+          "Madalitso"
+        ],
+        "explain": "\"Madalitso\" = Blessing.",
+        "explainFr": "« Madalitso » = Bénédiction."
+      },
+      {
+        "id": "ny-k7b5-q17",
+        "type": "type-answer",
+        "question": "Type \"Twins\" in Chichewa",
+        "questionFr": "Écris « Jumeaux » en chichewa",
+        "correctAnswer": "Mapasa",
+        "explain": "\"Mapasa\" = Twins.",
+        "explainFr": "« Mapasa » = Jumeaux."
+      },
+      {
+        "id": "ny-k7b5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Phiri\" mean?",
+        "questionFr": "Que veut dire « Phiri » ?",
+        "correctAnswer": "Hill (a clan name)",
+        "options": [
+          "What is your name?",
+          "Hill (a clan name)",
+          "Older sibling",
+          "Clan name"
+        ],
+        "correctAnswerFr": "Colline (un nom de clan)",
+        "optionsFr": [
+          "Comment vous appelez-vous ?",
+          "Colline (un nom de clan)",
+          "Aîné(e)",
+          "Nom de clan"
+        ],
+        "explain": "\"Phiri\" = Hill (a clan name).",
+        "explainFr": "« Phiri » = Colline (un nom de clan)."
+      },
+      {
+        "id": "ny-k7b5-q19",
+        "type": "type-answer",
+        "question": "Type \"Give thanks, praise (a name)\" in Chichewa",
+        "questionFr": "Écris « Rendez grâce (un prénom) » en chichewa",
+        "correctAnswer": "Yamikani",
+        "explain": "\"Yamikani\" = Give thanks, praise (a name).",
+        "explainFr": "« Yamikani » = Rendez grâce (un prénom)."
+      },
+      {
+        "id": "ny-k7b5-q20",
+        "type": "type-answer",
+        "question": "Type \"I was born\" in Chichewa",
+        "questionFr": "Écris « Je suis né » en chichewa",
+        "correctAnswer": "Ndinabadwa",
+        "explain": "\"Ndinabadwa\" = I was born.",
+        "explainFr": "« Ndinabadwa » = Je suis né."
+      }
+    ]
+  },
+  {
+    "id": "ny-k7b-6",
+    "stageId": "chichewa-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A naming party",
+    "titleFr": "Une fête du nom",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k7b6-q1",
+        "type": "multiple-choice",
+        "question": "Chikondi's aunt had two babies at once. What are they?",
+        "questionFr": "La tante de Chikondi a eu deux bébés d'un coup. Que sont-ils ?",
+        "correctAnswer": "Mapasa",
+        "options": [
+          "Mapasa",
+          "Achibale",
+          "Mphatso",
+          "Alendo"
+        ]
+      },
+      {
+        "id": "ny-k7b6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Mfunda\" mean?",
+        "questionFr": "Que veut dire « Mfunda » ?",
+        "correctAnswer": "Clan name",
+        "options": [
+          "Twins",
+          "Clan name",
+          "What is your name?",
+          "Hill (a clan name)"
+        ],
+        "correctAnswerFr": "Nom de clan",
+        "optionsFr": [
+          "Jumeaux",
+          "Nom de clan",
+          "Comment vous appelez-vous ?",
+          "Colline (un nom de clan)"
+        ],
+        "explain": "\"Mfunda\" = the clan name a family carries, like Phiri, Banda or Mwale. People of one clan call each other by it.",
+        "explainFr": "« Mfunda » = le nom de clan d'une famille, comme Phiri, Banda ou Mwale. Les gens d'un même clan s'appellent ainsi."
+      },
+      {
+        "id": "ny-k7b6-q3",
+        "type": "multiple-choice",
+        "question": "A child is a gift from God. Which name fits?",
+        "questionFr": "Un enfant est un cadeau de Dieu. Quel prénom convient ?",
+        "correctAnswer": "Mphatso",
+        "options": [
+          "Mphatso",
+          "Dzina",
+          "Moto",
+          "Kalulu"
+        ]
+      },
+      {
+        "id": "ny-k7b6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Nyamula dengu la mphatso.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Nyamula dengu la mphatso. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Bring the basket of gifts.",
+        "explainFr": "Apporte le panier de cadeaux.",
+        "act": {
+          "scene": "obi",
+          "line": "Nyamula dengu la mphatso.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k7b6-q5",
+        "type": "type-answer",
+        "question": "Type \"To give a name\" in Chichewa",
+        "questionFr": "Écris « Donner un nom » en chichewa",
+        "correctAnswer": "Kupatsa dzina",
+        "explain": "\"Kupatsa dzina\" = to give a name: the family meets and the baby gets its name.",
+        "explainFr": "« Kupatsa dzina » = donner un nom : la famille se réunit et le bébé reçoit son nom."
+      },
+      {
+        "id": "ny-k7b6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Gift (a name)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Cadeau (un prénom) » en chichewa ?",
+        "correctAnswer": "Mphatso",
+        "options": [
+          "Chikondi",
+          "Kondwani",
+          "Dzina",
+          "Mphatso"
+        ],
+        "explain": "\"Mphatso\" = Gift (a name).",
+        "explainFr": "« Mphatso » = Cadeau (un prénom)."
+      },
+      {
+        "id": "ny-k7b6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Agogo Banda says: \"Takulandirani! Khalani pansi.\"",
+        "questionFr": "Fais ce que dit Agogo Banda : « Takulandirani! Khalani pansi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit for the naming party.",
+        "explainFr": "Assieds-toi pour la fête du nom.",
+        "act": {
+          "scene": "obi",
+          "line": "Takulandirani! Khalani pansi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ny-k7b6-q8",
+        "type": "multiple-choice",
+        "question": "Cousins, aunts and uncles are all your ...?",
+        "questionFr": "Les cousins, tantes et oncles sont tous tes ... ?",
+        "correctAnswer": "Achibale",
+        "options": [
+          "Achibale",
+          "Alendo",
+          "Mapasa",
+          "Mphatso"
+        ]
+      },
+      {
+        "id": "ny-k7b6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"To give a name\" in Chichewa?",
+        "questionFr": "Comment dit-on « Donner un nom » en chichewa ?",
+        "correctAnswer": "Kupatsa dzina",
+        "options": [
+          "Banja",
+          "Mphatso",
+          "Kupatsa dzina",
+          "Khanda"
+        ],
+        "explain": "\"Kupatsa dzina\" = to give a name: the family meets and the baby gets its name.",
+        "explainFr": "« Kupatsa dzina » = donner un nom : la famille se réunit et le bébé reçoit son nom."
+      },
+      {
+        "id": "ny-k7b6-q10",
+        "type": "multiple-choice",
+        "question": "Agogo gives the babies ...?",
+        "questionFr": "Agogo donne aux bébés ... ?",
+        "correctAnswer": "Madalitso",
+        "options": [
+          "Madalitso",
+          "Ndalama",
+          "Ng'oma",
+          "Mapasa"
+        ]
+      },
+      {
+        "id": "ny-k7b6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Clan name\" in Chichewa?",
+        "questionFr": "Comment dit-on « Nom de clan » en chichewa ?",
+        "correctAnswer": "Mfunda",
+        "options": [
+          "Mkulu",
+          "Mapasa",
+          "Mfunda",
+          "Dzina lanu ndani?"
+        ],
+        "explain": "\"Mfunda\" = the clan name a family carries, like Phiri, Banda or Mwale. People of one clan call each other by it.",
+        "explainFr": "« Mfunda » = le nom de clan d'une famille, comme Phiri, Banda ou Mwale. Les gens d'un même clan s'appellent ainsi."
+      },
+      {
+        "id": "ny-k7b6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Mphatso\" mean?",
+        "questionFr": "Que veut dire « Mphatso » ?",
+        "correctAnswer": "Gift (a name)",
+        "options": [
+          "Love (a name)",
+          "Name",
+          "Give thanks, praise (a name)",
+          "Gift (a name)"
+        ],
+        "correctAnswerFr": "Cadeau (un prénom)",
+        "optionsFr": [
+          "Amour (un prénom)",
+          "Nom",
+          "Rendez grâce (un prénom)",
+          "Cadeau (un prénom)"
+        ],
+        "explain": "\"Mphatso\" = Gift (a name).",
+        "explainFr": "« Mphatso » = Cadeau (un prénom)."
+      },
+      {
+        "id": "ny-k7b6-q13",
+        "type": "multiple-choice",
+        "question": "Chikondi asks: \"Bweretsani mbale zisanu.\" Give the right number.",
+        "questionFr": "Chikondi demande : « Bweretsani mbale zisanu. » Donne le bon nombre.",
+        "correctAnswer": "5",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "explain": "Five plates for the guests.",
+        "explainFr": "Cinq assiettes pour les invités.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Bweretsani mbale zisanu.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "ny-k7b6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Younger sibling\" in Chichewa?",
+        "questionFr": "Comment dit-on « Cadet(te) » en chichewa ?",
+        "correctAnswer": "Mng'ono",
+        "options": [
+          "Mapasa",
+          "Mfunda",
+          "Mng'ono",
+          "Mkulu"
+        ],
+        "explain": "\"Mng'ono\" = Younger sibling.",
+        "explainFr": "« Mng'ono » = Cadet(te)."
+      },
+      {
+        "id": "ny-k7b6-q15",
+        "type": "multiple-choice",
+        "question": "Mayi Phiri's clan name means hill. What is her mfunda?",
+        "questionFr": "Le nom de clan de Mayi Phiri veut dire colline. Quel est son mfunda ?",
+        "correctAnswer": "Phiri",
+        "options": [
+          "Phiri",
+          "Kalulu",
+          "Nsomba",
+          "Nkhuku"
+        ]
+      },
+      {
+        "id": "ny-k7b6-q16",
+        "type": "multiple-choice",
+        "question": "A guest asks your name. What do you say?",
+        "questionFr": "Un invité demande ton nom. Que dis-tu ?",
+        "correctAnswer": "Dzina langa ndine ...",
+        "options": [
+          "Dzina langa ndine ...",
+          "Dzina lanu ndani?",
+          "Ndinabadwa",
+          "Phwando labwino"
+        ]
+      },
+      {
+        "id": "ny-k7b6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Dzina\" mean?",
+        "questionFr": "Que veut dire « Dzina » ?",
+        "correctAnswer": "Name",
+        "options": [
+          "Name",
+          "Love (a name)",
+          "Grace (a name)",
+          "Be glad (a name)"
+        ],
+        "correctAnswerFr": "Nom",
+        "optionsFr": [
+          "Nom",
+          "Amour (un prénom)",
+          "Grâce (un prénom)",
+          "Réjouissez-vous (un prénom)"
+        ],
+        "explain": "\"Dzina\" = Name.",
+        "explainFr": "« Dzina » = Nom."
+      },
+      {
+        "id": "ny-k7b6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Mapasa\" mean?",
+        "questionFr": "Que veut dire « Mapasa » ?",
+        "correctAnswer": "Twins",
+        "options": [
+          "Hill (a clan name)",
+          "What is your name?",
+          "Clan name",
+          "Twins"
+        ],
+        "correctAnswerFr": "Jumeaux",
+        "optionsFr": [
+          "Colline (un nom de clan)",
+          "Comment vous appelez-vous ?",
+          "Nom de clan",
+          "Jumeaux"
+        ],
+        "explain": "\"Mapasa\" = Twins.",
+        "explainFr": "« Mapasa » = Jumeaux."
+      },
+      {
+        "id": "ny-k7b6-q19",
+        "type": "multiple-choice",
+        "question": "What is \"banja\"?",
+        "questionFr": "Qu'est-ce que « banja » ?",
+        "correctAnswer": "Family",
+        "options": [
+          "Family",
+          "Water",
+          "Name",
+          "Baby"
+        ],
+        "correctAnswerFr": "Famille",
+        "optionsFr": [
+          "Famille",
+          "Eau",
+          "Nom",
+          "Bébé"
+        ]
+      },
+      {
+        "id": "ny-k7b6-q20",
+        "type": "type-answer",
+        "question": "Type \"Gift\" in Chichewa",
+        "questionFr": "Écris « Cadeau » en chichewa",
+        "correctAnswer": "Mphatso",
+        "explain": "\"Mphatso\" = Gift.",
+        "explainFr": "« Mphatso » = Cadeau."
+      }
+    ]
+  },
+  {
+    "id": "ny-k7b-7",
+    "stageId": "chichewa-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The names test",
+    "titleFr": "L'épreuve des noms",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k7b7-q1",
+        "type": "multiple-choice",
+        "question": "The names test. A girl is named for the grace her parents felt. Her name?",
+        "questionFr": "L'épreuve des noms. Une fille porte le nom de la grâce que ses parents ont reçue. Son prénom ?",
+        "correctAnswer": "Chisomo",
+        "options": [
+          "Chisomo",
+          "Mphatso",
+          "Chikondi",
+          "Yamikani"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Dzina lake ndani?"
+        }
+      },
+      {
+        "id": "ny-k7b7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Yamikani\" mean?",
+        "questionFr": "Que veut dire « Yamikani » ?",
+        "correctAnswer": "Give thanks, praise (a name)",
+        "options": [
+          "Name",
+          "Gift (a name)",
+          "Grace (a name)",
+          "Give thanks, praise (a name)"
+        ],
+        "correctAnswerFr": "Rendez grâce (un prénom)",
+        "optionsFr": [
+          "Nom",
+          "Cadeau (un prénom)",
+          "Grâce (un prénom)",
+          "Rendez grâce (un prénom)"
+        ],
+        "explain": "\"Yamikani\" = Give thanks, praise (a name).",
+        "explainFr": "« Yamikani » = Rendez grâce (un prénom)."
+      },
+      {
+        "id": "ny-k7b7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Chisomo\" mean?",
+        "questionFr": "Que veut dire « Chisomo » ?",
+        "correctAnswer": "Grace (a name)",
+        "options": [
+          "Grace (a name)",
+          "Love (a name)",
+          "Gift (a name)",
+          "Give thanks, praise (a name)"
+        ],
+        "correctAnswerFr": "Grâce (un prénom)",
+        "optionsFr": [
+          "Grâce (un prénom)",
+          "Amour (un prénom)",
+          "Cadeau (un prénom)",
+          "Rendez grâce (un prénom)"
+        ],
+        "explain": "\"Chisomo\" = Grace (a name).",
+        "explainFr": "« Chisomo » = Grâce (un prénom)."
+      },
+      {
+        "id": "ny-k7b7-m3",
+        "type": "type-answer",
+        "question": "Type \"Gift\" in Chichewa",
+        "questionFr": "Écris « Cadeau » en chichewa",
+        "correctAnswer": "Mphatso",
+        "explain": "\"Mphatso\" = Gift.",
+        "explainFr": "« Mphatso » = Cadeau."
+      },
+      {
+        "id": "ny-k7b7-m4",
+        "type": "type-answer",
+        "question": "Type \"Younger sibling\" in Chichewa",
+        "questionFr": "Écris « Cadet(te) » en chichewa",
+        "correctAnswer": "Mng'ono",
+        "explain": "\"Mng'ono\" = Younger sibling.",
+        "explainFr": "« Mng'ono » = Cadet(te)."
+      },
+      {
+        "id": "ny-k7b7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twins\" in Chichewa?",
+        "questionFr": "Comment dit-on « Jumeaux » en chichewa ?",
+        "correctAnswer": "Mapasa",
+        "options": [
+          "Phiri",
+          "Dzina lanu ndani?",
+          "Mkulu",
+          "Mapasa"
+        ],
+        "explain": "\"Mapasa\" = Twins.",
+        "explainFr": "« Mapasa » = Jumeaux."
+      },
+      {
+        "id": "ny-k7b7-m6",
+        "type": "multiple-choice",
+        "question": "Mphatso: \"Ndinabadwa Lachisanu.\" When was he born?",
+        "questionFr": "Mphatso : « Ndinabadwa Lachisanu. » Quand est-il né ?",
+        "correctAnswer": "Friday",
+        "options": [
+          "Friday",
+          "Monday",
+          "Sunday",
+          "Saturday"
+        ],
+        "correctAnswerFr": "Vendredi",
+        "optionsFr": [
+          "Vendredi",
+          "Lundi",
+          "Dimanche",
+          "Samedi"
+        ]
+      },
+      {
+        "id": "ny-k7b7-m7",
+        "type": "type-answer",
+        "question": "Type \"I was born\" in Chichewa",
+        "questionFr": "Écris « Je suis né » en chichewa",
+        "correctAnswer": "Ndinabadwa",
+        "explain": "\"Ndinabadwa\" = I was born.",
+        "explainFr": "« Ndinabadwa » = Je suis né."
+      },
+      {
+        "id": "ny-k7b7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Chikondi\" mean?",
+        "questionFr": "Que veut dire « Chikondi » ?",
+        "correctAnswer": "Love (a name)",
+        "options": [
+          "Love (a name)",
+          "Name",
+          "Grace (a name)",
+          "Give thanks, praise (a name)"
+        ],
+        "correctAnswerFr": "Amour (un prénom)",
+        "optionsFr": [
+          "Amour (un prénom)",
+          "Nom",
+          "Grâce (un prénom)",
+          "Rendez grâce (un prénom)"
+        ],
+        "explain": "\"Chikondi\" = Love (a name).",
+        "explainFr": "« Chikondi » = Amour (un prénom)."
+      },
+      {
+        "id": "ny-k7b7-m9",
+        "type": "type-answer",
+        "question": "Type \"Baby\" in Chichewa",
+        "questionFr": "Écris « Bébé » en chichewa",
+        "correctAnswer": "Khanda",
+        "explain": "\"Khanda\" = Baby.",
+        "explainFr": "« Khanda » = Bébé."
+      },
+      {
+        "id": "ny-k7b7-m10",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Nyamula dengu la mphatso.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Nyamula dengu la mphatso. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Bring the basket of gifts.",
+        "explainFr": "Apporte le panier de cadeaux.",
+        "act": {
+          "scene": "obi",
+          "line": "Nyamula dengu la mphatso.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k7b7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Baby\" in Chichewa?",
+        "questionFr": "Comment dit-on « Bébé » en chichewa ?",
+        "correctAnswer": "Khanda",
+        "options": [
+          "Achibale",
+          "Kupatsa dzina",
+          "Khanda",
+          "Banja"
+        ],
+        "explain": "\"Khanda\" = Baby.",
+        "explainFr": "« Khanda » = Bébé."
+      },
+      {
+        "id": "ny-k7b7-m12",
+        "type": "multiple-choice",
+        "question": "Which word is \"father\"?",
+        "questionFr": "Quel mot veut dire « père » ?",
+        "correctAnswer": "Bambo",
+        "options": [
+          "Bambo",
+          "Mayi",
+          "Agogo",
+          "Mkulu"
+        ]
+      },
+      {
+        "id": "ny-k7b7-m13",
+        "type": "multiple-choice",
+        "question": "Do what Agogo Banda says: \"Takulandirani! Khalani pansi.\"",
+        "questionFr": "Fais ce que dit Agogo Banda : « Takulandirani! Khalani pansi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit for the naming party.",
+        "explainFr": "Assieds-toi pour la fête du nom.",
+        "act": {
+          "scene": "obi",
+          "line": "Takulandirani! Khalani pansi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ny-k7b7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"Phiri\" mean?",
+        "questionFr": "Que veut dire « Phiri » ?",
+        "correctAnswer": "Hill (a clan name)",
+        "options": [
+          "What is your name?",
+          "Hill (a clan name)",
+          "Older sibling",
+          "Clan name"
+        ],
+        "correctAnswerFr": "Colline (un nom de clan)",
+        "optionsFr": [
+          "Comment vous appelez-vous ?",
+          "Colline (un nom de clan)",
+          "Aîné(e)",
+          "Nom de clan"
+        ],
+        "explain": "\"Phiri\" = Hill (a clan name).",
+        "explainFr": "« Phiri » = Colline (un nom de clan)."
+      },
+      {
+        "id": "ny-k7b7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Mfunda\" mean?",
+        "questionFr": "Que veut dire « Mfunda » ?",
+        "correctAnswer": "Clan name",
+        "options": [
+          "Twins",
+          "Clan name",
+          "What is your name?",
+          "Hill (a clan name)"
+        ],
+        "correctAnswerFr": "Nom de clan",
+        "optionsFr": [
+          "Jumeaux",
+          "Nom de clan",
+          "Comment vous appelez-vous ?",
+          "Colline (un nom de clan)"
+        ],
+        "explain": "\"Mfunda\" = the clan name a family carries, like Phiri, Banda or Mwale. People of one clan call each other by it.",
+        "explainFr": "« Mfunda » = le nom de clan d'une famille, comme Phiri, Banda ou Mwale. Les gens d'un même clan s'appellent ainsi."
+      },
+      {
+        "id": "ny-k7b7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Mayi\" mean?",
+        "questionFr": "Que veut dire « Mayi » ?",
+        "correctAnswer": "Mother",
+        "options": [
+          "My name is",
+          "Mother",
+          "My relatives",
+          "Father"
+        ],
+        "correctAnswerFr": "Mère",
+        "optionsFr": [
+          "Je m'appelle",
+          "Mère",
+          "Mes proches",
+          "Père"
+        ],
+        "explain": "\"Mayi\" = Mother.",
+        "explainFr": "« Mayi » = Mère."
+      },
+      {
+        "id": "ny-k7b7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Achibale\" mean?",
+        "questionFr": "Que veut dire « Achibale » ?",
+        "correctAnswer": "Relatives",
+        "options": [
+          "To give a name",
+          "Relatives",
+          "Baby",
+          "Blessing"
+        ],
+        "correctAnswerFr": "Les proches",
+        "optionsFr": [
+          "Donner un nom",
+          "Les proches",
+          "Bébé",
+          "Bénédiction"
+        ],
+        "explain": "\"Achibale\" = Relatives.",
+        "explainFr": "« Achibale » = Les proches."
+      },
+      {
+        "id": "ny-k7b7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Love (a name)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Amour (un prénom) » en chichewa ?",
+        "correctAnswer": "Chikondi",
+        "options": [
+          "Chikondi",
+          "Kondwani",
+          "Yamikani",
+          "Chisomo"
+        ],
+        "explain": "\"Chikondi\" = Love (a name).",
+        "explainFr": "« Chikondi » = Amour (un prénom)."
+      },
+      {
+        "id": "ny-k7b7-q20",
+        "type": "multiple-choice",
+        "question": "Agogo: \"Mukudziwa maina athu!\" What does he say?",
+        "questionFr": "Agogo : « Mukudziwa maina athu ! » Que dit-il ?",
+        "correctAnswer": "You know our names!",
+        "options": [
+          "You know our names!",
+          "You forgot your name!",
+          "You are a twin!",
+          "Go home!"
+        ],
+        "correctAnswerFr": "Tu connais nos prénoms !",
+        "optionsFr": [
+          "Tu connais nos prénoms !",
+          "Tu as oublié ton nom !",
+          "Tu es un jumeau !",
+          "Rentre !"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Mukudziwa maina athu!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "ny-k7c-1",
+    "stageId": "chichewa-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Padangokhala! Opening a tale",
+    "titleFr": "Padangokhala ! Ouvrir un conte",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k7c1-q1",
+        "type": "multiple-choice",
+        "question": "At night Agogo tells a tale. Who is the clever hero of many Chewa tales?",
+        "questionFr": "Le soir Agogo raconte un conte. Qui est le héros rusé de beaucoup de contes chewa ?",
+        "correctAnswer": "Kalulu the hare",
+        "options": [
+          "Kalulu the hare",
+          "Kondwani",
+          "The chief",
+          "Mayi Phiri"
+        ],
+        "correctAnswerFr": "Kalulu le lièvre",
+        "optionsFr": [
+          "Kalulu le lièvre",
+          "Kondwani",
+          "Le chef",
+          "Mayi Phiri"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Mverani nthano!"
+        }
+      },
+      {
+        "id": "ny-k7c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Nthano\" mean?",
+        "questionFr": "Que veut dire « Nthano » ?",
+        "correctAnswer": "A folk tale",
+        "options": [
+          "A folk tale",
+          "Hare",
+          "The listeners' reply (we are all here)",
+          "Once upon a time"
+        ],
+        "correctAnswerFr": "Un conte",
+        "optionsFr": [
+          "Un conte",
+          "Lièvre",
+          "La réponse du public (nous sommes tous là)",
+          "Il était une fois"
+        ],
+        "explain": "\"Nthano\" = a folk tale, told at night by the fire, with songs the listeners answer.",
+        "explainFr": "« Nthano » = un conte, raconté le soir près du feu, avec des chants auxquels on répond."
+      },
+      {
+        "id": "ny-k7c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Padangokhala\" mean?",
+        "questionFr": "Que veut dire « Padangokhala » ?",
+        "correctAnswer": "Once upon a time",
+        "options": [
+          "Once upon a time",
+          "Hare",
+          "A folk tale",
+          "The listeners' reply (we are all here)"
+        ],
+        "correctAnswerFr": "Il était une fois",
+        "optionsFr": [
+          "Il était une fois",
+          "Lièvre",
+          "Un conte",
+          "La réponse du public (nous sommes tous là)"
+        ],
+        "explain": "\"Padangokhala!\" = once there was: the teller opens the tale, and the listeners answer \"Tili tonse!\"",
+        "explainFr": "« Padangokhala ! » = il était une fois : le conteur ouvre le conte, et on lui répond « Tili tonse ! »"
+      },
+      {
+        "id": "ny-k7c1-q4",
+        "type": "multiple-choice",
+        "question": "Do what Agogo Banda says: \"Mverani! Khalani pansi.\"",
+        "questionFr": "Fais ce que dit Agogo Banda : « Mverani! Khalani pansi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Listen: sit down.",
+        "explainFr": "Écoutez : asseyez-vous.",
+        "act": {
+          "scene": "obi",
+          "line": "Mverani! Khalani pansi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ny-k7c1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Tili tonse\" mean?",
+        "questionFr": "Que veut dire « Tili tonse » ?",
+        "correctAnswer": "The listeners' reply (we are all here)",
+        "options": [
+          "Listen (polite)",
+          "One day",
+          "Once upon a time",
+          "The listeners' reply (we are all here)"
+        ],
+        "correctAnswerFr": "La réponse du public (nous sommes tous là)",
+        "optionsFr": [
+          "Écoutez",
+          "Un jour",
+          "Il était une fois",
+          "La réponse du public (nous sommes tous là)"
+        ],
+        "explain": "\"Tili tonse\" = The listeners' reply (we are all here).",
+        "explainFr": "« Tili tonse » = La réponse du public (nous sommes tous là)."
+      },
+      {
+        "id": "ny-k7c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Tsiku lina\" mean?",
+        "questionFr": "Que veut dire « Tsiku lina » ?",
+        "correctAnswer": "One day",
+        "options": [
+          "Hare",
+          "Listen (polite)",
+          "Once upon a time",
+          "One day"
+        ],
+        "correctAnswerFr": "Un jour",
+        "optionsFr": [
+          "Lièvre",
+          "Écoutez",
+          "Il était une fois",
+          "Un jour"
+        ],
+        "explain": "\"Tsiku lina\" = One day.",
+        "explainFr": "« Tsiku lina » = Un jour."
+      },
+      {
+        "id": "ny-k7c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Kalulu\" mean?",
+        "questionFr": "Que veut dire « Kalulu » ?",
+        "correctAnswer": "Hare",
+        "options": [
+          "Once upon a time",
+          "Listen (polite)",
+          "A folk tale",
+          "Hare"
+        ],
+        "correctAnswerFr": "Lièvre",
+        "optionsFr": [
+          "Il était une fois",
+          "Écoutez",
+          "Un conte",
+          "Lièvre"
+        ],
+        "explain": "\"Kalulu\" = Hare.",
+        "explainFr": "« Kalulu » = Lièvre."
+      },
+      {
+        "id": "ny-k7c1-q8",
+        "type": "multiple-choice",
+        "question": "Agogo starts: \"Padangokhala!\" What do the listeners answer?",
+        "questionFr": "Agogo commence : « Padangokhala ! » Que répond le public ?",
+        "correctAnswer": "Tili tonse!",
+        "options": [
+          "Tili tonse!",
+          "Inunso!",
+          "Ndakhuta!",
+          "Mwachita bwino!"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Padangokhala!",
+          "wave": true,
+          "reply": "Tili tonse!"
+        }
+      },
+      {
+        "id": "ny-k7c1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Mverani\" mean?",
+        "questionFr": "Que veut dire « Mverani » ?",
+        "correctAnswer": "Listen (polite)",
+        "options": [
+          "Listen (polite)",
+          "One day",
+          "Once upon a time",
+          "Hare"
+        ],
+        "correctAnswerFr": "Écoutez",
+        "optionsFr": [
+          "Écoutez",
+          "Un jour",
+          "Il était une fois",
+          "Lièvre"
+        ],
+        "explain": "\"Mverani\" = Listen (polite).",
+        "explainFr": "« Mverani » = Écoutez."
+      },
+      {
+        "id": "ny-k7c1-q10",
+        "type": "type-answer",
+        "question": "Type \"Once upon a time\" in Chichewa",
+        "questionFr": "Écris « Il était une fois » en chichewa",
+        "correctAnswer": "Padangokhala",
+        "explain": "\"Padangokhala!\" = once there was: the teller opens the tale, and the listeners answer \"Tili tonse!\"",
+        "explainFr": "« Padangokhala ! » = il était une fois : le conteur ouvre le conte, et on lui répond « Tili tonse ! »"
+      },
+      {
+        "id": "ny-k7c1-q11",
+        "type": "type-answer",
+        "question": "Type \"A folk tale\" in Chichewa",
+        "questionFr": "Écris « Un conte » en chichewa",
+        "correctAnswer": "Nthano",
+        "explain": "\"Nthano\" = a folk tale, told at night by the fire, with songs the listeners answer.",
+        "explainFr": "« Nthano » = un conte, raconté le soir près du feu, avec des chants auxquels on répond."
+      },
+      {
+        "id": "ny-k7c1-q12",
+        "type": "multiple-choice",
+        "question": "\"Tsiku lina\" comes next in many tales. What does it mean?",
+        "questionFr": "« Tsiku lina » vient ensuite dans beaucoup de contes. Que veut-il dire ?",
+        "correctAnswer": "One day",
+        "options": [
+          "One day",
+          "The end",
+          "Tomorrow",
+          "Listen"
+        ],
+        "correctAnswerFr": "Un jour",
+        "optionsFr": [
+          "Un jour",
+          "Fin",
+          "Demain",
+          "Écoute"
+        ]
+      },
+      {
+        "id": "ny-k7c1-q13",
+        "type": "type-answer",
+        "question": "Type \"The listeners' reply (we are all here)\" in Chichewa",
+        "questionFr": "Écris « La réponse du public (nous sommes tous là) » en chichewa",
+        "correctAnswer": "Tili tonse",
+        "explain": "\"Tili tonse\" = The listeners' reply (we are all here).",
+        "explainFr": "« Tili tonse » = La réponse du public (nous sommes tous là)."
+      },
+      {
+        "id": "ny-k7c1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Listen (polite)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Écoutez » en chichewa ?",
+        "correctAnswer": "Mverani",
+        "options": [
+          "Nthano",
+          "Kalulu",
+          "Mverani",
+          "Tsiku lina"
+        ],
+        "explain": "\"Mverani\" = Listen (polite).",
+        "explainFr": "« Mverani » = Écoutez."
+      },
+      {
+        "id": "ny-k7c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"One day\" in Chichewa?",
+        "questionFr": "Comment dit-on « Un jour » en chichewa ?",
+        "correctAnswer": "Tsiku lina",
+        "options": [
+          "Tsiku lina",
+          "Mverani",
+          "Padangokhala",
+          "Nthano"
+        ],
+        "explain": "\"Tsiku lina\" = One day.",
+        "explainFr": "« Tsiku lina » = Un jour."
+      },
+      {
+        "id": "ny-k7c1-q16",
+        "type": "multiple-choice",
+        "question": "What is a \"nthano\"?",
+        "questionFr": "Qu'est-ce qu'une « nthano » ?",
+        "correctAnswer": "A folk tale",
+        "options": [
+          "A folk tale",
+          "A proverb",
+          "A drum",
+          "A dish"
+        ],
+        "correctAnswerFr": "Un conte",
+        "optionsFr": [
+          "Un conte",
+          "Un proverbe",
+          "Un tambour",
+          "Un plat"
+        ]
+      },
+      {
+        "id": "ny-k7c1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Once upon a time\" in Chichewa?",
+        "questionFr": "Comment dit-on « Il était une fois » en chichewa ?",
+        "correctAnswer": "Padangokhala",
+        "options": [
+          "Mverani",
+          "Nthano",
+          "Padangokhala",
+          "Kalulu"
+        ],
+        "explain": "\"Padangokhala!\" = once there was: the teller opens the tale, and the listeners answer \"Tili tonse!\"",
+        "explainFr": "« Padangokhala ! » = il était une fois : le conteur ouvre le conte, et on lui répond « Tili tonse ! »"
+      },
+      {
+        "id": "ny-k7c1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hare\" in Chichewa?",
+        "questionFr": "Comment dit-on « Lièvre » en chichewa ?",
+        "correctAnswer": "Kalulu",
+        "options": [
+          "Mverani",
+          "Padangokhala",
+          "Kalulu",
+          "Tsiku lina"
+        ],
+        "explain": "\"Kalulu\" = Hare.",
+        "explainFr": "« Kalulu » = Lièvre."
+      },
+      {
+        "id": "ny-k7c1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"A folk tale\" in Chichewa?",
+        "questionFr": "Comment dit-on « Un conte » en chichewa ?",
+        "correctAnswer": "Nthano",
+        "options": [
+          "Tili tonse",
+          "Padangokhala",
+          "Kalulu",
+          "Nthano"
+        ],
+        "explain": "\"Nthano\" = a folk tale, told at night by the fire, with songs the listeners answer.",
+        "explainFr": "« Nthano » = un conte, raconté le soir près du feu, avec des chants auxquels on répond."
+      },
+      {
+        "id": "ny-k7c1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"The listeners' reply (we are all here)\" in Chichewa?",
+        "questionFr": "Comment dit-on « La réponse du public (nous sommes tous là) » en chichewa ?",
+        "correctAnswer": "Tili tonse",
+        "options": [
+          "Tili tonse",
+          "Tsiku lina",
+          "Nthano",
+          "Padangokhala"
+        ],
+        "explain": "\"Tili tonse\" = The listeners' reply (we are all here).",
+        "explainFr": "« Tili tonse » = La réponse du public (nous sommes tous là)."
+      }
+    ]
+  },
+  {
+    "id": "ny-k7c-2",
+    "stageId": "chichewa-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Kalulu and the well in the drought",
+    "titleFr": "Kalulu et le puits de la sécheresse",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k7c2-q1",
+        "type": "multiple-choice",
+        "question": "A great drought comes and the rivers are dry. The animals dig a well together. What does Kalulu do?",
+        "questionFr": "Une grande sécheresse arrive et les rivières sont sèches. Les animaux creusent un puits ensemble. Que fait Kalulu ?",
+        "correctAnswer": "He will not dig",
+        "options": [
+          "He will not dig",
+          "He digs the most",
+          "He brings food",
+          "He sings for them"
+        ],
+        "correctAnswerFr": "Il ne veut pas creuser",
+        "optionsFr": [
+          "Il ne veut pas creuser",
+          "Il creuse le plus",
+          "Il apporte à manger",
+          "Il chante pour eux"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Panali chilala chachikulu!"
+        }
+      },
+      {
+        "id": "ny-k7c2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Chilala\" mean?",
+        "questionFr": "Que veut dire « Chilala » ?",
+        "correctAnswer": "Drought",
+        "options": [
+          "Animals",
+          "Wax, gum",
+          "To stick",
+          "Drought"
+        ],
+        "correctAnswerFr": "Sécheresse",
+        "optionsFr": [
+          "Animaux",
+          "Cire, gomme",
+          "Coller",
+          "Sécheresse"
+        ],
+        "explain": "\"Chilala\" = Drought.",
+        "explainFr": "« Chilala » = Sécheresse."
+      },
+      {
+        "id": "ny-k7c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Chitsime\" mean?",
+        "questionFr": "Que veut dire « Chitsime » ?",
+        "correctAnswer": "Well",
+        "options": [
+          "To dig",
+          "Wax, gum",
+          "Drought",
+          "Well"
+        ],
+        "correctAnswerFr": "Puits",
+        "optionsFr": [
+          "Creuser",
+          "Cire, gomme",
+          "Sécheresse",
+          "Puits"
+        ],
+        "explain": "\"Chitsime\" = Well.",
+        "explainFr": "« Chitsime » = Puits."
+      },
+      {
+        "id": "ny-k7c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kukumba\" mean?",
+        "questionFr": "Que veut dire « Kukumba » ?",
+        "correctAnswer": "To dig",
+        "options": [
+          "To dig",
+          "To stick",
+          "Drought",
+          "Animals"
+        ],
+        "correctAnswerFr": "Creuser",
+        "optionsFr": [
+          "Creuser",
+          "Coller",
+          "Sécheresse",
+          "Animaux"
+        ],
+        "explain": "\"Kukumba\" = To dig.",
+        "explainFr": "« Kukumba » = Creuser."
+      },
+      {
+        "id": "ny-k7c2-q5",
+        "type": "multiple-choice",
+        "question": "At night the water in the well goes down. Who comes to drink in secret?",
+        "questionFr": "La nuit l'eau du puits baisse. Qui vient boire en cachette ?",
+        "correctAnswer": "Kalulu",
+        "options": [
+          "Kalulu",
+          "The elephant",
+          "Agogo",
+          "Mphatso"
+        ],
+        "correctAnswerFr": "Kalulu",
+        "optionsFr": [
+          "Kalulu",
+          "L'éléphant",
+          "Agogo",
+          "Mphatso"
+        ],
+        "explain": "Kalulu would not dig, but every night he drinks from the well (chitsime) the others dug.",
+        "explainFr": "Kalulu n'a pas voulu creuser, mais chaque nuit il boit au puits (chitsime) que les autres ont creusé."
+      },
+      {
+        "id": "ny-k7c2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Zinyama\" mean?",
+        "questionFr": "Que veut dire « Zinyama » ?",
+        "correctAnswer": "Animals",
+        "options": [
+          "To stick",
+          "Animals",
+          "Wax, gum",
+          "Drought"
+        ],
+        "correctAnswerFr": "Animaux",
+        "optionsFr": [
+          "Coller",
+          "Animaux",
+          "Cire, gomme",
+          "Sécheresse"
+        ],
+        "explain": "\"Zinyama\" = Animals.",
+        "explainFr": "« Zinyama » = Animaux."
+      },
+      {
+        "id": "ny-k7c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Phula\" mean?",
+        "questionFr": "Que veut dire « Phula » ?",
+        "correctAnswer": "Wax, gum",
+        "options": [
+          "Wax, gum",
+          "Animals",
+          "To stick",
+          "To dig"
+        ],
+        "correctAnswerFr": "Cire, gomme",
+        "optionsFr": [
+          "Cire, gomme",
+          "Animaux",
+          "Coller",
+          "Creuser"
+        ],
+        "explain": "\"Phula\" = Wax, gum.",
+        "explainFr": "« Phula » = Cire, gomme."
+      },
+      {
+        "id": "ny-k7c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kumata\" mean?",
+        "questionFr": "Que veut dire « Kumata » ?",
+        "correctAnswer": "To stick",
+        "options": [
+          "Animals",
+          "To dig",
+          "Wax, gum",
+          "To stick"
+        ],
+        "correctAnswerFr": "Coller",
+        "optionsFr": [
+          "Animaux",
+          "Creuser",
+          "Cire, gomme",
+          "Coller"
+        ],
+        "explain": "\"Kumata\" = To stick.",
+        "explainFr": "« Kumata » = Coller."
+      },
+      {
+        "id": "ny-k7c2-q9",
+        "type": "multiple-choice",
+        "question": "Show Kondwani the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kondwani. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Kalulu goes to the well: straight down the road!",
+        "explainFr": "Kalulu va au puits : tout droit sur la route !",
+        "place": {
+          "kind": "road",
+          "line": "Kalulu akupita ku chitsime, pitani molunjika!"
+        }
+      },
+      {
+        "id": "ny-k7c2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"To dig\" in Chichewa?",
+        "questionFr": "Comment dit-on « Creuser » en chichewa ?",
+        "correctAnswer": "Kukumba",
+        "options": [
+          "Chilala",
+          "Kumata",
+          "Zinyama",
+          "Kukumba"
+        ],
+        "explain": "\"Kukumba\" = To dig.",
+        "explainFr": "« Kukumba » = Creuser."
+      },
+      {
+        "id": "ny-k7c2-q11",
+        "type": "type-answer",
+        "question": "Type \"Well\" in Chichewa",
+        "questionFr": "Écris « Puits » en chichewa",
+        "correctAnswer": "Chitsime",
+        "explain": "\"Chitsime\" = Well.",
+        "explainFr": "« Chitsime » = Puits."
+      },
+      {
+        "id": "ny-k7c2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wax, gum\" in Chichewa?",
+        "questionFr": "Comment dit-on « Cire, gomme » en chichewa ?",
+        "correctAnswer": "Phula",
+        "options": [
+          "Kukumba",
+          "Kumata",
+          "Phula",
+          "Chitsime"
+        ],
+        "explain": "\"Phula\" = Wax, gum.",
+        "explainFr": "« Phula » = Cire, gomme."
+      },
+      {
+        "id": "ny-k7c2-q13",
+        "type": "multiple-choice",
+        "question": "The animals make a figure covered in sticky wax (phula) by the well. What happens to Kalulu?",
+        "questionFr": "Les animaux font une figure couverte de cire collante (phula) près du puits. Qu'arrive-t-il à Kalulu ?",
+        "correctAnswer": "He gets stuck",
+        "options": [
+          "He gets stuck",
+          "He flies away",
+          "He finds gold",
+          "He falls asleep"
+        ],
+        "correctAnswerFr": "Il reste collé",
+        "optionsFr": [
+          "Il reste collé",
+          "Il s'envole",
+          "Il trouve de l'or",
+          "Il s'endort"
+        ]
+      },
+      {
+        "id": "ny-k7c2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Well\" in Chichewa?",
+        "questionFr": "Comment dit-on « Puits » en chichewa ?",
+        "correctAnswer": "Chitsime",
+        "options": [
+          "Phula",
+          "Zinyama",
+          "Chitsime",
+          "Kumata"
+        ],
+        "explain": "\"Chitsime\" = Well.",
+        "explainFr": "« Chitsime » = Puits."
+      },
+      {
+        "id": "ny-k7c2-q15",
+        "type": "type-answer",
+        "question": "Type \"Drought\" in Chichewa",
+        "questionFr": "Écris « Sécheresse » en chichewa",
+        "correctAnswer": "Chilala",
+        "explain": "\"Chilala\" = Drought.",
+        "explainFr": "« Chilala » = Sécheresse."
+      },
+      {
+        "id": "ny-k7c2-q16",
+        "type": "type-answer",
+        "question": "Type \"To dig\" in Chichewa",
+        "questionFr": "Écris « Creuser » en chichewa",
+        "correctAnswer": "Kukumba",
+        "explain": "\"Kukumba\" = To dig.",
+        "explainFr": "« Kukumba » = Creuser."
+      },
+      {
+        "id": "ny-k7c2-q17",
+        "type": "multiple-choice",
+        "question": "The animals dig in the drought. What do they dig?",
+        "questionFr": "Les animaux creusent pendant la sécheresse. Que creusent-ils ?",
+        "correctAnswer": "Chitsime",
+        "options": [
+          "Chitsime",
+          "Chilala",
+          "Phula",
+          "Mtondo"
+        ]
+      },
+      {
+        "id": "ny-k7c2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Animals\" in Chichewa?",
+        "questionFr": "Comment dit-on « Animaux » en chichewa ?",
+        "correctAnswer": "Zinyama",
+        "options": [
+          "Chilala",
+          "Zinyama",
+          "Chitsime",
+          "Kukumba"
+        ],
+        "explain": "\"Zinyama\" = Animals.",
+        "explainFr": "« Zinyama » = Animaux."
+      },
+      {
+        "id": "ny-k7c2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"To stick\" in Chichewa?",
+        "questionFr": "Comment dit-on « Coller » en chichewa ?",
+        "correctAnswer": "Kumata",
+        "options": [
+          "Kumata",
+          "Chitsime",
+          "Phula",
+          "Zinyama"
+        ],
+        "explain": "\"Kumata\" = To stick.",
+        "explainFr": "« Kumata » = Coller."
+      },
+      {
+        "id": "ny-k7c2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Drought\" in Chichewa?",
+        "questionFr": "Comment dit-on « Sécheresse » en chichewa ?",
+        "correctAnswer": "Chilala",
+        "options": [
+          "Chitsime",
+          "Chilala",
+          "Kumata",
+          "Zinyama"
+        ],
+        "explain": "\"Chilala\" = Drought.",
+        "explainFr": "« Chilala » = Sécheresse."
+      }
+    ]
+  },
+  {
+    "id": "ny-k7c-3",
+    "stageId": "chichewa-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Phunziro: the moral",
+    "titleFr": "Phunziro : la morale",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k7c3-q1",
+        "type": "multiple-choice",
+        "question": "What is the moral (phunziro) of the tale?",
+        "questionFr": "Quelle est la morale (phunziro) du conte ?",
+        "correctAnswer": "Help with the work if you want to share the reward",
+        "options": [
+          "Help with the work if you want to share the reward",
+          "Hares are fast",
+          "Never drink water",
+          "Wax is bad"
+        ],
+        "correctAnswerFr": "Aide au travail si tu veux partager la récompense",
+        "optionsFr": [
+          "Aide au travail si tu veux partager la récompense",
+          "Les lièvres sont rapides",
+          "Ne bois jamais d'eau",
+          "La cire est mauvaise"
+        ]
+      },
+      {
+        "id": "ny-k7c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Phunziro\" mean?",
+        "questionFr": "Que veut dire « Phunziro » ?",
+        "correctAnswer": "Lesson, moral",
+        "options": [
+          "Lesson, moral",
+          "To help one another",
+          "Cleverness",
+          "Together"
+        ],
+        "correctAnswerFr": "Leçon, morale",
+        "optionsFr": [
+          "Leçon, morale",
+          "S'entraider",
+          "Intelligence, ruse",
+          "Ensemble"
+        ],
+        "explain": "\"Phunziro\" = Lesson, moral.",
+        "explainFr": "« Phunziro » = Leçon, morale."
+      },
+      {
+        "id": "ny-k7c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kuchenjera\" mean?",
+        "questionFr": "Que veut dire « Kuchenjera » ?",
+        "correctAnswer": "Cleverness",
+        "options": [
+          "Lesson, moral",
+          "Together",
+          "Cleverness",
+          "Laziness"
+        ],
+        "correctAnswerFr": "Intelligence, ruse",
+        "optionsFr": [
+          "Leçon, morale",
+          "Ensemble",
+          "Intelligence, ruse",
+          "Paresse"
+        ],
+        "explain": "\"Kuchenjera\" = Cleverness.",
+        "explainFr": "« Kuchenjera » = Intelligence, ruse."
+      },
+      {
+        "id": "ny-k7c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kuthandizana\" mean?",
+        "questionFr": "Que veut dire « Kuthandizana » ?",
+        "correctAnswer": "To help one another",
+        "options": [
+          "Laziness",
+          "Love",
+          "Together",
+          "To help one another"
+        ],
+        "correctAnswerFr": "S'entraider",
+        "optionsFr": [
+          "Paresse",
+          "Amour",
+          "Ensemble",
+          "S'entraider"
+        ],
+        "explain": "\"Kuthandizana\" = To help one another.",
+        "explainFr": "« Kuthandizana » = S'entraider."
+      },
+      {
+        "id": "ny-k7c3-q5",
+        "type": "multiple-choice",
+        "question": "Kalulu would not dig. What was his fault?",
+        "questionFr": "Kalulu n'a pas voulu creuser. Quel était son défaut ?",
+        "correctAnswer": "Ulesi",
+        "options": [
+          "Ulesi",
+          "Chikondi",
+          "Kuthandizana",
+          "Pamodzi"
+        ]
+      },
+      {
+        "id": "ny-k7c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ulesi\" mean?",
+        "questionFr": "Que veut dire « Ulesi » ?",
+        "correctAnswer": "Laziness",
+        "options": [
+          "Love",
+          "Lesson, moral",
+          "Laziness",
+          "Cleverness"
+        ],
+        "correctAnswerFr": "Paresse",
+        "optionsFr": [
+          "Amour",
+          "Leçon, morale",
+          "Paresse",
+          "Intelligence, ruse"
+        ],
+        "explain": "\"Ulesi\" = Laziness.",
+        "explainFr": "« Ulesi » = Paresse."
+      },
+      {
+        "id": "ny-k7c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Pamodzi\" mean?",
+        "questionFr": "Que veut dire « Pamodzi » ?",
+        "correctAnswer": "Together",
+        "options": [
+          "Lesson, moral",
+          "Together",
+          "Cleverness",
+          "Love"
+        ],
+        "correctAnswerFr": "Ensemble",
+        "optionsFr": [
+          "Leçon, morale",
+          "Ensemble",
+          "Intelligence, ruse",
+          "Amour"
+        ],
+        "explain": "\"Pamodzi\" = Together.",
+        "explainFr": "« Pamodzi » = Ensemble."
+      },
+      {
+        "id": "ny-k7c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Chikondi\" mean?",
+        "questionFr": "Que veut dire « Chikondi » ?",
+        "correctAnswer": "Love",
+        "options": [
+          "Lesson, moral",
+          "Love",
+          "Laziness",
+          "Cleverness"
+        ],
+        "correctAnswerFr": "Amour",
+        "optionsFr": [
+          "Leçon, morale",
+          "Amour",
+          "Paresse",
+          "Intelligence, ruse"
+        ],
+        "explain": "\"Chikondi\" = Love.",
+        "explainFr": "« Chikondi » = Amour."
+      },
+      {
+        "id": "ny-k7c3-q9",
+        "type": "multiple-choice",
+        "question": "Kalulu is small, but in many tales he wins with ...?",
+        "questionFr": "Kalulu est petit, mais dans beaucoup de contes il gagne avec ... ?",
+        "correctAnswer": "Kuchenjera",
+        "options": [
+          "Kuchenjera",
+          "Phula",
+          "Chitsime",
+          "Phwando"
+        ]
+      },
+      {
+        "id": "ny-k7c3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"To help one another\" in Chichewa?",
+        "questionFr": "Comment dit-on « S'entraider » en chichewa ?",
+        "correctAnswer": "Kuthandizana",
+        "options": [
+          "Pamodzi",
+          "Kuthandizana",
+          "Kuchenjera",
+          "Chikondi"
+        ],
+        "explain": "\"Kuthandizana\" = To help one another.",
+        "explainFr": "« Kuthandizana » = S'entraider."
+      },
+      {
+        "id": "ny-k7c3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Laziness\" in Chichewa?",
+        "questionFr": "Comment dit-on « Paresse » en chichewa ?",
+        "correctAnswer": "Ulesi",
+        "options": [
+          "Chikondi",
+          "Ulesi",
+          "Kuthandizana",
+          "Phunziro"
+        ],
+        "explain": "\"Ulesi\" = Laziness.",
+        "explainFr": "« Ulesi » = Paresse."
+      },
+      {
+        "id": "ny-k7c3-q12",
+        "type": "type-answer",
+        "question": "Type \"Cleverness\" in Chichewa",
+        "questionFr": "Écris « Intelligence, ruse » en chichewa",
+        "correctAnswer": "Kuchenjera",
+        "explain": "\"Kuchenjera\" = Cleverness.",
+        "explainFr": "« Kuchenjera » = Intelligence, ruse."
+      },
+      {
+        "id": "ny-k7c3-q13",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Tithandizane! Nyamula dengu.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Tithandizane! Nyamula dengu. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Tithandizane\" = let us help each other: carry the basket.",
+        "explainFr": "« Tithandizane » = entraidons-nous : porte le panier.",
+        "act": {
+          "scene": "obi",
+          "line": "Tithandizane! Nyamula dengu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k7c3-q14",
+        "type": "type-answer",
+        "question": "Type \"Lesson, moral\" in Chichewa",
+        "questionFr": "Écris « Leçon, morale » en chichewa",
+        "correctAnswer": "Phunziro",
+        "explain": "\"Phunziro\" = Lesson, moral.",
+        "explainFr": "« Phunziro » = Leçon, morale."
+      },
+      {
+        "id": "ny-k7c3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cleverness\" in Chichewa?",
+        "questionFr": "Comment dit-on « Intelligence, ruse » en chichewa ?",
+        "correctAnswer": "Kuchenjera",
+        "options": [
+          "Kuchenjera",
+          "Kuthandizana",
+          "Pamodzi",
+          "Phunziro"
+        ],
+        "explain": "\"Kuchenjera\" = Cleverness.",
+        "explainFr": "« Kuchenjera » = Intelligence, ruse."
+      },
+      {
+        "id": "ny-k7c3-q16",
+        "type": "type-answer",
+        "question": "Type \"To help one another\" in Chichewa",
+        "questionFr": "Écris « S'entraider » en chichewa",
+        "correctAnswer": "Kuthandizana",
+        "explain": "\"Kuthandizana\" = To help one another.",
+        "explainFr": "« Kuthandizana » = S'entraider."
+      },
+      {
+        "id": "ny-k7c3-q17",
+        "type": "type-answer",
+        "question": "Type the Chichewa for \"together\".",
+        "questionFr": "Écris le mot chichewa pour « ensemble ».",
+        "correctAnswer": "Pamodzi"
+      },
+      {
+        "id": "ny-k7c3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lesson, moral\" in Chichewa?",
+        "questionFr": "Comment dit-on « Leçon, morale » en chichewa ?",
+        "correctAnswer": "Phunziro",
+        "options": [
+          "Pamodzi",
+          "Kuchenjera",
+          "Phunziro",
+          "Kuthandizana"
+        ],
+        "explain": "\"Phunziro\" = Lesson, moral.",
+        "explainFr": "« Phunziro » = Leçon, morale."
+      },
+      {
+        "id": "ny-k7c3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Love\" in Chichewa?",
+        "questionFr": "Comment dit-on « Amour » en chichewa ?",
+        "correctAnswer": "Chikondi",
+        "options": [
+          "Pamodzi",
+          "Chikondi",
+          "Ulesi",
+          "Kuchenjera"
+        ],
+        "explain": "\"Chikondi\" = Love.",
+        "explainFr": "« Chikondi » = Amour."
+      },
+      {
+        "id": "ny-k7c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Together\" in Chichewa?",
+        "questionFr": "Comment dit-on « Ensemble » en chichewa ?",
+        "correctAnswer": "Pamodzi",
+        "options": [
+          "Ulesi",
+          "Kuchenjera",
+          "Chikondi",
+          "Pamodzi"
+        ],
+        "explain": "\"Pamodzi\" = Together.",
+        "explainFr": "« Pamodzi » = Ensemble."
+      }
+    ]
+  },
+  {
+    "id": "ny-k7c-4",
+    "stageId": "chichewa-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Nthano yatha: closing and telling your own",
+    "titleFr": "Nthano yatha : finir et raconter le tien",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k7c4-q1",
+        "type": "multiple-choice",
+        "question": "Agogo ends: \"Nthano yatha.\" What does he say?",
+        "questionFr": "Agogo finit : « Nthano yatha. » Que dit-il ?",
+        "correctAnswer": "The tale is finished",
+        "options": [
+          "The tale is finished",
+          "Go to sleep now",
+          "Pay for the tale",
+          "Forget the tale"
+        ],
+        "correctAnswerFr": "Le conte est fini",
+        "optionsFr": [
+          "Le conte est fini",
+          "Dormez maintenant",
+          "Payez le conte",
+          "Oubliez le conte"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Nthano yatha!",
+          "wave": true
+        }
+      },
+      {
+        "id": "ny-k7c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Nthano yatha\" mean?",
+        "questionFr": "Que veut dire « Nthano yatha » ?",
+        "correctAnswer": "The tale is finished",
+        "options": [
+          "The tale is finished",
+          "Again",
+          "Yours",
+          "It is good"
+        ],
+        "correctAnswerFr": "Le conte est fini",
+        "optionsFr": [
+          "Le conte est fini",
+          "Encore",
+          "La vôtre",
+          "C'est bien"
+        ],
+        "explain": "\"Nthano yatha\" = The tale is finished.",
+        "explainFr": "« Nthano yatha » = Le conte est fini."
+      },
+      {
+        "id": "ny-k7c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ndi yabwino\" mean?",
+        "questionFr": "Que veut dire « Ndi yabwino » ?",
+        "correctAnswer": "It is good",
+        "options": [
+          "Tell us",
+          "Then, afterwards",
+          "Yours",
+          "It is good"
+        ],
+        "correctAnswerFr": "C'est bien",
+        "optionsFr": [
+          "Racontez-nous",
+          "Ensuite, après",
+          "La vôtre",
+          "C'est bien"
+        ],
+        "explain": "\"Ndi yabwino\" = It is good.",
+        "explainFr": "« Ndi yabwino » = C'est bien."
+      },
+      {
+        "id": "ny-k7c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Tiuzeni\" mean?",
+        "questionFr": "Que veut dire « Tiuzeni » ?",
+        "correctAnswer": "Tell us",
+        "options": [
+          "Again",
+          "It is good",
+          "Tell us",
+          "The tale is finished"
+        ],
+        "correctAnswerFr": "Racontez-nous",
+        "optionsFr": [
+          "Encore",
+          "C'est bien",
+          "Racontez-nous",
+          "Le conte est fini"
+        ],
+        "explain": "\"Tiuzeni\" = Tell us.",
+        "explainFr": "« Tiuzeni » = Racontez-nous."
+      },
+      {
+        "id": "ny-k7c4-q5",
+        "type": "multiple-choice",
+        "question": "The children loved it: \"Kachiwiri! Kachiwiri!\" What do they want?",
+        "questionFr": "Les enfants ont adoré : « Kachiwiri ! Kachiwiri ! » Que veulent-ils ?",
+        "correctAnswer": "Again!",
+        "options": [
+          "Again!",
+          "Food!",
+          "Sleep!",
+          "Quiet!"
+        ],
+        "correctAnswerFr": "Encore !",
+        "optionsFr": [
+          "Encore !",
+          "À manger !",
+          "Dormir !",
+          "Silence !"
+        ]
+      },
+      {
+        "id": "ny-k7c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Yanu\" mean?",
+        "questionFr": "Que veut dire « Yanu » ?",
+        "correctAnswer": "Yours",
+        "options": [
+          "The tale is finished",
+          "Again",
+          "Tell us",
+          "Yours"
+        ],
+        "correctAnswerFr": "La vôtre",
+        "optionsFr": [
+          "Le conte est fini",
+          "Encore",
+          "Racontez-nous",
+          "La vôtre"
+        ],
+        "explain": "\"Yanu\" = Yours.",
+        "explainFr": "« Yanu » = La vôtre."
+      },
+      {
+        "id": "ny-k7c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Kenako\" mean?",
+        "questionFr": "Que veut dire « Kenako » ?",
+        "correctAnswer": "Then, afterwards",
+        "options": [
+          "Tell us",
+          "Then, afterwards",
+          "The tale is finished",
+          "Yours"
+        ],
+        "correctAnswerFr": "Ensuite, après",
+        "optionsFr": [
+          "Racontez-nous",
+          "Ensuite, après",
+          "Le conte est fini",
+          "La vôtre"
+        ],
+        "explain": "\"Kenako\" = Then, afterwards.",
+        "explainFr": "« Kenako » = Ensuite, après."
+      },
+      {
+        "id": "ny-k7c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kachiwiri\" mean?",
+        "questionFr": "Que veut dire « Kachiwiri » ?",
+        "correctAnswer": "Again",
+        "options": [
+          "Tell us",
+          "Then, afterwards",
+          "It is good",
+          "Again"
+        ],
+        "correctAnswerFr": "Encore",
+        "optionsFr": [
+          "Racontez-nous",
+          "Ensuite, après",
+          "C'est bien",
+          "Encore"
+        ],
+        "explain": "\"Kachiwiri\" = Again.",
+        "explainFr": "« Kachiwiri » = Encore."
+      },
+      {
+        "id": "ny-k7c4-q9",
+        "type": "multiple-choice",
+        "question": "Agogo: \"Tsopano, tiuzeni yanu!\" What should you do?",
+        "questionFr": "Agogo : « Tsopano, tiuzeni yanu ! » Que dois-tu faire ?",
+        "correctAnswer": "Tell your own tale",
+        "options": [
+          "Tell your own tale",
+          "Go home",
+          "Eat",
+          "Dance"
+        ],
+        "correctAnswerFr": "Raconter ton conte",
+        "optionsFr": [
+          "Raconter ton conte",
+          "Rentrer",
+          "Manger",
+          "Danser"
+        ]
+      },
+      {
+        "id": "ny-k7c4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"The tale is finished\" in Chichewa?",
+        "questionFr": "Comment dit-on « Le conte est fini » en chichewa ?",
+        "correctAnswer": "Nthano yatha",
+        "options": [
+          "Kenako",
+          "Yanu",
+          "Kachiwiri",
+          "Nthano yatha"
+        ],
+        "explain": "\"Nthano yatha\" = The tale is finished.",
+        "explainFr": "« Nthano yatha » = Le conte est fini."
+      },
+      {
+        "id": "ny-k7c4-q11",
+        "type": "type-answer",
+        "question": "Type \"It is good\" in Chichewa",
+        "questionFr": "Écris « C'est bien » en chichewa",
+        "correctAnswer": "Ndi yabwino",
+        "explain": "\"Ndi yabwino\" = It is good.",
+        "explainFr": "« Ndi yabwino » = C'est bien."
+      },
+      {
+        "id": "ny-k7c4-q12",
+        "type": "type-answer",
+        "question": "Type \"The tale is finished\" in Chichewa",
+        "questionFr": "Écris « Le conte est fini » en chichewa",
+        "correctAnswer": "Nthano yatha",
+        "explain": "\"Nthano yatha\" = The tale is finished.",
+        "explainFr": "« Nthano yatha » = Le conte est fini."
+      },
+      {
+        "id": "ny-k7c4-q13",
+        "type": "multiple-choice",
+        "question": "How do you start your own tale?",
+        "questionFr": "Comment commences-tu ton conte ?",
+        "correctAnswer": "Padangokhala!",
+        "options": [
+          "Padangokhala!",
+          "Nthano yatha",
+          "Phwando labwino",
+          "Gonani bwino"
+        ]
+      },
+      {
+        "id": "ny-k7c4-q14",
+        "type": "type-answer",
+        "question": "Type \"Tell us\" in Chichewa",
+        "questionFr": "Écris « Racontez-nous » en chichewa",
+        "correctAnswer": "Tiuzeni",
+        "explain": "\"Tiuzeni\" = Tell us.",
+        "explainFr": "« Tiuzeni » = Racontez-nous."
+      },
+      {
+        "id": "ny-k7c4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is good\" in Chichewa?",
+        "questionFr": "Comment dit-on « C'est bien » en chichewa ?",
+        "correctAnswer": "Ndi yabwino",
+        "options": [
+          "Ndi yabwino",
+          "Kachiwiri",
+          "Tiuzeni",
+          "Yanu"
+        ],
+        "explain": "\"Ndi yabwino\" = It is good.",
+        "explainFr": "« Ndi yabwino » = C'est bien."
+      },
+      {
+        "id": "ny-k7c4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Then, afterwards\" in Chichewa?",
+        "questionFr": "Comment dit-on « Ensuite, après » en chichewa ?",
+        "correctAnswer": "Kenako",
+        "options": [
+          "Tiuzeni",
+          "Kenako",
+          "Yanu",
+          "Nthano yatha"
+        ],
+        "explain": "\"Kenako\" = Then, afterwards.",
+        "explainFr": "« Kenako » = Ensuite, après."
+      },
+      {
+        "id": "ny-k7c4-q17",
+        "type": "multiple-choice",
+        "question": "Do what Mphatso says: \"Nthano yanu ndi yabwino! Vina!\"",
+        "questionFr": "Fais ce que dit Mphatso : « Nthano yanu ndi yabwino! Vina! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Your tale was great: dance!",
+        "explainFr": "Ton conte était super : danse !",
+        "act": {
+          "scene": "obi",
+          "line": "Nthano yanu ndi yabwino! Vina!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "ny-k7c4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yours\" in Chichewa?",
+        "questionFr": "Comment dit-on « La vôtre » en chichewa ?",
+        "correctAnswer": "Yanu",
+        "options": [
+          "Nthano yatha",
+          "Kenako",
+          "Kachiwiri",
+          "Yanu"
+        ],
+        "explain": "\"Yanu\" = Yours.",
+        "explainFr": "« Yanu » = La vôtre."
+      },
+      {
+        "id": "ny-k7c4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tell us\" in Chichewa?",
+        "questionFr": "Comment dit-on « Racontez-nous » en chichewa ?",
+        "correctAnswer": "Tiuzeni",
+        "options": [
+          "Tiuzeni",
+          "Yanu",
+          "Ndi yabwino",
+          "Kenako"
+        ],
+        "explain": "\"Tiuzeni\" = Tell us.",
+        "explainFr": "« Tiuzeni » = Racontez-nous."
+      },
+      {
+        "id": "ny-k7c4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Again\" in Chichewa?",
+        "questionFr": "Comment dit-on « Encore » en chichewa ?",
+        "correctAnswer": "Kachiwiri",
+        "options": [
+          "Kachiwiri",
+          "Tiuzeni",
+          "Ndi yabwino",
+          "Kenako"
+        ],
+        "explain": "\"Kachiwiri\" = Again.",
+        "explainFr": "« Kachiwiri » = Encore."
+      }
+    ]
+  },
+  {
+    "id": "ny-k7c-5",
+    "stageId": "chichewa-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the tales chest",
+    "titleFr": "Révision : le coffre des contes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k7c5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hare\" in Chichewa?",
+        "questionFr": "Comment dit-on « Lièvre » en chichewa ?",
+        "correctAnswer": "Kalulu",
+        "options": [
+          "Mverani",
+          "Padangokhala",
+          "Kalulu",
+          "Tsiku lina"
+        ],
+        "explain": "\"Kalulu\" = Hare.",
+        "explainFr": "« Kalulu » = Lièvre."
+      },
+      {
+        "id": "ny-k7c5-q2",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Tithandizane! Nyamula dengu.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Tithandizane! Nyamula dengu. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Tithandizane\" = let us help each other: carry the basket.",
+        "explainFr": "« Tithandizane » = entraidons-nous : porte le panier.",
+        "act": {
+          "scene": "obi",
+          "line": "Tithandizane! Nyamula dengu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k7c5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Tili tonse\" mean?",
+        "questionFr": "Que veut dire « Tili tonse » ?",
+        "correctAnswer": "The listeners' reply (we are all here)",
+        "options": [
+          "Listen (polite)",
+          "One day",
+          "Once upon a time",
+          "The listeners' reply (we are all here)"
+        ],
+        "correctAnswerFr": "La réponse du public (nous sommes tous là)",
+        "optionsFr": [
+          "Écoutez",
+          "Un jour",
+          "Il était une fois",
+          "La réponse du public (nous sommes tous là)"
+        ],
+        "explain": "\"Tili tonse\" = The listeners' reply (we are all here).",
+        "explainFr": "« Tili tonse » = La réponse du public (nous sommes tous là)."
+      },
+      {
+        "id": "ny-k7c5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Chilala\" mean?",
+        "questionFr": "Que veut dire « Chilala » ?",
+        "correctAnswer": "Drought",
+        "options": [
+          "Animals",
+          "Wax, gum",
+          "To stick",
+          "Drought"
+        ],
+        "correctAnswerFr": "Sécheresse",
+        "optionsFr": [
+          "Animaux",
+          "Cire, gomme",
+          "Coller",
+          "Sécheresse"
+        ],
+        "explain": "\"Chilala\" = Drought.",
+        "explainFr": "« Chilala » = Sécheresse."
+      },
+      {
+        "id": "ny-k7c5-q5",
+        "type": "type-answer",
+        "question": "Type \"It is good\" in Chichewa",
+        "questionFr": "Écris « C'est bien » en chichewa",
+        "correctAnswer": "Ndi yabwino",
+        "explain": "\"Ndi yabwino\" = It is good.",
+        "explainFr": "« Ndi yabwino » = C'est bien."
+      },
+      {
+        "id": "ny-k7c5-q6",
+        "type": "multiple-choice",
+        "question": "Do what Agogo Banda says: \"Mverani! Khalani pansi.\"",
+        "questionFr": "Fais ce que dit Agogo Banda : « Mverani! Khalani pansi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Listen: sit down.",
+        "explainFr": "Écoutez : asseyez-vous.",
+        "act": {
+          "scene": "obi",
+          "line": "Mverani! Khalani pansi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ny-k7c5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wax, gum\" in Chichewa?",
+        "questionFr": "Comment dit-on « Cire, gomme » en chichewa ?",
+        "correctAnswer": "Phula",
+        "options": [
+          "Kukumba",
+          "Kumata",
+          "Phula",
+          "Chitsime"
+        ],
+        "explain": "\"Phula\" = Wax, gum.",
+        "explainFr": "« Phula » = Cire, gomme."
+      },
+      {
+        "id": "ny-k7c5-q8",
+        "type": "multiple-choice",
+        "question": "Show Kondwani the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kondwani. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Kalulu goes to the well: straight down the road!",
+        "explainFr": "Kalulu va au puits : tout droit sur la route !",
+        "place": {
+          "kind": "road",
+          "line": "Kalulu akupita ku chitsime, pitani molunjika!"
+        }
+      },
+      {
+        "id": "ny-k7c5-q9",
+        "type": "type-answer",
+        "question": "Type \"A folk tale\" in Chichewa",
+        "questionFr": "Écris « Un conte » en chichewa",
+        "correctAnswer": "Nthano",
+        "explain": "\"Nthano\" = a folk tale, told at night by the fire, with songs the listeners answer.",
+        "explainFr": "« Nthano » = un conte, raconté le soir près du feu, avec des chants auxquels on répond."
+      },
+      {
+        "id": "ny-k7c5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cleverness\" in Chichewa?",
+        "questionFr": "Comment dit-on « Intelligence, ruse » en chichewa ?",
+        "correctAnswer": "Kuchenjera",
+        "options": [
+          "Kuchenjera",
+          "Kuthandizana",
+          "Pamodzi",
+          "Phunziro"
+        ],
+        "explain": "\"Kuchenjera\" = Cleverness.",
+        "explainFr": "« Kuchenjera » = Intelligence, ruse."
+      },
+      {
+        "id": "ny-k7c5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"To dig\" in Chichewa?",
+        "questionFr": "Comment dit-on « Creuser » en chichewa ?",
+        "correctAnswer": "Kukumba",
+        "options": [
+          "Chilala",
+          "Kumata",
+          "Zinyama",
+          "Kukumba"
+        ],
+        "explain": "\"Kukumba\" = To dig.",
+        "explainFr": "« Kukumba » = Creuser."
+      },
+      {
+        "id": "ny-k7c5-q12",
+        "type": "multiple-choice",
+        "question": "How do you start your own tale?",
+        "questionFr": "Comment commences-tu ton conte ?",
+        "correctAnswer": "Padangokhala!",
+        "options": [
+          "Padangokhala!",
+          "Nthano yatha",
+          "Phwando labwino",
+          "Gonani bwino"
+        ]
+      },
+      {
+        "id": "ny-k7c5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Ndi yabwino\" mean?",
+        "questionFr": "Que veut dire « Ndi yabwino » ?",
+        "correctAnswer": "It is good",
+        "options": [
+          "Tell us",
+          "Then, afterwards",
+          "Yours",
+          "It is good"
+        ],
+        "correctAnswerFr": "C'est bien",
+        "optionsFr": [
+          "Racontez-nous",
+          "Ensuite, après",
+          "La vôtre",
+          "C'est bien"
+        ],
+        "explain": "\"Ndi yabwino\" = It is good.",
+        "explainFr": "« Ndi yabwino » = C'est bien."
+      },
+      {
+        "id": "ny-k7c5-q14",
+        "type": "multiple-choice",
+        "question": "What is the moral (phunziro) of the tale?",
+        "questionFr": "Quelle est la morale (phunziro) du conte ?",
+        "correctAnswer": "Help with the work if you want to share the reward",
+        "options": [
+          "Help with the work if you want to share the reward",
+          "Hares are fast",
+          "Never drink water",
+          "Wax is bad"
+        ],
+        "correctAnswerFr": "Aide au travail si tu veux partager la récompense",
+        "optionsFr": [
+          "Aide au travail si tu veux partager la récompense",
+          "Les lièvres sont rapides",
+          "Ne bois jamais d'eau",
+          "La cire est mauvaise"
+        ]
+      },
+      {
+        "id": "ny-k7c5-q15",
+        "type": "type-answer",
+        "question": "Type \"To dig\" in Chichewa",
+        "questionFr": "Écris « Creuser » en chichewa",
+        "correctAnswer": "Kukumba",
+        "explain": "\"Kukumba\" = To dig.",
+        "explainFr": "« Kukumba » = Creuser."
+      },
+      {
+        "id": "ny-k7c5-q16",
+        "type": "multiple-choice",
+        "question": "Do what Mphatso says: \"Nthano yanu ndi yabwino! Vina!\"",
+        "questionFr": "Fais ce que dit Mphatso : « Nthano yanu ndi yabwino! Vina! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Your tale was great: dance!",
+        "explainFr": "Ton conte était super : danse !",
+        "act": {
+          "scene": "obi",
+          "line": "Nthano yanu ndi yabwino! Vina!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "ny-k7c5-q17",
+        "type": "multiple-choice",
+        "question": "\"Tsiku lina\" comes next in many tales. What does it mean?",
+        "questionFr": "« Tsiku lina » vient ensuite dans beaucoup de contes. Que veut-il dire ?",
+        "correctAnswer": "One day",
+        "options": [
+          "One day",
+          "The end",
+          "Tomorrow",
+          "Listen"
+        ],
+        "correctAnswerFr": "Un jour",
+        "optionsFr": [
+          "Un jour",
+          "Fin",
+          "Demain",
+          "Écoute"
+        ]
+      },
+      {
+        "id": "ny-k7c5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Kuthandizana\" mean?",
+        "questionFr": "Que veut dire « Kuthandizana » ?",
+        "correctAnswer": "To help one another",
+        "options": [
+          "Laziness",
+          "Love",
+          "Together",
+          "To help one another"
+        ],
+        "correctAnswerFr": "S'entraider",
+        "optionsFr": [
+          "Paresse",
+          "Amour",
+          "Ensemble",
+          "S'entraider"
+        ],
+        "explain": "\"Kuthandizana\" = To help one another.",
+        "explainFr": "« Kuthandizana » = S'entraider."
+      },
+      {
+        "id": "ny-k7c5-q19",
+        "type": "type-answer",
+        "question": "Type \"Lesson, moral\" in Chichewa",
+        "questionFr": "Écris « Leçon, morale » en chichewa",
+        "correctAnswer": "Phunziro",
+        "explain": "\"Phunziro\" = Lesson, moral.",
+        "explainFr": "« Phunziro » = Leçon, morale."
+      },
+      {
+        "id": "ny-k7c5-q20",
+        "type": "multiple-choice",
+        "question": "The children loved it: \"Kachiwiri! Kachiwiri!\" What do they want?",
+        "questionFr": "Les enfants ont adoré : « Kachiwiri ! Kachiwiri ! » Que veulent-ils ?",
+        "correctAnswer": "Again!",
+        "options": [
+          "Again!",
+          "Food!",
+          "Sleep!",
+          "Quiet!"
+        ],
+        "correctAnswerFr": "Encore !",
+        "optionsFr": [
+          "Encore !",
+          "À manger !",
+          "Dormir !",
+          "Silence !"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ny-k7c-6",
+    "stageId": "chichewa-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Tales by the fire",
+    "titleFr": "Contes au coin du feu",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k7c6-q1",
+        "type": "multiple-choice",
+        "question": "After the festival, everyone sits by the fire. Agogo: \"Mverani!\" What comes?",
+        "questionFr": "Après la fête, tout le monde est près du feu. Agogo : « Mverani ! » Que vient-il ?",
+        "correctAnswer": "A tale",
+        "options": [
+          "A tale",
+          "A meal",
+          "A drum",
+          "A test"
+        ],
+        "correctAnswerFr": "Un conte",
+        "optionsFr": [
+          "Un conte",
+          "Un repas",
+          "Un tambour",
+          "Une épreuve"
+        ]
+      },
+      {
+        "id": "ny-k7c6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Listen (polite)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Écoutez » en chichewa ?",
+        "correctAnswer": "Mverani",
+        "options": [
+          "Nthano",
+          "Kalulu",
+          "Mverani",
+          "Tsiku lina"
+        ],
+        "explain": "\"Mverani\" = Listen (polite).",
+        "explainFr": "« Mverani » = Écoutez."
+      },
+      {
+        "id": "ny-k7c6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ndi yabwino\" mean?",
+        "questionFr": "Que veut dire « Ndi yabwino » ?",
+        "correctAnswer": "It is good",
+        "options": [
+          "Tell us",
+          "Then, afterwards",
+          "Yours",
+          "It is good"
+        ],
+        "correctAnswerFr": "C'est bien",
+        "optionsFr": [
+          "Racontez-nous",
+          "Ensuite, après",
+          "La vôtre",
+          "C'est bien"
+        ],
+        "explain": "\"Ndi yabwino\" = It is good.",
+        "explainFr": "« Ndi yabwino » = C'est bien."
+      },
+      {
+        "id": "ny-k7c6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Agogo Banda says: \"Mverani! Khalani pansi.\"",
+        "questionFr": "Fais ce que dit Agogo Banda : « Mverani! Khalani pansi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit for the tale.",
+        "explainFr": "Assieds-toi pour le conte.",
+        "act": {
+          "scene": "obi",
+          "line": "Mverani! Khalani pansi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ny-k7c6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lesson, moral\" in Chichewa?",
+        "questionFr": "Comment dit-on « Leçon, morale » en chichewa ?",
+        "correctAnswer": "Phunziro",
+        "options": [
+          "Pamodzi",
+          "Kuchenjera",
+          "Phunziro",
+          "Kuthandizana"
+        ],
+        "explain": "\"Phunziro\" = Lesson, moral.",
+        "explainFr": "« Phunziro » = Leçon, morale."
+      },
+      {
+        "id": "ny-k7c6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kachiwiri\" mean?",
+        "questionFr": "Que veut dire « Kachiwiri » ?",
+        "correctAnswer": "Again",
+        "options": [
+          "Tell us",
+          "Then, afterwards",
+          "It is good",
+          "Again"
+        ],
+        "correctAnswerFr": "Encore",
+        "optionsFr": [
+          "Racontez-nous",
+          "Ensuite, après",
+          "C'est bien",
+          "Encore"
+        ],
+        "explain": "\"Kachiwiri\" = Again.",
+        "explainFr": "« Kachiwiri » = Encore."
+      },
+      {
+        "id": "ny-k7c6-q7",
+        "type": "multiple-choice",
+        "question": "Agogo opens the tale. What does he say?",
+        "questionFr": "Agogo ouvre le conte. Que dit-il ?",
+        "correctAnswer": "Padangokhala!",
+        "options": [
+          "Padangokhala!",
+          "Nthano yatha",
+          "Mwachita bwino",
+          "Ndikutsika pano"
+        ]
+      },
+      {
+        "id": "ny-k7c6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"To stick\" in Chichewa?",
+        "questionFr": "Comment dit-on « Coller » en chichewa ?",
+        "correctAnswer": "Kumata",
+        "options": [
+          "Kumata",
+          "Chitsime",
+          "Phula",
+          "Zinyama"
+        ],
+        "explain": "\"Kumata\" = To stick.",
+        "explainFr": "« Kumata » = Coller."
+      },
+      {
+        "id": "ny-k7c6-q9",
+        "type": "multiple-choice",
+        "question": "At night the water in the well goes down. Who comes to drink in secret?",
+        "questionFr": "La nuit l'eau du puits baisse. Qui vient boire en cachette ?",
+        "correctAnswer": "Kalulu",
+        "options": [
+          "Kalulu",
+          "The elephant",
+          "Agogo",
+          "Mphatso"
+        ],
+        "correctAnswerFr": "Kalulu",
+        "optionsFr": [
+          "Kalulu",
+          "L'éléphant",
+          "Agogo",
+          "Mphatso"
+        ],
+        "explain": "Kalulu would not dig, but every night he drinks from the well (chitsime) the others dug.",
+        "explainFr": "Kalulu n'a pas voulu creuser, mais chaque nuit il boit au puits (chitsime) que les autres ont creusé."
+      },
+      {
+        "id": "ny-k7c6-q10",
+        "type": "multiple-choice",
+        "question": "In the tale, how do the animals catch Kalulu at the well?",
+        "questionFr": "Dans le conte, comment les animaux attrapent-ils Kalulu au puits ?",
+        "correctAnswer": "With a sticky wax figure",
+        "options": [
+          "With a sticky wax figure",
+          "With a net",
+          "With a song",
+          "They ask the chief"
+        ],
+        "correctAnswerFr": "Avec une figure de cire collante",
+        "optionsFr": [
+          "Avec une figure de cire collante",
+          "Avec un filet",
+          "Avec un chant",
+          "Ils demandent au chef"
+        ]
+      },
+      {
+        "id": "ny-k7c6-q11",
+        "type": "type-answer",
+        "question": "Type \"To dig\" in Chichewa",
+        "questionFr": "Écris « Creuser » en chichewa",
+        "correctAnswer": "Kukumba",
+        "explain": "\"Kukumba\" = To dig.",
+        "explainFr": "« Kukumba » = Creuser."
+      },
+      {
+        "id": "ny-k7c6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Kukumba\" mean?",
+        "questionFr": "Que veut dire « Kukumba » ?",
+        "correctAnswer": "To dig",
+        "options": [
+          "To dig",
+          "To stick",
+          "Drought",
+          "Animals"
+        ],
+        "correctAnswerFr": "Creuser",
+        "optionsFr": [
+          "Creuser",
+          "Coller",
+          "Sécheresse",
+          "Animaux"
+        ],
+        "explain": "\"Kukumba\" = To dig.",
+        "explainFr": "« Kukumba » = Creuser."
+      },
+      {
+        "id": "ny-k7c6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Tithandizane! Nyamula dengu.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Tithandizane! Nyamula dengu. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Help one another.",
+        "explainFr": "Entraidez-vous.",
+        "act": {
+          "scene": "obi",
+          "line": "Tithandizane! Nyamula dengu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k7c6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is good\" in Chichewa?",
+        "questionFr": "Comment dit-on « C'est bien » en chichewa ?",
+        "correctAnswer": "Ndi yabwino",
+        "options": [
+          "Ndi yabwino",
+          "Kachiwiri",
+          "Tiuzeni",
+          "Yanu"
+        ],
+        "explain": "\"Ndi yabwino\" = It is good.",
+        "explainFr": "« Ndi yabwino » = C'est bien."
+      },
+      {
+        "id": "ny-k7c6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"The tale is finished\" in Chichewa?",
+        "questionFr": "Comment dit-on « Le conte est fini » en chichewa ?",
+        "correctAnswer": "Nthano yatha",
+        "options": [
+          "Kenako",
+          "Yanu",
+          "Kachiwiri",
+          "Nthano yatha"
+        ],
+        "explain": "\"Nthano yatha\" = The tale is finished.",
+        "explainFr": "« Nthano yatha » = Le conte est fini."
+      },
+      {
+        "id": "ny-k7c6-q16",
+        "type": "multiple-choice",
+        "question": "Agogo closes the tale. What does he say?",
+        "questionFr": "Agogo termine le conte. Que dit-il ?",
+        "correctAnswer": "Nthano yatha",
+        "options": [
+          "Nthano yatha",
+          "Padangokhala",
+          "Tsiku lina",
+          "Mverani"
+        ]
+      },
+      {
+        "id": "ny-k7c6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Kalulu\" mean?",
+        "questionFr": "Que veut dire « Kalulu » ?",
+        "correctAnswer": "Hare",
+        "options": [
+          "Once upon a time",
+          "Listen (polite)",
+          "A folk tale",
+          "Hare"
+        ],
+        "correctAnswerFr": "Lièvre",
+        "optionsFr": [
+          "Il était une fois",
+          "Écoutez",
+          "Un conte",
+          "Lièvre"
+        ],
+        "explain": "\"Kalulu\" = Hare.",
+        "explainFr": "« Kalulu » = Lièvre."
+      },
+      {
+        "id": "ny-k7c6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Chilala\" mean?",
+        "questionFr": "Que veut dire « Chilala » ?",
+        "correctAnswer": "Drought",
+        "options": [
+          "Animals",
+          "Wax, gum",
+          "To stick",
+          "Drought"
+        ],
+        "correctAnswerFr": "Sécheresse",
+        "optionsFr": [
+          "Animaux",
+          "Cire, gomme",
+          "Coller",
+          "Sécheresse"
+        ],
+        "explain": "\"Chilala\" = Drought.",
+        "explainFr": "« Chilala » = Sécheresse."
+      },
+      {
+        "id": "ny-k7c6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"A folk tale\" in Chichewa?",
+        "questionFr": "Comment dit-on « Un conte » en chichewa ?",
+        "correctAnswer": "Nthano",
+        "options": [
+          "Tili tonse",
+          "Padangokhala",
+          "Kalulu",
+          "Nthano"
+        ],
+        "explain": "\"Nthano\" = a folk tale, told at night by the fire, with songs the listeners answer.",
+        "explainFr": "« Nthano » = un conte, raconté le soir près du feu, avec des chants auxquels on répond."
+      },
+      {
+        "id": "ny-k7c6-q20",
+        "type": "type-answer",
+        "question": "Type \"A folk tale\" in Chichewa",
+        "questionFr": "Écris « Un conte » en chichewa",
+        "correctAnswer": "Nthano",
+        "explain": "\"Nthano\" = a folk tale, told at night by the fire, with songs the listeners answer.",
+        "explainFr": "« Nthano » = un conte, raconté le soir près du feu, avec des chants auxquels on répond."
+      }
+    ]
+  },
+  {
+    "id": "ny-k7c-7",
+    "stageId": "chichewa-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The tale test",
+    "titleFr": "L'épreuve des contes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k7c7-q1",
+        "type": "multiple-choice",
+        "question": "The tale test. Why did Kalulu get stuck by the well?",
+        "questionFr": "L'épreuve des contes. Pourquoi Kalulu est-il resté collé près du puits ?",
+        "correctAnswer": "He would not dig, but came to steal the water",
+        "options": [
+          "He would not dig, but came to steal the water",
+          "He dug too deep",
+          "He was asleep",
+          "The chief caught him"
+        ],
+        "correctAnswerFr": "Il n'a pas voulu creuser, mais il est venu voler l'eau",
+        "optionsFr": [
+          "Il n'a pas voulu creuser, mais il est venu voler l'eau",
+          "Il a creusé trop profond",
+          "Il dormait",
+          "Le chef l'a attrapé"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Kalulu anachita chiyani?"
+        }
+      },
+      {
+        "id": "ny-k7c7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Ndi yabwino\" mean?",
+        "questionFr": "Que veut dire « Ndi yabwino » ?",
+        "correctAnswer": "It is good",
+        "options": [
+          "Tell us",
+          "Then, afterwards",
+          "Yours",
+          "It is good"
+        ],
+        "correctAnswerFr": "C'est bien",
+        "optionsFr": [
+          "Racontez-nous",
+          "Ensuite, après",
+          "La vôtre",
+          "C'est bien"
+        ],
+        "explain": "\"Ndi yabwino\" = It is good.",
+        "explainFr": "« Ndi yabwino » = C'est bien."
+      },
+      {
+        "id": "ny-k7c7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Chikondi\" mean?",
+        "questionFr": "Que veut dire « Chikondi » ?",
+        "correctAnswer": "Love",
+        "options": [
+          "Lesson, moral",
+          "Love",
+          "Laziness",
+          "Cleverness"
+        ],
+        "correctAnswerFr": "Amour",
+        "optionsFr": [
+          "Leçon, morale",
+          "Amour",
+          "Paresse",
+          "Intelligence, ruse"
+        ],
+        "explain": "\"Chikondi\" = Love.",
+        "explainFr": "« Chikondi » = Amour."
+      },
+      {
+        "id": "ny-k7c7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Chilala\" mean?",
+        "questionFr": "Que veut dire « Chilala » ?",
+        "correctAnswer": "Drought",
+        "options": [
+          "Animals",
+          "Wax, gum",
+          "To stick",
+          "Drought"
+        ],
+        "correctAnswerFr": "Sécheresse",
+        "optionsFr": [
+          "Animaux",
+          "Cire, gomme",
+          "Coller",
+          "Sécheresse"
+        ],
+        "explain": "\"Chilala\" = Drought.",
+        "explainFr": "« Chilala » = Sécheresse."
+      },
+      {
+        "id": "ny-k7c7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Tsiku lina\" mean?",
+        "questionFr": "Que veut dire « Tsiku lina » ?",
+        "correctAnswer": "One day",
+        "options": [
+          "Hare",
+          "Listen (polite)",
+          "Once upon a time",
+          "One day"
+        ],
+        "correctAnswerFr": "Un jour",
+        "optionsFr": [
+          "Lièvre",
+          "Écoutez",
+          "Il était une fois",
+          "Un jour"
+        ],
+        "explain": "\"Tsiku lina\" = One day.",
+        "explainFr": "« Tsiku lina » = Un jour."
+      },
+      {
+        "id": "ny-k7c7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is good\" in Chichewa?",
+        "questionFr": "Comment dit-on « C'est bien » en chichewa ?",
+        "correctAnswer": "Ndi yabwino",
+        "options": [
+          "Ndi yabwino",
+          "Kachiwiri",
+          "Tiuzeni",
+          "Yanu"
+        ],
+        "explain": "\"Ndi yabwino\" = It is good.",
+        "explainFr": "« Ndi yabwino » = C'est bien."
+      },
+      {
+        "id": "ny-k7c7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"A folk tale\" in Chichewa?",
+        "questionFr": "Comment dit-on « Un conte » en chichewa ?",
+        "correctAnswer": "Nthano",
+        "options": [
+          "Tili tonse",
+          "Padangokhala",
+          "Kalulu",
+          "Nthano"
+        ],
+        "explain": "\"Nthano\" = a folk tale, told at night by the fire, with songs the listeners answer.",
+        "explainFr": "« Nthano » = un conte, raconté le soir près du feu, avec des chants auxquels on répond."
+      },
+      {
+        "id": "ny-k7c7-m7",
+        "type": "multiple-choice",
+        "question": "Do what Agogo Banda says: \"Mverani! Khalani pansi.\"",
+        "questionFr": "Fais ce que dit Agogo Banda : « Mverani! Khalani pansi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit for the tale.",
+        "explainFr": "Assieds-toi pour le conte.",
+        "act": {
+          "scene": "obi",
+          "line": "Mverani! Khalani pansi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ny-k7c7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Tiuzeni\" mean?",
+        "questionFr": "Que veut dire « Tiuzeni » ?",
+        "correctAnswer": "Tell us",
+        "options": [
+          "Again",
+          "It is good",
+          "Tell us",
+          "The tale is finished"
+        ],
+        "correctAnswerFr": "Racontez-nous",
+        "optionsFr": [
+          "Encore",
+          "C'est bien",
+          "Racontez-nous",
+          "Le conte est fini"
+        ],
+        "explain": "\"Tiuzeni\" = Tell us.",
+        "explainFr": "« Tiuzeni » = Racontez-nous."
+      },
+      {
+        "id": "ny-k7c7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Animals\" in Chichewa?",
+        "questionFr": "Comment dit-on « Animaux » en chichewa ?",
+        "correctAnswer": "Zinyama",
+        "options": [
+          "Chilala",
+          "Zinyama",
+          "Chitsime",
+          "Kukumba"
+        ],
+        "explain": "\"Zinyama\" = Animals.",
+        "explainFr": "« Zinyama » = Animaux."
+      },
+      {
+        "id": "ny-k7c7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Tili tonse\" mean?",
+        "questionFr": "Que veut dire « Tili tonse » ?",
+        "correctAnswer": "The listeners' reply (we are all here)",
+        "options": [
+          "Listen (polite)",
+          "One day",
+          "Once upon a time",
+          "The listeners' reply (we are all here)"
+        ],
+        "correctAnswerFr": "La réponse du public (nous sommes tous là)",
+        "optionsFr": [
+          "Écoutez",
+          "Un jour",
+          "Il était une fois",
+          "La réponse du public (nous sommes tous là)"
+        ],
+        "explain": "\"Tili tonse\" = The listeners' reply (we are all here).",
+        "explainFr": "« Tili tonse » = La réponse du public (nous sommes tous là)."
+      },
+      {
+        "id": "ny-k7c7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Kenako\" mean?",
+        "questionFr": "Que veut dire « Kenako » ?",
+        "correctAnswer": "Then, afterwards",
+        "options": [
+          "Tell us",
+          "Then, afterwards",
+          "The tale is finished",
+          "Yours"
+        ],
+        "correctAnswerFr": "Ensuite, après",
+        "optionsFr": [
+          "Racontez-nous",
+          "Ensuite, après",
+          "Le conte est fini",
+          "La vôtre"
+        ],
+        "explain": "\"Kenako\" = Then, afterwards.",
+        "explainFr": "« Kenako » = Ensuite, après."
+      },
+      {
+        "id": "ny-k7c7-m12",
+        "type": "type-answer",
+        "question": "Type \"To dig\" in Chichewa",
+        "questionFr": "Écris « Creuser » en chichewa",
+        "correctAnswer": "Kukumba",
+        "explain": "\"Kukumba\" = To dig.",
+        "explainFr": "« Kukumba » = Creuser."
+      },
+      {
+        "id": "ny-k7c7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Kuchenjera\" mean?",
+        "questionFr": "Que veut dire « Kuchenjera » ?",
+        "correctAnswer": "Cleverness",
+        "options": [
+          "Lesson, moral",
+          "Together",
+          "Cleverness",
+          "Laziness"
+        ],
+        "correctAnswerFr": "Intelligence, ruse",
+        "optionsFr": [
+          "Leçon, morale",
+          "Ensemble",
+          "Intelligence, ruse",
+          "Paresse"
+        ],
+        "explain": "\"Kuchenjera\" = Cleverness.",
+        "explainFr": "« Kuchenjera » = Intelligence, ruse."
+      },
+      {
+        "id": "ny-k7c7-m14",
+        "type": "type-answer",
+        "question": "Type \"Cleverness\" in Chichewa",
+        "questionFr": "Écris « Intelligence, ruse » en chichewa",
+        "correctAnswer": "Kuchenjera",
+        "explain": "\"Kuchenjera\" = Cleverness.",
+        "explainFr": "« Kuchenjera » = Intelligence, ruse."
+      },
+      {
+        "id": "ny-k7c7-m15",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Tithandizane! Nyamula dengu.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Tithandizane! Nyamula dengu. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Help one another.",
+        "explainFr": "Entraidez-vous.",
+        "act": {
+          "scene": "obi",
+          "line": "Tithandizane! Nyamula dengu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k7c7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"To stick\" in Chichewa?",
+        "questionFr": "Comment dit-on « Coller » en chichewa ?",
+        "correctAnswer": "Kumata",
+        "options": [
+          "Kumata",
+          "Chitsime",
+          "Phula",
+          "Zinyama"
+        ],
+        "explain": "\"Kumata\" = To stick.",
+        "explainFr": "« Kumata » = Coller."
+      },
+      {
+        "id": "ny-k7c7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hare\" in Chichewa?",
+        "questionFr": "Comment dit-on « Lièvre » en chichewa ?",
+        "correctAnswer": "Kalulu",
+        "options": [
+          "Mverani",
+          "Padangokhala",
+          "Kalulu",
+          "Tsiku lina"
+        ],
+        "explain": "\"Kalulu\" = Hare.",
+        "explainFr": "« Kalulu » = Lièvre."
+      },
+      {
+        "id": "ny-k7c7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lesson, moral\" in Chichewa?",
+        "questionFr": "Comment dit-on « Leçon, morale » en chichewa ?",
+        "correctAnswer": "Phunziro",
+        "options": [
+          "Pamodzi",
+          "Kuchenjera",
+          "Phunziro",
+          "Kuthandizana"
+        ],
+        "explain": "\"Phunziro\" = Lesson, moral.",
+        "explainFr": "« Phunziro » = Leçon, morale."
+      },
+      {
+        "id": "ny-k7c7-q20",
+        "type": "multiple-choice",
+        "question": "Agogo: \"Mukudziwa kunena nthano!\" What are you?",
+        "questionFr": "Agogo : « Mukudziwa kunena nthano ! » Que es-tu ?",
+        "correctAnswer": "A good storyteller",
+        "options": [
+          "A good storyteller",
+          "A hare",
+          "A drummer",
+          "A cook"
+        ],
+        "correctAnswerFr": "Un bon conteur",
+        "optionsFr": [
+          "Un bon conteur",
+          "Un lièvre",
+          "Un tambourineur",
+          "Un cuisinier"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Mukudziwa kunena nthano!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-7
+  // <<< new course end
+  // Stage 1, Mission 1: Basic Greetings
+  // Stage 1, Mission 2: Common Phrases
 ];
