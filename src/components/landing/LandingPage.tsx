@@ -19,7 +19,7 @@ export function LandingPage({ hasStarted, onContinue, onSelectLanguage, userProg
     <div className="lp">
       <header className="lp-header">
         <div className="lp-header-left">
-          <img src="/Afroslang.png" className="lp-logo" alt="" />
+          <img src="/logo_glass.webp" className="lp-logo" alt="" />
           <span className="lp-brand">
             54<em>LING</em>
           </span>
