@@ -20,7 +20,7 @@ ReactDOM.createRoot(document.getElementById('root')!).render(
 )
 
 // The loading screen from index.html: gone once the app is up. In the installed app (Capacitor) it stays for one pour
-// (about 3.4 s: "54" drops in, then the pour until "ling" is red) so the logo is seen; on the website it goes as soon as the app has drawn.
+// (about 3.4 s: "54" hops from the box onto LING, then the pour until LING is red) so the logo is seen; on the website it goes as soon as the app has drawn.
 const boot = document.getElementById('boot-loader');
 if (boot) {
   const native = !!(window as unknown as { Capacitor?: { isNativePlatform?: () => boolean } }).Capacitor?.isNativePlatform?.();

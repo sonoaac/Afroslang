@@ -1,7 +1,7 @@
 // ── The logo scroll section under the map (12/16, user) ─────────────────────────────────────────────────────
 // Scrolling plays it: "54" drops onto the carton (squash + bounce, 12/16), the glass carton pours its bissap up the straw into "ling" (frames 1-68), the empty carton
-// spins round to its back (69-96), then the view zooms onto the INGREDIENTS label and the label's text appears as
-// real page text, so it is sharp on every screen. Frames: art/blender/logo_carton_anim.py (pour + spin) ->
+// spins round to its back (69-96), then the INGREDIENTS label grows out of the carton into a real-text card next to
+// the logo (the picture slides aside, never zoomed, so 54LING is never cut off). Frames: art/blender/logo_carton_anim.py (pour + spin) ->
 // public/logo_scroll/NN.webp; the label's box in the last frame: logoScroll.json. Frames load only when the section
 // comes near, and people who turn motion off get the last frame + the text, no scroll play.
 // LINES are PLACEHOLDERS (the user sends the real text later); keep them in step with art/blender/carton_label.py.
@@ -13,7 +13,7 @@ const TITLE = 'INGREDIENTS';
 const LINES = ['54 countries', '15 languages', '147 lessons each', 'real home cooking', 'no sign-in, free'];
 
 const TOTAL = info.pour + info.spin;
-const src = (n: number) => `/logo_scroll/${String(n).padStart(2, '0')}.webp`;
+const src = (n: number) => `/logo_scroll/${String(n).padStart(3, '0')}.webp`;
 const clamp = (v: number, a = 0, b = 1) => Math.min(b, Math.max(a, v));
 const ease = (t: number) => t * t * (3 - 2 * t);
 // share of the scroll for each part
@@ -53,22 +53,39 @@ export function LogoScroll() {
         : p < SPIN_END ? info.pour + Math.round(((p - POUR_END) / (SPIN_END - POUR_END)) * info.spin)
         : TOTAL;
       draw(clamp(n, 1, TOTAL));
-      // the zoom onto the label, then its text as real text
+      // 12/16 user: "on zoom in try not to cut out 54ling texts": the picture is never blown up. It slides aside
+      // (up on a tall screen, left on a wide one) and the label grows out of the carton into a real-text card beside
+      // it (below / to the right), so 54 + LING stay whole on every screen.
       const z = ease(clamp((p - SPIN_END) / (ZOOM_END - SPIN_END)));
-      const box = zoomer.current, lb = info.label;
-      if (box) {
-        const w = box.offsetWidth, h = box.offsetHeight;
-        const s = Math.min((window.innerWidth * 0.86) / (lb.w * w), (vh * 0.7) / (lb.h * h));
-        const k = 1 + (s - 1) * z;
-        const cx = (lb.x + lb.w / 2 - 0.5) * w, cy = (lb.y + lb.h / 2 - 0.5) * h;
-        box.style.transform = `scale(${k}) translate(${-cx * z}px, ${-cy * z}px)`;
-        // the text card is exactly the size of the zoomed label, so it lands right on it
-        if (card.current) { card.current.style.width = `${lb.w * w * s}px`; card.current.style.height = `${lb.h * h * s}px`; }
-      }
-      if (card.current) {
-        const t = clamp((p - (ZOOM_END - 0.05)) / 0.07);
-        card.current.style.opacity = String(t);
-        card.current.style.transform = `translate(-50%, -50%) scale(${0.96 + 0.04 * t})`;
+      const box = zoomer.current, cd = card.current, lb = info.label;
+      if (box && cd) {
+        const vw = window.innerWidth, w = box.offsetWidth, h = box.offsetHeight, gap = 18;
+        const tall = vh > vw * 1.1;
+        const cw = tall ? Math.min(vw * 0.86, 400) : Math.min(380, (vw - w) * 0.9, vw * 0.42);
+        cd.style.width = `${cw}px`;
+        const ch = cd.offsetHeight;
+        // where the picture ends up (its own size may shrink a little if the screen is short) and where the card goes
+        let k = 1, dx = 0, dy = 0, cx: number, cy: number;
+        if (tall) {
+          k = Math.min(1, (vh - ch - gap - 24) / h);
+          const top = (vh - (h * k + gap + ch)) / 2;
+          dy = top - (vh - h * k) / 2;
+          cx = (vw - cw) / 2; cy = top + h * k + gap;
+        } else {
+          k = Math.min(1, (vw - cw - gap - 24) / w);
+          const left = (vw - (w * k + gap + cw)) / 2;
+          dx = left - (vw - w * k) / 2;
+          cx = left + w * k + gap; cy = (vh - ch) / 2;
+        }
+        const kk = 1 + (k - 1) * z;
+        box.style.transform = `translate(${dx * z}px, ${dy * z}px) scale(${kk})`;
+        // the label's spot on screen now: the card starts there, at the label's size, and grows to its place
+        const r = box.getBoundingClientRect(), st = box.parentElement!.getBoundingClientRect();
+        const lx = r.left - st.left + lb.x * r.width, ly = r.top - st.top + lb.y * r.height, lw = lb.w * r.width;
+        const t = ease(clamp((p - SPIN_END - 0.02) / (ZOOM_END - SPIN_END - 0.02)));
+        const sc = (lw / cw) + (1 - lw / cw) * t;
+        cd.style.transform = `translate(${lx + (cx - lx) * t}px, ${ly + (cy - ly) * t}px) scale(${sc})`;
+        cd.style.opacity = String(clamp((p - SPIN_END - 0.01) / 0.03));
       }
     };
     const onScroll = () => { if (!raf) raf = requestAnimationFrame(update); };

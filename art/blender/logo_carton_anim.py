@@ -15,7 +15,7 @@ args = sys.argv[sys.argv.index('--') + 1:]
 OUTD = os.path.abspath(args[0])
 WIDTH = int(args[1]) if len(args) > 1 else 640
 NF = int(args[2]) if len(args) > 2 else 72
-NI = 20          # 12/16 user: "54 is to fall out first" = an intro: 54 drops in from above (squash + bounce), then the pour
+NI = 24          # 12/16 user: the intro: "54" falls out of the juice box onto LING (squash + bounce), then the pour
 MODE = args[3] if len(args) > 3 else 'pour'
 NS = int(args[4]) if len(args) > 4 else 28
 LABEL_JSON = args[5] if len(args) > 5 else ''
@@ -222,10 +222,11 @@ def main():
     bpy.context.view_layer.update()
     hole = RING.matrix_world @ (sum((Vector(c) for c in RING.bound_box), Vector()) / 8)
     # the level drops while it pours (the top disc rides the level)
-    for f, s in ((1, 1.0), (t_pour, 0.97), (t_full, 0.2), (NF, 0.2)):
+    EMPTY_K = 0.025                       # 12/16 check: drunk EMPTY (it was 0.2: a fifth of the bissap stayed in)
+    for f, s in ((1, 1.0), (t_pour, 0.97), (t_full, EMPTY_K), (NF, EMPTY_K)):
         key(liq, 'scale', f, s, 2)
     lv0 = top.location.copy()
-    drop = (h - 0.12) * (1 - 0.2)
+    drop = (h - 0.12) * (1 - EMPTY_K)
     axis = (liq.matrix_world.to_3x3() @ Vector((0, 0, 1))).normalized()        # the carton's own up (it leans)
     lean_dir = Vector((math.sin(TILT), 0, math.cos(TILT)))
     for f, k in ((1, 0.0), (t_pour, 0.03), (t_full, 1.0), (NF, 1.0)):
@@ -237,8 +238,17 @@ def main():
     ling = logo_text('LING', 1.3, (lx, 0, 0.0), mat(LOGO_RED, 0.5), 'Ling', outline=0.032, shadow=0.07)
     lv = [ling.matrix_world @ v.co for v in ling.data.vertices]
     zmin, zmax = min(v.z for v in lv), max(v.z for v in lv)
-    lvl = [v for v in lv if v.x < lx + 0.45 and v.z > zmax - 0.25]        # the top of the L's upright
-    ltop = Vector(((min(v.x for v in lvl) + max(v.x for v in lvl)) / 2, 0, max(v.z for v in lvl) - 0.03))
+    # the pour lands on the top of the I (the 54 sits over the L, like the header logo): the tops of the letters,
+    # split where there is a gap in x; the 2nd group is the I
+    tops = sorted(v.x for v in lv if v.z > zmax - 0.2)
+    groups, cur = [], [tops[0]]
+    for x in tops[1:]:
+        if x - cur[-1] > 0.05:
+            groups.append(cur); cur = []
+        cur.append(x)
+    groups.append(cur)
+    gi = groups[1] if len(groups) > 1 else groups[0]
+    ltop = Vector(((gi[0] + gi[-1]) / 2, 0, zmax - 0.03))
     ling.data.materials[0] = fill_mat([(1, zmin - 0.05), (t_pour + 4, zmin - 0.05), (t_full, zmax + 0.05), (NF, zmax + 0.05)])
 
     # ── the straw (clear, so the bissap shows rising inside) and the pour ────────────────────
@@ -277,6 +287,14 @@ def main():
     cam = sc.camera
     inv = cam.matrix_world.inverted()
     loc = [inv @ (o.matrix_world @ Vector(c)) for o in ui.PARTS if o.type == 'MESH' for c in o.bound_box]
+    # 12/16 check: also fit the carton turned half round (the spin), or its straw ran off the left edge; pour and spin
+    # frames must share this framing, so it is done in both modes
+    cc = sum((o.matrix_world.translation for o in ui.PARTS if o.name.startswith('Juice_Carton')), Vector())
+    for o in ui.PARTS[n0:]:
+        if o.type == 'MESH' and not o.name.startswith(('Ling', 'Print_54')):
+            for c in o.bound_box:
+                w_ = o.matrix_world @ Vector(c)
+                loc.append(inv @ Vector((2 * cc.x - w_.x, 2 * cc.y - w_.y, w_.z)))
     xs, ys = [p.x for p in loc], [p.y for p in loc]
     span = max(max(xs) - min(xs), max(ys) - min(ys)) * 1.08
     cam.data.ortho_scale = span
@@ -302,20 +320,34 @@ def main():
     L0, S0 = p54.location.copy(), p54.scale.copy()
     xax = (p54.matrix_world.to_3x3() @ Vector((1, 0, 0))).normalized()
     w54 = max(v.co.x for v in p54.data.vertices) - min(v.co.x for v in p54.data.vertices)
-    HGT = 2.6
-    # (height above its spot, width stretch, height stretch) per frame; local y = up for the standing text
-    def drop(f):
-        if f <= 11:
-            t = (f - 1) / 10
-            sy = 1.0 + 0.14 * max(0.0, (t - 0.55) / 0.45)            # stretches as it speeds up
-            return HGT * (1 - t * t), 1 / math.sqrt(sy), sy
-        hop = {12: (0, 1.26, 0.70), 13: (0.07, 0.93, 1.12), 14: (0.13, 0.98, 1.04), 15: (0.15, 1, 1),
-               16: (0.10, 1, 1), 17: (0, 1.08, 0.9), 18: (0, 0.98, 1.03), 19: (0, 1.01, 0.99)}
-        return hop.get(f, (0, 1, 1))
-    for f in range(1, NI + 1):
-        z, sx, sy = drop(f)
+    # 12/16 user: "54 is to be on the juice box on start, it falls out on top of LING as the logo texts is": 54 sits
+    # on the box, crouches, hops off in an arc and lands on top of LING like the header lockup (.lp-brand: 54 up-left,
+    # tilted, its "4" over the start of LING), squash + bounce; it stays there (the pour lands on the I, not the L).
+    cos14 = math.cos(math.radians(14))
+    T = Vector((lx + 0.62 - w54 * cos14, L0.y, zmax + 0.22))   # "54" stands in front of LING and the camera looks a little down, so it is set higher than it shows
+    FLY0, FLY1 = 6, 15                     # in the air from frame 6 to 15
+    def pose(f):
+        """(position, width stretch, height stretch) at frame f"""
+        if f <= 3:
+            return L0, 1, 1
+        if f < FLY0:                       # crouch before the jump
+            k = {4: (1.06, 0.9), 5: (1.12, 0.8)}[f]
+            return L0, k[0], k[1]
+        if f <= FLY1:
+            t = (f - FLY0) / (FLY1 - FLY0)
+            p = L0.lerp(T, t) + Vector((0, 0, 0.75 * 4 * t * (1 - t)))     # an arc up and over
+            sy = 1.12 if t < 0.25 or t > 0.7 else 1.0                       # stretched leaving and coming in
+            return p, 1 / math.sqrt(sy), sy
+        hop = {16: (0, 1.26, 0.70), 17: (0.06, 0.93, 1.12), 18: (0.1, 0.98, 1.04), 19: (0.11, 1, 1),
+               20: (0.07, 1, 1), 21: (0, 1.08, 0.9), 22: (0, 0.98, 1.03), 23: (0, 1.01, 0.99)}
+        z, sx, sy = hop.get(f, (0, 1, 1))
+        return T + Vector((0, 0, z)), sx, sy
+    for f in range(1, END + 1):
+        if f > NI and f % 8:
+            continue                       # after the landing it just stays (a few keys hold it)
+        pos, sx, sy = pose(min(f, NI + 1))
         p54.scale = (S0.x * sx, S0.y * sy, S0.z)
-        p54.location = L0 + Vector((0, 0, z)) - xax * (w54 * (sx - 1) / 2)      # squash about its middle, feet down
+        p54.location = pos - xax * (w54 * (sx - 1) / 2)      # squash about its middle, feet down
         p54.keyframe_insert('location', frame=f); p54.keyframe_insert('scale', frame=f)
     # "ling" squashes a little where the pour lands on it, and springs back
     hit = t_pour + 5 + NI
@@ -332,7 +364,7 @@ def main():
         piv.location = (c.x, c.y, 0)
         bpy.context.view_layer.update()
         sc.frame_set(END)                       # freeze everything at the end of the pour, then hang it on the pivot
-        for o in carton_parts + straw_parts + [inside]:
+        for o in [o for o in carton_parts if not o.name.startswith('Print_54')] + straw_parts + [inside]:   # 54 is on LING now
             mw = o.matrix_world.copy()
             if o.animation_data:
                 o.animation_data_clear()
