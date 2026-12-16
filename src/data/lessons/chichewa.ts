@@ -39946,6 +39946,7669 @@ export const chichewaLessons: Lesson[] = [
     ]
   },
   // <<< stage-5
+  // >>> stage-6 (art/lessons/chichewa_stage6.py)
+  {
+    "id": "ny-k6a-1",
+    "stageId": "chichewa-stage-6",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Tiphike! Cooking with Amayi",
+    "titleFr": "Tiphike ! Cuisiner avec Amayi",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k6a1-q1",
+        "type": "multiple-choice",
+        "question": "Chikondi is in Amayi's kitchen: \"Bwera, tiphike!\" What does she say?",
+        "questionFr": "Chikondi est dans la cuisine d'Amayi : « Bwera, tiphike ! » Que dit-elle ?",
+        "correctAnswer": "Come, let's cook!",
+        "options": [
+          "Come, let's cook!",
+          "Come, let's go to school!",
+          "Come, let's dance!",
+          "Come, let's sleep!"
+        ],
+        "correctAnswerFr": "Viens, cuisinons !",
+        "optionsFr": [
+          "Viens, cuisinons !",
+          "Viens, allons à l'école !",
+          "Viens, dansons !",
+          "Viens, dormons !"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Bwera, tiphike!",
+          "wave": true,
+          "reply": "Chabwino!"
+        }
+      },
+      {
+        "id": "ny-k6a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kuphika\" mean?",
+        "questionFr": "Que veut dire « Kuphika » ?",
+        "correctAnswer": "To cook",
+        "options": [
+          "To cook",
+          "On the table",
+          "On the fire",
+          "Pot"
+        ],
+        "correctAnswerFr": "Cuisiner",
+        "optionsFr": [
+          "Cuisiner",
+          "Sur la table",
+          "Sur le feu",
+          "Marmite"
+        ],
+        "explain": "\"Kuphika\" = To cook.",
+        "explainFr": "« Kuphika » = Cuisiner."
+      },
+      {
+        "id": "ny-k6a1-q3",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Ika nkhuni pamoto.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Ika nkhuni pamoto. »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the firewood in the fire",
+          "Put the salt in the fire",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le bois dans le feu",
+          "Mets le sel dans le feu",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "\"Ika ... pamoto\" = put on the fire.",
+        "explainFr": "« Ika ... pamoto » = mets sur le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ika nkhuni pamoto.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ny-k6a1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Pamoto\" mean?",
+        "questionFr": "Que veut dire « Pamoto » ?",
+        "correctAnswer": "On the fire",
+        "options": [
+          "On the fire",
+          "To cook",
+          "Pot",
+          "Stir (nsima)"
+        ],
+        "correctAnswerFr": "Sur le feu",
+        "optionsFr": [
+          "Sur le feu",
+          "Cuisiner",
+          "Marmite",
+          "Remue (la nsima)"
+        ],
+        "explain": "\"Moto\" = fire, \"pa-\" = on.",
+        "explainFr": "« Moto » = feu, « pa- » = sur."
+      },
+      {
+        "id": "ny-k6a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Takasa\" mean?",
+        "questionFr": "Que veut dire « Takasa » ?",
+        "correctAnswer": "Stir (nsima)",
+        "options": [
+          "Stir (nsima)",
+          "On the fire",
+          "On the table",
+          "Pour"
+        ],
+        "correctAnswerFr": "Remue (la nsima)",
+        "optionsFr": [
+          "Remue (la nsima)",
+          "Sur le feu",
+          "Sur la table",
+          "Verse"
+        ],
+        "explain": "\"Kutakasa\" = to stir nsima: it is stirred hard with a flat wooden spoon (mthiko).",
+        "explainFr": "« Kutakasa » = remuer la nsima : on la remue fort avec une cuillère en bois plate (mthiko)."
+      },
+      {
+        "id": "ny-k6a1-q6",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Thira mchere mu mphika.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Thira mchere mu mphika. »",
+        "correctAnswer": "Put the salt in the soup",
+        "options": [
+          "Put the salt in the soup",
+          "Put the salt in the fire",
+          "Put the salt on the table",
+          "Put the pepper in the soup"
+        ],
+        "correctAnswerFr": "Mets le sel dans la soupe",
+        "optionsFr": [
+          "Mets le sel dans la soupe",
+          "Mets le sel dans le feu",
+          "Mets le sel sur la table",
+          "Mets le piment dans la soupe"
+        ],
+        "explain": "\"Thira ... mu mphika\" = pour into the pot.",
+        "explainFr": "« Thira ... mu mphika » = verse dans la marmite.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Thira mchere mu mphika.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ny-k6a1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Mphika\" mean?",
+        "questionFr": "Que veut dire « Mphika » ?",
+        "correctAnswer": "Pot",
+        "options": [
+          "On the fire",
+          "To cook",
+          "Pot",
+          "On the table"
+        ],
+        "correctAnswerFr": "Marmite",
+        "optionsFr": [
+          "Sur le feu",
+          "Cuisiner",
+          "Marmite",
+          "Sur la table"
+        ],
+        "explain": "\"Mphika\" = Pot.",
+        "explainFr": "« Mphika » = Marmite."
+      },
+      {
+        "id": "ny-k6a1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Thira\" mean?",
+        "questionFr": "Que veut dire « Thira » ?",
+        "correctAnswer": "Pour",
+        "options": [
+          "On the table",
+          "Stir (nsima)",
+          "Pour",
+          "On the fire"
+        ],
+        "correctAnswerFr": "Verse",
+        "optionsFr": [
+          "Sur la table",
+          "Remue (la nsima)",
+          "Verse",
+          "Sur le feu"
+        ],
+        "explain": "\"Thira\" = Pour.",
+        "explainFr": "« Thira » = Verse."
+      },
+      {
+        "id": "ny-k6a1-q9",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Ika tsabola mu mphika.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Ika tsabola mu mphika. »",
+        "correctAnswer": "Put the pepper in the soup",
+        "options": [
+          "Put the firewood in the fire",
+          "Put the salt in the soup",
+          "Put the pepper in the soup",
+          "Put the pepper in the fire"
+        ],
+        "correctAnswerFr": "Mets le piment dans la soupe",
+        "optionsFr": [
+          "Mets le bois dans le feu",
+          "Mets le sel dans la soupe",
+          "Mets le piment dans la soupe",
+          "Mets le piment dans le feu"
+        ],
+        "explain": "Pepper into the pot.",
+        "explainFr": "Le piment dans la marmite.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ika tsabola mu mphika.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ny-k6a1-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Pa tebulo\" mean?",
+        "questionFr": "Que veut dire « Pa tebulo » ?",
+        "correctAnswer": "On the table",
+        "options": [
+          "Pour",
+          "On the table",
+          "Pot",
+          "Stir (nsima)"
+        ],
+        "correctAnswerFr": "Sur la table",
+        "optionsFr": [
+          "Verse",
+          "Sur la table",
+          "Marmite",
+          "Remue (la nsima)"
+        ],
+        "explain": "\"Pa tebulo\" = On the table.",
+        "explainFr": "« Pa tebulo » = Sur la table."
+      },
+      {
+        "id": "ny-k6a1-q11",
+        "type": "type-answer",
+        "question": "Type \"To cook\" in Chichewa",
+        "questionFr": "Écris « Cuisiner » en chichewa",
+        "correctAnswer": "Kuphika",
+        "explain": "\"Kuphika\" = To cook.",
+        "explainFr": "« Kuphika » = Cuisiner."
+      },
+      {
+        "id": "ny-k6a1-q12",
+        "type": "multiple-choice",
+        "question": "Amayi says \"Takasa nsima.\" What do you do?",
+        "questionFr": "Amayi dit « Takasa nsima. » Que fais-tu ?",
+        "correctAnswer": "Stir the nsima",
+        "options": [
+          "Stir the nsima",
+          "Drink the nsima",
+          "Throw the nsima",
+          "Sell the nsima"
+        ],
+        "correctAnswerFr": "Remuer la nsima",
+        "optionsFr": [
+          "Remuer la nsima",
+          "Boire la nsima",
+          "Jeter la nsima",
+          "Vendre la nsima"
+        ]
+      },
+      {
+        "id": "ny-k6a1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pot\" in Chichewa?",
+        "questionFr": "Comment dit-on « Marmite » en chichewa ?",
+        "correctAnswer": "Mphika",
+        "options": [
+          "Pamoto",
+          "Pa tebulo",
+          "Kuphika",
+          "Mphika"
+        ],
+        "explain": "\"Mphika\" = Pot.",
+        "explainFr": "« Mphika » = Marmite."
+      },
+      {
+        "id": "ny-k6a1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stir (nsima)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Remue (la nsima) » en chichewa ?",
+        "correctAnswer": "Takasa",
+        "options": [
+          "Takasa",
+          "Pa tebulo",
+          "Mphika",
+          "Pamoto"
+        ],
+        "explain": "\"Kutakasa\" = to stir nsima: it is stirred hard with a flat wooden spoon (mthiko).",
+        "explainFr": "« Kutakasa » = remuer la nsima : on la remue fort avec une cuillère en bois plate (mthiko)."
+      },
+      {
+        "id": "ny-k6a1-q15",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Ika mbale pa tebulo.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Ika mbale pa tebulo. »",
+        "correctAnswer": "Put the plates on the table",
+        "options": [
+          "Put the salt on the table",
+          "Put the pepper on the table",
+          "Put the plates in the fire",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets les assiettes sur la table",
+        "optionsFr": [
+          "Mets le sel sur la table",
+          "Mets le piment sur la table",
+          "Mets les assiettes dans le feu",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "Plates on the table.",
+        "explainFr": "Les assiettes sur la table.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ika mbale pa tebulo.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ny-k6a1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"On the fire\" in Chichewa?",
+        "questionFr": "Comment dit-on « Sur le feu » en chichewa ?",
+        "correctAnswer": "Pamoto",
+        "options": [
+          "Mphika",
+          "Thira",
+          "Pamoto",
+          "Pa tebulo"
+        ],
+        "explain": "\"Moto\" = fire, \"pa-\" = on.",
+        "explainFr": "« Moto » = feu, « pa- » = sur."
+      },
+      {
+        "id": "ny-k6a1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pour\" in Chichewa?",
+        "questionFr": "Comment dit-on « Verse » en chichewa ?",
+        "correctAnswer": "Thira",
+        "options": [
+          "Takasa",
+          "Pa tebulo",
+          "Mphika",
+          "Thira"
+        ],
+        "explain": "\"Thira\" = Pour.",
+        "explainFr": "« Thira » = Verse."
+      },
+      {
+        "id": "ny-k6a1-q18",
+        "type": "multiple-choice",
+        "question": "Chikondi asks: \"Tili anthu atatu. Ndibweretsereni mbale zitatu.\" Give the right number.",
+        "questionFr": "Chikondi demande : « Tili anthu atatu. Ndibweretsereni mbale zitatu. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three people, three plates (\"mbale zitatu\").",
+        "explainFr": "Trois personnes, trois assiettes (« mbale zitatu »).",
+        "act": {
+          "scene": "kitchen",
+          "line": "Tili anthu atatu. Ndibweretsereni mbale zitatu.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "ny-k6a1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"To cook\" in Chichewa?",
+        "questionFr": "Comment dit-on « Cuisiner » en chichewa ?",
+        "correctAnswer": "Kuphika",
+        "options": [
+          "Kuphika",
+          "Mphika",
+          "Pamoto",
+          "Takasa"
+        ],
+        "explain": "\"Kuphika\" = To cook.",
+        "explainFr": "« Kuphika » = Cuisiner."
+      },
+      {
+        "id": "ny-k6a1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"On the table\" in Chichewa?",
+        "questionFr": "Comment dit-on « Sur la table » en chichewa ?",
+        "correctAnswer": "Pa tebulo",
+        "options": [
+          "Kuphika",
+          "Pa tebulo",
+          "Mphika",
+          "Takasa"
+        ],
+        "explain": "\"Pa tebulo\" = On the table.",
+        "explainFr": "« Pa tebulo » = Sur la table."
+      }
+    ]
+  },
+  {
+    "id": "ny-k6a-2",
+    "stageId": "chichewa-stage-6",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Ndili ndi njala: hungry, thirsty, full",
+    "titleFr": "Ndili ndi njala : faim, soif, rassasié",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k6a2-q1",
+        "type": "multiple-choice",
+        "question": "Kondwani holds his belly: \"Ndili ndi njala!\" What does he need?",
+        "questionFr": "Kondwani se tient le ventre : « Ndili ndi njala ! » De quoi a-t-il besoin ?",
+        "correctAnswer": "Food",
+        "options": [
+          "Food",
+          "Water",
+          "Sleep",
+          "Money"
+        ],
+        "correctAnswerFr": "De la nourriture",
+        "optionsFr": [
+          "De la nourriture",
+          "De l'eau",
+          "Dormir",
+          "De l'argent"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Ndili ndi njala!"
+        }
+      },
+      {
+        "id": "ny-k6a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ndili ndi njala\" mean?",
+        "questionFr": "Que veut dire « Ndili ndi njala » ?",
+        "correctAnswer": "I am hungry",
+        "options": [
+          "To drink",
+          "I am tired",
+          "I am thirsty",
+          "I am hungry"
+        ],
+        "correctAnswerFr": "J'ai faim",
+        "optionsFr": [
+          "Boire",
+          "Je suis fatigué",
+          "J'ai soif",
+          "J'ai faim"
+        ],
+        "explain": "\"Ndili ndi njala\" = I am with hunger.",
+        "explainFr": "« Ndili ndi njala » = je suis avec la faim."
+      },
+      {
+        "id": "ny-k6a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ndili ndi ludzu\" mean?",
+        "questionFr": "Que veut dire « Ndili ndi ludzu » ?",
+        "correctAnswer": "I am thirsty",
+        "options": [
+          "I am tired",
+          "I am full",
+          "To eat",
+          "I am thirsty"
+        ],
+        "correctAnswerFr": "J'ai soif",
+        "optionsFr": [
+          "Je suis fatigué",
+          "J'ai assez mangé",
+          "Manger",
+          "J'ai soif"
+        ],
+        "explain": "\"Ndili ndi ludzu\" = I am thirsty.",
+        "explainFr": "« Ndili ndi ludzu » = J'ai soif."
+      },
+      {
+        "id": "ny-k6a2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ndakhuta\" mean?",
+        "questionFr": "Que veut dire « Ndakhuta » ?",
+        "correctAnswer": "I am full",
+        "options": [
+          "I am full",
+          "To drink",
+          "To eat",
+          "I am thirsty"
+        ],
+        "correctAnswerFr": "J'ai assez mangé",
+        "optionsFr": [
+          "J'ai assez mangé",
+          "Boire",
+          "Manger",
+          "J'ai soif"
+        ],
+        "explain": "\"Ndakhuta\" = I am satisfied, full.",
+        "explainFr": "« Ndakhuta » = je suis rassasié."
+      },
+      {
+        "id": "ny-k6a2-q5",
+        "type": "multiple-choice",
+        "question": "Do what Kondwani asks: \"Ndili ndi ludzu. Ndibweretsereni madzi.\"",
+        "questionFr": "Fais ce que demande Kondwani : « Ndili ndi ludzu. Ndibweretsereni madzi. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "\"Ndili ndi ludzu\" = I am thirsty.",
+        "explainFr": "« Ndili ndi ludzu » = j'ai soif.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndili ndi ludzu. Ndibweretsereni madzi.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ny-k6a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ndatopa\" mean?",
+        "questionFr": "Que veut dire « Ndatopa » ?",
+        "correctAnswer": "I am tired",
+        "options": [
+          "I am full",
+          "I am hungry",
+          "I am thirsty",
+          "I am tired"
+        ],
+        "correctAnswerFr": "Je suis fatigué",
+        "optionsFr": [
+          "J'ai assez mangé",
+          "J'ai faim",
+          "J'ai soif",
+          "Je suis fatigué"
+        ],
+        "explain": "\"Ndatopa\" = I am tired.",
+        "explainFr": "« Ndatopa » = Je suis fatigué."
+      },
+      {
+        "id": "ny-k6a2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Kudya\" mean?",
+        "questionFr": "Que veut dire « Kudya » ?",
+        "correctAnswer": "To eat",
+        "options": [
+          "I am hungry",
+          "To drink",
+          "I am full",
+          "To eat"
+        ],
+        "correctAnswerFr": "Manger",
+        "optionsFr": [
+          "J'ai faim",
+          "Boire",
+          "J'ai assez mangé",
+          "Manger"
+        ],
+        "explain": "\"Kudya\" = To eat.",
+        "explainFr": "« Kudya » = Manger."
+      },
+      {
+        "id": "ny-k6a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kumwa\" mean?",
+        "questionFr": "Que veut dire « Kumwa » ?",
+        "correctAnswer": "To drink",
+        "options": [
+          "To eat",
+          "I am hungry",
+          "I am full",
+          "To drink"
+        ],
+        "correctAnswerFr": "Boire",
+        "optionsFr": [
+          "Manger",
+          "J'ai faim",
+          "J'ai assez mangé",
+          "Boire"
+        ],
+        "explain": "\"Kumwa\" = To drink.",
+        "explainFr": "« Kumwa » = Boire."
+      },
+      {
+        "id": "ny-k6a2-q9",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Kodi mimba yanu yakhuta? Ndionetseni.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Kodi mimba yanu yakhuta? Ndionetseni. »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "\"Yakhuta\" = it is full: show your belly.",
+        "explainFr": "« Yakhuta » = il est plein : montre ton ventre.",
+        "act": {
+          "scene": "body",
+          "line": "Kodi mimba yanu yakhuta? Ndionetseni.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k6a2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am tired\" in Chichewa?",
+        "questionFr": "Comment dit-on « Je suis fatigué » en chichewa ?",
+        "correctAnswer": "Ndatopa",
+        "options": [
+          "Kumwa",
+          "Ndatopa",
+          "Ndakhuta",
+          "Ndili ndi ludzu"
+        ],
+        "explain": "\"Ndatopa\" = I am tired.",
+        "explainFr": "« Ndatopa » = Je suis fatigué."
+      },
+      {
+        "id": "ny-k6a2-q11",
+        "type": "type-answer",
+        "question": "Type \"I am full\" in Chichewa",
+        "questionFr": "Écris « J'ai assez mangé » en chichewa",
+        "correctAnswer": "Ndakhuta",
+        "explain": "\"Ndakhuta\" = I am satisfied, full.",
+        "explainFr": "« Ndakhuta » = je suis rassasié."
+      },
+      {
+        "id": "ny-k6a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am hungry\" in Chichewa?",
+        "questionFr": "Comment dit-on « J'ai faim » en chichewa ?",
+        "correctAnswer": "Ndili ndi njala",
+        "options": [
+          "Ndili ndi ludzu",
+          "Kumwa",
+          "Ndili ndi njala",
+          "Ndatopa"
+        ],
+        "explain": "\"Ndili ndi njala\" = I am with hunger.",
+        "explainFr": "« Ndili ndi njala » = je suis avec la faim."
+      },
+      {
+        "id": "ny-k6a2-q13",
+        "type": "multiple-choice",
+        "question": "Amayi offers more nsima. You are full. What do you say?",
+        "questionFr": "Amayi propose encore de la nsima. Tu as assez mangé. Que dis-tu ?",
+        "correctAnswer": "Ayi, ndakhuta, zikomo",
+        "options": [
+          "Ayi, ndakhuta, zikomo",
+          "Inde, ndili ndi njala",
+          "Ndili ndi ludzu",
+          "Ndatopa"
+        ]
+      },
+      {
+        "id": "ny-k6a2-q14",
+        "type": "type-answer",
+        "question": "Type \"I am hungry\" in Chichewa",
+        "questionFr": "Écris « J'ai faim » en chichewa",
+        "correctAnswer": "Ndili ndi njala",
+        "explain": "\"Ndili ndi njala\" = I am with hunger.",
+        "explainFr": "« Ndili ndi njala » = je suis avec la faim."
+      },
+      {
+        "id": "ny-k6a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am full\" in Chichewa?",
+        "questionFr": "Comment dit-on « J'ai assez mangé » en chichewa ?",
+        "correctAnswer": "Ndakhuta",
+        "options": [
+          "Kudya",
+          "Ndakhuta",
+          "Ndatopa",
+          "Ndili ndi njala"
+        ],
+        "explain": "\"Ndakhuta\" = I am satisfied, full.",
+        "explainFr": "« Ndakhuta » = je suis rassasié."
+      },
+      {
+        "id": "ny-k6a2-q16",
+        "type": "type-answer",
+        "question": "Type \"I am thirsty\" in Chichewa",
+        "questionFr": "Écris « J'ai soif » en chichewa",
+        "correctAnswer": "Ndili ndi ludzu",
+        "explain": "\"Ndili ndi ludzu\" = I am thirsty.",
+        "explainFr": "« Ndili ndi ludzu » = J'ai soif."
+      },
+      {
+        "id": "ny-k6a2-q17",
+        "type": "type-answer",
+        "question": "Say you are hungry.",
+        "questionFr": "Dis que tu as faim.",
+        "correctAnswer": "Ndili ndi njala"
+      },
+      {
+        "id": "ny-k6a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"To drink\" in Chichewa?",
+        "questionFr": "Comment dit-on « Boire » en chichewa ?",
+        "correctAnswer": "Kumwa",
+        "options": [
+          "Ndili ndi njala",
+          "Kumwa",
+          "Ndakhuta",
+          "Ndatopa"
+        ],
+        "explain": "\"Kumwa\" = To drink.",
+        "explainFr": "« Kumwa » = Boire."
+      },
+      {
+        "id": "ny-k6a2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am thirsty\" in Chichewa?",
+        "questionFr": "Comment dit-on « J'ai soif » en chichewa ?",
+        "correctAnswer": "Ndili ndi ludzu",
+        "options": [
+          "Kumwa",
+          "Ndakhuta",
+          "Ndili ndi ludzu",
+          "Kudya"
+        ],
+        "explain": "\"Ndili ndi ludzu\" = I am thirsty.",
+        "explainFr": "« Ndili ndi ludzu » = J'ai soif."
+      },
+      {
+        "id": "ny-k6a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"To eat\" in Chichewa?",
+        "questionFr": "Comment dit-on « Manger » en chichewa ?",
+        "correctAnswer": "Kudya",
+        "options": [
+          "Kumwa",
+          "Kudya",
+          "Ndakhuta",
+          "Ndili ndi ludzu"
+        ],
+        "explain": "\"Kudya\" = To eat.",
+        "explainFr": "« Kudya » = Manger."
+      }
+    ]
+  },
+  {
+    "id": "ny-k6a-3",
+    "stageId": "chichewa-stage-6",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Nsima, nsinjiro, chambo: Malawian food",
+    "titleFr": "Nsima, nsinjiro, chambo : la cuisine du Malawi",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k6a3-q1",
+        "type": "multiple-choice",
+        "question": "Amayi stirs maize flour into boiling water until it is thick. Which dish is she making?",
+        "questionFr": "Amayi remue de la farine de maïs dans l'eau bouillante jusqu'à ce que ce soit épais. Quel plat prépare-t-elle ?",
+        "correctAnswer": "Nsima",
+        "options": [
+          "Nsima",
+          "Nsinjiro",
+          "Nyama",
+          "Chambo"
+        ]
+      },
+      {
+        "id": "ny-k6a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Nsima\" mean?",
+        "questionFr": "Que veut dire « Nsima » ?",
+        "correctAnswer": "Maize porridge",
+        "options": [
+          "Mortar",
+          "Chambo fish",
+          "Maize porridge",
+          "Chicken"
+        ],
+        "correctAnswerFr": "Bouillie de maïs",
+        "optionsFr": [
+          "Mortier",
+          "Poisson chambo",
+          "Bouillie de maïs",
+          "Poulet"
+        ],
+        "explain": "\"Nsima\" = thick maize porridge, eaten every day with the fingers and a relish (ndiwo).",
+        "explainFr": "« Nsima » = bouillie épaisse de maïs, mangée chaque jour avec les doigts et une sauce (ndiwo)."
+      },
+      {
+        "id": "ny-k6a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Nsinjiro\" mean?",
+        "questionFr": "Que veut dire « Nsinjiro » ?",
+        "correctAnswer": "Ground groundnuts",
+        "options": [
+          "Ground groundnuts",
+          "Meat",
+          "Mortar",
+          "Chambo fish"
+        ],
+        "correctAnswerFr": "Arachides moulues",
+        "optionsFr": [
+          "Arachides moulues",
+          "Viande",
+          "Mortier",
+          "Poisson chambo"
+        ],
+        "explain": "\"Nsinjiro\" = pounded groundnut flour: greens are cooked \"ndi nsinjiro\".",
+        "explainFr": "« Nsinjiro » = farine d'arachides pilées : les légumes se cuisent « ndi nsinjiro »."
+      },
+      {
+        "id": "ny-k6a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Nyama\" mean?",
+        "questionFr": "Que veut dire « Nyama » ?",
+        "correctAnswer": "Meat",
+        "options": [
+          "Chambo fish",
+          "Mortar",
+          "Maize porridge",
+          "Meat"
+        ],
+        "correctAnswerFr": "Viande",
+        "optionsFr": [
+          "Poisson chambo",
+          "Mortier",
+          "Bouillie de maïs",
+          "Viande"
+        ],
+        "explain": "\"Nyama\" = Meat.",
+        "explainFr": "« Nyama » = Viande."
+      },
+      {
+        "id": "ny-k6a3-q5",
+        "type": "multiple-choice",
+        "question": "Which is made from pounded groundnuts?",
+        "questionFr": "Lequel est fait d'arachides pilées ?",
+        "correctAnswer": "Nsinjiro",
+        "options": [
+          "Nsinjiro",
+          "Nsima",
+          "Nyama",
+          "Mtondo"
+        ]
+      },
+      {
+        "id": "ny-k6a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Nkhuku\" mean?",
+        "questionFr": "Que veut dire « Nkhuku » ?",
+        "correctAnswer": "Chicken",
+        "options": [
+          "Meat",
+          "Maize porridge",
+          "Chicken",
+          "Chambo fish"
+        ],
+        "correctAnswerFr": "Poulet",
+        "optionsFr": [
+          "Viande",
+          "Bouillie de maïs",
+          "Poulet",
+          "Poisson chambo"
+        ],
+        "explain": "\"Nkhuku\" = Chicken.",
+        "explainFr": "« Nkhuku » = Poulet."
+      },
+      {
+        "id": "ny-k6a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Chambo\" mean?",
+        "questionFr": "Que veut dire « Chambo » ?",
+        "correctAnswer": "Chambo fish",
+        "options": [
+          "Mortar",
+          "Chambo fish",
+          "Chicken",
+          "Meat"
+        ],
+        "correctAnswerFr": "Poisson chambo",
+        "optionsFr": [
+          "Mortier",
+          "Poisson chambo",
+          "Poulet",
+          "Viande"
+        ],
+        "explain": "\"Chambo\" = the famous fish of Lake Malawi, fried or grilled with nsima.",
+        "explainFr": "« Chambo » = le célèbre poisson du lac Malawi, frit ou grillé avec la nsima."
+      },
+      {
+        "id": "ny-k6a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Mtondo\" mean?",
+        "questionFr": "Que veut dire « Mtondo » ?",
+        "correctAnswer": "Mortar",
+        "options": [
+          "Meat",
+          "Maize porridge",
+          "Ground groundnuts",
+          "Mortar"
+        ],
+        "correctAnswerFr": "Mortier",
+        "optionsFr": [
+          "Viande",
+          "Bouillie de maïs",
+          "Arachides moulues",
+          "Mortier"
+        ],
+        "explain": "\"Mtondo\" = Mortar.",
+        "explainFr": "« Mtondo » = Mortier."
+      },
+      {
+        "id": "ny-k6a3-q9",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Ndibweretsereni nyama.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Ndibweretsereni nyama. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Nyama\" = meat: bring the food.",
+        "explainFr": "« Nyama » = viande : apporte le repas.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndibweretsereni nyama.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k6a3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ground groundnuts\" in Chichewa?",
+        "questionFr": "Comment dit-on « Arachides moulues » en chichewa ?",
+        "correctAnswer": "Nsinjiro",
+        "options": [
+          "Chambo",
+          "Nsima",
+          "Nkhuku",
+          "Nsinjiro"
+        ],
+        "explain": "\"Nsinjiro\" = pounded groundnut flour: greens are cooked \"ndi nsinjiro\".",
+        "explainFr": "« Nsinjiro » = farine d'arachides pilées : les légumes se cuisent « ndi nsinjiro »."
+      },
+      {
+        "id": "ny-k6a3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chicken\" in Chichewa?",
+        "questionFr": "Comment dit-on « Poulet » en chichewa ?",
+        "correctAnswer": "Nkhuku",
+        "options": [
+          "Nkhuku",
+          "Nsinjiro",
+          "Chambo",
+          "Nsima"
+        ],
+        "explain": "\"Nkhuku\" = Chicken.",
+        "explainFr": "« Nkhuku » = Poulet."
+      },
+      {
+        "id": "ny-k6a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Maize porridge\" in Chichewa?",
+        "questionFr": "Comment dit-on « Bouillie de maïs » en chichewa ?",
+        "correctAnswer": "Nsima",
+        "options": [
+          "Mtondo",
+          "Nsima",
+          "Nsinjiro",
+          "Nkhuku"
+        ],
+        "explain": "\"Nsima\" = thick maize porridge, eaten every day with the fingers and a relish (ndiwo).",
+        "explainFr": "« Nsima » = bouillie épaisse de maïs, mangée chaque jour avec les doigts et une sauce (ndiwo)."
+      },
+      {
+        "id": "ny-k6a3-q13",
+        "type": "multiple-choice",
+        "question": "A fish from Lake Malawi, grilled and eaten with nsima. What is it?",
+        "questionFr": "Un poisson du lac Malawi, grillé et mangé avec la nsima. Qu'est-ce que c'est ?",
+        "correctAnswer": "Chambo",
+        "options": [
+          "Chambo",
+          "Nsima",
+          "Ndiwo",
+          "Nyama"
+        ]
+      },
+      {
+        "id": "ny-k6a3-q14",
+        "type": "type-answer",
+        "question": "Type \"Maize porridge\" in Chichewa",
+        "questionFr": "Écris « Bouillie de maïs » en chichewa",
+        "correctAnswer": "Nsima",
+        "explain": "\"Nsima\" = thick maize porridge, eaten every day with the fingers and a relish (ndiwo).",
+        "explainFr": "« Nsima » = bouillie épaisse de maïs, mangée chaque jour avec les doigts et une sauce (ndiwo)."
+      },
+      {
+        "id": "ny-k6a3-q15",
+        "type": "type-answer",
+        "question": "Type \"Meat\" in Chichewa",
+        "questionFr": "Écris « Viande » en chichewa",
+        "correctAnswer": "Nyama",
+        "explain": "\"Nyama\" = Meat.",
+        "explainFr": "« Nyama » = Viande."
+      },
+      {
+        "id": "ny-k6a3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mortar\" in Chichewa?",
+        "questionFr": "Comment dit-on « Mortier » en chichewa ?",
+        "correctAnswer": "Mtondo",
+        "options": [
+          "Mtondo",
+          "Nsinjiro",
+          "Nsima",
+          "Nyama"
+        ],
+        "explain": "\"Mtondo\" = Mortar.",
+        "explainFr": "« Mtondo » = Mortier."
+      },
+      {
+        "id": "ny-k6a3-q17",
+        "type": "multiple-choice",
+        "question": "\"Nkhuku\" is ...?",
+        "questionFr": "« Nkhuku » est ... ?",
+        "correctAnswer": "Chicken",
+        "options": [
+          "Chicken",
+          "Beans",
+          "Fish",
+          "Pepper"
+        ],
+        "correctAnswerFr": "Du poulet",
+        "optionsFr": [
+          "Du poulet",
+          "Des haricots",
+          "Du poisson",
+          "Du piment"
+        ]
+      },
+      {
+        "id": "ny-k6a3-q18",
+        "type": "type-answer",
+        "question": "Type \"Ground groundnuts\" in Chichewa",
+        "questionFr": "Écris « Arachides moulues » en chichewa",
+        "correctAnswer": "Nsinjiro",
+        "explain": "\"Nsinjiro\" = pounded groundnut flour: greens are cooked \"ndi nsinjiro\".",
+        "explainFr": "« Nsinjiro » = farine d'arachides pilées : les légumes se cuisent « ndi nsinjiro »."
+      },
+      {
+        "id": "ny-k6a3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chambo fish\" in Chichewa?",
+        "questionFr": "Comment dit-on « Poisson chambo » en chichewa ?",
+        "correctAnswer": "Chambo",
+        "options": [
+          "Nsinjiro",
+          "Mtondo",
+          "Nsima",
+          "Chambo"
+        ],
+        "explain": "\"Chambo\" = the famous fish of Lake Malawi, fried or grilled with nsima.",
+        "explainFr": "« Chambo » = le célèbre poisson du lac Malawi, frit ou grillé avec la nsima."
+      },
+      {
+        "id": "ny-k6a3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Meat\" in Chichewa?",
+        "questionFr": "Comment dit-on « Viande » en chichewa ?",
+        "correctAnswer": "Nyama",
+        "options": [
+          "Mtondo",
+          "Nkhuku",
+          "Chambo",
+          "Nyama"
+        ],
+        "explain": "\"Nyama\" = Meat.",
+        "explainFr": "« Nyama » = Viande."
+      }
+    ]
+  },
+  {
+    "id": "ny-k6a-4",
+    "stageId": "chichewa-stage-6",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Chakudya cham'mawa to dinner: meals",
+    "titleFr": "Du petit-déjeuner au dîner : les repas",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k6a4-q1",
+        "type": "multiple-choice",
+        "question": "Early morning, Chikondi has tea and bread. Which meal is it?",
+        "questionFr": "Tôt le matin, Chikondi prend du thé et du pain. Quel repas ?",
+        "correctAnswer": "Chakudya cham'mawa",
+        "options": [
+          "Chakudya cham'mawa",
+          "Chakudya chamasana",
+          "Chakudya chamadzulo",
+          "Zikomo"
+        ]
+      },
+      {
+        "id": "ny-k6a4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Chakudya cham'mawa\" mean?",
+        "questionFr": "Que veut dire « Chakudya cham'mawa » ?",
+        "correctAnswer": "Breakfast",
+        "options": [
+          "Dinner",
+          "Breakfast",
+          "Let's eat",
+          "Lunch"
+        ],
+        "correctAnswerFr": "Petit-déjeuner",
+        "optionsFr": [
+          "Dîner",
+          "Petit-déjeuner",
+          "Mangeons",
+          "Déjeuner"
+        ],
+        "explain": "\"Chakudya cham'mawa\" = Breakfast.",
+        "explainFr": "« Chakudya cham'mawa » = Petit-déjeuner."
+      },
+      {
+        "id": "ny-k6a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Chakudya chamasana\" mean?",
+        "questionFr": "Que veut dire « Chakudya chamasana » ?",
+        "correctAnswer": "Lunch",
+        "options": [
+          "Lunch",
+          "Tea and bread",
+          "Breakfast",
+          "Come, let us eat"
+        ],
+        "correctAnswerFr": "Déjeuner",
+        "optionsFr": [
+          "Déjeuner",
+          "Thé et pain",
+          "Petit-déjeuner",
+          "Venez manger avec nous"
+        ],
+        "explain": "\"Chakudya chamasana\" = Lunch.",
+        "explainFr": "« Chakudya chamasana » = Déjeuner."
+      },
+      {
+        "id": "ny-k6a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Chakudya chamadzulo\" mean?",
+        "questionFr": "Que veut dire « Chakudya chamadzulo » ?",
+        "correctAnswer": "Dinner",
+        "options": [
+          "Lunch",
+          "Come, let us eat",
+          "Tea and bread",
+          "Dinner"
+        ],
+        "correctAnswerFr": "Dîner",
+        "optionsFr": [
+          "Déjeuner",
+          "Venez manger avec nous",
+          "Thé et pain",
+          "Dîner"
+        ],
+        "explain": "\"Chakudya chamadzulo\" = Dinner.",
+        "explainFr": "« Chakudya chamadzulo » = Dîner."
+      },
+      {
+        "id": "ny-k6a4-q5",
+        "type": "multiple-choice",
+        "question": "Chikondi asks: \"Chakudya chamasana! Tili anthu asanu.\" Give the right number.",
+        "questionFr": "Chikondi demande : « Chakudya chamasana! Tili anthu asanu. » Donne le bon nombre.",
+        "correctAnswer": "5",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "explain": "Lunch is ready! Five plates.",
+        "explainFr": "Le déjeuner est prêt ! Cinq assiettes.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Chakudya chamasana! Tili anthu asanu.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "ny-k6a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Tiyi ndi buledi\" mean?",
+        "questionFr": "Que veut dire « Tiyi ndi buledi » ?",
+        "correctAnswer": "Tea and bread",
+        "options": [
+          "Breakfast",
+          "Tea and bread",
+          "Come, let us eat",
+          "Dinner"
+        ],
+        "correctAnswerFr": "Thé et pain",
+        "optionsFr": [
+          "Petit-déjeuner",
+          "Thé et pain",
+          "Venez manger avec nous",
+          "Dîner"
+        ],
+        "explain": "\"Tiyi ndi buledi\" = tea and bread: a common breakfast; porridge (phala) is another.",
+        "explainFr": "« Tiyi ndi buledi » = thé et pain : un petit-déjeuner courant ; la bouillie (phala) en est un autre."
+      },
+      {
+        "id": "ny-k6a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Tiyeni tidye\" mean?",
+        "questionFr": "Que veut dire « Tiyeni tidye » ?",
+        "correctAnswer": "Let's eat",
+        "options": [
+          "Dinner",
+          "Tea and bread",
+          "Lunch",
+          "Let's eat"
+        ],
+        "correctAnswerFr": "Mangeons",
+        "optionsFr": [
+          "Dîner",
+          "Thé et pain",
+          "Déjeuner",
+          "Mangeons"
+        ],
+        "explain": "\"Tiyeni tidye\" = Let's eat.",
+        "explainFr": "« Tiyeni tidye » = Mangeons."
+      },
+      {
+        "id": "ny-k6a4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Bwerani tidye\" mean?",
+        "questionFr": "Que veut dire « Bwerani tidye » ?",
+        "correctAnswer": "Come, let us eat",
+        "options": [
+          "Tea and bread",
+          "Let's eat",
+          "Breakfast",
+          "Come, let us eat"
+        ],
+        "correctAnswerFr": "Venez manger avec nous",
+        "optionsFr": [
+          "Thé et pain",
+          "Mangeons",
+          "Petit-déjeuner",
+          "Venez manger avec nous"
+        ],
+        "explain": "\"Bwerani tidye\" = Come, let us eat.",
+        "explainFr": "« Bwerani tidye » = Venez manger avec nous."
+      },
+      {
+        "id": "ny-k6a4-q9",
+        "type": "multiple-choice",
+        "question": "Someone walks past while you eat. Malawian custom: what do you say?",
+        "questionFr": "Quelqu'un passe pendant que tu manges. La coutume au Malawi : que dis-tu ?",
+        "correctAnswer": "Bwerani tidye",
+        "options": [
+          "Bwerani tidye",
+          "Pitani kunyumba",
+          "Ndakhuta",
+          "Ulendo wabwino"
+        ],
+        "explain": "You invite a passer-by to eat (\"bwerani tidye\"); they often answer \"Zikomo, ndakhuta\".",
+        "explainFr": "On invite un passant (« bwerani tidye ») ; il répond souvent « Zikomo, ndakhuta »."
+      },
+      {
+        "id": "ny-k6a4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dinner\" in Chichewa?",
+        "questionFr": "Comment dit-on « Dîner » en chichewa ?",
+        "correctAnswer": "Chakudya chamadzulo",
+        "options": [
+          "Bwerani tidye",
+          "Chakudya chamadzulo",
+          "Chakudya cham'mawa",
+          "Chakudya chamasana"
+        ],
+        "explain": "\"Chakudya chamadzulo\" = Dinner.",
+        "explainFr": "« Chakudya chamadzulo » = Dîner."
+      },
+      {
+        "id": "ny-k6a4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come, let us eat\" in Chichewa?",
+        "questionFr": "Comment dit-on « Venez manger avec nous » en chichewa ?",
+        "correctAnswer": "Bwerani tidye",
+        "options": [
+          "Bwerani tidye",
+          "Chakudya cham'mawa",
+          "Chakudya chamasana",
+          "Tiyi ndi buledi"
+        ],
+        "explain": "\"Bwerani tidye\" = Come, let us eat.",
+        "explainFr": "« Bwerani tidye » = Venez manger avec nous."
+      },
+      {
+        "id": "ny-k6a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Let's eat\" in Chichewa?",
+        "questionFr": "Comment dit-on « Mangeons » en chichewa ?",
+        "correctAnswer": "Tiyeni tidye",
+        "options": [
+          "Chakudya cham'mawa",
+          "Chakudya chamadzulo",
+          "Bwerani tidye",
+          "Tiyeni tidye"
+        ],
+        "explain": "\"Tiyeni tidye\" = Let's eat.",
+        "explainFr": "« Tiyeni tidye » = Mangeons."
+      },
+      {
+        "id": "ny-k6a4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Chakudya chamadzulo chapsa. Bwerani mudzadye!\"",
+        "questionFr": "Fais ce que demande Chikondi : « Chakudya chamadzulo chapsa. Bwerani mudzadye! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Dinner is ready: take it and sit.",
+        "explainFr": "Le dîner est prêt : prends et assieds-toi.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Chakudya chamadzulo chapsa. Bwerani mudzadye!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k6a4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lunch\" in Chichewa?",
+        "questionFr": "Comment dit-on « Déjeuner » en chichewa ?",
+        "correctAnswer": "Chakudya chamasana",
+        "options": [
+          "Bwerani tidye",
+          "Chakudya chamadzulo",
+          "Chakudya chamasana",
+          "Chakudya cham'mawa"
+        ],
+        "explain": "\"Chakudya chamasana\" = Lunch.",
+        "explainFr": "« Chakudya chamasana » = Déjeuner."
+      },
+      {
+        "id": "ny-k6a4-q15",
+        "type": "type-answer",
+        "question": "Type \"Lunch\" in Chichewa",
+        "questionFr": "Écris « Déjeuner » en chichewa",
+        "correctAnswer": "Chakudya chamasana",
+        "explain": "\"Chakudya chamasana\" = Lunch.",
+        "explainFr": "« Chakudya chamasana » = Déjeuner."
+      },
+      {
+        "id": "ny-k6a4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tea and bread\" in Chichewa?",
+        "questionFr": "Comment dit-on « Thé et pain » en chichewa ?",
+        "correctAnswer": "Tiyi ndi buledi",
+        "options": [
+          "Chakudya cham'mawa",
+          "Chakudya chamasana",
+          "Tiyi ndi buledi",
+          "Chakudya chamadzulo"
+        ],
+        "explain": "\"Tiyi ndi buledi\" = tea and bread: a common breakfast; porridge (phala) is another.",
+        "explainFr": "« Tiyi ndi buledi » = thé et pain : un petit-déjeuner courant ; la bouillie (phala) en est un autre."
+      },
+      {
+        "id": "ny-k6a4-q17",
+        "type": "type-answer",
+        "question": "Say \"let's eat\".",
+        "questionFr": "Dis « mangeons ».",
+        "correctAnswer": "Tiyeni tidye"
+      },
+      {
+        "id": "ny-k6a4-q18",
+        "type": "type-answer",
+        "question": "Type \"Dinner\" in Chichewa",
+        "questionFr": "Écris « Dîner » en chichewa",
+        "correctAnswer": "Chakudya chamadzulo",
+        "explain": "\"Chakudya chamadzulo\" = Dinner.",
+        "explainFr": "« Chakudya chamadzulo » = Dîner."
+      },
+      {
+        "id": "ny-k6a4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Breakfast\" in Chichewa?",
+        "questionFr": "Comment dit-on « Petit-déjeuner » en chichewa ?",
+        "correctAnswer": "Chakudya cham'mawa",
+        "options": [
+          "Tiyeni tidye",
+          "Chakudya chamadzulo",
+          "Chakudya cham'mawa",
+          "Bwerani tidye"
+        ],
+        "explain": "\"Chakudya cham'mawa\" = Breakfast.",
+        "explainFr": "« Chakudya cham'mawa » = Petit-déjeuner."
+      },
+      {
+        "id": "ny-k6a4-q20",
+        "type": "type-answer",
+        "question": "Type \"Breakfast\" in Chichewa",
+        "questionFr": "Écris « Petit-déjeuner » en chichewa",
+        "correctAnswer": "Chakudya cham'mawa",
+        "explain": "\"Chakudya cham'mawa\" = Breakfast.",
+        "explainFr": "« Chakudya cham'mawa » = Petit-déjeuner."
+      }
+    ]
+  },
+  {
+    "id": "ny-k6a-5",
+    "stageId": "chichewa-stage-6",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the kitchen chest",
+    "titleFr": "Révision : le coffre de la cuisine",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k6a5-q1",
+        "type": "multiple-choice",
+        "question": "Amayi stirs maize flour into boiling water until it is thick. Which dish is she making?",
+        "questionFr": "Amayi remue de la farine de maïs dans l'eau bouillante jusqu'à ce que ce soit épais. Quel plat prépare-t-elle ?",
+        "correctAnswer": "Nsima",
+        "options": [
+          "Nsima",
+          "Nsinjiro",
+          "Nyama",
+          "Chambo"
+        ]
+      },
+      {
+        "id": "ny-k6a5-q2",
+        "type": "type-answer",
+        "question": "Type \"Meat\" in Chichewa",
+        "questionFr": "Écris « Viande » en chichewa",
+        "correctAnswer": "Nyama",
+        "explain": "\"Nyama\" = Meat.",
+        "explainFr": "« Nyama » = Viande."
+      },
+      {
+        "id": "ny-k6a5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Pa tebulo\" mean?",
+        "questionFr": "Que veut dire « Pa tebulo » ?",
+        "correctAnswer": "On the table",
+        "options": [
+          "Pour",
+          "On the table",
+          "Pot",
+          "Stir (nsima)"
+        ],
+        "correctAnswerFr": "Sur la table",
+        "optionsFr": [
+          "Verse",
+          "Sur la table",
+          "Marmite",
+          "Remue (la nsima)"
+        ],
+        "explain": "\"Pa tebulo\" = On the table.",
+        "explainFr": "« Pa tebulo » = Sur la table."
+      },
+      {
+        "id": "ny-k6a5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Thira\" mean?",
+        "questionFr": "Que veut dire « Thira » ?",
+        "correctAnswer": "Pour",
+        "options": [
+          "On the table",
+          "Stir (nsima)",
+          "Pour",
+          "On the fire"
+        ],
+        "correctAnswerFr": "Verse",
+        "optionsFr": [
+          "Sur la table",
+          "Remue (la nsima)",
+          "Verse",
+          "Sur le feu"
+        ],
+        "explain": "\"Thira\" = Pour.",
+        "explainFr": "« Thira » = Verse."
+      },
+      {
+        "id": "ny-k6a5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chicken\" in Chichewa?",
+        "questionFr": "Comment dit-on « Poulet » en chichewa ?",
+        "correctAnswer": "Nkhuku",
+        "options": [
+          "Nkhuku",
+          "Nsinjiro",
+          "Chambo",
+          "Nsima"
+        ],
+        "explain": "\"Nkhuku\" = Chicken.",
+        "explainFr": "« Nkhuku » = Poulet."
+      },
+      {
+        "id": "ny-k6a5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ndakhuta\" mean?",
+        "questionFr": "Que veut dire « Ndakhuta » ?",
+        "correctAnswer": "I am full",
+        "options": [
+          "I am full",
+          "To drink",
+          "To eat",
+          "I am thirsty"
+        ],
+        "correctAnswerFr": "J'ai assez mangé",
+        "optionsFr": [
+          "J'ai assez mangé",
+          "Boire",
+          "Manger",
+          "J'ai soif"
+        ],
+        "explain": "\"Ndakhuta\" = I am satisfied, full.",
+        "explainFr": "« Ndakhuta » = je suis rassasié."
+      },
+      {
+        "id": "ny-k6a5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"On the fire\" in Chichewa?",
+        "questionFr": "Comment dit-on « Sur le feu » en chichewa ?",
+        "correctAnswer": "Pamoto",
+        "options": [
+          "Mphika",
+          "Thira",
+          "Pamoto",
+          "Pa tebulo"
+        ],
+        "explain": "\"Moto\" = fire, \"pa-\" = on.",
+        "explainFr": "« Moto » = feu, « pa- » = sur."
+      },
+      {
+        "id": "ny-k6a5-q8",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Kodi mimba yanu yakhuta? Ndionetseni.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Kodi mimba yanu yakhuta? Ndionetseni. »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "\"Yakhuta\" = it is full: show your belly.",
+        "explainFr": "« Yakhuta » = il est plein : montre ton ventre.",
+        "act": {
+          "scene": "body",
+          "line": "Kodi mimba yanu yakhuta? Ndionetseni.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k6a5-q9",
+        "type": "type-answer",
+        "question": "Say you are hungry.",
+        "questionFr": "Dis que tu as faim.",
+        "correctAnswer": "Ndili ndi njala"
+      },
+      {
+        "id": "ny-k6a5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dinner\" in Chichewa?",
+        "questionFr": "Comment dit-on « Dîner » en chichewa ?",
+        "correctAnswer": "Chakudya chamadzulo",
+        "options": [
+          "Bwerani tidye",
+          "Chakudya chamadzulo",
+          "Chakudya cham'mawa",
+          "Chakudya chamasana"
+        ],
+        "explain": "\"Chakudya chamadzulo\" = Dinner.",
+        "explainFr": "« Chakudya chamadzulo » = Dîner."
+      },
+      {
+        "id": "ny-k6a5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Tiyi ndi buledi\" mean?",
+        "questionFr": "Que veut dire « Tiyi ndi buledi » ?",
+        "correctAnswer": "Tea and bread",
+        "options": [
+          "Breakfast",
+          "Tea and bread",
+          "Come, let us eat",
+          "Dinner"
+        ],
+        "correctAnswerFr": "Thé et pain",
+        "optionsFr": [
+          "Petit-déjeuner",
+          "Thé et pain",
+          "Venez manger avec nous",
+          "Dîner"
+        ],
+        "explain": "\"Tiyi ndi buledi\" = tea and bread: a common breakfast; porridge (phala) is another.",
+        "explainFr": "« Tiyi ndi buledi » = thé et pain : un petit-déjeuner courant ; la bouillie (phala) en est un autre."
+      },
+      {
+        "id": "ny-k6a5-q12",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Ika mbale pa tebulo.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Ika mbale pa tebulo. »",
+        "correctAnswer": "Put the plates on the table",
+        "options": [
+          "Put the salt on the table",
+          "Put the pepper on the table",
+          "Put the plates in the fire",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets les assiettes sur la table",
+        "optionsFr": [
+          "Mets le sel sur la table",
+          "Mets le piment sur la table",
+          "Mets les assiettes dans le feu",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "Plates on the table.",
+        "explainFr": "Les assiettes sur la table.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ika mbale pa tebulo.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ny-k6a5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tea and bread\" in Chichewa?",
+        "questionFr": "Comment dit-on « Thé et pain » en chichewa ?",
+        "correctAnswer": "Tiyi ndi buledi",
+        "options": [
+          "Chakudya cham'mawa",
+          "Chakudya chamasana",
+          "Tiyi ndi buledi",
+          "Chakudya chamadzulo"
+        ],
+        "explain": "\"Tiyi ndi buledi\" = tea and bread: a common breakfast; porridge (phala) is another.",
+        "explainFr": "« Tiyi ndi buledi » = thé et pain : un petit-déjeuner courant ; la bouillie (phala) en est un autre."
+      },
+      {
+        "id": "ny-k6a5-q14",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Chakudya chamadzulo chapsa. Bwerani mudzadye!\"",
+        "questionFr": "Fais ce que demande Chikondi : « Chakudya chamadzulo chapsa. Bwerani mudzadye! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Dinner is ready: take it and sit.",
+        "explainFr": "Le dîner est prêt : prends et assieds-toi.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Chakudya chamadzulo chapsa. Bwerani mudzadye!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k6a5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ground groundnuts\" in Chichewa?",
+        "questionFr": "Comment dit-on « Arachides moulues » en chichewa ?",
+        "correctAnswer": "Nsinjiro",
+        "options": [
+          "Chambo",
+          "Nsima",
+          "Nkhuku",
+          "Nsinjiro"
+        ],
+        "explain": "\"Nsinjiro\" = pounded groundnut flour: greens are cooked \"ndi nsinjiro\".",
+        "explainFr": "« Nsinjiro » = farine d'arachides pilées : les légumes se cuisent « ndi nsinjiro »."
+      },
+      {
+        "id": "ny-k6a5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am thirsty\" in Chichewa?",
+        "questionFr": "Comment dit-on « J'ai soif » en chichewa ?",
+        "correctAnswer": "Ndili ndi ludzu",
+        "options": [
+          "Kumwa",
+          "Ndakhuta",
+          "Ndili ndi ludzu",
+          "Kudya"
+        ],
+        "explain": "\"Ndili ndi ludzu\" = I am thirsty.",
+        "explainFr": "« Ndili ndi ludzu » = J'ai soif."
+      },
+      {
+        "id": "ny-k6a5-q17",
+        "type": "multiple-choice",
+        "question": "Someone walks past while you eat. Malawian custom: what do you say?",
+        "questionFr": "Quelqu'un passe pendant que tu manges. La coutume au Malawi : que dis-tu ?",
+        "correctAnswer": "Bwerani tidye",
+        "options": [
+          "Bwerani tidye",
+          "Pitani kunyumba",
+          "Ndakhuta",
+          "Ulendo wabwino"
+        ],
+        "explain": "You invite a passer-by to eat (\"bwerani tidye\"); they often answer \"Zikomo, ndakhuta\".",
+        "explainFr": "On invite un passant (« bwerani tidye ») ; il répond souvent « Zikomo, ndakhuta »."
+      },
+      {
+        "id": "ny-k6a5-q18",
+        "type": "type-answer",
+        "question": "Type \"I am thirsty\" in Chichewa",
+        "questionFr": "Écris « J'ai soif » en chichewa",
+        "correctAnswer": "Ndili ndi ludzu",
+        "explain": "\"Ndili ndi ludzu\" = I am thirsty.",
+        "explainFr": "« Ndili ndi ludzu » = J'ai soif."
+      },
+      {
+        "id": "ny-k6a5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Kuphika\" mean?",
+        "questionFr": "Que veut dire « Kuphika » ?",
+        "correctAnswer": "To cook",
+        "options": [
+          "To cook",
+          "On the table",
+          "On the fire",
+          "Pot"
+        ],
+        "correctAnswerFr": "Cuisiner",
+        "optionsFr": [
+          "Cuisiner",
+          "Sur la table",
+          "Sur le feu",
+          "Marmite"
+        ],
+        "explain": "\"Kuphika\" = To cook.",
+        "explainFr": "« Kuphika » = Cuisiner."
+      },
+      {
+        "id": "ny-k6a5-q20",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Ndibweretsereni nyama.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Ndibweretsereni nyama. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Nyama\" = meat: bring the food.",
+        "explainFr": "« Nyama » = viande : apporte le repas.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndibweretsereni nyama.",
+          "npc": "woman"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ny-k6a-6",
+    "stageId": "chichewa-stage-6",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Sunday family dinner",
+    "titleFr": "Le dîner du dimanche",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k6a6-q1",
+        "type": "multiple-choice",
+        "question": "Sunday: the whole family comes. Amayi: \"Lero tiphika nsima ndi ndiwo!\" What will you cook?",
+        "questionFr": "Dimanche : toute la famille vient. Amayi : « Lero tiphika nsima ndi ndiwo ! » Que cuisinez-vous ?",
+        "correctAnswer": "Nsima and relish",
+        "options": [
+          "Nsima and relish",
+          "Bread and tea",
+          "Only meat",
+          "Rice"
+        ],
+        "correctAnswerFr": "Nsima et sauce",
+        "optionsFr": [
+          "Nsima et sauce",
+          "Pain et thé",
+          "Seulement de la viande",
+          "Du riz"
+        ]
+      },
+      {
+        "id": "ny-k6a6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Nsima\" mean?",
+        "questionFr": "Que veut dire « Nsima » ?",
+        "correctAnswer": "Maize porridge",
+        "options": [
+          "Mortar",
+          "Chambo fish",
+          "Maize porridge",
+          "Chicken"
+        ],
+        "correctAnswerFr": "Bouillie de maïs",
+        "optionsFr": [
+          "Mortier",
+          "Poisson chambo",
+          "Bouillie de maïs",
+          "Poulet"
+        ],
+        "explain": "\"Nsima\" = thick maize porridge, eaten every day with the fingers and a relish (ndiwo).",
+        "explainFr": "« Nsima » = bouillie épaisse de maïs, mangée chaque jour avec les doigts et une sauce (ndiwo)."
+      },
+      {
+        "id": "ny-k6a6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Nsinjiro\" mean?",
+        "questionFr": "Que veut dire « Nsinjiro » ?",
+        "correctAnswer": "Ground groundnuts",
+        "options": [
+          "Ground groundnuts",
+          "Meat",
+          "Mortar",
+          "Chambo fish"
+        ],
+        "correctAnswerFr": "Arachides moulues",
+        "optionsFr": [
+          "Arachides moulues",
+          "Viande",
+          "Mortier",
+          "Poisson chambo"
+        ],
+        "explain": "\"Nsinjiro\" = pounded groundnut flour: greens are cooked \"ndi nsinjiro\".",
+        "explainFr": "« Nsinjiro » = farine d'arachides pilées : les légumes se cuisent « ndi nsinjiro »."
+      },
+      {
+        "id": "ny-k6a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Ika nkhuni pamoto.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Ika nkhuni pamoto. »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the fire",
+          "Put the firewood on the table",
+          "Put the pepper in the fire",
+          "Put the plates in the soup"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans le feu",
+          "Mets le bois sur la table",
+          "Mets le piment dans le feu",
+          "Mets les assiettes dans la soupe"
+        ],
+        "explain": "Wood on the fire.",
+        "explainFr": "Du bois sur le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ika nkhuni pamoto.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ny-k6a6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Maize porridge\" in Chichewa?",
+        "questionFr": "Comment dit-on « Bouillie de maïs » en chichewa ?",
+        "correctAnswer": "Nsima",
+        "options": [
+          "Mtondo",
+          "Nsima",
+          "Nsinjiro",
+          "Nkhuku"
+        ],
+        "explain": "\"Nsima\" = thick maize porridge, eaten every day with the fingers and a relish (ndiwo).",
+        "explainFr": "« Nsima » = bouillie épaisse de maïs, mangée chaque jour avec les doigts et une sauce (ndiwo)."
+      },
+      {
+        "id": "ny-k6a6-q6",
+        "type": "multiple-choice",
+        "question": "Which is made from pounded groundnuts?",
+        "questionFr": "Lequel est fait d'arachides pilées ?",
+        "correctAnswer": "Nsinjiro",
+        "options": [
+          "Nsinjiro",
+          "Nsima",
+          "Nyama",
+          "Mtondo"
+        ]
+      },
+      {
+        "id": "ny-k6a6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Ika tsabola mu mphika.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Ika tsabola mu mphika. »",
+        "correctAnswer": "Put the pepper in the soup",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the salt in the fire",
+          "Put the pepper in the soup",
+          "Put the pepper on the table"
+        ],
+        "correctAnswerFr": "Mets le piment dans la soupe",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le sel dans le feu",
+          "Mets le piment dans la soupe",
+          "Mets le piment sur la table"
+        ],
+        "explain": "Pepper into the pot.",
+        "explainFr": "Le piment dans la marmite.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ika tsabola mu mphika.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ny-k6a6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"To eat\" in Chichewa?",
+        "questionFr": "Comment dit-on « Manger » en chichewa ?",
+        "correctAnswer": "Kudya",
+        "options": [
+          "Kumwa",
+          "Kudya",
+          "Ndakhuta",
+          "Ndili ndi ludzu"
+        ],
+        "explain": "\"Kudya\" = To eat.",
+        "explainFr": "« Kudya » = Manger."
+      },
+      {
+        "id": "ny-k6a6-q9",
+        "type": "type-answer",
+        "question": "Say you are hungry.",
+        "questionFr": "Dis que tu as faim.",
+        "correctAnswer": "Ndili ndi njala"
+      },
+      {
+        "id": "ny-k6a6-q10",
+        "type": "multiple-choice",
+        "question": "Chikondi asks: \"Tili anthu asanu ndi mmodzi. Ndibweretsereni mbale zisanu ndi imodzi.\" Give the right number.",
+        "questionFr": "Chikondi demande : « Tili anthu asanu ndi mmodzi. Ndibweretsereni mbale zisanu ndi imodzi. » Donne le bon nombre.",
+        "correctAnswer": "6",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "explain": "Six of us.",
+        "explainFr": "Nous sommes six.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Tili anthu asanu ndi mmodzi. Ndibweretsereni mbale zisanu ndi imodzi.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "ny-k6a6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Pa tebulo\" mean?",
+        "questionFr": "Que veut dire « Pa tebulo » ?",
+        "correctAnswer": "On the table",
+        "options": [
+          "Pour",
+          "On the table",
+          "Pot",
+          "Stir (nsima)"
+        ],
+        "correctAnswerFr": "Sur la table",
+        "optionsFr": [
+          "Verse",
+          "Sur la table",
+          "Marmite",
+          "Remue (la nsima)"
+        ],
+        "explain": "\"Pa tebulo\" = On the table.",
+        "explainFr": "« Pa tebulo » = Sur la table."
+      },
+      {
+        "id": "ny-k6a6-q12",
+        "type": "type-answer",
+        "question": "Type \"I am thirsty\" in Chichewa",
+        "questionFr": "Écris « J'ai soif » en chichewa",
+        "correctAnswer": "Ndili ndi ludzu",
+        "explain": "\"Ndili ndi ludzu\" = I am thirsty.",
+        "explainFr": "« Ndili ndi ludzu » = J'ai soif."
+      },
+      {
+        "id": "ny-k6a6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Chakudya chapsa. Bweretsani.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Chakudya chapsa. Bweretsani. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "Bring the food.",
+        "explainFr": "Apporte le repas.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Chakudya chapsa. Bweretsani.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k6a6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Bwerani tidye\" mean?",
+        "questionFr": "Que veut dire « Bwerani tidye » ?",
+        "correctAnswer": "Come, let us eat",
+        "options": [
+          "Tea and bread",
+          "Let's eat",
+          "Breakfast",
+          "Come, let us eat"
+        ],
+        "correctAnswerFr": "Venez manger avec nous",
+        "optionsFr": [
+          "Thé et pain",
+          "Mangeons",
+          "Petit-déjeuner",
+          "Venez manger avec nous"
+        ],
+        "explain": "\"Bwerani tidye\" = Come, let us eat.",
+        "explainFr": "« Bwerani tidye » = Venez manger avec nous."
+      },
+      {
+        "id": "ny-k6a6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chicken\" in Chichewa?",
+        "questionFr": "Comment dit-on « Poulet » en chichewa ?",
+        "correctAnswer": "Nkhuku",
+        "options": [
+          "Nkhuku",
+          "Nsinjiro",
+          "Chambo",
+          "Nsima"
+        ],
+        "explain": "\"Nkhuku\" = Chicken.",
+        "explainFr": "« Nkhuku » = Poulet."
+      },
+      {
+        "id": "ny-k6a6-q16",
+        "type": "multiple-choice",
+        "question": "After the meal Agogo says \"Ndakhuta!\" What does it mean?",
+        "questionFr": "Après le repas Agogo dit « Ndakhuta ! » Que veut-il dire ?",
+        "correctAnswer": "I am full",
+        "options": [
+          "I am full",
+          "I am hungry",
+          "I am tired",
+          "I am sick"
+        ],
+        "correctAnswerFr": "J'ai assez mangé",
+        "optionsFr": [
+          "J'ai assez mangé",
+          "J'ai faim",
+          "Je suis fatigué",
+          "Je suis malade"
+        ]
+      },
+      {
+        "id": "ny-k6a6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"To cook\" in Chichewa?",
+        "questionFr": "Comment dit-on « Cuisiner » en chichewa ?",
+        "correctAnswer": "Kuphika",
+        "options": [
+          "Kuphika",
+          "Mphika",
+          "Pamoto",
+          "Takasa"
+        ],
+        "explain": "\"Kuphika\" = To cook.",
+        "explainFr": "« Kuphika » = Cuisiner."
+      },
+      {
+        "id": "ny-k6a6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Tiyi ndi buledi\" mean?",
+        "questionFr": "Que veut dire « Tiyi ndi buledi » ?",
+        "correctAnswer": "Tea and bread",
+        "options": [
+          "Breakfast",
+          "Tea and bread",
+          "Come, let us eat",
+          "Dinner"
+        ],
+        "correctAnswerFr": "Thé et pain",
+        "optionsFr": [
+          "Petit-déjeuner",
+          "Thé et pain",
+          "Venez manger avec nous",
+          "Dîner"
+        ],
+        "explain": "\"Tiyi ndi buledi\" = tea and bread: a common breakfast; porridge (phala) is another.",
+        "explainFr": "« Tiyi ndi buledi » = thé et pain : un petit-déjeuner courant ; la bouillie (phala) en est un autre."
+      },
+      {
+        "id": "ny-k6a6-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Tiyeni tidye\" mean?",
+        "questionFr": "Que veut dire « Tiyeni tidye » ?",
+        "correctAnswer": "Let's eat",
+        "options": [
+          "Dinner",
+          "Tea and bread",
+          "Lunch",
+          "Let's eat"
+        ],
+        "correctAnswerFr": "Mangeons",
+        "optionsFr": [
+          "Dîner",
+          "Thé et pain",
+          "Déjeuner",
+          "Mangeons"
+        ],
+        "explain": "\"Tiyeni tidye\" = Let's eat.",
+        "explainFr": "« Tiyeni tidye » = Mangeons."
+      },
+      {
+        "id": "ny-k6a6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am tired\" in Chichewa?",
+        "questionFr": "Comment dit-on « Je suis fatigué » en chichewa ?",
+        "correctAnswer": "Ndatopa",
+        "options": [
+          "Kumwa",
+          "Ndatopa",
+          "Ndakhuta",
+          "Ndili ndi ludzu"
+        ],
+        "explain": "\"Ndatopa\" = I am tired.",
+        "explainFr": "« Ndatopa » = Je suis fatigué."
+      }
+    ]
+  },
+  {
+    "id": "ny-k6a-7",
+    "stageId": "chichewa-stage-6",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Amayi's cooking test",
+    "titleFr": "L'épreuve de cuisine d'Amayi",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k6a7-q1",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Yesa! Thira mchere mu mphika.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Yesa! Thira mchere mu mphika. »",
+        "correctAnswer": "Put the salt in the soup",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the salt in the soup",
+          "Put the salt on the table",
+          "Put the pepper in the fire"
+        ],
+        "correctAnswerFr": "Mets le sel dans la soupe",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le sel dans la soupe",
+          "Mets le sel sur la table",
+          "Mets le piment dans le feu"
+        ],
+        "explain": "Amayi's test (yesa = try): salt into the pot.",
+        "explainFr": "L'épreuve d'Amayi (yesa = essaie) : le sel dans la marmite.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Yesa! Thira mchere mu mphika.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ny-k6a7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Ndatopa\" mean?",
+        "questionFr": "Que veut dire « Ndatopa » ?",
+        "correctAnswer": "I am tired",
+        "options": [
+          "I am full",
+          "I am hungry",
+          "I am thirsty",
+          "I am tired"
+        ],
+        "correctAnswerFr": "Je suis fatigué",
+        "optionsFr": [
+          "J'ai assez mangé",
+          "J'ai faim",
+          "J'ai soif",
+          "Je suis fatigué"
+        ],
+        "explain": "\"Ndatopa\" = I am tired.",
+        "explainFr": "« Ndatopa » = Je suis fatigué."
+      },
+      {
+        "id": "ny-k6a7-m2",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Ika nkhuni pamoto.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Ika nkhuni pamoto. »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the fire",
+          "Put the firewood on the table",
+          "Put the pepper in the fire",
+          "Put the plates in the soup"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans le feu",
+          "Mets le bois sur la table",
+          "Mets le piment dans le feu",
+          "Mets les assiettes dans la soupe"
+        ],
+        "explain": "Wood on the fire.",
+        "explainFr": "Du bois sur le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ika nkhuni pamoto.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ny-k6a7-m3",
+        "type": "multiple-choice",
+        "question": "A fish from Lake Malawi, grilled and eaten with nsima. What is it?",
+        "questionFr": "Un poisson du lac Malawi, grillé et mangé avec la nsima. Qu'est-ce que c'est ?",
+        "correctAnswer": "Chambo",
+        "options": [
+          "Chambo",
+          "Nsima",
+          "Ndiwo",
+          "Nyama"
+        ]
+      },
+      {
+        "id": "ny-k6a7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"On the fire\" in Chichewa?",
+        "questionFr": "Comment dit-on « Sur le feu » en chichewa ?",
+        "correctAnswer": "Pamoto",
+        "options": [
+          "Mphika",
+          "Thira",
+          "Pamoto",
+          "Pa tebulo"
+        ],
+        "explain": "\"Moto\" = fire, \"pa-\" = on.",
+        "explainFr": "« Moto » = feu, « pa- » = sur."
+      },
+      {
+        "id": "ny-k6a7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tea and bread\" in Chichewa?",
+        "questionFr": "Comment dit-on « Thé et pain » en chichewa ?",
+        "correctAnswer": "Tiyi ndi buledi",
+        "options": [
+          "Chakudya cham'mawa",
+          "Chakudya chamasana",
+          "Tiyi ndi buledi",
+          "Chakudya chamadzulo"
+        ],
+        "explain": "\"Tiyi ndi buledi\" = tea and bread: a common breakfast; porridge (phala) is another.",
+        "explainFr": "« Tiyi ndi buledi » = thé et pain : un petit-déjeuner courant ; la bouillie (phala) en est un autre."
+      },
+      {
+        "id": "ny-k6a7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come, let us eat\" in Chichewa?",
+        "questionFr": "Comment dit-on « Venez manger avec nous » en chichewa ?",
+        "correctAnswer": "Bwerani tidye",
+        "options": [
+          "Bwerani tidye",
+          "Chakudya cham'mawa",
+          "Chakudya chamasana",
+          "Tiyi ndi buledi"
+        ],
+        "explain": "\"Bwerani tidye\" = Come, let us eat.",
+        "explainFr": "« Bwerani tidye » = Venez manger avec nous."
+      },
+      {
+        "id": "ny-k6a7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chicken\" in Chichewa?",
+        "questionFr": "Comment dit-on « Poulet » en chichewa ?",
+        "correctAnswer": "Nkhuku",
+        "options": [
+          "Nkhuku",
+          "Nsinjiro",
+          "Chambo",
+          "Nsima"
+        ],
+        "explain": "\"Nkhuku\" = Chicken.",
+        "explainFr": "« Nkhuku » = Poulet."
+      },
+      {
+        "id": "ny-k6a7-m8",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Chakudya chapsa. Bweretsani.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Chakudya chapsa. Bweretsani. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "Bring the food.",
+        "explainFr": "Apporte le repas.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Chakudya chapsa. Bweretsani.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k6a7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stir (nsima)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Remue (la nsima) » en chichewa ?",
+        "correctAnswer": "Takasa",
+        "options": [
+          "Takasa",
+          "Pa tebulo",
+          "Mphika",
+          "Pamoto"
+        ],
+        "explain": "\"Kutakasa\" = to stir nsima: it is stirred hard with a flat wooden spoon (mthiko).",
+        "explainFr": "« Kutakasa » = remuer la nsima : on la remue fort avec une cuillère en bois plate (mthiko)."
+      },
+      {
+        "id": "ny-k6a7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pour\" in Chichewa?",
+        "questionFr": "Comment dit-on « Verse » en chichewa ?",
+        "correctAnswer": "Thira",
+        "options": [
+          "Takasa",
+          "Pa tebulo",
+          "Mphika",
+          "Thira"
+        ],
+        "explain": "\"Thira\" = Pour.",
+        "explainFr": "« Thira » = Verse."
+      },
+      {
+        "id": "ny-k6a7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am tired\" in Chichewa?",
+        "questionFr": "Comment dit-on « Je suis fatigué » en chichewa ?",
+        "correctAnswer": "Ndatopa",
+        "options": [
+          "Kumwa",
+          "Ndatopa",
+          "Ndakhuta",
+          "Ndili ndi ludzu"
+        ],
+        "explain": "\"Ndatopa\" = I am tired.",
+        "explainFr": "« Ndatopa » = Je suis fatigué."
+      },
+      {
+        "id": "ny-k6a7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chambo fish\" in Chichewa?",
+        "questionFr": "Comment dit-on « Poisson chambo » en chichewa ?",
+        "correctAnswer": "Chambo",
+        "options": [
+          "Nsinjiro",
+          "Mtondo",
+          "Nsima",
+          "Chambo"
+        ],
+        "explain": "\"Chambo\" = the famous fish of Lake Malawi, fried or grilled with nsima.",
+        "explainFr": "« Chambo » = le célèbre poisson du lac Malawi, frit ou grillé avec la nsima."
+      },
+      {
+        "id": "ny-k6a7-m13",
+        "type": "type-answer",
+        "question": "Type \"Dinner\" in Chichewa",
+        "questionFr": "Écris « Dîner » en chichewa",
+        "correctAnswer": "Chakudya chamadzulo",
+        "explain": "\"Chakudya chamadzulo\" = Dinner.",
+        "explainFr": "« Chakudya chamadzulo » = Dîner."
+      },
+      {
+        "id": "ny-k6a7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"Chakudya chamadzulo\" mean?",
+        "questionFr": "Que veut dire « Chakudya chamadzulo » ?",
+        "correctAnswer": "Dinner",
+        "options": [
+          "Lunch",
+          "Come, let us eat",
+          "Tea and bread",
+          "Dinner"
+        ],
+        "correctAnswerFr": "Dîner",
+        "optionsFr": [
+          "Déjeuner",
+          "Venez manger avec nous",
+          "Thé et pain",
+          "Dîner"
+        ],
+        "explain": "\"Chakudya chamadzulo\" = Dinner.",
+        "explainFr": "« Chakudya chamadzulo » = Dîner."
+      },
+      {
+        "id": "ny-k6a7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am hungry\" in Chichewa?",
+        "questionFr": "Comment dit-on « J'ai faim » en chichewa ?",
+        "correctAnswer": "Ndili ndi njala",
+        "options": [
+          "Ndili ndi ludzu",
+          "Kumwa",
+          "Ndili ndi njala",
+          "Ndatopa"
+        ],
+        "explain": "\"Ndili ndi njala\" = I am with hunger.",
+        "explainFr": "« Ndili ndi njala » = je suis avec la faim."
+      },
+      {
+        "id": "ny-k6a7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Nsinjiro\" mean?",
+        "questionFr": "Que veut dire « Nsinjiro » ?",
+        "correctAnswer": "Ground groundnuts",
+        "options": [
+          "Ground groundnuts",
+          "Meat",
+          "Mortar",
+          "Chambo fish"
+        ],
+        "correctAnswerFr": "Arachides moulues",
+        "optionsFr": [
+          "Arachides moulues",
+          "Viande",
+          "Mortier",
+          "Poisson chambo"
+        ],
+        "explain": "\"Nsinjiro\" = pounded groundnut flour: greens are cooked \"ndi nsinjiro\".",
+        "explainFr": "« Nsinjiro » = farine d'arachides pilées : les légumes se cuisent « ndi nsinjiro »."
+      },
+      {
+        "id": "ny-k6a7-m17",
+        "type": "type-answer",
+        "question": "Type \"To cook\" in Chichewa",
+        "questionFr": "Écris « Cuisiner » en chichewa",
+        "correctAnswer": "Kuphika",
+        "explain": "\"Kuphika\" = To cook.",
+        "explainFr": "« Kuphika » = Cuisiner."
+      },
+      {
+        "id": "ny-k6a7-m18",
+        "type": "multiple-choice",
+        "question": "Amayi offers more nsima. You are full. What do you say?",
+        "questionFr": "Amayi propose encore de la nsima. Tu as assez mangé. Que dis-tu ?",
+        "correctAnswer": "Ayi, ndakhuta, zikomo",
+        "options": [
+          "Ayi, ndakhuta, zikomo",
+          "Inde, ndili ndi njala",
+          "Ndili ndi ludzu",
+          "Ndatopa"
+        ]
+      },
+      {
+        "id": "ny-k6a7-q20",
+        "type": "multiple-choice",
+        "question": "Amayi tastes: \"Ndinu wophika!\" What are you?",
+        "questionFr": "Amayi goûte : « Ndinu wophika ! » Que es-tu ?",
+        "correctAnswer": "A cook",
+        "options": [
+          "A cook",
+          "A trader",
+          "A drummer",
+          "A guest"
+        ],
+        "correctAnswerFr": "Un cuisinier",
+        "optionsFr": [
+          "Un cuisinier",
+          "Un commerçant",
+          "Un tambourineur",
+          "Un invité"
+        ],
+        "explain": "\"Wophika\" = a cook: your title for this stage!",
+        "explainFr": "« Wophika » = un cuisinier : ton titre !",
+        "talk": {
+          "who": "ada",
+          "line": "Mwachita bwino! Ndinu wophika!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "ny-k6b-1",
+    "stageId": "chichewa-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Dzuka! Kwacha: waking up",
+    "titleFr": "Dzuka ! Kwacha : le réveil",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k6b1-q1",
+        "type": "multiple-choice",
+        "question": "Amayi knocks: \"Chikondi, dzuka! Kwacha!\" What does she want?",
+        "questionFr": "Amayi frappe : « Chikondi, dzuka ! Kwacha ! » Que veut-elle ?",
+        "correctAnswer": "Chikondi to wake up",
+        "options": [
+          "Chikondi to wake up",
+          "Chikondi to sleep",
+          "Chikondi to cook",
+          "Chikondi to leave"
+        ],
+        "correctAnswerFr": "Que Chikondi se réveille",
+        "optionsFr": [
+          "Que Chikondi se réveille",
+          "Que Chikondi dorme",
+          "Que Chikondi cuisine",
+          "Que Chikondi parte"
+        ]
+      },
+      {
+        "id": "ny-k6b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Dzuka\" mean?",
+        "questionFr": "Que veut dire « Dzuka » ?",
+        "correctAnswer": "Wake up",
+        "options": [
+          "Open the door",
+          "Turn off the light",
+          "Door",
+          "Wake up"
+        ],
+        "correctAnswerFr": "Réveille-toi",
+        "optionsFr": [
+          "Ouvre la porte",
+          "Éteins la lumière",
+          "Porte",
+          "Réveille-toi"
+        ],
+        "explain": "\"Dzuka\" = Wake up.",
+        "explainFr": "« Dzuka » = Réveille-toi."
+      },
+      {
+        "id": "ny-k6b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kwacha\" mean?",
+        "questionFr": "Que veut dire « Kwacha » ?",
+        "correctAnswer": "It is dawn",
+        "options": [
+          "Turn off the light",
+          "Open the door",
+          "Wake up",
+          "It is dawn"
+        ],
+        "correctAnswerFr": "C'est l'aube",
+        "optionsFr": [
+          "Éteins la lumière",
+          "Ouvre la porte",
+          "Réveille-toi",
+          "C'est l'aube"
+        ],
+        "explain": "\"Kwacha\" = dawn has come; the money of Malawi has the same name.",
+        "explainFr": "« Kwacha » = l'aube est arrivée ; la monnaie du Malawi porte le même nom."
+      },
+      {
+        "id": "ny-k6b1-q4",
+        "type": "multiple-choice",
+        "question": "Chikondi asks you to do something. Tap it in her room.",
+        "questionFr": "Chikondi te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "It is dawn: put out the lamp.",
+        "explainFr": "C'est l'aube : éteins la lampe.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Kwacha. Zimitsa nyali."
+        }
+      },
+      {
+        "id": "ny-k6b1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Nyali\" mean?",
+        "questionFr": "Que veut dire « Nyali » ?",
+        "correctAnswer": "Lamp, light",
+        "options": [
+          "Turn off the light",
+          "Lamp, light",
+          "Door",
+          "Open the door"
+        ],
+        "correctAnswerFr": "Lampe, lumière",
+        "optionsFr": [
+          "Éteins la lumière",
+          "Lampe, lumière",
+          "Porte",
+          "Ouvre la porte"
+        ],
+        "explain": "\"Nyali\" = Lamp, light.",
+        "explainFr": "« Nyali » = Lampe, lumière."
+      },
+      {
+        "id": "ny-k6b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Zimitsa nyali\" mean?",
+        "questionFr": "Que veut dire « Zimitsa nyali » ?",
+        "correctAnswer": "Turn off the light",
+        "options": [
+          "Wake up",
+          "Door",
+          "Turn off the light",
+          "Open the door"
+        ],
+        "correctAnswerFr": "Éteins la lumière",
+        "optionsFr": [
+          "Réveille-toi",
+          "Porte",
+          "Éteins la lumière",
+          "Ouvre la porte"
+        ],
+        "explain": "\"Zimitsa nyali\" = Turn off the light.",
+        "explainFr": "« Zimitsa nyali » = Éteins la lumière."
+      },
+      {
+        "id": "ny-k6b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Tsegula chitseko\" mean?",
+        "questionFr": "Que veut dire « Tsegula chitseko » ?",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Lamp, light",
+          "Open the door",
+          "Wake up",
+          "Turn off the light"
+        ],
+        "correctAnswerFr": "Ouvre la porte",
+        "optionsFr": [
+          "Lampe, lumière",
+          "Ouvre la porte",
+          "Réveille-toi",
+          "Éteins la lumière"
+        ],
+        "explain": "\"Tsegula chitseko\" = Open the door.",
+        "explainFr": "« Tsegula chitseko » = Ouvre la porte."
+      },
+      {
+        "id": "ny-k6b1-q8",
+        "type": "multiple-choice",
+        "question": "Chikondi asks you to do something. Tap it in her room.",
+        "questionFr": "Chikondi te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "Open the door for the morning air.",
+        "explainFr": "Ouvre la porte pour l'air du matin.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "off"
+          },
+          "line": "Chonde, tsegula chitseko."
+        }
+      },
+      {
+        "id": "ny-k6b1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Chitseko\" mean?",
+        "questionFr": "Que veut dire « Chitseko » ?",
+        "correctAnswer": "Door",
+        "options": [
+          "Door",
+          "It is dawn",
+          "Open the door",
+          "Lamp, light"
+        ],
+        "correctAnswerFr": "Porte",
+        "optionsFr": [
+          "Porte",
+          "C'est l'aube",
+          "Ouvre la porte",
+          "Lampe, lumière"
+        ],
+        "explain": "\"Chitseko\" = Door.",
+        "explainFr": "« Chitseko » = Porte."
+      },
+      {
+        "id": "ny-k6b1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wake up\" in Chichewa?",
+        "questionFr": "Comment dit-on « Réveille-toi » en chichewa ?",
+        "correctAnswer": "Dzuka",
+        "options": [
+          "Zimitsa nyali",
+          "Dzuka",
+          "Kwacha",
+          "Nyali"
+        ],
+        "explain": "\"Dzuka\" = Wake up.",
+        "explainFr": "« Dzuka » = Réveille-toi."
+      },
+      {
+        "id": "ny-k6b1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Open the door\" in Chichewa?",
+        "questionFr": "Comment dit-on « Ouvre la porte » en chichewa ?",
+        "correctAnswer": "Tsegula chitseko",
+        "options": [
+          "Nyali",
+          "Kwacha",
+          "Chitseko",
+          "Tsegula chitseko"
+        ],
+        "explain": "\"Tsegula chitseko\" = Open the door.",
+        "explainFr": "« Tsegula chitseko » = Ouvre la porte."
+      },
+      {
+        "id": "ny-k6b1-q12",
+        "type": "multiple-choice",
+        "question": "Chikondi answers Amayi in the morning. Which greeting?",
+        "questionFr": "Chikondi répond à Amayi le matin. Quelle salutation ?",
+        "correctAnswer": "Mwadzuka bwanji, Amayi?",
+        "options": [
+          "Mwadzuka bwanji, Amayi?",
+          "Gonani bwino, Amayi",
+          "Tionana mawa, Amayi",
+          "Ulendo wabwino, Amayi"
+        ]
+      },
+      {
+        "id": "ny-k6b1-q13",
+        "type": "type-answer",
+        "question": "Type \"Lamp, light\" in Chichewa",
+        "questionFr": "Écris « Lampe, lumière » en chichewa",
+        "correctAnswer": "Nyali",
+        "explain": "\"Nyali\" = Lamp, light.",
+        "explainFr": "« Nyali » = Lampe, lumière."
+      },
+      {
+        "id": "ny-k6b1-q14",
+        "type": "type-answer",
+        "question": "Type \"Wake up\" in Chichewa",
+        "questionFr": "Écris « Réveille-toi » en chichewa",
+        "correctAnswer": "Dzuka",
+        "explain": "\"Dzuka\" = Wake up.",
+        "explainFr": "« Dzuka » = Réveille-toi."
+      },
+      {
+        "id": "ny-k6b1-q15",
+        "type": "type-answer",
+        "question": "Type \"It is dawn\" in Chichewa",
+        "questionFr": "Écris « C'est l'aube » en chichewa",
+        "correctAnswer": "Kwacha",
+        "explain": "\"Kwacha\" = dawn has come; the money of Malawi has the same name.",
+        "explainFr": "« Kwacha » = l'aube est arrivée ; la monnaie du Malawi porte le même nom."
+      },
+      {
+        "id": "ny-k6b1-q16",
+        "type": "type-answer",
+        "question": "Say \"wake up\".",
+        "questionFr": "Dis « réveille-toi ».",
+        "correctAnswer": "Dzuka"
+      },
+      {
+        "id": "ny-k6b1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is dawn\" in Chichewa?",
+        "questionFr": "Comment dit-on « C'est l'aube » en chichewa ?",
+        "correctAnswer": "Kwacha",
+        "options": [
+          "Nyali",
+          "Dzuka",
+          "Kwacha",
+          "Chitseko"
+        ],
+        "explain": "\"Kwacha\" = dawn has come; the money of Malawi has the same name.",
+        "explainFr": "« Kwacha » = l'aube est arrivée ; la monnaie du Malawi porte le même nom."
+      },
+      {
+        "id": "ny-k6b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Door\" in Chichewa?",
+        "questionFr": "Comment dit-on « Porte » en chichewa ?",
+        "correctAnswer": "Chitseko",
+        "options": [
+          "Dzuka",
+          "Chitseko",
+          "Tsegula chitseko",
+          "Nyali"
+        ],
+        "explain": "\"Chitseko\" = Door.",
+        "explainFr": "« Chitseko » = Porte."
+      },
+      {
+        "id": "ny-k6b1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lamp, light\" in Chichewa?",
+        "questionFr": "Comment dit-on « Lampe, lumière » en chichewa ?",
+        "correctAnswer": "Nyali",
+        "options": [
+          "Zimitsa nyali",
+          "Chitseko",
+          "Nyali",
+          "Tsegula chitseko"
+        ],
+        "explain": "\"Nyali\" = Lamp, light.",
+        "explainFr": "« Nyali » = Lampe, lumière."
+      },
+      {
+        "id": "ny-k6b1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Turn off the light\" in Chichewa?",
+        "questionFr": "Comment dit-on « Éteins la lumière » en chichewa ?",
+        "correctAnswer": "Zimitsa nyali",
+        "options": [
+          "Tsegula chitseko",
+          "Nyali",
+          "Dzuka",
+          "Zimitsa nyali"
+        ],
+        "explain": "\"Zimitsa nyali\" = Turn off the light.",
+        "explainFr": "« Zimitsa nyali » = Éteins la lumière."
+      }
+    ]
+  },
+  {
+    "id": "ny-k6b-2",
+    "stageId": "chichewa-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Kusamba, kusesa: morning chores",
+    "titleFr": "Kusamba, kusesa : les corvées du matin",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k6b2-q1",
+        "type": "multiple-choice",
+        "question": "First thing in the morning, Kondwani sweeps the yard. What is he doing?",
+        "questionFr": "Tôt le matin, Kondwani balaie la cour. Que fait-il ?",
+        "correctAnswer": "Akusesa",
+        "options": [
+          "Akusesa",
+          "Akusamba",
+          "Akudya",
+          "Akugona"
+        ],
+        "explain": "\"Akusesa\" = he is sweeping. Children sweep the yard (bwalo) before school.",
+        "explainFr": "« Akusesa » = il balaie. Les enfants balaient la cour (bwalo) avant l'école."
+      },
+      {
+        "id": "ny-k6b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kusamba\" mean?",
+        "questionFr": "Que veut dire « Kusamba » ?",
+        "correctAnswer": "To wash, bathe",
+        "options": [
+          "To sweep",
+          "Work, chore",
+          "To wash, bathe",
+          "Brush your teeth"
+        ],
+        "correctAnswerFr": "Se laver",
+        "optionsFr": [
+          "Balayer",
+          "Travail, corvée",
+          "Se laver",
+          "Brosse-toi les dents"
+        ],
+        "explain": "\"Kusamba\" = To wash, bathe.",
+        "explainFr": "« Kusamba » = Se laver."
+      },
+      {
+        "id": "ny-k6b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Tsuka mano\" mean?",
+        "questionFr": "Que veut dire « Tsuka mano » ?",
+        "correctAnswer": "Brush your teeth",
+        "options": [
+          "To wash, bathe",
+          "To sweep",
+          "Work, chore",
+          "Brush your teeth"
+        ],
+        "correctAnswerFr": "Brosse-toi les dents",
+        "optionsFr": [
+          "Se laver",
+          "Balayer",
+          "Travail, corvée",
+          "Brosse-toi les dents"
+        ],
+        "explain": "\"Tsuka mano\" = Brush your teeth.",
+        "explainFr": "« Tsuka mano » = Brosse-toi les dents."
+      },
+      {
+        "id": "ny-k6b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kusesa\" mean?",
+        "questionFr": "Que veut dire « Kusesa » ?",
+        "correctAnswer": "To sweep",
+        "options": [
+          "Put on, wear",
+          "Brush your teeth",
+          "To sweep",
+          "To fetch water"
+        ],
+        "correctAnswerFr": "Balayer",
+        "optionsFr": [
+          "Mets (un vêtement)",
+          "Brosse-toi les dents",
+          "Balayer",
+          "Puiser de l'eau"
+        ],
+        "explain": "\"Kusesa\" = To sweep.",
+        "explainFr": "« Kusesa » = Balayer."
+      },
+      {
+        "id": "ny-k6b2-q5",
+        "type": "multiple-choice",
+        "question": "Amayi: \"Pita ukasambe!\" What should you do?",
+        "questionFr": "Amayi : « Pita ukasambe ! » Que dois-tu faire ?",
+        "correctAnswer": "Go and bathe",
+        "options": [
+          "Go and bathe",
+          "Go to sleep",
+          "Go to school",
+          "Go and eat"
+        ],
+        "correctAnswerFr": "Aller te laver",
+        "optionsFr": [
+          "Aller te laver",
+          "Aller dormir",
+          "Aller à l'école",
+          "Aller manger"
+        ]
+      },
+      {
+        "id": "ny-k6b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Vala\" mean?",
+        "questionFr": "Que veut dire « Vala » ?",
+        "correctAnswer": "Put on, wear",
+        "options": [
+          "Work, chore",
+          "Put on, wear",
+          "To wash, bathe",
+          "Brush your teeth"
+        ],
+        "correctAnswerFr": "Mets (un vêtement)",
+        "optionsFr": [
+          "Travail, corvée",
+          "Mets (un vêtement)",
+          "Se laver",
+          "Brosse-toi les dents"
+        ],
+        "explain": "\"Vala\" = Put on, wear.",
+        "explainFr": "« Vala » = Mets (un vêtement)."
+      },
+      {
+        "id": "ny-k6b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Kutunga madzi\" mean?",
+        "questionFr": "Que veut dire « Kutunga madzi » ?",
+        "correctAnswer": "To fetch water",
+        "options": [
+          "To fetch water",
+          "Put on, wear",
+          "Brush your teeth",
+          "To sweep"
+        ],
+        "correctAnswerFr": "Puiser de l'eau",
+        "optionsFr": [
+          "Puiser de l'eau",
+          "Mets (un vêtement)",
+          "Brosse-toi les dents",
+          "Balayer"
+        ],
+        "explain": "\"Kutunga madzi\" = To fetch water.",
+        "explainFr": "« Kutunga madzi » = Puiser de l'eau."
+      },
+      {
+        "id": "ny-k6b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ntchito\" mean?",
+        "questionFr": "Que veut dire « Ntchito » ?",
+        "correctAnswer": "Work, chore",
+        "options": [
+          "To fetch water",
+          "Put on, wear",
+          "Work, chore",
+          "To wash, bathe"
+        ],
+        "correctAnswerFr": "Travail, corvée",
+        "optionsFr": [
+          "Puiser de l'eau",
+          "Mets (un vêtement)",
+          "Travail, corvée",
+          "Se laver"
+        ],
+        "explain": "\"Ntchito\" = Work, chore.",
+        "explainFr": "« Ntchito » = Travail, corvée."
+      },
+      {
+        "id": "ny-k6b2-q9",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Pita ukatunge madzi, ubweretse.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Pita ukatunge madzi, ubweretse. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "\"Kutunga madzi\" = fetch water: bring the water.",
+        "explainFr": "« Kutunga madzi » = puiser de l'eau : apporte l'eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Pita ukatunge madzi, ubweretse.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k6b2-q10",
+        "type": "type-answer",
+        "question": "Type \"Brush your teeth\" in Chichewa",
+        "questionFr": "Écris « Brosse-toi les dents » en chichewa",
+        "correctAnswer": "Tsuka mano",
+        "explain": "\"Tsuka mano\" = Brush your teeth.",
+        "explainFr": "« Tsuka mano » = Brosse-toi les dents."
+      },
+      {
+        "id": "ny-k6b2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"To wash, bathe\" in Chichewa?",
+        "questionFr": "Comment dit-on « Se laver » en chichewa ?",
+        "correctAnswer": "Kusamba",
+        "options": [
+          "Tsuka mano",
+          "Ntchito",
+          "Kusesa",
+          "Kusamba"
+        ],
+        "explain": "\"Kusamba\" = To wash, bathe.",
+        "explainFr": "« Kusamba » = Se laver."
+      },
+      {
+        "id": "ny-k6b2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"To fetch water\" in Chichewa?",
+        "questionFr": "Comment dit-on « Puiser de l'eau » en chichewa ?",
+        "correctAnswer": "Kutunga madzi",
+        "options": [
+          "Tsuka mano",
+          "Kutunga madzi",
+          "Ntchito",
+          "Vala"
+        ],
+        "explain": "\"Kutunga madzi\" = To fetch water.",
+        "explainFr": "« Kutunga madzi » = Puiser de l'eau."
+      },
+      {
+        "id": "ny-k6b2-q13",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Tsuka mano. Ndionetse pakamwa pako.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Tsuka mano. Ndionetse pakamwa pako. »",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Brushed? Show your mouth.",
+        "explainFr": "Brossé ? Montre ta bouche.",
+        "act": {
+          "scene": "body",
+          "line": "Tsuka mano. Ndionetse pakamwa pako.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k6b2-q14",
+        "type": "type-answer",
+        "question": "Type \"To wash, bathe\" in Chichewa",
+        "questionFr": "Écris « Se laver » en chichewa",
+        "correctAnswer": "Kusamba",
+        "explain": "\"Kusamba\" = To wash, bathe.",
+        "explainFr": "« Kusamba » = Se laver."
+      },
+      {
+        "id": "ny-k6b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Brush your teeth\" in Chichewa?",
+        "questionFr": "Comment dit-on « Brosse-toi les dents » en chichewa ?",
+        "correctAnswer": "Tsuka mano",
+        "options": [
+          "Kutunga madzi",
+          "Tsuka mano",
+          "Ntchito",
+          "Kusamba"
+        ],
+        "explain": "\"Tsuka mano\" = Brush your teeth.",
+        "explainFr": "« Tsuka mano » = Brosse-toi les dents."
+      },
+      {
+        "id": "ny-k6b2-q16",
+        "type": "type-answer",
+        "question": "Type \"To sweep\" in Chichewa",
+        "questionFr": "Écris « Balayer » en chichewa",
+        "correctAnswer": "Kusesa",
+        "explain": "\"Kusesa\" = To sweep.",
+        "explainFr": "« Kusesa » = Balayer."
+      },
+      {
+        "id": "ny-k6b2-q17",
+        "type": "multiple-choice",
+        "question": "Before school you put on your uniform. Which word?",
+        "questionFr": "Avant l'école tu mets ton uniforme. Quel mot ?",
+        "correctAnswer": "Vala",
+        "options": [
+          "Vala",
+          "Kusesa",
+          "Kusamba",
+          "Kudya"
+        ]
+      },
+      {
+        "id": "ny-k6b2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"To sweep\" in Chichewa?",
+        "questionFr": "Comment dit-on « Balayer » en chichewa ?",
+        "correctAnswer": "Kusesa",
+        "options": [
+          "Kusamba",
+          "Kusesa",
+          "Vala",
+          "Kutunga madzi"
+        ],
+        "explain": "\"Kusesa\" = To sweep.",
+        "explainFr": "« Kusesa » = Balayer."
+      },
+      {
+        "id": "ny-k6b2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Put on, wear\" in Chichewa?",
+        "questionFr": "Comment dit-on « Mets (un vêtement) » en chichewa ?",
+        "correctAnswer": "Vala",
+        "options": [
+          "Kutunga madzi",
+          "Tsuka mano",
+          "Kusamba",
+          "Vala"
+        ],
+        "explain": "\"Vala\" = Put on, wear.",
+        "explainFr": "« Vala » = Mets (un vêtement)."
+      },
+      {
+        "id": "ny-k6b2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Work, chore\" in Chichewa?",
+        "questionFr": "Comment dit-on « Travail, corvée » en chichewa ?",
+        "correctAnswer": "Ntchito",
+        "options": [
+          "Ntchito",
+          "Kutunga madzi",
+          "Tsuka mano",
+          "Kusamba"
+        ],
+        "explain": "\"Ntchito\" = Work, chore.",
+        "explainFr": "« Ntchito » = Travail, corvée."
+      }
+    ]
+  },
+  {
+    "id": "ny-k6b-3",
+    "stageId": "chichewa-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Mwadya? After school",
+    "titleFr": "Mwadya ? Après l'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k6b3-q1",
+        "type": "multiple-choice",
+        "question": "Kondwani comes home from school. Amayi asks \"Mwadya?\" What does she want to know?",
+        "questionFr": "Kondwani rentre de l'école. Amayi demande « Mwadya ? » Que veut-elle savoir ?",
+        "correctAnswer": "If he has eaten",
+        "options": [
+          "If he has eaten",
+          "If he has slept",
+          "If he has money",
+          "If he is sick"
+        ],
+        "correctAnswerFr": "S'il a mangé",
+        "optionsFr": [
+          "S'il a mangé",
+          "S'il a dormi",
+          "S'il a de l'argent",
+          "S'il est malade"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Mwadya?",
+          "reply": "Ayi, sindinadye!"
+        }
+      },
+      {
+        "id": "ny-k6b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Mwadya?\" mean?",
+        "questionFr": "Que veut dire « Mwadya? » ?",
+        "correctAnswer": "Have you eaten?",
+        "options": [
+          "Have you eaten?",
+          "I have eaten",
+          "I have not eaten yet",
+          "Sleep, lie down"
+        ],
+        "correctAnswerFr": "Avez-vous mangé ?",
+        "optionsFr": [
+          "Avez-vous mangé ?",
+          "J'ai mangé",
+          "Je n'ai pas encore mangé",
+          "Dors, couche-toi"
+        ],
+        "explain": "\"Mwadya?\" = have you eaten? An everyday sign of care.",
+        "explainFr": "« Mwadya ? » = avez-vous mangé ? Un signe d'attention."
+      },
+      {
+        "id": "ny-k6b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ndadya\" mean?",
+        "questionFr": "Que veut dire « Ndadya » ?",
+        "correctAnswer": "I have eaten",
+        "options": [
+          "I am back home",
+          "I have eaten",
+          "I have not eaten yet",
+          "Have you eaten?"
+        ],
+        "correctAnswerFr": "J'ai mangé",
+        "optionsFr": [
+          "Je suis rentré",
+          "J'ai mangé",
+          "Je n'ai pas encore mangé",
+          "Avez-vous mangé ?"
+        ],
+        "explain": "\"Ndadya\" = I have eaten.",
+        "explainFr": "« Ndadya » = J'ai mangé."
+      },
+      {
+        "id": "ny-k6b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Sindinadye\" mean?",
+        "questionFr": "Que veut dire « Sindinadye » ?",
+        "correctAnswer": "I have not eaten yet",
+        "options": [
+          "Sleep, lie down",
+          "I am back home",
+          "I have not eaten yet",
+          "I want to sleep"
+        ],
+        "correctAnswerFr": "Je n'ai pas encore mangé",
+        "optionsFr": [
+          "Dors, couche-toi",
+          "Je suis rentré",
+          "Je n'ai pas encore mangé",
+          "Je veux dormir"
+        ],
+        "explain": "\"Sindinadye\" = I have not eaten yet.",
+        "explainFr": "« Sindinadye » = Je n'ai pas encore mangé."
+      },
+      {
+        "id": "ny-k6b3-q5",
+        "type": "multiple-choice",
+        "question": "You ate at school. What do you answer?",
+        "questionFr": "Tu as mangé à l'école. Que réponds-tu ?",
+        "correctAnswer": "Inde, ndadya",
+        "options": [
+          "Inde, ndadya",
+          "Ayi, sindinadye",
+          "Ndatopa",
+          "Ndabwera kunyumba"
+        ]
+      },
+      {
+        "id": "ny-k6b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ndabwera kunyumba\" mean?",
+        "questionFr": "Que veut dire « Ndabwera kunyumba » ?",
+        "correctAnswer": "I am back home",
+        "options": [
+          "Sleep, lie down",
+          "I am back home",
+          "Have you eaten?",
+          "I have eaten"
+        ],
+        "correctAnswerFr": "Je suis rentré",
+        "optionsFr": [
+          "Dors, couche-toi",
+          "Je suis rentré",
+          "Avez-vous mangé ?",
+          "J'ai mangé"
+        ],
+        "explain": "\"Ndabwera kunyumba\" = I am back home.",
+        "explainFr": "« Ndabwera kunyumba » = Je suis rentré."
+      },
+      {
+        "id": "ny-k6b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ndikufuna kugona\" mean?",
+        "questionFr": "Que veut dire « Ndikufuna kugona » ?",
+        "correctAnswer": "I want to sleep",
+        "options": [
+          "I want to sleep",
+          "I am back home",
+          "Sleep, lie down",
+          "Have you eaten?"
+        ],
+        "correctAnswerFr": "Je veux dormir",
+        "optionsFr": [
+          "Je veux dormir",
+          "Je suis rentré",
+          "Dors, couche-toi",
+          "Avez-vous mangé ?"
+        ],
+        "explain": "\"Ndikufuna kugona\" = I want to sleep.",
+        "explainFr": "« Ndikufuna kugona » = Je veux dormir."
+      },
+      {
+        "id": "ny-k6b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Gona\" mean?",
+        "questionFr": "Que veut dire « Gona » ?",
+        "correctAnswer": "Sleep, lie down",
+        "options": [
+          "I am back home",
+          "Sleep, lie down",
+          "I have eaten",
+          "I have not eaten yet"
+        ],
+        "correctAnswerFr": "Dors, couche-toi",
+        "optionsFr": [
+          "Je suis rentré",
+          "Dors, couche-toi",
+          "J'ai mangé",
+          "Je n'ai pas encore mangé"
+        ],
+        "explain": "\"Gona\" = Sleep, lie down.",
+        "explainFr": "« Gona » = Dors, couche-toi."
+      },
+      {
+        "id": "ny-k6b3-q9",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Simunadye? Bwerani mudzadye!\"",
+        "questionFr": "Fais ce que demande Chikondi : « Simunadye? Bwerani mudzadye! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Not eaten yet? Come and eat!",
+        "explainFr": "Pas encore mangé ? Viens manger !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Simunadye? Bwerani mudzadye!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k6b3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Have you eaten?\" in Chichewa?",
+        "questionFr": "Comment dit-on « Avez-vous mangé ? » en chichewa ?",
+        "correctAnswer": "Mwadya?",
+        "options": [
+          "Ndabwera kunyumba",
+          "Ndikufuna kugona",
+          "Ndadya",
+          "Mwadya?"
+        ],
+        "explain": "\"Mwadya?\" = have you eaten? An everyday sign of care.",
+        "explainFr": "« Mwadya ? » = avez-vous mangé ? Un signe d'attention."
+      },
+      {
+        "id": "ny-k6b3-q11",
+        "type": "type-answer",
+        "question": "Type \"I have eaten\" in Chichewa",
+        "questionFr": "Écris « J'ai mangé » en chichewa",
+        "correctAnswer": "Ndadya",
+        "explain": "\"Ndadya\" = I have eaten.",
+        "explainFr": "« Ndadya » = J'ai mangé."
+      },
+      {
+        "id": "ny-k6b3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sleep, lie down\" in Chichewa?",
+        "questionFr": "Comment dit-on « Dors, couche-toi » en chichewa ?",
+        "correctAnswer": "Gona",
+        "options": [
+          "Sindinadye",
+          "Ndikufuna kugona",
+          "Mwadya?",
+          "Gona"
+        ],
+        "explain": "\"Gona\" = Sleep, lie down.",
+        "explainFr": "« Gona » = Dors, couche-toi."
+      },
+      {
+        "id": "ny-k6b3-q13",
+        "type": "multiple-choice",
+        "question": "Chikondi yawns: \"Ndatopa, ndikufuna kugona.\" What does she want?",
+        "questionFr": "Chikondi bâille : « Ndatopa, ndikufuna kugona. » Que veut-elle ?",
+        "correctAnswer": "To sleep",
+        "options": [
+          "To sleep",
+          "To eat",
+          "To dance",
+          "To shop"
+        ],
+        "correctAnswerFr": "Dormir",
+        "optionsFr": [
+          "Dormir",
+          "Manger",
+          "Danser",
+          "Faire des courses"
+        ]
+      },
+      {
+        "id": "ny-k6b3-q14",
+        "type": "type-answer",
+        "question": "Type \"Have you eaten?\" in Chichewa",
+        "questionFr": "Écris « Avez-vous mangé ? » en chichewa",
+        "correctAnswer": "Mwadya",
+        "explain": "\"Mwadya?\" = have you eaten? An everyday sign of care.",
+        "explainFr": "« Mwadya ? » = avez-vous mangé ? Un signe d'attention."
+      },
+      {
+        "id": "ny-k6b3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I want to sleep\" in Chichewa?",
+        "questionFr": "Comment dit-on « Je veux dormir » en chichewa ?",
+        "correctAnswer": "Ndikufuna kugona",
+        "options": [
+          "Ndadya",
+          "Gona",
+          "Sindinadye",
+          "Ndikufuna kugona"
+        ],
+        "explain": "\"Ndikufuna kugona\" = I want to sleep.",
+        "explainFr": "« Ndikufuna kugona » = Je veux dormir."
+      },
+      {
+        "id": "ny-k6b3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have not eaten yet\" in Chichewa?",
+        "questionFr": "Comment dit-on « Je n'ai pas encore mangé » en chichewa ?",
+        "correctAnswer": "Sindinadye",
+        "options": [
+          "Sindinadye",
+          "Ndadya",
+          "Ndabwera kunyumba",
+          "Mwadya?"
+        ],
+        "explain": "\"Sindinadye\" = I have not eaten yet.",
+        "explainFr": "« Sindinadye » = Je n'ai pas encore mangé."
+      },
+      {
+        "id": "ny-k6b3-q17",
+        "type": "type-answer",
+        "question": "Say you have eaten.",
+        "questionFr": "Dis que tu as mangé.",
+        "correctAnswer": "Ndadya"
+      },
+      {
+        "id": "ny-k6b3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have eaten\" in Chichewa?",
+        "questionFr": "Comment dit-on « J'ai mangé » en chichewa ?",
+        "correctAnswer": "Ndadya",
+        "options": [
+          "Mwadya?",
+          "Ndikufuna kugona",
+          "Ndadya",
+          "Sindinadye"
+        ],
+        "explain": "\"Ndadya\" = I have eaten.",
+        "explainFr": "« Ndadya » = J'ai mangé."
+      },
+      {
+        "id": "ny-k6b3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am back home\" in Chichewa?",
+        "questionFr": "Comment dit-on « Je suis rentré » en chichewa ?",
+        "correctAnswer": "Ndabwera kunyumba",
+        "options": [
+          "Ndadya",
+          "Sindinadye",
+          "Ndabwera kunyumba",
+          "Gona"
+        ],
+        "explain": "\"Ndabwera kunyumba\" = I am back home.",
+        "explainFr": "« Ndabwera kunyumba » = Je suis rentré."
+      },
+      {
+        "id": "ny-k6b3-q20",
+        "type": "type-answer",
+        "question": "Type \"I have not eaten yet\" in Chichewa",
+        "questionFr": "Écris « Je n'ai pas encore mangé » en chichewa",
+        "correctAnswer": "Sindinadye",
+        "explain": "\"Sindinadye\" = I have not eaten yet.",
+        "explainFr": "« Sindinadye » = Je n'ai pas encore mangé."
+      }
+    ]
+  },
+  {
+    "id": "ny-k6b-4",
+    "stageId": "chichewa-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Gonani bwino: bedtime",
+    "titleFr": "Gonani bwino : le coucher",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k6b4-q1",
+        "type": "multiple-choice",
+        "question": "Chikondi asks you to do something. Tap it in her room.",
+        "questionFr": "Chikondi te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Light the lantern",
+        "options": [
+          "Close the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Allumer la lanterne",
+        "optionsFr": [
+          "Fermer la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "It is dark: light the lamp.",
+        "explainFr": "Il fait nuit : allume la lampe.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "off"
+          },
+          "line": "Kwada. Yatsa nyali."
+        }
+      },
+      {
+        "id": "ny-k6b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Gonani bwino\" mean?",
+        "questionFr": "Que veut dire « Gonani bwino » ?",
+        "correctAnswer": "Sleep well",
+        "options": [
+          "See you tomorrow",
+          "Sleep well",
+          "Dream",
+          "Night"
+        ],
+        "correctAnswerFr": "Dormez bien",
+        "optionsFr": [
+          "À demain",
+          "Dormez bien",
+          "Rêve",
+          "Nuit"
+        ],
+        "explain": "\"Gonani bwino\" = sleep well; the answer is \"Inunso\" = you too.",
+        "explainFr": "« Gonani bwino » = dormez bien ; on répond « Inunso » = vous aussi."
+      },
+      {
+        "id": "ny-k6b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Yatsa nyali\" mean?",
+        "questionFr": "Que veut dire « Yatsa nyali » ?",
+        "correctAnswer": "Turn on the light",
+        "options": [
+          "Night",
+          "Close the door",
+          "Turn on the light",
+          "See you tomorrow"
+        ],
+        "correctAnswerFr": "Allume la lumière",
+        "optionsFr": [
+          "Nuit",
+          "Ferme la porte",
+          "Allume la lumière",
+          "À demain"
+        ],
+        "explain": "\"Yatsa nyali\" = Turn on the light.",
+        "explainFr": "« Yatsa nyali » = Allume la lumière."
+      },
+      {
+        "id": "ny-k6b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Tseka chitseko\" mean?",
+        "questionFr": "Que veut dire « Tseka chitseko » ?",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Dream",
+          "Night",
+          "Turn on the light",
+          "Close the door"
+        ],
+        "correctAnswerFr": "Ferme la porte",
+        "optionsFr": [
+          "Rêve",
+          "Nuit",
+          "Allume la lumière",
+          "Ferme la porte"
+        ],
+        "explain": "\"Tseka chitseko\" = Close the door.",
+        "explainFr": "« Tseka chitseko » = Ferme la porte."
+      },
+      {
+        "id": "ny-k6b4-q5",
+        "type": "multiple-choice",
+        "question": "Chikondi asks you to do something. Tap it in her room.",
+        "questionFr": "Chikondi te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Fermer la porte",
+        "optionsFr": [
+          "Fermer la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Close the door for the night.",
+        "explainFr": "Ferme la porte pour la nuit.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "on"
+          },
+          "line": "Tseka chitseko."
+        }
+      },
+      {
+        "id": "ny-k6b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Usiku\" mean?",
+        "questionFr": "Que veut dire « Usiku » ?",
+        "correctAnswer": "Night",
+        "options": [
+          "Sleep well",
+          "Dream",
+          "Night",
+          "Turn on the light"
+        ],
+        "correctAnswerFr": "Nuit",
+        "optionsFr": [
+          "Dormez bien",
+          "Rêve",
+          "Nuit",
+          "Allume la lumière"
+        ],
+        "explain": "\"Usiku\" = Night.",
+        "explainFr": "« Usiku » = Nuit."
+      },
+      {
+        "id": "ny-k6b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Tionana mawa\" mean?",
+        "questionFr": "Que veut dire « Tionana mawa » ?",
+        "correctAnswer": "See you tomorrow",
+        "options": [
+          "Turn on the light",
+          "Night",
+          "Close the door",
+          "See you tomorrow"
+        ],
+        "correctAnswerFr": "À demain",
+        "optionsFr": [
+          "Allume la lumière",
+          "Nuit",
+          "Ferme la porte",
+          "À demain"
+        ],
+        "explain": "\"Tionana mawa\" = See you tomorrow.",
+        "explainFr": "« Tionana mawa » = À demain."
+      },
+      {
+        "id": "ny-k6b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Maloto\" mean?",
+        "questionFr": "Que veut dire « Maloto » ?",
+        "correctAnswer": "Dream",
+        "options": [
+          "Dream",
+          "See you tomorrow",
+          "Sleep well",
+          "Turn on the light"
+        ],
+        "correctAnswerFr": "Rêve",
+        "optionsFr": [
+          "Rêve",
+          "À demain",
+          "Dormez bien",
+          "Allume la lumière"
+        ],
+        "explain": "\"Maloto\" = Dream.",
+        "explainFr": "« Maloto » = Rêve."
+      },
+      {
+        "id": "ny-k6b4-q9",
+        "type": "multiple-choice",
+        "question": "Amayi goes to bed. What do you say?",
+        "questionFr": "Amayi va se coucher. Que dis-tu ?",
+        "correctAnswer": "Gonani bwino, Amayi",
+        "options": [
+          "Gonani bwino, Amayi",
+          "Moni, Amayi",
+          "Ulendo wabwino, Amayi",
+          "Mwachita bwino, Amayi"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ndikupita kukagona.",
+          "reply": "Gonani bwino!"
+        }
+      },
+      {
+        "id": "ny-k6b4-q10",
+        "type": "type-answer",
+        "question": "Type \"Turn on the light\" in Chichewa",
+        "questionFr": "Écris « Allume la lumière » en chichewa",
+        "correctAnswer": "Yatsa nyali",
+        "explain": "\"Yatsa nyali\" = Turn on the light.",
+        "explainFr": "« Yatsa nyali » = Allume la lumière."
+      },
+      {
+        "id": "ny-k6b4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dream\" in Chichewa?",
+        "questionFr": "Comment dit-on « Rêve » en chichewa ?",
+        "correctAnswer": "Maloto",
+        "options": [
+          "Tionana mawa",
+          "Maloto",
+          "Usiku",
+          "Tseka chitseko"
+        ],
+        "explain": "\"Maloto\" = Dream.",
+        "explainFr": "« Maloto » = Rêve."
+      },
+      {
+        "id": "ny-k6b4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Close the door\" in Chichewa?",
+        "questionFr": "Comment dit-on « Ferme la porte » en chichewa ?",
+        "correctAnswer": "Tseka chitseko",
+        "options": [
+          "Yatsa nyali",
+          "Tseka chitseko",
+          "Tionana mawa",
+          "Gonani bwino"
+        ],
+        "explain": "\"Tseka chitseko\" = Close the door.",
+        "explainFr": "« Tseka chitseko » = Ferme la porte."
+      },
+      {
+        "id": "ny-k6b4-q13",
+        "type": "multiple-choice",
+        "question": "Chikondi asks you to do something. Tap it in her room.",
+        "questionFr": "Chikondi te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Lamp off and sleep.",
+        "explainFr": "Éteins la lampe et dors.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Zimitsa nyali, gona."
+        }
+      },
+      {
+        "id": "ny-k6b4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"See you tomorrow\" in Chichewa?",
+        "questionFr": "Comment dit-on « À demain » en chichewa ?",
+        "correctAnswer": "Tionana mawa",
+        "options": [
+          "Tionana mawa",
+          "Yatsa nyali",
+          "Tseka chitseko",
+          "Gonani bwino"
+        ],
+        "explain": "\"Tionana mawa\" = See you tomorrow.",
+        "explainFr": "« Tionana mawa » = À demain."
+      },
+      {
+        "id": "ny-k6b4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Night\" in Chichewa?",
+        "questionFr": "Comment dit-on « Nuit » en chichewa ?",
+        "correctAnswer": "Usiku",
+        "options": [
+          "Usiku",
+          "Tionana mawa",
+          "Tseka chitseko",
+          "Gonani bwino"
+        ],
+        "explain": "\"Usiku\" = Night.",
+        "explainFr": "« Usiku » = Nuit."
+      },
+      {
+        "id": "ny-k6b4-q16",
+        "type": "type-answer",
+        "question": "Type \"Close the door\" in Chichewa",
+        "questionFr": "Écris « Ferme la porte » en chichewa",
+        "correctAnswer": "Tseka chitseko",
+        "explain": "\"Tseka chitseko\" = Close the door.",
+        "explainFr": "« Tseka chitseko » = Ferme la porte."
+      },
+      {
+        "id": "ny-k6b4-q17",
+        "type": "multiple-choice",
+        "question": "\"Tionana mawa!\" means ...?",
+        "questionFr": "« Tionana mawa ! » veut dire ... ?",
+        "correctAnswer": "See you tomorrow",
+        "options": [
+          "See you tomorrow",
+          "Good morning",
+          "Welcome",
+          "Well done"
+        ],
+        "correctAnswerFr": "À demain",
+        "optionsFr": [
+          "À demain",
+          "Bonjour",
+          "Bienvenue",
+          "Bravo"
+        ]
+      },
+      {
+        "id": "ny-k6b4-q18",
+        "type": "type-answer",
+        "question": "Type \"Sleep well\" in Chichewa",
+        "questionFr": "Écris « Dormez bien » en chichewa",
+        "correctAnswer": "Gonani bwino",
+        "explain": "\"Gonani bwino\" = sleep well; the answer is \"Inunso\" = you too.",
+        "explainFr": "« Gonani bwino » = dormez bien ; on répond « Inunso » = vous aussi."
+      },
+      {
+        "id": "ny-k6b4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Turn on the light\" in Chichewa?",
+        "questionFr": "Comment dit-on « Allume la lumière » en chichewa ?",
+        "correctAnswer": "Yatsa nyali",
+        "options": [
+          "Maloto",
+          "Gonani bwino",
+          "Yatsa nyali",
+          "Tionana mawa"
+        ],
+        "explain": "\"Yatsa nyali\" = Turn on the light.",
+        "explainFr": "« Yatsa nyali » = Allume la lumière."
+      },
+      {
+        "id": "ny-k6b4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sleep well\" in Chichewa?",
+        "questionFr": "Comment dit-on « Dormez bien » en chichewa ?",
+        "correctAnswer": "Gonani bwino",
+        "options": [
+          "Tseka chitseko",
+          "Tionana mawa",
+          "Gonani bwino",
+          "Yatsa nyali"
+        ],
+        "explain": "\"Gonani bwino\" = sleep well; the answer is \"Inunso\" = you too.",
+        "explainFr": "« Gonani bwino » = dormez bien ; on répond « Inunso » = vous aussi."
+      }
+    ]
+  },
+  {
+    "id": "ny-k6b-5",
+    "stageId": "chichewa-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the routine chest",
+    "titleFr": "Révision : le coffre de la routine",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k6b5-q1",
+        "type": "type-answer",
+        "question": "Say \"wake up\".",
+        "questionFr": "Dis « réveille-toi ».",
+        "correctAnswer": "Dzuka"
+      },
+      {
+        "id": "ny-k6b5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Open the door\" in Chichewa?",
+        "questionFr": "Comment dit-on « Ouvre la porte » en chichewa ?",
+        "correctAnswer": "Tsegula chitseko",
+        "options": [
+          "Nyali",
+          "Kwacha",
+          "Chitseko",
+          "Tsegula chitseko"
+        ],
+        "explain": "\"Tsegula chitseko\" = Open the door.",
+        "explainFr": "« Tsegula chitseko » = Ouvre la porte."
+      },
+      {
+        "id": "ny-k6b5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Nyali\" mean?",
+        "questionFr": "Que veut dire « Nyali » ?",
+        "correctAnswer": "Lamp, light",
+        "options": [
+          "Turn off the light",
+          "Lamp, light",
+          "Door",
+          "Open the door"
+        ],
+        "correctAnswerFr": "Lampe, lumière",
+        "optionsFr": [
+          "Éteins la lumière",
+          "Lampe, lumière",
+          "Porte",
+          "Ouvre la porte"
+        ],
+        "explain": "\"Nyali\" = Lamp, light.",
+        "explainFr": "« Nyali » = Lampe, lumière."
+      },
+      {
+        "id": "ny-k6b5-q4",
+        "type": "multiple-choice",
+        "question": "Chikondi asks you to do something. Tap it in her room.",
+        "questionFr": "Chikondi te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Lamp off and sleep.",
+        "explainFr": "Éteins la lampe et dors.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Zimitsa nyali, gona."
+        }
+      },
+      {
+        "id": "ny-k6b5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Kusamba\" mean?",
+        "questionFr": "Que veut dire « Kusamba » ?",
+        "correctAnswer": "To wash, bathe",
+        "options": [
+          "To sweep",
+          "Work, chore",
+          "To wash, bathe",
+          "Brush your teeth"
+        ],
+        "correctAnswerFr": "Se laver",
+        "optionsFr": [
+          "Balayer",
+          "Travail, corvée",
+          "Se laver",
+          "Brosse-toi les dents"
+        ],
+        "explain": "\"Kusamba\" = To wash, bathe.",
+        "explainFr": "« Kusamba » = Se laver."
+      },
+      {
+        "id": "ny-k6b5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ndikufuna kugona\" mean?",
+        "questionFr": "Que veut dire « Ndikufuna kugona » ?",
+        "correctAnswer": "I want to sleep",
+        "options": [
+          "I want to sleep",
+          "I am back home",
+          "Sleep, lie down",
+          "Have you eaten?"
+        ],
+        "correctAnswerFr": "Je veux dormir",
+        "optionsFr": [
+          "Je veux dormir",
+          "Je suis rentré",
+          "Dors, couche-toi",
+          "Avez-vous mangé ?"
+        ],
+        "explain": "\"Ndikufuna kugona\" = I want to sleep.",
+        "explainFr": "« Ndikufuna kugona » = Je veux dormir."
+      },
+      {
+        "id": "ny-k6b5-q7",
+        "type": "multiple-choice",
+        "question": "Chikondi asks you to do something. Tap it in her room.",
+        "questionFr": "Chikondi te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "Open the door for the morning air.",
+        "explainFr": "Ouvre la porte pour l'air du matin.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "off"
+          },
+          "line": "Chonde, tsegula chitseko."
+        }
+      },
+      {
+        "id": "ny-k6b5-q8",
+        "type": "type-answer",
+        "question": "Type \"I have eaten\" in Chichewa",
+        "questionFr": "Écris « J'ai mangé » en chichewa",
+        "correctAnswer": "Ndadya",
+        "explain": "\"Ndadya\" = I have eaten.",
+        "explainFr": "« Ndadya » = J'ai mangé."
+      },
+      {
+        "id": "ny-k6b5-q9",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Simunadye? Bwerani mudzadye!\"",
+        "questionFr": "Fais ce que demande Chikondi : « Simunadye? Bwerani mudzadye! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Not eaten yet? Come and eat!",
+        "explainFr": "Pas encore mangé ? Viens manger !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Simunadye? Bwerani mudzadye!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k6b5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Yatsa nyali\" mean?",
+        "questionFr": "Que veut dire « Yatsa nyali » ?",
+        "correctAnswer": "Turn on the light",
+        "options": [
+          "Night",
+          "Close the door",
+          "Turn on the light",
+          "See you tomorrow"
+        ],
+        "correctAnswerFr": "Allume la lumière",
+        "optionsFr": [
+          "Nuit",
+          "Ferme la porte",
+          "Allume la lumière",
+          "À demain"
+        ],
+        "explain": "\"Yatsa nyali\" = Turn on the light.",
+        "explainFr": "« Yatsa nyali » = Allume la lumière."
+      },
+      {
+        "id": "ny-k6b5-q11",
+        "type": "type-answer",
+        "question": "Type \"Brush your teeth\" in Chichewa",
+        "questionFr": "Écris « Brosse-toi les dents » en chichewa",
+        "correctAnswer": "Tsuka mano",
+        "explain": "\"Tsuka mano\" = Brush your teeth.",
+        "explainFr": "« Tsuka mano » = Brosse-toi les dents."
+      },
+      {
+        "id": "ny-k6b5-q12",
+        "type": "type-answer",
+        "question": "Type \"Have you eaten?\" in Chichewa",
+        "questionFr": "Écris « Avez-vous mangé ? » en chichewa",
+        "correctAnswer": "Mwadya",
+        "explain": "\"Mwadya?\" = have you eaten? An everyday sign of care.",
+        "explainFr": "« Mwadya ? » = avez-vous mangé ? Un signe d'attention."
+      },
+      {
+        "id": "ny-k6b5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Night\" in Chichewa?",
+        "questionFr": "Comment dit-on « Nuit » en chichewa ?",
+        "correctAnswer": "Usiku",
+        "options": [
+          "Usiku",
+          "Tionana mawa",
+          "Tseka chitseko",
+          "Gonani bwino"
+        ],
+        "explain": "\"Usiku\" = Night.",
+        "explainFr": "« Usiku » = Nuit."
+      },
+      {
+        "id": "ny-k6b5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Turn on the light\" in Chichewa?",
+        "questionFr": "Comment dit-on « Allume la lumière » en chichewa ?",
+        "correctAnswer": "Yatsa nyali",
+        "options": [
+          "Maloto",
+          "Gonani bwino",
+          "Yatsa nyali",
+          "Tionana mawa"
+        ],
+        "explain": "\"Yatsa nyali\" = Turn on the light.",
+        "explainFr": "« Yatsa nyali » = Allume la lumière."
+      },
+      {
+        "id": "ny-k6b5-q15",
+        "type": "type-answer",
+        "question": "Type \"To sweep\" in Chichewa",
+        "questionFr": "Écris « Balayer » en chichewa",
+        "correctAnswer": "Kusesa",
+        "explain": "\"Kusesa\" = To sweep.",
+        "explainFr": "« Kusesa » = Balayer."
+      },
+      {
+        "id": "ny-k6b5-q16",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Tsuka mano. Ndionetse pakamwa pako.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Tsuka mano. Ndionetse pakamwa pako. »",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Brushed? Show your mouth.",
+        "explainFr": "Brossé ? Montre ta bouche.",
+        "act": {
+          "scene": "body",
+          "line": "Tsuka mano. Ndionetse pakamwa pako.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k6b5-q17",
+        "type": "type-answer",
+        "question": "Type \"It is dawn\" in Chichewa",
+        "questionFr": "Écris « C'est l'aube » en chichewa",
+        "correctAnswer": "Kwacha",
+        "explain": "\"Kwacha\" = dawn has come; the money of Malawi has the same name.",
+        "explainFr": "« Kwacha » = l'aube est arrivée ; la monnaie du Malawi porte le même nom."
+      },
+      {
+        "id": "ny-k6b5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Sindinadye\" mean?",
+        "questionFr": "Que veut dire « Sindinadye » ?",
+        "correctAnswer": "I have not eaten yet",
+        "options": [
+          "Sleep, lie down",
+          "I am back home",
+          "I have not eaten yet",
+          "I want to sleep"
+        ],
+        "correctAnswerFr": "Je n'ai pas encore mangé",
+        "optionsFr": [
+          "Dors, couche-toi",
+          "Je suis rentré",
+          "Je n'ai pas encore mangé",
+          "Je veux dormir"
+        ],
+        "explain": "\"Sindinadye\" = I have not eaten yet.",
+        "explainFr": "« Sindinadye » = Je n'ai pas encore mangé."
+      },
+      {
+        "id": "ny-k6b5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Ntchito\" mean?",
+        "questionFr": "Que veut dire « Ntchito » ?",
+        "correctAnswer": "Work, chore",
+        "options": [
+          "To fetch water",
+          "Put on, wear",
+          "Work, chore",
+          "To wash, bathe"
+        ],
+        "correctAnswerFr": "Travail, corvée",
+        "optionsFr": [
+          "Puiser de l'eau",
+          "Mets (un vêtement)",
+          "Travail, corvée",
+          "Se laver"
+        ],
+        "explain": "\"Ntchito\" = Work, chore.",
+        "explainFr": "« Ntchito » = Travail, corvée."
+      },
+      {
+        "id": "ny-k6b5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"See you tomorrow\" in Chichewa?",
+        "questionFr": "Comment dit-on « À demain » en chichewa ?",
+        "correctAnswer": "Tionana mawa",
+        "options": [
+          "Tionana mawa",
+          "Yatsa nyali",
+          "Tseka chitseko",
+          "Gonani bwino"
+        ],
+        "explain": "\"Tionana mawa\" = See you tomorrow.",
+        "explainFr": "« Tionana mawa » = À demain."
+      }
+    ]
+  },
+  {
+    "id": "ny-k6b-6",
+    "stageId": "chichewa-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A day in Chikondi's house",
+    "titleFr": "Une journée chez Chikondi",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k6b6-q1",
+        "type": "multiple-choice",
+        "question": "Chikondi asks you to do something. Tap it in her room.",
+        "questionFr": "Chikondi te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Morning: lamp off.",
+        "explainFr": "Le matin : éteins la lampe.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Chikondi, dzuka! Zimitsa nyali."
+        }
+      },
+      {
+        "id": "ny-k6b6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Put on, wear\" in Chichewa?",
+        "questionFr": "Comment dit-on « Mets (un vêtement) » en chichewa ?",
+        "correctAnswer": "Vala",
+        "options": [
+          "Kutunga madzi",
+          "Tsuka mano",
+          "Kusamba",
+          "Vala"
+        ],
+        "explain": "\"Vala\" = Put on, wear.",
+        "explainFr": "« Vala » = Mets (un vêtement)."
+      },
+      {
+        "id": "ny-k6b6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Close the door\" in Chichewa?",
+        "questionFr": "Comment dit-on « Ferme la porte » en chichewa ?",
+        "correctAnswer": "Tseka chitseko",
+        "options": [
+          "Yatsa nyali",
+          "Tseka chitseko",
+          "Tionana mawa",
+          "Gonani bwino"
+        ],
+        "explain": "\"Tseka chitseko\" = Close the door.",
+        "explainFr": "« Tseka chitseko » = Ferme la porte."
+      },
+      {
+        "id": "ny-k6b6-q4",
+        "type": "multiple-choice",
+        "question": "Chikondi asks you to do something. Tap it in her room.",
+        "questionFr": "Chikondi te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "Open the door.",
+        "explainFr": "Ouvre la porte.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "off"
+          },
+          "line": "Tsegula chitseko."
+        }
+      },
+      {
+        "id": "ny-k6b6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Have you eaten?\" in Chichewa?",
+        "questionFr": "Comment dit-on « Avez-vous mangé ? » en chichewa ?",
+        "correctAnswer": "Mwadya?",
+        "options": [
+          "Ndabwera kunyumba",
+          "Ndikufuna kugona",
+          "Ndadya",
+          "Mwadya?"
+        ],
+        "explain": "\"Mwadya?\" = have you eaten? An everyday sign of care.",
+        "explainFr": "« Mwadya ? » = avez-vous mangé ? Un signe d'attention."
+      },
+      {
+        "id": "ny-k6b6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"I want to sleep\" in Chichewa?",
+        "questionFr": "Comment dit-on « Je veux dormir » en chichewa ?",
+        "correctAnswer": "Ndikufuna kugona",
+        "options": [
+          "Ndadya",
+          "Gona",
+          "Sindinadye",
+          "Ndikufuna kugona"
+        ],
+        "explain": "\"Ndikufuna kugona\" = I want to sleep.",
+        "explainFr": "« Ndikufuna kugona » = Je veux dormir."
+      },
+      {
+        "id": "ny-k6b6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Pita ukatunge madzi.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Pita ukatunge madzi. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "Fetch water.",
+        "explainFr": "Va chercher de l'eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Pita ukatunge madzi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k6b6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ndabwera kunyumba\" mean?",
+        "questionFr": "Que veut dire « Ndabwera kunyumba » ?",
+        "correctAnswer": "I am back home",
+        "options": [
+          "Sleep, lie down",
+          "I am back home",
+          "Have you eaten?",
+          "I have eaten"
+        ],
+        "correctAnswerFr": "Je suis rentré",
+        "optionsFr": [
+          "Dors, couche-toi",
+          "Je suis rentré",
+          "Avez-vous mangé ?",
+          "J'ai mangé"
+        ],
+        "explain": "\"Ndabwera kunyumba\" = I am back home.",
+        "explainFr": "« Ndabwera kunyumba » = Je suis rentré."
+      },
+      {
+        "id": "ny-k6b6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"To wash, bathe\" in Chichewa?",
+        "questionFr": "Comment dit-on « Se laver » en chichewa ?",
+        "correctAnswer": "Kusamba",
+        "options": [
+          "Tsuka mano",
+          "Ntchito",
+          "Kusesa",
+          "Kusamba"
+        ],
+        "explain": "\"Kusamba\" = To wash, bathe.",
+        "explainFr": "« Kusamba » = Se laver."
+      },
+      {
+        "id": "ny-k6b6-q10",
+        "type": "multiple-choice",
+        "question": "After school: \"Mwadya?\" You have not eaten. You say:",
+        "questionFr": "Après l'école : « Mwadya ? » Tu n'as pas mangé. Tu dis :",
+        "correctAnswer": "Ayi, sindinadye",
+        "options": [
+          "Ayi, sindinadye",
+          "Inde, ndadya",
+          "Ndakhuta",
+          "Gonani bwino"
+        ]
+      },
+      {
+        "id": "ny-k6b6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sleep well\" in Chichewa?",
+        "questionFr": "Comment dit-on « Dormez bien » en chichewa ?",
+        "correctAnswer": "Gonani bwino",
+        "options": [
+          "Tseka chitseko",
+          "Tionana mawa",
+          "Gonani bwino",
+          "Yatsa nyali"
+        ],
+        "explain": "\"Gonani bwino\" = sleep well; the answer is \"Inunso\" = you too.",
+        "explainFr": "« Gonani bwino » = dormez bien ; on répond « Inunso » = vous aussi."
+      },
+      {
+        "id": "ny-k6b6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"To fetch water\" in Chichewa?",
+        "questionFr": "Comment dit-on « Puiser de l'eau » en chichewa ?",
+        "correctAnswer": "Kutunga madzi",
+        "options": [
+          "Tsuka mano",
+          "Kutunga madzi",
+          "Ntchito",
+          "Vala"
+        ],
+        "explain": "\"Kutunga madzi\" = To fetch water.",
+        "explainFr": "« Kutunga madzi » = Puiser de l'eau."
+      },
+      {
+        "id": "ny-k6b6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Bwerani mudzadye!\"",
+        "questionFr": "Fais ce que demande Chikondi : « Bwerani mudzadye! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Come and eat.",
+        "explainFr": "Viens manger.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Bwerani mudzadye!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k6b6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Maloto\" mean?",
+        "questionFr": "Que veut dire « Maloto » ?",
+        "correctAnswer": "Dream",
+        "options": [
+          "Dream",
+          "See you tomorrow",
+          "Sleep well",
+          "Turn on the light"
+        ],
+        "correctAnswerFr": "Rêve",
+        "optionsFr": [
+          "Rêve",
+          "À demain",
+          "Dormez bien",
+          "Allume la lumière"
+        ],
+        "explain": "\"Maloto\" = Dream.",
+        "explainFr": "« Maloto » = Rêve."
+      },
+      {
+        "id": "ny-k6b6-q15",
+        "type": "multiple-choice",
+        "question": "Before school you put on your uniform. Which word?",
+        "questionFr": "Avant l'école tu mets ton uniforme. Quel mot ?",
+        "correctAnswer": "Vala",
+        "options": [
+          "Vala",
+          "Kusesa",
+          "Kusamba",
+          "Kudya"
+        ]
+      },
+      {
+        "id": "ny-k6b6-q16",
+        "type": "multiple-choice",
+        "question": "Chikondi asks you to do something. Tap it in her room.",
+        "questionFr": "Chikondi te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Fermer la porte",
+        "optionsFr": [
+          "Fermer la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Night: close the door.",
+        "explainFr": "La nuit : ferme la porte.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "on"
+          },
+          "line": "Usiku. Tseka chitseko."
+        }
+      },
+      {
+        "id": "ny-k6b6-q17",
+        "type": "type-answer",
+        "question": "Say you have eaten.",
+        "questionFr": "Dis que tu as mangé.",
+        "correctAnswer": "Ndadya"
+      },
+      {
+        "id": "ny-k6b6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Tionana mawa\" mean?",
+        "questionFr": "Que veut dire « Tionana mawa » ?",
+        "correctAnswer": "See you tomorrow",
+        "options": [
+          "Turn on the light",
+          "Night",
+          "Close the door",
+          "See you tomorrow"
+        ],
+        "correctAnswerFr": "À demain",
+        "optionsFr": [
+          "Allume la lumière",
+          "Nuit",
+          "Ferme la porte",
+          "À demain"
+        ],
+        "explain": "\"Tionana mawa\" = See you tomorrow.",
+        "explainFr": "« Tionana mawa » = À demain."
+      },
+      {
+        "id": "ny-k6b6-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Mwadya?\" mean?",
+        "questionFr": "Que veut dire « Mwadya? » ?",
+        "correctAnswer": "Have you eaten?",
+        "options": [
+          "Have you eaten?",
+          "I have eaten",
+          "I have not eaten yet",
+          "Sleep, lie down"
+        ],
+        "correctAnswerFr": "Avez-vous mangé ?",
+        "optionsFr": [
+          "Avez-vous mangé ?",
+          "J'ai mangé",
+          "Je n'ai pas encore mangé",
+          "Dors, couche-toi"
+        ],
+        "explain": "\"Mwadya?\" = have you eaten? An everyday sign of care.",
+        "explainFr": "« Mwadya ? » = avez-vous mangé ? Un signe d'attention."
+      },
+      {
+        "id": "ny-k6b6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Dzuka\" mean?",
+        "questionFr": "Que veut dire « Dzuka » ?",
+        "correctAnswer": "Wake up",
+        "options": [
+          "Open the door",
+          "Turn off the light",
+          "Door",
+          "Wake up"
+        ],
+        "correctAnswerFr": "Réveille-toi",
+        "optionsFr": [
+          "Ouvre la porte",
+          "Éteins la lumière",
+          "Porte",
+          "Réveille-toi"
+        ],
+        "explain": "\"Dzuka\" = Wake up.",
+        "explainFr": "« Dzuka » = Réveille-toi."
+      }
+    ]
+  },
+  {
+    "id": "ny-k6b-7",
+    "stageId": "chichewa-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The routine test",
+    "titleFr": "L'épreuve de la routine",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k6b7-q1",
+        "type": "multiple-choice",
+        "question": "The routine test. Put the day in order: wake up, bathe, eat, sleep.",
+        "questionFr": "L'épreuve de la routine. Mets la journée dans l'ordre : réveil, toilette, repas, sommeil.",
+        "correctAnswer": "Dzuka, samba, idya, gona",
+        "options": [
+          "Dzuka, samba, idya, gona",
+          "Gona, idya, samba, dzuka",
+          "Idya, gona, dzuka, samba",
+          "Samba, gona, dzuka, idya"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ndionetseni tsiku lanu."
+        }
+      },
+      {
+        "id": "ny-k6b7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Have you eaten?\" in Chichewa?",
+        "questionFr": "Comment dit-on « Avez-vous mangé ? » en chichewa ?",
+        "correctAnswer": "Mwadya?",
+        "options": [
+          "Ndabwera kunyumba",
+          "Ndikufuna kugona",
+          "Ndadya",
+          "Mwadya?"
+        ],
+        "explain": "\"Mwadya?\" = have you eaten? An everyday sign of care.",
+        "explainFr": "« Mwadya ? » = avez-vous mangé ? Un signe d'attention."
+      },
+      {
+        "id": "ny-k6b7-m2",
+        "type": "type-answer",
+        "question": "Type \"Lamp, light\" in Chichewa",
+        "questionFr": "Écris « Lampe, lumière » en chichewa",
+        "correctAnswer": "Nyali",
+        "explain": "\"Nyali\" = Lamp, light.",
+        "explainFr": "« Nyali » = Lampe, lumière."
+      },
+      {
+        "id": "ny-k6b7-m3",
+        "type": "type-answer",
+        "question": "Say you have eaten.",
+        "questionFr": "Dis que tu as mangé.",
+        "correctAnswer": "Ndadya"
+      },
+      {
+        "id": "ny-k6b7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"To fetch water\" in Chichewa?",
+        "questionFr": "Comment dit-on « Puiser de l'eau » en chichewa ?",
+        "correctAnswer": "Kutunga madzi",
+        "options": [
+          "Tsuka mano",
+          "Kutunga madzi",
+          "Ntchito",
+          "Vala"
+        ],
+        "explain": "\"Kutunga madzi\" = To fetch water.",
+        "explainFr": "« Kutunga madzi » = Puiser de l'eau."
+      },
+      {
+        "id": "ny-k6b7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have not eaten yet\" in Chichewa?",
+        "questionFr": "Comment dit-on « Je n'ai pas encore mangé » en chichewa ?",
+        "correctAnswer": "Sindinadye",
+        "options": [
+          "Sindinadye",
+          "Ndadya",
+          "Ndabwera kunyumba",
+          "Mwadya?"
+        ],
+        "explain": "\"Sindinadye\" = I have not eaten yet.",
+        "explainFr": "« Sindinadye » = Je n'ai pas encore mangé."
+      },
+      {
+        "id": "ny-k6b7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Turn on the light\" in Chichewa?",
+        "questionFr": "Comment dit-on « Allume la lumière » en chichewa ?",
+        "correctAnswer": "Yatsa nyali",
+        "options": [
+          "Maloto",
+          "Gonani bwino",
+          "Yatsa nyali",
+          "Tionana mawa"
+        ],
+        "explain": "\"Yatsa nyali\" = Turn on the light.",
+        "explainFr": "« Yatsa nyali » = Allume la lumière."
+      },
+      {
+        "id": "ny-k6b7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Usiku\" mean?",
+        "questionFr": "Que veut dire « Usiku » ?",
+        "correctAnswer": "Night",
+        "options": [
+          "Sleep well",
+          "Dream",
+          "Night",
+          "Turn on the light"
+        ],
+        "correctAnswerFr": "Nuit",
+        "optionsFr": [
+          "Dormez bien",
+          "Rêve",
+          "Nuit",
+          "Allume la lumière"
+        ],
+        "explain": "\"Usiku\" = Night.",
+        "explainFr": "« Usiku » = Nuit."
+      },
+      {
+        "id": "ny-k6b7-m8",
+        "type": "type-answer",
+        "question": "Type \"Brush your teeth\" in Chichewa",
+        "questionFr": "Écris « Brosse-toi les dents » en chichewa",
+        "correctAnswer": "Tsuka mano",
+        "explain": "\"Tsuka mano\" = Brush your teeth.",
+        "explainFr": "« Tsuka mano » = Brosse-toi les dents."
+      },
+      {
+        "id": "ny-k6b7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"I want to sleep\" in Chichewa?",
+        "questionFr": "Comment dit-on « Je veux dormir » en chichewa ?",
+        "correctAnswer": "Ndikufuna kugona",
+        "options": [
+          "Ndadya",
+          "Gona",
+          "Sindinadye",
+          "Ndikufuna kugona"
+        ],
+        "explain": "\"Ndikufuna kugona\" = I want to sleep.",
+        "explainFr": "« Ndikufuna kugona » = Je veux dormir."
+      },
+      {
+        "id": "ny-k6b7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"See you tomorrow\" in Chichewa?",
+        "questionFr": "Comment dit-on « À demain » en chichewa ?",
+        "correctAnswer": "Tionana mawa",
+        "options": [
+          "Tionana mawa",
+          "Yatsa nyali",
+          "Tseka chitseko",
+          "Gonani bwino"
+        ],
+        "explain": "\"Tionana mawa\" = See you tomorrow.",
+        "explainFr": "« Tionana mawa » = À demain."
+      },
+      {
+        "id": "ny-k6b7-m11",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Pita ukatunge madzi.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Pita ukatunge madzi. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "Fetch water.",
+        "explainFr": "Va chercher de l'eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Pita ukatunge madzi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k6b7-m12",
+        "type": "multiple-choice",
+        "question": "Chikondi answers Amayi in the morning. Which greeting?",
+        "questionFr": "Chikondi répond à Amayi le matin. Quelle salutation ?",
+        "correctAnswer": "Mwadzuka bwanji, Amayi?",
+        "options": [
+          "Mwadzuka bwanji, Amayi?",
+          "Gonani bwino, Amayi",
+          "Tionana mawa, Amayi",
+          "Ulendo wabwino, Amayi"
+        ]
+      },
+      {
+        "id": "ny-k6b7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wake up\" in Chichewa?",
+        "questionFr": "Comment dit-on « Réveille-toi » en chichewa ?",
+        "correctAnswer": "Dzuka",
+        "options": [
+          "Zimitsa nyali",
+          "Dzuka",
+          "Kwacha",
+          "Nyali"
+        ],
+        "explain": "\"Dzuka\" = Wake up.",
+        "explainFr": "« Dzuka » = Réveille-toi."
+      },
+      {
+        "id": "ny-k6b7-m14",
+        "type": "multiple-choice",
+        "question": "First thing in the morning, Kondwani sweeps the yard. What is he doing?",
+        "questionFr": "Tôt le matin, Kondwani balaie la cour. Que fait-il ?",
+        "correctAnswer": "Akusesa",
+        "options": [
+          "Akusesa",
+          "Akusamba",
+          "Akudya",
+          "Akugona"
+        ],
+        "explain": "\"Akusesa\" = he is sweeping. Children sweep the yard (bwalo) before school.",
+        "explainFr": "« Akusesa » = il balaie. Les enfants balaient la cour (bwalo) avant l'école."
+      },
+      {
+        "id": "ny-k6b7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Tseka chitseko\" mean?",
+        "questionFr": "Que veut dire « Tseka chitseko » ?",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Dream",
+          "Night",
+          "Turn on the light",
+          "Close the door"
+        ],
+        "correctAnswerFr": "Ferme la porte",
+        "optionsFr": [
+          "Rêve",
+          "Nuit",
+          "Allume la lumière",
+          "Ferme la porte"
+        ],
+        "explain": "\"Tseka chitseko\" = Close the door.",
+        "explainFr": "« Tseka chitseko » = Ferme la porte."
+      },
+      {
+        "id": "ny-k6b7-m16",
+        "type": "multiple-choice",
+        "question": "Before school you put on your uniform. Which word?",
+        "questionFr": "Avant l'école tu mets ton uniforme. Quel mot ?",
+        "correctAnswer": "Vala",
+        "options": [
+          "Vala",
+          "Kusesa",
+          "Kusamba",
+          "Kudya"
+        ]
+      },
+      {
+        "id": "ny-k6b7-m17",
+        "type": "multiple-choice",
+        "question": "Chikondi asks you to do something. Tap it in her room.",
+        "questionFr": "Chikondi te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Fermer la porte",
+        "optionsFr": [
+          "Fermer la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Night: close the door.",
+        "explainFr": "La nuit : ferme la porte.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "on"
+          },
+          "line": "Usiku. Tseka chitseko."
+        }
+      },
+      {
+        "id": "ny-k6b7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Zimitsa nyali\" mean?",
+        "questionFr": "Que veut dire « Zimitsa nyali » ?",
+        "correctAnswer": "Turn off the light",
+        "options": [
+          "Wake up",
+          "Door",
+          "Turn off the light",
+          "Open the door"
+        ],
+        "correctAnswerFr": "Éteins la lumière",
+        "optionsFr": [
+          "Réveille-toi",
+          "Porte",
+          "Éteins la lumière",
+          "Ouvre la porte"
+        ],
+        "explain": "\"Zimitsa nyali\" = Turn off the light.",
+        "explainFr": "« Zimitsa nyali » = Éteins la lumière."
+      },
+      {
+        "id": "ny-k6b7-q20",
+        "type": "multiple-choice",
+        "question": "Amayi: \"Mumachita zinthu bwino!\" What does she say?",
+        "questionFr": "Amayi : « Mumachita zinthu bwino ! » Que dit-elle ?",
+        "correctAnswer": "You do things well!",
+        "options": [
+          "You do things well!",
+          "You are dirty!",
+          "You are late!",
+          "Go to sleep!"
+        ],
+        "correctAnswerFr": "Tu fais bien les choses !",
+        "optionsFr": [
+          "Tu fais bien les choses !",
+          "Tu es sale !",
+          "Tu es en retard !",
+          "Va dormir !"
+        ],
+        "explain": "\"Mumachita\" = you do, \"zinthu\" = things.",
+        "explainFr": "« Mumachita » = vous faites, « zinthu » = les choses.",
+        "talk": {
+          "who": "ada",
+          "line": "Mumachita zinthu bwino!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "ny-k6c-1",
+    "stageId": "chichewa-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Mkati, panja: inside and outside",
+    "titleFr": "Mkati, panja : dedans et dehors",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k6c1-q1",
+        "type": "multiple-choice",
+        "question": "In the village, several houses stand around one swept yard. What is the whole home called?",
+        "questionFr": "Au village, plusieurs maisons entourent une cour balayée. Comment se dit tout le chez-soi ?",
+        "correctAnswer": "Pakhomo",
+        "options": [
+          "Pakhomo",
+          "Bedi",
+          "Chitseko",
+          "Nyali"
+        ]
+      },
+      {
+        "id": "ny-k6c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Nyumba\" mean?",
+        "questionFr": "Que veut dire « Nyumba » ?",
+        "correctAnswer": "House",
+        "options": [
+          "House",
+          "Outside",
+          "Bedroom",
+          "Bed"
+        ],
+        "correctAnswerFr": "Maison",
+        "optionsFr": [
+          "Maison",
+          "Dehors",
+          "Chambre",
+          "Lit"
+        ],
+        "explain": "\"Nyumba\" = House.",
+        "explainFr": "« Nyumba » = Maison."
+      },
+      {
+        "id": "ny-k6c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Mkati\" mean?",
+        "questionFr": "Que veut dire « Mkati » ?",
+        "correctAnswer": "Inside",
+        "options": [
+          "House",
+          "Outside",
+          "Inside",
+          "Bed"
+        ],
+        "correctAnswerFr": "Dedans",
+        "optionsFr": [
+          "Maison",
+          "Dehors",
+          "Dedans",
+          "Lit"
+        ],
+        "explain": "\"Mkati\" = Inside.",
+        "explainFr": "« Mkati » = Dedans."
+      },
+      {
+        "id": "ny-k6c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Panja\" mean?",
+        "questionFr": "Que veut dire « Panja » ?",
+        "correctAnswer": "Outside",
+        "options": [
+          "House",
+          "Bedroom",
+          "Bed",
+          "Outside"
+        ],
+        "correctAnswerFr": "Dehors",
+        "optionsFr": [
+          "Maison",
+          "Chambre",
+          "Lit",
+          "Dehors"
+        ],
+        "explain": "\"Panja\" = Outside.",
+        "explainFr": "« Panja » = Dehors."
+      },
+      {
+        "id": "ny-k6c1-q5",
+        "type": "multiple-choice",
+        "question": "It is raining. Amayi: \"Lowani mkati!\" Where should you go?",
+        "questionFr": "Il pleut. Amayi : « Lowani mkati ! » Où dois-tu aller ?",
+        "correctAnswer": "Inside",
+        "options": [
+          "Inside",
+          "Outside",
+          "To the market",
+          "To school"
+        ],
+        "correctAnswerFr": "Dedans",
+        "optionsFr": [
+          "Dedans",
+          "Dehors",
+          "Au marché",
+          "À l'école"
+        ]
+      },
+      {
+        "id": "ny-k6c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Pakhomo\" mean?",
+        "questionFr": "Que veut dire « Pakhomo » ?",
+        "correctAnswer": "Home, homestead",
+        "options": [
+          "Outside",
+          "Bedroom",
+          "Home, homestead",
+          "Bed"
+        ],
+        "correctAnswerFr": "La maison, la concession",
+        "optionsFr": [
+          "Dehors",
+          "Chambre",
+          "La maison, la concession",
+          "Lit"
+        ],
+        "explain": "\"Pakhomo\" = at home: the houses and the swept yard (bwalo) of the family.",
+        "explainFr": "« Pakhomo » = à la maison : les maisons et la cour balayée (bwalo) de la famille."
+      },
+      {
+        "id": "ny-k6c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Chipinda chogona\" mean?",
+        "questionFr": "Que veut dire « Chipinda chogona » ?",
+        "correctAnswer": "Bedroom",
+        "options": [
+          "House",
+          "Inside",
+          "Home, homestead",
+          "Bedroom"
+        ],
+        "correctAnswerFr": "Chambre",
+        "optionsFr": [
+          "Maison",
+          "Dedans",
+          "La maison, la concession",
+          "Chambre"
+        ],
+        "explain": "\"Chipinda chogona\" = Bedroom.",
+        "explainFr": "« Chipinda chogona » = Chambre."
+      },
+      {
+        "id": "ny-k6c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Bedi\" mean?",
+        "questionFr": "Que veut dire « Bedi » ?",
+        "correctAnswer": "Bed",
+        "options": [
+          "Inside",
+          "Bed",
+          "Bedroom",
+          "Home, homestead"
+        ],
+        "correctAnswerFr": "Lit",
+        "optionsFr": [
+          "Dedans",
+          "Lit",
+          "Chambre",
+          "La maison, la concession"
+        ],
+        "explain": "\"Bedi\" = Bed.",
+        "explainFr": "« Bedi » = Lit."
+      },
+      {
+        "id": "ny-k6c1-q9",
+        "type": "multiple-choice",
+        "question": "The children play ... (outside)",
+        "questionFr": "Les enfants jouent ... (dehors)",
+        "correctAnswer": "Panja",
+        "options": [
+          "Panja",
+          "Mkati",
+          "Pabedi",
+          "Mu mphika"
+        ]
+      },
+      {
+        "id": "ny-k6c1-q10",
+        "type": "type-answer",
+        "question": "Type \"House\" in Chichewa",
+        "questionFr": "Écris « Maison » en chichewa",
+        "correctAnswer": "Nyumba",
+        "explain": "\"Nyumba\" = House.",
+        "explainFr": "« Nyumba » = Maison."
+      },
+      {
+        "id": "ny-k6c1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Inside\" in Chichewa?",
+        "questionFr": "Comment dit-on « Dedans » en chichewa ?",
+        "correctAnswer": "Mkati",
+        "options": [
+          "Nyumba",
+          "Mkati",
+          "Panja",
+          "Pakhomo"
+        ],
+        "explain": "\"Mkati\" = Inside.",
+        "explainFr": "« Mkati » = Dedans."
+      },
+      {
+        "id": "ny-k6c1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Home, homestead\" in Chichewa?",
+        "questionFr": "Comment dit-on « La maison, la concession » en chichewa ?",
+        "correctAnswer": "Pakhomo",
+        "options": [
+          "Pakhomo",
+          "Panja",
+          "Mkati",
+          "Bedi"
+        ],
+        "explain": "\"Pakhomo\" = at home: the houses and the swept yard (bwalo) of the family.",
+        "explainFr": "« Pakhomo » = à la maison : les maisons et la cour balayée (bwalo) de la famille."
+      },
+      {
+        "id": "ny-k6c1-q13",
+        "type": "multiple-choice",
+        "question": "Chikondi asks you to do something. Tap it in her room.",
+        "questionFr": "Chikondi te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "\"Kusewera\" = to play: open the door and go out.",
+        "explainFr": "« Kusewera » = jouer : ouvre la porte et sors.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Pita ukasewere panja. Tsegula chitseko."
+        }
+      },
+      {
+        "id": "ny-k6c1-q14",
+        "type": "type-answer",
+        "question": "Type \"Outside\" in Chichewa",
+        "questionFr": "Écris « Dehors » en chichewa",
+        "correctAnswer": "Panja",
+        "explain": "\"Panja\" = Outside.",
+        "explainFr": "« Panja » = Dehors."
+      },
+      {
+        "id": "ny-k6c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bed\" in Chichewa?",
+        "questionFr": "Comment dit-on « Lit » en chichewa ?",
+        "correctAnswer": "Bedi",
+        "options": [
+          "Bedi",
+          "Panja",
+          "Chipinda chogona",
+          "Nyumba"
+        ],
+        "explain": "\"Bedi\" = Bed.",
+        "explainFr": "« Bedi » = Lit."
+      },
+      {
+        "id": "ny-k6c1-q16",
+        "type": "type-answer",
+        "question": "Type \"Inside\" in Chichewa",
+        "questionFr": "Écris « Dedans » en chichewa",
+        "correctAnswer": "Mkati",
+        "explain": "\"Mkati\" = Inside.",
+        "explainFr": "« Mkati » = Dedans."
+      },
+      {
+        "id": "ny-k6c1-q17",
+        "type": "multiple-choice",
+        "question": "Where do you sleep?",
+        "questionFr": "Où dors-tu ?",
+        "correctAnswer": "Pabedi",
+        "options": [
+          "Pabedi",
+          "Mu mphika",
+          "Pamsika",
+          "Pamoto"
+        ],
+        "explain": "\"Pabedi\" = on the bed.",
+        "explainFr": "« Pabedi » = sur le lit."
+      },
+      {
+        "id": "ny-k6c1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bedroom\" in Chichewa?",
+        "questionFr": "Comment dit-on « Chambre » en chichewa ?",
+        "correctAnswer": "Chipinda chogona",
+        "options": [
+          "Chipinda chogona",
+          "Bedi",
+          "Pakhomo",
+          "Panja"
+        ],
+        "explain": "\"Chipinda chogona\" = Bedroom.",
+        "explainFr": "« Chipinda chogona » = Chambre."
+      },
+      {
+        "id": "ny-k6c1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"House\" in Chichewa?",
+        "questionFr": "Comment dit-on « Maison » en chichewa ?",
+        "correctAnswer": "Nyumba",
+        "options": [
+          "Chipinda chogona",
+          "Nyumba",
+          "Pakhomo",
+          "Bedi"
+        ],
+        "explain": "\"Nyumba\" = House.",
+        "explainFr": "« Nyumba » = Maison."
+      },
+      {
+        "id": "ny-k6c1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Outside\" in Chichewa?",
+        "questionFr": "Comment dit-on « Dehors » en chichewa ?",
+        "correctAnswer": "Panja",
+        "options": [
+          "Bedi",
+          "Panja",
+          "Pakhomo",
+          "Mkati"
+        ],
+        "explain": "\"Panja\" = Outside.",
+        "explainFr": "« Panja » = Dehors."
+      }
+    ]
+  },
+  {
+    "id": "ny-k6c-2",
+    "stageId": "chichewa-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Mpando, tebulo: furniture",
+    "titleFr": "Mpando, tebulo : les meubles",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k6c2-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Mpando\" mean?",
+        "questionFr": "Que veut dire « Mpando » ?",
+        "correctAnswer": "Chair",
+        "options": [
+          "Basket",
+          "Table",
+          "Chair",
+          "Grandfather's chair"
+        ],
+        "correctAnswerFr": "Chaise",
+        "optionsFr": [
+          "Panier",
+          "Table",
+          "Chaise",
+          "La chaise d'Agogo"
+        ],
+        "explain": "\"Mpando\" = Chair.",
+        "explainFr": "« Mpando » = Chaise."
+      },
+      {
+        "id": "ny-k6c2-q2",
+        "type": "multiple-choice",
+        "question": "Agogo comes in. The best chair is free. Who sits there?",
+        "questionFr": "Agogo entre. La meilleure chaise est libre. Qui s'y assoit ?",
+        "correctAnswer": "Agogo, the elder",
+        "options": [
+          "Agogo, the elder",
+          "The youngest child",
+          "Nobody ever",
+          "The goat"
+        ],
+        "correctAnswerFr": "Agogo, l'ancien",
+        "optionsFr": [
+          "Agogo, l'ancien",
+          "Le plus jeune",
+          "Jamais personne",
+          "La chèvre"
+        ]
+      },
+      {
+        "id": "ny-k6c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Tebulo\" mean?",
+        "questionFr": "Que veut dire « Tebulo » ?",
+        "correctAnswer": "Table",
+        "options": [
+          "Chair",
+          "Table",
+          "Shelf",
+          "Window"
+        ],
+        "correctAnswerFr": "Table",
+        "optionsFr": [
+          "Chaise",
+          "Table",
+          "Étagère",
+          "Fenêtre"
+        ],
+        "explain": "\"Tebulo\" = Table.",
+        "explainFr": "« Tebulo » = Table."
+      },
+      {
+        "id": "ny-k6c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Dengu\" mean?",
+        "questionFr": "Que veut dire « Dengu » ?",
+        "correctAnswer": "Basket",
+        "options": [
+          "Basket",
+          "Shelf",
+          "Window",
+          "Table"
+        ],
+        "correctAnswerFr": "Panier",
+        "optionsFr": [
+          "Panier",
+          "Étagère",
+          "Fenêtre",
+          "Table"
+        ],
+        "explain": "\"Dengu\" = Basket.",
+        "explainFr": "« Dengu » = Panier."
+      },
+      {
+        "id": "ny-k6c2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Zenera\" mean?",
+        "questionFr": "Que veut dire « Zenera » ?",
+        "correctAnswer": "Window",
+        "options": [
+          "Shelf",
+          "Table",
+          "Chair",
+          "Window"
+        ],
+        "correctAnswerFr": "Fenêtre",
+        "optionsFr": [
+          "Étagère",
+          "Table",
+          "Chaise",
+          "Fenêtre"
+        ],
+        "explain": "\"Zenera\" = Window.",
+        "explainFr": "« Zenera » = Fenêtre."
+      },
+      {
+        "id": "ny-k6c2-q6",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Ika sopo pa tebulo.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Ika sopo pa tebulo. »",
+        "correctAnswer": "Put the soap on the table",
+        "options": [
+          "Put the soap on the table",
+          "Put the soap in the basket",
+          "Put the soap under the bench",
+          "Put the bread on the table"
+        ],
+        "correctAnswerFr": "Mets le savon sur la table",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets le savon dans le panier",
+          "Mets le savon sous le banc",
+          "Mets le pain sur la table"
+        ],
+        "explain": "Soap on the table.",
+        "explainFr": "Le savon sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "Ika sopo pa tebulo.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ny-k6c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Shelefu\" mean?",
+        "questionFr": "Que veut dire « Shelefu » ?",
+        "correctAnswer": "Shelf",
+        "options": [
+          "Table",
+          "Grandfather's chair",
+          "Chair",
+          "Shelf"
+        ],
+        "correctAnswerFr": "Étagère",
+        "optionsFr": [
+          "Table",
+          "La chaise d'Agogo",
+          "Chaise",
+          "Étagère"
+        ],
+        "explain": "\"Shelefu\" = Shelf.",
+        "explainFr": "« Shelefu » = Étagère."
+      },
+      {
+        "id": "ny-k6c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Mpando wa Agogo\" mean?",
+        "questionFr": "Que veut dire « Mpando wa Agogo » ?",
+        "correctAnswer": "Grandfather's chair",
+        "options": [
+          "Grandfather's chair",
+          "Window",
+          "Table",
+          "Chair"
+        ],
+        "correctAnswerFr": "La chaise d'Agogo",
+        "optionsFr": [
+          "La chaise d'Agogo",
+          "Fenêtre",
+          "Table",
+          "Chaise"
+        ],
+        "explain": "\"Mpando wa Agogo\" = the elder's chair: the best seat is kept for the oldest person.",
+        "explainFr": "« Mpando wa Agogo » = la chaise de l'ancien : la meilleure place est pour le plus âgé."
+      },
+      {
+        "id": "ny-k6c2-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chair\" in Chichewa?",
+        "questionFr": "Comment dit-on « Chaise » en chichewa ?",
+        "correctAnswer": "Mpando",
+        "options": [
+          "Tebulo",
+          "Mpando",
+          "Dengu",
+          "Zenera"
+        ],
+        "explain": "\"Mpando\" = Chair.",
+        "explainFr": "« Mpando » = Chaise."
+      },
+      {
+        "id": "ny-k6c2-q10",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Ika buledi mu dengu.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Ika buledi mu dengu. »",
+        "correctAnswer": "Put the bread in the basket",
+        "options": [
+          "Put the bread on the table",
+          "Put the bread in the basket",
+          "Put the bread under the bench",
+          "Put the eggs in the basket"
+        ],
+        "correctAnswerFr": "Mets le pain dans le panier",
+        "optionsFr": [
+          "Mets le pain sur la table",
+          "Mets le pain dans le panier",
+          "Mets le pain sous le banc",
+          "Mets les œufs dans le panier"
+        ],
+        "explain": "Bread in the basket.",
+        "explainFr": "Le pain dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Ika buledi mu dengu.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ny-k6c2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Basket\" in Chichewa?",
+        "questionFr": "Comment dit-on « Panier » en chichewa ?",
+        "correctAnswer": "Dengu",
+        "options": [
+          "Mpando wa Agogo",
+          "Mpando",
+          "Shelefu",
+          "Dengu"
+        ],
+        "explain": "\"Dengu\" = Basket.",
+        "explainFr": "« Dengu » = Panier."
+      },
+      {
+        "id": "ny-k6c2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table\" in Chichewa?",
+        "questionFr": "Comment dit-on « Table » en chichewa ?",
+        "correctAnswer": "Tebulo",
+        "options": [
+          "Zenera",
+          "Dengu",
+          "Shelefu",
+          "Tebulo"
+        ],
+        "explain": "\"Tebulo\" = Table.",
+        "explainFr": "« Tebulo » = Table."
+      },
+      {
+        "id": "ny-k6c2-q13",
+        "type": "type-answer",
+        "question": "Type \"Table\" in Chichewa",
+        "questionFr": "Écris « Table » en chichewa",
+        "correctAnswer": "Tebulo",
+        "explain": "\"Tebulo\" = Table.",
+        "explainFr": "« Tebulo » = Table."
+      },
+      {
+        "id": "ny-k6c2-q14",
+        "type": "multiple-choice",
+        "question": "Chikondi looks out at the rain. What does she open?",
+        "questionFr": "Chikondi regarde la pluie dehors. Qu'ouvre-t-elle ?",
+        "correctAnswer": "Zenera",
+        "options": [
+          "Zenera",
+          "Mphika",
+          "Bedi",
+          "Mpando"
+        ]
+      },
+      {
+        "id": "ny-k6c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Window\" in Chichewa?",
+        "questionFr": "Comment dit-on « Fenêtre » en chichewa ?",
+        "correctAnswer": "Zenera",
+        "options": [
+          "Tebulo",
+          "Mpando",
+          "Zenera",
+          "Shelefu"
+        ],
+        "explain": "\"Zenera\" = Window.",
+        "explainFr": "« Zenera » = Fenêtre."
+      },
+      {
+        "id": "ny-k6c2-q16",
+        "type": "type-answer",
+        "question": "Type \"Chair\" in Chichewa",
+        "questionFr": "Écris « Chaise » en chichewa",
+        "correctAnswer": "Mpando",
+        "explain": "\"Mpando\" = Chair.",
+        "explainFr": "« Mpando » = Chaise."
+      },
+      {
+        "id": "ny-k6c2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shelf\" in Chichewa?",
+        "questionFr": "Comment dit-on « Étagère » en chichewa ?",
+        "correctAnswer": "Shelefu",
+        "options": [
+          "Tebulo",
+          "Mpando",
+          "Shelefu",
+          "Zenera"
+        ],
+        "explain": "\"Shelefu\" = Shelf.",
+        "explainFr": "« Shelefu » = Étagère."
+      },
+      {
+        "id": "ny-k6c2-q18",
+        "type": "multiple-choice",
+        "question": "Do what Agogo Banda says: \"Ika mafuta pansi pa benchi.\"",
+        "questionFr": "Fais ce que dit Agogo Banda : « Ika mafuta pansi pa benchi. »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the oil on the table",
+          "Put the oil in the basket",
+          "Put the oil under the bench",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets l'huile sur la table",
+          "Mets l'huile dans le panier",
+          "Mets l'huile sous le banc",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Oil under the bench.",
+        "explainFr": "L'huile sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Ika mafuta pansi pa benchi.",
+          "npc": "elder",
+          "put": true
+        }
+      },
+      {
+        "id": "ny-k6c2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Grandfather's chair\" in Chichewa?",
+        "questionFr": "Comment dit-on « La chaise d'Agogo » en chichewa ?",
+        "correctAnswer": "Mpando wa Agogo",
+        "options": [
+          "Mpando wa Agogo",
+          "Mpando",
+          "Zenera",
+          "Shelefu"
+        ],
+        "explain": "\"Mpando wa Agogo\" = the elder's chair: the best seat is kept for the oldest person.",
+        "explainFr": "« Mpando wa Agogo » = la chaise de l'ancien : la meilleure place est pour le plus âgé."
+      },
+      {
+        "id": "ny-k6c2-q20",
+        "type": "type-answer",
+        "question": "Type \"Basket\" in Chichewa",
+        "questionFr": "Écris « Panier » en chichewa",
+        "correctAnswer": "Dengu",
+        "explain": "\"Dengu\" = Basket.",
+        "explainFr": "« Dengu » = Panier."
+      }
+    ]
+  },
+  {
+    "id": "ny-k6c-3",
+    "stageId": "chichewa-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Mbuzi, nkhuku, kalulu: animals",
+    "titleFr": "Mbuzi, nkhuku, kalulu : les animaux",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k6c3-q1",
+        "type": "multiple-choice",
+        "question": "Which animal says \"baa\" in the yard?",
+        "questionFr": "Quel animal fait « bêê » dans la cour ?",
+        "correctAnswer": "Mbuzi",
+        "options": [
+          "Mbuzi",
+          "Nkhuku",
+          "Galu",
+          "Mphaka"
+        ]
+      },
+      {
+        "id": "ny-k6c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Mbuzi\" mean?",
+        "questionFr": "Que veut dire « Mbuzi » ?",
+        "correctAnswer": "Goat",
+        "options": [
+          "Chicken",
+          "Cow",
+          "Dog",
+          "Goat"
+        ],
+        "correctAnswerFr": "Chèvre",
+        "optionsFr": [
+          "Poule",
+          "Vache",
+          "Chien",
+          "Chèvre"
+        ],
+        "explain": "\"Mbuzi\" = Goat.",
+        "explainFr": "« Mbuzi » = Chèvre."
+      },
+      {
+        "id": "ny-k6c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Nkhuku\" mean?",
+        "questionFr": "Que veut dire « Nkhuku » ?",
+        "correctAnswer": "Chicken",
+        "options": [
+          "Dog",
+          "Chicken",
+          "Goat",
+          "Cow"
+        ],
+        "correctAnswerFr": "Poule",
+        "optionsFr": [
+          "Chien",
+          "Poule",
+          "Chèvre",
+          "Vache"
+        ],
+        "explain": "\"Nkhuku\" = Chicken.",
+        "explainFr": "« Nkhuku » = Poule."
+      },
+      {
+        "id": "ny-k6c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Galu\" mean?",
+        "questionFr": "Que veut dire « Galu » ?",
+        "correctAnswer": "Dog",
+        "options": [
+          "Goat",
+          "Dog",
+          "Chicken",
+          "Cow"
+        ],
+        "correctAnswerFr": "Chien",
+        "optionsFr": [
+          "Chèvre",
+          "Chien",
+          "Poule",
+          "Vache"
+        ],
+        "explain": "\"Galu\" = Dog.",
+        "explainFr": "« Galu » = Chien."
+      },
+      {
+        "id": "ny-k6c3-q5",
+        "type": "multiple-choice",
+        "question": "The nkhuku wakes everyone at dawn. What is it?",
+        "questionFr": "La nkhuku réveille tout le monde à l'aube. Qu'est-ce que c'est ?",
+        "correctAnswer": "Chicken",
+        "options": [
+          "Chicken",
+          "Goat",
+          "Cat",
+          "Cow"
+        ],
+        "correctAnswerFr": "Poule",
+        "optionsFr": [
+          "Poule",
+          "Chèvre",
+          "Chat",
+          "Vache"
+        ]
+      },
+      {
+        "id": "ny-k6c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mphaka\" mean?",
+        "questionFr": "Que veut dire « Mphaka » ?",
+        "correctAnswer": "Cat",
+        "options": [
+          "Goat",
+          "Chicken",
+          "Hare",
+          "Cat"
+        ],
+        "correctAnswerFr": "Chat",
+        "optionsFr": [
+          "Chèvre",
+          "Poule",
+          "Lièvre",
+          "Chat"
+        ],
+        "explain": "\"Mphaka\" = Cat.",
+        "explainFr": "« Mphaka » = Chat."
+      },
+      {
+        "id": "ny-k6c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Kalulu\" mean?",
+        "questionFr": "Que veut dire « Kalulu » ?",
+        "correctAnswer": "Hare",
+        "options": [
+          "Cow",
+          "Goat",
+          "Hare",
+          "Cat"
+        ],
+        "correctAnswerFr": "Lièvre",
+        "optionsFr": [
+          "Vache",
+          "Chèvre",
+          "Lièvre",
+          "Chat"
+        ],
+        "explain": "\"Kalulu\" = hare: the clever hero of many Chewa tales.",
+        "explainFr": "« Kalulu » = lièvre : le héros rusé de beaucoup de contes chewa."
+      },
+      {
+        "id": "ny-k6c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ng'ombe\" mean?",
+        "questionFr": "Que veut dire « Ng'ombe » ?",
+        "correctAnswer": "Cow",
+        "options": [
+          "Goat",
+          "Cow",
+          "Hare",
+          "Cat"
+        ],
+        "correctAnswerFr": "Vache",
+        "optionsFr": [
+          "Chèvre",
+          "Vache",
+          "Lièvre",
+          "Chat"
+        ],
+        "explain": "\"Ng'ombe\" = cattle: kept in the kraal (khola) near the homestead.",
+        "explainFr": "« Ng'ombe » = bétail : gardé dans l'enclos (khola) près de la concession."
+      },
+      {
+        "id": "ny-k6c3-q9",
+        "type": "multiple-choice",
+        "question": "Which animal is the clever hero of Chewa tales?",
+        "questionFr": "Quel animal est le héros rusé des contes chewa ?",
+        "correctAnswer": "Kalulu",
+        "options": [
+          "Kalulu",
+          "Galu",
+          "Ng'ombe",
+          "Mbuzi"
+        ]
+      },
+      {
+        "id": "ny-k6c3-q10",
+        "type": "type-answer",
+        "question": "Type \"Goat\" in Chichewa",
+        "questionFr": "Écris « Chèvre » en chichewa",
+        "correctAnswer": "Mbuzi",
+        "explain": "\"Mbuzi\" = Goat.",
+        "explainFr": "« Mbuzi » = Chèvre."
+      },
+      {
+        "id": "ny-k6c3-q11",
+        "type": "type-answer",
+        "question": "Type \"Dog\" in Chichewa",
+        "questionFr": "Écris « Chien » en chichewa",
+        "correctAnswer": "Galu",
+        "explain": "\"Galu\" = Dog.",
+        "explainFr": "« Galu » = Chien."
+      },
+      {
+        "id": "ny-k6c3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cow\" in Chichewa?",
+        "questionFr": "Comment dit-on « Vache » en chichewa ?",
+        "correctAnswer": "Ng'ombe",
+        "options": [
+          "Nkhuku",
+          "Mphaka",
+          "Mbuzi",
+          "Ng'ombe"
+        ],
+        "explain": "\"Ng'ombe\" = cattle: kept in the kraal (khola) near the homestead.",
+        "explainFr": "« Ng'ombe » = bétail : gardé dans l'enclos (khola) près de la concession."
+      },
+      {
+        "id": "ny-k6c3-q13",
+        "type": "multiple-choice",
+        "question": "The galu guards the house. What is it?",
+        "questionFr": "Le galu garde la maison. Qu'est-ce que c'est ?",
+        "correctAnswer": "Dog",
+        "options": [
+          "Dog",
+          "Cat",
+          "Hare",
+          "Goat"
+        ],
+        "correctAnswerFr": "Chien",
+        "optionsFr": [
+          "Chien",
+          "Chat",
+          "Lièvre",
+          "Chèvre"
+        ]
+      },
+      {
+        "id": "ny-k6c3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Goat\" in Chichewa?",
+        "questionFr": "Comment dit-on « Chèvre » en chichewa ?",
+        "correctAnswer": "Mbuzi",
+        "options": [
+          "Ng'ombe",
+          "Kalulu",
+          "Mbuzi",
+          "Nkhuku"
+        ],
+        "explain": "\"Mbuzi\" = Goat.",
+        "explainFr": "« Mbuzi » = Chèvre."
+      },
+      {
+        "id": "ny-k6c3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cat\" in Chichewa?",
+        "questionFr": "Comment dit-on « Chat » en chichewa ?",
+        "correctAnswer": "Mphaka",
+        "options": [
+          "Nkhuku",
+          "Mphaka",
+          "Ng'ombe",
+          "Mbuzi"
+        ],
+        "explain": "\"Mphaka\" = Cat.",
+        "explainFr": "« Mphaka » = Chat."
+      },
+      {
+        "id": "ny-k6c3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dog\" in Chichewa?",
+        "questionFr": "Comment dit-on « Chien » en chichewa ?",
+        "correctAnswer": "Galu",
+        "options": [
+          "Nkhuku",
+          "Kalulu",
+          "Mphaka",
+          "Galu"
+        ],
+        "explain": "\"Galu\" = Dog.",
+        "explainFr": "« Galu » = Chien."
+      },
+      {
+        "id": "ny-k6c3-q17",
+        "type": "type-answer",
+        "question": "Type \"cat\" in Chichewa.",
+        "questionFr": "Écris « chat » en chichewa.",
+        "correctAnswer": "Mphaka"
+      },
+      {
+        "id": "ny-k6c3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chicken\" in Chichewa?",
+        "questionFr": "Comment dit-on « Poule » en chichewa ?",
+        "correctAnswer": "Nkhuku",
+        "options": [
+          "Mphaka",
+          "Nkhuku",
+          "Ng'ombe",
+          "Galu"
+        ],
+        "explain": "\"Nkhuku\" = Chicken.",
+        "explainFr": "« Nkhuku » = Poule."
+      },
+      {
+        "id": "ny-k6c3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hare\" in Chichewa?",
+        "questionFr": "Comment dit-on « Lièvre » en chichewa ?",
+        "correctAnswer": "Kalulu",
+        "options": [
+          "Mbuzi",
+          "Kalulu",
+          "Galu",
+          "Mphaka"
+        ],
+        "explain": "\"Kalulu\" = hare: the clever hero of many Chewa tales.",
+        "explainFr": "« Kalulu » = lièvre : le héros rusé de beaucoup de contes chewa."
+      },
+      {
+        "id": "ny-k6c3-q20",
+        "type": "type-answer",
+        "question": "Type \"Chicken\" in Chichewa",
+        "questionFr": "Écris « Poule » en chichewa",
+        "correctAnswer": "Nkhuku",
+        "explain": "\"Nkhuku\" = Chicken.",
+        "explainFr": "« Nkhuku » = Poule."
+      }
+    ]
+  },
+  {
+    "id": "ny-k6c-4",
+    "stageId": "chichewa-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Ili kuti? Where things are",
+    "titleFr": "Ili kuti ? Où sont les choses",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k6c4-q1",
+        "type": "multiple-choice",
+        "question": "Amayi: \"Nyali yanga ili kuti?\" It is on the table. What do you say?",
+        "questionFr": "Amayi : « Nyali yanga ili kuti ? » Elle est sur la table. Que dis-tu ?",
+        "correctAnswer": "Ili pa tebulo",
+        "options": [
+          "Ili pa tebulo",
+          "Ili mu dengu",
+          "Ili pansi pa mpando",
+          "Ili kutali"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Nyali yanga ili kuti?"
+        }
+      },
+      {
+        "id": "ny-k6c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ili kuti?\" mean?",
+        "questionFr": "Que veut dire « Ili kuti? » ?",
+        "correctAnswer": "Where is it?",
+        "options": [
+          "Beside",
+          "Where is it?",
+          "In front",
+          "It is on the table"
+        ],
+        "correctAnswerFr": "Où est-ce ?",
+        "optionsFr": [
+          "À côté",
+          "Où est-ce ?",
+          "Devant",
+          "C'est sur la table"
+        ],
+        "explain": "\"Ili kuti?\" = where is it? The first part changes with the thing: nyali ili kuti?, mchere uli kuti?, dengu lili kuti?",
+        "explainFr": "« Ili kuti ? » = où est-ce ? Le début change avec la chose : nyali ili kuti ?, mchere uli kuti ?, dengu lili kuti ?"
+      },
+      {
+        "id": "ny-k6c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ili pa tebulo\" mean?",
+        "questionFr": "Que veut dire « Ili pa tebulo » ?",
+        "correctAnswer": "It is on the table",
+        "options": [
+          "Beside",
+          "Where is it?",
+          "In front",
+          "It is on the table"
+        ],
+        "correctAnswerFr": "C'est sur la table",
+        "optionsFr": [
+          "À côté",
+          "Où est-ce ?",
+          "Devant",
+          "C'est sur la table"
+        ],
+        "explain": "\"Ili pa tebulo\" = It is on the table.",
+        "explainFr": "« Ili pa tebulo » = C'est sur la table."
+      },
+      {
+        "id": "ny-k6c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ili mu dengu\" mean?",
+        "questionFr": "Que veut dire « Ili mu dengu » ?",
+        "correctAnswer": "It is in the basket",
+        "options": [
+          "It is under the chair",
+          "It is in the basket",
+          "Beside",
+          "It is on the table"
+        ],
+        "correctAnswerFr": "C'est dans le panier",
+        "optionsFr": [
+          "C'est sous la chaise",
+          "C'est dans le panier",
+          "À côté",
+          "C'est sur la table"
+        ],
+        "explain": "\"Ili mu dengu\" = It is in the basket.",
+        "explainFr": "« Ili mu dengu » = C'est dans le panier."
+      },
+      {
+        "id": "ny-k6c4-q5",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Ika mazira mu dengu.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Ika mazira mu dengu. »",
+        "correctAnswer": "Put the eggs in the basket",
+        "options": [
+          "Put the eggs on the table",
+          "Put the eggs in the basket",
+          "Put the eggs under the bench",
+          "Put the sugar in the basket"
+        ],
+        "correctAnswerFr": "Mets les œufs dans le panier",
+        "optionsFr": [
+          "Mets les œufs sur la table",
+          "Mets les œufs dans le panier",
+          "Mets les œufs sous le banc",
+          "Mets le sucre dans le panier"
+        ],
+        "explain": "Eggs in the basket.",
+        "explainFr": "Les œufs dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Ika mazira mu dengu.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ny-k6c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ili pansi pa mpando\" mean?",
+        "questionFr": "Que veut dire « Ili pansi pa mpando » ?",
+        "correctAnswer": "It is under the chair",
+        "options": [
+          "It is under the chair",
+          "In front",
+          "Beside",
+          "It is in the basket"
+        ],
+        "correctAnswerFr": "C'est sous la chaise",
+        "optionsFr": [
+          "C'est sous la chaise",
+          "Devant",
+          "À côté",
+          "C'est dans le panier"
+        ],
+        "explain": "\"Ili pansi pa mpando\" = It is under the chair.",
+        "explainFr": "« Ili pansi pa mpando » = C'est sous la chaise."
+      },
+      {
+        "id": "ny-k6c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Pambali\" mean?",
+        "questionFr": "Que veut dire « Pambali » ?",
+        "correctAnswer": "Beside",
+        "options": [
+          "It is in the basket",
+          "It is on the table",
+          "Beside",
+          "In front"
+        ],
+        "correctAnswerFr": "À côté",
+        "optionsFr": [
+          "C'est dans le panier",
+          "C'est sur la table",
+          "À côté",
+          "Devant"
+        ],
+        "explain": "\"Pambali\" = Beside.",
+        "explainFr": "« Pambali » = À côté."
+      },
+      {
+        "id": "ny-k6c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Patsogolo\" mean?",
+        "questionFr": "Que veut dire « Patsogolo » ?",
+        "correctAnswer": "In front",
+        "options": [
+          "It is under the chair",
+          "In front",
+          "It is in the basket",
+          "Beside"
+        ],
+        "correctAnswerFr": "Devant",
+        "optionsFr": [
+          "C'est sous la chaise",
+          "Devant",
+          "C'est dans le panier",
+          "À côté"
+        ],
+        "explain": "\"Patsogolo\" = In front.",
+        "explainFr": "« Patsogolo » = Devant."
+      },
+      {
+        "id": "ny-k6c4-q9",
+        "type": "multiple-choice",
+        "question": "The cat sleeps under the chair. Which is right?",
+        "questionFr": "Le chat dort sous la chaise. Lequel est juste ?",
+        "correctAnswer": "Mphaka akugona pansi pa mpando",
+        "options": [
+          "Mphaka akugona pansi pa mpando",
+          "Mphaka akugona pa tebulo",
+          "Mphaka akugona mu dengu",
+          "Mphaka ali ku msika"
+        ]
+      },
+      {
+        "id": "ny-k6c4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is in the basket\" in Chichewa?",
+        "questionFr": "Comment dit-on « C'est dans le panier » en chichewa ?",
+        "correctAnswer": "Ili mu dengu",
+        "options": [
+          "Ili mu dengu",
+          "Pambali",
+          "Ili pa tebulo",
+          "Ili pansi pa mpando"
+        ],
+        "explain": "\"Ili mu dengu\" = It is in the basket.",
+        "explainFr": "« Ili mu dengu » = C'est dans le panier."
+      },
+      {
+        "id": "ny-k6c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Beside\" in Chichewa?",
+        "questionFr": "Comment dit-on « À côté » en chichewa ?",
+        "correctAnswer": "Pambali",
+        "options": [
+          "Ili kuti?",
+          "Pambali",
+          "Ili mu dengu",
+          "Ili pansi pa mpando"
+        ],
+        "explain": "\"Pambali\" = Beside.",
+        "explainFr": "« Pambali » = À côté."
+      },
+      {
+        "id": "ny-k6c4-q12",
+        "type": "type-answer",
+        "question": "Type \"It is on the table\" in Chichewa",
+        "questionFr": "Écris « C'est sur la table » en chichewa",
+        "correctAnswer": "Ili pa tebulo",
+        "explain": "\"Ili pa tebulo\" = It is on the table.",
+        "explainFr": "« Ili pa tebulo » = C'est sur la table."
+      },
+      {
+        "id": "ny-k6c4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Ika shuga pansi pa benchi.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Ika shuga pansi pa benchi. »",
+        "correctAnswer": "Put the sugar under the bench",
+        "options": [
+          "Put the soap under the bench",
+          "Put the sugar on the table",
+          "Put the sugar in the basket",
+          "Put the sugar under the bench"
+        ],
+        "correctAnswerFr": "Mets le sucre sous le banc",
+        "optionsFr": [
+          "Mets le savon sous le banc",
+          "Mets le sucre sur la table",
+          "Mets le sucre dans le panier",
+          "Mets le sucre sous le banc"
+        ],
+        "explain": "Sugar under the bench.",
+        "explainFr": "Le sucre sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Ika shuga pansi pa benchi.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ny-k6c4-q14",
+        "type": "type-answer",
+        "question": "Type \"It is in the basket\" in Chichewa",
+        "questionFr": "Écris « C'est dans le panier » en chichewa",
+        "correctAnswer": "Ili mu dengu",
+        "explain": "\"Ili mu dengu\" = It is in the basket.",
+        "explainFr": "« Ili mu dengu » = C'est dans le panier."
+      },
+      {
+        "id": "ny-k6c4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"In front\" in Chichewa?",
+        "questionFr": "Comment dit-on « Devant » en chichewa ?",
+        "correctAnswer": "Patsogolo",
+        "options": [
+          "Ili pa tebulo",
+          "Ili pansi pa mpando",
+          "Patsogolo",
+          "Pambali"
+        ],
+        "explain": "\"Patsogolo\" = In front.",
+        "explainFr": "« Patsogolo » = Devant."
+      },
+      {
+        "id": "ny-k6c4-q16",
+        "type": "type-answer",
+        "question": "Type \"Where is it?\" in Chichewa",
+        "questionFr": "Écris « Où est-ce ? » en chichewa",
+        "correctAnswer": "Ili kuti",
+        "explain": "\"Ili kuti?\" = where is it? The first part changes with the thing: nyali ili kuti?, mchere uli kuti?, dengu lili kuti?",
+        "explainFr": "« Ili kuti ? » = où est-ce ? Le début change avec la chose : nyali ili kuti ?, mchere uli kuti ?, dengu lili kuti ?"
+      },
+      {
+        "id": "ny-k6c4-q17",
+        "type": "multiple-choice",
+        "question": "Kondwani stands beside Chikondi. Which word?",
+        "questionFr": "Kondwani est debout à côté de Chikondi. Quel mot ?",
+        "correctAnswer": "Pambali",
+        "options": [
+          "Pambali",
+          "Patsogolo",
+          "Pansi",
+          "Mkati"
+        ]
+      },
+      {
+        "id": "ny-k6c4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is under the chair\" in Chichewa?",
+        "questionFr": "Comment dit-on « C'est sous la chaise » en chichewa ?",
+        "correctAnswer": "Ili pansi pa mpando",
+        "options": [
+          "Ili kuti?",
+          "Ili pansi pa mpando",
+          "Ili pa tebulo",
+          "Ili mu dengu"
+        ],
+        "explain": "\"Ili pansi pa mpando\" = It is under the chair.",
+        "explainFr": "« Ili pansi pa mpando » = C'est sous la chaise."
+      },
+      {
+        "id": "ny-k6c4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where is it?\" in Chichewa?",
+        "questionFr": "Comment dit-on « Où est-ce ? » en chichewa ?",
+        "correctAnswer": "Ili kuti?",
+        "options": [
+          "Patsogolo",
+          "Ili kuti?",
+          "Ili pa tebulo",
+          "Pambali"
+        ],
+        "explain": "\"Ili kuti?\" = where is it? The first part changes with the thing: nyali ili kuti?, mchere uli kuti?, dengu lili kuti?",
+        "explainFr": "« Ili kuti ? » = où est-ce ? Le début change avec la chose : nyali ili kuti ?, mchere uli kuti ?, dengu lili kuti ?"
+      },
+      {
+        "id": "ny-k6c4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is on the table\" in Chichewa?",
+        "questionFr": "Comment dit-on « C'est sur la table » en chichewa ?",
+        "correctAnswer": "Ili pa tebulo",
+        "options": [
+          "Pambali",
+          "Ili mu dengu",
+          "Ili pa tebulo",
+          "Ili pansi pa mpando"
+        ],
+        "explain": "\"Ili pa tebulo\" = It is on the table.",
+        "explainFr": "« Ili pa tebulo » = C'est sur la table."
+      }
+    ]
+  },
+  {
+    "id": "ny-k6c-5",
+    "stageId": "chichewa-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the house chest",
+    "titleFr": "Révision : le coffre de la maison",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k6c5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is in the basket\" in Chichewa?",
+        "questionFr": "Comment dit-on « C'est dans le panier » en chichewa ?",
+        "correctAnswer": "Ili mu dengu",
+        "options": [
+          "Ili mu dengu",
+          "Pambali",
+          "Ili pa tebulo",
+          "Ili pansi pa mpando"
+        ],
+        "explain": "\"Ili mu dengu\" = It is in the basket.",
+        "explainFr": "« Ili mu dengu » = C'est dans le panier."
+      },
+      {
+        "id": "ny-k6c5-q2",
+        "type": "multiple-choice",
+        "question": "Where do you sleep?",
+        "questionFr": "Où dors-tu ?",
+        "correctAnswer": "Pabedi",
+        "options": [
+          "Pabedi",
+          "Mu mphika",
+          "Pamsika",
+          "Pamoto"
+        ],
+        "explain": "\"Pabedi\" = on the bed.",
+        "explainFr": "« Pabedi » = sur le lit."
+      },
+      {
+        "id": "ny-k6c5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cow\" in Chichewa?",
+        "questionFr": "Comment dit-on « Vache » en chichewa ?",
+        "correctAnswer": "Ng'ombe",
+        "options": [
+          "Nkhuku",
+          "Mphaka",
+          "Mbuzi",
+          "Ng'ombe"
+        ],
+        "explain": "\"Ng'ombe\" = cattle: kept in the kraal (khola) near the homestead.",
+        "explainFr": "« Ng'ombe » = bétail : gardé dans l'enclos (khola) près de la concession."
+      },
+      {
+        "id": "ny-k6c5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ili pansi pa mpando\" mean?",
+        "questionFr": "Que veut dire « Ili pansi pa mpando » ?",
+        "correctAnswer": "It is under the chair",
+        "options": [
+          "It is under the chair",
+          "In front",
+          "Beside",
+          "It is in the basket"
+        ],
+        "correctAnswerFr": "C'est sous la chaise",
+        "optionsFr": [
+          "C'est sous la chaise",
+          "Devant",
+          "À côté",
+          "C'est dans le panier"
+        ],
+        "explain": "\"Ili pansi pa mpando\" = It is under the chair.",
+        "explainFr": "« Ili pansi pa mpando » = C'est sous la chaise."
+      },
+      {
+        "id": "ny-k6c5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Galu\" mean?",
+        "questionFr": "Que veut dire « Galu » ?",
+        "correctAnswer": "Dog",
+        "options": [
+          "Goat",
+          "Dog",
+          "Chicken",
+          "Cow"
+        ],
+        "correctAnswerFr": "Chien",
+        "optionsFr": [
+          "Chèvre",
+          "Chien",
+          "Poule",
+          "Vache"
+        ],
+        "explain": "\"Galu\" = Dog.",
+        "explainFr": "« Galu » = Chien."
+      },
+      {
+        "id": "ny-k6c5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is under the chair\" in Chichewa?",
+        "questionFr": "Comment dit-on « C'est sous la chaise » en chichewa ?",
+        "correctAnswer": "Ili pansi pa mpando",
+        "options": [
+          "Ili kuti?",
+          "Ili pansi pa mpando",
+          "Ili pa tebulo",
+          "Ili mu dengu"
+        ],
+        "explain": "\"Ili pansi pa mpando\" = It is under the chair.",
+        "explainFr": "« Ili pansi pa mpando » = C'est sous la chaise."
+      },
+      {
+        "id": "ny-k6c5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Panja\" mean?",
+        "questionFr": "Que veut dire « Panja » ?",
+        "correctAnswer": "Outside",
+        "options": [
+          "House",
+          "Bedroom",
+          "Bed",
+          "Outside"
+        ],
+        "correctAnswerFr": "Dehors",
+        "optionsFr": [
+          "Maison",
+          "Chambre",
+          "Lit",
+          "Dehors"
+        ],
+        "explain": "\"Panja\" = Outside.",
+        "explainFr": "« Panja » = Dehors."
+      },
+      {
+        "id": "ny-k6c5-q8",
+        "type": "multiple-choice",
+        "question": "The cat sleeps under the chair. Which is right?",
+        "questionFr": "Le chat dort sous la chaise. Lequel est juste ?",
+        "correctAnswer": "Mphaka akugona pansi pa mpando",
+        "options": [
+          "Mphaka akugona pansi pa mpando",
+          "Mphaka akugona pa tebulo",
+          "Mphaka akugona mu dengu",
+          "Mphaka ali ku msika"
+        ]
+      },
+      {
+        "id": "ny-k6c5-q9",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Ika mazira mu dengu.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Ika mazira mu dengu. »",
+        "correctAnswer": "Put the eggs in the basket",
+        "options": [
+          "Put the eggs on the table",
+          "Put the eggs in the basket",
+          "Put the eggs under the bench",
+          "Put the sugar in the basket"
+        ],
+        "correctAnswerFr": "Mets les œufs dans le panier",
+        "optionsFr": [
+          "Mets les œufs sur la table",
+          "Mets les œufs dans le panier",
+          "Mets les œufs sous le banc",
+          "Mets le sucre dans le panier"
+        ],
+        "explain": "Eggs in the basket.",
+        "explainFr": "Les œufs dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Ika mazira mu dengu.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ny-k6c5-q10",
+        "type": "multiple-choice",
+        "question": "Chikondi asks you to do something. Tap it in her room.",
+        "questionFr": "Chikondi te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "\"Kusewera\" = to play: open the door and go out.",
+        "explainFr": "« Kusewera » = jouer : ouvre la porte et sors.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Pita ukasewere panja. Tsegula chitseko."
+        }
+      },
+      {
+        "id": "ny-k6c5-q11",
+        "type": "type-answer",
+        "question": "Type \"Dog\" in Chichewa",
+        "questionFr": "Écris « Chien » en chichewa",
+        "correctAnswer": "Galu",
+        "explain": "\"Galu\" = Dog.",
+        "explainFr": "« Galu » = Chien."
+      },
+      {
+        "id": "ny-k6c5-q12",
+        "type": "multiple-choice",
+        "question": "Chikondi looks out at the rain. What does she open?",
+        "questionFr": "Chikondi regarde la pluie dehors. Qu'ouvre-t-elle ?",
+        "correctAnswer": "Zenera",
+        "options": [
+          "Zenera",
+          "Mphika",
+          "Bedi",
+          "Mpando"
+        ]
+      },
+      {
+        "id": "ny-k6c5-q13",
+        "type": "type-answer",
+        "question": "Type \"House\" in Chichewa",
+        "questionFr": "Écris « Maison » en chichewa",
+        "correctAnswer": "Nyumba",
+        "explain": "\"Nyumba\" = House.",
+        "explainFr": "« Nyumba » = Maison."
+      },
+      {
+        "id": "ny-k6c5-q14",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Ika buledi mu dengu.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Ika buledi mu dengu. »",
+        "correctAnswer": "Put the bread in the basket",
+        "options": [
+          "Put the bread on the table",
+          "Put the bread in the basket",
+          "Put the bread under the bench",
+          "Put the eggs in the basket"
+        ],
+        "correctAnswerFr": "Mets le pain dans le panier",
+        "optionsFr": [
+          "Mets le pain sur la table",
+          "Mets le pain dans le panier",
+          "Mets le pain sous le banc",
+          "Mets les œufs dans le panier"
+        ],
+        "explain": "Bread in the basket.",
+        "explainFr": "Le pain dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Ika buledi mu dengu.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ny-k6c5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cat\" in Chichewa?",
+        "questionFr": "Comment dit-on « Chat » en chichewa ?",
+        "correctAnswer": "Mphaka",
+        "options": [
+          "Nkhuku",
+          "Mphaka",
+          "Ng'ombe",
+          "Mbuzi"
+        ],
+        "explain": "\"Mphaka\" = Cat.",
+        "explainFr": "« Mphaka » = Chat."
+      },
+      {
+        "id": "ny-k6c5-q16",
+        "type": "type-answer",
+        "question": "Type \"cat\" in Chichewa.",
+        "questionFr": "Écris « chat » en chichewa.",
+        "correctAnswer": "Mphaka"
+      },
+      {
+        "id": "ny-k6c5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bedroom\" in Chichewa?",
+        "questionFr": "Comment dit-on « Chambre » en chichewa ?",
+        "correctAnswer": "Chipinda chogona",
+        "options": [
+          "Chipinda chogona",
+          "Bedi",
+          "Pakhomo",
+          "Panja"
+        ],
+        "explain": "\"Chipinda chogona\" = Bedroom.",
+        "explainFr": "« Chipinda chogona » = Chambre."
+      },
+      {
+        "id": "ny-k6c5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Mpando wa Agogo\" mean?",
+        "questionFr": "Que veut dire « Mpando wa Agogo » ?",
+        "correctAnswer": "Grandfather's chair",
+        "options": [
+          "Grandfather's chair",
+          "Window",
+          "Table",
+          "Chair"
+        ],
+        "correctAnswerFr": "La chaise d'Agogo",
+        "optionsFr": [
+          "La chaise d'Agogo",
+          "Fenêtre",
+          "Table",
+          "Chaise"
+        ],
+        "explain": "\"Mpando wa Agogo\" = the elder's chair: the best seat is kept for the oldest person.",
+        "explainFr": "« Mpando wa Agogo » = la chaise de l'ancien : la meilleure place est pour le plus âgé."
+      },
+      {
+        "id": "ny-k6c5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Window\" in Chichewa?",
+        "questionFr": "Comment dit-on « Fenêtre » en chichewa ?",
+        "correctAnswer": "Zenera",
+        "options": [
+          "Tebulo",
+          "Mpando",
+          "Zenera",
+          "Shelefu"
+        ],
+        "explain": "\"Zenera\" = Window.",
+        "explainFr": "« Zenera » = Fenêtre."
+      },
+      {
+        "id": "ny-k6c5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table\" in Chichewa?",
+        "questionFr": "Comment dit-on « Table » en chichewa ?",
+        "correctAnswer": "Tebulo",
+        "options": [
+          "Zenera",
+          "Dengu",
+          "Shelefu",
+          "Tebulo"
+        ],
+        "explain": "\"Tebulo\" = Table.",
+        "explainFr": "« Tebulo » = Table."
+      }
+    ]
+  },
+  {
+    "id": "ny-k6c-6",
+    "stageId": "chichewa-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Saturday cleaning",
+    "titleFr": "Le ménage du samedi",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k6c6-q1",
+        "type": "multiple-choice",
+        "question": "Saturday cleaning! Amayi: \"Sesa bwalo.\" Where do you sweep?",
+        "questionFr": "Ménage du samedi ! Amayi : « Sesa bwalo. » Où balaies-tu ?",
+        "correctAnswer": "The yard",
+        "options": [
+          "The yard",
+          "The road",
+          "The market",
+          "The school"
+        ],
+        "correctAnswerFr": "La cour",
+        "optionsFr": [
+          "La cour",
+          "La route",
+          "Le marché",
+          "L'école"
+        ]
+      },
+      {
+        "id": "ny-k6c6-q2",
+        "type": "multiple-choice",
+        "question": "Which animal says \"baa\" in the yard?",
+        "questionFr": "Quel animal fait « bêê » dans la cour ?",
+        "correctAnswer": "Mbuzi",
+        "options": [
+          "Mbuzi",
+          "Nkhuku",
+          "Galu",
+          "Mphaka"
+        ]
+      },
+      {
+        "id": "ny-k6c6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ili mu dengu\" mean?",
+        "questionFr": "Que veut dire « Ili mu dengu » ?",
+        "correctAnswer": "It is in the basket",
+        "options": [
+          "It is under the chair",
+          "It is in the basket",
+          "Beside",
+          "It is on the table"
+        ],
+        "correctAnswerFr": "C'est dans le panier",
+        "optionsFr": [
+          "C'est sous la chaise",
+          "C'est dans le panier",
+          "À côté",
+          "C'est sur la table"
+        ],
+        "explain": "\"Ili mu dengu\" = It is in the basket.",
+        "explainFr": "« Ili mu dengu » = C'est dans le panier."
+      },
+      {
+        "id": "ny-k6c6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Ika buledi pa tebulo.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Ika buledi pa tebulo. »",
+        "correctAnswer": "Put the bread on the table",
+        "options": [
+          "Put the bread on the table",
+          "Put the bread in the basket",
+          "Put the bread under the bench",
+          "Put the eggs on the table"
+        ],
+        "correctAnswerFr": "Mets le pain sur la table",
+        "optionsFr": [
+          "Mets le pain sur la table",
+          "Mets le pain dans le panier",
+          "Mets le pain sous le banc",
+          "Mets les œufs sur la table"
+        ],
+        "explain": "Bread on the table.",
+        "explainFr": "Le pain sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "Ika buledi pa tebulo.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ny-k6c6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Nkhuku\" mean?",
+        "questionFr": "Que veut dire « Nkhuku » ?",
+        "correctAnswer": "Chicken",
+        "options": [
+          "Dog",
+          "Chicken",
+          "Goat",
+          "Cow"
+        ],
+        "correctAnswerFr": "Poule",
+        "optionsFr": [
+          "Chien",
+          "Poule",
+          "Chèvre",
+          "Vache"
+        ],
+        "explain": "\"Nkhuku\" = Chicken.",
+        "explainFr": "« Nkhuku » = Poule."
+      },
+      {
+        "id": "ny-k6c6-q6",
+        "type": "type-answer",
+        "question": "Type \"Outside\" in Chichewa",
+        "questionFr": "Écris « Dehors » en chichewa",
+        "correctAnswer": "Panja",
+        "explain": "\"Panja\" = Outside.",
+        "explainFr": "« Panja » = Dehors."
+      },
+      {
+        "id": "ny-k6c6-q7",
+        "type": "multiple-choice",
+        "question": "The goat came into the house! Where must it go?",
+        "questionFr": "La chèvre est entrée dans la maison ! Où doit-elle aller ?",
+        "correctAnswer": "Panja",
+        "options": [
+          "Panja",
+          "Mkati",
+          "Pabedi",
+          "Mu mphika"
+        ]
+      },
+      {
+        "id": "ny-k6c6-q8",
+        "type": "type-answer",
+        "question": "Type \"Chicken\" in Chichewa",
+        "questionFr": "Écris « Poule » en chichewa",
+        "correctAnswer": "Nkhuku",
+        "explain": "\"Nkhuku\" = Chicken.",
+        "explainFr": "« Nkhuku » = Poule."
+      },
+      {
+        "id": "ny-k6c6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is under the chair\" in Chichewa?",
+        "questionFr": "Comment dit-on « C'est sous la chaise » en chichewa ?",
+        "correctAnswer": "Ili pansi pa mpando",
+        "options": [
+          "Ili kuti?",
+          "Ili pansi pa mpando",
+          "Ili pa tebulo",
+          "Ili mu dengu"
+        ],
+        "explain": "\"Ili pansi pa mpando\" = It is under the chair.",
+        "explainFr": "« Ili pansi pa mpando » = C'est sous la chaise."
+      },
+      {
+        "id": "ny-k6c6-q10",
+        "type": "multiple-choice",
+        "question": "Chikondi asks you to do something. Tap it in her room.",
+        "questionFr": "Chikondi te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Open the door to let the goat out (\"ituluke\" = so it goes out).",
+        "explainFr": "Ouvre la porte pour faire sortir la chèvre (« ituluke » = qu'elle sorte).",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Tsegula chitseko, mbuzi ituluke."
+        }
+      },
+      {
+        "id": "ny-k6c6-q11",
+        "type": "type-answer",
+        "question": "Type \"It is in the basket\" in Chichewa",
+        "questionFr": "Écris « C'est dans le panier » en chichewa",
+        "correctAnswer": "Ili mu dengu",
+        "explain": "\"Ili mu dengu\" = It is in the basket.",
+        "explainFr": "« Ili mu dengu » = C'est dans le panier."
+      },
+      {
+        "id": "ny-k6c6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Mpando wa Agogo\" mean?",
+        "questionFr": "Que veut dire « Mpando wa Agogo » ?",
+        "correctAnswer": "Grandfather's chair",
+        "options": [
+          "Grandfather's chair",
+          "Window",
+          "Table",
+          "Chair"
+        ],
+        "correctAnswerFr": "La chaise d'Agogo",
+        "optionsFr": [
+          "La chaise d'Agogo",
+          "Fenêtre",
+          "Table",
+          "Chaise"
+        ],
+        "explain": "\"Mpando wa Agogo\" = the elder's chair: the best seat is kept for the oldest person.",
+        "explainFr": "« Mpando wa Agogo » = la chaise de l'ancien : la meilleure place est pour le plus âgé."
+      },
+      {
+        "id": "ny-k6c6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Ika mafuta pansi pa benchi.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Ika mafuta pansi pa benchi. »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the oil on the table",
+          "Put the oil in the basket",
+          "Put the oil under the bench",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets l'huile sur la table",
+          "Mets l'huile dans le panier",
+          "Mets l'huile sous le banc",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Oil under the bench.",
+        "explainFr": "L'huile sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Ika mafuta pansi pa benchi.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ny-k6c6-q14",
+        "type": "type-answer",
+        "question": "Type \"Dog\" in Chichewa",
+        "questionFr": "Écris « Chien » en chichewa",
+        "correctAnswer": "Galu",
+        "explain": "\"Galu\" = Dog.",
+        "explainFr": "« Galu » = Chien."
+      },
+      {
+        "id": "ny-k6c6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dog\" in Chichewa?",
+        "questionFr": "Comment dit-on « Chien » en chichewa ?",
+        "correctAnswer": "Galu",
+        "options": [
+          "Nkhuku",
+          "Kalulu",
+          "Mphaka",
+          "Galu"
+        ],
+        "explain": "\"Galu\" = Dog.",
+        "explainFr": "« Galu » = Chien."
+      },
+      {
+        "id": "ny-k6c6-q16",
+        "type": "multiple-choice",
+        "question": "Clean house! Amayi: \"Mwachita bwino!\" You answer:",
+        "questionFr": "Maison propre ! Amayi : « Mwachita bwino ! » Tu réponds :",
+        "correctAnswer": "Zikomo, Amayi",
+        "options": [
+          "Zikomo, Amayi",
+          "Mwachita bwino",
+          "Gonani bwino",
+          "Ndakhuta"
+        ]
+      },
+      {
+        "id": "ny-k6c6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Galu\" mean?",
+        "questionFr": "Que veut dire « Galu » ?",
+        "correctAnswer": "Dog",
+        "options": [
+          "Goat",
+          "Dog",
+          "Chicken",
+          "Cow"
+        ],
+        "correctAnswerFr": "Chien",
+        "optionsFr": [
+          "Chèvre",
+          "Chien",
+          "Poule",
+          "Vache"
+        ],
+        "explain": "\"Galu\" = Dog.",
+        "explainFr": "« Galu » = Chien."
+      },
+      {
+        "id": "ny-k6c6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Inside\" in Chichewa?",
+        "questionFr": "Comment dit-on « Dedans » en chichewa ?",
+        "correctAnswer": "Mkati",
+        "options": [
+          "Nyumba",
+          "Mkati",
+          "Panja",
+          "Pakhomo"
+        ],
+        "explain": "\"Mkati\" = Inside.",
+        "explainFr": "« Mkati » = Dedans."
+      },
+      {
+        "id": "ny-k6c6-q19",
+        "type": "multiple-choice",
+        "question": "The cat sleeps under the chair. Which is right?",
+        "questionFr": "Le chat dort sous la chaise. Lequel est juste ?",
+        "correctAnswer": "Mphaka akugona pansi pa mpando",
+        "options": [
+          "Mphaka akugona pansi pa mpando",
+          "Mphaka akugona pa tebulo",
+          "Mphaka akugona mu dengu",
+          "Mphaka ali ku msika"
+        ]
+      },
+      {
+        "id": "ny-k6c6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Basket\" in Chichewa?",
+        "questionFr": "Comment dit-on « Panier » en chichewa ?",
+        "correctAnswer": "Dengu",
+        "options": [
+          "Mpando wa Agogo",
+          "Mpando",
+          "Shelefu",
+          "Dengu"
+        ],
+        "explain": "\"Dengu\" = Basket.",
+        "explainFr": "« Dengu » = Panier."
+      }
+    ]
+  },
+  {
+    "id": "ny-k6c-7",
+    "stageId": "chichewa-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The house test",
+    "titleFr": "L'épreuve de la maison",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k6c7-q1",
+        "type": "multiple-choice",
+        "question": "The house test. Amayi cannot find the salt. It is in the basket. Tell her.",
+        "questionFr": "L'épreuve de la maison. Amayi ne trouve pas le sel. Il est dans le panier. Dis-le-lui.",
+        "correctAnswer": "Uli mu dengu",
+        "options": [
+          "Uli mu dengu",
+          "Uli pa tebulo",
+          "Uli pansi pa mpando",
+          "Uli panja"
+        ],
+        "explain": "\"Mchere uli kuti?\" -> \"Uli mu dengu\": with mchere, \"ili\" becomes \"uli\".",
+        "explainFr": "« Mchere uli kuti ? » -> « Uli mu dengu » : avec mchere, « ili » devient « uli ».",
+        "talk": {
+          "who": "ada",
+          "line": "Mchere uli kuti?"
+        }
+      },
+      {
+        "id": "ny-k6c7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chair\" in Chichewa?",
+        "questionFr": "Comment dit-on « Chaise » en chichewa ?",
+        "correctAnswer": "Mpando",
+        "options": [
+          "Tebulo",
+          "Mpando",
+          "Dengu",
+          "Zenera"
+        ],
+        "explain": "\"Mpando\" = Chair.",
+        "explainFr": "« Mpando » = Chaise."
+      },
+      {
+        "id": "ny-k6c7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where is it?\" in Chichewa?",
+        "questionFr": "Comment dit-on « Où est-ce ? » en chichewa ?",
+        "correctAnswer": "Ili kuti?",
+        "options": [
+          "Patsogolo",
+          "Ili kuti?",
+          "Ili pa tebulo",
+          "Pambali"
+        ],
+        "explain": "\"Ili kuti?\" = where is it? The first part changes with the thing: nyali ili kuti?, mchere uli kuti?, dengu lili kuti?",
+        "explainFr": "« Ili kuti ? » = où est-ce ? Le début change avec la chose : nyali ili kuti ?, mchere uli kuti ?, dengu lili kuti ?"
+      },
+      {
+        "id": "ny-k6c7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Patsogolo\" mean?",
+        "questionFr": "Que veut dire « Patsogolo » ?",
+        "correctAnswer": "In front",
+        "options": [
+          "It is under the chair",
+          "In front",
+          "It is in the basket",
+          "Beside"
+        ],
+        "correctAnswerFr": "Devant",
+        "optionsFr": [
+          "C'est sous la chaise",
+          "Devant",
+          "C'est dans le panier",
+          "À côté"
+        ],
+        "explain": "\"Patsogolo\" = In front.",
+        "explainFr": "« Patsogolo » = Devant."
+      },
+      {
+        "id": "ny-k6c7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Dengu\" mean?",
+        "questionFr": "Que veut dire « Dengu » ?",
+        "correctAnswer": "Basket",
+        "options": [
+          "Basket",
+          "Shelf",
+          "Window",
+          "Table"
+        ],
+        "correctAnswerFr": "Panier",
+        "optionsFr": [
+          "Panier",
+          "Étagère",
+          "Fenêtre",
+          "Table"
+        ],
+        "explain": "\"Dengu\" = Basket.",
+        "explainFr": "« Dengu » = Panier."
+      },
+      {
+        "id": "ny-k6c7-m5",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Ika mafuta pansi pa benchi.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Ika mafuta pansi pa benchi. »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the oil on the table",
+          "Put the oil in the basket",
+          "Put the oil under the bench",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets l'huile sur la table",
+          "Mets l'huile dans le panier",
+          "Mets l'huile sous le banc",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Oil under the bench.",
+        "explainFr": "L'huile sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Ika mafuta pansi pa benchi.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ny-k6c7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Pakhomo\" mean?",
+        "questionFr": "Que veut dire « Pakhomo » ?",
+        "correctAnswer": "Home, homestead",
+        "options": [
+          "Outside",
+          "Bedroom",
+          "Home, homestead",
+          "Bed"
+        ],
+        "correctAnswerFr": "La maison, la concession",
+        "optionsFr": [
+          "Dehors",
+          "Chambre",
+          "La maison, la concession",
+          "Lit"
+        ],
+        "explain": "\"Pakhomo\" = at home: the houses and the swept yard (bwalo) of the family.",
+        "explainFr": "« Pakhomo » = à la maison : les maisons et la cour balayée (bwalo) de la famille."
+      },
+      {
+        "id": "ny-k6c7-m7",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Ika buledi pa tebulo.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Ika buledi pa tebulo. »",
+        "correctAnswer": "Put the bread on the table",
+        "options": [
+          "Put the bread on the table",
+          "Put the bread in the basket",
+          "Put the bread under the bench",
+          "Put the eggs on the table"
+        ],
+        "correctAnswerFr": "Mets le pain sur la table",
+        "optionsFr": [
+          "Mets le pain sur la table",
+          "Mets le pain dans le panier",
+          "Mets le pain sous le banc",
+          "Mets les œufs sur la table"
+        ],
+        "explain": "Bread on the table.",
+        "explainFr": "Le pain sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "Ika buledi pa tebulo.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ny-k6c7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hare\" in Chichewa?",
+        "questionFr": "Comment dit-on « Lièvre » en chichewa ?",
+        "correctAnswer": "Kalulu",
+        "options": [
+          "Mbuzi",
+          "Kalulu",
+          "Galu",
+          "Mphaka"
+        ],
+        "explain": "\"Kalulu\" = hare: the clever hero of many Chewa tales.",
+        "explainFr": "« Kalulu » = lièvre : le héros rusé de beaucoup de contes chewa."
+      },
+      {
+        "id": "ny-k6c7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cat\" in Chichewa?",
+        "questionFr": "Comment dit-on « Chat » en chichewa ?",
+        "correctAnswer": "Mphaka",
+        "options": [
+          "Nkhuku",
+          "Mphaka",
+          "Ng'ombe",
+          "Mbuzi"
+        ],
+        "explain": "\"Mphaka\" = Cat.",
+        "explainFr": "« Mphaka » = Chat."
+      },
+      {
+        "id": "ny-k6c7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Ili pa tebulo\" mean?",
+        "questionFr": "Que veut dire « Ili pa tebulo » ?",
+        "correctAnswer": "It is on the table",
+        "options": [
+          "Beside",
+          "Where is it?",
+          "In front",
+          "It is on the table"
+        ],
+        "correctAnswerFr": "C'est sur la table",
+        "optionsFr": [
+          "À côté",
+          "Où est-ce ?",
+          "Devant",
+          "C'est sur la table"
+        ],
+        "explain": "\"Ili pa tebulo\" = It is on the table.",
+        "explainFr": "« Ili pa tebulo » = C'est sur la table."
+      },
+      {
+        "id": "ny-k6c7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Ili pansi pa mpando\" mean?",
+        "questionFr": "Que veut dire « Ili pansi pa mpando » ?",
+        "correctAnswer": "It is under the chair",
+        "options": [
+          "It is under the chair",
+          "In front",
+          "Beside",
+          "It is in the basket"
+        ],
+        "correctAnswerFr": "C'est sous la chaise",
+        "optionsFr": [
+          "C'est sous la chaise",
+          "Devant",
+          "À côté",
+          "C'est dans le panier"
+        ],
+        "explain": "\"Ili pansi pa mpando\" = It is under the chair.",
+        "explainFr": "« Ili pansi pa mpando » = C'est sous la chaise."
+      },
+      {
+        "id": "ny-k6c7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Bedi\" mean?",
+        "questionFr": "Que veut dire « Bedi » ?",
+        "correctAnswer": "Bed",
+        "options": [
+          "Inside",
+          "Bed",
+          "Bedroom",
+          "Home, homestead"
+        ],
+        "correctAnswerFr": "Lit",
+        "optionsFr": [
+          "Dedans",
+          "Lit",
+          "Chambre",
+          "La maison, la concession"
+        ],
+        "explain": "\"Bedi\" = Bed.",
+        "explainFr": "« Bedi » = Lit."
+      },
+      {
+        "id": "ny-k6c7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dog\" in Chichewa?",
+        "questionFr": "Comment dit-on « Chien » en chichewa ?",
+        "correctAnswer": "Galu",
+        "options": [
+          "Nkhuku",
+          "Kalulu",
+          "Mphaka",
+          "Galu"
+        ],
+        "explain": "\"Galu\" = Dog.",
+        "explainFr": "« Galu » = Chien."
+      },
+      {
+        "id": "ny-k6c7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table\" in Chichewa?",
+        "questionFr": "Comment dit-on « Table » en chichewa ?",
+        "correctAnswer": "Tebulo",
+        "options": [
+          "Zenera",
+          "Dengu",
+          "Shelefu",
+          "Tebulo"
+        ],
+        "explain": "\"Tebulo\" = Table.",
+        "explainFr": "« Tebulo » = Table."
+      },
+      {
+        "id": "ny-k6c7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Tebulo\" mean?",
+        "questionFr": "Que veut dire « Tebulo » ?",
+        "correctAnswer": "Table",
+        "options": [
+          "Chair",
+          "Table",
+          "Shelf",
+          "Window"
+        ],
+        "correctAnswerFr": "Table",
+        "optionsFr": [
+          "Chaise",
+          "Table",
+          "Étagère",
+          "Fenêtre"
+        ],
+        "explain": "\"Tebulo\" = Table.",
+        "explainFr": "« Tebulo » = Table."
+      },
+      {
+        "id": "ny-k6c7-m16",
+        "type": "type-answer",
+        "question": "Type \"House\" in Chichewa",
+        "questionFr": "Écris « Maison » en chichewa",
+        "correctAnswer": "Nyumba",
+        "explain": "\"Nyumba\" = House.",
+        "explainFr": "« Nyumba » = Maison."
+      },
+      {
+        "id": "ny-k6c7-m17",
+        "type": "multiple-choice",
+        "question": "It is raining. Amayi: \"Lowani mkati!\" Where should you go?",
+        "questionFr": "Il pleut. Amayi : « Lowani mkati ! » Où dois-tu aller ?",
+        "correctAnswer": "Inside",
+        "options": [
+          "Inside",
+          "Outside",
+          "To the market",
+          "To school"
+        ],
+        "correctAnswerFr": "Dedans",
+        "optionsFr": [
+          "Dedans",
+          "Dehors",
+          "Au marché",
+          "À l'école"
+        ]
+      },
+      {
+        "id": "ny-k6c7-m18",
+        "type": "type-answer",
+        "question": "Type \"Goat\" in Chichewa",
+        "questionFr": "Écris « Chèvre » en chichewa",
+        "correctAnswer": "Mbuzi",
+        "explain": "\"Mbuzi\" = Goat.",
+        "explainFr": "« Mbuzi » = Chèvre."
+      },
+      {
+        "id": "ny-k6c7-q20",
+        "type": "multiple-choice",
+        "question": "Amayi: \"Mukudziwa nyumba iyi bwino!\" What does she say?",
+        "questionFr": "Amayi : « Mukudziwa nyumba iyi bwino ! » Que dit-elle ?",
+        "correctAnswer": "You know this house well!",
+        "options": [
+          "You know this house well!",
+          "You are lost!",
+          "Go outside!",
+          "Feed the goat!"
+        ],
+        "correctAnswerFr": "Tu connais bien cette maison !",
+        "optionsFr": [
+          "Tu connais bien cette maison !",
+          "Tu es perdu !",
+          "Va dehors !",
+          "Nourris la chèvre !"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Mukudziwa nyumba iyi bwino!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-6
   // <<< new course end
   // Stage 1, Mission 1: Basic Greetings
   {
