@@ -39978,940 +39978,15320 @@ export const somaliLessons: Lesson[] = [
     ]
   },
   // <<< stage-5
+  // >>> stage-6 (art/lessons/somali_stage6.py)
+  {
+    "id": "so-k6a-1",
+    "stageId": "somali-stage-6",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Aan karinno! Cooking with Hooyo",
+    "titleFr": "Aan karinno ! Cuisiner avec Hooyo",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "so-k6a1-q1",
+        "type": "multiple-choice",
+        "question": "Hodan is in Hooyo's kitchen: \"Kaalay, aan karinno!\" What does she say?",
+        "questionFr": "Hodan est dans la cuisine de Hooyo : « Kaalay, aan karinno ! » Que dit-elle ?",
+        "correctAnswer": "Come, let's cook!",
+        "options": [
+          "Come, let's cook!",
+          "Come, let's go to school!",
+          "Come, let's dance!",
+          "Come, let's sleep!"
+        ],
+        "correctAnswerFr": "Viens, cuisinons !",
+        "optionsFr": [
+          "Viens, cuisinons !",
+          "Viens, allons à l'école !",
+          "Viens, dansons !",
+          "Viens, dormons !"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Kaalay, aan karinno!",
+          "wave": true,
+          "reply": "Haa!"
+        }
+      },
+      {
+        "id": "so-k6a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Karis\" mean?",
+        "questionFr": "Que veut dire « Karis » ?",
+        "correctAnswer": "Cook",
+        "options": [
+          "Pour",
+          "Cooking pot",
+          "On the table",
+          "Cook"
+        ],
+        "correctAnswerFr": "Cuisine",
+        "optionsFr": [
+          "Verse",
+          "Marmite",
+          "Sur la table",
+          "Cuisine"
+        ],
+        "explain": "\"Karis\" = cook: \"aan karinno\" = let us cook.",
+        "explainFr": "« Karis » = cuisine : « aan karinno » = cuisinons."
+      },
+      {
+        "id": "so-k6a1-q3",
+        "type": "multiple-choice",
+        "question": "Do what Hodan says: \"Xaabada dabka geli.\"",
+        "questionFr": "Fais ce que dit Hodan : « Xaabada dabka geli. »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the firewood in the fire",
+          "Put the salt in the fire",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le bois dans le feu",
+          "Mets le sel dans le feu",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "\"Dabka geli\" = put it in the fire.",
+        "explainFr": "« Dabka geli » = mets-le dans le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Xaabada dabka geli.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "so-k6a1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Dabka\" mean?",
+        "questionFr": "Que veut dire « Dabka » ?",
+        "correctAnswer": "The fire",
+        "options": [
+          "On the table",
+          "The fire",
+          "Cooking pot",
+          "Cook"
+        ],
+        "correctAnswerFr": "Le feu",
+        "optionsFr": [
+          "Sur la table",
+          "Le feu",
+          "Marmite",
+          "Cuisine"
+        ],
+        "explain": "\"Dabka\" = The fire.",
+        "explainFr": "« Dabka » = Le feu."
+      },
+      {
+        "id": "so-k6a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Walaaq\" mean?",
+        "questionFr": "Que veut dire « Walaaq » ?",
+        "correctAnswer": "Stir",
+        "options": [
+          "The fire",
+          "Stir",
+          "On the table",
+          "Cooking pot"
+        ],
+        "correctAnswerFr": "Remue",
+        "optionsFr": [
+          "Le feu",
+          "Remue",
+          "Sur la table",
+          "Marmite"
+        ],
+        "explain": "\"Walaaq\" = Stir.",
+        "explainFr": "« Walaaq » = Remue."
+      },
+      {
+        "id": "so-k6a1-q6",
+        "type": "multiple-choice",
+        "question": "Do what Hodan says: \"Cusbada dheriga ku shub.\"",
+        "questionFr": "Fais ce que dit Hodan : « Cusbada dheriga ku shub. »",
+        "correctAnswer": "Put the salt in the soup",
+        "options": [
+          "Put the salt in the soup",
+          "Put the salt in the fire",
+          "Put the salt on the table",
+          "Put the pepper in the soup"
+        ],
+        "correctAnswerFr": "Mets le sel dans la soupe",
+        "optionsFr": [
+          "Mets le sel dans la soupe",
+          "Mets le sel dans le feu",
+          "Mets le sel sur la table",
+          "Mets le piment dans la soupe"
+        ],
+        "explain": "\"Dheriga ku shub\" = pour it into the pot.",
+        "explainFr": "« Dheriga ku shub » = verse-le dans la marmite.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Cusbada dheriga ku shub.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "so-k6a1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Dheri\" mean?",
+        "questionFr": "Que veut dire « Dheri » ?",
+        "correctAnswer": "Cooking pot",
+        "options": [
+          "Cooking pot",
+          "On the table",
+          "Cook",
+          "The fire"
+        ],
+        "correctAnswerFr": "Marmite",
+        "optionsFr": [
+          "Marmite",
+          "Sur la table",
+          "Cuisine",
+          "Le feu"
+        ],
+        "explain": "\"Dheri\" = the cooking pot: the old clay pot, now often metal.",
+        "explainFr": "« Dheri » = la marmite : l'ancienne marmite en terre, souvent en métal aujourd'hui."
+      },
+      {
+        "id": "so-k6a1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Shub\" mean?",
+        "questionFr": "Que veut dire « Shub » ?",
+        "correctAnswer": "Pour",
+        "options": [
+          "Stir",
+          "The fire",
+          "Cooking pot",
+          "Pour"
+        ],
+        "correctAnswerFr": "Verse",
+        "optionsFr": [
+          "Remue",
+          "Le feu",
+          "Marmite",
+          "Verse"
+        ],
+        "explain": "\"Shub\" = Pour.",
+        "explainFr": "« Shub » = Verse."
+      },
+      {
+        "id": "so-k6a1-q9",
+        "type": "multiple-choice",
+        "question": "Do what Hodan says: \"Basbaaska dheriga geli.\"",
+        "questionFr": "Fais ce que dit Hodan : « Basbaaska dheriga geli. »",
+        "correctAnswer": "Put the pepper in the soup",
+        "options": [
+          "Put the firewood in the fire",
+          "Put the salt in the soup",
+          "Put the pepper in the soup",
+          "Put the pepper in the fire"
+        ],
+        "correctAnswerFr": "Mets le piment dans la soupe",
+        "optionsFr": [
+          "Mets le bois dans le feu",
+          "Mets le sel dans la soupe",
+          "Mets le piment dans la soupe",
+          "Mets le piment dans le feu"
+        ],
+        "explain": "Pepper into the pot.",
+        "explainFr": "Le piment dans la marmite.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Basbaaska dheriga geli.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "so-k6a1-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Miiska dushiisa\" mean?",
+        "questionFr": "Que veut dire « Miiska dushiisa » ?",
+        "correctAnswer": "On the table",
+        "options": [
+          "Stir",
+          "Cooking pot",
+          "On the table",
+          "Pour"
+        ],
+        "correctAnswerFr": "Sur la table",
+        "optionsFr": [
+          "Remue",
+          "Marmite",
+          "Sur la table",
+          "Verse"
+        ],
+        "explain": "\"Miiska dushiisa\" = On the table.",
+        "explainFr": "« Miiska dushiisa » = Sur la table."
+      },
+      {
+        "id": "so-k6a1-q11",
+        "type": "type-answer",
+        "question": "Type \"Cook\" in Somali",
+        "questionFr": "Écris « Cuisine » en somali",
+        "correctAnswer": "Karis",
+        "explain": "\"Karis\" = cook: \"aan karinno\" = let us cook.",
+        "explainFr": "« Karis » = cuisine : « aan karinno » = cuisinons."
+      },
+      {
+        "id": "so-k6a1-q12",
+        "type": "multiple-choice",
+        "question": "Hooyo says \"Bariiska walaaq.\" What do you do?",
+        "questionFr": "Hooyo dit « Bariiska walaaq. » Que fais-tu ?",
+        "correctAnswer": "Stir the rice",
+        "options": [
+          "Stir the rice",
+          "Drink the rice",
+          "Throw the rice",
+          "Sell the rice"
+        ],
+        "correctAnswerFr": "Remuer le riz",
+        "optionsFr": [
+          "Remuer le riz",
+          "Boire le riz",
+          "Jeter le riz",
+          "Vendre le riz"
+        ]
+      },
+      {
+        "id": "so-k6a1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stir\" in Somali?",
+        "questionFr": "Comment dit-on « Remue » en somali ?",
+        "correctAnswer": "Walaaq",
+        "options": [
+          "Shub",
+          "Karis",
+          "Dheri",
+          "Walaaq"
+        ],
+        "explain": "\"Walaaq\" = Stir.",
+        "explainFr": "« Walaaq » = Remue."
+      },
+      {
+        "id": "so-k6a1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cook\" in Somali?",
+        "questionFr": "Comment dit-on « Cuisine » en somali ?",
+        "correctAnswer": "Karis",
+        "options": [
+          "Dheri",
+          "Karis",
+          "Miiska dushiisa",
+          "Walaaq"
+        ],
+        "explain": "\"Karis\" = cook: \"aan karinno\" = let us cook.",
+        "explainFr": "« Karis » = cuisine : « aan karinno » = cuisinons."
+      },
+      {
+        "id": "so-k6a1-q15",
+        "type": "multiple-choice",
+        "question": "Do what Hodan says: \"Saxamada miiska saar.\"",
+        "questionFr": "Fais ce que dit Hodan : « Saxamada miiska saar. »",
+        "correctAnswer": "Put the plates on the table",
+        "options": [
+          "Put the salt on the table",
+          "Put the pepper on the table",
+          "Put the plates in the fire",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets les assiettes sur la table",
+        "optionsFr": [
+          "Mets le sel sur la table",
+          "Mets le piment sur la table",
+          "Mets les assiettes dans le feu",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "Plates on the table.",
+        "explainFr": "Les assiettes sur la table.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Saxamada miiska saar.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "so-k6a1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cooking pot\" in Somali?",
+        "questionFr": "Comment dit-on « Marmite » en somali ?",
+        "correctAnswer": "Dheri",
+        "options": [
+          "Dheri",
+          "Shub",
+          "Walaaq",
+          "Dabka"
+        ],
+        "explain": "\"Dheri\" = the cooking pot: the old clay pot, now often metal.",
+        "explainFr": "« Dheri » = la marmite : l'ancienne marmite en terre, souvent en métal aujourd'hui."
+      },
+      {
+        "id": "so-k6a1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"The fire\" in Somali?",
+        "questionFr": "Comment dit-on « Le feu » en somali ?",
+        "correctAnswer": "Dabka",
+        "options": [
+          "Dabka",
+          "Dheri",
+          "Shub",
+          "Walaaq"
+        ],
+        "explain": "\"Dabka\" = The fire.",
+        "explainFr": "« Dabka » = Le feu."
+      },
+      {
+        "id": "so-k6a1-q18",
+        "type": "multiple-choice",
+        "question": "Hodan asks: \"Saddex baan nahay. Saddex saxan i keen.\" Give the right number.",
+        "questionFr": "Hodan demande : « Saddex baan nahay. Saddex saxan i keen. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three people, three plates (\"saddex saxan\").",
+        "explainFr": "Trois personnes, trois assiettes (« saddex saxan »).",
+        "act": {
+          "scene": "kitchen",
+          "line": "Saddex baan nahay. Saddex saxan i keen.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "so-k6a1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pour\" in Somali?",
+        "questionFr": "Comment dit-on « Verse » en somali ?",
+        "correctAnswer": "Shub",
+        "options": [
+          "Walaaq",
+          "Dabka",
+          "Dheri",
+          "Shub"
+        ],
+        "explain": "\"Shub\" = Pour.",
+        "explainFr": "« Shub » = Verse."
+      },
+      {
+        "id": "so-k6a1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"On the table\" in Somali?",
+        "questionFr": "Comment dit-on « Sur la table » en somali ?",
+        "correctAnswer": "Miiska dushiisa",
+        "options": [
+          "Dheri",
+          "Walaaq",
+          "Dabka",
+          "Miiska dushiisa"
+        ],
+        "explain": "\"Miiska dushiisa\" = On the table.",
+        "explainFr": "« Miiska dushiisa » = Sur la table."
+      }
+    ]
+  },
+  {
+    "id": "so-k6a-2",
+    "stageId": "somali-stage-6",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Waan gaajaysanahay: hungry, thirsty, full",
+    "titleFr": "Waan gaajaysanahay : faim, soif, rassasié",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "so-k6a2-q1",
+        "type": "multiple-choice",
+        "question": "Cabdi holds his belly: \"Waan gaajaysanahay!\" What does he need?",
+        "questionFr": "Cabdi se tient le ventre : « Waan gaajaysanahay ! » De quoi a-t-il besoin ?",
+        "correctAnswer": "Food",
+        "options": [
+          "Food",
+          "Water",
+          "Sleep",
+          "Money"
+        ],
+        "correctAnswerFr": "De la nourriture",
+        "optionsFr": [
+          "De la nourriture",
+          "De l'eau",
+          "Dormir",
+          "De l'argent"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Waan gaajaysanahay!"
+        }
+      },
+      {
+        "id": "so-k6a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Waan gaajaysanahay\" mean?",
+        "questionFr": "Que veut dire « Waan gaajaysanahay » ?",
+        "correctAnswer": "I am hungry",
+        "options": [
+          "I am thirsty",
+          "I am hungry",
+          "Eat",
+          "I am full"
+        ],
+        "correctAnswerFr": "J'ai faim",
+        "optionsFr": [
+          "J'ai soif",
+          "J'ai faim",
+          "Mange",
+          "J'ai assez mangé"
+        ],
+        "explain": "\"Gaajo\" = hunger: \"waan gaajaysanahay\" = I am hungry.",
+        "explainFr": "« Gaajo » = la faim : « waan gaajaysanahay » = j'ai faim."
+      },
+      {
+        "id": "so-k6a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Waan harraadsanahay\" mean?",
+        "questionFr": "Que veut dire « Waan harraadsanahay » ?",
+        "correctAnswer": "I am thirsty",
+        "options": [
+          "I am thirsty",
+          "I am full",
+          "I am hungry",
+          "Eat"
+        ],
+        "correctAnswerFr": "J'ai soif",
+        "optionsFr": [
+          "J'ai soif",
+          "J'ai assez mangé",
+          "J'ai faim",
+          "Mange"
+        ],
+        "explain": "\"Waan harraadsanahay\" = I am thirsty.",
+        "explainFr": "« Waan harraadsanahay » = J'ai soif."
+      },
+      {
+        "id": "so-k6a2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Waan dhergay\" mean?",
+        "questionFr": "Que veut dire « Waan dhergay » ?",
+        "correctAnswer": "I am full",
+        "options": [
+          "I am full",
+          "Drink",
+          "I am hungry",
+          "Eat"
+        ],
+        "correctAnswerFr": "J'ai assez mangé",
+        "optionsFr": [
+          "J'ai assez mangé",
+          "Bois",
+          "J'ai faim",
+          "Mange"
+        ],
+        "explain": "\"Dhereg\" = being full, satisfied.",
+        "explainFr": "« Dhereg » = être rassasié."
+      },
+      {
+        "id": "so-k6a2-q5",
+        "type": "multiple-choice",
+        "question": "Do what Cabdi asks: \"Waan harraadsanahay. Biyo i keen.\"",
+        "questionFr": "Fais ce que demande Cabdi : « Waan harraadsanahay. Biyo i keen. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "\"Waan harraadsanahay\" = I am thirsty.",
+        "explainFr": "« Waan harraadsanahay » = j'ai soif.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Waan harraadsanahay. Biyo i keen.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "so-k6a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Gaajo\" mean?",
+        "questionFr": "Que veut dire « Gaajo » ?",
+        "correctAnswer": "Hunger",
+        "options": [
+          "Hunger",
+          "I am thirsty",
+          "Drink",
+          "Eat"
+        ],
+        "correctAnswerFr": "Faim",
+        "optionsFr": [
+          "Faim",
+          "J'ai soif",
+          "Bois",
+          "Mange"
+        ],
+        "explain": "\"Gaajo\" = Hunger.",
+        "explainFr": "« Gaajo » = Faim."
+      },
+      {
+        "id": "so-k6a2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Cun\" mean?",
+        "questionFr": "Que veut dire « Cun » ?",
+        "correctAnswer": "Eat",
+        "options": [
+          "I am hungry",
+          "I am thirsty",
+          "Eat",
+          "Drink"
+        ],
+        "correctAnswerFr": "Mange",
+        "optionsFr": [
+          "J'ai faim",
+          "J'ai soif",
+          "Mange",
+          "Bois"
+        ],
+        "explain": "\"Cun\" = Eat.",
+        "explainFr": "« Cun » = Mange."
+      },
+      {
+        "id": "so-k6a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Cab\" mean?",
+        "questionFr": "Que veut dire « Cab » ?",
+        "correctAnswer": "Drink",
+        "options": [
+          "I am hungry",
+          "Drink",
+          "Hunger",
+          "I am thirsty"
+        ],
+        "correctAnswerFr": "Bois",
+        "optionsFr": [
+          "J'ai faim",
+          "Bois",
+          "Faim",
+          "J'ai soif"
+        ],
+        "explain": "\"Cab\" = Drink.",
+        "explainFr": "« Cab » = Bois."
+      },
+      {
+        "id": "so-k6a2-q9",
+        "type": "multiple-choice",
+        "question": "Do what Hodan says: \"Ma dhergtay? Caloosha i tus.\"",
+        "questionFr": "Fais ce que dit Hodan : « Ma dhergtay? Caloosha i tus. »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "\"Ma dhergtay?\" = are you full? Show your belly.",
+        "explainFr": "« Ma dhergtay ? » = tu as assez mangé ? Montre ton ventre.",
+        "act": {
+          "scene": "body",
+          "line": "Ma dhergtay? Caloosha i tus.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "so-k6a2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am thirsty\" in Somali?",
+        "questionFr": "Comment dit-on « J'ai soif » en somali ?",
+        "correctAnswer": "Waan harraadsanahay",
+        "options": [
+          "Waan dhergay",
+          "Waan harraadsanahay",
+          "Cab",
+          "Waan gaajaysanahay"
+        ],
+        "explain": "\"Waan harraadsanahay\" = I am thirsty.",
+        "explainFr": "« Waan harraadsanahay » = J'ai soif."
+      },
+      {
+        "id": "so-k6a2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am full\" in Somali?",
+        "questionFr": "Comment dit-on « J'ai assez mangé » en somali ?",
+        "correctAnswer": "Waan dhergay",
+        "options": [
+          "Waan dhergay",
+          "Cab",
+          "Waan harraadsanahay",
+          "Cun"
+        ],
+        "explain": "\"Dhereg\" = being full, satisfied.",
+        "explainFr": "« Dhereg » = être rassasié."
+      },
+      {
+        "id": "so-k6a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Drink\" in Somali?",
+        "questionFr": "Comment dit-on « Bois » en somali ?",
+        "correctAnswer": "Cab",
+        "options": [
+          "Cun",
+          "Waan gaajaysanahay",
+          "Gaajo",
+          "Cab"
+        ],
+        "explain": "\"Cab\" = Drink.",
+        "explainFr": "« Cab » = Bois."
+      },
+      {
+        "id": "so-k6a2-q13",
+        "type": "multiple-choice",
+        "question": "Hooyo offers more bariis. You are full. What do you say?",
+        "questionFr": "Hooyo propose encore du bariis. Tu as assez mangé. Que dis-tu ?",
+        "correctAnswer": "Maya, waan dhergay, mahadsanid",
+        "options": [
+          "Maya, waan dhergay, mahadsanid",
+          "Haa, waan gaajaysanahay",
+          "Waan harraadsanahay",
+          "Waan daallanahay"
+        ]
+      },
+      {
+        "id": "so-k6a2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am hungry\" in Somali?",
+        "questionFr": "Comment dit-on « J'ai faim » en somali ?",
+        "correctAnswer": "Waan gaajaysanahay",
+        "options": [
+          "Waan gaajaysanahay",
+          "Gaajo",
+          "Waan dhergay",
+          "Cun"
+        ],
+        "explain": "\"Gaajo\" = hunger: \"waan gaajaysanahay\" = I am hungry.",
+        "explainFr": "« Gaajo » = la faim : « waan gaajaysanahay » = j'ai faim."
+      },
+      {
+        "id": "so-k6a2-q15",
+        "type": "type-answer",
+        "question": "Type \"I am full\" in Somali",
+        "questionFr": "Écris « J'ai assez mangé » en somali",
+        "correctAnswer": "Waan dhergay",
+        "explain": "\"Dhereg\" = being full, satisfied.",
+        "explainFr": "« Dhereg » = être rassasié."
+      },
+      {
+        "id": "so-k6a2-q16",
+        "type": "type-answer",
+        "question": "Type \"I am hungry\" in Somali",
+        "questionFr": "Écris « J'ai faim » en somali",
+        "correctAnswer": "Waan gaajaysanahay",
+        "explain": "\"Gaajo\" = hunger: \"waan gaajaysanahay\" = I am hungry.",
+        "explainFr": "« Gaajo » = la faim : « waan gaajaysanahay » = j'ai faim."
+      },
+      {
+        "id": "so-k6a2-q17",
+        "type": "type-answer",
+        "question": "Say you are hungry.",
+        "questionFr": "Dis que tu as faim.",
+        "correctAnswer": "Waan gaajaysanahay"
+      },
+      {
+        "id": "so-k6a2-q18",
+        "type": "type-answer",
+        "question": "Type \"I am thirsty\" in Somali",
+        "questionFr": "Écris « J'ai soif » en somali",
+        "correctAnswer": "Waan harraadsanahay",
+        "explain": "\"Waan harraadsanahay\" = I am thirsty.",
+        "explainFr": "« Waan harraadsanahay » = J'ai soif."
+      },
+      {
+        "id": "so-k6a2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hunger\" in Somali?",
+        "questionFr": "Comment dit-on « Faim » en somali ?",
+        "correctAnswer": "Gaajo",
+        "options": [
+          "Cun",
+          "Waan harraadsanahay",
+          "Gaajo",
+          "Waan gaajaysanahay"
+        ],
+        "explain": "\"Gaajo\" = Hunger.",
+        "explainFr": "« Gaajo » = Faim."
+      },
+      {
+        "id": "so-k6a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eat\" in Somali?",
+        "questionFr": "Comment dit-on « Mange » en somali ?",
+        "correctAnswer": "Cun",
+        "options": [
+          "Cun",
+          "Waan dhergay",
+          "Gaajo",
+          "Waan harraadsanahay"
+        ],
+        "explain": "\"Cun\" = Eat.",
+        "explainFr": "« Cun » = Mange."
+      }
+    ]
+  },
+  {
+    "id": "so-k6a-3",
+    "stageId": "somali-stage-6",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Canjeero, sambuusi, hilib ari: Somali food",
+    "titleFr": "Canjeero, sambuusi, hilib ari : la cuisine somalie",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "so-k6a3-q1",
+        "type": "multiple-choice",
+        "question": "Hooyo cooks rice with spices, meat and raisins for guests. Which dish is it?",
+        "questionFr": "Hooyo cuit du riz aux épices, de la viande et des raisins pour les invités. Quel plat ?",
+        "correctAnswer": "Bariis iskukaris",
+        "options": [
+          "Bariis iskukaris",
+          "Canjeero",
+          "Sambuusi",
+          "Muufo"
+        ],
+        "explain": "\"Bariis iskukaris\" = spiced rice cooked together with the meat broth: the dish for guests.",
+        "explainFr": "« Bariis iskukaris » = riz épicé cuit avec le bouillon de viande : le plat des invités."
+      },
+      {
+        "id": "so-k6a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Canjeero\" mean?",
+        "questionFr": "Que veut dire « Canjeero » ?",
+        "correctAnswer": "Canjeero flatbread",
+        "options": [
+          "Chicken",
+          "Muufo bread",
+          "Canjeero flatbread",
+          "Goat meat"
+        ],
+        "correctAnswerFr": "Galette canjeero",
+        "optionsFr": [
+          "Poulet",
+          "Pain muufo",
+          "Galette canjeero",
+          "Viande de chèvre"
+        ],
+        "explain": "\"Canjeero\" = the thin, spongy, slightly sour pancake eaten at breakfast, cooked on a flat pan.",
+        "explainFr": "« Canjeero » = la crêpe fine, spongieuse et un peu aigre du petit-déjeuner, cuite sur une plaque."
+      },
+      {
+        "id": "so-k6a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Sambuusi\" mean?",
+        "questionFr": "Que veut dire « Sambuusi » ?",
+        "correctAnswer": "Sambuusi pastry",
+        "options": [
+          "Sambuusi pastry",
+          "Goat meat",
+          "Chicken",
+          "Canjeero flatbread"
+        ],
+        "correctAnswerFr": "Sambuusi",
+        "optionsFr": [
+          "Sambuusi",
+          "Viande de chèvre",
+          "Poulet",
+          "Galette canjeero"
+        ],
+        "explain": "\"Sambuusi\" = fried triangle pastries filled with spiced meat, loved in Ramadan.",
+        "explainFr": "« Sambuusi » = beignets triangulaires frits farcis de viande épicée, aimés pendant le Ramadan."
+      },
+      {
+        "id": "so-k6a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Muufo\" mean?",
+        "questionFr": "Que veut dire « Muufo » ?",
+        "correctAnswer": "Muufo bread",
+        "options": [
+          "Muufo bread",
+          "Goat meat",
+          "Onion",
+          "Sambuusi pastry"
+        ],
+        "correctAnswerFr": "Pain muufo",
+        "optionsFr": [
+          "Pain muufo",
+          "Viande de chèvre",
+          "Oignon",
+          "Sambuusi"
+        ],
+        "explain": "\"Muufo\" = Muufo bread.",
+        "explainFr": "« Muufo » = Pain muufo."
+      },
+      {
+        "id": "so-k6a3-q5",
+        "type": "multiple-choice",
+        "question": "Which is the thin spongy pancake of breakfast?",
+        "questionFr": "Laquelle est la crêpe fine et spongieuse du petit-déjeuner ?",
+        "correctAnswer": "Canjeero",
+        "options": [
+          "Canjeero",
+          "Sambuusi",
+          "Hilib ari",
+          "Basal"
+        ]
+      },
+      {
+        "id": "so-k6a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Hilib ari\" mean?",
+        "questionFr": "Que veut dire « Hilib ari » ?",
+        "correctAnswer": "Goat meat",
+        "options": [
+          "Onion",
+          "Muufo bread",
+          "Sambuusi pastry",
+          "Goat meat"
+        ],
+        "correctAnswerFr": "Viande de chèvre",
+        "optionsFr": [
+          "Oignon",
+          "Pain muufo",
+          "Sambuusi",
+          "Viande de chèvre"
+        ],
+        "explain": "\"Hilib ari\" = goat meat: cooked for guests and feasts.",
+        "explainFr": "« Hilib ari » = viande de chèvre : cuisinée pour les invités et les fêtes."
+      },
+      {
+        "id": "so-k6a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Digaag\" mean?",
+        "questionFr": "Que veut dire « Digaag » ?",
+        "correctAnswer": "Chicken",
+        "options": [
+          "Onion",
+          "Muufo bread",
+          "Chicken",
+          "Canjeero flatbread"
+        ],
+        "correctAnswerFr": "Poulet",
+        "optionsFr": [
+          "Oignon",
+          "Pain muufo",
+          "Poulet",
+          "Galette canjeero"
+        ],
+        "explain": "\"Digaag\" = Chicken.",
+        "explainFr": "« Digaag » = Poulet."
+      },
+      {
+        "id": "so-k6a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Basal\" mean?",
+        "questionFr": "Que veut dire « Basal » ?",
+        "correctAnswer": "Onion",
+        "options": [
+          "Onion",
+          "Muufo bread",
+          "Canjeero flatbread",
+          "Goat meat"
+        ],
+        "correctAnswerFr": "Oignon",
+        "optionsFr": [
+          "Oignon",
+          "Pain muufo",
+          "Galette canjeero",
+          "Viande de chèvre"
+        ],
+        "explain": "\"Basal\" = Onion.",
+        "explainFr": "« Basal » = Oignon."
+      },
+      {
+        "id": "so-k6a3-q9",
+        "type": "multiple-choice",
+        "question": "Do what Hodan asks: \"Hilibka i keen.\"",
+        "questionFr": "Fais ce que demande Hodan : « Hilibka i keen. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Hilib\" = meat: bring the food.",
+        "explainFr": "« Hilib » = viande : apporte le repas.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Hilibka i keen.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "so-k6a3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Muufo bread\" in Somali?",
+        "questionFr": "Comment dit-on « Pain muufo » en somali ?",
+        "correctAnswer": "Muufo",
+        "options": [
+          "Basal",
+          "Muufo",
+          "Hilib ari",
+          "Sambuusi"
+        ],
+        "explain": "\"Muufo\" = Muufo bread.",
+        "explainFr": "« Muufo » = Pain muufo."
+      },
+      {
+        "id": "so-k6a3-q11",
+        "type": "type-answer",
+        "question": "Type \"Sambuusi pastry\" in Somali",
+        "questionFr": "Écris « Sambuusi » en somali",
+        "correctAnswer": "Sambuusi",
+        "explain": "\"Sambuusi\" = fried triangle pastries filled with spiced meat, loved in Ramadan.",
+        "explainFr": "« Sambuusi » = beignets triangulaires frits farcis de viande épicée, aimés pendant le Ramadan."
+      },
+      {
+        "id": "so-k6a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Goat meat\" in Somali?",
+        "questionFr": "Comment dit-on « Viande de chèvre » en somali ?",
+        "correctAnswer": "Hilib ari",
+        "options": [
+          "Muufo",
+          "Digaag",
+          "Basal",
+          "Hilib ari"
+        ],
+        "explain": "\"Hilib ari\" = goat meat: cooked for guests and feasts.",
+        "explainFr": "« Hilib ari » = viande de chèvre : cuisinée pour les invités et les fêtes."
+      },
+      {
+        "id": "so-k6a3-q13",
+        "type": "multiple-choice",
+        "question": "Fried triangles filled with spiced meat. What are they?",
+        "questionFr": "Des triangles frits farcis de viande épicée. Qu'est-ce que c'est ?",
+        "correctAnswer": "Sambuusi",
+        "options": [
+          "Sambuusi",
+          "Muufo",
+          "Canjeero",
+          "Bariis"
+        ]
+      },
+      {
+        "id": "so-k6a3-q14",
+        "type": "type-answer",
+        "question": "Type \"Canjeero flatbread\" in Somali",
+        "questionFr": "Écris « Galette canjeero » en somali",
+        "correctAnswer": "Canjeero",
+        "explain": "\"Canjeero\" = the thin, spongy, slightly sour pancake eaten at breakfast, cooked on a flat pan.",
+        "explainFr": "« Canjeero » = la crêpe fine, spongieuse et un peu aigre du petit-déjeuner, cuite sur une plaque."
+      },
+      {
+        "id": "so-k6a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sambuusi pastry\" in Somali?",
+        "questionFr": "Comment dit-on « Sambuusi » en somali ?",
+        "correctAnswer": "Sambuusi",
+        "options": [
+          "Muufo",
+          "Canjeero",
+          "Sambuusi",
+          "Digaag"
+        ],
+        "explain": "\"Sambuusi\" = fried triangle pastries filled with spiced meat, loved in Ramadan.",
+        "explainFr": "« Sambuusi » = beignets triangulaires frits farcis de viande épicée, aimés pendant le Ramadan."
+      },
+      {
+        "id": "so-k6a3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Onion\" in Somali?",
+        "questionFr": "Comment dit-on « Oignon » en somali ?",
+        "correctAnswer": "Basal",
+        "options": [
+          "Sambuusi",
+          "Hilib ari",
+          "Digaag",
+          "Basal"
+        ],
+        "explain": "\"Basal\" = Onion.",
+        "explainFr": "« Basal » = Oignon."
+      },
+      {
+        "id": "so-k6a3-q17",
+        "type": "multiple-choice",
+        "question": "\"Digaag\" is ...?",
+        "questionFr": "« Digaag » est ... ?",
+        "correctAnswer": "Chicken",
+        "options": [
+          "Chicken",
+          "Beans",
+          "Fish",
+          "Pepper"
+        ],
+        "correctAnswerFr": "Du poulet",
+        "optionsFr": [
+          "Du poulet",
+          "Des haricots",
+          "Du poisson",
+          "Du piment"
+        ]
+      },
+      {
+        "id": "so-k6a3-q18",
+        "type": "type-answer",
+        "question": "Type \"Muufo bread\" in Somali",
+        "questionFr": "Écris « Pain muufo » en somali",
+        "correctAnswer": "Muufo",
+        "explain": "\"Muufo\" = Muufo bread.",
+        "explainFr": "« Muufo » = Pain muufo."
+      },
+      {
+        "id": "so-k6a3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Canjeero flatbread\" in Somali?",
+        "questionFr": "Comment dit-on « Galette canjeero » en somali ?",
+        "correctAnswer": "Canjeero",
+        "options": [
+          "Sambuusi",
+          "Basal",
+          "Digaag",
+          "Canjeero"
+        ],
+        "explain": "\"Canjeero\" = the thin, spongy, slightly sour pancake eaten at breakfast, cooked on a flat pan.",
+        "explainFr": "« Canjeero » = la crêpe fine, spongieuse et un peu aigre du petit-déjeuner, cuite sur une plaque."
+      },
+      {
+        "id": "so-k6a3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chicken\" in Somali?",
+        "questionFr": "Comment dit-on « Poulet » en somali ?",
+        "correctAnswer": "Digaag",
+        "options": [
+          "Muufo",
+          "Hilib ari",
+          "Basal",
+          "Digaag"
+        ],
+        "explain": "\"Digaag\" = Chicken.",
+        "explainFr": "« Digaag » = Poulet."
+      }
+    ]
+  },
+  {
+    "id": "so-k6a-4",
+    "stageId": "somali-stage-6",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Quraac to casho: meals",
+    "titleFr": "Du quraac au casho : les repas",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "so-k6a4-q1",
+        "type": "multiple-choice",
+        "question": "Early morning, Hodan has canjeero and tea. Which meal is it?",
+        "questionFr": "Tôt le matin, Hodan prend du canjeero et du thé. Quel repas ?",
+        "correctAnswer": "Quraac",
+        "options": [
+          "Quraac",
+          "Qado",
+          "Casho",
+          "Mahadsanid"
+        ]
+      },
+      {
+        "id": "so-k6a4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Quraac\" mean?",
+        "questionFr": "Que veut dire « Quraac » ?",
+        "correctAnswer": "Breakfast",
+        "options": [
+          "Breakfast",
+          "Lunch",
+          "Tea",
+          "Dinner"
+        ],
+        "correctAnswerFr": "Petit-déjeuner",
+        "optionsFr": [
+          "Petit-déjeuner",
+          "Déjeuner",
+          "Thé",
+          "Dîner"
+        ],
+        "explain": "\"Quraac\" = Breakfast.",
+        "explainFr": "« Quraac » = Petit-déjeuner."
+      },
+      {
+        "id": "so-k6a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Qado\" mean?",
+        "questionFr": "Que veut dire « Qado » ?",
+        "correctAnswer": "Lunch",
+        "options": [
+          "Tea",
+          "Dinner",
+          "Canjeero and tea",
+          "Lunch"
+        ],
+        "correctAnswerFr": "Déjeuner",
+        "optionsFr": [
+          "Thé",
+          "Dîner",
+          "Canjeero et thé",
+          "Déjeuner"
+        ],
+        "explain": "\"Qado\" = the midday meal, the big meal of the day (often rice and meat).",
+        "explainFr": "« Qado » = le repas de midi, le grand repas du jour (souvent riz et viande)."
+      },
+      {
+        "id": "so-k6a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Casho\" mean?",
+        "questionFr": "Que veut dire « Casho » ?",
+        "correctAnswer": "Dinner",
+        "options": [
+          "Breakfast",
+          "Let's eat",
+          "Lunch",
+          "Dinner"
+        ],
+        "correctAnswerFr": "Dîner",
+        "optionsFr": [
+          "Petit-déjeuner",
+          "Mangeons",
+          "Déjeuner",
+          "Dîner"
+        ],
+        "explain": "\"Casho\" = Dinner.",
+        "explainFr": "« Casho » = Dîner."
+      },
+      {
+        "id": "so-k6a4-q5",
+        "type": "multiple-choice",
+        "question": "Hodan asks: \"Qadadu waa diyaar! Shan baan nahay.\" Give the right number.",
+        "questionFr": "Hodan demande : « Qadadu waa diyaar! Shan baan nahay. » Donne le bon nombre.",
+        "correctAnswer": "5",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "explain": "Lunch is ready! Five plates.",
+        "explainFr": "Le déjeuner est prêt ! Cinq assiettes.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Qadadu waa diyaar! Shan baan nahay.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "so-k6a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Canjeero iyo shaah\" mean?",
+        "questionFr": "Que veut dire « Canjeero iyo shaah » ?",
+        "correctAnswer": "Canjeero and tea",
+        "options": [
+          "Breakfast",
+          "Canjeero and tea",
+          "Let's eat",
+          "Dinner"
+        ],
+        "correctAnswerFr": "Canjeero et thé",
+        "optionsFr": [
+          "Petit-déjeuner",
+          "Canjeero et thé",
+          "Mangeons",
+          "Dîner"
+        ],
+        "explain": "\"Shaah\" = tea, boiled with milk, sugar, cardamom and ginger.",
+        "explainFr": "« Shaah » = le thé, bouilli avec du lait, du sucre, de la cardamome et du gingembre."
+      },
+      {
+        "id": "so-k6a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Aan wax cunno\" mean?",
+        "questionFr": "Que veut dire « Aan wax cunno » ?",
+        "correctAnswer": "Let's eat",
+        "options": [
+          "Dinner",
+          "Breakfast",
+          "Lunch",
+          "Let's eat"
+        ],
+        "correctAnswerFr": "Mangeons",
+        "optionsFr": [
+          "Dîner",
+          "Petit-déjeuner",
+          "Déjeuner",
+          "Mangeons"
+        ],
+        "explain": "\"Aan wax cunno\" = Let's eat.",
+        "explainFr": "« Aan wax cunno » = Mangeons."
+      },
+      {
+        "id": "so-k6a4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Shaah\" mean?",
+        "questionFr": "Que veut dire « Shaah » ?",
+        "correctAnswer": "Tea",
+        "options": [
+          "Lunch",
+          "Let's eat",
+          "Tea",
+          "Breakfast"
+        ],
+        "correctAnswerFr": "Thé",
+        "optionsFr": [
+          "Déjeuner",
+          "Mangeons",
+          "Thé",
+          "Petit-déjeuner"
+        ],
+        "explain": "\"Shaah\" = Tea.",
+        "explainFr": "« Shaah » = Thé."
+      },
+      {
+        "id": "so-k6a4-q9",
+        "type": "multiple-choice",
+        "question": "Someone walks past while you eat. Somali custom: what do you say?",
+        "questionFr": "Quelqu'un passe pendant que tu manges. La coutume somalie : que dis-tu ?",
+        "correctAnswer": "Kaalay wax cun",
+        "options": [
+          "Kaalay wax cun",
+          "Guriga tag",
+          "Waan dhergay",
+          "Nabad gelyo"
+        ],
+        "explain": "You invite a passer-by to share the food; a guest is always welcome at the plate.",
+        "explainFr": "On invite un passant à partager le repas ; un invité est toujours le bienvenu au plat."
+      },
+      {
+        "id": "so-k6a4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lunch\" in Somali?",
+        "questionFr": "Comment dit-on « Déjeuner » en somali ?",
+        "correctAnswer": "Qado",
+        "options": [
+          "Shaah",
+          "Casho",
+          "Qado",
+          "Quraac"
+        ],
+        "explain": "\"Qado\" = the midday meal, the big meal of the day (often rice and meat).",
+        "explainFr": "« Qado » = le repas de midi, le grand repas du jour (souvent riz et viande)."
+      },
+      {
+        "id": "so-k6a4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dinner\" in Somali?",
+        "questionFr": "Comment dit-on « Dîner » en somali ?",
+        "correctAnswer": "Casho",
+        "options": [
+          "Qado",
+          "Canjeero iyo shaah",
+          "Casho",
+          "Shaah"
+        ],
+        "explain": "\"Casho\" = Dinner.",
+        "explainFr": "« Casho » = Dîner."
+      },
+      {
+        "id": "so-k6a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tea\" in Somali?",
+        "questionFr": "Comment dit-on « Thé » en somali ?",
+        "correctAnswer": "Shaah",
+        "options": [
+          "Aan wax cunno",
+          "Casho",
+          "Qado",
+          "Shaah"
+        ],
+        "explain": "\"Shaah\" = Tea.",
+        "explainFr": "« Shaah » = Thé."
+      },
+      {
+        "id": "so-k6a4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Hodan asks: \"Cashadu waa diyaar. Kaalay wax cun!\"",
+        "questionFr": "Fais ce que demande Hodan : « Cashadu waa diyaar. Kaalay wax cun! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Dinner is ready: take it and sit.",
+        "explainFr": "Le dîner est prêt : prends et assieds-toi.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Cashadu waa diyaar. Kaalay wax cun!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "so-k6a4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Canjeero and tea\" in Somali?",
+        "questionFr": "Comment dit-on « Canjeero et thé » en somali ?",
+        "correctAnswer": "Canjeero iyo shaah",
+        "options": [
+          "Canjeero iyo shaah",
+          "Shaah",
+          "Casho",
+          "Qado"
+        ],
+        "explain": "\"Shaah\" = tea, boiled with milk, sugar, cardamom and ginger.",
+        "explainFr": "« Shaah » = le thé, bouilli avec du lait, du sucre, de la cardamome et du gingembre."
+      },
+      {
+        "id": "so-k6a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Let's eat\" in Somali?",
+        "questionFr": "Comment dit-on « Mangeons » en somali ?",
+        "correctAnswer": "Aan wax cunno",
+        "options": [
+          "Casho",
+          "Shaah",
+          "Aan wax cunno",
+          "Qado"
+        ],
+        "explain": "\"Aan wax cunno\" = Let's eat.",
+        "explainFr": "« Aan wax cunno » = Mangeons."
+      },
+      {
+        "id": "so-k6a4-q16",
+        "type": "type-answer",
+        "question": "Type \"Lunch\" in Somali",
+        "questionFr": "Écris « Déjeuner » en somali",
+        "correctAnswer": "Qado",
+        "explain": "\"Qado\" = the midday meal, the big meal of the day (often rice and meat).",
+        "explainFr": "« Qado » = le repas de midi, le grand repas du jour (souvent riz et viande)."
+      },
+      {
+        "id": "so-k6a4-q17",
+        "type": "type-answer",
+        "question": "Say \"let's eat\".",
+        "questionFr": "Dis « mangeons ».",
+        "correctAnswer": "Aan wax cunno"
+      },
+      {
+        "id": "so-k6a4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Breakfast\" in Somali?",
+        "questionFr": "Comment dit-on « Petit-déjeuner » en somali ?",
+        "correctAnswer": "Quraac",
+        "options": [
+          "Shaah",
+          "Canjeero iyo shaah",
+          "Qado",
+          "Quraac"
+        ],
+        "explain": "\"Quraac\" = Breakfast.",
+        "explainFr": "« Quraac » = Petit-déjeuner."
+      },
+      {
+        "id": "so-k6a4-q19",
+        "type": "type-answer",
+        "question": "Type \"Dinner\" in Somali",
+        "questionFr": "Écris « Dîner » en somali",
+        "correctAnswer": "Casho",
+        "explain": "\"Casho\" = Dinner.",
+        "explainFr": "« Casho » = Dîner."
+      },
+      {
+        "id": "so-k6a4-q20",
+        "type": "type-answer",
+        "question": "Type \"Breakfast\" in Somali",
+        "questionFr": "Écris « Petit-déjeuner » en somali",
+        "correctAnswer": "Quraac",
+        "explain": "\"Quraac\" = Breakfast.",
+        "explainFr": "« Quraac » = Petit-déjeuner."
+      }
+    ]
+  },
+  {
+    "id": "so-k6a-5",
+    "stageId": "somali-stage-6",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the kitchen chest",
+    "titleFr": "Révision : le coffre de la cuisine",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "so-k6a5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pour\" in Somali?",
+        "questionFr": "Comment dit-on « Verse » en somali ?",
+        "correctAnswer": "Shub",
+        "options": [
+          "Walaaq",
+          "Dabka",
+          "Dheri",
+          "Shub"
+        ],
+        "explain": "\"Shub\" = Pour.",
+        "explainFr": "« Shub » = Verse."
+      },
+      {
+        "id": "so-k6a5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am thirsty\" in Somali?",
+        "questionFr": "Comment dit-on « J'ai soif » en somali ?",
+        "correctAnswer": "Waan harraadsanahay",
+        "options": [
+          "Waan dhergay",
+          "Waan harraadsanahay",
+          "Cab",
+          "Waan gaajaysanahay"
+        ],
+        "explain": "\"Waan harraadsanahay\" = I am thirsty.",
+        "explainFr": "« Waan harraadsanahay » = J'ai soif."
+      },
+      {
+        "id": "so-k6a5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sambuusi pastry\" in Somali?",
+        "questionFr": "Comment dit-on « Sambuusi » en somali ?",
+        "correctAnswer": "Sambuusi",
+        "options": [
+          "Muufo",
+          "Canjeero",
+          "Sambuusi",
+          "Digaag"
+        ],
+        "explain": "\"Sambuusi\" = fried triangle pastries filled with spiced meat, loved in Ramadan.",
+        "explainFr": "« Sambuusi » = beignets triangulaires frits farcis de viande épicée, aimés pendant le Ramadan."
+      },
+      {
+        "id": "so-k6a5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am hungry\" in Somali?",
+        "questionFr": "Comment dit-on « J'ai faim » en somali ?",
+        "correctAnswer": "Waan gaajaysanahay",
+        "options": [
+          "Waan gaajaysanahay",
+          "Gaajo",
+          "Waan dhergay",
+          "Cun"
+        ],
+        "explain": "\"Gaajo\" = hunger: \"waan gaajaysanahay\" = I am hungry.",
+        "explainFr": "« Gaajo » = la faim : « waan gaajaysanahay » = j'ai faim."
+      },
+      {
+        "id": "so-k6a5-q5",
+        "type": "multiple-choice",
+        "question": "Hodan asks: \"Qadadu waa diyaar! Shan baan nahay.\" Give the right number.",
+        "questionFr": "Hodan demande : « Qadadu waa diyaar! Shan baan nahay. » Donne le bon nombre.",
+        "correctAnswer": "5",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "explain": "Lunch is ready! Five plates.",
+        "explainFr": "Le déjeuner est prêt ! Cinq assiettes.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Qadadu waa diyaar! Shan baan nahay.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "so-k6a5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Qado\" mean?",
+        "questionFr": "Que veut dire « Qado » ?",
+        "correctAnswer": "Lunch",
+        "options": [
+          "Tea",
+          "Dinner",
+          "Canjeero and tea",
+          "Lunch"
+        ],
+        "correctAnswerFr": "Déjeuner",
+        "optionsFr": [
+          "Thé",
+          "Dîner",
+          "Canjeero et thé",
+          "Déjeuner"
+        ],
+        "explain": "\"Qado\" = the midday meal, the big meal of the day (often rice and meat).",
+        "explainFr": "« Qado » = le repas de midi, le grand repas du jour (souvent riz et viande)."
+      },
+      {
+        "id": "so-k6a5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cook\" in Somali?",
+        "questionFr": "Comment dit-on « Cuisine » en somali ?",
+        "correctAnswer": "Karis",
+        "options": [
+          "Dheri",
+          "Karis",
+          "Miiska dushiisa",
+          "Walaaq"
+        ],
+        "explain": "\"Karis\" = cook: \"aan karinno\" = let us cook.",
+        "explainFr": "« Karis » = cuisine : « aan karinno » = cuisinons."
+      },
+      {
+        "id": "so-k6a5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Cun\" mean?",
+        "questionFr": "Que veut dire « Cun » ?",
+        "correctAnswer": "Eat",
+        "options": [
+          "I am hungry",
+          "I am thirsty",
+          "Eat",
+          "Drink"
+        ],
+        "correctAnswerFr": "Mange",
+        "optionsFr": [
+          "J'ai faim",
+          "J'ai soif",
+          "Mange",
+          "Bois"
+        ],
+        "explain": "\"Cun\" = Eat.",
+        "explainFr": "« Cun » = Mange."
+      },
+      {
+        "id": "so-k6a5-q9",
+        "type": "multiple-choice",
+        "question": "Do what Hodan asks: \"Hilibka i keen.\"",
+        "questionFr": "Fais ce que demande Hodan : « Hilibka i keen. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Hilib\" = meat: bring the food.",
+        "explainFr": "« Hilib » = viande : apporte le repas.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Hilibka i keen.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "so-k6a5-q10",
+        "type": "type-answer",
+        "question": "Type \"Muufo bread\" in Somali",
+        "questionFr": "Écris « Pain muufo » en somali",
+        "correctAnswer": "Muufo",
+        "explain": "\"Muufo\" = Muufo bread.",
+        "explainFr": "« Muufo » = Pain muufo."
+      },
+      {
+        "id": "so-k6a5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chicken\" in Somali?",
+        "questionFr": "Comment dit-on « Poulet » en somali ?",
+        "correctAnswer": "Digaag",
+        "options": [
+          "Muufo",
+          "Hilib ari",
+          "Basal",
+          "Digaag"
+        ],
+        "explain": "\"Digaag\" = Chicken.",
+        "explainFr": "« Digaag » = Poulet."
+      },
+      {
+        "id": "so-k6a5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dinner\" in Somali?",
+        "questionFr": "Comment dit-on « Dîner » en somali ?",
+        "correctAnswer": "Casho",
+        "options": [
+          "Qado",
+          "Canjeero iyo shaah",
+          "Casho",
+          "Shaah"
+        ],
+        "explain": "\"Casho\" = Dinner.",
+        "explainFr": "« Casho » = Dîner."
+      },
+      {
+        "id": "so-k6a5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Casho\" mean?",
+        "questionFr": "Que veut dire « Casho » ?",
+        "correctAnswer": "Dinner",
+        "options": [
+          "Breakfast",
+          "Let's eat",
+          "Lunch",
+          "Dinner"
+        ],
+        "correctAnswerFr": "Dîner",
+        "optionsFr": [
+          "Petit-déjeuner",
+          "Mangeons",
+          "Déjeuner",
+          "Dîner"
+        ],
+        "explain": "\"Casho\" = Dinner.",
+        "explainFr": "« Casho » = Dîner."
+      },
+      {
+        "id": "so-k6a5-q14",
+        "type": "multiple-choice",
+        "question": "Do what Cabdi asks: \"Waan harraadsanahay. Biyo i keen.\"",
+        "questionFr": "Fais ce que demande Cabdi : « Waan harraadsanahay. Biyo i keen. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "\"Waan harraadsanahay\" = I am thirsty.",
+        "explainFr": "« Waan harraadsanahay » = j'ai soif.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Waan harraadsanahay. Biyo i keen.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "so-k6a5-q15",
+        "type": "multiple-choice",
+        "question": "Hodan asks: \"Saddex baan nahay. Saddex saxan i keen.\" Give the right number.",
+        "questionFr": "Hodan demande : « Saddex baan nahay. Saddex saxan i keen. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three people, three plates (\"saddex saxan\").",
+        "explainFr": "Trois personnes, trois assiettes (« saddex saxan »).",
+        "act": {
+          "scene": "kitchen",
+          "line": "Saddex baan nahay. Saddex saxan i keen.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "so-k6a5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Drink\" in Somali?",
+        "questionFr": "Comment dit-on « Bois » en somali ?",
+        "correctAnswer": "Cab",
+        "options": [
+          "Cun",
+          "Waan gaajaysanahay",
+          "Gaajo",
+          "Cab"
+        ],
+        "explain": "\"Cab\" = Drink.",
+        "explainFr": "« Cab » = Bois."
+      },
+      {
+        "id": "so-k6a5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Karis\" mean?",
+        "questionFr": "Que veut dire « Karis » ?",
+        "correctAnswer": "Cook",
+        "options": [
+          "Pour",
+          "Cooking pot",
+          "On the table",
+          "Cook"
+        ],
+        "correctAnswerFr": "Cuisine",
+        "optionsFr": [
+          "Verse",
+          "Marmite",
+          "Sur la table",
+          "Cuisine"
+        ],
+        "explain": "\"Karis\" = cook: \"aan karinno\" = let us cook.",
+        "explainFr": "« Karis » = cuisine : « aan karinno » = cuisinons."
+      },
+      {
+        "id": "so-k6a5-q18",
+        "type": "type-answer",
+        "question": "Type \"Dinner\" in Somali",
+        "questionFr": "Écris « Dîner » en somali",
+        "correctAnswer": "Casho",
+        "explain": "\"Casho\" = Dinner.",
+        "explainFr": "« Casho » = Dîner."
+      },
+      {
+        "id": "so-k6a5-q19",
+        "type": "type-answer",
+        "question": "Type \"Sambuusi pastry\" in Somali",
+        "questionFr": "Écris « Sambuusi » en somali",
+        "correctAnswer": "Sambuusi",
+        "explain": "\"Sambuusi\" = fried triangle pastries filled with spiced meat, loved in Ramadan.",
+        "explainFr": "« Sambuusi » = beignets triangulaires frits farcis de viande épicée, aimés pendant le Ramadan."
+      },
+      {
+        "id": "so-k6a5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Shub\" mean?",
+        "questionFr": "Que veut dire « Shub » ?",
+        "correctAnswer": "Pour",
+        "options": [
+          "Stir",
+          "The fire",
+          "Cooking pot",
+          "Pour"
+        ],
+        "correctAnswerFr": "Verse",
+        "optionsFr": [
+          "Remue",
+          "Le feu",
+          "Marmite",
+          "Verse"
+        ],
+        "explain": "\"Shub\" = Pour.",
+        "explainFr": "« Shub » = Verse."
+      }
+    ]
+  },
+  {
+    "id": "so-k6a-6",
+    "stageId": "somali-stage-6",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Friday family dinner",
+    "titleFr": "Le dîner du vendredi",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "so-k6a6-q1",
+        "type": "multiple-choice",
+        "question": "Friday: the whole family comes. Hooyo: \"Maanta bariis iskukaris baan karinaynaa!\" What will you cook?",
+        "questionFr": "Vendredi : toute la famille vient. Hooyo : « Maanta bariis iskukaris baan karinaynaa ! » Que cuisinez-vous ?",
+        "correctAnswer": "Spiced rice",
+        "options": [
+          "Spiced rice",
+          "Bread and tea",
+          "Only meat",
+          "Canjeero"
+        ],
+        "correctAnswerFr": "Du riz épicé",
+        "optionsFr": [
+          "Du riz épicé",
+          "Du pain et du thé",
+          "Seulement de la viande",
+          "Du canjeero"
+        ]
+      },
+      {
+        "id": "so-k6a6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Shub\" mean?",
+        "questionFr": "Que veut dire « Shub » ?",
+        "correctAnswer": "Pour",
+        "options": [
+          "Stir",
+          "The fire",
+          "Cooking pot",
+          "Pour"
+        ],
+        "correctAnswerFr": "Verse",
+        "optionsFr": [
+          "Remue",
+          "Le feu",
+          "Marmite",
+          "Verse"
+        ],
+        "explain": "\"Shub\" = Pour.",
+        "explainFr": "« Shub » = Verse."
+      },
+      {
+        "id": "so-k6a6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Dabka\" mean?",
+        "questionFr": "Que veut dire « Dabka » ?",
+        "correctAnswer": "The fire",
+        "options": [
+          "On the table",
+          "The fire",
+          "Cooking pot",
+          "Cook"
+        ],
+        "correctAnswerFr": "Le feu",
+        "optionsFr": [
+          "Sur la table",
+          "Le feu",
+          "Marmite",
+          "Cuisine"
+        ],
+        "explain": "\"Dabka\" = The fire.",
+        "explainFr": "« Dabka » = Le feu."
+      },
+      {
+        "id": "so-k6a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Hodan says: \"Xaabada dabka geli.\"",
+        "questionFr": "Fais ce que dit Hodan : « Xaabada dabka geli. »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the fire",
+          "Put the firewood on the table",
+          "Put the pepper in the fire",
+          "Put the plates in the soup"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans le feu",
+          "Mets le bois sur la table",
+          "Mets le piment dans le feu",
+          "Mets les assiettes dans la soupe"
+        ],
+        "explain": "Wood in the fire.",
+        "explainFr": "Du bois dans le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Xaabada dabka geli.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "so-k6a6-q5",
+        "type": "type-answer",
+        "question": "Type \"Sambuusi pastry\" in Somali",
+        "questionFr": "Écris « Sambuusi » en somali",
+        "correctAnswer": "Sambuusi",
+        "explain": "\"Sambuusi\" = fried triangle pastries filled with spiced meat, loved in Ramadan.",
+        "explainFr": "« Sambuusi » = beignets triangulaires frits farcis de viande épicée, aimés pendant le Ramadan."
+      },
+      {
+        "id": "so-k6a6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sambuusi pastry\" in Somali?",
+        "questionFr": "Comment dit-on « Sambuusi » en somali ?",
+        "correctAnswer": "Sambuusi",
+        "options": [
+          "Muufo",
+          "Canjeero",
+          "Sambuusi",
+          "Digaag"
+        ],
+        "explain": "\"Sambuusi\" = fried triangle pastries filled with spiced meat, loved in Ramadan.",
+        "explainFr": "« Sambuusi » = beignets triangulaires frits farcis de viande épicée, aimés pendant le Ramadan."
+      },
+      {
+        "id": "so-k6a6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Hodan says: \"Basbaaska dheriga geli.\"",
+        "questionFr": "Fais ce que dit Hodan : « Basbaaska dheriga geli. »",
+        "correctAnswer": "Put the pepper in the soup",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the salt in the fire",
+          "Put the pepper in the soup",
+          "Put the pepper on the table"
+        ],
+        "correctAnswerFr": "Mets le piment dans la soupe",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le sel dans le feu",
+          "Mets le piment dans la soupe",
+          "Mets le piment sur la table"
+        ],
+        "explain": "Pepper into the pot.",
+        "explainFr": "Le piment dans la marmite.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Basbaaska dheriga geli.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "so-k6a6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Walaaq\" mean?",
+        "questionFr": "Que veut dire « Walaaq » ?",
+        "correctAnswer": "Stir",
+        "options": [
+          "The fire",
+          "Stir",
+          "On the table",
+          "Cooking pot"
+        ],
+        "correctAnswerFr": "Remue",
+        "optionsFr": [
+          "Le feu",
+          "Remue",
+          "Sur la table",
+          "Marmite"
+        ],
+        "explain": "\"Walaaq\" = Stir.",
+        "explainFr": "« Walaaq » = Remue."
+      },
+      {
+        "id": "so-k6a6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eat\" in Somali?",
+        "questionFr": "Comment dit-on « Mange » en somali ?",
+        "correctAnswer": "Cun",
+        "options": [
+          "Cun",
+          "Waan dhergay",
+          "Gaajo",
+          "Waan harraadsanahay"
+        ],
+        "explain": "\"Cun\" = Eat.",
+        "explainFr": "« Cun » = Mange."
+      },
+      {
+        "id": "so-k6a6-q10",
+        "type": "multiple-choice",
+        "question": "Hodan asks: \"Lix baan nahay. Lix saxan i keen.\" Give the right number.",
+        "questionFr": "Hodan demande : « Lix baan nahay. Lix saxan i keen. » Donne le bon nombre.",
+        "correctAnswer": "6",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "explain": "Six of us.",
+        "explainFr": "Nous sommes six.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Lix baan nahay. Lix saxan i keen.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "so-k6a6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Canjeero iyo shaah\" mean?",
+        "questionFr": "Que veut dire « Canjeero iyo shaah » ?",
+        "correctAnswer": "Canjeero and tea",
+        "options": [
+          "Breakfast",
+          "Canjeero and tea",
+          "Let's eat",
+          "Dinner"
+        ],
+        "correctAnswerFr": "Canjeero et thé",
+        "optionsFr": [
+          "Petit-déjeuner",
+          "Canjeero et thé",
+          "Mangeons",
+          "Dîner"
+        ],
+        "explain": "\"Shaah\" = tea, boiled with milk, sugar, cardamom and ginger.",
+        "explainFr": "« Shaah » = le thé, bouilli avec du lait, du sucre, de la cardamome et du gingembre."
+      },
+      {
+        "id": "so-k6a6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Muufo bread\" in Somali?",
+        "questionFr": "Comment dit-on « Pain muufo » en somali ?",
+        "correctAnswer": "Muufo",
+        "options": [
+          "Basal",
+          "Muufo",
+          "Hilib ari",
+          "Sambuusi"
+        ],
+        "explain": "\"Muufo\" = Muufo bread.",
+        "explainFr": "« Muufo » = Pain muufo."
+      },
+      {
+        "id": "so-k6a6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Hodan asks: \"Cuntadu way bislaatay. Keen.\"",
+        "questionFr": "Fais ce que demande Hodan : « Cuntadu way bislaatay. Keen. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "Bring the food.",
+        "explainFr": "Apporte le repas.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Cuntadu way bislaatay. Keen.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "so-k6a6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Shaah\" mean?",
+        "questionFr": "Que veut dire « Shaah » ?",
+        "correctAnswer": "Tea",
+        "options": [
+          "Lunch",
+          "Let's eat",
+          "Tea",
+          "Breakfast"
+        ],
+        "correctAnswerFr": "Thé",
+        "optionsFr": [
+          "Déjeuner",
+          "Mangeons",
+          "Thé",
+          "Petit-déjeuner"
+        ],
+        "explain": "\"Shaah\" = Tea.",
+        "explainFr": "« Shaah » = Thé."
+      },
+      {
+        "id": "so-k6a6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Hilib ari\" mean?",
+        "questionFr": "Que veut dire « Hilib ari » ?",
+        "correctAnswer": "Goat meat",
+        "options": [
+          "Onion",
+          "Muufo bread",
+          "Sambuusi pastry",
+          "Goat meat"
+        ],
+        "correctAnswerFr": "Viande de chèvre",
+        "optionsFr": [
+          "Oignon",
+          "Pain muufo",
+          "Sambuusi",
+          "Viande de chèvre"
+        ],
+        "explain": "\"Hilib ari\" = goat meat: cooked for guests and feasts.",
+        "explainFr": "« Hilib ari » = viande de chèvre : cuisinée pour les invités et les fêtes."
+      },
+      {
+        "id": "so-k6a6-q16",
+        "type": "multiple-choice",
+        "question": "After the meal Awoowe says \"Waan dhergay, alxamdulillaah!\" What does it mean?",
+        "questionFr": "Après le repas Awoowe dit « Waan dhergay, alxamdulillaah ! » Que veut-il dire ?",
+        "correctAnswer": "I am full, praise God",
+        "options": [
+          "I am full, praise God",
+          "I am hungry",
+          "I am tired",
+          "I am sick"
+        ],
+        "correctAnswerFr": "J'ai assez mangé, Dieu merci",
+        "optionsFr": [
+          "J'ai assez mangé, Dieu merci",
+          "J'ai faim",
+          "Je suis fatigué",
+          "Je suis malade"
+        ]
+      },
+      {
+        "id": "so-k6a6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tea\" in Somali?",
+        "questionFr": "Comment dit-on « Thé » en somali ?",
+        "correctAnswer": "Shaah",
+        "options": [
+          "Aan wax cunno",
+          "Casho",
+          "Qado",
+          "Shaah"
+        ],
+        "explain": "\"Shaah\" = Tea.",
+        "explainFr": "« Shaah » = Thé."
+      },
+      {
+        "id": "so-k6a6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Goat meat\" in Somali?",
+        "questionFr": "Comment dit-on « Viande de chèvre » en somali ?",
+        "correctAnswer": "Hilib ari",
+        "options": [
+          "Muufo",
+          "Digaag",
+          "Basal",
+          "Hilib ari"
+        ],
+        "explain": "\"Hilib ari\" = goat meat: cooked for guests and feasts.",
+        "explainFr": "« Hilib ari » = viande de chèvre : cuisinée pour les invités et les fêtes."
+      },
+      {
+        "id": "so-k6a6-q19",
+        "type": "type-answer",
+        "question": "Type \"Dinner\" in Somali",
+        "questionFr": "Écris « Dîner » en somali",
+        "correctAnswer": "Casho",
+        "explain": "\"Casho\" = Dinner.",
+        "explainFr": "« Casho » = Dîner."
+      },
+      {
+        "id": "so-k6a6-q20",
+        "type": "type-answer",
+        "question": "Type \"Muufo bread\" in Somali",
+        "questionFr": "Écris « Pain muufo » en somali",
+        "correctAnswer": "Muufo",
+        "explain": "\"Muufo\" = Muufo bread.",
+        "explainFr": "« Muufo » = Pain muufo."
+      }
+    ]
+  },
+  {
+    "id": "so-k6a-7",
+    "stageId": "somali-stage-6",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Hooyo's cooking test",
+    "titleFr": "L'épreuve de cuisine de Hooyo",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "so-k6a7-q1",
+        "type": "multiple-choice",
+        "question": "Do what Hodan says: \"Isku day! Cusbada dheriga ku shub.\"",
+        "questionFr": "Fais ce que dit Hodan : « Isku day! Cusbada dheriga ku shub. »",
+        "correctAnswer": "Put the salt in the soup",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the salt in the soup",
+          "Put the salt on the table",
+          "Put the pepper in the fire"
+        ],
+        "correctAnswerFr": "Mets le sel dans la soupe",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le sel dans la soupe",
+          "Mets le sel sur la table",
+          "Mets le piment dans le feu"
+        ],
+        "explain": "Hooyo's test (isku day = try): salt into the pot.",
+        "explainFr": "L'épreuve de Hooyo (isku day = essaie) : le sel dans la marmite.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Isku day! Cusbada dheriga ku shub.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "so-k6a7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Miiska dushiisa\" mean?",
+        "questionFr": "Que veut dire « Miiska dushiisa » ?",
+        "correctAnswer": "On the table",
+        "options": [
+          "Stir",
+          "Cooking pot",
+          "On the table",
+          "Pour"
+        ],
+        "correctAnswerFr": "Sur la table",
+        "optionsFr": [
+          "Remue",
+          "Marmite",
+          "Sur la table",
+          "Verse"
+        ],
+        "explain": "\"Miiska dushiisa\" = On the table.",
+        "explainFr": "« Miiska dushiisa » = Sur la table."
+      },
+      {
+        "id": "so-k6a7-m2",
+        "type": "multiple-choice",
+        "question": "Someone walks past while you eat. Somali custom: what do you say?",
+        "questionFr": "Quelqu'un passe pendant que tu manges. La coutume somalie : que dis-tu ?",
+        "correctAnswer": "Kaalay wax cun",
+        "options": [
+          "Kaalay wax cun",
+          "Guriga tag",
+          "Waan dhergay",
+          "Nabad gelyo"
+        ],
+        "explain": "You invite a passer-by to share the food; a guest is always welcome at the plate.",
+        "explainFr": "On invite un passant à partager le repas ; un invité est toujours le bienvenu au plat."
+      },
+      {
+        "id": "so-k6a7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Onion\" in Somali?",
+        "questionFr": "Comment dit-on « Oignon » en somali ?",
+        "correctAnswer": "Basal",
+        "options": [
+          "Sambuusi",
+          "Hilib ari",
+          "Digaag",
+          "Basal"
+        ],
+        "explain": "\"Basal\" = Onion.",
+        "explainFr": "« Basal » = Oignon."
+      },
+      {
+        "id": "so-k6a7-m4",
+        "type": "multiple-choice",
+        "question": "Hodan asks: \"Lix baan nahay. Lix saxan i keen.\" Give the right number.",
+        "questionFr": "Hodan demande : « Lix baan nahay. Lix saxan i keen. » Donne le bon nombre.",
+        "correctAnswer": "6",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "explain": "Six of us.",
+        "explainFr": "Nous sommes six.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Lix baan nahay. Lix saxan i keen.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "so-k6a7-m5",
+        "type": "multiple-choice",
+        "question": "Fried triangles filled with spiced meat. What are they?",
+        "questionFr": "Des triangles frits farcis de viande épicée. Qu'est-ce que c'est ?",
+        "correctAnswer": "Sambuusi",
+        "options": [
+          "Sambuusi",
+          "Muufo",
+          "Canjeero",
+          "Bariis"
+        ]
+      },
+      {
+        "id": "so-k6a7-m6",
+        "type": "multiple-choice",
+        "question": "Do what Hodan says: \"Basbaaska dheriga geli.\"",
+        "questionFr": "Fais ce que dit Hodan : « Basbaaska dheriga geli. »",
+        "correctAnswer": "Put the pepper in the soup",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the salt in the fire",
+          "Put the pepper in the soup",
+          "Put the pepper on the table"
+        ],
+        "correctAnswerFr": "Mets le piment dans la soupe",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le sel dans le feu",
+          "Mets le piment dans la soupe",
+          "Mets le piment sur la table"
+        ],
+        "explain": "Pepper into the pot.",
+        "explainFr": "Le piment dans la marmite.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Basbaaska dheriga geli.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "so-k6a7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Breakfast\" in Somali?",
+        "questionFr": "Comment dit-on « Petit-déjeuner » en somali ?",
+        "correctAnswer": "Quraac",
+        "options": [
+          "Shaah",
+          "Canjeero iyo shaah",
+          "Qado",
+          "Quraac"
+        ],
+        "explain": "\"Quraac\" = Breakfast.",
+        "explainFr": "« Quraac » = Petit-déjeuner."
+      },
+      {
+        "id": "so-k6a7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stir\" in Somali?",
+        "questionFr": "Comment dit-on « Remue » en somali ?",
+        "correctAnswer": "Walaaq",
+        "options": [
+          "Shub",
+          "Karis",
+          "Dheri",
+          "Walaaq"
+        ],
+        "explain": "\"Walaaq\" = Stir.",
+        "explainFr": "« Walaaq » = Remue."
+      },
+      {
+        "id": "so-k6a7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Cun\" mean?",
+        "questionFr": "Que veut dire « Cun » ?",
+        "correctAnswer": "Eat",
+        "options": [
+          "I am hungry",
+          "I am thirsty",
+          "Eat",
+          "Drink"
+        ],
+        "correctAnswerFr": "Mange",
+        "optionsFr": [
+          "J'ai faim",
+          "J'ai soif",
+          "Mange",
+          "Bois"
+        ],
+        "explain": "\"Cun\" = Eat.",
+        "explainFr": "« Cun » = Mange."
+      },
+      {
+        "id": "so-k6a7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eat\" in Somali?",
+        "questionFr": "Comment dit-on « Mange » en somali ?",
+        "correctAnswer": "Cun",
+        "options": [
+          "Cun",
+          "Waan dhergay",
+          "Gaajo",
+          "Waan harraadsanahay"
+        ],
+        "explain": "\"Cun\" = Eat.",
+        "explainFr": "« Cun » = Mange."
+      },
+      {
+        "id": "so-k6a7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Canjeero and tea\" in Somali?",
+        "questionFr": "Comment dit-on « Canjeero et thé » en somali ?",
+        "correctAnswer": "Canjeero iyo shaah",
+        "options": [
+          "Canjeero iyo shaah",
+          "Shaah",
+          "Casho",
+          "Qado"
+        ],
+        "explain": "\"Shaah\" = tea, boiled with milk, sugar, cardamom and ginger.",
+        "explainFr": "« Shaah » = le thé, bouilli avec du lait, du sucre, de la cardamome et du gingembre."
+      },
+      {
+        "id": "so-k6a7-m12",
+        "type": "type-answer",
+        "question": "Type \"Cook\" in Somali",
+        "questionFr": "Écris « Cuisine » en somali",
+        "correctAnswer": "Karis",
+        "explain": "\"Karis\" = cook: \"aan karinno\" = let us cook.",
+        "explainFr": "« Karis » = cuisine : « aan karinno » = cuisinons."
+      },
+      {
+        "id": "so-k6a7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Canjeero\" mean?",
+        "questionFr": "Que veut dire « Canjeero » ?",
+        "correctAnswer": "Canjeero flatbread",
+        "options": [
+          "Chicken",
+          "Muufo bread",
+          "Canjeero flatbread",
+          "Goat meat"
+        ],
+        "correctAnswerFr": "Galette canjeero",
+        "optionsFr": [
+          "Poulet",
+          "Pain muufo",
+          "Galette canjeero",
+          "Viande de chèvre"
+        ],
+        "explain": "\"Canjeero\" = the thin, spongy, slightly sour pancake eaten at breakfast, cooked on a flat pan.",
+        "explainFr": "« Canjeero » = la crêpe fine, spongieuse et un peu aigre du petit-déjeuner, cuite sur une plaque."
+      },
+      {
+        "id": "so-k6a7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"Gaajo\" mean?",
+        "questionFr": "Que veut dire « Gaajo » ?",
+        "correctAnswer": "Hunger",
+        "options": [
+          "Hunger",
+          "I am thirsty",
+          "Drink",
+          "Eat"
+        ],
+        "correctAnswerFr": "Faim",
+        "optionsFr": [
+          "Faim",
+          "J'ai soif",
+          "Bois",
+          "Mange"
+        ],
+        "explain": "\"Gaajo\" = Hunger.",
+        "explainFr": "« Gaajo » = Faim."
+      },
+      {
+        "id": "so-k6a7-m15",
+        "type": "multiple-choice",
+        "question": "Early morning, Hodan has canjeero and tea. Which meal is it?",
+        "questionFr": "Tôt le matin, Hodan prend du canjeero et du thé. Quel repas ?",
+        "correctAnswer": "Quraac",
+        "options": [
+          "Quraac",
+          "Qado",
+          "Casho",
+          "Mahadsanid"
+        ]
+      },
+      {
+        "id": "so-k6a7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am thirsty\" in Somali?",
+        "questionFr": "Comment dit-on « J'ai soif » en somali ?",
+        "correctAnswer": "Waan harraadsanahay",
+        "options": [
+          "Waan dhergay",
+          "Waan harraadsanahay",
+          "Cab",
+          "Waan gaajaysanahay"
+        ],
+        "explain": "\"Waan harraadsanahay\" = I am thirsty.",
+        "explainFr": "« Waan harraadsanahay » = J'ai soif."
+      },
+      {
+        "id": "so-k6a7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Muufo\" mean?",
+        "questionFr": "Que veut dire « Muufo » ?",
+        "correctAnswer": "Muufo bread",
+        "options": [
+          "Muufo bread",
+          "Goat meat",
+          "Onion",
+          "Sambuusi pastry"
+        ],
+        "correctAnswerFr": "Pain muufo",
+        "optionsFr": [
+          "Pain muufo",
+          "Viande de chèvre",
+          "Oignon",
+          "Sambuusi"
+        ],
+        "explain": "\"Muufo\" = Muufo bread.",
+        "explainFr": "« Muufo » = Pain muufo."
+      },
+      {
+        "id": "so-k6a7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Karis\" mean?",
+        "questionFr": "Que veut dire « Karis » ?",
+        "correctAnswer": "Cook",
+        "options": [
+          "Pour",
+          "Cooking pot",
+          "On the table",
+          "Cook"
+        ],
+        "correctAnswerFr": "Cuisine",
+        "optionsFr": [
+          "Verse",
+          "Marmite",
+          "Sur la table",
+          "Cuisine"
+        ],
+        "explain": "\"Karis\" = cook: \"aan karinno\" = let us cook.",
+        "explainFr": "« Karis » = cuisine : « aan karinno » = cuisinons."
+      },
+      {
+        "id": "so-k6a7-q20",
+        "type": "multiple-choice",
+        "question": "Hooyo tastes: \"Cunto karinta waad taqaannaa!\" What does she say?",
+        "questionFr": "Hooyo goûte : « Cunto karinta waad taqaannaa ! » Que dit-elle ?",
+        "correctAnswer": "You know how to cook!",
+        "options": [
+          "You know how to cook!",
+          "You know how to trade!",
+          "You know how to drum!",
+          "You are a guest!"
+        ],
+        "correctAnswerFr": "Tu sais cuisiner !",
+        "optionsFr": [
+          "Tu sais cuisiner !",
+          "Tu sais faire du commerce !",
+          "Tu sais jouer du tambour !",
+          "Tu es un invité !"
+        ],
+        "explain": "\"Cunto karis\" = cooking food: your title for this stage!",
+        "explainFr": "« Cunto karis » = la cuisine : ton titre !",
+        "talk": {
+          "who": "ada",
+          "line": "Si fiican baad u samaysay! Cunto karinta waad taqaannaa!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "so-k6b-1",
+    "stageId": "somali-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Toos! Waa subax: waking up",
+    "titleFr": "Toos ! Waa subax : le réveil",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "so-k6b1-q1",
+        "type": "multiple-choice",
+        "question": "Hooyo knocks: \"Hodan, toos! Waa subax!\" What does she want?",
+        "questionFr": "Hooyo frappe : « Hodan, toos ! Waa subax ! » Que veut-elle ?",
+        "correctAnswer": "Hodan to wake up",
+        "options": [
+          "Hodan to wake up",
+          "Hodan to sleep",
+          "Hodan to cook",
+          "Hodan to leave"
+        ],
+        "correctAnswerFr": "Que Hodan se réveille",
+        "optionsFr": [
+          "Que Hodan se réveille",
+          "Que Hodan dorme",
+          "Que Hodan cuisine",
+          "Que Hodan parte"
+        ]
+      },
+      {
+        "id": "so-k6b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Toos\" mean?",
+        "questionFr": "Que veut dire « Toos » ?",
+        "correctAnswer": "Wake up, get up",
+        "options": [
+          "Wake up, get up",
+          "Light, lamp",
+          "Open the door",
+          "Put out the light"
+        ],
+        "correctAnswerFr": "Réveille-toi",
+        "optionsFr": [
+          "Réveille-toi",
+          "Lumière, lampe",
+          "Ouvre la porte",
+          "Éteins la lumière"
+        ],
+        "explain": "\"Toos\" = Wake up, get up.",
+        "explainFr": "« Toos » = Réveille-toi."
+      },
+      {
+        "id": "so-k6b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Waa subax\" mean?",
+        "questionFr": "Que veut dire « Waa subax » ?",
+        "correctAnswer": "It is morning",
+        "options": [
+          "It is morning",
+          "Door",
+          "Open the door",
+          "Wake up, get up"
+        ],
+        "correctAnswerFr": "C'est le matin",
+        "optionsFr": [
+          "C'est le matin",
+          "Porte",
+          "Ouvre la porte",
+          "Réveille-toi"
+        ],
+        "explain": "\"Waa subax\" = It is morning.",
+        "explainFr": "« Waa subax » = C'est le matin."
+      },
+      {
+        "id": "so-k6b1-q4",
+        "type": "multiple-choice",
+        "question": "Hodan asks you to do something. Tap it in her room.",
+        "questionFr": "Hodan te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "It is morning: put out the light.",
+        "explainFr": "C'est le matin : éteins la lumière.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Waa subax. Dami nalka."
+        }
+      },
+      {
+        "id": "so-k6b1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Nal\" mean?",
+        "questionFr": "Que veut dire « Nal » ?",
+        "correctAnswer": "Light, lamp",
+        "options": [
+          "Light, lamp",
+          "Wake up, get up",
+          "Put out the light",
+          "It is morning"
+        ],
+        "correctAnswerFr": "Lumière, lampe",
+        "optionsFr": [
+          "Lumière, lampe",
+          "Réveille-toi",
+          "Éteins la lumière",
+          "C'est le matin"
+        ],
+        "explain": "\"Nal\" = Light, lamp.",
+        "explainFr": "« Nal » = Lumière, lampe."
+      },
+      {
+        "id": "so-k6b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Dami nalka\" mean?",
+        "questionFr": "Que veut dire « Dami nalka » ?",
+        "correctAnswer": "Put out the light",
+        "options": [
+          "Door",
+          "Put out the light",
+          "Light, lamp",
+          "Wake up, get up"
+        ],
+        "correctAnswerFr": "Éteins la lumière",
+        "optionsFr": [
+          "Porte",
+          "Éteins la lumière",
+          "Lumière, lampe",
+          "Réveille-toi"
+        ],
+        "explain": "\"Dami nalka\" = Put out the light.",
+        "explainFr": "« Dami nalka » = Éteins la lumière."
+      },
+      {
+        "id": "so-k6b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Fur albaabka\" mean?",
+        "questionFr": "Que veut dire « Fur albaabka » ?",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Put out the light",
+          "It is morning",
+          "Open the door",
+          "Wake up, get up"
+        ],
+        "correctAnswerFr": "Ouvre la porte",
+        "optionsFr": [
+          "Éteins la lumière",
+          "C'est le matin",
+          "Ouvre la porte",
+          "Réveille-toi"
+        ],
+        "explain": "\"Fur albaabka\" = Open the door.",
+        "explainFr": "« Fur albaabka » = Ouvre la porte."
+      },
+      {
+        "id": "so-k6b1-q8",
+        "type": "multiple-choice",
+        "question": "Hodan asks you to do something. Tap it in her room.",
+        "questionFr": "Hodan te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "Open the door for the morning air.",
+        "explainFr": "Ouvre la porte pour l'air du matin.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "off"
+          },
+          "line": "Fadlan, fur albaabka."
+        }
+      },
+      {
+        "id": "so-k6b1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Albaab\" mean?",
+        "questionFr": "Que veut dire « Albaab » ?",
+        "correctAnswer": "Door",
+        "options": [
+          "Wake up, get up",
+          "Door",
+          "It is morning",
+          "Open the door"
+        ],
+        "correctAnswerFr": "Porte",
+        "optionsFr": [
+          "Réveille-toi",
+          "Porte",
+          "C'est le matin",
+          "Ouvre la porte"
+        ],
+        "explain": "\"Albaab\" = Door.",
+        "explainFr": "« Albaab » = Porte."
+      },
+      {
+        "id": "so-k6b1-q10",
+        "type": "type-answer",
+        "question": "Type \"Light, lamp\" in Somali",
+        "questionFr": "Écris « Lumière, lampe » en somali",
+        "correctAnswer": "Nal",
+        "explain": "\"Nal\" = Light, lamp.",
+        "explainFr": "« Nal » = Lumière, lampe."
+      },
+      {
+        "id": "so-k6b1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Open the door\" in Somali?",
+        "questionFr": "Comment dit-on « Ouvre la porte » en somali ?",
+        "correctAnswer": "Fur albaabka",
+        "options": [
+          "Fur albaabka",
+          "Dami nalka",
+          "Albaab",
+          "Toos"
+        ],
+        "explain": "\"Fur albaabka\" = Open the door.",
+        "explainFr": "« Fur albaabka » = Ouvre la porte."
+      },
+      {
+        "id": "so-k6b1-q12",
+        "type": "multiple-choice",
+        "question": "Hodan greets Hooyo in the morning. Which greeting?",
+        "questionFr": "Hodan salue Hooyo le matin. Quelle salutation ?",
+        "correctAnswer": "Subax wanaagsan, Hooyo",
+        "options": [
+          "Subax wanaagsan, Hooyo",
+          "Habeen wanaagsan, Hooyo",
+          "Nabad gelyo, Hooyo",
+          "Safar wanaagsan, Hooyo"
+        ]
+      },
+      {
+        "id": "so-k6b1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is morning\" in Somali?",
+        "questionFr": "Comment dit-on « C'est le matin » en somali ?",
+        "correctAnswer": "Waa subax",
+        "options": [
+          "Waa subax",
+          "Albaab",
+          "Fur albaabka",
+          "Toos"
+        ],
+        "explain": "\"Waa subax\" = It is morning.",
+        "explainFr": "« Waa subax » = C'est le matin."
+      },
+      {
+        "id": "so-k6b1-q14",
+        "type": "type-answer",
+        "question": "Type \"It is morning\" in Somali",
+        "questionFr": "Écris « C'est le matin » en somali",
+        "correctAnswer": "Waa subax",
+        "explain": "\"Waa subax\" = It is morning.",
+        "explainFr": "« Waa subax » = C'est le matin."
+      },
+      {
+        "id": "so-k6b1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wake up, get up\" in Somali?",
+        "questionFr": "Comment dit-on « Réveille-toi » en somali ?",
+        "correctAnswer": "Toos",
+        "options": [
+          "Toos",
+          "Nal",
+          "Fur albaabka",
+          "Waa subax"
+        ],
+        "explain": "\"Toos\" = Wake up, get up.",
+        "explainFr": "« Toos » = Réveille-toi."
+      },
+      {
+        "id": "so-k6b1-q16",
+        "type": "type-answer",
+        "question": "Say \"wake up\".",
+        "questionFr": "Dis « réveille-toi ».",
+        "correctAnswer": "Toos"
+      },
+      {
+        "id": "so-k6b1-q17",
+        "type": "type-answer",
+        "question": "Type \"Wake up, get up\" in Somali",
+        "questionFr": "Écris « Réveille-toi » en somali",
+        "correctAnswer": "Toos",
+        "explain": "\"Toos\" = Wake up, get up.",
+        "explainFr": "« Toos » = Réveille-toi."
+      },
+      {
+        "id": "so-k6b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Light, lamp\" in Somali?",
+        "questionFr": "Comment dit-on « Lumière, lampe » en somali ?",
+        "correctAnswer": "Nal",
+        "options": [
+          "Albaab",
+          "Fur albaabka",
+          "Nal",
+          "Toos"
+        ],
+        "explain": "\"Nal\" = Light, lamp.",
+        "explainFr": "« Nal » = Lumière, lampe."
+      },
+      {
+        "id": "so-k6b1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Door\" in Somali?",
+        "questionFr": "Comment dit-on « Porte » en somali ?",
+        "correctAnswer": "Albaab",
+        "options": [
+          "Waa subax",
+          "Albaab",
+          "Toos",
+          "Nal"
+        ],
+        "explain": "\"Albaab\" = Door.",
+        "explainFr": "« Albaab » = Porte."
+      },
+      {
+        "id": "so-k6b1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Put out the light\" in Somali?",
+        "questionFr": "Comment dit-on « Éteins la lumière » en somali ?",
+        "correctAnswer": "Dami nalka",
+        "options": [
+          "Waa subax",
+          "Nal",
+          "Dami nalka",
+          "Albaab"
+        ],
+        "explain": "\"Dami nalka\" = Put out the light.",
+        "explainFr": "« Dami nalka » = Éteins la lumière."
+      }
+    ]
+  },
+  {
+    "id": "so-k6b-2",
+    "stageId": "somali-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Qubeyso, xaaq: morning chores",
+    "titleFr": "Qubeyso, xaaq : les corvées du matin",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "so-k6b2-q1",
+        "type": "multiple-choice",
+        "question": "First thing in the morning, Cabdi sweeps the yard. What is he doing?",
+        "questionFr": "Tôt le matin, Cabdi balaie la cour. Que fait-il ?",
+        "correctAnswer": "Wuu xaaqayaa",
+        "options": [
+          "Wuu xaaqayaa",
+          "Wuu qubeysanayaa",
+          "Wuu cunayaa",
+          "Wuu seexanayaa"
+        ],
+        "explain": "\"Wuu xaaqayaa\" = he is sweeping. Children sweep the yard (deyr) before school.",
+        "explainFr": "« Wuu xaaqayaa » = il balaie. Les enfants balaient la cour (deyr) avant l'école."
+      },
+      {
+        "id": "so-k6b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Qubeyso\" mean?",
+        "questionFr": "Que veut dire « Qubeyso » ?",
+        "correctAnswer": "Take a bath, wash",
+        "options": [
+          "Fetch water",
+          "Take a bath, wash",
+          "Sweep",
+          "Put on your clothes"
+        ],
+        "correctAnswerFr": "Lave-toi",
+        "optionsFr": [
+          "Va chercher de l'eau",
+          "Lave-toi",
+          "Balaie",
+          "Mets tes habits"
+        ],
+        "explain": "\"Qubeyso\" = Take a bath, wash.",
+        "explainFr": "« Qubeyso » = Lave-toi."
+      },
+      {
+        "id": "so-k6b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Cadayga\" mean?",
+        "questionFr": "Que veut dire « Cadayga » ?",
+        "correctAnswer": "The tooth-stick",
+        "options": [
+          "Work, chore",
+          "The tooth-stick",
+          "Put on your clothes",
+          "Fetch water"
+        ],
+        "correctAnswerFr": "Le bâton à dents",
+        "optionsFr": [
+          "Travail, corvée",
+          "Le bâton à dents",
+          "Mets tes habits",
+          "Va chercher de l'eau"
+        ],
+        "explain": "\"Caday\" = the tooth-stick, a twig chewed to clean the teeth; many people still use it.",
+        "explainFr": "« Caday » = le bâton à dents, une brindille mâchée pour se nettoyer les dents ; beaucoup l'utilisent encore."
+      },
+      {
+        "id": "so-k6b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Xaaq\" mean?",
+        "questionFr": "Que veut dire « Xaaq » ?",
+        "correctAnswer": "Sweep",
+        "options": [
+          "The tooth-stick",
+          "Put on your clothes",
+          "Work, chore",
+          "Sweep"
+        ],
+        "correctAnswerFr": "Balaie",
+        "optionsFr": [
+          "Le bâton à dents",
+          "Mets tes habits",
+          "Travail, corvée",
+          "Balaie"
+        ],
+        "explain": "\"Xaaq\" = Sweep.",
+        "explainFr": "« Xaaq » = Balaie."
+      },
+      {
+        "id": "so-k6b2-q5",
+        "type": "multiple-choice",
+        "question": "Hooyo: \"Tag qubeyso!\" What should you do?",
+        "questionFr": "Hooyo : « Tag qubeyso ! » Que dois-tu faire ?",
+        "correctAnswer": "Go and bathe",
+        "options": [
+          "Go and bathe",
+          "Go to sleep",
+          "Go to school",
+          "Go and eat"
+        ],
+        "correctAnswerFr": "Aller te laver",
+        "optionsFr": [
+          "Aller te laver",
+          "Aller dormir",
+          "Aller à l'école",
+          "Aller manger"
+        ]
+      },
+      {
+        "id": "so-k6b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Xiro dharka\" mean?",
+        "questionFr": "Que veut dire « Xiro dharka » ?",
+        "correctAnswer": "Put on your clothes",
+        "options": [
+          "The tooth-stick",
+          "Sweep",
+          "Fetch water",
+          "Put on your clothes"
+        ],
+        "correctAnswerFr": "Mets tes habits",
+        "optionsFr": [
+          "Le bâton à dents",
+          "Balaie",
+          "Va chercher de l'eau",
+          "Mets tes habits"
+        ],
+        "explain": "\"Xiro dharka\" = Put on your clothes.",
+        "explainFr": "« Xiro dharka » = Mets tes habits."
+      },
+      {
+        "id": "so-k6b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Biyo dhaami\" mean?",
+        "questionFr": "Que veut dire « Biyo dhaami » ?",
+        "correctAnswer": "Fetch water",
+        "options": [
+          "Take a bath, wash",
+          "Sweep",
+          "Work, chore",
+          "Fetch water"
+        ],
+        "correctAnswerFr": "Va chercher de l'eau",
+        "optionsFr": [
+          "Lave-toi",
+          "Balaie",
+          "Travail, corvée",
+          "Va chercher de l'eau"
+        ],
+        "explain": "\"Biyo dhaami\" = Fetch water.",
+        "explainFr": "« Biyo dhaami » = Va chercher de l'eau."
+      },
+      {
+        "id": "so-k6b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Shaqo\" mean?",
+        "questionFr": "Que veut dire « Shaqo » ?",
+        "correctAnswer": "Work, chore",
+        "options": [
+          "Take a bath, wash",
+          "Work, chore",
+          "Fetch water",
+          "Sweep"
+        ],
+        "correctAnswerFr": "Travail, corvée",
+        "optionsFr": [
+          "Lave-toi",
+          "Travail, corvée",
+          "Va chercher de l'eau",
+          "Balaie"
+        ],
+        "explain": "\"Shaqo\" = Work, chore.",
+        "explainFr": "« Shaqo » = Travail, corvée."
+      },
+      {
+        "id": "so-k6b2-q9",
+        "type": "multiple-choice",
+        "question": "Do what Hodan asks: \"Biyo dhaami, keen.\"",
+        "questionFr": "Fais ce que demande Hodan : « Biyo dhaami, keen. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "\"Biyo dhaami\" = fetch water: bring the water.",
+        "explainFr": "« Biyo dhaami » = va chercher de l'eau : apporte l'eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Biyo dhaami, keen.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "so-k6b2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sweep\" in Somali?",
+        "questionFr": "Comment dit-on « Balaie » en somali ?",
+        "correctAnswer": "Xaaq",
+        "options": [
+          "Xiro dharka",
+          "Xaaq",
+          "Qubeyso",
+          "Cadayga"
+        ],
+        "explain": "\"Xaaq\" = Sweep.",
+        "explainFr": "« Xaaq » = Balaie."
+      },
+      {
+        "id": "so-k6b2-q11",
+        "type": "type-answer",
+        "question": "Type \"The tooth-stick\" in Somali",
+        "questionFr": "Écris « Le bâton à dents » en somali",
+        "correctAnswer": "Cadayga",
+        "explain": "\"Caday\" = the tooth-stick, a twig chewed to clean the teeth; many people still use it.",
+        "explainFr": "« Caday » = le bâton à dents, une brindille mâchée pour se nettoyer les dents ; beaucoup l'utilisent encore."
+      },
+      {
+        "id": "so-k6b2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Take a bath, wash\" in Somali?",
+        "questionFr": "Comment dit-on « Lave-toi » en somali ?",
+        "correctAnswer": "Qubeyso",
+        "options": [
+          "Shaqo",
+          "Cadayga",
+          "Qubeyso",
+          "Xiro dharka"
+        ],
+        "explain": "\"Qubeyso\" = Take a bath, wash.",
+        "explainFr": "« Qubeyso » = Lave-toi."
+      },
+      {
+        "id": "so-k6b2-q13",
+        "type": "multiple-choice",
+        "question": "Do what Hodan says: \"Cadayga ma isticmaashay? Afkaaga i tus.\"",
+        "questionFr": "Fais ce que dit Hodan : « Cadayga ma isticmaashay? Afkaaga i tus. »",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Used the tooth-stick? Show your mouth.",
+        "explainFr": "Tu as utilisé le bâton à dents ? Montre ta bouche.",
+        "act": {
+          "scene": "body",
+          "line": "Cadayga ma isticmaashay? Afkaaga i tus.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "so-k6b2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"The tooth-stick\" in Somali?",
+        "questionFr": "Comment dit-on « Le bâton à dents » en somali ?",
+        "correctAnswer": "Cadayga",
+        "options": [
+          "Xiro dharka",
+          "Biyo dhaami",
+          "Xaaq",
+          "Cadayga"
+        ],
+        "explain": "\"Caday\" = the tooth-stick, a twig chewed to clean the teeth; many people still use it.",
+        "explainFr": "« Caday » = le bâton à dents, une brindille mâchée pour se nettoyer les dents ; beaucoup l'utilisent encore."
+      },
+      {
+        "id": "so-k6b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Work, chore\" in Somali?",
+        "questionFr": "Comment dit-on « Travail, corvée » en somali ?",
+        "correctAnswer": "Shaqo",
+        "options": [
+          "Xiro dharka",
+          "Qubeyso",
+          "Biyo dhaami",
+          "Shaqo"
+        ],
+        "explain": "\"Shaqo\" = Work, chore.",
+        "explainFr": "« Shaqo » = Travail, corvée."
+      },
+      {
+        "id": "so-k6b2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fetch water\" in Somali?",
+        "questionFr": "Comment dit-on « Va chercher de l'eau » en somali ?",
+        "correctAnswer": "Biyo dhaami",
+        "options": [
+          "Xiro dharka",
+          "Biyo dhaami",
+          "Xaaq",
+          "Cadayga"
+        ],
+        "explain": "\"Biyo dhaami\" = Fetch water.",
+        "explainFr": "« Biyo dhaami » = Va chercher de l'eau."
+      },
+      {
+        "id": "so-k6b2-q17",
+        "type": "multiple-choice",
+        "question": "Before school you put on your uniform. Which words?",
+        "questionFr": "Avant l'école tu mets ton uniforme. Quels mots ?",
+        "correctAnswer": "Xiro dharka",
+        "options": [
+          "Xiro dharka",
+          "Xaaq",
+          "Qubeyso",
+          "Cun"
+        ]
+      },
+      {
+        "id": "so-k6b2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Put on your clothes\" in Somali?",
+        "questionFr": "Comment dit-on « Mets tes habits » en somali ?",
+        "correctAnswer": "Xiro dharka",
+        "options": [
+          "Qubeyso",
+          "Xiro dharka",
+          "Xaaq",
+          "Cadayga"
+        ],
+        "explain": "\"Xiro dharka\" = Put on your clothes.",
+        "explainFr": "« Xiro dharka » = Mets tes habits."
+      },
+      {
+        "id": "so-k6b2-q19",
+        "type": "type-answer",
+        "question": "Type \"Take a bath, wash\" in Somali",
+        "questionFr": "Écris « Lave-toi » en somali",
+        "correctAnswer": "Qubeyso",
+        "explain": "\"Qubeyso\" = Take a bath, wash.",
+        "explainFr": "« Qubeyso » = Lave-toi."
+      },
+      {
+        "id": "so-k6b2-q20",
+        "type": "type-answer",
+        "question": "Type \"Sweep\" in Somali",
+        "questionFr": "Écris « Balaie » en somali",
+        "correctAnswer": "Xaaq",
+        "explain": "\"Xaaq\" = Sweep.",
+        "explainFr": "« Xaaq » = Balaie."
+      }
+    ]
+  },
+  {
+    "id": "so-k6b-3",
+    "stageId": "somali-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Wax ma cuntay? After school",
+    "titleFr": "Wax ma cuntay ? Après l'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "so-k6b3-q1",
+        "type": "multiple-choice",
+        "question": "Cabdi comes home from school. Hooyo asks \"Wax ma cuntay?\" What does she want to know?",
+        "questionFr": "Cabdi rentre de l'école. Hooyo demande « Wax ma cuntay ? » Que veut-elle savoir ?",
+        "correctAnswer": "If he has eaten",
+        "options": [
+          "If he has eaten",
+          "If he has slept",
+          "If he has money",
+          "If he is sick"
+        ],
+        "correctAnswerFr": "S'il a mangé",
+        "optionsFr": [
+          "S'il a mangé",
+          "S'il a dormi",
+          "S'il a de l'argent",
+          "S'il est malade"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Wax ma cuntay?",
+          "reply": "Maya, weli ma cunin!"
+        }
+      },
+      {
+        "id": "so-k6b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Wax ma cuntay?\" mean?",
+        "questionFr": "Que veut dire « Wax ma cuntay? » ?",
+        "correctAnswer": "Have you eaten?",
+        "options": [
+          "Sleep",
+          "Have you eaten?",
+          "I have eaten",
+          "I have not eaten yet"
+        ],
+        "correctAnswerFr": "As-tu mangé ?",
+        "optionsFr": [
+          "Sommeil",
+          "As-tu mangé ?",
+          "J'ai mangé",
+          "Je n'ai pas encore mangé"
+        ],
+        "explain": "\"Wax ma cuntay?\" = have you eaten something? An everyday sign of care.",
+        "explainFr": "« Wax ma cuntay ? » = as-tu mangé quelque chose ? Un signe d'attention."
+      },
+      {
+        "id": "so-k6b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Waan cunay\" mean?",
+        "questionFr": "Que veut dire « Waan cunay » ?",
+        "correctAnswer": "I have eaten",
+        "options": [
+          "I have eaten",
+          "I have not eaten yet",
+          "Have you eaten?",
+          "I am going to sleep"
+        ],
+        "correctAnswerFr": "J'ai mangé",
+        "optionsFr": [
+          "J'ai mangé",
+          "Je n'ai pas encore mangé",
+          "As-tu mangé ?",
+          "Je vais dormir"
+        ],
+        "explain": "\"Waan cunay\" = I have eaten.",
+        "explainFr": "« Waan cunay » = J'ai mangé."
+      },
+      {
+        "id": "so-k6b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Weli ma cunin\" mean?",
+        "questionFr": "Que veut dire « Weli ma cunin » ?",
+        "correctAnswer": "I have not eaten yet",
+        "options": [
+          "I am going to sleep",
+          "Have you eaten?",
+          "I have not eaten yet",
+          "I have eaten"
+        ],
+        "correctAnswerFr": "Je n'ai pas encore mangé",
+        "optionsFr": [
+          "Je vais dormir",
+          "As-tu mangé ?",
+          "Je n'ai pas encore mangé",
+          "J'ai mangé"
+        ],
+        "explain": "\"Weli\" = still, yet: \"weli ma cunin\" = I have not eaten yet.",
+        "explainFr": "« Weli » = encore : « weli ma cunin » = je n'ai pas encore mangé."
+      },
+      {
+        "id": "so-k6b3-q5",
+        "type": "multiple-choice",
+        "question": "You ate at school. What do you answer?",
+        "questionFr": "Tu as mangé à l'école. Que réponds-tu ?",
+        "correctAnswer": "Haa, waan cunay",
+        "options": [
+          "Haa, waan cunay",
+          "Maya, weli ma cunin",
+          "Waan daallanahay",
+          "Waan imid"
+        ]
+      },
+      {
+        "id": "so-k6b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Guriga ayaan joogaa\" mean?",
+        "questionFr": "Que veut dire « Guriga ayaan joogaa » ?",
+        "correctAnswer": "I am at home",
+        "options": [
+          "Have you eaten?",
+          "I am at home",
+          "I have eaten",
+          "Sleep"
+        ],
+        "correctAnswerFr": "Je suis à la maison",
+        "optionsFr": [
+          "As-tu mangé ?",
+          "Je suis à la maison",
+          "J'ai mangé",
+          "Sommeil"
+        ],
+        "explain": "\"Guriga ayaan joogaa\" = I am at home.",
+        "explainFr": "« Guriga ayaan joogaa » = Je suis à la maison."
+      },
+      {
+        "id": "so-k6b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Waan seexanayaa\" mean?",
+        "questionFr": "Que veut dire « Waan seexanayaa » ?",
+        "correctAnswer": "I am going to sleep",
+        "options": [
+          "I have not eaten yet",
+          "Sleep",
+          "I am at home",
+          "I am going to sleep"
+        ],
+        "correctAnswerFr": "Je vais dormir",
+        "optionsFr": [
+          "Je n'ai pas encore mangé",
+          "Sommeil",
+          "Je suis à la maison",
+          "Je vais dormir"
+        ],
+        "explain": "\"Waan seexanayaa\" = I am going to sleep.",
+        "explainFr": "« Waan seexanayaa » = Je vais dormir."
+      },
+      {
+        "id": "so-k6b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Hurdo\" mean?",
+        "questionFr": "Que veut dire « Hurdo » ?",
+        "correctAnswer": "Sleep",
+        "options": [
+          "I am at home",
+          "I have eaten",
+          "Sleep",
+          "I have not eaten yet"
+        ],
+        "correctAnswerFr": "Sommeil",
+        "optionsFr": [
+          "Je suis à la maison",
+          "J'ai mangé",
+          "Sommeil",
+          "Je n'ai pas encore mangé"
+        ],
+        "explain": "\"Hurdo\" = Sleep.",
+        "explainFr": "« Hurdo » = Sommeil."
+      },
+      {
+        "id": "so-k6b3-q9",
+        "type": "multiple-choice",
+        "question": "Do what Hodan asks: \"Weli ma cunin? Kaalay wax cun!\"",
+        "questionFr": "Fais ce que demande Hodan : « Weli ma cunin? Kaalay wax cun! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Not eaten yet? Come and eat!",
+        "explainFr": "Pas encore mangé ? Viens manger !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Weli ma cunin? Kaalay wax cun!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "so-k6b3-q10",
+        "type": "type-answer",
+        "question": "Type \"Have you eaten?\" in Somali",
+        "questionFr": "Écris « As-tu mangé ? » en somali",
+        "correctAnswer": "Wax ma cuntay",
+        "explain": "\"Wax ma cuntay?\" = have you eaten something? An everyday sign of care.",
+        "explainFr": "« Wax ma cuntay ? » = as-tu mangé quelque chose ? Un signe d'attention."
+      },
+      {
+        "id": "so-k6b3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am at home\" in Somali?",
+        "questionFr": "Comment dit-on « Je suis à la maison » en somali ?",
+        "correctAnswer": "Guriga ayaan joogaa",
+        "options": [
+          "Waan cunay",
+          "Hurdo",
+          "Wax ma cuntay?",
+          "Guriga ayaan joogaa"
+        ],
+        "explain": "\"Guriga ayaan joogaa\" = I am at home.",
+        "explainFr": "« Guriga ayaan joogaa » = Je suis à la maison."
+      },
+      {
+        "id": "so-k6b3-q12",
+        "type": "type-answer",
+        "question": "Type \"I have not eaten yet\" in Somali",
+        "questionFr": "Écris « Je n'ai pas encore mangé » en somali",
+        "correctAnswer": "Weli ma cunin",
+        "explain": "\"Weli\" = still, yet: \"weli ma cunin\" = I have not eaten yet.",
+        "explainFr": "« Weli » = encore : « weli ma cunin » = je n'ai pas encore mangé."
+      },
+      {
+        "id": "so-k6b3-q13",
+        "type": "multiple-choice",
+        "question": "Hodan yawns: \"Waan daallanahay, waan seexanayaa.\" What does she want?",
+        "questionFr": "Hodan bâille : « Waan daallanahay, waan seexanayaa. » Que veut-elle ?",
+        "correctAnswer": "To sleep",
+        "options": [
+          "To sleep",
+          "To eat",
+          "To dance",
+          "To shop"
+        ],
+        "correctAnswerFr": "Dormir",
+        "optionsFr": [
+          "Dormir",
+          "Manger",
+          "Danser",
+          "Faire des courses"
+        ]
+      },
+      {
+        "id": "so-k6b3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Have you eaten?\" in Somali?",
+        "questionFr": "Comment dit-on « As-tu mangé ? » en somali ?",
+        "correctAnswer": "Wax ma cuntay?",
+        "options": [
+          "Guriga ayaan joogaa",
+          "Waan seexanayaa",
+          "Wax ma cuntay?",
+          "Waan cunay"
+        ],
+        "explain": "\"Wax ma cuntay?\" = have you eaten something? An everyday sign of care.",
+        "explainFr": "« Wax ma cuntay ? » = as-tu mangé quelque chose ? Un signe d'attention."
+      },
+      {
+        "id": "so-k6b3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have not eaten yet\" in Somali?",
+        "questionFr": "Comment dit-on « Je n'ai pas encore mangé » en somali ?",
+        "correctAnswer": "Weli ma cunin",
+        "options": [
+          "Waan cunay",
+          "Waan seexanayaa",
+          "Guriga ayaan joogaa",
+          "Weli ma cunin"
+        ],
+        "explain": "\"Weli\" = still, yet: \"weli ma cunin\" = I have not eaten yet.",
+        "explainFr": "« Weli » = encore : « weli ma cunin » = je n'ai pas encore mangé."
+      },
+      {
+        "id": "so-k6b3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have eaten\" in Somali?",
+        "questionFr": "Comment dit-on « J'ai mangé » en somali ?",
+        "correctAnswer": "Waan cunay",
+        "options": [
+          "Guriga ayaan joogaa",
+          "Waan cunay",
+          "Weli ma cunin",
+          "Hurdo"
+        ],
+        "explain": "\"Waan cunay\" = I have eaten.",
+        "explainFr": "« Waan cunay » = J'ai mangé."
+      },
+      {
+        "id": "so-k6b3-q17",
+        "type": "type-answer",
+        "question": "Say you have eaten.",
+        "questionFr": "Dis que tu as mangé.",
+        "correctAnswer": "Waan cunay"
+      },
+      {
+        "id": "so-k6b3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sleep\" in Somali?",
+        "questionFr": "Comment dit-on « Sommeil » en somali ?",
+        "correctAnswer": "Hurdo",
+        "options": [
+          "Hurdo",
+          "Weli ma cunin",
+          "Wax ma cuntay?",
+          "Waan cunay"
+        ],
+        "explain": "\"Hurdo\" = Sleep.",
+        "explainFr": "« Hurdo » = Sommeil."
+      },
+      {
+        "id": "so-k6b3-q19",
+        "type": "type-answer",
+        "question": "Type \"I have eaten\" in Somali",
+        "questionFr": "Écris « J'ai mangé » en somali",
+        "correctAnswer": "Waan cunay",
+        "explain": "\"Waan cunay\" = I have eaten.",
+        "explainFr": "« Waan cunay » = J'ai mangé."
+      },
+      {
+        "id": "so-k6b3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am going to sleep\" in Somali?",
+        "questionFr": "Comment dit-on « Je vais dormir » en somali ?",
+        "correctAnswer": "Waan seexanayaa",
+        "options": [
+          "Hurdo",
+          "Wax ma cuntay?",
+          "Guriga ayaan joogaa",
+          "Waan seexanayaa"
+        ],
+        "explain": "\"Waan seexanayaa\" = I am going to sleep.",
+        "explainFr": "« Waan seexanayaa » = Je vais dormir."
+      }
+    ]
+  },
+  {
+    "id": "so-k6b-4",
+    "stageId": "somali-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Habeen wanaagsan: bedtime",
+    "titleFr": "Habeen wanaagsan : le coucher",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "so-k6b4-q1",
+        "type": "multiple-choice",
+        "question": "Hodan asks you to do something. Tap it in her room.",
+        "questionFr": "Hodan te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Light the lantern",
+        "options": [
+          "Close the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Allumer la lanterne",
+        "optionsFr": [
+          "Fermer la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "It is night: switch on the light.",
+        "explainFr": "Il fait nuit : allume la lumière.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "off"
+          },
+          "line": "Waa habeen. Shid nalka."
+        }
+      },
+      {
+        "id": "so-k6b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Habeen wanaagsan\" mean?",
+        "questionFr": "Que veut dire « Habeen wanaagsan » ?",
+        "correctAnswer": "Good night",
+        "options": [
+          "Good night",
+          "Switch on the light",
+          "Dream",
+          "You too"
+        ],
+        "correctAnswerFr": "Bonne nuit",
+        "optionsFr": [
+          "Bonne nuit",
+          "Allume la lumière",
+          "Rêve",
+          "Toi aussi"
+        ],
+        "explain": "\"Habeen wanaagsan\" = good night; the answer is \"Adiguna\" = you too.",
+        "explainFr": "« Habeen wanaagsan » = bonne nuit ; on répond « Adiguna » = toi aussi."
+      },
+      {
+        "id": "so-k6b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Shid nalka\" mean?",
+        "questionFr": "Que veut dire « Shid nalka » ?",
+        "correctAnswer": "Switch on the light",
+        "options": [
+          "Close the door",
+          "Switch on the light",
+          "Good night",
+          "Night"
+        ],
+        "correctAnswerFr": "Allume la lumière",
+        "optionsFr": [
+          "Ferme la porte",
+          "Allume la lumière",
+          "Bonne nuit",
+          "Nuit"
+        ],
+        "explain": "\"Shid nalka\" = Switch on the light.",
+        "explainFr": "« Shid nalka » = Allume la lumière."
+      },
+      {
+        "id": "so-k6b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Xir albaabka\" mean?",
+        "questionFr": "Que veut dire « Xir albaabka » ?",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Switch on the light",
+          "Night",
+          "Dream",
+          "Close the door"
+        ],
+        "correctAnswerFr": "Ferme la porte",
+        "optionsFr": [
+          "Allume la lumière",
+          "Nuit",
+          "Rêve",
+          "Ferme la porte"
+        ],
+        "explain": "\"Xir albaabka\" = Close the door.",
+        "explainFr": "« Xir albaabka » = Ferme la porte."
+      },
+      {
+        "id": "so-k6b4-q5",
+        "type": "multiple-choice",
+        "question": "Hodan asks you to do something. Tap it in her room.",
+        "questionFr": "Hodan te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Fermer la porte",
+        "optionsFr": [
+          "Fermer la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Close the door for the night.",
+        "explainFr": "Ferme la porte pour la nuit.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "on"
+          },
+          "line": "Xir albaabka."
+        }
+      },
+      {
+        "id": "so-k6b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Habeen\" mean?",
+        "questionFr": "Que veut dire « Habeen » ?",
+        "correctAnswer": "Night",
+        "options": [
+          "Close the door",
+          "Dream",
+          "Good night",
+          "Night"
+        ],
+        "correctAnswerFr": "Nuit",
+        "optionsFr": [
+          "Ferme la porte",
+          "Rêve",
+          "Bonne nuit",
+          "Nuit"
+        ],
+        "explain": "\"Habeen\" = Night.",
+        "explainFr": "« Habeen » = Nuit."
+      },
+      {
+        "id": "so-k6b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Adiguna\" mean?",
+        "questionFr": "Que veut dire « Adiguna » ?",
+        "correctAnswer": "You too",
+        "options": [
+          "You too",
+          "Good night",
+          "Dream",
+          "Switch on the light"
+        ],
+        "correctAnswerFr": "Toi aussi",
+        "optionsFr": [
+          "Toi aussi",
+          "Bonne nuit",
+          "Rêve",
+          "Allume la lumière"
+        ],
+        "explain": "\"Adiguna\" = You too.",
+        "explainFr": "« Adiguna » = Toi aussi."
+      },
+      {
+        "id": "so-k6b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Riyo\" mean?",
+        "questionFr": "Que veut dire « Riyo » ?",
+        "correctAnswer": "Dream",
+        "options": [
+          "Close the door",
+          "Switch on the light",
+          "Dream",
+          "Good night"
+        ],
+        "correctAnswerFr": "Rêve",
+        "optionsFr": [
+          "Ferme la porte",
+          "Allume la lumière",
+          "Rêve",
+          "Bonne nuit"
+        ],
+        "explain": "\"Riyo\" = Dream.",
+        "explainFr": "« Riyo » = Rêve."
+      },
+      {
+        "id": "so-k6b4-q9",
+        "type": "multiple-choice",
+        "question": "Hooyo goes to bed. What do you say?",
+        "questionFr": "Hooyo va se coucher. Que dis-tu ?",
+        "correctAnswer": "Habeen wanaagsan, Hooyo",
+        "options": [
+          "Habeen wanaagsan, Hooyo",
+          "Assalaamu calaykum, Hooyo",
+          "Safar wanaagsan, Hooyo",
+          "Si fiican baad u samaysay, Hooyo"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Waan seexanayaa.",
+          "reply": "Habeen wanaagsan!"
+        }
+      },
+      {
+        "id": "so-k6b4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Good night\" in Somali?",
+        "questionFr": "Comment dit-on « Bonne nuit » en somali ?",
+        "correctAnswer": "Habeen wanaagsan",
+        "options": [
+          "Adiguna",
+          "Xir albaabka",
+          "Habeen wanaagsan",
+          "Habeen"
+        ],
+        "explain": "\"Habeen wanaagsan\" = good night; the answer is \"Adiguna\" = you too.",
+        "explainFr": "« Habeen wanaagsan » = bonne nuit ; on répond « Adiguna » = toi aussi."
+      },
+      {
+        "id": "so-k6b4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dream\" in Somali?",
+        "questionFr": "Comment dit-on « Rêve » en somali ?",
+        "correctAnswer": "Riyo",
+        "options": [
+          "Shid nalka",
+          "Habeen",
+          "Riyo",
+          "Habeen wanaagsan"
+        ],
+        "explain": "\"Riyo\" = Dream.",
+        "explainFr": "« Riyo » = Rêve."
+      },
+      {
+        "id": "so-k6b4-q12",
+        "type": "type-answer",
+        "question": "Type \"Good night\" in Somali",
+        "questionFr": "Écris « Bonne nuit » en somali",
+        "correctAnswer": "Habeen wanaagsan",
+        "explain": "\"Habeen wanaagsan\" = good night; the answer is \"Adiguna\" = you too.",
+        "explainFr": "« Habeen wanaagsan » = bonne nuit ; on répond « Adiguna » = toi aussi."
+      },
+      {
+        "id": "so-k6b4-q13",
+        "type": "multiple-choice",
+        "question": "Hodan asks you to do something. Tap it in her room.",
+        "questionFr": "Hodan te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Light off and sleep.",
+        "explainFr": "Éteins la lumière et dors.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Dami nalka, seexo."
+        }
+      },
+      {
+        "id": "so-k6b4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Switch on the light\" in Somali?",
+        "questionFr": "Comment dit-on « Allume la lumière » en somali ?",
+        "correctAnswer": "Shid nalka",
+        "options": [
+          "Habeen",
+          "Shid nalka",
+          "Habeen wanaagsan",
+          "Xir albaabka"
+        ],
+        "explain": "\"Shid nalka\" = Switch on the light.",
+        "explainFr": "« Shid nalka » = Allume la lumière."
+      },
+      {
+        "id": "so-k6b4-q15",
+        "type": "type-answer",
+        "question": "Type \"Close the door\" in Somali",
+        "questionFr": "Écris « Ferme la porte » en somali",
+        "correctAnswer": "Xir albaabka",
+        "explain": "\"Xir albaabka\" = Close the door.",
+        "explainFr": "« Xir albaabka » = Ferme la porte."
+      },
+      {
+        "id": "so-k6b4-q16",
+        "type": "type-answer",
+        "question": "Type \"Switch on the light\" in Somali",
+        "questionFr": "Écris « Allume la lumière » en somali",
+        "correctAnswer": "Shid nalka",
+        "explain": "\"Shid nalka\" = Switch on the light.",
+        "explainFr": "« Shid nalka » = Allume la lumière."
+      },
+      {
+        "id": "so-k6b4-q17",
+        "type": "multiple-choice",
+        "question": "\"Adiguna!\" means ...?",
+        "questionFr": "« Adiguna ! » veut dire ... ?",
+        "correctAnswer": "You too",
+        "options": [
+          "You too",
+          "Good morning",
+          "Welcome",
+          "Well done"
+        ],
+        "correctAnswerFr": "Toi aussi",
+        "optionsFr": [
+          "Toi aussi",
+          "Bonjour",
+          "Bienvenue",
+          "Bravo"
+        ]
+      },
+      {
+        "id": "so-k6b4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Night\" in Somali?",
+        "questionFr": "Comment dit-on « Nuit » en somali ?",
+        "correctAnswer": "Habeen",
+        "options": [
+          "Shid nalka",
+          "Habeen wanaagsan",
+          "Habeen",
+          "Riyo"
+        ],
+        "explain": "\"Habeen\" = Night.",
+        "explainFr": "« Habeen » = Nuit."
+      },
+      {
+        "id": "so-k6b4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Close the door\" in Somali?",
+        "questionFr": "Comment dit-on « Ferme la porte » en somali ?",
+        "correctAnswer": "Xir albaabka",
+        "options": [
+          "Xir albaabka",
+          "Riyo",
+          "Shid nalka",
+          "Habeen wanaagsan"
+        ],
+        "explain": "\"Xir albaabka\" = Close the door.",
+        "explainFr": "« Xir albaabka » = Ferme la porte."
+      },
+      {
+        "id": "so-k6b4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"You too\" in Somali?",
+        "questionFr": "Comment dit-on « Toi aussi » en somali ?",
+        "correctAnswer": "Adiguna",
+        "options": [
+          "Adiguna",
+          "Xir albaabka",
+          "Habeen wanaagsan",
+          "Habeen"
+        ],
+        "explain": "\"Adiguna\" = You too.",
+        "explainFr": "« Adiguna » = Toi aussi."
+      }
+    ]
+  },
+  {
+    "id": "so-k6b-5",
+    "stageId": "somali-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the routine chest",
+    "titleFr": "Révision : le coffre de la routine",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "so-k6b5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Biyo dhaami\" mean?",
+        "questionFr": "Que veut dire « Biyo dhaami » ?",
+        "correctAnswer": "Fetch water",
+        "options": [
+          "Take a bath, wash",
+          "Sweep",
+          "Work, chore",
+          "Fetch water"
+        ],
+        "correctAnswerFr": "Va chercher de l'eau",
+        "optionsFr": [
+          "Lave-toi",
+          "Balaie",
+          "Travail, corvée",
+          "Va chercher de l'eau"
+        ],
+        "explain": "\"Biyo dhaami\" = Fetch water.",
+        "explainFr": "« Biyo dhaami » = Va chercher de l'eau."
+      },
+      {
+        "id": "so-k6b5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Waan cunay\" mean?",
+        "questionFr": "Que veut dire « Waan cunay » ?",
+        "correctAnswer": "I have eaten",
+        "options": [
+          "I have eaten",
+          "I have not eaten yet",
+          "Have you eaten?",
+          "I am going to sleep"
+        ],
+        "correctAnswerFr": "J'ai mangé",
+        "optionsFr": [
+          "J'ai mangé",
+          "Je n'ai pas encore mangé",
+          "As-tu mangé ?",
+          "Je vais dormir"
+        ],
+        "explain": "\"Waan cunay\" = I have eaten.",
+        "explainFr": "« Waan cunay » = J'ai mangé."
+      },
+      {
+        "id": "so-k6b5-q3",
+        "type": "type-answer",
+        "question": "Say \"wake up\".",
+        "questionFr": "Dis « réveille-toi ».",
+        "correctAnswer": "Toos"
+      },
+      {
+        "id": "so-k6b5-q4",
+        "type": "multiple-choice",
+        "question": "Do what Hodan says: \"Cadayga ma isticmaashay? Afkaaga i tus.\"",
+        "questionFr": "Fais ce que dit Hodan : « Cadayga ma isticmaashay? Afkaaga i tus. »",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Used the tooth-stick? Show your mouth.",
+        "explainFr": "Tu as utilisé le bâton à dents ? Montre ta bouche.",
+        "act": {
+          "scene": "body",
+          "line": "Cadayga ma isticmaashay? Afkaaga i tus.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "so-k6b5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Habeen wanaagsan\" mean?",
+        "questionFr": "Que veut dire « Habeen wanaagsan » ?",
+        "correctAnswer": "Good night",
+        "options": [
+          "Good night",
+          "Switch on the light",
+          "Dream",
+          "You too"
+        ],
+        "correctAnswerFr": "Bonne nuit",
+        "optionsFr": [
+          "Bonne nuit",
+          "Allume la lumière",
+          "Rêve",
+          "Toi aussi"
+        ],
+        "explain": "\"Habeen wanaagsan\" = good night; the answer is \"Adiguna\" = you too.",
+        "explainFr": "« Habeen wanaagsan » = bonne nuit ; on répond « Adiguna » = toi aussi."
+      },
+      {
+        "id": "so-k6b5-q6",
+        "type": "type-answer",
+        "question": "Type \"Close the door\" in Somali",
+        "questionFr": "Écris « Ferme la porte » en somali",
+        "correctAnswer": "Xir albaabka",
+        "explain": "\"Xir albaabka\" = Close the door.",
+        "explainFr": "« Xir albaabka » = Ferme la porte."
+      },
+      {
+        "id": "so-k6b5-q7",
+        "type": "multiple-choice",
+        "question": "Hodan asks you to do something. Tap it in her room.",
+        "questionFr": "Hodan te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "It is morning: put out the light.",
+        "explainFr": "C'est le matin : éteins la lumière.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Waa subax. Dami nalka."
+        }
+      },
+      {
+        "id": "so-k6b5-q8",
+        "type": "multiple-choice",
+        "question": "Hodan greets Hooyo in the morning. Which greeting?",
+        "questionFr": "Hodan salue Hooyo le matin. Quelle salutation ?",
+        "correctAnswer": "Subax wanaagsan, Hooyo",
+        "options": [
+          "Subax wanaagsan, Hooyo",
+          "Habeen wanaagsan, Hooyo",
+          "Nabad gelyo, Hooyo",
+          "Safar wanaagsan, Hooyo"
+        ]
+      },
+      {
+        "id": "so-k6b5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Guriga ayaan joogaa\" mean?",
+        "questionFr": "Que veut dire « Guriga ayaan joogaa » ?",
+        "correctAnswer": "I am at home",
+        "options": [
+          "Have you eaten?",
+          "I am at home",
+          "I have eaten",
+          "Sleep"
+        ],
+        "correctAnswerFr": "Je suis à la maison",
+        "optionsFr": [
+          "As-tu mangé ?",
+          "Je suis à la maison",
+          "J'ai mangé",
+          "Sommeil"
+        ],
+        "explain": "\"Guriga ayaan joogaa\" = I am at home.",
+        "explainFr": "« Guriga ayaan joogaa » = Je suis à la maison."
+      },
+      {
+        "id": "so-k6b5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fetch water\" in Somali?",
+        "questionFr": "Comment dit-on « Va chercher de l'eau » en somali ?",
+        "correctAnswer": "Biyo dhaami",
+        "options": [
+          "Xiro dharka",
+          "Biyo dhaami",
+          "Xaaq",
+          "Cadayga"
+        ],
+        "explain": "\"Biyo dhaami\" = Fetch water.",
+        "explainFr": "« Biyo dhaami » = Va chercher de l'eau."
+      },
+      {
+        "id": "so-k6b5-q11",
+        "type": "type-answer",
+        "question": "Type \"Good night\" in Somali",
+        "questionFr": "Écris « Bonne nuit » en somali",
+        "correctAnswer": "Habeen wanaagsan",
+        "explain": "\"Habeen wanaagsan\" = good night; the answer is \"Adiguna\" = you too.",
+        "explainFr": "« Habeen wanaagsan » = bonne nuit ; on répond « Adiguna » = toi aussi."
+      },
+      {
+        "id": "so-k6b5-q12",
+        "type": "multiple-choice",
+        "question": "Hodan asks you to do something. Tap it in her room.",
+        "questionFr": "Hodan te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Light the lantern",
+        "options": [
+          "Close the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Allumer la lanterne",
+        "optionsFr": [
+          "Fermer la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "It is night: switch on the light.",
+        "explainFr": "Il fait nuit : allume la lumière.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "off"
+          },
+          "line": "Waa habeen. Shid nalka."
+        }
+      },
+      {
+        "id": "so-k6b5-q13",
+        "type": "type-answer",
+        "question": "Type \"Sweep\" in Somali",
+        "questionFr": "Écris « Balaie » en somali",
+        "correctAnswer": "Xaaq",
+        "explain": "\"Xaaq\" = Sweep.",
+        "explainFr": "« Xaaq » = Balaie."
+      },
+      {
+        "id": "so-k6b5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Wax ma cuntay?\" mean?",
+        "questionFr": "Que veut dire « Wax ma cuntay? » ?",
+        "correctAnswer": "Have you eaten?",
+        "options": [
+          "Sleep",
+          "Have you eaten?",
+          "I have eaten",
+          "I have not eaten yet"
+        ],
+        "correctAnswerFr": "As-tu mangé ?",
+        "optionsFr": [
+          "Sommeil",
+          "As-tu mangé ?",
+          "J'ai mangé",
+          "Je n'ai pas encore mangé"
+        ],
+        "explain": "\"Wax ma cuntay?\" = have you eaten something? An everyday sign of care.",
+        "explainFr": "« Wax ma cuntay ? » = as-tu mangé quelque chose ? Un signe d'attention."
+      },
+      {
+        "id": "so-k6b5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Waan seexanayaa\" mean?",
+        "questionFr": "Que veut dire « Waan seexanayaa » ?",
+        "correctAnswer": "I am going to sleep",
+        "options": [
+          "I have not eaten yet",
+          "Sleep",
+          "I am at home",
+          "I am going to sleep"
+        ],
+        "correctAnswerFr": "Je vais dormir",
+        "optionsFr": [
+          "Je n'ai pas encore mangé",
+          "Sommeil",
+          "Je suis à la maison",
+          "Je vais dormir"
+        ],
+        "explain": "\"Waan seexanayaa\" = I am going to sleep.",
+        "explainFr": "« Waan seexanayaa » = Je vais dormir."
+      },
+      {
+        "id": "so-k6b5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Xir albaabka\" mean?",
+        "questionFr": "Que veut dire « Xir albaabka » ?",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Switch on the light",
+          "Night",
+          "Dream",
+          "Close the door"
+        ],
+        "correctAnswerFr": "Ferme la porte",
+        "optionsFr": [
+          "Allume la lumière",
+          "Nuit",
+          "Rêve",
+          "Ferme la porte"
+        ],
+        "explain": "\"Xir albaabka\" = Close the door.",
+        "explainFr": "« Xir albaabka » = Ferme la porte."
+      },
+      {
+        "id": "so-k6b5-q17",
+        "type": "type-answer",
+        "question": "Type \"Wake up, get up\" in Somali",
+        "questionFr": "Écris « Réveille-toi » en somali",
+        "correctAnswer": "Toos",
+        "explain": "\"Toos\" = Wake up, get up.",
+        "explainFr": "« Toos » = Réveille-toi."
+      },
+      {
+        "id": "so-k6b5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Nal\" mean?",
+        "questionFr": "Que veut dire « Nal » ?",
+        "correctAnswer": "Light, lamp",
+        "options": [
+          "Light, lamp",
+          "Wake up, get up",
+          "Put out the light",
+          "It is morning"
+        ],
+        "correctAnswerFr": "Lumière, lampe",
+        "optionsFr": [
+          "Lumière, lampe",
+          "Réveille-toi",
+          "Éteins la lumière",
+          "C'est le matin"
+        ],
+        "explain": "\"Nal\" = Light, lamp.",
+        "explainFr": "« Nal » = Lumière, lampe."
+      },
+      {
+        "id": "so-k6b5-q19",
+        "type": "multiple-choice",
+        "question": "Do what Hodan asks: \"Weli ma cunin? Kaalay wax cun!\"",
+        "questionFr": "Fais ce que demande Hodan : « Weli ma cunin? Kaalay wax cun! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Not eaten yet? Come and eat!",
+        "explainFr": "Pas encore mangé ? Viens manger !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Weli ma cunin? Kaalay wax cun!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "so-k6b5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Xaaq\" mean?",
+        "questionFr": "Que veut dire « Xaaq » ?",
+        "correctAnswer": "Sweep",
+        "options": [
+          "The tooth-stick",
+          "Put on your clothes",
+          "Work, chore",
+          "Sweep"
+        ],
+        "correctAnswerFr": "Balaie",
+        "optionsFr": [
+          "Le bâton à dents",
+          "Mets tes habits",
+          "Travail, corvée",
+          "Balaie"
+        ],
+        "explain": "\"Xaaq\" = Sweep.",
+        "explainFr": "« Xaaq » = Balaie."
+      }
+    ]
+  },
+  {
+    "id": "so-k6b-6",
+    "stageId": "somali-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A day in Hodan's house",
+    "titleFr": "Une journée chez Hodan",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "so-k6b6-q1",
+        "type": "multiple-choice",
+        "question": "Hodan asks you to do something. Tap it in her room.",
+        "questionFr": "Hodan te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Morning: light off.",
+        "explainFr": "Le matin : éteins la lumière.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Hodan, toos! Dami nalka."
+        }
+      },
+      {
+        "id": "so-k6b6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Light, lamp\" in Somali?",
+        "questionFr": "Comment dit-on « Lumière, lampe » en somali ?",
+        "correctAnswer": "Nal",
+        "options": [
+          "Albaab",
+          "Fur albaabka",
+          "Nal",
+          "Toos"
+        ],
+        "explain": "\"Nal\" = Light, lamp.",
+        "explainFr": "« Nal » = Lumière, lampe."
+      },
+      {
+        "id": "so-k6b6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Waa subax\" mean?",
+        "questionFr": "Que veut dire « Waa subax » ?",
+        "correctAnswer": "It is morning",
+        "options": [
+          "It is morning",
+          "Door",
+          "Open the door",
+          "Wake up, get up"
+        ],
+        "correctAnswerFr": "C'est le matin",
+        "optionsFr": [
+          "C'est le matin",
+          "Porte",
+          "Ouvre la porte",
+          "Réveille-toi"
+        ],
+        "explain": "\"Waa subax\" = It is morning.",
+        "explainFr": "« Waa subax » = C'est le matin."
+      },
+      {
+        "id": "so-k6b6-q4",
+        "type": "multiple-choice",
+        "question": "Hodan asks you to do something. Tap it in her room.",
+        "questionFr": "Hodan te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "Open the door.",
+        "explainFr": "Ouvre la porte.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "off"
+          },
+          "line": "Fur albaabka."
+        }
+      },
+      {
+        "id": "so-k6b6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Fur albaabka\" mean?",
+        "questionFr": "Que veut dire « Fur albaabka » ?",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Put out the light",
+          "It is morning",
+          "Open the door",
+          "Wake up, get up"
+        ],
+        "correctAnswerFr": "Ouvre la porte",
+        "optionsFr": [
+          "Éteins la lumière",
+          "C'est le matin",
+          "Ouvre la porte",
+          "Réveille-toi"
+        ],
+        "explain": "\"Fur albaabka\" = Open the door.",
+        "explainFr": "« Fur albaabka » = Ouvre la porte."
+      },
+      {
+        "id": "so-k6b6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Put on your clothes\" in Somali?",
+        "questionFr": "Comment dit-on « Mets tes habits » en somali ?",
+        "correctAnswer": "Xiro dharka",
+        "options": [
+          "Qubeyso",
+          "Xiro dharka",
+          "Xaaq",
+          "Cadayga"
+        ],
+        "explain": "\"Xiro dharka\" = Put on your clothes.",
+        "explainFr": "« Xiro dharka » = Mets tes habits."
+      },
+      {
+        "id": "so-k6b6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Hodan asks: \"Biyo dhaami.\"",
+        "questionFr": "Fais ce que demande Hodan : « Biyo dhaami. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "Fetch water.",
+        "explainFr": "Va chercher de l'eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Biyo dhaami.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "so-k6b6-q8",
+        "type": "multiple-choice",
+        "question": "Before school you put on your uniform. Which words?",
+        "questionFr": "Avant l'école tu mets ton uniforme. Quels mots ?",
+        "correctAnswer": "Xiro dharka",
+        "options": [
+          "Xiro dharka",
+          "Xaaq",
+          "Qubeyso",
+          "Cun"
+        ]
+      },
+      {
+        "id": "so-k6b6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Hurdo\" mean?",
+        "questionFr": "Que veut dire « Hurdo » ?",
+        "correctAnswer": "Sleep",
+        "options": [
+          "I am at home",
+          "I have eaten",
+          "Sleep",
+          "I have not eaten yet"
+        ],
+        "correctAnswerFr": "Sommeil",
+        "optionsFr": [
+          "Je suis à la maison",
+          "J'ai mangé",
+          "Sommeil",
+          "Je n'ai pas encore mangé"
+        ],
+        "explain": "\"Hurdo\" = Sleep.",
+        "explainFr": "« Hurdo » = Sommeil."
+      },
+      {
+        "id": "so-k6b6-q10",
+        "type": "multiple-choice",
+        "question": "After school: \"Wax ma cuntay?\" You have not eaten. You say:",
+        "questionFr": "Après l'école : « Wax ma cuntay ? » Tu n'as pas mangé. Tu dis :",
+        "correctAnswer": "Maya, weli ma cunin",
+        "options": [
+          "Maya, weli ma cunin",
+          "Haa, waan cunay",
+          "Waan dhergay",
+          "Habeen wanaagsan"
+        ]
+      },
+      {
+        "id": "so-k6b6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Dami nalka\" mean?",
+        "questionFr": "Que veut dire « Dami nalka » ?",
+        "correctAnswer": "Put out the light",
+        "options": [
+          "Door",
+          "Put out the light",
+          "Light, lamp",
+          "Wake up, get up"
+        ],
+        "correctAnswerFr": "Éteins la lumière",
+        "optionsFr": [
+          "Porte",
+          "Éteins la lumière",
+          "Lumière, lampe",
+          "Réveille-toi"
+        ],
+        "explain": "\"Dami nalka\" = Put out the light.",
+        "explainFr": "« Dami nalka » = Éteins la lumière."
+      },
+      {
+        "id": "so-k6b6-q12",
+        "type": "multiple-choice",
+        "question": "First thing in the morning, Cabdi sweeps the yard. What is he doing?",
+        "questionFr": "Tôt le matin, Cabdi balaie la cour. Que fait-il ?",
+        "correctAnswer": "Wuu xaaqayaa",
+        "options": [
+          "Wuu xaaqayaa",
+          "Wuu qubeysanayaa",
+          "Wuu cunayaa",
+          "Wuu seexanayaa"
+        ],
+        "explain": "\"Wuu xaaqayaa\" = he is sweeping. Children sweep the yard (deyr) before school.",
+        "explainFr": "« Wuu xaaqayaa » = il balaie. Les enfants balaient la cour (deyr) avant l'école."
+      },
+      {
+        "id": "so-k6b6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Hodan asks: \"Kaalay wax cun!\"",
+        "questionFr": "Fais ce que demande Hodan : « Kaalay wax cun! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Come and eat.",
+        "explainFr": "Viens manger.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Kaalay wax cun!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "so-k6b6-q14",
+        "type": "type-answer",
+        "question": "Say you have eaten.",
+        "questionFr": "Dis que tu as mangé.",
+        "correctAnswer": "Waan cunay"
+      },
+      {
+        "id": "so-k6b6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Nal\" mean?",
+        "questionFr": "Que veut dire « Nal » ?",
+        "correctAnswer": "Light, lamp",
+        "options": [
+          "Light, lamp",
+          "Wake up, get up",
+          "Put out the light",
+          "It is morning"
+        ],
+        "correctAnswerFr": "Lumière, lampe",
+        "optionsFr": [
+          "Lumière, lampe",
+          "Réveille-toi",
+          "Éteins la lumière",
+          "C'est le matin"
+        ],
+        "explain": "\"Nal\" = Light, lamp.",
+        "explainFr": "« Nal » = Lumière, lampe."
+      },
+      {
+        "id": "so-k6b6-q16",
+        "type": "multiple-choice",
+        "question": "Hodan asks you to do something. Tap it in her room.",
+        "questionFr": "Hodan te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Fermer la porte",
+        "optionsFr": [
+          "Fermer la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Night: close the door.",
+        "explainFr": "La nuit : ferme la porte.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "on"
+          },
+          "line": "Waa habeen. Xir albaabka."
+        }
+      },
+      {
+        "id": "so-k6b6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Qubeyso\" mean?",
+        "questionFr": "Que veut dire « Qubeyso » ?",
+        "correctAnswer": "Take a bath, wash",
+        "options": [
+          "Fetch water",
+          "Take a bath, wash",
+          "Sweep",
+          "Put on your clothes"
+        ],
+        "correctAnswerFr": "Lave-toi",
+        "optionsFr": [
+          "Va chercher de l'eau",
+          "Lave-toi",
+          "Balaie",
+          "Mets tes habits"
+        ],
+        "explain": "\"Qubeyso\" = Take a bath, wash.",
+        "explainFr": "« Qubeyso » = Lave-toi."
+      },
+      {
+        "id": "so-k6b6-q18",
+        "type": "type-answer",
+        "question": "Type \"Take a bath, wash\" in Somali",
+        "questionFr": "Écris « Lave-toi » en somali",
+        "correctAnswer": "Qubeyso",
+        "explain": "\"Qubeyso\" = Take a bath, wash.",
+        "explainFr": "« Qubeyso » = Lave-toi."
+      },
+      {
+        "id": "so-k6b6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Have you eaten?\" in Somali?",
+        "questionFr": "Comment dit-on « As-tu mangé ? » en somali ?",
+        "correctAnswer": "Wax ma cuntay?",
+        "options": [
+          "Guriga ayaan joogaa",
+          "Waan seexanayaa",
+          "Wax ma cuntay?",
+          "Waan cunay"
+        ],
+        "explain": "\"Wax ma cuntay?\" = have you eaten something? An everyday sign of care.",
+        "explainFr": "« Wax ma cuntay ? » = as-tu mangé quelque chose ? Un signe d'attention."
+      },
+      {
+        "id": "so-k6b6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Door\" in Somali?",
+        "questionFr": "Comment dit-on « Porte » en somali ?",
+        "correctAnswer": "Albaab",
+        "options": [
+          "Waa subax",
+          "Albaab",
+          "Toos",
+          "Nal"
+        ],
+        "explain": "\"Albaab\" = Door.",
+        "explainFr": "« Albaab » = Porte."
+      }
+    ]
+  },
+  {
+    "id": "so-k6b-7",
+    "stageId": "somali-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The routine test",
+    "titleFr": "L'épreuve de la routine",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "so-k6b7-q1",
+        "type": "multiple-choice",
+        "question": "The routine test. Put the day in order: wake up, bathe, eat, sleep.",
+        "questionFr": "L'épreuve de la routine. Mets la journée dans l'ordre : réveil, toilette, repas, sommeil.",
+        "correctAnswer": "Toos, qubeyso, cun, seexo",
+        "options": [
+          "Toos, qubeyso, cun, seexo",
+          "Seexo, cun, qubeyso, toos",
+          "Cun, seexo, toos, qubeyso",
+          "Qubeyso, seexo, toos, cun"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Maalintaada i tus."
+        }
+      },
+      {
+        "id": "so-k6b7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Toos\" mean?",
+        "questionFr": "Que veut dire « Toos » ?",
+        "correctAnswer": "Wake up, get up",
+        "options": [
+          "Wake up, get up",
+          "Light, lamp",
+          "Open the door",
+          "Put out the light"
+        ],
+        "correctAnswerFr": "Réveille-toi",
+        "optionsFr": [
+          "Réveille-toi",
+          "Lumière, lampe",
+          "Ouvre la porte",
+          "Éteins la lumière"
+        ],
+        "explain": "\"Toos\" = Wake up, get up.",
+        "explainFr": "« Toos » = Réveille-toi."
+      },
+      {
+        "id": "so-k6b7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Habeen\" mean?",
+        "questionFr": "Que veut dire « Habeen » ?",
+        "correctAnswer": "Night",
+        "options": [
+          "Close the door",
+          "Dream",
+          "Good night",
+          "Night"
+        ],
+        "correctAnswerFr": "Nuit",
+        "optionsFr": [
+          "Ferme la porte",
+          "Rêve",
+          "Bonne nuit",
+          "Nuit"
+        ],
+        "explain": "\"Habeen\" = Night.",
+        "explainFr": "« Habeen » = Nuit."
+      },
+      {
+        "id": "so-k6b7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Riyo\" mean?",
+        "questionFr": "Que veut dire « Riyo » ?",
+        "correctAnswer": "Dream",
+        "options": [
+          "Close the door",
+          "Switch on the light",
+          "Dream",
+          "Good night"
+        ],
+        "correctAnswerFr": "Rêve",
+        "optionsFr": [
+          "Ferme la porte",
+          "Allume la lumière",
+          "Rêve",
+          "Bonne nuit"
+        ],
+        "explain": "\"Riyo\" = Dream.",
+        "explainFr": "« Riyo » = Rêve."
+      },
+      {
+        "id": "so-k6b7-m4",
+        "type": "type-answer",
+        "question": "Type \"Good night\" in Somali",
+        "questionFr": "Écris « Bonne nuit » en somali",
+        "correctAnswer": "Habeen wanaagsan",
+        "explain": "\"Habeen wanaagsan\" = good night; the answer is \"Adiguna\" = you too.",
+        "explainFr": "« Habeen wanaagsan » = bonne nuit ; on répond « Adiguna » = toi aussi."
+      },
+      {
+        "id": "so-k6b7-m5",
+        "type": "multiple-choice",
+        "question": "Do what Hodan asks: \"Biyo dhaami.\"",
+        "questionFr": "Fais ce que demande Hodan : « Biyo dhaami. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "Fetch water.",
+        "explainFr": "Va chercher de l'eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Biyo dhaami.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "so-k6b7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am at home\" in Somali?",
+        "questionFr": "Comment dit-on « Je suis à la maison » en somali ?",
+        "correctAnswer": "Guriga ayaan joogaa",
+        "options": [
+          "Waan cunay",
+          "Hurdo",
+          "Wax ma cuntay?",
+          "Guriga ayaan joogaa"
+        ],
+        "explain": "\"Guriga ayaan joogaa\" = I am at home.",
+        "explainFr": "« Guriga ayaan joogaa » = Je suis à la maison."
+      },
+      {
+        "id": "so-k6b7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have eaten\" in Somali?",
+        "questionFr": "Comment dit-on « J'ai mangé » en somali ?",
+        "correctAnswer": "Waan cunay",
+        "options": [
+          "Guriga ayaan joogaa",
+          "Waan cunay",
+          "Weli ma cunin",
+          "Hurdo"
+        ],
+        "explain": "\"Waan cunay\" = I have eaten.",
+        "explainFr": "« Waan cunay » = J'ai mangé."
+      },
+      {
+        "id": "so-k6b7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Put out the light\" in Somali?",
+        "questionFr": "Comment dit-on « Éteins la lumière » en somali ?",
+        "correctAnswer": "Dami nalka",
+        "options": [
+          "Waa subax",
+          "Nal",
+          "Dami nalka",
+          "Albaab"
+        ],
+        "explain": "\"Dami nalka\" = Put out the light.",
+        "explainFr": "« Dami nalka » = Éteins la lumière."
+      },
+      {
+        "id": "so-k6b7-m9",
+        "type": "multiple-choice",
+        "question": "\"Adiguna!\" means ...?",
+        "questionFr": "« Adiguna ! » veut dire ... ?",
+        "correctAnswer": "You too",
+        "options": [
+          "You too",
+          "Good morning",
+          "Welcome",
+          "Well done"
+        ],
+        "correctAnswerFr": "Toi aussi",
+        "optionsFr": [
+          "Toi aussi",
+          "Bonjour",
+          "Bienvenue",
+          "Bravo"
+        ]
+      },
+      {
+        "id": "so-k6b7-m10",
+        "type": "multiple-choice",
+        "question": "Do what Hodan asks: \"Kaalay wax cun!\"",
+        "questionFr": "Fais ce que demande Hodan : « Kaalay wax cun! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Come and eat.",
+        "explainFr": "Viens manger.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Kaalay wax cun!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "so-k6b7-m11",
+        "type": "multiple-choice",
+        "question": "First thing in the morning, Cabdi sweeps the yard. What is he doing?",
+        "questionFr": "Tôt le matin, Cabdi balaie la cour. Que fait-il ?",
+        "correctAnswer": "Wuu xaaqayaa",
+        "options": [
+          "Wuu xaaqayaa",
+          "Wuu qubeysanayaa",
+          "Wuu cunayaa",
+          "Wuu seexanayaa"
+        ],
+        "explain": "\"Wuu xaaqayaa\" = he is sweeping. Children sweep the yard (deyr) before school.",
+        "explainFr": "« Wuu xaaqayaa » = il balaie. Les enfants balaient la cour (deyr) avant l'école."
+      },
+      {
+        "id": "so-k6b7-m12",
+        "type": "multiple-choice",
+        "question": "Hooyo knocks: \"Hodan, toos! Waa subax!\" What does she want?",
+        "questionFr": "Hooyo frappe : « Hodan, toos ! Waa subax ! » Que veut-elle ?",
+        "correctAnswer": "Hodan to wake up",
+        "options": [
+          "Hodan to wake up",
+          "Hodan to sleep",
+          "Hodan to cook",
+          "Hodan to leave"
+        ],
+        "correctAnswerFr": "Que Hodan se réveille",
+        "optionsFr": [
+          "Que Hodan se réveille",
+          "Que Hodan dorme",
+          "Que Hodan cuisine",
+          "Que Hodan parte"
+        ]
+      },
+      {
+        "id": "so-k6b7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Work, chore\" in Somali?",
+        "questionFr": "Comment dit-on « Travail, corvée » en somali ?",
+        "correctAnswer": "Shaqo",
+        "options": [
+          "Xiro dharka",
+          "Qubeyso",
+          "Biyo dhaami",
+          "Shaqo"
+        ],
+        "explain": "\"Shaqo\" = Work, chore.",
+        "explainFr": "« Shaqo » = Travail, corvée."
+      },
+      {
+        "id": "so-k6b7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fetch water\" in Somali?",
+        "questionFr": "Comment dit-on « Va chercher de l'eau » en somali ?",
+        "correctAnswer": "Biyo dhaami",
+        "options": [
+          "Xiro dharka",
+          "Biyo dhaami",
+          "Xaaq",
+          "Cadayga"
+        ],
+        "explain": "\"Biyo dhaami\" = Fetch water.",
+        "explainFr": "« Biyo dhaami » = Va chercher de l'eau."
+      },
+      {
+        "id": "so-k6b7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wake up, get up\" in Somali?",
+        "questionFr": "Comment dit-on « Réveille-toi » en somali ?",
+        "correctAnswer": "Toos",
+        "options": [
+          "Toos",
+          "Nal",
+          "Fur albaabka",
+          "Waa subax"
+        ],
+        "explain": "\"Toos\" = Wake up, get up.",
+        "explainFr": "« Toos » = Réveille-toi."
+      },
+      {
+        "id": "so-k6b7-m16",
+        "type": "type-answer",
+        "question": "Say you have eaten.",
+        "questionFr": "Dis que tu as mangé.",
+        "correctAnswer": "Waan cunay"
+      },
+      {
+        "id": "so-k6b7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have not eaten yet\" in Somali?",
+        "questionFr": "Comment dit-on « Je n'ai pas encore mangé » en somali ?",
+        "correctAnswer": "Weli ma cunin",
+        "options": [
+          "Waan cunay",
+          "Waan seexanayaa",
+          "Guriga ayaan joogaa",
+          "Weli ma cunin"
+        ],
+        "explain": "\"Weli\" = still, yet: \"weli ma cunin\" = I have not eaten yet.",
+        "explainFr": "« Weli » = encore : « weli ma cunin » = je n'ai pas encore mangé."
+      },
+      {
+        "id": "so-k6b7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"The tooth-stick\" in Somali?",
+        "questionFr": "Comment dit-on « Le bâton à dents » en somali ?",
+        "correctAnswer": "Cadayga",
+        "options": [
+          "Xiro dharka",
+          "Biyo dhaami",
+          "Xaaq",
+          "Cadayga"
+        ],
+        "explain": "\"Caday\" = the tooth-stick, a twig chewed to clean the teeth; many people still use it.",
+        "explainFr": "« Caday » = le bâton à dents, une brindille mâchée pour se nettoyer les dents ; beaucoup l'utilisent encore."
+      },
+      {
+        "id": "so-k6b7-q20",
+        "type": "multiple-choice",
+        "question": "Hooyo: \"Wax walba si fiican baad u samaysaa!\" What does she say?",
+        "questionFr": "Hooyo : « Wax walba si fiican baad u samaysaa ! » Que dit-elle ?",
+        "correctAnswer": "You do everything well!",
+        "options": [
+          "You do everything well!",
+          "You are dirty!",
+          "You are late!",
+          "Go to sleep!"
+        ],
+        "correctAnswerFr": "Tu fais tout bien !",
+        "optionsFr": [
+          "Tu fais tout bien !",
+          "Tu es sale !",
+          "Tu es en retard !",
+          "Va dormir !"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Wax walba si fiican baad u samaysaa!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "so-k6c-1",
+    "stageId": "somali-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Gudaha, dibadda: inside and outside",
+    "titleFr": "Gudaha, dibadda : dedans et dehors",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "so-k6c1-q1",
+        "type": "multiple-choice",
+        "question": "A wall goes around the house and its yard. What is it called?",
+        "questionFr": "Un mur entoure la maison et sa cour. Comment ça se dit ?",
+        "correctAnswer": "Deyr",
+        "options": [
+          "Deyr",
+          "Sariir",
+          "Albaab",
+          "Nal"
+        ]
+      },
+      {
+        "id": "so-k6c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Guri\" mean?",
+        "questionFr": "Que veut dire « Guri » ?",
+        "correctAnswer": "House, home",
+        "options": [
+          "House, home",
+          "Bed",
+          "Room",
+          "Outside"
+        ],
+        "correctAnswerFr": "Maison",
+        "optionsFr": [
+          "Maison",
+          "Lit",
+          "Chambre",
+          "Dehors"
+        ],
+        "explain": "\"Guri\" = House, home.",
+        "explainFr": "« Guri » = Maison."
+      },
+      {
+        "id": "so-k6c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Gudaha\" mean?",
+        "questionFr": "Que veut dire « Gudaha » ?",
+        "correctAnswer": "Inside",
+        "options": [
+          "Outside",
+          "Bed",
+          "Inside",
+          "Yard, fence"
+        ],
+        "correctAnswerFr": "Dedans",
+        "optionsFr": [
+          "Dehors",
+          "Lit",
+          "Dedans",
+          "Cour, clôture"
+        ],
+        "explain": "\"Gudaha\" = Inside.",
+        "explainFr": "« Gudaha » = Dedans."
+      },
+      {
+        "id": "so-k6c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Dibadda\" mean?",
+        "questionFr": "Que veut dire « Dibadda » ?",
+        "correctAnswer": "Outside",
+        "options": [
+          "Yard, fence",
+          "Inside",
+          "Room",
+          "Outside"
+        ],
+        "correctAnswerFr": "Dehors",
+        "optionsFr": [
+          "Cour, clôture",
+          "Dedans",
+          "Chambre",
+          "Dehors"
+        ],
+        "explain": "\"Dibadda\" = Outside.",
+        "explainFr": "« Dibadda » = Dehors."
+      },
+      {
+        "id": "so-k6c1-q5",
+        "type": "multiple-choice",
+        "question": "It is raining. Hooyo: \"Gudaha soo gal!\" Where should you go?",
+        "questionFr": "Il pleut. Hooyo : « Gudaha soo gal ! » Où dois-tu aller ?",
+        "correctAnswer": "Inside",
+        "options": [
+          "Inside",
+          "Outside",
+          "To the market",
+          "To school"
+        ],
+        "correctAnswerFr": "Dedans",
+        "optionsFr": [
+          "Dedans",
+          "Dehors",
+          "Au marché",
+          "À l'école"
+        ]
+      },
+      {
+        "id": "so-k6c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Deyr\" mean?",
+        "questionFr": "Que veut dire « Deyr » ?",
+        "correctAnswer": "Yard, fence",
+        "options": [
+          "Yard, fence",
+          "Outside",
+          "House, home",
+          "Inside"
+        ],
+        "correctAnswerFr": "Cour, clôture",
+        "optionsFr": [
+          "Cour, clôture",
+          "Dehors",
+          "Maison",
+          "Dedans"
+        ],
+        "explain": "\"Deyr\" = the fence or wall around the yard, and the yard inside it, where people sit and drink shaah.",
+        "explainFr": "« Deyr » = la clôture ou le mur autour de la cour, et la cour elle-même, où l'on s'assoit pour boire le shaah."
+      },
+      {
+        "id": "so-k6c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Qol\" mean?",
+        "questionFr": "Que veut dire « Qol » ?",
+        "correctAnswer": "Room",
+        "options": [
+          "Bed",
+          "Inside",
+          "Yard, fence",
+          "Room"
+        ],
+        "correctAnswerFr": "Chambre",
+        "optionsFr": [
+          "Lit",
+          "Dedans",
+          "Cour, clôture",
+          "Chambre"
+        ],
+        "explain": "\"Qol\" = Room.",
+        "explainFr": "« Qol » = Chambre."
+      },
+      {
+        "id": "so-k6c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Sariir\" mean?",
+        "questionFr": "Que veut dire « Sariir » ?",
+        "correctAnswer": "Bed",
+        "options": [
+          "Yard, fence",
+          "Room",
+          "Inside",
+          "Bed"
+        ],
+        "correctAnswerFr": "Lit",
+        "optionsFr": [
+          "Cour, clôture",
+          "Chambre",
+          "Dedans",
+          "Lit"
+        ],
+        "explain": "\"Sariir\" = Bed.",
+        "explainFr": "« Sariir » = Lit."
+      },
+      {
+        "id": "so-k6c1-q9",
+        "type": "multiple-choice",
+        "question": "The children play ... (outside)",
+        "questionFr": "Les enfants jouent ... (dehors)",
+        "correctAnswer": "Dibadda",
+        "options": [
+          "Dibadda",
+          "Gudaha",
+          "Sariirta",
+          "Dheriga"
+        ]
+      },
+      {
+        "id": "so-k6c1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bed\" in Somali?",
+        "questionFr": "Comment dit-on « Lit » en somali ?",
+        "correctAnswer": "Sariir",
+        "options": [
+          "Guri",
+          "Gudaha",
+          "Deyr",
+          "Sariir"
+        ],
+        "explain": "\"Sariir\" = Bed.",
+        "explainFr": "« Sariir » = Lit."
+      },
+      {
+        "id": "so-k6c1-q11",
+        "type": "type-answer",
+        "question": "Type \"Inside\" in Somali",
+        "questionFr": "Écris « Dedans » en somali",
+        "correctAnswer": "Gudaha",
+        "explain": "\"Gudaha\" = Inside.",
+        "explainFr": "« Gudaha » = Dedans."
+      },
+      {
+        "id": "so-k6c1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Inside\" in Somali?",
+        "questionFr": "Comment dit-on « Dedans » en somali ?",
+        "correctAnswer": "Gudaha",
+        "options": [
+          "Gudaha",
+          "Dibadda",
+          "Deyr",
+          "Guri"
+        ],
+        "explain": "\"Gudaha\" = Inside.",
+        "explainFr": "« Gudaha » = Dedans."
+      },
+      {
+        "id": "so-k6c1-q13",
+        "type": "multiple-choice",
+        "question": "Hodan asks you to do something. Tap it in her room.",
+        "questionFr": "Hodan te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "\"Ciyaar\" = play: open the door and go out.",
+        "explainFr": "« Ciyaar » = joue : ouvre la porte et sors.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Dibadda u bax oo ciyaar. Fur albaabka."
+        }
+      },
+      {
+        "id": "so-k6c1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yard, fence\" in Somali?",
+        "questionFr": "Comment dit-on « Cour, clôture » en somali ?",
+        "correctAnswer": "Deyr",
+        "options": [
+          "Dibadda",
+          "Deyr",
+          "Qol",
+          "Sariir"
+        ],
+        "explain": "\"Deyr\" = the fence or wall around the yard, and the yard inside it, where people sit and drink shaah.",
+        "explainFr": "« Deyr » = la clôture ou le mur autour de la cour, et la cour elle-même, où l'on s'assoit pour boire le shaah."
+      },
+      {
+        "id": "so-k6c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Room\" in Somali?",
+        "questionFr": "Comment dit-on « Chambre » en somali ?",
+        "correctAnswer": "Qol",
+        "options": [
+          "Guri",
+          "Deyr",
+          "Qol",
+          "Dibadda"
+        ],
+        "explain": "\"Qol\" = Room.",
+        "explainFr": "« Qol » = Chambre."
+      },
+      {
+        "id": "so-k6c1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Outside\" in Somali?",
+        "questionFr": "Comment dit-on « Dehors » en somali ?",
+        "correctAnswer": "Dibadda",
+        "options": [
+          "Dibadda",
+          "Guri",
+          "Qol",
+          "Deyr"
+        ],
+        "explain": "\"Dibadda\" = Outside.",
+        "explainFr": "« Dibadda » = Dehors."
+      },
+      {
+        "id": "so-k6c1-q17",
+        "type": "multiple-choice",
+        "question": "Where do you sleep?",
+        "questionFr": "Où dors-tu ?",
+        "correctAnswer": "Sariirta",
+        "options": [
+          "Sariirta",
+          "Dheriga",
+          "Suuqa",
+          "Dabka"
+        ],
+        "explain": "\"Sariirta\" = the bed.",
+        "explainFr": "« Sariirta » = le lit."
+      },
+      {
+        "id": "so-k6c1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"House, home\" in Somali?",
+        "questionFr": "Comment dit-on « Maison » en somali ?",
+        "correctAnswer": "Guri",
+        "options": [
+          "Qol",
+          "Gudaha",
+          "Deyr",
+          "Guri"
+        ],
+        "explain": "\"Guri\" = House, home.",
+        "explainFr": "« Guri » = Maison."
+      },
+      {
+        "id": "so-k6c1-q19",
+        "type": "type-answer",
+        "question": "Type \"House, home\" in Somali",
+        "questionFr": "Écris « Maison » en somali",
+        "correctAnswer": "Guri",
+        "explain": "\"Guri\" = House, home.",
+        "explainFr": "« Guri » = Maison."
+      },
+      {
+        "id": "so-k6c1-q20",
+        "type": "type-answer",
+        "question": "Type \"Outside\" in Somali",
+        "questionFr": "Écris « Dehors » en somali",
+        "correctAnswer": "Dibadda",
+        "explain": "\"Dibadda\" = Outside.",
+        "explainFr": "« Dibadda » = Dehors."
+      }
+    ]
+  },
+  {
+    "id": "so-k6c-2",
+    "stageId": "somali-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Kursi, miis: furniture",
+    "titleFr": "Kursi, miis : les meubles",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "so-k6c2-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Kursi\" mean?",
+        "questionFr": "Que veut dire « Kursi » ?",
+        "correctAnswer": "Chair",
+        "options": [
+          "Table",
+          "Chair",
+          "Window",
+          "Basket"
+        ],
+        "correctAnswerFr": "Chaise",
+        "optionsFr": [
+          "Table",
+          "Chaise",
+          "Fenêtre",
+          "Panier"
+        ],
+        "explain": "\"Kursi\" = Chair.",
+        "explainFr": "« Kursi » = Chaise."
+      },
+      {
+        "id": "so-k6c2-q2",
+        "type": "multiple-choice",
+        "question": "Awoowe comes in. The best chair is free. Who sits there?",
+        "questionFr": "Awoowe entre. La meilleure chaise est libre. Qui s'y assoit ?",
+        "correctAnswer": "Awoowe, the elder",
+        "options": [
+          "Awoowe, the elder",
+          "The youngest child",
+          "Nobody ever",
+          "The goat"
+        ],
+        "correctAnswerFr": "Awoowe, l'ancien",
+        "optionsFr": [
+          "Awoowe, l'ancien",
+          "Le plus jeune",
+          "Jamais personne",
+          "La chèvre"
+        ]
+      },
+      {
+        "id": "so-k6c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Miis\" mean?",
+        "questionFr": "Que veut dire « Miis » ?",
+        "correctAnswer": "Table",
+        "options": [
+          "Window",
+          "Table",
+          "Chair",
+          "Basket"
+        ],
+        "correctAnswerFr": "Table",
+        "optionsFr": [
+          "Fenêtre",
+          "Table",
+          "Chaise",
+          "Panier"
+        ],
+        "explain": "\"Miis\" = Table.",
+        "explainFr": "« Miis » = Table."
+      },
+      {
+        "id": "so-k6c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kolay\" mean?",
+        "questionFr": "Que veut dire « Kolay » ?",
+        "correctAnswer": "Basket",
+        "options": [
+          "Mat",
+          "Table",
+          "Chair",
+          "Basket"
+        ],
+        "correctAnswerFr": "Panier",
+        "optionsFr": [
+          "Natte",
+          "Table",
+          "Chaise",
+          "Panier"
+        ],
+        "explain": "\"Kolay\" = Basket.",
+        "explainFr": "« Kolay » = Panier."
+      },
+      {
+        "id": "so-k6c2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Daaqad\" mean?",
+        "questionFr": "Que veut dire « Daaqad » ?",
+        "correctAnswer": "Window",
+        "options": [
+          "Grandfather's chair",
+          "Window",
+          "Basket",
+          "Table"
+        ],
+        "correctAnswerFr": "Fenêtre",
+        "optionsFr": [
+          "La chaise d'Awoowe",
+          "Fenêtre",
+          "Panier",
+          "Table"
+        ],
+        "explain": "\"Daaqad\" = Window.",
+        "explainFr": "« Daaqad » = Fenêtre."
+      },
+      {
+        "id": "so-k6c2-q6",
+        "type": "multiple-choice",
+        "question": "Do what Hodan says: \"Saabuunta miiska saar.\"",
+        "questionFr": "Fais ce que dit Hodan : « Saabuunta miiska saar. »",
+        "correctAnswer": "Put the soap on the table",
+        "options": [
+          "Put the soap on the table",
+          "Put the soap in the basket",
+          "Put the soap under the bench",
+          "Put the bread on the table"
+        ],
+        "correctAnswerFr": "Mets le savon sur la table",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets le savon dans le panier",
+          "Mets le savon sous le banc",
+          "Mets le pain sur la table"
+        ],
+        "explain": "Soap on the table.",
+        "explainFr": "Le savon sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "Saabuunta miiska saar.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "so-k6c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Gogol\" mean?",
+        "questionFr": "Que veut dire « Gogol » ?",
+        "correctAnswer": "Mat",
+        "options": [
+          "Grandfather's chair",
+          "Window",
+          "Mat",
+          "Chair"
+        ],
+        "correctAnswerFr": "Natte",
+        "optionsFr": [
+          "La chaise d'Awoowe",
+          "Fenêtre",
+          "Natte",
+          "Chaise"
+        ],
+        "explain": "\"Gogol\" = the woven mat people sit and sleep on.",
+        "explainFr": "« Gogol » = la natte tressée sur laquelle on s'assoit et on dort."
+      },
+      {
+        "id": "so-k6c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kursiga Awoowe\" mean?",
+        "questionFr": "Que veut dire « Kursiga Awoowe » ?",
+        "correctAnswer": "Grandfather's chair",
+        "options": [
+          "Window",
+          "Basket",
+          "Mat",
+          "Grandfather's chair"
+        ],
+        "correctAnswerFr": "La chaise d'Awoowe",
+        "optionsFr": [
+          "Fenêtre",
+          "Panier",
+          "Natte",
+          "La chaise d'Awoowe"
+        ],
+        "explain": "\"Kursiga Awoowe\" = the elder's chair: the best seat is kept for the oldest person.",
+        "explainFr": "« Kursiga Awoowe » = la chaise de l'ancien : la meilleure place est pour le plus âgé."
+      },
+      {
+        "id": "so-k6c2-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Grandfather's chair\" in Somali?",
+        "questionFr": "Comment dit-on « La chaise d'Awoowe » en somali ?",
+        "correctAnswer": "Kursiga Awoowe",
+        "options": [
+          "Daaqad",
+          "Kursiga Awoowe",
+          "Kolay",
+          "Kursi"
+        ],
+        "explain": "\"Kursiga Awoowe\" = the elder's chair: the best seat is kept for the oldest person.",
+        "explainFr": "« Kursiga Awoowe » = la chaise de l'ancien : la meilleure place est pour le plus âgé."
+      },
+      {
+        "id": "so-k6c2-q10",
+        "type": "multiple-choice",
+        "question": "Do what Hodan says: \"Rootiga kolayga geli.\"",
+        "questionFr": "Fais ce que dit Hodan : « Rootiga kolayga geli. »",
+        "correctAnswer": "Put the bread in the basket",
+        "options": [
+          "Put the bread on the table",
+          "Put the bread in the basket",
+          "Put the bread under the bench",
+          "Put the eggs in the basket"
+        ],
+        "correctAnswerFr": "Mets le pain dans le panier",
+        "optionsFr": [
+          "Mets le pain sur la table",
+          "Mets le pain dans le panier",
+          "Mets le pain sous le banc",
+          "Mets les œufs dans le panier"
+        ],
+        "explain": "Bread in the basket.",
+        "explainFr": "Le pain dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Rootiga kolayga geli.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "so-k6c2-q11",
+        "type": "type-answer",
+        "question": "Type \"Table\" in Somali",
+        "questionFr": "Écris « Table » en somali",
+        "correctAnswer": "Miis",
+        "explain": "\"Miis\" = Table.",
+        "explainFr": "« Miis » = Table."
+      },
+      {
+        "id": "so-k6c2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mat\" in Somali?",
+        "questionFr": "Comment dit-on « Natte » en somali ?",
+        "correctAnswer": "Gogol",
+        "options": [
+          "Kolay",
+          "Gogol",
+          "Kursi",
+          "Daaqad"
+        ],
+        "explain": "\"Gogol\" = the woven mat people sit and sleep on.",
+        "explainFr": "« Gogol » = la natte tressée sur laquelle on s'assoit et on dort."
+      },
+      {
+        "id": "so-k6c2-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Window\" in Somali?",
+        "questionFr": "Comment dit-on « Fenêtre » en somali ?",
+        "correctAnswer": "Daaqad",
+        "options": [
+          "Daaqad",
+          "Miis",
+          "Kursiga Awoowe",
+          "Gogol"
+        ],
+        "explain": "\"Daaqad\" = Window.",
+        "explainFr": "« Daaqad » = Fenêtre."
+      },
+      {
+        "id": "so-k6c2-q14",
+        "type": "multiple-choice",
+        "question": "Hodan looks out at the rain. What does she open?",
+        "questionFr": "Hodan regarde la pluie dehors. Qu'ouvre-t-elle ?",
+        "correctAnswer": "Daaqad",
+        "options": [
+          "Daaqad",
+          "Dheri",
+          "Sariir",
+          "Kursi"
+        ]
+      },
+      {
+        "id": "so-k6c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table\" in Somali?",
+        "questionFr": "Comment dit-on « Table » en somali ?",
+        "correctAnswer": "Miis",
+        "options": [
+          "Miis",
+          "Kursiga Awoowe",
+          "Daaqad",
+          "Kolay"
+        ],
+        "explain": "\"Miis\" = Table.",
+        "explainFr": "« Miis » = Table."
+      },
+      {
+        "id": "so-k6c2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Basket\" in Somali?",
+        "questionFr": "Comment dit-on « Panier » en somali ?",
+        "correctAnswer": "Kolay",
+        "options": [
+          "Miis",
+          "Kursi",
+          "Kolay",
+          "Kursiga Awoowe"
+        ],
+        "explain": "\"Kolay\" = Basket.",
+        "explainFr": "« Kolay » = Panier."
+      },
+      {
+        "id": "so-k6c2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chair\" in Somali?",
+        "questionFr": "Comment dit-on « Chaise » en somali ?",
+        "correctAnswer": "Kursi",
+        "options": [
+          "Kolay",
+          "Kursi",
+          "Kursiga Awoowe",
+          "Daaqad"
+        ],
+        "explain": "\"Kursi\" = Chair.",
+        "explainFr": "« Kursi » = Chaise."
+      },
+      {
+        "id": "so-k6c2-q18",
+        "type": "multiple-choice",
+        "question": "Do what Awoowe Nuur says: \"Saliidda kursiga hoostiisa dhig.\"",
+        "questionFr": "Fais ce que dit Awoowe Nuur : « Saliidda kursiga hoostiisa dhig. »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the oil on the table",
+          "Put the oil in the basket",
+          "Put the oil under the bench",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets l'huile sur la table",
+          "Mets l'huile dans le panier",
+          "Mets l'huile sous le banc",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Oil under the bench.",
+        "explainFr": "L'huile sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Saliidda kursiga hoostiisa dhig.",
+          "npc": "elder",
+          "put": true
+        }
+      },
+      {
+        "id": "so-k6c2-q19",
+        "type": "type-answer",
+        "question": "Type \"Chair\" in Somali",
+        "questionFr": "Écris « Chaise » en somali",
+        "correctAnswer": "Kursi",
+        "explain": "\"Kursi\" = Chair.",
+        "explainFr": "« Kursi » = Chaise."
+      },
+      {
+        "id": "so-k6c2-q20",
+        "type": "type-answer",
+        "question": "Type \"Basket\" in Somali",
+        "questionFr": "Écris « Panier » en somali",
+        "correctAnswer": "Kolay",
+        "explain": "\"Kolay\" = Basket.",
+        "explainFr": "« Kolay » = Panier."
+      }
+    ]
+  },
+  {
+    "id": "so-k6c-3",
+    "stageId": "somali-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Ri, geel, bakayle: animals",
+    "titleFr": "Ri, geel, bakayle : les animaux",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "so-k6c3-q1",
+        "type": "multiple-choice",
+        "question": "Which animal says \"meh\" in the yard?",
+        "questionFr": "Quel animal fait « mêê » dans la cour ?",
+        "correctAnswer": "Ri",
+        "options": [
+          "Ri",
+          "Digaag",
+          "Eey",
+          "Bisad"
+        ]
+      },
+      {
+        "id": "so-k6c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ri\" mean?",
+        "questionFr": "Que veut dire « Ri » ?",
+        "correctAnswer": "Goat",
+        "options": [
+          "Goat",
+          "Cat",
+          "Hare",
+          "Camel"
+        ],
+        "correctAnswerFr": "Chèvre",
+        "optionsFr": [
+          "Chèvre",
+          "Chat",
+          "Lièvre",
+          "Chameau"
+        ],
+        "explain": "\"Ri\" = Goat.",
+        "explainFr": "« Ri » = Chèvre."
+      },
+      {
+        "id": "so-k6c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Digaag\" mean?",
+        "questionFr": "Que veut dire « Digaag » ?",
+        "correctAnswer": "Chicken",
+        "options": [
+          "Camel",
+          "Hare",
+          "Chicken",
+          "Goat"
+        ],
+        "correctAnswerFr": "Poule",
+        "optionsFr": [
+          "Chameau",
+          "Lièvre",
+          "Poule",
+          "Chèvre"
+        ],
+        "explain": "\"Digaag\" = Chicken.",
+        "explainFr": "« Digaag » = Poule."
+      },
+      {
+        "id": "so-k6c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Eey\" mean?",
+        "questionFr": "Que veut dire « Eey » ?",
+        "correctAnswer": "Dog",
+        "options": [
+          "Chicken",
+          "Camel",
+          "Goat",
+          "Dog"
+        ],
+        "correctAnswerFr": "Chien",
+        "optionsFr": [
+          "Poule",
+          "Chameau",
+          "Chèvre",
+          "Chien"
+        ],
+        "explain": "\"Eey\" = Dog.",
+        "explainFr": "« Eey » = Chien."
+      },
+      {
+        "id": "so-k6c3-q5",
+        "type": "multiple-choice",
+        "question": "Herders take the geel far into the bush for grass and water. What are they?",
+        "questionFr": "Les éleveurs mènent les geel loin dans la brousse pour l'herbe et l'eau. Qu'est-ce que c'est ?",
+        "correctAnswer": "Camels",
+        "options": [
+          "Camels",
+          "Goats",
+          "Cats",
+          "Chickens"
+        ],
+        "correctAnswerFr": "Des chameaux",
+        "optionsFr": [
+          "Des chameaux",
+          "Des chèvres",
+          "Des chats",
+          "Des poules"
+        ]
+      },
+      {
+        "id": "so-k6c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Bisad\" mean?",
+        "questionFr": "Que veut dire « Bisad » ?",
+        "correctAnswer": "Cat",
+        "options": [
+          "Dog",
+          "Camel",
+          "Hare",
+          "Cat"
+        ],
+        "correctAnswerFr": "Chat",
+        "optionsFr": [
+          "Chien",
+          "Chameau",
+          "Lièvre",
+          "Chat"
+        ],
+        "explain": "\"Bisad\" = Cat.",
+        "explainFr": "« Bisad » = Chat."
+      },
+      {
+        "id": "so-k6c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Geel\" mean?",
+        "questionFr": "Que veut dire « Geel » ?",
+        "correctAnswer": "Camel",
+        "options": [
+          "Dog",
+          "Camel",
+          "Chicken",
+          "Hare"
+        ],
+        "correctAnswerFr": "Chameau",
+        "optionsFr": [
+          "Chien",
+          "Chameau",
+          "Poule",
+          "Lièvre"
+        ],
+        "explain": "\"Geel\" = camels: the pride of Somali herders; there are more camels in Somalia than almost anywhere.",
+        "explainFr": "« Geel » = les chameaux : la fierté des éleveurs somalis ; la Somalie compte plus de chameaux que presque tout autre pays."
+      },
+      {
+        "id": "so-k6c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Bakayle\" mean?",
+        "questionFr": "Que veut dire « Bakayle » ?",
+        "correctAnswer": "Hare",
+        "options": [
+          "Hare",
+          "Dog",
+          "Camel",
+          "Chicken"
+        ],
+        "correctAnswerFr": "Lièvre",
+        "optionsFr": [
+          "Lièvre",
+          "Chien",
+          "Chameau",
+          "Poule"
+        ],
+        "explain": "\"Bakayle\" = the hare, the clever one of many Somali tales.",
+        "explainFr": "« Bakayle » = le lièvre, le malin de beaucoup de contes somalis."
+      },
+      {
+        "id": "so-k6c3-q9",
+        "type": "multiple-choice",
+        "question": "Which animal is the clever one in many Somali tales?",
+        "questionFr": "Quel animal est le malin de beaucoup de contes somalis ?",
+        "correctAnswer": "Bakayle",
+        "options": [
+          "Bakayle",
+          "Eey",
+          "Geel",
+          "Ri"
+        ]
+      },
+      {
+        "id": "so-k6c3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hare\" in Somali?",
+        "questionFr": "Comment dit-on « Lièvre » en somali ?",
+        "correctAnswer": "Bakayle",
+        "options": [
+          "Bakayle",
+          "Eey",
+          "Digaag",
+          "Geel"
+        ],
+        "explain": "\"Bakayle\" = the hare, the clever one of many Somali tales.",
+        "explainFr": "« Bakayle » = le lièvre, le malin de beaucoup de contes somalis."
+      },
+      {
+        "id": "so-k6c3-q11",
+        "type": "type-answer",
+        "question": "Type \"Dog\" in Somali",
+        "questionFr": "Écris « Chien » en somali",
+        "correctAnswer": "Eey",
+        "explain": "\"Eey\" = Dog.",
+        "explainFr": "« Eey » = Chien."
+      },
+      {
+        "id": "so-k6c3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cat\" in Somali?",
+        "questionFr": "Comment dit-on « Chat » en somali ?",
+        "correctAnswer": "Bisad",
+        "options": [
+          "Bisad",
+          "Bakayle",
+          "Geel",
+          "Eey"
+        ],
+        "explain": "\"Bisad\" = Cat.",
+        "explainFr": "« Bisad » = Chat."
+      },
+      {
+        "id": "so-k6c3-q13",
+        "type": "multiple-choice",
+        "question": "The eey guards the house. What is it?",
+        "questionFr": "L'eey garde la maison. Qu'est-ce que c'est ?",
+        "correctAnswer": "Dog",
+        "options": [
+          "Dog",
+          "Cat",
+          "Hare",
+          "Goat"
+        ],
+        "correctAnswerFr": "Chien",
+        "optionsFr": [
+          "Chien",
+          "Chat",
+          "Lièvre",
+          "Chèvre"
+        ]
+      },
+      {
+        "id": "so-k6c3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chicken\" in Somali?",
+        "questionFr": "Comment dit-on « Poule » en somali ?",
+        "correctAnswer": "Digaag",
+        "options": [
+          "Eey",
+          "Ri",
+          "Bisad",
+          "Digaag"
+        ],
+        "explain": "\"Digaag\" = Chicken.",
+        "explainFr": "« Digaag » = Poule."
+      },
+      {
+        "id": "so-k6c3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Goat\" in Somali?",
+        "questionFr": "Comment dit-on « Chèvre » en somali ?",
+        "correctAnswer": "Ri",
+        "options": [
+          "Ri",
+          "Eey",
+          "Bakayle",
+          "Bisad"
+        ],
+        "explain": "\"Ri\" = Goat.",
+        "explainFr": "« Ri » = Chèvre."
+      },
+      {
+        "id": "so-k6c3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dog\" in Somali?",
+        "questionFr": "Comment dit-on « Chien » en somali ?",
+        "correctAnswer": "Eey",
+        "options": [
+          "Eey",
+          "Bisad",
+          "Geel",
+          "Bakayle"
+        ],
+        "explain": "\"Eey\" = Dog.",
+        "explainFr": "« Eey » = Chien."
+      },
+      {
+        "id": "so-k6c3-q17",
+        "type": "type-answer",
+        "question": "Type \"cat\" in Somali.",
+        "questionFr": "Écris « chat » en somali.",
+        "correctAnswer": "Bisad"
+      },
+      {
+        "id": "so-k6c3-q18",
+        "type": "type-answer",
+        "question": "Type \"Goat\" in Somali",
+        "questionFr": "Écris « Chèvre » en somali",
+        "correctAnswer": "Ri",
+        "explain": "\"Ri\" = Goat.",
+        "explainFr": "« Ri » = Chèvre."
+      },
+      {
+        "id": "so-k6c3-q19",
+        "type": "type-answer",
+        "question": "Type \"Chicken\" in Somali",
+        "questionFr": "Écris « Poule » en somali",
+        "correctAnswer": "Digaag",
+        "explain": "\"Digaag\" = Chicken.",
+        "explainFr": "« Digaag » = Poule."
+      },
+      {
+        "id": "so-k6c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Camel\" in Somali?",
+        "questionFr": "Comment dit-on « Chameau » en somali ?",
+        "correctAnswer": "Geel",
+        "options": [
+          "Ri",
+          "Geel",
+          "Bisad",
+          "Eey"
+        ],
+        "explain": "\"Geel\" = camels: the pride of Somali herders; there are more camels in Somalia than almost anywhere.",
+        "explainFr": "« Geel » = les chameaux : la fierté des éleveurs somalis ; la Somalie compte plus de chameaux que presque tout autre pays."
+      }
+    ]
+  },
+  {
+    "id": "so-k6c-4",
+    "stageId": "somali-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Xaggee buu yaal? Where things are",
+    "titleFr": "Xaggee buu yaal ? Où sont les choses",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "so-k6c4-q1",
+        "type": "multiple-choice",
+        "question": "Hooyo: \"Aaway nalkaygii?\" It is on the table. What do you say?",
+        "questionFr": "Hooyo : « Aaway nalkaygii ? » Elle est sur la table. Que dis-tu ?",
+        "correctAnswer": "Miiska dusha ayuu saaran yahay",
+        "options": [
+          "Miiska dusha ayuu saaran yahay",
+          "Kolayga ayuu ku jiraa",
+          "Kursiga hoostiisa ayuu yaal",
+          "Waa fog yahay"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Aaway nalkaygii?"
+        }
+      },
+      {
+        "id": "so-k6c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Xaggee buu yaal?\" mean?",
+        "questionFr": "Que veut dire « Xaggee buu yaal? » ?",
+        "correctAnswer": "Where is it?",
+        "options": [
+          "Where is it?",
+          "It is in the basket",
+          "In front of it",
+          "Beside it"
+        ],
+        "correctAnswerFr": "Où est-ce ?",
+        "optionsFr": [
+          "Où est-ce ?",
+          "C'est dans le panier",
+          "Devant",
+          "À côté"
+        ],
+        "explain": "\"Xaggee buu yaal?\" = where is it lying? \"Aaway ...?\" also asks where something is.",
+        "explainFr": "« Xaggee buu yaal ? » = où se trouve-t-il ? « Aaway ... ? » demande aussi où est quelque chose."
+      },
+      {
+        "id": "so-k6c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Miiska dusha ayuu saaran yahay\" mean?",
+        "questionFr": "Que veut dire « Miiska dusha ayuu saaran yahay » ?",
+        "correctAnswer": "It is on the table",
+        "options": [
+          "It is on the table",
+          "Where is it?",
+          "It is in the basket",
+          "It is under the chair"
+        ],
+        "correctAnswerFr": "C'est sur la table",
+        "optionsFr": [
+          "C'est sur la table",
+          "Où est-ce ?",
+          "C'est dans le panier",
+          "C'est sous la chaise"
+        ],
+        "explain": "\"Miiska dusha ayuu saaran yahay\" = It is on the table.",
+        "explainFr": "« Miiska dusha ayuu saaran yahay » = C'est sur la table."
+      },
+      {
+        "id": "so-k6c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kolayga ayuu ku jiraa\" mean?",
+        "questionFr": "Que veut dire « Kolayga ayuu ku jiraa » ?",
+        "correctAnswer": "It is in the basket",
+        "options": [
+          "It is in the basket",
+          "In front of it",
+          "It is on the table",
+          "Where is it?"
+        ],
+        "correctAnswerFr": "C'est dans le panier",
+        "optionsFr": [
+          "C'est dans le panier",
+          "Devant",
+          "C'est sur la table",
+          "Où est-ce ?"
+        ],
+        "explain": "\"Kolayga ayuu ku jiraa\" = It is in the basket.",
+        "explainFr": "« Kolayga ayuu ku jiraa » = C'est dans le panier."
+      },
+      {
+        "id": "so-k6c4-q5",
+        "type": "multiple-choice",
+        "question": "Do what Hodan says: \"Ukunta kolayga geli.\"",
+        "questionFr": "Fais ce que dit Hodan : « Ukunta kolayga geli. »",
+        "correctAnswer": "Put the eggs in the basket",
+        "options": [
+          "Put the eggs on the table",
+          "Put the eggs in the basket",
+          "Put the eggs under the bench",
+          "Put the sugar in the basket"
+        ],
+        "correctAnswerFr": "Mets les œufs dans le panier",
+        "optionsFr": [
+          "Mets les œufs sur la table",
+          "Mets les œufs dans le panier",
+          "Mets les œufs sous le banc",
+          "Mets le sucre dans le panier"
+        ],
+        "explain": "Eggs in the basket.",
+        "explainFr": "Les œufs dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Ukunta kolayga geli.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "so-k6c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kursiga hoostiisa ayuu yaal\" mean?",
+        "questionFr": "Que veut dire « Kursiga hoostiisa ayuu yaal » ?",
+        "correctAnswer": "It is under the chair",
+        "options": [
+          "It is under the chair",
+          "It is in the basket",
+          "It is on the table",
+          "In front of it"
+        ],
+        "correctAnswerFr": "C'est sous la chaise",
+        "optionsFr": [
+          "C'est sous la chaise",
+          "C'est dans le panier",
+          "C'est sur la table",
+          "Devant"
+        ],
+        "explain": "\"Kursiga hoostiisa ayuu yaal\" = It is under the chair.",
+        "explainFr": "« Kursiga hoostiisa ayuu yaal » = C'est sous la chaise."
+      },
+      {
+        "id": "so-k6c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Agtiisa\" mean?",
+        "questionFr": "Que veut dire « Agtiisa » ?",
+        "correctAnswer": "Beside it",
+        "options": [
+          "Beside it",
+          "It is under the chair",
+          "Where is it?",
+          "It is on the table"
+        ],
+        "correctAnswerFr": "À côté",
+        "optionsFr": [
+          "À côté",
+          "C'est sous la chaise",
+          "Où est-ce ?",
+          "C'est sur la table"
+        ],
+        "explain": "\"Agtiisa\" = Beside it.",
+        "explainFr": "« Agtiisa » = À côté."
+      },
+      {
+        "id": "so-k6c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Hortiisa\" mean?",
+        "questionFr": "Que veut dire « Hortiisa » ?",
+        "correctAnswer": "In front of it",
+        "options": [
+          "Where is it?",
+          "In front of it",
+          "It is under the chair",
+          "Beside it"
+        ],
+        "correctAnswerFr": "Devant",
+        "optionsFr": [
+          "Où est-ce ?",
+          "Devant",
+          "C'est sous la chaise",
+          "À côté"
+        ],
+        "explain": "\"Hortiisa\" = In front of it.",
+        "explainFr": "« Hortiisa » = Devant."
+      },
+      {
+        "id": "so-k6c4-q9",
+        "type": "multiple-choice",
+        "question": "The cat sleeps under the chair. Which is right?",
+        "questionFr": "Le chat dort sous la chaise. Lequel est juste ?",
+        "correctAnswer": "Bisaddu kursiga hoostiisa ayay ku seexanaysaa",
+        "options": [
+          "Bisaddu kursiga hoostiisa ayay ku seexanaysaa",
+          "Bisaddu miiska dusha ayay ku seexanaysaa",
+          "Bisaddu kolayga ayay ku seexanaysaa",
+          "Bisaddu suuqa ayay joogtaa"
+        ]
+      },
+      {
+        "id": "so-k6c4-q10",
+        "type": "type-answer",
+        "question": "Type \"In front of it\" in Somali",
+        "questionFr": "Écris « Devant » en somali",
+        "correctAnswer": "Hortiisa",
+        "explain": "\"Hortiisa\" = In front of it.",
+        "explainFr": "« Hortiisa » = Devant."
+      },
+      {
+        "id": "so-k6c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where is it?\" in Somali?",
+        "questionFr": "Comment dit-on « Où est-ce ? » en somali ?",
+        "correctAnswer": "Xaggee buu yaal?",
+        "options": [
+          "Agtiisa",
+          "Kursiga hoostiisa ayuu yaal",
+          "Xaggee buu yaal?",
+          "Kolayga ayuu ku jiraa"
+        ],
+        "explain": "\"Xaggee buu yaal?\" = where is it lying? \"Aaway ...?\" also asks where something is.",
+        "explainFr": "« Xaggee buu yaal ? » = où se trouve-t-il ? « Aaway ... ? » demande aussi où est quelque chose."
+      },
+      {
+        "id": "so-k6c4-q12",
+        "type": "type-answer",
+        "question": "Type \"Where is it?\" in Somali",
+        "questionFr": "Écris « Où est-ce ? » en somali",
+        "correctAnswer": "Xaggee buu yaal",
+        "explain": "\"Xaggee buu yaal?\" = where is it lying? \"Aaway ...?\" also asks where something is.",
+        "explainFr": "« Xaggee buu yaal ? » = où se trouve-t-il ? « Aaway ... ? » demande aussi où est quelque chose."
+      },
+      {
+        "id": "so-k6c4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Hodan says: \"Sonkorta kursiga hoostiisa dhig.\"",
+        "questionFr": "Fais ce que dit Hodan : « Sonkorta kursiga hoostiisa dhig. »",
+        "correctAnswer": "Put the sugar under the bench",
+        "options": [
+          "Put the soap under the bench",
+          "Put the sugar on the table",
+          "Put the sugar in the basket",
+          "Put the sugar under the bench"
+        ],
+        "correctAnswerFr": "Mets le sucre sous le banc",
+        "optionsFr": [
+          "Mets le savon sous le banc",
+          "Mets le sucre sur la table",
+          "Mets le sucre dans le panier",
+          "Mets le sucre sous le banc"
+        ],
+        "explain": "Sugar under the bench.",
+        "explainFr": "Le sucre sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Sonkorta kursiga hoostiisa dhig.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "so-k6c4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is in the basket\" in Somali?",
+        "questionFr": "Comment dit-on « C'est dans le panier » en somali ?",
+        "correctAnswer": "Kolayga ayuu ku jiraa",
+        "options": [
+          "Kolayga ayuu ku jiraa",
+          "Hortiisa",
+          "Kursiga hoostiisa ayuu yaal",
+          "Agtiisa"
+        ],
+        "explain": "\"Kolayga ayuu ku jiraa\" = It is in the basket.",
+        "explainFr": "« Kolayga ayuu ku jiraa » = C'est dans le panier."
+      },
+      {
+        "id": "so-k6c4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is under the chair\" in Somali?",
+        "questionFr": "Comment dit-on « C'est sous la chaise » en somali ?",
+        "correctAnswer": "Kursiga hoostiisa ayuu yaal",
+        "options": [
+          "Miiska dusha ayuu saaran yahay",
+          "Kolayga ayuu ku jiraa",
+          "Hortiisa",
+          "Kursiga hoostiisa ayuu yaal"
+        ],
+        "explain": "\"Kursiga hoostiisa ayuu yaal\" = It is under the chair.",
+        "explainFr": "« Kursiga hoostiisa ayuu yaal » = C'est sous la chaise."
+      },
+      {
+        "id": "so-k6c4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is on the table\" in Somali?",
+        "questionFr": "Comment dit-on « C'est sur la table » en somali ?",
+        "correctAnswer": "Miiska dusha ayuu saaran yahay",
+        "options": [
+          "Hortiisa",
+          "Miiska dusha ayuu saaran yahay",
+          "Agtiisa",
+          "Kolayga ayuu ku jiraa"
+        ],
+        "explain": "\"Miiska dusha ayuu saaran yahay\" = It is on the table.",
+        "explainFr": "« Miiska dusha ayuu saaran yahay » = C'est sur la table."
+      },
+      {
+        "id": "so-k6c4-q17",
+        "type": "multiple-choice",
+        "question": "Cabdi stands beside Hodan. Which word?",
+        "questionFr": "Cabdi est debout à côté de Hodan. Quel mot ?",
+        "correctAnswer": "Agteeda",
+        "options": [
+          "Agteeda",
+          "Horteeda",
+          "Hoos",
+          "Gudaha"
+        ],
+        "explain": "\"Agtiisa\" = beside him, \"agteeda\" = beside her.",
+        "explainFr": "« Agtiisa » = à côté de lui, « agteeda » = à côté d'elle."
+      },
+      {
+        "id": "so-k6c4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"In front of it\" in Somali?",
+        "questionFr": "Comment dit-on « Devant » en somali ?",
+        "correctAnswer": "Hortiisa",
+        "options": [
+          "Kursiga hoostiisa ayuu yaal",
+          "Kolayga ayuu ku jiraa",
+          "Hortiisa",
+          "Agtiisa"
+        ],
+        "explain": "\"Hortiisa\" = In front of it.",
+        "explainFr": "« Hortiisa » = Devant."
+      },
+      {
+        "id": "so-k6c4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Beside it\" in Somali?",
+        "questionFr": "Comment dit-on « À côté » en somali ?",
+        "correctAnswer": "Agtiisa",
+        "options": [
+          "Kolayga ayuu ku jiraa",
+          "Agtiisa",
+          "Kursiga hoostiisa ayuu yaal",
+          "Miiska dusha ayuu saaran yahay"
+        ],
+        "explain": "\"Agtiisa\" = Beside it.",
+        "explainFr": "« Agtiisa » = À côté."
+      },
+      {
+        "id": "so-k6c4-q20",
+        "type": "type-answer",
+        "question": "Type \"Beside it\" in Somali",
+        "questionFr": "Écris « À côté » en somali",
+        "correctAnswer": "Agtiisa",
+        "explain": "\"Agtiisa\" = Beside it.",
+        "explainFr": "« Agtiisa » = À côté."
+      }
+    ]
+  },
+  {
+    "id": "so-k6c-5",
+    "stageId": "somali-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the house chest",
+    "titleFr": "Révision : le coffre de la maison",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "so-k6c5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Ri\" mean?",
+        "questionFr": "Que veut dire « Ri » ?",
+        "correctAnswer": "Goat",
+        "options": [
+          "Goat",
+          "Cat",
+          "Hare",
+          "Camel"
+        ],
+        "correctAnswerFr": "Chèvre",
+        "optionsFr": [
+          "Chèvre",
+          "Chat",
+          "Lièvre",
+          "Chameau"
+        ],
+        "explain": "\"Ri\" = Goat.",
+        "explainFr": "« Ri » = Chèvre."
+      },
+      {
+        "id": "so-k6c5-q2",
+        "type": "multiple-choice",
+        "question": "Which animal says \"meh\" in the yard?",
+        "questionFr": "Quel animal fait « mêê » dans la cour ?",
+        "correctAnswer": "Ri",
+        "options": [
+          "Ri",
+          "Digaag",
+          "Eey",
+          "Bisad"
+        ]
+      },
+      {
+        "id": "so-k6c5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Goat\" in Somali?",
+        "questionFr": "Comment dit-on « Chèvre » en somali ?",
+        "correctAnswer": "Ri",
+        "options": [
+          "Ri",
+          "Eey",
+          "Bakayle",
+          "Bisad"
+        ],
+        "explain": "\"Ri\" = Goat.",
+        "explainFr": "« Ri » = Chèvre."
+      },
+      {
+        "id": "so-k6c5-q4",
+        "type": "multiple-choice",
+        "question": "A wall goes around the house and its yard. What is it called?",
+        "questionFr": "Un mur entoure la maison et sa cour. Comment ça se dit ?",
+        "correctAnswer": "Deyr",
+        "options": [
+          "Deyr",
+          "Sariir",
+          "Albaab",
+          "Nal"
+        ]
+      },
+      {
+        "id": "so-k6c5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Deyr\" mean?",
+        "questionFr": "Que veut dire « Deyr » ?",
+        "correctAnswer": "Yard, fence",
+        "options": [
+          "Yard, fence",
+          "Outside",
+          "House, home",
+          "Inside"
+        ],
+        "correctAnswerFr": "Cour, clôture",
+        "optionsFr": [
+          "Cour, clôture",
+          "Dehors",
+          "Maison",
+          "Dedans"
+        ],
+        "explain": "\"Deyr\" = the fence or wall around the yard, and the yard inside it, where people sit and drink shaah.",
+        "explainFr": "« Deyr » = la clôture ou le mur autour de la cour, et la cour elle-même, où l'on s'assoit pour boire le shaah."
+      },
+      {
+        "id": "so-k6c5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mat\" in Somali?",
+        "questionFr": "Comment dit-on « Natte » en somali ?",
+        "correctAnswer": "Gogol",
+        "options": [
+          "Kolay",
+          "Gogol",
+          "Kursi",
+          "Daaqad"
+        ],
+        "explain": "\"Gogol\" = the woven mat people sit and sleep on.",
+        "explainFr": "« Gogol » = la natte tressée sur laquelle on s'assoit et on dort."
+      },
+      {
+        "id": "so-k6c5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is in the basket\" in Somali?",
+        "questionFr": "Comment dit-on « C'est dans le panier » en somali ?",
+        "correctAnswer": "Kolayga ayuu ku jiraa",
+        "options": [
+          "Kolayga ayuu ku jiraa",
+          "Hortiisa",
+          "Kursiga hoostiisa ayuu yaal",
+          "Agtiisa"
+        ],
+        "explain": "\"Kolayga ayuu ku jiraa\" = It is in the basket.",
+        "explainFr": "« Kolayga ayuu ku jiraa » = C'est dans le panier."
+      },
+      {
+        "id": "so-k6c5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Room\" in Somali?",
+        "questionFr": "Comment dit-on « Chambre » en somali ?",
+        "correctAnswer": "Qol",
+        "options": [
+          "Guri",
+          "Deyr",
+          "Qol",
+          "Dibadda"
+        ],
+        "explain": "\"Qol\" = Room.",
+        "explainFr": "« Qol » = Chambre."
+      },
+      {
+        "id": "so-k6c5-q9",
+        "type": "multiple-choice",
+        "question": "It is raining. Hooyo: \"Gudaha soo gal!\" Where should you go?",
+        "questionFr": "Il pleut. Hooyo : « Gudaha soo gal ! » Où dois-tu aller ?",
+        "correctAnswer": "Inside",
+        "options": [
+          "Inside",
+          "Outside",
+          "To the market",
+          "To school"
+        ],
+        "correctAnswerFr": "Dedans",
+        "optionsFr": [
+          "Dedans",
+          "Dehors",
+          "Au marché",
+          "À l'école"
+        ]
+      },
+      {
+        "id": "so-k6c5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Window\" in Somali?",
+        "questionFr": "Comment dit-on « Fenêtre » en somali ?",
+        "correctAnswer": "Daaqad",
+        "options": [
+          "Daaqad",
+          "Miis",
+          "Kursiga Awoowe",
+          "Gogol"
+        ],
+        "explain": "\"Daaqad\" = Window.",
+        "explainFr": "« Daaqad » = Fenêtre."
+      },
+      {
+        "id": "so-k6c5-q11",
+        "type": "multiple-choice",
+        "question": "Do what Hodan says: \"Saabuunta miiska saar.\"",
+        "questionFr": "Fais ce que dit Hodan : « Saabuunta miiska saar. »",
+        "correctAnswer": "Put the soap on the table",
+        "options": [
+          "Put the soap on the table",
+          "Put the soap in the basket",
+          "Put the soap under the bench",
+          "Put the bread on the table"
+        ],
+        "correctAnswerFr": "Mets le savon sur la table",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets le savon dans le panier",
+          "Mets le savon sous le banc",
+          "Mets le pain sur la table"
+        ],
+        "explain": "Soap on the table.",
+        "explainFr": "Le savon sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "Saabuunta miiska saar.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "so-k6c5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Grandfather's chair\" in Somali?",
+        "questionFr": "Comment dit-on « La chaise d'Awoowe » en somali ?",
+        "correctAnswer": "Kursiga Awoowe",
+        "options": [
+          "Daaqad",
+          "Kursiga Awoowe",
+          "Kolay",
+          "Kursi"
+        ],
+        "explain": "\"Kursiga Awoowe\" = the elder's chair: the best seat is kept for the oldest person.",
+        "explainFr": "« Kursiga Awoowe » = la chaise de l'ancien : la meilleure place est pour le plus âgé."
+      },
+      {
+        "id": "so-k6c5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Agtiisa\" mean?",
+        "questionFr": "Que veut dire « Agtiisa » ?",
+        "correctAnswer": "Beside it",
+        "options": [
+          "Beside it",
+          "It is under the chair",
+          "Where is it?",
+          "It is on the table"
+        ],
+        "correctAnswerFr": "À côté",
+        "optionsFr": [
+          "À côté",
+          "C'est sous la chaise",
+          "Où est-ce ?",
+          "C'est sur la table"
+        ],
+        "explain": "\"Agtiisa\" = Beside it.",
+        "explainFr": "« Agtiisa » = À côté."
+      },
+      {
+        "id": "so-k6c5-q14",
+        "type": "type-answer",
+        "question": "Type \"In front of it\" in Somali",
+        "questionFr": "Écris « Devant » en somali",
+        "correctAnswer": "Hortiisa",
+        "explain": "\"Hortiisa\" = In front of it.",
+        "explainFr": "« Hortiisa » = Devant."
+      },
+      {
+        "id": "so-k6c5-q15",
+        "type": "type-answer",
+        "question": "Type \"Beside it\" in Somali",
+        "questionFr": "Écris « À côté » en somali",
+        "correctAnswer": "Agtiisa",
+        "explain": "\"Agtiisa\" = Beside it.",
+        "explainFr": "« Agtiisa » = À côté."
+      },
+      {
+        "id": "so-k6c5-q16",
+        "type": "multiple-choice",
+        "question": "Hodan looks out at the rain. What does she open?",
+        "questionFr": "Hodan regarde la pluie dehors. Qu'ouvre-t-elle ?",
+        "correctAnswer": "Daaqad",
+        "options": [
+          "Daaqad",
+          "Dheri",
+          "Sariir",
+          "Kursi"
+        ]
+      },
+      {
+        "id": "so-k6c5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Bisad\" mean?",
+        "questionFr": "Que veut dire « Bisad » ?",
+        "correctAnswer": "Cat",
+        "options": [
+          "Dog",
+          "Camel",
+          "Hare",
+          "Cat"
+        ],
+        "correctAnswerFr": "Chat",
+        "optionsFr": [
+          "Chien",
+          "Chameau",
+          "Lièvre",
+          "Chat"
+        ],
+        "explain": "\"Bisad\" = Cat.",
+        "explainFr": "« Bisad » = Chat."
+      },
+      {
+        "id": "so-k6c5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Eey\" mean?",
+        "questionFr": "Que veut dire « Eey » ?",
+        "correctAnswer": "Dog",
+        "options": [
+          "Chicken",
+          "Camel",
+          "Goat",
+          "Dog"
+        ],
+        "correctAnswerFr": "Chien",
+        "optionsFr": [
+          "Poule",
+          "Chameau",
+          "Chèvre",
+          "Chien"
+        ],
+        "explain": "\"Eey\" = Dog.",
+        "explainFr": "« Eey » = Chien."
+      },
+      {
+        "id": "so-k6c5-q19",
+        "type": "multiple-choice",
+        "question": "Hodan asks you to do something. Tap it in her room.",
+        "questionFr": "Hodan te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "\"Ciyaar\" = play: open the door and go out.",
+        "explainFr": "« Ciyaar » = joue : ouvre la porte et sors.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Dibadda u bax oo ciyaar. Fur albaabka."
+        }
+      },
+      {
+        "id": "so-k6c5-q20",
+        "type": "multiple-choice",
+        "question": "Do what Hodan says: \"Ukunta kolayga geli.\"",
+        "questionFr": "Fais ce que dit Hodan : « Ukunta kolayga geli. »",
+        "correctAnswer": "Put the eggs in the basket",
+        "options": [
+          "Put the eggs on the table",
+          "Put the eggs in the basket",
+          "Put the eggs under the bench",
+          "Put the sugar in the basket"
+        ],
+        "correctAnswerFr": "Mets les œufs dans le panier",
+        "optionsFr": [
+          "Mets les œufs sur la table",
+          "Mets les œufs dans le panier",
+          "Mets les œufs sous le banc",
+          "Mets le sucre dans le panier"
+        ],
+        "explain": "Eggs in the basket.",
+        "explainFr": "Les œufs dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Ukunta kolayga geli.",
+          "npc": "woman",
+          "put": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "so-k6c-6",
+    "stageId": "somali-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Thursday cleaning",
+    "titleFr": "Le ménage du jeudi",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "so-k6c6-q1",
+        "type": "multiple-choice",
+        "question": "Thursday cleaning! Hooyo: \"Deyrka xaaq.\" Where do you sweep?",
+        "questionFr": "Ménage du jeudi ! Hooyo : « Deyrka xaaq. » Où balaies-tu ?",
+        "correctAnswer": "The yard",
+        "options": [
+          "The yard",
+          "The road",
+          "The market",
+          "The school"
+        ],
+        "correctAnswerFr": "La cour",
+        "optionsFr": [
+          "La cour",
+          "La route",
+          "Le marché",
+          "L'école"
+        ]
+      },
+      {
+        "id": "so-k6c6-q2",
+        "type": "multiple-choice",
+        "question": "The cat sleeps under the chair. Which is right?",
+        "questionFr": "Le chat dort sous la chaise. Lequel est juste ?",
+        "correctAnswer": "Bisaddu kursiga hoostiisa ayay ku seexanaysaa",
+        "options": [
+          "Bisaddu kursiga hoostiisa ayay ku seexanaysaa",
+          "Bisaddu miiska dusha ayay ku seexanaysaa",
+          "Bisaddu kolayga ayay ku seexanaysaa",
+          "Bisaddu suuqa ayay joogtaa"
+        ]
+      },
+      {
+        "id": "so-k6c6-q3",
+        "type": "multiple-choice",
+        "question": "It is raining. Hooyo: \"Gudaha soo gal!\" Where should you go?",
+        "questionFr": "Il pleut. Hooyo : « Gudaha soo gal ! » Où dois-tu aller ?",
+        "correctAnswer": "Inside",
+        "options": [
+          "Inside",
+          "Outside",
+          "To the market",
+          "To school"
+        ],
+        "correctAnswerFr": "Dedans",
+        "optionsFr": [
+          "Dedans",
+          "Dehors",
+          "Au marché",
+          "À l'école"
+        ]
+      },
+      {
+        "id": "so-k6c6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Hodan says: \"Rootiga miiska saar.\"",
+        "questionFr": "Fais ce que dit Hodan : « Rootiga miiska saar. »",
+        "correctAnswer": "Put the bread on the table",
+        "options": [
+          "Put the bread on the table",
+          "Put the bread in the basket",
+          "Put the bread under the bench",
+          "Put the eggs on the table"
+        ],
+        "correctAnswerFr": "Mets le pain sur la table",
+        "optionsFr": [
+          "Mets le pain sur la table",
+          "Mets le pain dans le panier",
+          "Mets le pain sous le banc",
+          "Mets les œufs sur la table"
+        ],
+        "explain": "Bread on the table.",
+        "explainFr": "Le pain sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "Rootiga miiska saar.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "so-k6c6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chicken\" in Somali?",
+        "questionFr": "Comment dit-on « Poule » en somali ?",
+        "correctAnswer": "Digaag",
+        "options": [
+          "Eey",
+          "Ri",
+          "Bisad",
+          "Digaag"
+        ],
+        "explain": "\"Digaag\" = Chicken.",
+        "explainFr": "« Digaag » = Poule."
+      },
+      {
+        "id": "so-k6c6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yard, fence\" in Somali?",
+        "questionFr": "Comment dit-on « Cour, clôture » en somali ?",
+        "correctAnswer": "Deyr",
+        "options": [
+          "Dibadda",
+          "Deyr",
+          "Qol",
+          "Sariir"
+        ],
+        "explain": "\"Deyr\" = the fence or wall around the yard, and the yard inside it, where people sit and drink shaah.",
+        "explainFr": "« Deyr » = la clôture ou le mur autour de la cour, et la cour elle-même, où l'on s'assoit pour boire le shaah."
+      },
+      {
+        "id": "so-k6c6-q7",
+        "type": "multiple-choice",
+        "question": "The goat came into the house! Where must it go?",
+        "questionFr": "La chèvre est entrée dans la maison ! Où doit-elle aller ?",
+        "correctAnswer": "Dibadda",
+        "options": [
+          "Dibadda",
+          "Gudaha",
+          "Sariirta",
+          "Dheriga"
+        ]
+      },
+      {
+        "id": "so-k6c6-q8",
+        "type": "multiple-choice",
+        "question": "The children play ... (outside)",
+        "questionFr": "Les enfants jouent ... (dehors)",
+        "correctAnswer": "Dibadda",
+        "options": [
+          "Dibadda",
+          "Gudaha",
+          "Sariirta",
+          "Dheriga"
+        ]
+      },
+      {
+        "id": "so-k6c6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"In front of it\" in Somali?",
+        "questionFr": "Comment dit-on « Devant » en somali ?",
+        "correctAnswer": "Hortiisa",
+        "options": [
+          "Kursiga hoostiisa ayuu yaal",
+          "Kolayga ayuu ku jiraa",
+          "Hortiisa",
+          "Agtiisa"
+        ],
+        "explain": "\"Hortiisa\" = In front of it.",
+        "explainFr": "« Hortiisa » = Devant."
+      },
+      {
+        "id": "so-k6c6-q10",
+        "type": "multiple-choice",
+        "question": "Hodan asks you to do something. Tap it in her room.",
+        "questionFr": "Hodan te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Open the door to let the goat out (\"ha baxdo\" = let it go out).",
+        "explainFr": "Ouvre la porte pour faire sortir la chèvre (« ha baxdo » = qu'elle sorte).",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Fur albaabka, rida ha baxdo."
+        }
+      },
+      {
+        "id": "so-k6c6-q11",
+        "type": "multiple-choice",
+        "question": "Herders take the geel far into the bush for grass and water. What are they?",
+        "questionFr": "Les éleveurs mènent les geel loin dans la brousse pour l'herbe et l'eau. Qu'est-ce que c'est ?",
+        "correctAnswer": "Camels",
+        "options": [
+          "Camels",
+          "Goats",
+          "Cats",
+          "Chickens"
+        ],
+        "correctAnswerFr": "Des chameaux",
+        "optionsFr": [
+          "Des chameaux",
+          "Des chèvres",
+          "Des chats",
+          "Des poules"
+        ]
+      },
+      {
+        "id": "so-k6c6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where is it?\" in Somali?",
+        "questionFr": "Comment dit-on « Où est-ce ? » en somali ?",
+        "correctAnswer": "Xaggee buu yaal?",
+        "options": [
+          "Agtiisa",
+          "Kursiga hoostiisa ayuu yaal",
+          "Xaggee buu yaal?",
+          "Kolayga ayuu ku jiraa"
+        ],
+        "explain": "\"Xaggee buu yaal?\" = where is it lying? \"Aaway ...?\" also asks where something is.",
+        "explainFr": "« Xaggee buu yaal ? » = où se trouve-t-il ? « Aaway ... ? » demande aussi où est quelque chose."
+      },
+      {
+        "id": "so-k6c6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Hodan says: \"Saliidda kursiga hoostiisa dhig.\"",
+        "questionFr": "Fais ce que dit Hodan : « Saliidda kursiga hoostiisa dhig. »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the oil on the table",
+          "Put the oil in the basket",
+          "Put the oil under the bench",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets l'huile sur la table",
+          "Mets l'huile dans le panier",
+          "Mets l'huile sous le banc",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Oil under the bench.",
+        "explainFr": "L'huile sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Saliidda kursiga hoostiisa dhig.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "so-k6c6-q14",
+        "type": "multiple-choice",
+        "question": "A wall goes around the house and its yard. What is it called?",
+        "questionFr": "Un mur entoure la maison et sa cour. Comment ça se dit ?",
+        "correctAnswer": "Deyr",
+        "options": [
+          "Deyr",
+          "Sariir",
+          "Albaab",
+          "Nal"
+        ]
+      },
+      {
+        "id": "so-k6c6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Daaqad\" mean?",
+        "questionFr": "Que veut dire « Daaqad » ?",
+        "correctAnswer": "Window",
+        "options": [
+          "Grandfather's chair",
+          "Window",
+          "Basket",
+          "Table"
+        ],
+        "correctAnswerFr": "Fenêtre",
+        "optionsFr": [
+          "La chaise d'Awoowe",
+          "Fenêtre",
+          "Panier",
+          "Table"
+        ],
+        "explain": "\"Daaqad\" = Window.",
+        "explainFr": "« Daaqad » = Fenêtre."
+      },
+      {
+        "id": "so-k6c6-q16",
+        "type": "multiple-choice",
+        "question": "Clean house! Hooyo: \"Si fiican baad u samaysay!\" You answer:",
+        "questionFr": "Maison propre ! Hooyo : « Si fiican baad u samaysay ! » Tu réponds :",
+        "correctAnswer": "Mahadsanid, Hooyo",
+        "options": [
+          "Mahadsanid, Hooyo",
+          "Si fiican baad u samaysay",
+          "Habeen wanaagsan",
+          "Waan dhergay"
+        ]
+      },
+      {
+        "id": "so-k6c6-q17",
+        "type": "type-answer",
+        "question": "Type \"Chair\" in Somali",
+        "questionFr": "Écris « Chaise » en somali",
+        "correctAnswer": "Kursi",
+        "explain": "\"Kursi\" = Chair.",
+        "explainFr": "« Kursi » = Chaise."
+      },
+      {
+        "id": "so-k6c6-q18",
+        "type": "multiple-choice",
+        "question": "Hodan looks out at the rain. What does she open?",
+        "questionFr": "Hodan regarde la pluie dehors. Qu'ouvre-t-elle ?",
+        "correctAnswer": "Daaqad",
+        "options": [
+          "Daaqad",
+          "Dheri",
+          "Sariir",
+          "Kursi"
+        ]
+      },
+      {
+        "id": "so-k6c6-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Xaggee buu yaal?\" mean?",
+        "questionFr": "Que veut dire « Xaggee buu yaal? » ?",
+        "correctAnswer": "Where is it?",
+        "options": [
+          "Where is it?",
+          "It is in the basket",
+          "In front of it",
+          "Beside it"
+        ],
+        "correctAnswerFr": "Où est-ce ?",
+        "optionsFr": [
+          "Où est-ce ?",
+          "C'est dans le panier",
+          "Devant",
+          "À côté"
+        ],
+        "explain": "\"Xaggee buu yaal?\" = where is it lying? \"Aaway ...?\" also asks where something is.",
+        "explainFr": "« Xaggee buu yaal ? » = où se trouve-t-il ? « Aaway ... ? » demande aussi où est quelque chose."
+      },
+      {
+        "id": "so-k6c6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mat\" in Somali?",
+        "questionFr": "Comment dit-on « Natte » en somali ?",
+        "correctAnswer": "Gogol",
+        "options": [
+          "Kolay",
+          "Gogol",
+          "Kursi",
+          "Daaqad"
+        ],
+        "explain": "\"Gogol\" = the woven mat people sit and sleep on.",
+        "explainFr": "« Gogol » = la natte tressée sur laquelle on s'assoit et on dort."
+      }
+    ]
+  },
+  {
+    "id": "so-k6c-7",
+    "stageId": "somali-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The house test",
+    "titleFr": "L'épreuve de la maison",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "so-k6c7-q1",
+        "type": "multiple-choice",
+        "question": "The house test. Hooyo cannot find the salt. It is in the basket. Tell her.",
+        "questionFr": "L'épreuve de la maison. Hooyo ne trouve pas le sel. Il est dans le panier. Dis-le-lui.",
+        "correctAnswer": "Kolayga ayay ku jirtaa",
+        "options": [
+          "Kolayga ayay ku jirtaa",
+          "Miiska dusha ayay saaran tahay",
+          "Kursiga hoostiisa ayay taal",
+          "Dibadda ayay joogtaa"
+        ],
+        "explain": "\"Cusbo\" is a feminine word, so: \"kolayga ayay ku jirtaa\" = it (she) is in the basket.",
+        "explainFr": "« Cusbo » est féminin, donc : « kolayga ayay ku jirtaa » = elle est dans le panier.",
+        "talk": {
+          "who": "ada",
+          "line": "Aaway cusbadii?"
+        }
+      },
+      {
+        "id": "so-k6c7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Miis\" mean?",
+        "questionFr": "Que veut dire « Miis » ?",
+        "correctAnswer": "Table",
+        "options": [
+          "Window",
+          "Table",
+          "Chair",
+          "Basket"
+        ],
+        "correctAnswerFr": "Table",
+        "optionsFr": [
+          "Fenêtre",
+          "Table",
+          "Chaise",
+          "Panier"
+        ],
+        "explain": "\"Miis\" = Table.",
+        "explainFr": "« Miis » = Table."
+      },
+      {
+        "id": "so-k6c7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Gudaha\" mean?",
+        "questionFr": "Que veut dire « Gudaha » ?",
+        "correctAnswer": "Inside",
+        "options": [
+          "Outside",
+          "Bed",
+          "Inside",
+          "Yard, fence"
+        ],
+        "correctAnswerFr": "Dedans",
+        "optionsFr": [
+          "Dehors",
+          "Lit",
+          "Dedans",
+          "Cour, clôture"
+        ],
+        "explain": "\"Gudaha\" = Inside.",
+        "explainFr": "« Gudaha » = Dedans."
+      },
+      {
+        "id": "so-k6c7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Kolayga ayuu ku jiraa\" mean?",
+        "questionFr": "Que veut dire « Kolayga ayuu ku jiraa » ?",
+        "correctAnswer": "It is in the basket",
+        "options": [
+          "It is in the basket",
+          "In front of it",
+          "It is on the table",
+          "Where is it?"
+        ],
+        "correctAnswerFr": "C'est dans le panier",
+        "optionsFr": [
+          "C'est dans le panier",
+          "Devant",
+          "C'est sur la table",
+          "Où est-ce ?"
+        ],
+        "explain": "\"Kolayga ayuu ku jiraa\" = It is in the basket.",
+        "explainFr": "« Kolayga ayuu ku jiraa » = C'est dans le panier."
+      },
+      {
+        "id": "so-k6c7-m4",
+        "type": "multiple-choice",
+        "question": "Herders take the geel far into the bush for grass and water. What are they?",
+        "questionFr": "Les éleveurs mènent les geel loin dans la brousse pour l'herbe et l'eau. Qu'est-ce que c'est ?",
+        "correctAnswer": "Camels",
+        "options": [
+          "Camels",
+          "Goats",
+          "Cats",
+          "Chickens"
+        ],
+        "correctAnswerFr": "Des chameaux",
+        "optionsFr": [
+          "Des chameaux",
+          "Des chèvres",
+          "Des chats",
+          "Des poules"
+        ]
+      },
+      {
+        "id": "so-k6c7-m5",
+        "type": "multiple-choice",
+        "question": "The cat sleeps under the chair. Which is right?",
+        "questionFr": "Le chat dort sous la chaise. Lequel est juste ?",
+        "correctAnswer": "Bisaddu kursiga hoostiisa ayay ku seexanaysaa",
+        "options": [
+          "Bisaddu kursiga hoostiisa ayay ku seexanaysaa",
+          "Bisaddu miiska dusha ayay ku seexanaysaa",
+          "Bisaddu kolayga ayay ku seexanaysaa",
+          "Bisaddu suuqa ayay joogtaa"
+        ]
+      },
+      {
+        "id": "so-k6c7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Deyr\" mean?",
+        "questionFr": "Que veut dire « Deyr » ?",
+        "correctAnswer": "Yard, fence",
+        "options": [
+          "Yard, fence",
+          "Outside",
+          "House, home",
+          "Inside"
+        ],
+        "correctAnswerFr": "Cour, clôture",
+        "optionsFr": [
+          "Cour, clôture",
+          "Dehors",
+          "Maison",
+          "Dedans"
+        ],
+        "explain": "\"Deyr\" = the fence or wall around the yard, and the yard inside it, where people sit and drink shaah.",
+        "explainFr": "« Deyr » = la clôture ou le mur autour de la cour, et la cour elle-même, où l'on s'assoit pour boire le shaah."
+      },
+      {
+        "id": "so-k6c7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Basket\" in Somali?",
+        "questionFr": "Comment dit-on « Panier » en somali ?",
+        "correctAnswer": "Kolay",
+        "options": [
+          "Miis",
+          "Kursi",
+          "Kolay",
+          "Kursiga Awoowe"
+        ],
+        "explain": "\"Kolay\" = Basket.",
+        "explainFr": "« Kolay » = Panier."
+      },
+      {
+        "id": "so-k6c7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chicken\" in Somali?",
+        "questionFr": "Comment dit-on « Poule » en somali ?",
+        "correctAnswer": "Digaag",
+        "options": [
+          "Eey",
+          "Ri",
+          "Bisad",
+          "Digaag"
+        ],
+        "explain": "\"Digaag\" = Chicken.",
+        "explainFr": "« Digaag » = Poule."
+      },
+      {
+        "id": "so-k6c7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Kursiga hoostiisa ayuu yaal\" mean?",
+        "questionFr": "Que veut dire « Kursiga hoostiisa ayuu yaal » ?",
+        "correctAnswer": "It is under the chair",
+        "options": [
+          "It is under the chair",
+          "It is in the basket",
+          "It is on the table",
+          "In front of it"
+        ],
+        "correctAnswerFr": "C'est sous la chaise",
+        "optionsFr": [
+          "C'est sous la chaise",
+          "C'est dans le panier",
+          "C'est sur la table",
+          "Devant"
+        ],
+        "explain": "\"Kursiga hoostiisa ayuu yaal\" = It is under the chair.",
+        "explainFr": "« Kursiga hoostiisa ayuu yaal » = C'est sous la chaise."
+      },
+      {
+        "id": "so-k6c7-m10",
+        "type": "multiple-choice",
+        "question": "Do what Hodan says: \"Rootiga miiska saar.\"",
+        "questionFr": "Fais ce que dit Hodan : « Rootiga miiska saar. »",
+        "correctAnswer": "Put the bread on the table",
+        "options": [
+          "Put the bread on the table",
+          "Put the bread in the basket",
+          "Put the bread under the bench",
+          "Put the eggs on the table"
+        ],
+        "correctAnswerFr": "Mets le pain sur la table",
+        "optionsFr": [
+          "Mets le pain sur la table",
+          "Mets le pain dans le panier",
+          "Mets le pain sous le banc",
+          "Mets les œufs sur la table"
+        ],
+        "explain": "Bread on the table.",
+        "explainFr": "Le pain sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "Rootiga miiska saar.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "so-k6c7-m11",
+        "type": "multiple-choice",
+        "question": "Hodan asks you to do something. Tap it in her room.",
+        "questionFr": "Hodan te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Open the door to let the goat out (\"ha baxdo\" = let it go out).",
+        "explainFr": "Ouvre la porte pour faire sortir la chèvre (« ha baxdo » = qu'elle sorte).",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Fur albaabka, rida ha baxdo."
+        }
+      },
+      {
+        "id": "so-k6c7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Kursi\" mean?",
+        "questionFr": "Que veut dire « Kursi » ?",
+        "correctAnswer": "Chair",
+        "options": [
+          "Table",
+          "Chair",
+          "Window",
+          "Basket"
+        ],
+        "correctAnswerFr": "Chaise",
+        "optionsFr": [
+          "Table",
+          "Chaise",
+          "Fenêtre",
+          "Panier"
+        ],
+        "explain": "\"Kursi\" = Chair.",
+        "explainFr": "« Kursi » = Chaise."
+      },
+      {
+        "id": "so-k6c7-m13",
+        "type": "multiple-choice",
+        "question": "Where do you sleep?",
+        "questionFr": "Où dors-tu ?",
+        "correctAnswer": "Sariirta",
+        "options": [
+          "Sariirta",
+          "Dheriga",
+          "Suuqa",
+          "Dabka"
+        ],
+        "explain": "\"Sariirta\" = the bed.",
+        "explainFr": "« Sariirta » = le lit."
+      },
+      {
+        "id": "so-k6c7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Inside\" in Somali?",
+        "questionFr": "Comment dit-on « Dedans » en somali ?",
+        "correctAnswer": "Gudaha",
+        "options": [
+          "Gudaha",
+          "Dibadda",
+          "Deyr",
+          "Guri"
+        ],
+        "explain": "\"Gudaha\" = Inside.",
+        "explainFr": "« Gudaha » = Dedans."
+      },
+      {
+        "id": "so-k6c7-m15",
+        "type": "multiple-choice",
+        "question": "Which animal says \"meh\" in the yard?",
+        "questionFr": "Quel animal fait « mêê » dans la cour ?",
+        "correctAnswer": "Ri",
+        "options": [
+          "Ri",
+          "Digaag",
+          "Eey",
+          "Bisad"
+        ]
+      },
+      {
+        "id": "so-k6c7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Daaqad\" mean?",
+        "questionFr": "Que veut dire « Daaqad » ?",
+        "correctAnswer": "Window",
+        "options": [
+          "Grandfather's chair",
+          "Window",
+          "Basket",
+          "Table"
+        ],
+        "correctAnswerFr": "Fenêtre",
+        "optionsFr": [
+          "La chaise d'Awoowe",
+          "Fenêtre",
+          "Panier",
+          "Table"
+        ],
+        "explain": "\"Daaqad\" = Window.",
+        "explainFr": "« Daaqad » = Fenêtre."
+      },
+      {
+        "id": "so-k6c7-m17",
+        "type": "type-answer",
+        "question": "Type \"Chicken\" in Somali",
+        "questionFr": "Écris « Poule » en somali",
+        "correctAnswer": "Digaag",
+        "explain": "\"Digaag\" = Chicken.",
+        "explainFr": "« Digaag » = Poule."
+      },
+      {
+        "id": "so-k6c7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Xaggee buu yaal?\" mean?",
+        "questionFr": "Que veut dire « Xaggee buu yaal? » ?",
+        "correctAnswer": "Where is it?",
+        "options": [
+          "Where is it?",
+          "It is in the basket",
+          "In front of it",
+          "Beside it"
+        ],
+        "correctAnswerFr": "Où est-ce ?",
+        "optionsFr": [
+          "Où est-ce ?",
+          "C'est dans le panier",
+          "Devant",
+          "À côté"
+        ],
+        "explain": "\"Xaggee buu yaal?\" = where is it lying? \"Aaway ...?\" also asks where something is.",
+        "explainFr": "« Xaggee buu yaal ? » = où se trouve-t-il ? « Aaway ... ? » demande aussi où est quelque chose."
+      },
+      {
+        "id": "so-k6c7-q20",
+        "type": "multiple-choice",
+        "question": "Hooyo: \"Guriga si fiican baad u taqaannaa!\" What does she say?",
+        "questionFr": "Hooyo : « Guriga si fiican baad u taqaannaa ! » Que dit-elle ?",
+        "correctAnswer": "You know this house well!",
+        "options": [
+          "You know this house well!",
+          "You are lost!",
+          "Go outside!",
+          "Feed the goat!"
+        ],
+        "correctAnswerFr": "Tu connais bien cette maison !",
+        "optionsFr": [
+          "Tu connais bien cette maison !",
+          "Tu es perdu !",
+          "Va dehors !",
+          "Nourris la chèvre !"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Guriga si fiican baad u taqaannaa!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-6
+  // >>> stage-7 (art/lessons/somali_stage7.py)
+  {
+    "id": "so-k7a-1",
+    "stageId": "somali-stage-7",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Kow Luulyo: Independence Day",
+    "titleFr": "Kow Luulyo : la fête de l'indépendance",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "so-k7a1-q1",
+        "type": "multiple-choice",
+        "question": "Every year on the first of July the whole country celebrates its freedom. Which day is it?",
+        "questionFr": "Chaque année le premier juillet tout le pays fête sa liberté. Quel jour est-ce ?",
+        "correctAnswer": "Kow Luulyo",
+        "options": [
+          "Kow Luulyo",
+          "Suuqa",
+          "Dugsi",
+          "Isbitaal"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Maanta waa Kow Luulyo!",
+          "wave": true,
+          "reply": "Haa!"
+        }
+      },
+      {
+        "id": "so-k7a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Xorriyad\" mean?",
+        "questionFr": "Que veut dire « Xorriyad » ?",
+        "correctAnswer": "Freedom, independence",
+        "options": [
+          "Flag",
+          "Freedom, independence",
+          "Star",
+          "Celebration"
+        ],
+        "correctAnswerFr": "Liberté, indépendance",
+        "optionsFr": [
+          "Drapeau",
+          "Liberté, indépendance",
+          "Étoile",
+          "Fête, célébration"
+        ],
+        "explain": "\"Xorriyad\" = freedom: on 1 July 1960 the south and the north joined as one free Somalia.",
+        "explainFr": "« Xorriyad » = la liberté : le 1er juillet 1960 le sud et le nord se sont unis en une Somalie libre."
+      },
+      {
+        "id": "so-k7a1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Calan\" mean?",
+        "questionFr": "Que veut dire « Calan » ?",
+        "correctAnswer": "Flag",
+        "options": [
+          "Flag",
+          "The people, the nation",
+          "Celebration",
+          "The first of July"
+        ],
+        "correctAnswerFr": "Drapeau",
+        "optionsFr": [
+          "Drapeau",
+          "Le peuple",
+          "Fête, célébration",
+          "Le premier juillet"
+        ],
+        "explain": "\"Calan\" = Flag.",
+        "explainFr": "« Calan » = Drapeau."
+      },
+      {
+        "id": "so-k7a1-q4",
+        "type": "multiple-choice",
+        "question": "Do what Awoowe Nuur says: \"Soo dhawoow! Nala fadhiiso.\"",
+        "questionFr": "Fais ce que dit Awoowe Nuur : « Soo dhawoow! Nala fadhiiso. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Awoowe welcomes you to the celebration: sit with us.",
+        "explainFr": "Awoowe t'accueille à la fête : assieds-toi avec nous.",
+        "act": {
+          "scene": "obi",
+          "line": "Soo dhawoow! Nala fadhiiso.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "so-k7a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Dabaaldeg\" mean?",
+        "questionFr": "Que veut dire « Dabaaldeg » ?",
+        "correctAnswer": "Celebration",
+        "options": [
+          "The first of July",
+          "Flag",
+          "Celebration",
+          "Freedom, independence"
+        ],
+        "correctAnswerFr": "Fête, célébration",
+        "optionsFr": [
+          "Le premier juillet",
+          "Drapeau",
+          "Fête, célébration",
+          "Liberté, indépendance"
+        ],
+        "explain": "\"Dabaaldeg\" = Celebration.",
+        "explainFr": "« Dabaaldeg » = Fête, célébration."
+      },
+      {
+        "id": "so-k7a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kow Luulyo\" mean?",
+        "questionFr": "Que veut dire « Kow Luulyo » ?",
+        "correctAnswer": "The first of July",
+        "options": [
+          "The people, the nation",
+          "Flag",
+          "Freedom, independence",
+          "The first of July"
+        ],
+        "correctAnswerFr": "Le premier juillet",
+        "optionsFr": [
+          "Le peuple",
+          "Drapeau",
+          "Liberté, indépendance",
+          "Le premier juillet"
+        ],
+        "explain": "\"Kow Luulyo\" = The first of July.",
+        "explainFr": "« Kow Luulyo » = Le premier juillet."
+      },
+      {
+        "id": "so-k7a1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Xiddig\" mean?",
+        "questionFr": "Que veut dire « Xiddig » ?",
+        "correctAnswer": "Star",
+        "options": [
+          "Freedom, independence",
+          "The first of July",
+          "Star",
+          "The people, the nation"
+        ],
+        "correctAnswerFr": "Étoile",
+        "optionsFr": [
+          "Liberté, indépendance",
+          "Le premier juillet",
+          "Étoile",
+          "Le peuple"
+        ],
+        "explain": "\"Xiddig\" = star: the white star on the blue flag has five points.",
+        "explainFr": "« Xiddig » = étoile : l'étoile blanche du drapeau bleu a cinq branches."
+      },
+      {
+        "id": "so-k7a1-q8",
+        "type": "multiple-choice",
+        "question": "Light blue with a white star in the middle. What is it?",
+        "questionFr": "Bleu clair avec une étoile blanche au milieu. Qu'est-ce que c'est ?",
+        "correctAnswer": "Calan",
+        "options": [
+          "Calan",
+          "Maro",
+          "Durbaan",
+          "Nal"
+        ],
+        "explain": "\"Calanka\" = the flag: blue for the sky and the sea, the star for the Somali people.",
+        "explainFr": "« Calanka » = le drapeau : le bleu pour le ciel et la mer, l'étoile pour le peuple somali."
+      },
+      {
+        "id": "so-k7a1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Shacab\" mean?",
+        "questionFr": "Que veut dire « Shacab » ?",
+        "correctAnswer": "The people, the nation",
+        "options": [
+          "Freedom, independence",
+          "Flag",
+          "The people, the nation",
+          "The first of July"
+        ],
+        "correctAnswerFr": "Le peuple",
+        "optionsFr": [
+          "Liberté, indépendance",
+          "Drapeau",
+          "Le peuple",
+          "Le premier juillet"
+        ],
+        "explain": "\"Shacab\" = The people, the nation.",
+        "explainFr": "« Shacab » = Le peuple."
+      },
+      {
+        "id": "so-k7a1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Freedom, independence\" in Somali?",
+        "questionFr": "Comment dit-on « Liberté, indépendance » en somali ?",
+        "correctAnswer": "Xorriyad",
+        "options": [
+          "Xorriyad",
+          "Kow Luulyo",
+          "Shacab",
+          "Calan"
+        ],
+        "explain": "\"Xorriyad\" = freedom: on 1 July 1960 the south and the north joined as one free Somalia.",
+        "explainFr": "« Xorriyad » = la liberté : le 1er juillet 1960 le sud et le nord se sont unis en une Somalie libre."
+      },
+      {
+        "id": "so-k7a1-q11",
+        "type": "type-answer",
+        "question": "Type \"Flag\" in Somali",
+        "questionFr": "Écris « Drapeau » en somali",
+        "correctAnswer": "Calan",
+        "explain": "\"Calan\" = Flag.",
+        "explainFr": "« Calan » = Drapeau."
+      },
+      {
+        "id": "so-k7a1-q12",
+        "type": "multiple-choice",
+        "question": "\"Xiddig\" means ...?",
+        "questionFr": "« Xiddig » veut dire ... ?",
+        "correctAnswer": "Star",
+        "options": [
+          "Star",
+          "Market",
+          "Drum",
+          "Flag"
+        ],
+        "correctAnswerFr": "Étoile",
+        "optionsFr": [
+          "Étoile",
+          "Marché",
+          "Tambour",
+          "Drapeau"
+        ]
+      },
+      {
+        "id": "so-k7a1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"The people, the nation\" in Somali?",
+        "questionFr": "Comment dit-on « Le peuple » en somali ?",
+        "correctAnswer": "Shacab",
+        "options": [
+          "Calan",
+          "Dabaaldeg",
+          "Xiddig",
+          "Shacab"
+        ],
+        "explain": "\"Shacab\" = The people, the nation.",
+        "explainFr": "« Shacab » = Le peuple."
+      },
+      {
+        "id": "so-k7a1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"The first of July\" in Somali?",
+        "questionFr": "Comment dit-on « Le premier juillet » en somali ?",
+        "correctAnswer": "Kow Luulyo",
+        "options": [
+          "Xiddig",
+          "Xorriyad",
+          "Calan",
+          "Kow Luulyo"
+        ],
+        "explain": "\"Kow Luulyo\" = The first of July.",
+        "explainFr": "« Kow Luulyo » = Le premier juillet."
+      },
+      {
+        "id": "so-k7a1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Celebration\" in Somali?",
+        "questionFr": "Comment dit-on « Fête, célébration » en somali ?",
+        "correctAnswer": "Dabaaldeg",
+        "options": [
+          "Xorriyad",
+          "Kow Luulyo",
+          "Xiddig",
+          "Dabaaldeg"
+        ],
+        "explain": "\"Dabaaldeg\" = Celebration.",
+        "explainFr": "« Dabaaldeg » = Fête, célébration."
+      },
+      {
+        "id": "so-k7a1-q16",
+        "type": "multiple-choice",
+        "question": "Do what Awoowe Nuur says: \"Kaca! Calanka ayaa kor u kacaya.\"",
+        "questionFr": "Fais ce que dit Awoowe Nuur : « Kaca! Calanka ayaa kor u kacaya. »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Dance"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Danse"
+        ],
+        "explain": "\"Calanka ayaa kor u kacaya\" = the flag is going up: stand.",
+        "explainFr": "« Calanka ayaa kor u kacaya » = le drapeau monte : lève-toi.",
+        "act": {
+          "scene": "obi",
+          "line": "Kaca! Calanka ayaa kor u kacaya.",
+          "npc": "elder",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "so-k7a1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Flag\" in Somali?",
+        "questionFr": "Comment dit-on « Drapeau » en somali ?",
+        "correctAnswer": "Calan",
+        "options": [
+          "Calan",
+          "Shacab",
+          "Xiddig",
+          "Xorriyad"
+        ],
+        "explain": "\"Calan\" = Flag.",
+        "explainFr": "« Calan » = Drapeau."
+      },
+      {
+        "id": "so-k7a1-q18",
+        "type": "type-answer",
+        "question": "Type \"Freedom, independence\" in Somali",
+        "questionFr": "Écris « Liberté, indépendance » en somali",
+        "correctAnswer": "Xorriyad",
+        "explain": "\"Xorriyad\" = freedom: on 1 July 1960 the south and the north joined as one free Somalia.",
+        "explainFr": "« Xorriyad » = la liberté : le 1er juillet 1960 le sud et le nord se sont unis en une Somalie libre."
+      },
+      {
+        "id": "so-k7a1-q19",
+        "type": "multiple-choice",
+        "question": "What does the whole country celebrate on Kow Luulyo?",
+        "questionFr": "Que fête tout le pays le Kow Luulyo ?",
+        "correctAnswer": "Xorriyad",
+        "options": [
+          "Xorriyad",
+          "Suuq",
+          "Dawo",
+          "Safar"
+        ]
+      },
+      {
+        "id": "so-k7a1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Star\" in Somali?",
+        "questionFr": "Comment dit-on « Étoile » en somali ?",
+        "correctAnswer": "Xiddig",
+        "options": [
+          "Dabaaldeg",
+          "Kow Luulyo",
+          "Xiddig",
+          "Shacab"
+        ],
+        "explain": "\"Xiddig\" = star: the white star on the blue flag has five points.",
+        "explainFr": "« Xiddig » = étoile : l'étoile blanche du drapeau bleu a cinq branches."
+      }
+    ]
+  },
+  {
+    "id": "so-k7a-2",
+    "stageId": "somali-stage-7",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Durbaan iyo dhaanto: music and dance",
+    "titleFr": "Durbaan iyo dhaanto : musique et danse",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "so-k7a2-q1",
+        "type": "multiple-choice",
+        "question": "Xasan beats it with both hands, and the dancers stamp in a line. What is it?",
+        "questionFr": "Xasan le frappe des deux mains, et les danseurs frappent du pied en ligne. Qu'est-ce que c'est ?",
+        "correctAnswer": "Durbaan",
+        "options": [
+          "Durbaan",
+          "Calan",
+          "Dheri",
+          "Kolay"
+        ]
+      },
+      {
+        "id": "so-k7a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Durbaan\" mean?",
+        "questionFr": "Que veut dire « Durbaan » ?",
+        "correctAnswer": "Drum",
+        "options": [
+          "Beat (a drum)",
+          "Clapping",
+          "Drum",
+          "Dhaanto dance"
+        ],
+        "correctAnswerFr": "Tambour",
+        "optionsFr": [
+          "Frappe (un tambour)",
+          "Applaudissements",
+          "Tambour",
+          "Danse dhaanto"
+        ],
+        "explain": "\"Durbaan\" = Drum.",
+        "explainFr": "« Durbaan » = Tambour."
+      },
+      {
+        "id": "so-k7a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Dhaanto\" mean?",
+        "questionFr": "Que veut dire « Dhaanto » ?",
+        "correctAnswer": "Dhaanto dance",
+        "options": [
+          "Happy",
+          "Clapping",
+          "Dhaanto dance",
+          "Beat (a drum)"
+        ],
+        "correctAnswerFr": "Danse dhaanto",
+        "optionsFr": [
+          "Content",
+          "Applaudissements",
+          "Danse dhaanto",
+          "Frappe (un tambour)"
+        ],
+        "explain": "\"Dhaanto\" = a lively dance and song style, danced in a line with stamping feet.",
+        "explainFr": "« Dhaanto » = une danse et un chant vifs, dansés en ligne en frappant du pied."
+      },
+      {
+        "id": "so-k7a2-q4",
+        "type": "multiple-choice",
+        "question": "Do what Xasan says: \"Ciyaar! Nala ciyaar!\"",
+        "questionFr": "Fais ce que dit Xasan : « Ciyaar! Nala ciyaar! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "\"Nala ciyaar\" = dance with us.",
+        "explainFr": "« Nala ciyaar » = danse avec nous.",
+        "act": {
+          "scene": "obi",
+          "line": "Ciyaar! Nala ciyaar!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "so-k7a2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Hees\" mean?",
+        "questionFr": "Que veut dire « Hees » ?",
+        "correctAnswer": "Song",
+        "options": [
+          "Happy",
+          "Dhaanto dance",
+          "Drum",
+          "Song"
+        ],
+        "correctAnswerFr": "Chanson",
+        "optionsFr": [
+          "Content",
+          "Danse dhaanto",
+          "Tambour",
+          "Chanson"
+        ],
+        "explain": "\"Hees\" = Song.",
+        "explainFr": "« Hees » = Chanson."
+      },
+      {
+        "id": "so-k7a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Sacab\" mean?",
+        "questionFr": "Que veut dire « Sacab » ?",
+        "correctAnswer": "Clapping",
+        "options": [
+          "Clapping",
+          "Happy",
+          "Song",
+          "Beat (a drum)"
+        ],
+        "correctAnswerFr": "Applaudissements",
+        "optionsFr": [
+          "Applaudissements",
+          "Content",
+          "Chanson",
+          "Frappe (un tambour)"
+        ],
+        "explain": "\"Sacab tum\" = clap your hands.",
+        "explainFr": "« Sacab tum » = tape des mains."
+      },
+      {
+        "id": "so-k7a2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Garaac\" mean?",
+        "questionFr": "Que veut dire « Garaac » ?",
+        "correctAnswer": "Beat (a drum)",
+        "options": [
+          "Beat (a drum)",
+          "Clapping",
+          "Drum",
+          "Happy"
+        ],
+        "correctAnswerFr": "Frappe (un tambour)",
+        "optionsFr": [
+          "Frappe (un tambour)",
+          "Applaudissements",
+          "Tambour",
+          "Content"
+        ],
+        "explain": "\"Garaac\" = Beat (a drum).",
+        "explainFr": "« Garaac » = Frappe (un tambour)."
+      },
+      {
+        "id": "so-k7a2-q8",
+        "type": "multiple-choice",
+        "question": "\"Hees\" means ...?",
+        "questionFr": "« Hees » veut dire ... ?",
+        "correctAnswer": "Song",
+        "options": [
+          "Song",
+          "Drum",
+          "Flag",
+          "Robe"
+        ],
+        "correctAnswerFr": "Chanson",
+        "optionsFr": [
+          "Chanson",
+          "Tambour",
+          "Drapeau",
+          "Robe"
+        ]
+      },
+      {
+        "id": "so-k7a2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Faraxsan\" mean?",
+        "questionFr": "Que veut dire « Faraxsan » ?",
+        "correctAnswer": "Happy",
+        "options": [
+          "Beat (a drum)",
+          "Happy",
+          "Drum",
+          "Dhaanto dance"
+        ],
+        "correctAnswerFr": "Content",
+        "optionsFr": [
+          "Frappe (un tambour)",
+          "Content",
+          "Tambour",
+          "Danse dhaanto"
+        ],
+        "explain": "\"Faraxsan\" = Happy.",
+        "explainFr": "« Faraxsan » = Content."
+      },
+      {
+        "id": "so-k7a2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Song\" in Somali?",
+        "questionFr": "Comment dit-on « Chanson » en somali ?",
+        "correctAnswer": "Hees",
+        "options": [
+          "Durbaan",
+          "Faraxsan",
+          "Sacab",
+          "Hees"
+        ],
+        "explain": "\"Hees\" = Song.",
+        "explainFr": "« Hees » = Chanson."
+      },
+      {
+        "id": "so-k7a2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dhaanto dance\" in Somali?",
+        "questionFr": "Comment dit-on « Danse dhaanto » en somali ?",
+        "correctAnswer": "Dhaanto",
+        "options": [
+          "Dhaanto",
+          "Garaac",
+          "Durbaan",
+          "Hees"
+        ],
+        "explain": "\"Dhaanto\" = a lively dance and song style, danced in a line with stamping feet.",
+        "explainFr": "« Dhaanto » = une danse et un chant vifs, dansés en ligne en frappant du pied."
+      },
+      {
+        "id": "so-k7a2-q12",
+        "type": "multiple-choice",
+        "question": "Do what Xasan says: \"Midig u leexo, Xasan wuu garaacayaa durbaanka!\"",
+        "questionFr": "Fais ce que dit Xasan : « Midig u leexo, Xasan wuu garaacayaa durbaanka! »",
+        "correctAnswer": "Go right",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Go right, Xasan is beating the drum.",
+        "explainFr": "Va à droite, Xasan frappe le tambour.",
+        "act": {
+          "scene": "obi",
+          "line": "Midig u leexo, Xasan wuu garaacayaa durbaanka!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "so-k7a2-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Happy\" in Somali?",
+        "questionFr": "Comment dit-on « Content » en somali ?",
+        "correctAnswer": "Faraxsan",
+        "options": [
+          "Dhaanto",
+          "Hees",
+          "Garaac",
+          "Faraxsan"
+        ],
+        "explain": "\"Faraxsan\" = Happy.",
+        "explainFr": "« Faraxsan » = Content."
+      },
+      {
+        "id": "so-k7a2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Drum\" in Somali?",
+        "questionFr": "Comment dit-on « Tambour » en somali ?",
+        "correctAnswer": "Durbaan",
+        "options": [
+          "Faraxsan",
+          "Durbaan",
+          "Sacab",
+          "Dhaanto"
+        ],
+        "explain": "\"Durbaan\" = Drum.",
+        "explainFr": "« Durbaan » = Tambour."
+      },
+      {
+        "id": "so-k7a2-q15",
+        "type": "type-answer",
+        "question": "Type \"Dhaanto dance\" in Somali",
+        "questionFr": "Écris « Danse dhaanto » en somali",
+        "correctAnswer": "Dhaanto",
+        "explain": "\"Dhaanto\" = a lively dance and song style, danced in a line with stamping feet.",
+        "explainFr": "« Dhaanto » = une danse et un chant vifs, dansés en ligne en frappant du pied."
+      },
+      {
+        "id": "so-k7a2-q16",
+        "type": "multiple-choice",
+        "question": "Do what Awoowe Nuur says: \"Aan heesno! Fadhiiso.\"",
+        "questionFr": "Fais ce que dit Awoowe Nuur : « Aan heesno! Fadhiiso. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "\"Aan heesno\" = let us sing: sit down for the song.",
+        "explainFr": "« Aan heesno » = chantons : assieds-toi pour la chanson.",
+        "act": {
+          "scene": "obi",
+          "line": "Aan heesno! Fadhiiso.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "so-k7a2-q17",
+        "type": "type-answer",
+        "question": "Type \"Drum\" in Somali",
+        "questionFr": "Écris « Tambour » en somali",
+        "correctAnswer": "Durbaan",
+        "explain": "\"Durbaan\" = Drum.",
+        "explainFr": "« Durbaan » = Tambour."
+      },
+      {
+        "id": "so-k7a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Clapping\" in Somali?",
+        "questionFr": "Comment dit-on « Applaudissements » en somali ?",
+        "correctAnswer": "Sacab",
+        "options": [
+          "Faraxsan",
+          "Sacab",
+          "Durbaan",
+          "Dhaanto"
+        ],
+        "explain": "\"Sacab tum\" = clap your hands.",
+        "explainFr": "« Sacab tum » = tape des mains."
+      },
+      {
+        "id": "so-k7a2-q19",
+        "type": "type-answer",
+        "question": "Say \"drum\".",
+        "questionFr": "Dis « tambour ».",
+        "correctAnswer": "Durbaan"
+      },
+      {
+        "id": "so-k7a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Beat (a drum)\" in Somali?",
+        "questionFr": "Comment dit-on « Frappe (un tambour) » en somali ?",
+        "correctAnswer": "Garaac",
+        "options": [
+          "Sacab",
+          "Faraxsan",
+          "Dhaanto",
+          "Garaac"
+        ],
+        "explain": "\"Garaac\" = Beat (a drum).",
+        "explainFr": "« Garaac » = Frappe (un tambour)."
+      }
+    ]
+  },
+  {
+    "id": "so-k7a-3",
+    "stageId": "somali-stage-7",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Hambalyo! Feast wishes",
+    "titleFr": "Hambalyo ! Les vœux de fête",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "so-k7a3-q1",
+        "type": "multiple-choice",
+        "question": "Awoowe greets you on the feast day: \"Dabaaldeg wanaagsan!\" What do you answer?",
+        "questionFr": "Awoowe te salue le jour de fête : « Dabaaldeg wanaagsan ! » Que réponds-tu ?",
+        "correctAnswer": "Adiguna, Awoowe",
+        "options": [
+          "Adiguna, Awoowe",
+          "Habeen wanaagsan",
+          "Nabad gelyo",
+          "Halkan joogso"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Dabaaldeg wanaagsan!",
+          "wave": true,
+          "reply": "Adiguna!"
+        }
+      },
+      {
+        "id": "so-k7a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Hambalyo\" mean?",
+        "questionFr": "Que veut dire « Hambalyo » ?",
+        "correctAnswer": "Congratulations",
+        "options": [
+          "Congratulations",
+          "Prayer, blessing",
+          "Well done",
+          "I forgive you"
+        ],
+        "correctAnswerFr": "Félicitations",
+        "optionsFr": [
+          "Félicitations",
+          "Prière, bénédiction",
+          "Bravo",
+          "Je te pardonne"
+        ],
+        "explain": "\"Hambalyo!\" = congratulations: said on feast days and good news.",
+        "explainFr": "« Hambalyo ! » = félicitations : on le dit les jours de fête et pour les bonnes nouvelles."
+      },
+      {
+        "id": "so-k7a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Dabaaldeg wanaagsan\" mean?",
+        "questionFr": "Que veut dire « Dabaaldeg wanaagsan » ?",
+        "correctAnswer": "Happy celebration",
+        "options": [
+          "Prayer, blessing",
+          "Congratulations",
+          "Happy celebration",
+          "Well done"
+        ],
+        "correctAnswerFr": "Bonne fête",
+        "optionsFr": [
+          "Prière, bénédiction",
+          "Félicitations",
+          "Bonne fête",
+          "Bravo"
+        ],
+        "explain": "\"Dabaaldeg wanaagsan\" = Happy celebration.",
+        "explainFr": "« Dabaaldeg wanaagsan » = Bonne fête."
+      },
+      {
+        "id": "so-k7a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Iga raalli ahaw\" mean?",
+        "questionFr": "Que veut dire « Iga raalli ahaw » ?",
+        "correctAnswer": "Forgive me",
+        "options": [
+          "I forgive you",
+          "Happy celebration",
+          "Prayer, blessing",
+          "Forgive me"
+        ],
+        "correctAnswerFr": "Pardonne-moi",
+        "optionsFr": [
+          "Je te pardonne",
+          "Bonne fête",
+          "Prière, bénédiction",
+          "Pardonne-moi"
+        ],
+        "explain": "\"Iga raalli ahaw\" = be pleased with me: forgive me. The answer is \"Waan kaa raalli ahay\" = I am pleased with you.",
+        "explainFr": "« Iga raalli ahaw » = sois content de moi : pardonne-moi. On répond « Waan kaa raalli ahay » = je suis content de toi."
+      },
+      {
+        "id": "so-k7a3-q5",
+        "type": "multiple-choice",
+        "question": "Do what Xasan says: \"Si fiican baad u garaacday! Kaalay!\"",
+        "questionFr": "Fais ce que dit Xasan : « Si fiican baad u garaacday! Kaalay! »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Xasan drummed well: come and congratulate him.",
+        "explainFr": "Xasan a bien joué : viens le féliciter.",
+        "act": {
+          "scene": "obi",
+          "line": "Si fiican baad u garaacday! Kaalay!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "so-k7a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Waan kaa raalli ahay\" mean?",
+        "questionFr": "Que veut dire « Waan kaa raalli ahay » ?",
+        "correctAnswer": "I forgive you",
+        "options": [
+          "I forgive you",
+          "Congratulations",
+          "Happy celebration",
+          "Prayer, blessing"
+        ],
+        "correctAnswerFr": "Je te pardonne",
+        "optionsFr": [
+          "Je te pardonne",
+          "Félicitations",
+          "Bonne fête",
+          "Prière, bénédiction"
+        ],
+        "explain": "\"Waan kaa raalli ahay\" = I forgive you.",
+        "explainFr": "« Waan kaa raalli ahay » = Je te pardonne."
+      },
+      {
+        "id": "so-k7a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Duco\" mean?",
+        "questionFr": "Que veut dire « Duco » ?",
+        "correctAnswer": "Prayer, blessing",
+        "options": [
+          "I forgive you",
+          "Well done",
+          "Forgive me",
+          "Prayer, blessing"
+        ],
+        "correctAnswerFr": "Prière, bénédiction",
+        "optionsFr": [
+          "Je te pardonne",
+          "Bravo",
+          "Pardonne-moi",
+          "Prière, bénédiction"
+        ],
+        "explain": "\"Duco\" = Prayer, blessing.",
+        "explainFr": "« Duco » = Prière, bénédiction."
+      },
+      {
+        "id": "so-k7a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Si fiican baad u samaysay\" mean?",
+        "questionFr": "Que veut dire « Si fiican baad u samaysay » ?",
+        "correctAnswer": "Well done",
+        "options": [
+          "Congratulations",
+          "Well done",
+          "I forgive you",
+          "Prayer, blessing"
+        ],
+        "correctAnswerFr": "Bravo",
+        "optionsFr": [
+          "Félicitations",
+          "Bravo",
+          "Je te pardonne",
+          "Prière, bénédiction"
+        ],
+        "explain": "\"Si fiican baad u samaysay\" = Well done.",
+        "explainFr": "« Si fiican baad u samaysay » = Bravo."
+      },
+      {
+        "id": "so-k7a3-q9",
+        "type": "multiple-choice",
+        "question": "On the feast morning Hodan says to you \"Iga raalli ahaw.\" What does she ask?",
+        "questionFr": "Le matin de la fête Hodan te dit « Iga raalli ahaw. » Que demande-t-elle ?",
+        "correctAnswer": "To forgive her",
+        "options": [
+          "To forgive her",
+          "To give her money",
+          "To dance with her",
+          "To go home"
+        ],
+        "correctAnswerFr": "De lui pardonner",
+        "optionsFr": [
+          "De lui pardonner",
+          "De lui donner de l'argent",
+          "De danser avec elle",
+          "De rentrer"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Iga raalli ahaw.",
+          "reply": "Waan kaa raalli ahay!"
+        }
+      },
+      {
+        "id": "so-k7a3-q10",
+        "type": "type-answer",
+        "question": "Type \"Congratulations\" in Somali",
+        "questionFr": "Écris « Félicitations » en somali",
+        "correctAnswer": "Hambalyo",
+        "explain": "\"Hambalyo!\" = congratulations: said on feast days and good news.",
+        "explainFr": "« Hambalyo ! » = félicitations : on le dit les jours de fête et pour les bonnes nouvelles."
+      },
+      {
+        "id": "so-k7a3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Congratulations\" in Somali?",
+        "questionFr": "Comment dit-on « Félicitations » en somali ?",
+        "correctAnswer": "Hambalyo",
+        "options": [
+          "Duco",
+          "Iga raalli ahaw",
+          "Hambalyo",
+          "Si fiican baad u samaysay"
+        ],
+        "explain": "\"Hambalyo!\" = congratulations: said on feast days and good news.",
+        "explainFr": "« Hambalyo ! » = félicitations : on le dit les jours de fête et pour les bonnes nouvelles."
+      },
+      {
+        "id": "so-k7a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I forgive you\" in Somali?",
+        "questionFr": "Comment dit-on « Je te pardonne » en somali ?",
+        "correctAnswer": "Waan kaa raalli ahay",
+        "options": [
+          "Dabaaldeg wanaagsan",
+          "Duco",
+          "Si fiican baad u samaysay",
+          "Waan kaa raalli ahay"
+        ],
+        "explain": "\"Waan kaa raalli ahay\" = I forgive you.",
+        "explainFr": "« Waan kaa raalli ahay » = Je te pardonne."
+      },
+      {
+        "id": "so-k7a3-q13",
+        "type": "multiple-choice",
+        "question": "Awoowe: \"Ilaahay ha ku barakeeyo!\" What does he give you?",
+        "questionFr": "Awoowe : « Ilaahay ha ku barakeeyo ! » Que te donne-t-il ?",
+        "correctAnswer": "A blessing",
+        "options": [
+          "A blessing",
+          "Money",
+          "A drum",
+          "Food"
+        ],
+        "correctAnswerFr": "Une bénédiction",
+        "optionsFr": [
+          "Une bénédiction",
+          "De l'argent",
+          "Un tambour",
+          "De la nourriture"
+        ]
+      },
+      {
+        "id": "so-k7a3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Forgive me\" in Somali?",
+        "questionFr": "Comment dit-on « Pardonne-moi » en somali ?",
+        "correctAnswer": "Iga raalli ahaw",
+        "options": [
+          "Hambalyo",
+          "Si fiican baad u samaysay",
+          "Iga raalli ahaw",
+          "Duco"
+        ],
+        "explain": "\"Iga raalli ahaw\" = be pleased with me: forgive me. The answer is \"Waan kaa raalli ahay\" = I am pleased with you.",
+        "explainFr": "« Iga raalli ahaw » = sois content de moi : pardonne-moi. On répond « Waan kaa raalli ahay » = je suis content de toi."
+      },
+      {
+        "id": "so-k7a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Well done\" in Somali?",
+        "questionFr": "Comment dit-on « Bravo » en somali ?",
+        "correctAnswer": "Si fiican baad u samaysay",
+        "options": [
+          "Duco",
+          "Hambalyo",
+          "Si fiican baad u samaysay",
+          "Waan kaa raalli ahay"
+        ],
+        "explain": "\"Si fiican baad u samaysay\" = Well done.",
+        "explainFr": "« Si fiican baad u samaysay » = Bravo."
+      },
+      {
+        "id": "so-k7a3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Prayer, blessing\" in Somali?",
+        "questionFr": "Comment dit-on « Prière, bénédiction » en somali ?",
+        "correctAnswer": "Duco",
+        "options": [
+          "Hambalyo",
+          "Duco",
+          "Si fiican baad u samaysay",
+          "Dabaaldeg wanaagsan"
+        ],
+        "explain": "\"Duco\" = Prayer, blessing.",
+        "explainFr": "« Duco » = Prière, bénédiction."
+      },
+      {
+        "id": "so-k7a3-q17",
+        "type": "type-answer",
+        "question": "Say \"congratulations\".",
+        "questionFr": "Dis « félicitations ».",
+        "correctAnswer": "Hambalyo"
+      },
+      {
+        "id": "so-k7a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Happy celebration\" in Somali?",
+        "questionFr": "Comment dit-on « Bonne fête » en somali ?",
+        "correctAnswer": "Dabaaldeg wanaagsan",
+        "options": [
+          "Waan kaa raalli ahay",
+          "Si fiican baad u samaysay",
+          "Duco",
+          "Dabaaldeg wanaagsan"
+        ],
+        "explain": "\"Dabaaldeg wanaagsan\" = Happy celebration.",
+        "explainFr": "« Dabaaldeg wanaagsan » = Bonne fête."
+      },
+      {
+        "id": "so-k7a3-q19",
+        "type": "type-answer",
+        "question": "Type \"Forgive me\" in Somali",
+        "questionFr": "Écris « Pardonne-moi » en somali",
+        "correctAnswer": "Iga raalli ahaw",
+        "explain": "\"Iga raalli ahaw\" = be pleased with me: forgive me. The answer is \"Waan kaa raalli ahay\" = I am pleased with you.",
+        "explainFr": "« Iga raalli ahaw » = sois content de moi : pardonne-moi. On répond « Waan kaa raalli ahay » = je suis content de toi."
+      },
+      {
+        "id": "so-k7a3-q20",
+        "type": "type-answer",
+        "question": "Type \"Happy celebration\" in Somali",
+        "questionFr": "Écris « Bonne fête » en somali",
+        "correctAnswer": "Dabaaldeg wanaagsan",
+        "explain": "\"Dabaaldeg wanaagsan\" = Happy celebration.",
+        "explainFr": "« Dabaaldeg wanaagsan » = Bonne fête."
+      }
+    ]
+  },
+  {
+    "id": "so-k7a-4",
+    "stageId": "somali-stage-7",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Hilib geel: the feast",
+    "titleFr": "Hilib geel : le festin",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "so-k7a4-q1",
+        "type": "multiple-choice",
+        "question": "The feast tray: rice with camel meat. What is the meat?",
+        "questionFr": "Le plat de fête : du riz avec de la viande de chameau. Quelle viande ?",
+        "correctAnswer": "Hilib geel",
+        "options": [
+          "Hilib geel",
+          "Canjeero iyo shaah",
+          "Muufo",
+          "Rooti"
+        ]
+      },
+      {
+        "id": "so-k7a4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Hilib geel\" mean?",
+        "questionFr": "Que veut dire « Hilib geel » ?",
+        "correctAnswer": "Camel meat",
+        "options": [
+          "Honey",
+          "Milk",
+          "All of us",
+          "Camel meat"
+        ],
+        "correctAnswerFr": "Viande de chameau",
+        "optionsFr": [
+          "Miel",
+          "Lait",
+          "Nous tous",
+          "Viande de chameau"
+        ],
+        "explain": "\"Hilib geel\" = camel meat: for big feasts, served on a large shared tray of rice.",
+        "explainFr": "« Hilib geel » = viande de chameau : pour les grandes fêtes, servie sur un grand plat de riz partagé."
+      },
+      {
+        "id": "so-k7a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Caano\" mean?",
+        "questionFr": "Que veut dire « Caano » ?",
+        "correctAnswer": "Milk",
+        "options": [
+          "Honey",
+          "Share out, divide",
+          "Milk",
+          "All of us"
+        ],
+        "correctAnswerFr": "Lait",
+        "optionsFr": [
+          "Miel",
+          "Partage, divise",
+          "Lait",
+          "Nous tous"
+        ],
+        "explain": "\"Caano geel\" = camel milk, the drink of the herders.",
+        "explainFr": "« Caano geel » = le lait de chamelle, la boisson des éleveurs."
+      },
+      {
+        "id": "so-k7a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Malab\" mean?",
+        "questionFr": "Que veut dire « Malab » ?",
+        "correctAnswer": "Honey",
+        "options": [
+          "All of us",
+          "Share out, divide",
+          "Camel meat",
+          "Honey"
+        ],
+        "correctAnswerFr": "Miel",
+        "optionsFr": [
+          "Nous tous",
+          "Partage, divise",
+          "Viande de chameau",
+          "Miel"
+        ],
+        "explain": "\"Malab\" = Honey.",
+        "explainFr": "« Malab » = Miel."
+      },
+      {
+        "id": "so-k7a4-q5",
+        "type": "multiple-choice",
+        "question": "Do what Hodan says: \"Xaabada dabka geli, aan hilibka karinno.\"",
+        "questionFr": "Fais ce que dit Hodan : « Xaabada dabka geli, aan hilibka karinno. »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the firewood in the fire",
+          "Put the salt in the fire",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le bois dans le feu",
+          "Mets le sel dans le feu",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "Wood in the fire for the meat.",
+        "explainFr": "Du bois dans le feu pour la viande.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Xaabada dabka geli, aan hilibka karinno.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "so-k7a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Xalwo\" mean?",
+        "questionFr": "Que veut dire « Xalwo » ?",
+        "correctAnswer": "Xalwo (sweet)",
+        "options": [
+          "All of us",
+          "Xalwo (sweet)",
+          "Honey",
+          "Share out, divide"
+        ],
+        "correctAnswerFr": "Xalwo (confiserie)",
+        "optionsFr": [
+          "Nous tous",
+          "Xalwo (confiserie)",
+          "Miel",
+          "Partage, divise"
+        ],
+        "explain": "\"Xalwo\" = a sticky sweet of sugar, butter and cardamom, served at weddings and feasts.",
+        "explainFr": "« Xalwo » = une confiserie collante de sucre, beurre et cardamome, servie aux mariages et aux fêtes."
+      },
+      {
+        "id": "so-k7a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Qaybi\" mean?",
+        "questionFr": "Que veut dire « Qaybi » ?",
+        "correctAnswer": "Share out, divide",
+        "options": [
+          "Share out, divide",
+          "Honey",
+          "All of us",
+          "Xalwo (sweet)"
+        ],
+        "correctAnswerFr": "Partage, divise",
+        "optionsFr": [
+          "Partage, divise",
+          "Miel",
+          "Nous tous",
+          "Xalwo (confiserie)"
+        ],
+        "explain": "\"Qaybi\" = Share out, divide.",
+        "explainFr": "« Qaybi » = Partage, divise."
+      },
+      {
+        "id": "so-k7a4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kulligeen\" mean?",
+        "questionFr": "Que veut dire « Kulligeen » ?",
+        "correctAnswer": "All of us",
+        "options": [
+          "Camel meat",
+          "Honey",
+          "Xalwo (sweet)",
+          "All of us"
+        ],
+        "correctAnswerFr": "Nous tous",
+        "optionsFr": [
+          "Viande de chameau",
+          "Miel",
+          "Xalwo (confiserie)",
+          "Nous tous"
+        ],
+        "explain": "\"Kulligeen\" = All of us.",
+        "explainFr": "« Kulligeen » = Nous tous."
+      },
+      {
+        "id": "so-k7a4-q9",
+        "type": "multiple-choice",
+        "question": "Hodan asks: \"Kulligeen waan imanaynaa! Siddeed saxan i keen.\" Give the right number.",
+        "questionFr": "Hodan demande : « Kulligeen waan imanaynaa! Siddeed saxan i keen. » Donne le bon nombre.",
+        "correctAnswer": "8",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Everyone is coming: eight plates (\"siddeed\" = eight).",
+        "explainFr": "Tout le monde vient : huit assiettes (« siddeed » = huit).",
+        "act": {
+          "scene": "kitchen",
+          "line": "Kulligeen waan imanaynaa! Siddeed saxan i keen.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "so-k7a4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Milk\" in Somali?",
+        "questionFr": "Comment dit-on « Lait » en somali ?",
+        "correctAnswer": "Caano",
+        "options": [
+          "Hilib geel",
+          "Caano",
+          "Malab",
+          "Qaybi"
+        ],
+        "explain": "\"Caano geel\" = camel milk, the drink of the herders.",
+        "explainFr": "« Caano geel » = le lait de chamelle, la boisson des éleveurs."
+      },
+      {
+        "id": "so-k7a4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"All of us\" in Somali?",
+        "questionFr": "Comment dit-on « Nous tous » en somali ?",
+        "correctAnswer": "Kulligeen",
+        "options": [
+          "Kulligeen",
+          "Qaybi",
+          "Hilib geel",
+          "Caano"
+        ],
+        "explain": "\"Kulligeen\" = All of us.",
+        "explainFr": "« Kulligeen » = Nous tous."
+      },
+      {
+        "id": "so-k7a4-q12",
+        "type": "type-answer",
+        "question": "Type \"Honey\" in Somali",
+        "questionFr": "Écris « Miel » en somali",
+        "correctAnswer": "Malab",
+        "explain": "\"Malab\" = Honey.",
+        "explainFr": "« Malab » = Miel."
+      },
+      {
+        "id": "so-k7a4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Hodan asks: \"Hilibkii waa bislaaday. Keen.\"",
+        "questionFr": "Fais ce que demande Hodan : « Hilibkii waa bislaaday. Keen. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "Bring the meat.",
+        "explainFr": "Apporte la viande.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Hilibkii waa bislaaday. Keen.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "so-k7a4-q14",
+        "type": "type-answer",
+        "question": "Type \"Camel meat\" in Somali",
+        "questionFr": "Écris « Viande de chameau » en somali",
+        "correctAnswer": "Hilib geel",
+        "explain": "\"Hilib geel\" = camel meat: for big feasts, served on a large shared tray of rice.",
+        "explainFr": "« Hilib geel » = viande de chameau : pour les grandes fêtes, servie sur un grand plat de riz partagé."
+      },
+      {
+        "id": "so-k7a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Honey\" in Somali?",
+        "questionFr": "Comment dit-on « Miel » en somali ?",
+        "correctAnswer": "Malab",
+        "options": [
+          "Kulligeen",
+          "Malab",
+          "Hilib geel",
+          "Qaybi"
+        ],
+        "explain": "\"Malab\" = Honey.",
+        "explainFr": "« Malab » = Miel."
+      },
+      {
+        "id": "so-k7a4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Share out, divide\" in Somali?",
+        "questionFr": "Comment dit-on « Partage, divise » en somali ?",
+        "correctAnswer": "Qaybi",
+        "options": [
+          "Xalwo",
+          "Hilib geel",
+          "Qaybi",
+          "Malab"
+        ],
+        "explain": "\"Qaybi\" = Share out, divide.",
+        "explainFr": "« Qaybi » = Partage, divise."
+      },
+      {
+        "id": "so-k7a4-q17",
+        "type": "multiple-choice",
+        "question": "Do what Hodan asks: \"Kaalay wax cun! Kulligeen!\"",
+        "questionFr": "Fais ce que demande Hodan : « Kaalay wax cun! Kulligeen! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "The feast: all of us, come and eat!",
+        "explainFr": "Le festin : nous tous, venez manger !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Kaalay wax cun! Kulligeen!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "so-k7a4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Camel meat\" in Somali?",
+        "questionFr": "Comment dit-on « Viande de chameau » en somali ?",
+        "correctAnswer": "Hilib geel",
+        "options": [
+          "Hilib geel",
+          "Caano",
+          "Malab",
+          "Xalwo"
+        ],
+        "explain": "\"Hilib geel\" = camel meat: for big feasts, served on a large shared tray of rice.",
+        "explainFr": "« Hilib geel » = viande de chameau : pour les grandes fêtes, servie sur un grand plat de riz partagé."
+      },
+      {
+        "id": "so-k7a4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Xalwo (sweet)\" in Somali?",
+        "questionFr": "Comment dit-on « Xalwo (confiserie) » en somali ?",
+        "correctAnswer": "Xalwo",
+        "options": [
+          "Kulligeen",
+          "Malab",
+          "Xalwo",
+          "Caano"
+        ],
+        "explain": "\"Xalwo\" = a sticky sweet of sugar, butter and cardamom, served at weddings and feasts.",
+        "explainFr": "« Xalwo » = une confiserie collante de sucre, beurre et cardamome, servie aux mariages et aux fêtes."
+      },
+      {
+        "id": "so-k7a4-q20",
+        "type": "type-answer",
+        "question": "Type \"Milk\" in Somali",
+        "questionFr": "Écris « Lait » en somali",
+        "correctAnswer": "Caano",
+        "explain": "\"Caano geel\" = camel milk, the drink of the herders.",
+        "explainFr": "« Caano geel » = le lait de chamelle, la boisson des éleveurs."
+      }
+    ]
+  },
+  {
+    "id": "so-k7a-5",
+    "stageId": "somali-stage-7",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the festival chest",
+    "titleFr": "Révision : le coffre de la fête",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "so-k7a5-q1",
+        "type": "multiple-choice",
+        "question": "Do what Awoowe Nuur says: \"Soo dhawoow! Nala fadhiiso.\"",
+        "questionFr": "Fais ce que dit Awoowe Nuur : « Soo dhawoow! Nala fadhiiso. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Awoowe welcomes you to the celebration: sit with us.",
+        "explainFr": "Awoowe t'accueille à la fête : assieds-toi avec nous.",
+        "act": {
+          "scene": "obi",
+          "line": "Soo dhawoow! Nala fadhiiso.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "so-k7a5-q2",
+        "type": "multiple-choice",
+        "question": "\"Xiddig\" means ...?",
+        "questionFr": "« Xiddig » veut dire ... ?",
+        "correctAnswer": "Star",
+        "options": [
+          "Star",
+          "Market",
+          "Drum",
+          "Flag"
+        ],
+        "correctAnswerFr": "Étoile",
+        "optionsFr": [
+          "Étoile",
+          "Marché",
+          "Tambour",
+          "Drapeau"
+        ]
+      },
+      {
+        "id": "so-k7a5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Camel meat\" in Somali?",
+        "questionFr": "Comment dit-on « Viande de chameau » en somali ?",
+        "correctAnswer": "Hilib geel",
+        "options": [
+          "Hilib geel",
+          "Caano",
+          "Malab",
+          "Xalwo"
+        ],
+        "explain": "\"Hilib geel\" = camel meat: for big feasts, served on a large shared tray of rice.",
+        "explainFr": "« Hilib geel » = viande de chameau : pour les grandes fêtes, servie sur un grand plat de riz partagé."
+      },
+      {
+        "id": "so-k7a5-q4",
+        "type": "type-answer",
+        "question": "Type \"Forgive me\" in Somali",
+        "questionFr": "Écris « Pardonne-moi » en somali",
+        "correctAnswer": "Iga raalli ahaw",
+        "explain": "\"Iga raalli ahaw\" = be pleased with me: forgive me. The answer is \"Waan kaa raalli ahay\" = I am pleased with you.",
+        "explainFr": "« Iga raalli ahaw » = sois content de moi : pardonne-moi. On répond « Waan kaa raalli ahay » = je suis content de toi."
+      },
+      {
+        "id": "so-k7a5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Qaybi\" mean?",
+        "questionFr": "Que veut dire « Qaybi » ?",
+        "correctAnswer": "Share out, divide",
+        "options": [
+          "Share out, divide",
+          "Honey",
+          "All of us",
+          "Xalwo (sweet)"
+        ],
+        "correctAnswerFr": "Partage, divise",
+        "optionsFr": [
+          "Partage, divise",
+          "Miel",
+          "Nous tous",
+          "Xalwo (confiserie)"
+        ],
+        "explain": "\"Qaybi\" = Share out, divide.",
+        "explainFr": "« Qaybi » = Partage, divise."
+      },
+      {
+        "id": "so-k7a5-q6",
+        "type": "multiple-choice",
+        "question": "Do what Xasan says: \"Si fiican baad u garaacday! Kaalay!\"",
+        "questionFr": "Fais ce que dit Xasan : « Si fiican baad u garaacday! Kaalay! »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Xasan drummed well: come and congratulate him.",
+        "explainFr": "Xasan a bien joué : viens le féliciter.",
+        "act": {
+          "scene": "obi",
+          "line": "Si fiican baad u garaacday! Kaalay!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "so-k7a5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"The first of July\" in Somali?",
+        "questionFr": "Comment dit-on « Le premier juillet » en somali ?",
+        "correctAnswer": "Kow Luulyo",
+        "options": [
+          "Xiddig",
+          "Xorriyad",
+          "Calan",
+          "Kow Luulyo"
+        ],
+        "explain": "\"Kow Luulyo\" = The first of July.",
+        "explainFr": "« Kow Luulyo » = Le premier juillet."
+      },
+      {
+        "id": "so-k7a5-q8",
+        "type": "multiple-choice",
+        "question": "Do what Awoowe Nuur says: \"Aan heesno! Fadhiiso.\"",
+        "questionFr": "Fais ce que dit Awoowe Nuur : « Aan heesno! Fadhiiso. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "\"Aan heesno\" = let us sing: sit down for the song.",
+        "explainFr": "« Aan heesno » = chantons : assieds-toi pour la chanson.",
+        "act": {
+          "scene": "obi",
+          "line": "Aan heesno! Fadhiiso.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "so-k7a5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"The people, the nation\" in Somali?",
+        "questionFr": "Comment dit-on « Le peuple » en somali ?",
+        "correctAnswer": "Shacab",
+        "options": [
+          "Calan",
+          "Dabaaldeg",
+          "Xiddig",
+          "Shacab"
+        ],
+        "explain": "\"Shacab\" = The people, the nation.",
+        "explainFr": "« Shacab » = Le peuple."
+      },
+      {
+        "id": "so-k7a5-q10",
+        "type": "type-answer",
+        "question": "Type \"Happy celebration\" in Somali",
+        "questionFr": "Écris « Bonne fête » en somali",
+        "correctAnswer": "Dabaaldeg wanaagsan",
+        "explain": "\"Dabaaldeg wanaagsan\" = Happy celebration.",
+        "explainFr": "« Dabaaldeg wanaagsan » = Bonne fête."
+      },
+      {
+        "id": "so-k7a5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Duco\" mean?",
+        "questionFr": "Que veut dire « Duco » ?",
+        "correctAnswer": "Prayer, blessing",
+        "options": [
+          "I forgive you",
+          "Well done",
+          "Forgive me",
+          "Prayer, blessing"
+        ],
+        "correctAnswerFr": "Prière, bénédiction",
+        "optionsFr": [
+          "Je te pardonne",
+          "Bravo",
+          "Pardonne-moi",
+          "Prière, bénédiction"
+        ],
+        "explain": "\"Duco\" = Prayer, blessing.",
+        "explainFr": "« Duco » = Prière, bénédiction."
+      },
+      {
+        "id": "so-k7a5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Happy\" in Somali?",
+        "questionFr": "Comment dit-on « Content » en somali ?",
+        "correctAnswer": "Faraxsan",
+        "options": [
+          "Dhaanto",
+          "Hees",
+          "Garaac",
+          "Faraxsan"
+        ],
+        "explain": "\"Faraxsan\" = Happy.",
+        "explainFr": "« Faraxsan » = Content."
+      },
+      {
+        "id": "so-k7a5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Dabaaldeg\" mean?",
+        "questionFr": "Que veut dire « Dabaaldeg » ?",
+        "correctAnswer": "Celebration",
+        "options": [
+          "The first of July",
+          "Flag",
+          "Celebration",
+          "Freedom, independence"
+        ],
+        "correctAnswerFr": "Fête, célébration",
+        "optionsFr": [
+          "Le premier juillet",
+          "Drapeau",
+          "Fête, célébration",
+          "Liberté, indépendance"
+        ],
+        "explain": "\"Dabaaldeg\" = Celebration.",
+        "explainFr": "« Dabaaldeg » = Fête, célébration."
+      },
+      {
+        "id": "so-k7a5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Beat (a drum)\" in Somali?",
+        "questionFr": "Comment dit-on « Frappe (un tambour) » en somali ?",
+        "correctAnswer": "Garaac",
+        "options": [
+          "Sacab",
+          "Faraxsan",
+          "Dhaanto",
+          "Garaac"
+        ],
+        "explain": "\"Garaac\" = Beat (a drum).",
+        "explainFr": "« Garaac » = Frappe (un tambour)."
+      },
+      {
+        "id": "so-k7a5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Faraxsan\" mean?",
+        "questionFr": "Que veut dire « Faraxsan » ?",
+        "correctAnswer": "Happy",
+        "options": [
+          "Beat (a drum)",
+          "Happy",
+          "Drum",
+          "Dhaanto dance"
+        ],
+        "correctAnswerFr": "Content",
+        "optionsFr": [
+          "Frappe (un tambour)",
+          "Content",
+          "Tambour",
+          "Danse dhaanto"
+        ],
+        "explain": "\"Faraxsan\" = Happy.",
+        "explainFr": "« Faraxsan » = Content."
+      },
+      {
+        "id": "so-k7a5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Well done\" in Somali?",
+        "questionFr": "Comment dit-on « Bravo » en somali ?",
+        "correctAnswer": "Si fiican baad u samaysay",
+        "options": [
+          "Duco",
+          "Hambalyo",
+          "Si fiican baad u samaysay",
+          "Waan kaa raalli ahay"
+        ],
+        "explain": "\"Si fiican baad u samaysay\" = Well done.",
+        "explainFr": "« Si fiican baad u samaysay » = Bravo."
+      },
+      {
+        "id": "so-k7a5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Milk\" in Somali?",
+        "questionFr": "Comment dit-on « Lait » en somali ?",
+        "correctAnswer": "Caano",
+        "options": [
+          "Hilib geel",
+          "Caano",
+          "Malab",
+          "Qaybi"
+        ],
+        "explain": "\"Caano geel\" = camel milk, the drink of the herders.",
+        "explainFr": "« Caano geel » = le lait de chamelle, la boisson des éleveurs."
+      },
+      {
+        "id": "so-k7a5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Share out, divide\" in Somali?",
+        "questionFr": "Comment dit-on « Partage, divise » en somali ?",
+        "correctAnswer": "Qaybi",
+        "options": [
+          "Xalwo",
+          "Hilib geel",
+          "Qaybi",
+          "Malab"
+        ],
+        "explain": "\"Qaybi\" = Share out, divide.",
+        "explainFr": "« Qaybi » = Partage, divise."
+      },
+      {
+        "id": "so-k7a5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Dhaanto\" mean?",
+        "questionFr": "Que veut dire « Dhaanto » ?",
+        "correctAnswer": "Dhaanto dance",
+        "options": [
+          "Happy",
+          "Clapping",
+          "Dhaanto dance",
+          "Beat (a drum)"
+        ],
+        "correctAnswerFr": "Danse dhaanto",
+        "optionsFr": [
+          "Content",
+          "Applaudissements",
+          "Danse dhaanto",
+          "Frappe (un tambour)"
+        ],
+        "explain": "\"Dhaanto\" = a lively dance and song style, danced in a line with stamping feet.",
+        "explainFr": "« Dhaanto » = une danse et un chant vifs, dansés en ligne en frappant du pied."
+      },
+      {
+        "id": "so-k7a5-q20",
+        "type": "multiple-choice",
+        "question": "Do what Hodan says: \"Xaabada dabka geli, aan hilibka karinno.\"",
+        "questionFr": "Fais ce que dit Hodan : « Xaabada dabka geli, aan hilibka karinno. »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the firewood in the fire",
+          "Put the salt in the fire",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le bois dans le feu",
+          "Mets le sel dans le feu",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "Wood in the fire for the meat.",
+        "explainFr": "Du bois dans le feu pour la viande.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Xaabada dabka geli, aan hilibka karinno.",
+          "npc": "woman",
+          "put": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "so-k7a-6",
+    "stageId": "somali-stage-7",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Kow Luulyo day",
+    "titleFr": "Le jour du Kow Luulyo",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "so-k7a6-q1",
+        "type": "multiple-choice",
+        "question": "Kow Luulyo morning. Hodan greets you. What does she say?",
+        "questionFr": "Le matin du Kow Luulyo. Hodan te salue. Que dit-elle ?",
+        "correctAnswer": "Dabaaldeg wanaagsan!",
+        "options": [
+          "Dabaaldeg wanaagsan!",
+          "Habeen wanaagsan!",
+          "Halkan ayaan ka degayaa!",
+          "Qiimaha dhim!"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Dabaaldeg wanaagsan!",
+          "wave": true,
+          "reply": "Adiguna!"
+        }
+      },
+      {
+        "id": "so-k7a6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Hilib geel\" mean?",
+        "questionFr": "Que veut dire « Hilib geel » ?",
+        "correctAnswer": "Camel meat",
+        "options": [
+          "Honey",
+          "Milk",
+          "All of us",
+          "Camel meat"
+        ],
+        "correctAnswerFr": "Viande de chameau",
+        "optionsFr": [
+          "Miel",
+          "Lait",
+          "Nous tous",
+          "Viande de chameau"
+        ],
+        "explain": "\"Hilib geel\" = camel meat: for big feasts, served on a large shared tray of rice.",
+        "explainFr": "« Hilib geel » = viande de chameau : pour les grandes fêtes, servie sur un grand plat de riz partagé."
+      },
+      {
+        "id": "so-k7a6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Honey\" in Somali?",
+        "questionFr": "Comment dit-on « Miel » en somali ?",
+        "correctAnswer": "Malab",
+        "options": [
+          "Kulligeen",
+          "Malab",
+          "Hilib geel",
+          "Qaybi"
+        ],
+        "explain": "\"Malab\" = Honey.",
+        "explainFr": "« Malab » = Miel."
+      },
+      {
+        "id": "so-k7a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Hodan asks: \"Marada buluugga ah i sii, maanta waa Kow Luulyo!\"",
+        "questionFr": "Fais ce que demande Hodan : « Marada buluugga ah i sii, maanta waa Kow Luulyo! »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "The blue cloth for the feast, the colour of the flag.",
+        "explainFr": "Le tissu bleu pour la fête, la couleur du drapeau.",
+        "act": {
+          "scene": "cloth",
+          "line": "Marada buluugga ah i sii, maanta waa Kow Luulyo!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "so-k7a6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"I forgive you\" in Somali?",
+        "questionFr": "Comment dit-on « Je te pardonne » en somali ?",
+        "correctAnswer": "Waan kaa raalli ahay",
+        "options": [
+          "Dabaaldeg wanaagsan",
+          "Duco",
+          "Si fiican baad u samaysay",
+          "Waan kaa raalli ahay"
+        ],
+        "explain": "\"Waan kaa raalli ahay\" = I forgive you.",
+        "explainFr": "« Waan kaa raalli ahay » = Je te pardonne."
+      },
+      {
+        "id": "so-k7a6-q6",
+        "type": "type-answer",
+        "question": "Type \"Drum\" in Somali",
+        "questionFr": "Écris « Tambour » en somali",
+        "correctAnswer": "Durbaan",
+        "explain": "\"Durbaan\" = Drum.",
+        "explainFr": "« Durbaan » = Tambour."
+      },
+      {
+        "id": "so-k7a6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Awoowe Nuur says: \"Kaca! Calanka ayaa kor u kacaya.\"",
+        "questionFr": "Fais ce que dit Awoowe Nuur : « Kaca! Calanka ayaa kor u kacaya. »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Dance"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Danse"
+        ],
+        "explain": "Stand, the flag goes up.",
+        "explainFr": "Lève-toi, le drapeau monte.",
+        "act": {
+          "scene": "obi",
+          "line": "Kaca! Calanka ayaa kor u kacaya.",
+          "npc": "elder",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "so-k7a6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Sacab\" mean?",
+        "questionFr": "Que veut dire « Sacab » ?",
+        "correctAnswer": "Clapping",
+        "options": [
+          "Clapping",
+          "Happy",
+          "Song",
+          "Beat (a drum)"
+        ],
+        "correctAnswerFr": "Applaudissements",
+        "optionsFr": [
+          "Applaudissements",
+          "Content",
+          "Chanson",
+          "Frappe (un tambour)"
+        ],
+        "explain": "\"Sacab tum\" = clap your hands.",
+        "explainFr": "« Sacab tum » = tape des mains."
+      },
+      {
+        "id": "so-k7a6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Share out, divide\" in Somali?",
+        "questionFr": "Comment dit-on « Partage, divise » en somali ?",
+        "correctAnswer": "Qaybi",
+        "options": [
+          "Xalwo",
+          "Hilib geel",
+          "Qaybi",
+          "Malab"
+        ],
+        "explain": "\"Qaybi\" = Share out, divide.",
+        "explainFr": "« Qaybi » = Partage, divise."
+      },
+      {
+        "id": "so-k7a6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Xasan says: \"Nala ciyaar!\"",
+        "questionFr": "Fais ce que dit Xasan : « Nala ciyaar! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Dance with Xasan.",
+        "explainFr": "Danse avec Xasan.",
+        "act": {
+          "scene": "obi",
+          "line": "Nala ciyaar!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "so-k7a6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Faraxsan\" mean?",
+        "questionFr": "Que veut dire « Faraxsan » ?",
+        "correctAnswer": "Happy",
+        "options": [
+          "Beat (a drum)",
+          "Happy",
+          "Drum",
+          "Dhaanto dance"
+        ],
+        "correctAnswerFr": "Content",
+        "optionsFr": [
+          "Frappe (un tambour)",
+          "Content",
+          "Tambour",
+          "Danse dhaanto"
+        ],
+        "explain": "\"Faraxsan\" = Happy.",
+        "explainFr": "« Faraxsan » = Content."
+      },
+      {
+        "id": "so-k7a6-q12",
+        "type": "type-answer",
+        "question": "Type \"Happy celebration\" in Somali",
+        "questionFr": "Écris « Bonne fête » en somali",
+        "correctAnswer": "Dabaaldeg wanaagsan",
+        "explain": "\"Dabaaldeg wanaagsan\" = Happy celebration.",
+        "explainFr": "« Dabaaldeg wanaagsan » = Bonne fête."
+      },
+      {
+        "id": "so-k7a6-q13",
+        "type": "multiple-choice",
+        "question": "Hodan asks: \"Lix saxan i keen.\" Give the right number.",
+        "questionFr": "Hodan demande : « Lix saxan i keen. » Donne le bon nombre.",
+        "correctAnswer": "6",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "explain": "Six plates for the feast.",
+        "explainFr": "Six assiettes pour le festin.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Lix saxan i keen.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "so-k7a6-q14",
+        "type": "multiple-choice",
+        "question": "Xasan beats it with both hands, and the dancers stamp in a line. What is it?",
+        "questionFr": "Xasan le frappe des deux mains, et les danseurs frappent du pied en ligne. Qu'est-ce que c'est ?",
+        "correctAnswer": "Durbaan",
+        "options": [
+          "Durbaan",
+          "Calan",
+          "Dheri",
+          "Kolay"
+        ]
+      },
+      {
+        "id": "so-k7a6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Xiddig\" mean?",
+        "questionFr": "Que veut dire « Xiddig » ?",
+        "correctAnswer": "Star",
+        "options": [
+          "Freedom, independence",
+          "The first of July",
+          "Star",
+          "The people, the nation"
+        ],
+        "correctAnswerFr": "Étoile",
+        "optionsFr": [
+          "Liberté, indépendance",
+          "Le premier juillet",
+          "Étoile",
+          "Le peuple"
+        ],
+        "explain": "\"Xiddig\" = star: the white star on the blue flag has five points.",
+        "explainFr": "« Xiddig » = étoile : l'étoile blanche du drapeau bleu a cinq branches."
+      },
+      {
+        "id": "so-k7a6-q16",
+        "type": "multiple-choice",
+        "question": "Xasan stops drumming. What do you shout?",
+        "questionFr": "Xasan arrête de jouer. Que cries-tu ?",
+        "correctAnswer": "Si fiican baad u samaysay!",
+        "options": [
+          "Si fiican baad u samaysay!",
+          "Waan dhergay!",
+          "I sug!",
+          "Ma awoodo!"
+        ]
+      },
+      {
+        "id": "so-k7a6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"The people, the nation\" in Somali?",
+        "questionFr": "Comment dit-on « Le peuple » en somali ?",
+        "correctAnswer": "Shacab",
+        "options": [
+          "Calan",
+          "Dabaaldeg",
+          "Xiddig",
+          "Shacab"
+        ],
+        "explain": "\"Shacab\" = The people, the nation.",
+        "explainFr": "« Shacab » = Le peuple."
+      },
+      {
+        "id": "so-k7a6-q18",
+        "type": "multiple-choice",
+        "question": "The feast tray: rice with camel meat. What is the meat?",
+        "questionFr": "Le plat de fête : du riz avec de la viande de chameau. Quelle viande ?",
+        "correctAnswer": "Hilib geel",
+        "options": [
+          "Hilib geel",
+          "Canjeero iyo shaah",
+          "Muufo",
+          "Rooti"
+        ]
+      },
+      {
+        "id": "so-k7a6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Congratulations\" in Somali?",
+        "questionFr": "Comment dit-on « Félicitations » en somali ?",
+        "correctAnswer": "Hambalyo",
+        "options": [
+          "Duco",
+          "Iga raalli ahaw",
+          "Hambalyo",
+          "Si fiican baad u samaysay"
+        ],
+        "explain": "\"Hambalyo!\" = congratulations: said on feast days and good news.",
+        "explainFr": "« Hambalyo ! » = félicitations : on le dit les jours de fête et pour les bonnes nouvelles."
+      },
+      {
+        "id": "so-k7a6-q20",
+        "type": "multiple-choice",
+        "question": "What does the whole country celebrate on Kow Luulyo?",
+        "questionFr": "Que fête tout le pays le Kow Luulyo ?",
+        "correctAnswer": "Xorriyad",
+        "options": [
+          "Xorriyad",
+          "Suuq",
+          "Dawo",
+          "Safar"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "so-k7a-7",
+    "stageId": "somali-stage-7",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The final test",
+    "titleFr": "L'épreuve finale",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "so-k7a7-q1",
+        "type": "multiple-choice",
+        "question": "The final test. Awoowe greets you: \"Dabaaldeg wanaagsan!\" The right answer?",
+        "questionFr": "L'épreuve finale. Awoowe te salue : « Dabaaldeg wanaagsan ! » La bonne réponse ?",
+        "correctAnswer": "Adiguna",
+        "options": [
+          "Adiguna",
+          "Habeen wanaagsan",
+          "Waan kaa raalli ahay",
+          "Si fiican baad u samaysay"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Dabaaldeg wanaagsan, ilmahayga!",
+          "wave": true
+        }
+      },
+      {
+        "id": "so-k7a7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Celebration\" in Somali?",
+        "questionFr": "Comment dit-on « Fête, célébration » en somali ?",
+        "correctAnswer": "Dabaaldeg",
+        "options": [
+          "Xorriyad",
+          "Kow Luulyo",
+          "Xiddig",
+          "Dabaaldeg"
+        ],
+        "explain": "\"Dabaaldeg\" = Celebration.",
+        "explainFr": "« Dabaaldeg » = Fête, célébration."
+      },
+      {
+        "id": "so-k7a7-m2",
+        "type": "multiple-choice",
+        "question": "Awoowe: \"Ilaahay ha ku barakeeyo!\" What does he give you?",
+        "questionFr": "Awoowe : « Ilaahay ha ku barakeeyo ! » Que te donne-t-il ?",
+        "correctAnswer": "A blessing",
+        "options": [
+          "A blessing",
+          "Money",
+          "A drum",
+          "Food"
+        ],
+        "correctAnswerFr": "Une bénédiction",
+        "optionsFr": [
+          "Une bénédiction",
+          "De l'argent",
+          "Un tambour",
+          "De la nourriture"
+        ]
+      },
+      {
+        "id": "so-k7a7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Xorriyad\" mean?",
+        "questionFr": "Que veut dire « Xorriyad » ?",
+        "correctAnswer": "Freedom, independence",
+        "options": [
+          "Flag",
+          "Freedom, independence",
+          "Star",
+          "Celebration"
+        ],
+        "correctAnswerFr": "Liberté, indépendance",
+        "optionsFr": [
+          "Drapeau",
+          "Liberté, indépendance",
+          "Étoile",
+          "Fête, célébration"
+        ],
+        "explain": "\"Xorriyad\" = freedom: on 1 July 1960 the south and the north joined as one free Somalia.",
+        "explainFr": "« Xorriyad » = la liberté : le 1er juillet 1960 le sud et le nord se sont unis en une Somalie libre."
+      },
+      {
+        "id": "so-k7a7-m4",
+        "type": "type-answer",
+        "question": "Type \"Dhaanto dance\" in Somali",
+        "questionFr": "Écris « Danse dhaanto » en somali",
+        "correctAnswer": "Dhaanto",
+        "explain": "\"Dhaanto\" = a lively dance and song style, danced in a line with stamping feet.",
+        "explainFr": "« Dhaanto » = une danse et un chant vifs, dansés en ligne en frappant du pied."
+      },
+      {
+        "id": "so-k7a7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Forgive me\" in Somali?",
+        "questionFr": "Comment dit-on « Pardonne-moi » en somali ?",
+        "correctAnswer": "Iga raalli ahaw",
+        "options": [
+          "Hambalyo",
+          "Si fiican baad u samaysay",
+          "Iga raalli ahaw",
+          "Duco"
+        ],
+        "explain": "\"Iga raalli ahaw\" = be pleased with me: forgive me. The answer is \"Waan kaa raalli ahay\" = I am pleased with you.",
+        "explainFr": "« Iga raalli ahaw » = sois content de moi : pardonne-moi. On répond « Waan kaa raalli ahay » = je suis content de toi."
+      },
+      {
+        "id": "so-k7a7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"All of us\" in Somali?",
+        "questionFr": "Comment dit-on « Nous tous » en somali ?",
+        "correctAnswer": "Kulligeen",
+        "options": [
+          "Kulligeen",
+          "Qaybi",
+          "Hilib geel",
+          "Caano"
+        ],
+        "explain": "\"Kulligeen\" = All of us.",
+        "explainFr": "« Kulligeen » = Nous tous."
+      },
+      {
+        "id": "so-k7a7-m7",
+        "type": "multiple-choice",
+        "question": "Do what Awoowe Nuur says: \"Kaca! Calanka ayaa kor u kacaya.\"",
+        "questionFr": "Fais ce que dit Awoowe Nuur : « Kaca! Calanka ayaa kor u kacaya. »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Dance"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Danse"
+        ],
+        "explain": "Stand, the flag goes up.",
+        "explainFr": "Lève-toi, le drapeau monte.",
+        "act": {
+          "scene": "obi",
+          "line": "Kaca! Calanka ayaa kor u kacaya.",
+          "npc": "elder",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "so-k7a7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Qaybi\" mean?",
+        "questionFr": "Que veut dire « Qaybi » ?",
+        "correctAnswer": "Share out, divide",
+        "options": [
+          "Share out, divide",
+          "Honey",
+          "All of us",
+          "Xalwo (sweet)"
+        ],
+        "correctAnswerFr": "Partage, divise",
+        "optionsFr": [
+          "Partage, divise",
+          "Miel",
+          "Nous tous",
+          "Xalwo (confiserie)"
+        ],
+        "explain": "\"Qaybi\" = Share out, divide.",
+        "explainFr": "« Qaybi » = Partage, divise."
+      },
+      {
+        "id": "so-k7a7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Kulligeen\" mean?",
+        "questionFr": "Que veut dire « Kulligeen » ?",
+        "correctAnswer": "All of us",
+        "options": [
+          "Camel meat",
+          "Honey",
+          "Xalwo (sweet)",
+          "All of us"
+        ],
+        "correctAnswerFr": "Nous tous",
+        "optionsFr": [
+          "Viande de chameau",
+          "Miel",
+          "Xalwo (confiserie)",
+          "Nous tous"
+        ],
+        "explain": "\"Kulligeen\" = All of us.",
+        "explainFr": "« Kulligeen » = Nous tous."
+      },
+      {
+        "id": "so-k7a7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Song\" in Somali?",
+        "questionFr": "Comment dit-on « Chanson » en somali ?",
+        "correctAnswer": "Hees",
+        "options": [
+          "Durbaan",
+          "Faraxsan",
+          "Sacab",
+          "Hees"
+        ],
+        "explain": "\"Hees\" = Song.",
+        "explainFr": "« Hees » = Chanson."
+      },
+      {
+        "id": "so-k7a7-m11",
+        "type": "multiple-choice",
+        "question": "Hodan asks: \"Lix saxan i keen.\" Give the right number.",
+        "questionFr": "Hodan demande : « Lix saxan i keen. » Donne le bon nombre.",
+        "correctAnswer": "6",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "explain": "Six plates for the feast.",
+        "explainFr": "Six assiettes pour le festin.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Lix saxan i keen.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "so-k7a7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Calan\" mean?",
+        "questionFr": "Que veut dire « Calan » ?",
+        "correctAnswer": "Flag",
+        "options": [
+          "Flag",
+          "The people, the nation",
+          "Celebration",
+          "The first of July"
+        ],
+        "correctAnswerFr": "Drapeau",
+        "optionsFr": [
+          "Drapeau",
+          "Le peuple",
+          "Fête, célébration",
+          "Le premier juillet"
+        ],
+        "explain": "\"Calan\" = Flag.",
+        "explainFr": "« Calan » = Drapeau."
+      },
+      {
+        "id": "so-k7a7-m13",
+        "type": "multiple-choice",
+        "question": "\"Hees\" means ...?",
+        "questionFr": "« Hees » veut dire ... ?",
+        "correctAnswer": "Song",
+        "options": [
+          "Song",
+          "Drum",
+          "Flag",
+          "Robe"
+        ],
+        "correctAnswerFr": "Chanson",
+        "optionsFr": [
+          "Chanson",
+          "Tambour",
+          "Drapeau",
+          "Robe"
+        ]
+      },
+      {
+        "id": "so-k7a7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Prayer, blessing\" in Somali?",
+        "questionFr": "Comment dit-on « Prière, bénédiction » en somali ?",
+        "correctAnswer": "Duco",
+        "options": [
+          "Hambalyo",
+          "Duco",
+          "Si fiican baad u samaysay",
+          "Dabaaldeg wanaagsan"
+        ],
+        "explain": "\"Duco\" = Prayer, blessing.",
+        "explainFr": "« Duco » = Prière, bénédiction."
+      },
+      {
+        "id": "so-k7a7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Malab\" mean?",
+        "questionFr": "Que veut dire « Malab » ?",
+        "correctAnswer": "Honey",
+        "options": [
+          "All of us",
+          "Share out, divide",
+          "Camel meat",
+          "Honey"
+        ],
+        "correctAnswerFr": "Miel",
+        "optionsFr": [
+          "Nous tous",
+          "Partage, divise",
+          "Viande de chameau",
+          "Miel"
+        ],
+        "explain": "\"Malab\" = Honey.",
+        "explainFr": "« Malab » = Miel."
+      },
+      {
+        "id": "so-k7a7-m16",
+        "type": "multiple-choice",
+        "question": "What does the whole country celebrate on Kow Luulyo?",
+        "questionFr": "Que fête tout le pays le Kow Luulyo ?",
+        "correctAnswer": "Xorriyad",
+        "options": [
+          "Xorriyad",
+          "Suuq",
+          "Dawo",
+          "Safar"
+        ]
+      },
+      {
+        "id": "so-k7a7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Clapping\" in Somali?",
+        "questionFr": "Comment dit-on « Applaudissements » en somali ?",
+        "correctAnswer": "Sacab",
+        "options": [
+          "Faraxsan",
+          "Sacab",
+          "Durbaan",
+          "Dhaanto"
+        ],
+        "explain": "\"Sacab tum\" = clap your hands.",
+        "explainFr": "« Sacab tum » = tape des mains."
+      },
+      {
+        "id": "so-k7a7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Iga raalli ahaw\" mean?",
+        "questionFr": "Que veut dire « Iga raalli ahaw » ?",
+        "correctAnswer": "Forgive me",
+        "options": [
+          "I forgive you",
+          "Happy celebration",
+          "Prayer, blessing",
+          "Forgive me"
+        ],
+        "correctAnswerFr": "Pardonne-moi",
+        "optionsFr": [
+          "Je te pardonne",
+          "Bonne fête",
+          "Prière, bénédiction",
+          "Pardonne-moi"
+        ],
+        "explain": "\"Iga raalli ahaw\" = be pleased with me: forgive me. The answer is \"Waan kaa raalli ahay\" = I am pleased with you.",
+        "explainFr": "« Iga raalli ahaw » = sois content de moi : pardonne-moi. On répond « Waan kaa raalli ahay » = je suis content de toi."
+      },
+      {
+        "id": "so-k7a7-q20",
+        "type": "multiple-choice",
+        "question": "Awoowe stands: \"Hadda aqoonyahan Af Soomaali baad tahay!\" What are you now?",
+        "questionFr": "Awoowe se lève : « Hadda aqoonyahan Af Soomaali baad tahay ! » Que es-tu maintenant ?",
+        "correctAnswer": "A Somali expert",
+        "options": [
+          "A Somali expert",
+          "A visitor",
+          "A trader",
+          "A drummer"
+        ],
+        "correctAnswerFr": "Un expert du somali",
+        "optionsFr": [
+          "Un expert du somali",
+          "Un visiteur",
+          "Un commerçant",
+          "Un tambourineur"
+        ],
+        "explain": "\"Aqoonyahan Af Soomaali\" = a scholar of Somali: the highest title!",
+        "explainFr": "« Aqoonyahan Af Soomaali » = un savant du somali : le plus haut titre !",
+        "talk": {
+          "who": "elder",
+          "line": "Hadda aqoonyahan Af Soomaali baad tahay!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "so-k7b-1",
+    "stageId": "somali-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Magac: your name, your father's, your grandfather's",
+    "titleFr": "Magac : ton nom, celui de ton père, de ton grand-père",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "so-k7b1-q1",
+        "type": "multiple-choice",
+        "question": "Hodan Cali Nuur. Who is Cali?",
+        "questionFr": "Hodan Cali Nuur. Qui est Cali ?",
+        "correctAnswer": "Hodan's father",
+        "options": [
+          "Hodan's father",
+          "Hodan's brother",
+          "Hodan's teacher",
+          "Hodan's town"
+        ],
+        "correctAnswerFr": "Le père de Hodan",
+        "optionsFr": [
+          "Le père de Hodan",
+          "Le frère de Hodan",
+          "L'enseignant de Hodan",
+          "La ville de Hodan"
+        ],
+        "explain": "Name + father's name + grandfather's name: Hodan, daughter of Cali, son of Nuur.",
+        "explainFr": "Nom + nom du père + nom du grand-père : Hodan, fille de Cali, fils de Nuur."
+      },
+      {
+        "id": "so-k7b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Magac\" mean?",
+        "questionFr": "Que veut dire « Magac » ?",
+        "correctAnswer": "Name",
+        "options": [
+          "Father's name",
+          "Name",
+          "Grandfather's name",
+          "Cali (a name)"
+        ],
+        "correctAnswerFr": "Nom",
+        "optionsFr": [
+          "Le nom du père",
+          "Nom",
+          "Le nom du grand-père",
+          "Cali (un prénom)"
+        ],
+        "explain": "\"Magac\" = name. Somalis have no family name: your name, then your father's name, then your grandfather's.",
+        "explainFr": "« Magac » = nom. Les Somalis n'ont pas de nom de famille : ton nom, puis celui de ton père, puis celui de ton grand-père."
+      },
+      {
+        "id": "so-k7b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Magacaa?\" mean?",
+        "questionFr": "Que veut dire « Magacaa? » ?",
+        "correctAnswer": "What is your name?",
+        "options": [
+          "What is your name?",
+          "Name",
+          "Grandfather's name",
+          "Father's name"
+        ],
+        "correctAnswerFr": "Comment tu t'appelles ?",
+        "optionsFr": [
+          "Comment tu t'appelles ?",
+          "Nom",
+          "Le nom du grand-père",
+          "Le nom du père"
+        ],
+        "explain": "\"Magacaa?\" = What is your name?",
+        "explainFr": "« Magacaa? » = Comment tu t'appelles ?"
+      },
+      {
+        "id": "so-k7b1-q4",
+        "type": "multiple-choice",
+        "question": "In \"Hodan Cali Nuur\", Nuur is ...?",
+        "questionFr": "Dans « Hodan Cali Nuur », Nuur est ... ?",
+        "correctAnswer": "Her grandfather's name",
+        "options": [
+          "Her grandfather's name",
+          "Her father's name",
+          "Her family name",
+          "Her town"
+        ],
+        "correctAnswerFr": "Le nom de son grand-père",
+        "optionsFr": [
+          "Le nom de son grand-père",
+          "Le nom de son père",
+          "Son nom de famille",
+          "Sa ville"
+        ]
+      },
+      {
+        "id": "so-k7b1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Magaca aabbe\" mean?",
+        "questionFr": "Que veut dire « Magaca aabbe » ?",
+        "correctAnswer": "Father's name",
+        "options": [
+          "Cali (a name)",
+          "What is your name?",
+          "Grandfather's name",
+          "Father's name"
+        ],
+        "correctAnswerFr": "Le nom du père",
+        "optionsFr": [
+          "Cali (un prénom)",
+          "Comment tu t'appelles ?",
+          "Le nom du grand-père",
+          "Le nom du père"
+        ],
+        "explain": "\"Magaca aabbe\" = Father's name.",
+        "explainFr": "« Magaca aabbe » = Le nom du père."
+      },
+      {
+        "id": "so-k7b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Magaca awoowe\" mean?",
+        "questionFr": "Que veut dire « Magaca awoowe » ?",
+        "correctAnswer": "Grandfather's name",
+        "options": [
+          "Grandfather's name",
+          "Father",
+          "Father's name",
+          "Name"
+        ],
+        "correctAnswerFr": "Le nom du grand-père",
+        "optionsFr": [
+          "Le nom du grand-père",
+          "Père",
+          "Le nom du père",
+          "Nom"
+        ],
+        "explain": "\"Magaca awoowe\" = Grandfather's name.",
+        "explainFr": "« Magaca awoowe » = Le nom du grand-père."
+      },
+      {
+        "id": "so-k7b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Aabbe\" mean?",
+        "questionFr": "Que veut dire « Aabbe » ?",
+        "correctAnswer": "Father",
+        "options": [
+          "Cali (a name)",
+          "Father",
+          "Father's name",
+          "Grandfather's name"
+        ],
+        "correctAnswerFr": "Père",
+        "optionsFr": [
+          "Cali (un prénom)",
+          "Père",
+          "Le nom du père",
+          "Le nom du grand-père"
+        ],
+        "explain": "\"Aabbe\" = Father.",
+        "explainFr": "« Aabbe » = Père."
+      },
+      {
+        "id": "so-k7b1-q8",
+        "type": "multiple-choice",
+        "question": "A new friend asks \"Magacaa?\" What does he want to know?",
+        "questionFr": "Un nouvel ami demande « Magacaa ? » Que veut-il savoir ?",
+        "correctAnswer": "Your name",
+        "options": [
+          "Your name",
+          "Your age",
+          "Your town",
+          "Your price"
+        ],
+        "correctAnswerFr": "Ton nom",
+        "optionsFr": [
+          "Ton nom",
+          "Ton âge",
+          "Ta ville",
+          "Ton prix"
+        ]
+      },
+      {
+        "id": "so-k7b1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Cali\" mean?",
+        "questionFr": "Que veut dire « Cali » ?",
+        "correctAnswer": "Cali (a name)",
+        "options": [
+          "Grandfather's name",
+          "Name",
+          "What is your name?",
+          "Cali (a name)"
+        ],
+        "correctAnswerFr": "Cali (un prénom)",
+        "optionsFr": [
+          "Le nom du grand-père",
+          "Nom",
+          "Comment tu t'appelles ?",
+          "Cali (un prénom)"
+        ],
+        "explain": "\"Cali\" = Cali (a name).",
+        "explainFr": "« Cali » = Cali (un prénom)."
+      },
+      {
+        "id": "so-k7b1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Name\" in Somali?",
+        "questionFr": "Comment dit-on « Nom » en somali ?",
+        "correctAnswer": "Magac",
+        "options": [
+          "Magaca aabbe",
+          "Magaca awoowe",
+          "Aabbe",
+          "Magac"
+        ],
+        "explain": "\"Magac\" = name. Somalis have no family name: your name, then your father's name, then your grandfather's.",
+        "explainFr": "« Magac » = nom. Les Somalis n'ont pas de nom de famille : ton nom, puis celui de ton père, puis celui de ton grand-père."
+      },
+      {
+        "id": "so-k7b1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"What is your name?\" in Somali?",
+        "questionFr": "Comment dit-on « Comment tu t'appelles ? » en somali ?",
+        "correctAnswer": "Magacaa?",
+        "options": [
+          "Magaca aabbe",
+          "Magacaa?",
+          "Magac",
+          "Aabbe"
+        ],
+        "explain": "\"Magacaa?\" = What is your name?",
+        "explainFr": "« Magacaa? » = Comment tu t'appelles ?"
+      },
+      {
+        "id": "so-k7b1-q12",
+        "type": "multiple-choice",
+        "question": "Cabdi Cali Nuur and Hodan Cali Nuur share their father. Which name do they share?",
+        "questionFr": "Cabdi Cali Nuur et Hodan Cali Nuur ont le même père. Quel nom ont-ils en commun ?",
+        "correctAnswer": "Cali Nuur",
+        "options": [
+          "Cali Nuur",
+          "Hodan",
+          "Cabdi",
+          "Kow Luulyo"
+        ]
+      },
+      {
+        "id": "so-k7b1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Grandfather's name\" in Somali?",
+        "questionFr": "Comment dit-on « Le nom du grand-père » en somali ?",
+        "correctAnswer": "Magaca awoowe",
+        "options": [
+          "Magac",
+          "Cali",
+          "Magacaa?",
+          "Magaca awoowe"
+        ],
+        "explain": "\"Magaca awoowe\" = Grandfather's name.",
+        "explainFr": "« Magaca awoowe » = Le nom du grand-père."
+      },
+      {
+        "id": "so-k7b1-q14",
+        "type": "type-answer",
+        "question": "Type \"Name\" in Somali",
+        "questionFr": "Écris « Nom » en somali",
+        "correctAnswer": "Magac",
+        "explain": "\"Magac\" = name. Somalis have no family name: your name, then your father's name, then your grandfather's.",
+        "explainFr": "« Magac » = nom. Les Somalis n'ont pas de nom de famille : ton nom, puis celui de ton père, puis celui de ton grand-père."
+      },
+      {
+        "id": "so-k7b1-q15",
+        "type": "type-answer",
+        "question": "Type \"What is your name?\" in Somali",
+        "questionFr": "Écris « Comment tu t'appelles ? » en somali",
+        "correctAnswer": "Magacaa",
+        "explain": "\"Magacaa?\" = What is your name?",
+        "explainFr": "« Magacaa? » = Comment tu t'appelles ?"
+      },
+      {
+        "id": "so-k7b1-q16",
+        "type": "multiple-choice",
+        "question": "Cabdi is short for an Arabic name, like Cabdullaahi. What does \"Cabd\" mean?",
+        "questionFr": "Cabdi est la forme courte d'un nom arabe, comme Cabdullaahi. Que veut dire « Cabd » ?",
+        "correctAnswer": "Servant (of God)",
+        "options": [
+          "Servant (of God)",
+          "King",
+          "Lion",
+          "Star"
+        ],
+        "correctAnswerFr": "Serviteur (de Dieu)",
+        "optionsFr": [
+          "Serviteur (de Dieu)",
+          "Roi",
+          "Lion",
+          "Étoile"
+        ],
+        "explain": "Cabdullaahi = servant of God; many Somali names come from Arabic.",
+        "explainFr": "Cabdullaahi = serviteur de Dieu ; beaucoup de prénoms somalis viennent de l'arabe."
+      },
+      {
+        "id": "so-k7b1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Father\" in Somali?",
+        "questionFr": "Comment dit-on « Père » en somali ?",
+        "correctAnswer": "Aabbe",
+        "options": [
+          "Aabbe",
+          "Cali",
+          "Magac",
+          "Magaca aabbe"
+        ],
+        "explain": "\"Aabbe\" = Father.",
+        "explainFr": "« Aabbe » = Père."
+      },
+      {
+        "id": "so-k7b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Father's name\" in Somali?",
+        "questionFr": "Comment dit-on « Le nom du père » en somali ?",
+        "correctAnswer": "Magaca aabbe",
+        "options": [
+          "Magac",
+          "Magaca aabbe",
+          "Magaca awoowe",
+          "Magacaa?"
+        ],
+        "explain": "\"Magaca aabbe\" = Father's name.",
+        "explainFr": "« Magaca aabbe » = Le nom du père."
+      },
+      {
+        "id": "so-k7b1-q19",
+        "type": "type-answer",
+        "question": "Type the word for \"name\".",
+        "questionFr": "Écris le mot pour « nom ».",
+        "correctAnswer": "Magac"
+      },
+      {
+        "id": "so-k7b1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cali (a name)\" in Somali?",
+        "questionFr": "Comment dit-on « Cali (un prénom) » en somali ?",
+        "correctAnswer": "Cali",
+        "options": [
+          "Magacaa?",
+          "Aabbe",
+          "Magaca awoowe",
+          "Cali"
+        ],
+        "explain": "\"Cali\" = Cali (a name).",
+        "explainFr": "« Cali » = Cali (un prénom)."
+      }
+    ]
+  },
+  {
+    "id": "so-k7b-2",
+    "stageId": "somali-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Mataan: twins and siblings",
+    "titleFr": "Mataan : jumeaux et frères et sœurs",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "so-k7b2-q1",
+        "type": "multiple-choice",
+        "question": "Two babies are born together. What is a twin called?",
+        "questionFr": "Deux bébés naissent ensemble. Comment dit-on jumeau ?",
+        "correctAnswer": "Mataan",
+        "options": [
+          "Mataan",
+          "Walaal",
+          "Ilmo",
+          "Martida"
+        ]
+      },
+      {
+        "id": "so-k7b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Mataan\" mean?",
+        "questionFr": "Que veut dire « Mataan » ?",
+        "correctAnswer": "Twin",
+        "options": [
+          "Sibling",
+          "Twin",
+          "Older than",
+          "Child"
+        ],
+        "correctAnswerFr": "Jumeau",
+        "optionsFr": [
+          "Frère, sœur",
+          "Jumeau",
+          "Plus âgé que",
+          "Enfant"
+        ],
+        "explain": "\"Mataan\" = Twin.",
+        "explainFr": "« Mataan » = Jumeau."
+      },
+      {
+        "id": "so-k7b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Walaal\" mean?",
+        "questionFr": "Que veut dire « Walaal » ?",
+        "correctAnswer": "Sibling",
+        "options": [
+          "Xasan and Xuseen (twin boys)",
+          "My brother",
+          "Sibling",
+          "Twin"
+        ],
+        "correctAnswerFr": "Frère, sœur",
+        "optionsFr": [
+          "Xasan et Xuseen (jumeaux)",
+          "Mon frère",
+          "Frère, sœur",
+          "Jumeau"
+        ],
+        "explain": "\"Walaal\" = Sibling.",
+        "explainFr": "« Walaal » = Frère, sœur."
+      },
+      {
+        "id": "so-k7b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Walaalkay\" mean?",
+        "questionFr": "Que veut dire « Walaalkay » ?",
+        "correctAnswer": "My brother",
+        "options": [
+          "Xasan and Xuseen (twin boys)",
+          "My brother",
+          "Older than",
+          "Child"
+        ],
+        "correctAnswerFr": "Mon frère",
+        "optionsFr": [
+          "Xasan et Xuseen (jumeaux)",
+          "Mon frère",
+          "Plus âgé que",
+          "Enfant"
+        ],
+        "explain": "\"Walaalkay\" = My brother.",
+        "explainFr": "« Walaalkay » = Mon frère."
+      },
+      {
+        "id": "so-k7b2-q5",
+        "type": "multiple-choice",
+        "question": "Twin boys are born. Which names do families often give?",
+        "questionFr": "Des jumeaux naissent. Quels prénoms donne-t-on souvent ?",
+        "correctAnswer": "Xasan iyo Xuseen",
+        "options": [
+          "Xasan iyo Xuseen",
+          "Hodan iyo Cabdi",
+          "Libaax iyo Waraabe",
+          "Magac iyo Aabbe"
+        ]
+      },
+      {
+        "id": "so-k7b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Xasan iyo Xuseen\" mean?",
+        "questionFr": "Que veut dire « Xasan iyo Xuseen » ?",
+        "correctAnswer": "Xasan and Xuseen (twin boys)",
+        "options": [
+          "Older than",
+          "Xasan and Xuseen (twin boys)",
+          "Sibling",
+          "My brother"
+        ],
+        "correctAnswerFr": "Xasan et Xuseen (jumeaux)",
+        "optionsFr": [
+          "Plus âgé que",
+          "Xasan et Xuseen (jumeaux)",
+          "Frère, sœur",
+          "Mon frère"
+        ],
+        "explain": "\"Xasan iyo Xuseen\": twin boys are often named Xasan and Xuseen.",
+        "explainFr": "« Xasan iyo Xuseen » : les jumeaux s'appellent souvent Xasan et Xuseen."
+      },
+      {
+        "id": "so-k7b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ka weyn\" mean?",
+        "questionFr": "Que veut dire « Ka weyn » ?",
+        "correctAnswer": "Older than",
+        "options": [
+          "Twin",
+          "Older than",
+          "Xasan and Xuseen (twin boys)",
+          "My brother"
+        ],
+        "correctAnswerFr": "Plus âgé que",
+        "optionsFr": [
+          "Jumeau",
+          "Plus âgé que",
+          "Xasan et Xuseen (jumeaux)",
+          "Mon frère"
+        ],
+        "explain": "\"Ka weyn\" = Older than.",
+        "explainFr": "« Ka weyn » = Plus âgé que."
+      },
+      {
+        "id": "so-k7b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ilmo\" mean?",
+        "questionFr": "Que veut dire « Ilmo » ?",
+        "correctAnswer": "Child",
+        "options": [
+          "Child",
+          "Sibling",
+          "Older than",
+          "Xasan and Xuseen (twin boys)"
+        ],
+        "correctAnswerFr": "Enfant",
+        "optionsFr": [
+          "Enfant",
+          "Frère, sœur",
+          "Plus âgé que",
+          "Xasan et Xuseen (jumeaux)"
+        ],
+        "explain": "\"Ilmo\" = Child.",
+        "explainFr": "« Ilmo » = Enfant."
+      },
+      {
+        "id": "so-k7b2-q9",
+        "type": "multiple-choice",
+        "question": "Hodan is 14, Cabdi 12. To Hodan, Cabdi is her ...?",
+        "questionFr": "Hodan a 14 ans, Cabdi 12. Pour Hodan, Cabdi est son ... ?",
+        "correctAnswer": "Walaalkay",
+        "options": [
+          "Walaalkay",
+          "Aabbe",
+          "Awoowe",
+          "Macallin"
+        ],
+        "explain": "\"Walaalkay\" = my brother; \"walaashay\" = my sister.",
+        "explainFr": "« Walaalkay » = mon frère ; « walaashay » = ma sœur."
+      },
+      {
+        "id": "so-k7b2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Xasan and Xuseen (twin boys)\" in Somali?",
+        "questionFr": "Comment dit-on « Xasan et Xuseen (jumeaux) » en somali ?",
+        "correctAnswer": "Xasan iyo Xuseen",
+        "options": [
+          "Ka weyn",
+          "Walaal",
+          "Xasan iyo Xuseen",
+          "Ilmo"
+        ],
+        "explain": "\"Xasan iyo Xuseen\": twin boys are often named Xasan and Xuseen.",
+        "explainFr": "« Xasan iyo Xuseen » : les jumeaux s'appellent souvent Xasan et Xuseen."
+      },
+      {
+        "id": "so-k7b2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Child\" in Somali?",
+        "questionFr": "Comment dit-on « Enfant » en somali ?",
+        "correctAnswer": "Ilmo",
+        "options": [
+          "Ilmo",
+          "Mataan",
+          "Ka weyn",
+          "Walaalkay"
+        ],
+        "explain": "\"Ilmo\" = Child.",
+        "explainFr": "« Ilmo » = Enfant."
+      },
+      {
+        "id": "so-k7b2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Older than\" in Somali?",
+        "questionFr": "Comment dit-on « Plus âgé que » en somali ?",
+        "correctAnswer": "Ka weyn",
+        "options": [
+          "Ka weyn",
+          "Walaal",
+          "Mataan",
+          "Xasan iyo Xuseen"
+        ],
+        "explain": "\"Ka weyn\" = Older than.",
+        "explainFr": "« Ka weyn » = Plus âgé que."
+      },
+      {
+        "id": "so-k7b2-q13",
+        "type": "multiple-choice",
+        "question": "Hodan is older than Cabdi. Which words?",
+        "questionFr": "Hodan est plus âgée que Cabdi. Quels mots ?",
+        "correctAnswer": "Ka weyn",
+        "options": [
+          "Ka weyn",
+          "Ka yar",
+          "Mataan",
+          "Ilmo"
+        ]
+      },
+      {
+        "id": "so-k7b2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twin\" in Somali?",
+        "questionFr": "Comment dit-on « Jumeau » en somali ?",
+        "correctAnswer": "Mataan",
+        "options": [
+          "Xasan iyo Xuseen",
+          "Ka weyn",
+          "Mataan",
+          "Walaal"
+        ],
+        "explain": "\"Mataan\" = Twin.",
+        "explainFr": "« Mataan » = Jumeau."
+      },
+      {
+        "id": "so-k7b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"My brother\" in Somali?",
+        "questionFr": "Comment dit-on « Mon frère » en somali ?",
+        "correctAnswer": "Walaalkay",
+        "options": [
+          "Ka weyn",
+          "Ilmo",
+          "Walaalkay",
+          "Mataan"
+        ],
+        "explain": "\"Walaalkay\" = My brother.",
+        "explainFr": "« Walaalkay » = Mon frère."
+      },
+      {
+        "id": "so-k7b2-q16",
+        "type": "type-answer",
+        "question": "Type \"Sibling\" in Somali",
+        "questionFr": "Écris « Frère, sœur » en somali",
+        "correctAnswer": "Walaal",
+        "explain": "\"Walaal\" = Sibling.",
+        "explainFr": "« Walaal » = Frère, sœur."
+      },
+      {
+        "id": "so-k7b2-q17",
+        "type": "multiple-choice",
+        "question": "Xasan and his brother were born on the same day. They are ...?",
+        "questionFr": "Xasan et son frère sont nés le même jour. Ils sont ... ?",
+        "correctAnswer": "Mataan",
+        "options": [
+          "Mataan",
+          "Awoowe",
+          "Aabbe",
+          "Martida"
+        ]
+      },
+      {
+        "id": "so-k7b2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sibling\" in Somali?",
+        "questionFr": "Comment dit-on « Frère, sœur » en somali ?",
+        "correctAnswer": "Walaal",
+        "options": [
+          "Ka weyn",
+          "Ilmo",
+          "Xasan iyo Xuseen",
+          "Walaal"
+        ],
+        "explain": "\"Walaal\" = Sibling.",
+        "explainFr": "« Walaal » = Frère, sœur."
+      },
+      {
+        "id": "so-k7b2-q19",
+        "type": "type-answer",
+        "question": "Type \"My brother\" in Somali",
+        "questionFr": "Écris « Mon frère » en somali",
+        "correctAnswer": "Walaalkay",
+        "explain": "\"Walaalkay\" = My brother.",
+        "explainFr": "« Walaalkay » = Mon frère."
+      },
+      {
+        "id": "so-k7b2-q20",
+        "type": "type-answer",
+        "question": "Type \"Twin\" in Somali",
+        "questionFr": "Écris « Jumeau » en somali",
+        "correctAnswer": "Mataan",
+        "explain": "\"Mataan\" = Twin.",
+        "explainFr": "« Mataan » = Jumeau."
+      }
+    ]
+  },
+  {
+    "id": "so-k7b-3",
+    "stageId": "somali-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Magac bixin: naming a baby",
+    "titleFr": "Magac bixin : nommer un bébé",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "so-k7b3-q1",
+        "type": "multiple-choice",
+        "question": "The family gathers, prays and tells everyone the baby's name. What is this called?",
+        "questionFr": "La famille se réunit, prie et annonce à tous le nom du bébé. Comment ça s'appelle ?",
+        "correctAnswer": "Magac bixin",
+        "options": [
+          "Magac bixin",
+          "Kow Luulyo",
+          "Suuqa",
+          "Safar"
+        ]
+      },
+      {
+        "id": "so-k7b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Magac bixin\" mean?",
+        "questionFr": "Que veut dire « Magac bixin » ?",
+        "correctAnswer": "Naming (giving the name)",
+        "options": [
+          "Naming (giving the name)",
+          "The guests",
+          "Gift",
+          "Family"
+        ],
+        "correctAnswerFr": "Le baptême (donner le nom)",
+        "optionsFr": [
+          "Le baptême (donner le nom)",
+          "Les invités",
+          "Cadeau",
+          "Famille"
+        ],
+        "explain": "\"Magac bixin\" = giving the name: the family gathers, prays and announces the baby's name.",
+        "explainFr": "« Magac bixin » = donner le nom : la famille se réunit, prie et annonce le nom du bébé."
+      },
+      {
+        "id": "so-k7b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Dhallaan\" mean?",
+        "questionFr": "Que veut dire « Dhallaan » ?",
+        "correctAnswer": "Baby",
+        "options": [
+          "Family",
+          "Baby",
+          "Naming (giving the name)",
+          "Gift"
+        ],
+        "correctAnswerFr": "Bébé",
+        "optionsFr": [
+          "Famille",
+          "Bébé",
+          "Le baptême (donner le nom)",
+          "Cadeau"
+        ],
+        "explain": "\"Dhallaan\" = Baby.",
+        "explainFr": "« Dhallaan » = Bébé."
+      },
+      {
+        "id": "so-k7b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Qoys\" mean?",
+        "questionFr": "Que veut dire « Qoys » ?",
+        "correctAnswer": "Family",
+        "options": [
+          "Naming (giving the name)",
+          "Family",
+          "Baby",
+          "Relatives"
+        ],
+        "correctAnswerFr": "Famille",
+        "optionsFr": [
+          "Le baptême (donner le nom)",
+          "Famille",
+          "Bébé",
+          "Parents, proches"
+        ],
+        "explain": "\"Qoys\" = Family.",
+        "explainFr": "« Qoys » = Famille."
+      },
+      {
+        "id": "so-k7b3-q5",
+        "type": "multiple-choice",
+        "question": "The baby is named after Awoowe. Whose name does the baby carry?",
+        "questionFr": "Le bébé porte le nom d'Awoowe. Le nom de qui porte-t-il ?",
+        "correctAnswer": "Grandfather's",
+        "options": [
+          "Grandfather's",
+          "The teacher's",
+          "The trader's",
+          "The doctor's"
+        ],
+        "correctAnswerFr": "Celui du grand-père",
+        "optionsFr": [
+          "Celui du grand-père",
+          "Celui de l'enseignant",
+          "Celui du commerçant",
+          "Celui du médecin"
+        ]
+      },
+      {
+        "id": "so-k7b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Qaraabo\" mean?",
+        "questionFr": "Que veut dire « Qaraabo » ?",
+        "correctAnswer": "Relatives",
+        "options": [
+          "Relatives",
+          "Baby",
+          "Gift",
+          "The guests"
+        ],
+        "correctAnswerFr": "Parents, proches",
+        "optionsFr": [
+          "Parents, proches",
+          "Bébé",
+          "Cadeau",
+          "Les invités"
+        ],
+        "explain": "\"Qaraabo\" = Relatives.",
+        "explainFr": "« Qaraabo » = Parents, proches."
+      },
+      {
+        "id": "so-k7b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Martida\" mean?",
+        "questionFr": "Que veut dire « Martida » ?",
+        "correctAnswer": "The guests",
+        "options": [
+          "Naming (giving the name)",
+          "Gift",
+          "Baby",
+          "The guests"
+        ],
+        "correctAnswerFr": "Les invités",
+        "optionsFr": [
+          "Le baptême (donner le nom)",
+          "Cadeau",
+          "Bébé",
+          "Les invités"
+        ],
+        "explain": "\"Martida\" = The guests.",
+        "explainFr": "« Martida » = Les invités."
+      },
+      {
+        "id": "so-k7b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Hadiyad\" mean?",
+        "questionFr": "Que veut dire « Hadiyad » ?",
+        "correctAnswer": "Gift",
+        "options": [
+          "Family",
+          "Relatives",
+          "The guests",
+          "Gift"
+        ],
+        "correctAnswerFr": "Cadeau",
+        "optionsFr": [
+          "Famille",
+          "Parents, proches",
+          "Les invités",
+          "Cadeau"
+        ],
+        "explain": "\"Hadiyad\" = Gift.",
+        "explainFr": "« Hadiyad » = Cadeau."
+      },
+      {
+        "id": "so-k7b3-q9",
+        "type": "multiple-choice",
+        "question": "Do what Hodan says: \"Kolayga u qaad hooyada dhallaanka.\"",
+        "questionFr": "Fais ce que dit Hodan : « Kolayga u qaad hooyada dhallaanka. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Carry the basket of gifts to the baby's mother.",
+        "explainFr": "Porte le panier de cadeaux à la mère du bébé.",
+        "act": {
+          "scene": "obi",
+          "line": "Kolayga u qaad hooyada dhallaanka.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "so-k7b3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Relatives\" in Somali?",
+        "questionFr": "Comment dit-on « Parents, proches » en somali ?",
+        "correctAnswer": "Qaraabo",
+        "options": [
+          "Qoys",
+          "Qaraabo",
+          "Dhallaan",
+          "Hadiyad"
+        ],
+        "explain": "\"Qaraabo\" = Relatives.",
+        "explainFr": "« Qaraabo » = Parents, proches."
+      },
+      {
+        "id": "so-k7b3-q11",
+        "type": "type-answer",
+        "question": "Type \"Baby\" in Somali",
+        "questionFr": "Écris « Bébé » en somali",
+        "correctAnswer": "Dhallaan",
+        "explain": "\"Dhallaan\" = Baby.",
+        "explainFr": "« Dhallaan » = Bébé."
+      },
+      {
+        "id": "so-k7b3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Naming (giving the name)\" in Somali?",
+        "questionFr": "Comment dit-on « Le baptême (donner le nom) » en somali ?",
+        "correctAnswer": "Magac bixin",
+        "options": [
+          "Hadiyad",
+          "Dhallaan",
+          "Magac bixin",
+          "Qoys"
+        ],
+        "explain": "\"Magac bixin\" = giving the name: the family gathers, prays and announces the baby's name.",
+        "explainFr": "« Magac bixin » = donner le nom : la famille se réunit, prie et annonce le nom du bébé."
+      },
+      {
+        "id": "so-k7b3-q13",
+        "type": "multiple-choice",
+        "question": "What is \"qoys\"?",
+        "questionFr": "Qu'est-ce que « qoys » ?",
+        "correctAnswer": "Family",
+        "options": [
+          "Family",
+          "Water",
+          "Name",
+          "Baby"
+        ],
+        "correctAnswerFr": "Famille",
+        "optionsFr": [
+          "Famille",
+          "Eau",
+          "Nom",
+          "Bébé"
+        ]
+      },
+      {
+        "id": "so-k7b3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"The guests\" in Somali?",
+        "questionFr": "Comment dit-on « Les invités » en somali ?",
+        "correctAnswer": "Martida",
+        "options": [
+          "Qaraabo",
+          "Hadiyad",
+          "Martida",
+          "Magac bixin"
+        ],
+        "explain": "\"Martida\" = The guests.",
+        "explainFr": "« Martida » = Les invités."
+      },
+      {
+        "id": "so-k7b3-q15",
+        "type": "type-answer",
+        "question": "Type \"Family\" in Somali",
+        "questionFr": "Écris « Famille » en somali",
+        "correctAnswer": "Qoys",
+        "explain": "\"Qoys\" = Family.",
+        "explainFr": "« Qoys » = Famille."
+      },
+      {
+        "id": "so-k7b3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Gift\" in Somali?",
+        "questionFr": "Comment dit-on « Cadeau » en somali ?",
+        "correctAnswer": "Hadiyad",
+        "options": [
+          "Martida",
+          "Hadiyad",
+          "Dhallaan",
+          "Magac bixin"
+        ],
+        "explain": "\"Hadiyad\" = Gift.",
+        "explainFr": "« Hadiyad » = Cadeau."
+      },
+      {
+        "id": "so-k7b3-q17",
+        "type": "multiple-choice",
+        "question": "Do what Awoowe Nuur says: \"Soo gal, fadhiiso.\"",
+        "questionFr": "Fais ce que dit Awoowe Nuur : « Soo gal, fadhiiso. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Come in and sit.",
+        "explainFr": "Entre et assieds-toi.",
+        "act": {
+          "scene": "obi",
+          "line": "Soo gal, fadhiiso.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "so-k7b3-q18",
+        "type": "type-answer",
+        "question": "Type \"Naming (giving the name)\" in Somali",
+        "questionFr": "Écris « Le baptême (donner le nom) » en somali",
+        "correctAnswer": "Magac bixin",
+        "explain": "\"Magac bixin\" = giving the name: the family gathers, prays and announces the baby's name.",
+        "explainFr": "« Magac bixin » = donner le nom : la famille se réunit, prie et annonce le nom du bébé."
+      },
+      {
+        "id": "so-k7b3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Family\" in Somali?",
+        "questionFr": "Comment dit-on « Famille » en somali ?",
+        "correctAnswer": "Qoys",
+        "options": [
+          "Dhallaan",
+          "Qoys",
+          "Qaraabo",
+          "Hadiyad"
+        ],
+        "explain": "\"Qoys\" = Family.",
+        "explainFr": "« Qoys » = Famille."
+      },
+      {
+        "id": "so-k7b3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Baby\" in Somali?",
+        "questionFr": "Comment dit-on « Bébé » en somali ?",
+        "correctAnswer": "Dhallaan",
+        "options": [
+          "Magac bixin",
+          "Qoys",
+          "Dhallaan",
+          "Martida"
+        ],
+        "explain": "\"Dhallaan\" = Baby.",
+        "explainFr": "« Dhallaan » = Bébé."
+      }
+    ]
+  },
+  {
+    "id": "so-k7b-4",
+    "stageId": "somali-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Magacaygu waa: telling your name",
+    "titleFr": "Magacaygu waa : dire son nom",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "so-k7b4-q1",
+        "type": "multiple-choice",
+        "question": "Xasan introduces himself. What does he say first?",
+        "questionFr": "Xasan se présente. Que dit-il d'abord ?",
+        "correctAnswer": "Magacaygu waa Xasan",
+        "options": [
+          "Magacaygu waa Xasan",
+          "Magacaa Xasan?",
+          "Xasan waa kuma?",
+          "Assalaamu calaykum Xasan"
+        ]
+      },
+      {
+        "id": "so-k7b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Magacaygu waa\" mean?",
+        "questionFr": "Que veut dire « Magacaygu waa » ?",
+        "correctAnswer": "My name is",
+        "options": [
+          "My relatives",
+          "My name is",
+          "Mum, mother",
+          "I was born"
+        ],
+        "correctAnswerFr": "Je m'appelle",
+        "optionsFr": [
+          "Mes proches",
+          "Je m'appelle",
+          "Maman, mère",
+          "Je suis né"
+        ],
+        "explain": "\"Magacaygu waa\" = My name is.",
+        "explainFr": "« Magacaygu waa » = Je m'appelle."
+      },
+      {
+        "id": "so-k7b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Waan dhashay\" mean?",
+        "questionFr": "Que veut dire « Waan dhashay » ?",
+        "correctAnswer": "I was born",
+        "options": [
+          "Mum, mother",
+          "My name is",
+          "I was born on Friday",
+          "I was born"
+        ],
+        "correctAnswerFr": "Je suis né",
+        "optionsFr": [
+          "Maman, mère",
+          "Je m'appelle",
+          "Je suis né un vendredi",
+          "Je suis né"
+        ],
+        "explain": "\"Waan dhashay\" = I was born.",
+        "explainFr": "« Waan dhashay » = Je suis né."
+      },
+      {
+        "id": "so-k7b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Jimce ayaan dhashay\" mean?",
+        "questionFr": "Que veut dire « Jimce ayaan dhashay » ?",
+        "correctAnswer": "I was born on Friday",
+        "options": [
+          "I was born",
+          "I was born on Friday",
+          "Dad, father",
+          "Mum, mother"
+        ],
+        "correctAnswerFr": "Je suis né un vendredi",
+        "optionsFr": [
+          "Je suis né",
+          "Je suis né un vendredi",
+          "Papa, père",
+          "Maman, mère"
+        ],
+        "explain": "\"Jimce ayaan dhashay\" = I was born on Friday.",
+        "explainFr": "« Jimce ayaan dhashay » = Je suis né un vendredi."
+      },
+      {
+        "id": "so-k7b4-q5",
+        "type": "multiple-choice",
+        "question": "Xasan: \"Jimce ayaan dhashay.\" When was he born?",
+        "questionFr": "Xasan : « Jimce ayaan dhashay. » Quand est-il né ?",
+        "correctAnswer": "Friday",
+        "options": [
+          "Friday",
+          "Monday",
+          "Sunday",
+          "Saturday"
+        ],
+        "correctAnswerFr": "Vendredi",
+        "optionsFr": [
+          "Vendredi",
+          "Lundi",
+          "Dimanche",
+          "Samedi"
+        ]
+      },
+      {
+        "id": "so-k7b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Qaraabadayda\" mean?",
+        "questionFr": "Que veut dire « Qaraabadayda » ?",
+        "correctAnswer": "My relatives",
+        "options": [
+          "Dad, father",
+          "I was born",
+          "I was born on Friday",
+          "My relatives"
+        ],
+        "correctAnswerFr": "Mes proches",
+        "optionsFr": [
+          "Papa, père",
+          "Je suis né",
+          "Je suis né un vendredi",
+          "Mes proches"
+        ],
+        "explain": "\"Qaraabadayda\" = My relatives.",
+        "explainFr": "« Qaraabadayda » = Mes proches."
+      },
+      {
+        "id": "so-k7b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Aabo\" mean?",
+        "questionFr": "Que veut dire « Aabo » ?",
+        "correctAnswer": "Dad, father",
+        "options": [
+          "Mum, mother",
+          "My relatives",
+          "Dad, father",
+          "I was born on Friday"
+        ],
+        "correctAnswerFr": "Papa, père",
+        "optionsFr": [
+          "Maman, mère",
+          "Mes proches",
+          "Papa, père",
+          "Je suis né un vendredi"
+        ],
+        "explain": "\"Aabo\" = Dad, father.",
+        "explainFr": "« Aabo » = Papa, père."
+      },
+      {
+        "id": "so-k7b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Hooyo\" mean?",
+        "questionFr": "Que veut dire « Hooyo » ?",
+        "correctAnswer": "Mum, mother",
+        "options": [
+          "Mum, mother",
+          "Dad, father",
+          "My relatives",
+          "My name is"
+        ],
+        "correctAnswerFr": "Maman, mère",
+        "optionsFr": [
+          "Maman, mère",
+          "Papa, père",
+          "Mes proches",
+          "Je m'appelle"
+        ],
+        "explain": "\"Hooyo\" = Mum, mother.",
+        "explainFr": "« Hooyo » = Maman, mère."
+      },
+      {
+        "id": "so-k7b4-q9",
+        "type": "multiple-choice",
+        "question": "Cousins, aunts and uncles are all your ...?",
+        "questionFr": "Les cousins, tantes et oncles sont tous tes ... ?",
+        "correctAnswer": "Qaraabo",
+        "options": [
+          "Qaraabo",
+          "Martida",
+          "Mataan",
+          "Mushtari"
+        ]
+      },
+      {
+        "id": "so-k7b4-q10",
+        "type": "type-answer",
+        "question": "Type \"I was born\" in Somali",
+        "questionFr": "Écris « Je suis né » en somali",
+        "correctAnswer": "Waan dhashay",
+        "explain": "\"Waan dhashay\" = I was born.",
+        "explainFr": "« Waan dhashay » = Je suis né."
+      },
+      {
+        "id": "so-k7b4-q11",
+        "type": "type-answer",
+        "question": "Type \"I was born on Friday\" in Somali",
+        "questionFr": "Écris « Je suis né un vendredi » en somali",
+        "correctAnswer": "Jimce ayaan dhashay",
+        "explain": "\"Jimce ayaan dhashay\" = I was born on Friday.",
+        "explainFr": "« Jimce ayaan dhashay » = Je suis né un vendredi."
+      },
+      {
+        "id": "so-k7b4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I was born\" in Somali?",
+        "questionFr": "Comment dit-on « Je suis né » en somali ?",
+        "correctAnswer": "Waan dhashay",
+        "options": [
+          "Waan dhashay",
+          "Jimce ayaan dhashay",
+          "Hooyo",
+          "Qaraabadayda"
+        ],
+        "explain": "\"Waan dhashay\" = I was born.",
+        "explainFr": "« Waan dhashay » = Je suis né."
+      },
+      {
+        "id": "so-k7b4-q13",
+        "type": "multiple-choice",
+        "question": "Which word is \"mother\"?",
+        "questionFr": "Quel mot veut dire « mère » ?",
+        "correctAnswer": "Hooyo",
+        "options": [
+          "Hooyo",
+          "Aabo",
+          "Awoowe",
+          "Walaal"
+        ]
+      },
+      {
+        "id": "so-k7b4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"My name is\" in Somali?",
+        "questionFr": "Comment dit-on « Je m'appelle » en somali ?",
+        "correctAnswer": "Magacaygu waa",
+        "options": [
+          "Jimce ayaan dhashay",
+          "Qaraabadayda",
+          "Magacaygu waa",
+          "Waan dhashay"
+        ],
+        "explain": "\"Magacaygu waa\" = My name is.",
+        "explainFr": "« Magacaygu waa » = Je m'appelle."
+      },
+      {
+        "id": "so-k7b4-q15",
+        "type": "type-answer",
+        "question": "Type \"My name is\" in Somali",
+        "questionFr": "Écris « Je m'appelle » en somali",
+        "correctAnswer": "Magacaygu waa",
+        "explain": "\"Magacaygu waa\" = My name is.",
+        "explainFr": "« Magacaygu waa » = Je m'appelle."
+      },
+      {
+        "id": "so-k7b4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dad, father\" in Somali?",
+        "questionFr": "Comment dit-on « Papa, père » en somali ?",
+        "correctAnswer": "Aabo",
+        "options": [
+          "Magacaygu waa",
+          "Waan dhashay",
+          "Aabo",
+          "Qaraabadayda"
+        ],
+        "explain": "\"Aabo\" = Dad, father.",
+        "explainFr": "« Aabo » = Papa, père."
+      },
+      {
+        "id": "so-k7b4-q17",
+        "type": "type-answer",
+        "question": "Say you were born on Saturday.",
+        "questionFr": "Dis que tu es né un samedi.",
+        "correctAnswer": "Sabti ayaan dhashay"
+      },
+      {
+        "id": "so-k7b4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mum, mother\" in Somali?",
+        "questionFr": "Comment dit-on « Maman, mère » en somali ?",
+        "correctAnswer": "Hooyo",
+        "options": [
+          "Jimce ayaan dhashay",
+          "Aabo",
+          "Hooyo",
+          "Qaraabadayda"
+        ],
+        "explain": "\"Hooyo\" = Mum, mother.",
+        "explainFr": "« Hooyo » = Maman, mère."
+      },
+      {
+        "id": "so-k7b4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"My relatives\" in Somali?",
+        "questionFr": "Comment dit-on « Mes proches » en somali ?",
+        "correctAnswer": "Qaraabadayda",
+        "options": [
+          "Aabo",
+          "Hooyo",
+          "Qaraabadayda",
+          "Jimce ayaan dhashay"
+        ],
+        "explain": "\"Qaraabadayda\" = My relatives.",
+        "explainFr": "« Qaraabadayda » = Mes proches."
+      },
+      {
+        "id": "so-k7b4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"I was born on Friday\" in Somali?",
+        "questionFr": "Comment dit-on « Je suis né un vendredi » en somali ?",
+        "correctAnswer": "Jimce ayaan dhashay",
+        "options": [
+          "Aabo",
+          "Jimce ayaan dhashay",
+          "Hooyo",
+          "Waan dhashay"
+        ],
+        "explain": "\"Jimce ayaan dhashay\" = I was born on Friday.",
+        "explainFr": "« Jimce ayaan dhashay » = Je suis né un vendredi."
+      }
+    ]
+  },
+  {
+    "id": "so-k7b-5",
+    "stageId": "somali-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the names chest",
+    "titleFr": "Révision : le coffre des noms",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "so-k7b5-q1",
+        "type": "multiple-choice",
+        "question": "Cabdi Cali Nuur and Hodan Cali Nuur share their father. Which name do they share?",
+        "questionFr": "Cabdi Cali Nuur et Hodan Cali Nuur ont le même père. Quel nom ont-ils en commun ?",
+        "correctAnswer": "Cali Nuur",
+        "options": [
+          "Cali Nuur",
+          "Hodan",
+          "Cabdi",
+          "Kow Luulyo"
+        ]
+      },
+      {
+        "id": "so-k7b5-q2",
+        "type": "type-answer",
+        "question": "Type \"Twin\" in Somali",
+        "questionFr": "Écris « Jumeau » en somali",
+        "correctAnswer": "Mataan",
+        "explain": "\"Mataan\" = Twin.",
+        "explainFr": "« Mataan » = Jumeau."
+      },
+      {
+        "id": "so-k7b5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Aabbe\" mean?",
+        "questionFr": "Que veut dire « Aabbe » ?",
+        "correctAnswer": "Father",
+        "options": [
+          "Cali (a name)",
+          "Father",
+          "Father's name",
+          "Grandfather's name"
+        ],
+        "correctAnswerFr": "Père",
+        "optionsFr": [
+          "Cali (un prénom)",
+          "Père",
+          "Le nom du père",
+          "Le nom du grand-père"
+        ],
+        "explain": "\"Aabbe\" = Father.",
+        "explainFr": "« Aabbe » = Père."
+      },
+      {
+        "id": "so-k7b5-q4",
+        "type": "multiple-choice",
+        "question": "Cousins, aunts and uncles are all your ...?",
+        "questionFr": "Les cousins, tantes et oncles sont tous tes ... ?",
+        "correctAnswer": "Qaraabo",
+        "options": [
+          "Qaraabo",
+          "Martida",
+          "Mataan",
+          "Mushtari"
+        ]
+      },
+      {
+        "id": "so-k7b5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"My relatives\" in Somali?",
+        "questionFr": "Comment dit-on « Mes proches » en somali ?",
+        "correctAnswer": "Qaraabadayda",
+        "options": [
+          "Aabo",
+          "Hooyo",
+          "Qaraabadayda",
+          "Jimce ayaan dhashay"
+        ],
+        "explain": "\"Qaraabadayda\" = My relatives.",
+        "explainFr": "« Qaraabadayda » = Mes proches."
+      },
+      {
+        "id": "so-k7b5-q6",
+        "type": "multiple-choice",
+        "question": "Xasan and his brother were born on the same day. They are ...?",
+        "questionFr": "Xasan et son frère sont nés le même jour. Ils sont ... ?",
+        "correctAnswer": "Mataan",
+        "options": [
+          "Mataan",
+          "Awoowe",
+          "Aabbe",
+          "Martida"
+        ]
+      },
+      {
+        "id": "so-k7b5-q7",
+        "type": "type-answer",
+        "question": "Type \"Baby\" in Somali",
+        "questionFr": "Écris « Bébé » en somali",
+        "correctAnswer": "Dhallaan",
+        "explain": "\"Dhallaan\" = Baby.",
+        "explainFr": "« Dhallaan » = Bébé."
+      },
+      {
+        "id": "so-k7b5-q8",
+        "type": "type-answer",
+        "question": "Type \"My name is\" in Somali",
+        "questionFr": "Écris « Je m'appelle » en somali",
+        "correctAnswer": "Magacaygu waa",
+        "explain": "\"Magacaygu waa\" = My name is.",
+        "explainFr": "« Magacaygu waa » = Je m'appelle."
+      },
+      {
+        "id": "so-k7b5-q9",
+        "type": "type-answer",
+        "question": "Type \"Name\" in Somali",
+        "questionFr": "Écris « Nom » en somali",
+        "correctAnswer": "Magac",
+        "explain": "\"Magac\" = name. Somalis have no family name: your name, then your father's name, then your grandfather's.",
+        "explainFr": "« Magac » = nom. Les Somalis n'ont pas de nom de famille : ton nom, puis celui de ton père, puis celui de ton grand-père."
+      },
+      {
+        "id": "so-k7b5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Dhallaan\" mean?",
+        "questionFr": "Que veut dire « Dhallaan » ?",
+        "correctAnswer": "Baby",
+        "options": [
+          "Family",
+          "Baby",
+          "Naming (giving the name)",
+          "Gift"
+        ],
+        "correctAnswerFr": "Bébé",
+        "optionsFr": [
+          "Famille",
+          "Bébé",
+          "Le baptême (donner le nom)",
+          "Cadeau"
+        ],
+        "explain": "\"Dhallaan\" = Baby.",
+        "explainFr": "« Dhallaan » = Bébé."
+      },
+      {
+        "id": "so-k7b5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sibling\" in Somali?",
+        "questionFr": "Comment dit-on « Frère, sœur » en somali ?",
+        "correctAnswer": "Walaal",
+        "options": [
+          "Ka weyn",
+          "Ilmo",
+          "Xasan iyo Xuseen",
+          "Walaal"
+        ],
+        "explain": "\"Walaal\" = Sibling.",
+        "explainFr": "« Walaal » = Frère, sœur."
+      },
+      {
+        "id": "so-k7b5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cali (a name)\" in Somali?",
+        "questionFr": "Comment dit-on « Cali (un prénom) » en somali ?",
+        "correctAnswer": "Cali",
+        "options": [
+          "Magacaa?",
+          "Aabbe",
+          "Magaca awoowe",
+          "Cali"
+        ],
+        "explain": "\"Cali\" = Cali (a name).",
+        "explainFr": "« Cali » = Cali (un prénom)."
+      },
+      {
+        "id": "so-k7b5-q13",
+        "type": "multiple-choice",
+        "question": "Do what Hodan says: \"Kolayga u qaad hooyada dhallaanka.\"",
+        "questionFr": "Fais ce que dit Hodan : « Kolayga u qaad hooyada dhallaanka. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Carry the basket of gifts to the baby's mother.",
+        "explainFr": "Porte le panier de cadeaux à la mère du bébé.",
+        "act": {
+          "scene": "obi",
+          "line": "Kolayga u qaad hooyada dhallaanka.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "so-k7b5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I was born on Friday\" in Somali?",
+        "questionFr": "Comment dit-on « Je suis né un vendredi » en somali ?",
+        "correctAnswer": "Jimce ayaan dhashay",
+        "options": [
+          "Aabo",
+          "Jimce ayaan dhashay",
+          "Hooyo",
+          "Waan dhashay"
+        ],
+        "explain": "\"Jimce ayaan dhashay\" = I was born on Friday.",
+        "explainFr": "« Jimce ayaan dhashay » = Je suis né un vendredi."
+      },
+      {
+        "id": "so-k7b5-q15",
+        "type": "type-answer",
+        "question": "Type \"Sibling\" in Somali",
+        "questionFr": "Écris « Frère, sœur » en somali",
+        "correctAnswer": "Walaal",
+        "explain": "\"Walaal\" = Sibling.",
+        "explainFr": "« Walaal » = Frère, sœur."
+      },
+      {
+        "id": "so-k7b5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Hadiyad\" mean?",
+        "questionFr": "Que veut dire « Hadiyad » ?",
+        "correctAnswer": "Gift",
+        "options": [
+          "Family",
+          "Relatives",
+          "The guests",
+          "Gift"
+        ],
+        "correctAnswerFr": "Cadeau",
+        "optionsFr": [
+          "Famille",
+          "Parents, proches",
+          "Les invités",
+          "Cadeau"
+        ],
+        "explain": "\"Hadiyad\" = Gift.",
+        "explainFr": "« Hadiyad » = Cadeau."
+      },
+      {
+        "id": "so-k7b5-q17",
+        "type": "multiple-choice",
+        "question": "Xasan: \"Jimce ayaan dhashay.\" When was he born?",
+        "questionFr": "Xasan : « Jimce ayaan dhashay. » Quand est-il né ?",
+        "correctAnswer": "Friday",
+        "options": [
+          "Friday",
+          "Monday",
+          "Sunday",
+          "Saturday"
+        ],
+        "correctAnswerFr": "Vendredi",
+        "optionsFr": [
+          "Vendredi",
+          "Lundi",
+          "Dimanche",
+          "Samedi"
+        ]
+      },
+      {
+        "id": "so-k7b5-q18",
+        "type": "multiple-choice",
+        "question": "What is \"qoys\"?",
+        "questionFr": "Qu'est-ce que « qoys » ?",
+        "correctAnswer": "Family",
+        "options": [
+          "Family",
+          "Water",
+          "Name",
+          "Baby"
+        ],
+        "correctAnswerFr": "Famille",
+        "optionsFr": [
+          "Famille",
+          "Eau",
+          "Nom",
+          "Bébé"
+        ]
+      },
+      {
+        "id": "so-k7b5-q19",
+        "type": "multiple-choice",
+        "question": "Two babies are born together. What is a twin called?",
+        "questionFr": "Deux bébés naissent ensemble. Comment dit-on jumeau ?",
+        "correctAnswer": "Mataan",
+        "options": [
+          "Mataan",
+          "Walaal",
+          "Ilmo",
+          "Martida"
+        ]
+      },
+      {
+        "id": "so-k7b5-q20",
+        "type": "multiple-choice",
+        "question": "A new friend asks \"Magacaa?\" What does he want to know?",
+        "questionFr": "Un nouvel ami demande « Magacaa ? » Que veut-il savoir ?",
+        "correctAnswer": "Your name",
+        "options": [
+          "Your name",
+          "Your age",
+          "Your town",
+          "Your price"
+        ],
+        "correctAnswerFr": "Ton nom",
+        "optionsFr": [
+          "Ton nom",
+          "Ton âge",
+          "Ta ville",
+          "Ton prix"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "so-k7b-6",
+    "stageId": "somali-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A naming day",
+    "titleFr": "Un baptême",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "so-k7b6-q1",
+        "type": "multiple-choice",
+        "question": "Hodan's aunt had two baby boys at once. What are they called?",
+        "questionFr": "La tante de Hodan a eu deux garçons d'un coup. Comment s'appellent-ils ?",
+        "correctAnswer": "Xasan iyo Xuseen",
+        "options": [
+          "Xasan iyo Xuseen",
+          "Hodan iyo Cabdi",
+          "Libaax iyo Waraabe",
+          "Magac iyo Aabbe"
+        ]
+      },
+      {
+        "id": "so-k7b6-q2",
+        "type": "multiple-choice",
+        "question": "In \"Hodan Cali Nuur\", Nuur is ...?",
+        "questionFr": "Dans « Hodan Cali Nuur », Nuur est ... ?",
+        "correctAnswer": "Her grandfather's name",
+        "options": [
+          "Her grandfather's name",
+          "Her father's name",
+          "Her family name",
+          "Her town"
+        ],
+        "correctAnswerFr": "Le nom de son grand-père",
+        "optionsFr": [
+          "Le nom de son grand-père",
+          "Le nom de son père",
+          "Son nom de famille",
+          "Sa ville"
+        ]
+      },
+      {
+        "id": "so-k7b6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"My relatives\" in Somali?",
+        "questionFr": "Comment dit-on « Mes proches » en somali ?",
+        "correctAnswer": "Qaraabadayda",
+        "options": [
+          "Aabo",
+          "Hooyo",
+          "Qaraabadayda",
+          "Jimce ayaan dhashay"
+        ],
+        "explain": "\"Qaraabadayda\" = My relatives.",
+        "explainFr": "« Qaraabadayda » = Mes proches."
+      },
+      {
+        "id": "so-k7b6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Hodan says: \"Kolayga qaad.\"",
+        "questionFr": "Fais ce que dit Hodan : « Kolayga qaad. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Bring the basket of gifts.",
+        "explainFr": "Apporte le panier de cadeaux.",
+        "act": {
+          "scene": "obi",
+          "line": "Kolayga qaad.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "so-k7b6-q5",
+        "type": "multiple-choice",
+        "question": "Cabdi Cali Nuur and Hodan Cali Nuur share their father. Which name do they share?",
+        "questionFr": "Cabdi Cali Nuur et Hodan Cali Nuur ont le même père. Quel nom ont-ils en commun ?",
+        "correctAnswer": "Cali Nuur",
+        "options": [
+          "Cali Nuur",
+          "Hodan",
+          "Cabdi",
+          "Kow Luulyo"
+        ]
+      },
+      {
+        "id": "so-k7b6-q6",
+        "type": "type-answer",
+        "question": "Type \"Name\" in Somali",
+        "questionFr": "Écris « Nom » en somali",
+        "correctAnswer": "Magac",
+        "explain": "\"Magac\" = name. Somalis have no family name: your name, then your father's name, then your grandfather's.",
+        "explainFr": "« Magac » = nom. Les Somalis n'ont pas de nom de famille : ton nom, puis celui de ton père, puis celui de ton grand-père."
+      },
+      {
+        "id": "so-k7b6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Awoowe Nuur says: \"Soo dhawoow! Fadhiiso.\"",
+        "questionFr": "Fais ce que dit Awoowe Nuur : « Soo dhawoow! Fadhiiso. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit for the naming.",
+        "explainFr": "Assieds-toi pour le baptême.",
+        "act": {
+          "scene": "obi",
+          "line": "Soo dhawoow! Fadhiiso.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "so-k7b6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Child\" in Somali?",
+        "questionFr": "Comment dit-on « Enfant » en somali ?",
+        "correctAnswer": "Ilmo",
+        "options": [
+          "Ilmo",
+          "Mataan",
+          "Ka weyn",
+          "Walaalkay"
+        ],
+        "explain": "\"Ilmo\" = Child.",
+        "explainFr": "« Ilmo » = Enfant."
+      },
+      {
+        "id": "so-k7b6-q9",
+        "type": "type-answer",
+        "question": "Type \"My brother\" in Somali",
+        "questionFr": "Écris « Mon frère » en somali",
+        "correctAnswer": "Walaalkay",
+        "explain": "\"Walaalkay\" = My brother.",
+        "explainFr": "« Walaalkay » = Mon frère."
+      },
+      {
+        "id": "so-k7b6-q10",
+        "type": "multiple-choice",
+        "question": "Awoowe gives the babies ...?",
+        "questionFr": "Awoowe donne aux bébés ... ?",
+        "correctAnswer": "Duco",
+        "options": [
+          "Duco",
+          "Lacag",
+          "Durbaan",
+          "Mataan"
+        ]
+      },
+      {
+        "id": "so-k7b6-q11",
+        "type": "type-answer",
+        "question": "Type \"Baby\" in Somali",
+        "questionFr": "Écris « Bébé » en somali",
+        "correctAnswer": "Dhallaan",
+        "explain": "\"Dhallaan\" = Baby.",
+        "explainFr": "« Dhallaan » = Bébé."
+      },
+      {
+        "id": "so-k7b6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Name\" in Somali?",
+        "questionFr": "Comment dit-on « Nom » en somali ?",
+        "correctAnswer": "Magac",
+        "options": [
+          "Magaca aabbe",
+          "Magaca awoowe",
+          "Aabbe",
+          "Magac"
+        ],
+        "explain": "\"Magac\" = name. Somalis have no family name: your name, then your father's name, then your grandfather's.",
+        "explainFr": "« Magac » = nom. Les Somalis n'ont pas de nom de famille : ton nom, puis celui de ton père, puis celui de ton grand-père."
+      },
+      {
+        "id": "so-k7b6-q13",
+        "type": "multiple-choice",
+        "question": "Hodan asks: \"Shan saxan i keen.\" Give the right number.",
+        "questionFr": "Hodan demande : « Shan saxan i keen. » Donne le bon nombre.",
+        "correctAnswer": "5",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "explain": "Five plates for the guests.",
+        "explainFr": "Cinq assiettes pour les invités.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Shan saxan i keen.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "so-k7b6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"My brother\" in Somali?",
+        "questionFr": "Comment dit-on « Mon frère » en somali ?",
+        "correctAnswer": "Walaalkay",
+        "options": [
+          "Ka weyn",
+          "Ilmo",
+          "Walaalkay",
+          "Mataan"
+        ],
+        "explain": "\"Walaalkay\" = My brother.",
+        "explainFr": "« Walaalkay » = Mon frère."
+      },
+      {
+        "id": "so-k7b6-q15",
+        "type": "type-answer",
+        "question": "Type \"My name is\" in Somali",
+        "questionFr": "Écris « Je m'appelle » en somali",
+        "correctAnswer": "Magacaygu waa",
+        "explain": "\"Magacaygu waa\" = My name is.",
+        "explainFr": "« Magacaygu waa » = Je m'appelle."
+      },
+      {
+        "id": "so-k7b6-q16",
+        "type": "multiple-choice",
+        "question": "A guest asks your name. What do you say?",
+        "questionFr": "Un invité demande ton nom. Que dis-tu ?",
+        "correctAnswer": "Magacaygu waa ...",
+        "options": [
+          "Magacaygu waa ...",
+          "Magacaa?",
+          "Waan dhashay",
+          "Hambalyo"
+        ]
+      },
+      {
+        "id": "so-k7b6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Magaca aabbe\" mean?",
+        "questionFr": "Que veut dire « Magaca aabbe » ?",
+        "correctAnswer": "Father's name",
+        "options": [
+          "Cali (a name)",
+          "What is your name?",
+          "Grandfather's name",
+          "Father's name"
+        ],
+        "correctAnswerFr": "Le nom du père",
+        "optionsFr": [
+          "Cali (un prénom)",
+          "Comment tu t'appelles ?",
+          "Le nom du grand-père",
+          "Le nom du père"
+        ],
+        "explain": "\"Magaca aabbe\" = Father's name.",
+        "explainFr": "« Magaca aabbe » = Le nom du père."
+      },
+      {
+        "id": "so-k7b6-q18",
+        "type": "multiple-choice",
+        "question": "The family gathers, prays and tells everyone the baby's name. What is this called?",
+        "questionFr": "La famille se réunit, prie et annonce à tous le nom du bébé. Comment ça s'appelle ?",
+        "correctAnswer": "Magac bixin",
+        "options": [
+          "Magac bixin",
+          "Kow Luulyo",
+          "Suuqa",
+          "Safar"
+        ]
+      },
+      {
+        "id": "so-k7b6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Older than\" in Somali?",
+        "questionFr": "Comment dit-on « Plus âgé que » en somali ?",
+        "correctAnswer": "Ka weyn",
+        "options": [
+          "Ka weyn",
+          "Walaal",
+          "Mataan",
+          "Xasan iyo Xuseen"
+        ],
+        "explain": "\"Ka weyn\" = Older than.",
+        "explainFr": "« Ka weyn » = Plus âgé que."
+      },
+      {
+        "id": "so-k7b6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Xasan and Xuseen (twin boys)\" in Somali?",
+        "questionFr": "Comment dit-on « Xasan et Xuseen (jumeaux) » en somali ?",
+        "correctAnswer": "Xasan iyo Xuseen",
+        "options": [
+          "Ka weyn",
+          "Walaal",
+          "Xasan iyo Xuseen",
+          "Ilmo"
+        ],
+        "explain": "\"Xasan iyo Xuseen\": twin boys are often named Xasan and Xuseen.",
+        "explainFr": "« Xasan iyo Xuseen » : les jumeaux s'appellent souvent Xasan et Xuseen."
+      }
+    ]
+  },
+  {
+    "id": "so-k7b-7",
+    "stageId": "somali-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The names test",
+    "titleFr": "L'épreuve des noms",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "so-k7b7-q1",
+        "type": "multiple-choice",
+        "question": "The names test. Xasan's twin brother is called ...?",
+        "questionFr": "L'épreuve des noms. Le jumeau de Xasan s'appelle ... ?",
+        "correctAnswer": "Xuseen",
+        "options": [
+          "Xuseen",
+          "Cali",
+          "Nuur",
+          "Cabdi"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Magaciisa?"
+        }
+      },
+      {
+        "id": "so-k7b7-m1",
+        "type": "multiple-choice",
+        "question": "Xasan: \"Jimce ayaan dhashay.\" When was he born?",
+        "questionFr": "Xasan : « Jimce ayaan dhashay. » Quand est-il né ?",
+        "correctAnswer": "Friday",
+        "options": [
+          "Friday",
+          "Monday",
+          "Sunday",
+          "Saturday"
+        ],
+        "correctAnswerFr": "Vendredi",
+        "optionsFr": [
+          "Vendredi",
+          "Lundi",
+          "Dimanche",
+          "Samedi"
+        ]
+      },
+      {
+        "id": "so-k7b7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Family\" in Somali?",
+        "questionFr": "Comment dit-on « Famille » en somali ?",
+        "correctAnswer": "Qoys",
+        "options": [
+          "Dhallaan",
+          "Qoys",
+          "Qaraabo",
+          "Hadiyad"
+        ],
+        "explain": "\"Qoys\" = Family.",
+        "explainFr": "« Qoys » = Famille."
+      },
+      {
+        "id": "so-k7b7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Magacaygu waa\" mean?",
+        "questionFr": "Que veut dire « Magacaygu waa » ?",
+        "correctAnswer": "My name is",
+        "options": [
+          "My relatives",
+          "My name is",
+          "Mum, mother",
+          "I was born"
+        ],
+        "correctAnswerFr": "Je m'appelle",
+        "optionsFr": [
+          "Mes proches",
+          "Je m'appelle",
+          "Maman, mère",
+          "Je suis né"
+        ],
+        "explain": "\"Magacaygu waa\" = My name is.",
+        "explainFr": "« Magacaygu waa » = Je m'appelle."
+      },
+      {
+        "id": "so-k7b7-m4",
+        "type": "multiple-choice",
+        "question": "A new friend asks \"Magacaa?\" What does he want to know?",
+        "questionFr": "Un nouvel ami demande « Magacaa ? » Que veut-il savoir ?",
+        "correctAnswer": "Your name",
+        "options": [
+          "Your name",
+          "Your age",
+          "Your town",
+          "Your price"
+        ],
+        "correctAnswerFr": "Ton nom",
+        "optionsFr": [
+          "Ton nom",
+          "Ton âge",
+          "Ta ville",
+          "Ton prix"
+        ]
+      },
+      {
+        "id": "so-k7b7-m5",
+        "type": "multiple-choice",
+        "question": "Hodan asks: \"Shan saxan i keen.\" Give the right number.",
+        "questionFr": "Hodan demande : « Shan saxan i keen. » Donne le bon nombre.",
+        "correctAnswer": "5",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "explain": "Five plates for the guests.",
+        "explainFr": "Cinq assiettes pour les invités.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Shan saxan i keen.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "so-k7b7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"What is your name?\" in Somali?",
+        "questionFr": "Comment dit-on « Comment tu t'appelles ? » en somali ?",
+        "correctAnswer": "Magacaa?",
+        "options": [
+          "Magaca aabbe",
+          "Magacaa?",
+          "Magac",
+          "Aabbe"
+        ],
+        "explain": "\"Magacaa?\" = What is your name?",
+        "explainFr": "« Magacaa? » = Comment tu t'appelles ?"
+      },
+      {
+        "id": "so-k7b7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Father\" in Somali?",
+        "questionFr": "Comment dit-on « Père » en somali ?",
+        "correctAnswer": "Aabbe",
+        "options": [
+          "Aabbe",
+          "Cali",
+          "Magac",
+          "Magaca aabbe"
+        ],
+        "explain": "\"Aabbe\" = Father.",
+        "explainFr": "« Aabbe » = Père."
+      },
+      {
+        "id": "so-k7b7-m8",
+        "type": "multiple-choice",
+        "question": "Do what Awoowe Nuur says: \"Soo dhawoow! Fadhiiso.\"",
+        "questionFr": "Fais ce que dit Awoowe Nuur : « Soo dhawoow! Fadhiiso. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit for the naming.",
+        "explainFr": "Assieds-toi pour le baptême.",
+        "act": {
+          "scene": "obi",
+          "line": "Soo dhawoow! Fadhiiso.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "so-k7b7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Ilmo\" mean?",
+        "questionFr": "Que veut dire « Ilmo » ?",
+        "correctAnswer": "Child",
+        "options": [
+          "Child",
+          "Sibling",
+          "Older than",
+          "Xasan and Xuseen (twin boys)"
+        ],
+        "correctAnswerFr": "Enfant",
+        "optionsFr": [
+          "Enfant",
+          "Frère, sœur",
+          "Plus âgé que",
+          "Xasan et Xuseen (jumeaux)"
+        ],
+        "explain": "\"Ilmo\" = Child.",
+        "explainFr": "« Ilmo » = Enfant."
+      },
+      {
+        "id": "so-k7b7-m10",
+        "type": "multiple-choice",
+        "question": "Xasan introduces himself. What does he say first?",
+        "questionFr": "Xasan se présente. Que dit-il d'abord ?",
+        "correctAnswer": "Magacaygu waa Xasan",
+        "options": [
+          "Magacaygu waa Xasan",
+          "Magacaa Xasan?",
+          "Xasan waa kuma?",
+          "Assalaamu calaykum Xasan"
+        ]
+      },
+      {
+        "id": "so-k7b7-m11",
+        "type": "type-answer",
+        "question": "Type \"Naming (giving the name)\" in Somali",
+        "questionFr": "Écris « Le baptême (donner le nom) » en somali",
+        "correctAnswer": "Magac bixin",
+        "explain": "\"Magac bixin\" = giving the name: the family gathers, prays and announces the baby's name.",
+        "explainFr": "« Magac bixin » = donner le nom : la famille se réunit, prie et annonce le nom du bébé."
+      },
+      {
+        "id": "so-k7b7-m12",
+        "type": "multiple-choice",
+        "question": "Hodan is older than Cabdi. Which words?",
+        "questionFr": "Hodan est plus âgée que Cabdi. Quels mots ?",
+        "correctAnswer": "Ka weyn",
+        "options": [
+          "Ka weyn",
+          "Ka yar",
+          "Mataan",
+          "Ilmo"
+        ]
+      },
+      {
+        "id": "so-k7b7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Father's name\" in Somali?",
+        "questionFr": "Comment dit-on « Le nom du père » en somali ?",
+        "correctAnswer": "Magaca aabbe",
+        "options": [
+          "Magac",
+          "Magaca aabbe",
+          "Magaca awoowe",
+          "Magacaa?"
+        ],
+        "explain": "\"Magaca aabbe\" = Father's name.",
+        "explainFr": "« Magaca aabbe » = Le nom du père."
+      },
+      {
+        "id": "so-k7b7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Naming (giving the name)\" in Somali?",
+        "questionFr": "Comment dit-on « Le baptême (donner le nom) » en somali ?",
+        "correctAnswer": "Magac bixin",
+        "options": [
+          "Hadiyad",
+          "Dhallaan",
+          "Magac bixin",
+          "Qoys"
+        ],
+        "explain": "\"Magac bixin\" = giving the name: the family gathers, prays and announces the baby's name.",
+        "explainFr": "« Magac bixin » = donner le nom : la famille se réunit, prie et annonce le nom du bébé."
+      },
+      {
+        "id": "so-k7b7-m15",
+        "type": "type-answer",
+        "question": "Type \"My name is\" in Somali",
+        "questionFr": "Écris « Je m'appelle » en somali",
+        "correctAnswer": "Magacaygu waa",
+        "explain": "\"Magacaygu waa\" = My name is.",
+        "explainFr": "« Magacaygu waa » = Je m'appelle."
+      },
+      {
+        "id": "so-k7b7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Ka weyn\" mean?",
+        "questionFr": "Que veut dire « Ka weyn » ?",
+        "correctAnswer": "Older than",
+        "options": [
+          "Twin",
+          "Older than",
+          "Xasan and Xuseen (twin boys)",
+          "My brother"
+        ],
+        "correctAnswerFr": "Plus âgé que",
+        "optionsFr": [
+          "Jumeau",
+          "Plus âgé que",
+          "Xasan et Xuseen (jumeaux)",
+          "Mon frère"
+        ],
+        "explain": "\"Ka weyn\" = Older than.",
+        "explainFr": "« Ka weyn » = Plus âgé que."
+      },
+      {
+        "id": "so-k7b7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Xasan and Xuseen (twin boys)\" in Somali?",
+        "questionFr": "Comment dit-on « Xasan et Xuseen (jumeaux) » en somali ?",
+        "correctAnswer": "Xasan iyo Xuseen",
+        "options": [
+          "Ka weyn",
+          "Walaal",
+          "Xasan iyo Xuseen",
+          "Ilmo"
+        ],
+        "explain": "\"Xasan iyo Xuseen\": twin boys are often named Xasan and Xuseen.",
+        "explainFr": "« Xasan iyo Xuseen » : les jumeaux s'appellent souvent Xasan et Xuseen."
+      },
+      {
+        "id": "so-k7b7-m18",
+        "type": "type-answer",
+        "question": "Type \"Family\" in Somali",
+        "questionFr": "Écris « Famille » en somali",
+        "correctAnswer": "Qoys",
+        "explain": "\"Qoys\" = Family.",
+        "explainFr": "« Qoys » = Famille."
+      },
+      {
+        "id": "so-k7b7-q20",
+        "type": "multiple-choice",
+        "question": "Awoowe: \"Magacyadayada waad taqaannaa!\" What does he say?",
+        "questionFr": "Awoowe : « Magacyadayada waad taqaannaa ! » Que dit-il ?",
+        "correctAnswer": "You know our names!",
+        "options": [
+          "You know our names!",
+          "You forgot your name!",
+          "You are a twin!",
+          "Go home!"
+        ],
+        "correctAnswerFr": "Tu connais nos noms !",
+        "optionsFr": [
+          "Tu connais nos noms !",
+          "Tu as oublié ton nom !",
+          "Tu es un jumeau !",
+          "Rentre !"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Magacyadayada waad taqaannaa!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "so-k7c-1",
+    "stageId": "somali-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Sheeko sheeko! Opening a tale",
+    "titleFr": "Sheeko sheeko ! Ouvrir un conte",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "so-k7c1-q1",
+        "type": "multiple-choice",
+        "question": "At night Awoowe tells a tale. Who is the clever one in this tale?",
+        "questionFr": "Le soir Awoowe raconte un conte. Qui est le malin de ce conte ?",
+        "correctAnswer": "The fox",
+        "options": [
+          "The fox",
+          "Cabdi",
+          "The hyena",
+          "Eedo Sahra"
+        ],
+        "correctAnswerFr": "Le renard",
+        "optionsFr": [
+          "Le renard",
+          "Cabdi",
+          "L'hyène",
+          "Eedo Sahra"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Sheeko dhegaysta!"
+        }
+      },
+      {
+        "id": "so-k7c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Sheeko\" mean?",
+        "questionFr": "Que veut dire « Sheeko » ?",
+        "correctAnswer": "Story",
+        "options": [
+          "Hyena",
+          "Folk tale",
+          "A story, a story! (the opening call)",
+          "Story"
+        ],
+        "correctAnswerFr": "Histoire",
+        "optionsFr": [
+          "Hyène",
+          "Conte",
+          "Une histoire, une histoire ! (appel d'ouverture)",
+          "Histoire"
+        ],
+        "explain": "\"Sheeko\" = Story.",
+        "explainFr": "« Sheeko » = Histoire."
+      },
+      {
+        "id": "so-k7c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Sheeko xariir\" mean?",
+        "questionFr": "Que veut dire « Sheeko xariir » ?",
+        "correctAnswer": "Folk tale",
+        "options": [
+          "A story, a story! (the opening call)",
+          "Folk tale",
+          "Story",
+          "Lion"
+        ],
+        "correctAnswerFr": "Conte",
+        "optionsFr": [
+          "Une histoire, une histoire ! (appel d'ouverture)",
+          "Conte",
+          "Histoire",
+          "Lion"
+        ],
+        "explain": "\"Sheeko xariir\" = a folk tale. The teller calls \"Sheeko sheeko!\" and the listeners answer \"Sheeko xariir!\"",
+        "explainFr": "« Sheeko xariir » = un conte. Le conteur lance « Sheeko sheeko ! » et le public répond « Sheeko xariir ! »"
+      },
+      {
+        "id": "so-k7c1-q4",
+        "type": "multiple-choice",
+        "question": "Do what Awoowe Nuur says: \"Dhegayso! Fadhiiso.\"",
+        "questionFr": "Fais ce que dit Awoowe Nuur : « Dhegayso! Fadhiiso. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Listen: sit down.",
+        "explainFr": "Écoute : assieds-toi.",
+        "act": {
+          "scene": "obi",
+          "line": "Dhegayso! Fadhiiso.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "so-k7c1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Sheeko sheeko\" mean?",
+        "questionFr": "Que veut dire « Sheeko sheeko » ?",
+        "correctAnswer": "A story, a story! (the opening call)",
+        "options": [
+          "Folk tale",
+          "Hyena",
+          "A story, a story! (the opening call)",
+          "Fox, jackal"
+        ],
+        "correctAnswerFr": "Une histoire, une histoire ! (appel d'ouverture)",
+        "optionsFr": [
+          "Conte",
+          "Hyène",
+          "Une histoire, une histoire ! (appel d'ouverture)",
+          "Renard, chacal"
+        ],
+        "explain": "\"Sheeko sheeko\" = A story, a story! (the opening call).",
+        "explainFr": "« Sheeko sheeko » = Une histoire, une histoire ! (appel d'ouverture)."
+      },
+      {
+        "id": "so-k7c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Libaax\" mean?",
+        "questionFr": "Que veut dire « Libaax » ?",
+        "correctAnswer": "Lion",
+        "options": [
+          "Hyena",
+          "Fox, jackal",
+          "Story",
+          "Lion"
+        ],
+        "correctAnswerFr": "Lion",
+        "optionsFr": [
+          "Hyène",
+          "Renard, chacal",
+          "Histoire",
+          "Lion"
+        ],
+        "explain": "\"Libaax\" = Lion.",
+        "explainFr": "« Libaax » = Lion."
+      },
+      {
+        "id": "so-k7c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Waraabe\" mean?",
+        "questionFr": "Que veut dire « Waraabe » ?",
+        "correctAnswer": "Hyena",
+        "options": [
+          "Hyena",
+          "Story",
+          "Folk tale",
+          "A story, a story! (the opening call)"
+        ],
+        "correctAnswerFr": "Hyène",
+        "optionsFr": [
+          "Hyène",
+          "Histoire",
+          "Conte",
+          "Une histoire, une histoire ! (appel d'ouverture)"
+        ],
+        "explain": "\"Waraabe\" = the hyena: greedy and foolish in the tales.",
+        "explainFr": "« Waraabe » = l'hyène : gourmande et sotte dans les contes."
+      },
+      {
+        "id": "so-k7c1-q8",
+        "type": "multiple-choice",
+        "question": "Awoowe starts: \"Sheeko sheeko!\" What do the listeners answer?",
+        "questionFr": "Awoowe commence : « Sheeko sheeko ! » Que répond le public ?",
+        "correctAnswer": "Sheeko xariir!",
+        "options": [
+          "Sheeko xariir!",
+          "Hambalyo!",
+          "Waan dhergay!",
+          "Si fiican baad u samaysay!"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Sheeko sheeko!",
+          "wave": true,
+          "reply": "Sheeko xariir!"
+        }
+      },
+      {
+        "id": "so-k7c1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Dawaco\" mean?",
+        "questionFr": "Que veut dire « Dawaco » ?",
+        "correctAnswer": "Fox, jackal",
+        "options": [
+          "Story",
+          "Folk tale",
+          "A story, a story! (the opening call)",
+          "Fox, jackal"
+        ],
+        "correctAnswerFr": "Renard, chacal",
+        "optionsFr": [
+          "Histoire",
+          "Conte",
+          "Une histoire, une histoire ! (appel d'ouverture)",
+          "Renard, chacal"
+        ],
+        "explain": "\"Dawaco\" = the fox (or jackal): small but clever in the tales.",
+        "explainFr": "« Dawaco » = le renard (ou chacal) : petit mais malin dans les contes."
+      },
+      {
+        "id": "so-k7c1-q10",
+        "type": "type-answer",
+        "question": "Type \"A story, a story! (the opening call)\" in Somali",
+        "questionFr": "Écris « Une histoire, une histoire ! (appel d'ouverture) » en somali",
+        "correctAnswer": "Sheeko sheeko",
+        "explain": "\"Sheeko sheeko\" = A story, a story! (the opening call).",
+        "explainFr": "« Sheeko sheeko » = Une histoire, une histoire ! (appel d'ouverture)."
+      },
+      {
+        "id": "so-k7c1-q11",
+        "type": "type-answer",
+        "question": "Type \"Folk tale\" in Somali",
+        "questionFr": "Écris « Conte » en somali",
+        "correctAnswer": "Sheeko xariir",
+        "explain": "\"Sheeko xariir\" = a folk tale. The teller calls \"Sheeko sheeko!\" and the listeners answer \"Sheeko xariir!\"",
+        "explainFr": "« Sheeko xariir » = un conte. Le conteur lance « Sheeko sheeko ! » et le public répond « Sheeko xariir ! »"
+      },
+      {
+        "id": "so-k7c1-q12",
+        "type": "multiple-choice",
+        "question": "Which animal is the king of the animals in the tale?",
+        "questionFr": "Quel animal est le roi des animaux dans le conte ?",
+        "correctAnswer": "Libaax",
+        "options": [
+          "Libaax",
+          "Dawaco",
+          "Waraabe",
+          "Bakayle"
+        ]
+      },
+      {
+        "id": "so-k7c1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Folk tale\" in Somali?",
+        "questionFr": "Comment dit-on « Conte » en somali ?",
+        "correctAnswer": "Sheeko xariir",
+        "options": [
+          "Waraabe",
+          "Libaax",
+          "Dawaco",
+          "Sheeko xariir"
+        ],
+        "explain": "\"Sheeko xariir\" = a folk tale. The teller calls \"Sheeko sheeko!\" and the listeners answer \"Sheeko xariir!\"",
+        "explainFr": "« Sheeko xariir » = un conte. Le conteur lance « Sheeko sheeko ! » et le public répond « Sheeko xariir ! »"
+      },
+      {
+        "id": "so-k7c1-q14",
+        "type": "type-answer",
+        "question": "Type \"Story\" in Somali",
+        "questionFr": "Écris « Histoire » en somali",
+        "correctAnswer": "Sheeko",
+        "explain": "\"Sheeko\" = Story.",
+        "explainFr": "« Sheeko » = Histoire."
+      },
+      {
+        "id": "so-k7c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"A story, a story! (the opening call)\" in Somali?",
+        "questionFr": "Comment dit-on « Une histoire, une histoire ! (appel d'ouverture) » en somali ?",
+        "correctAnswer": "Sheeko sheeko",
+        "options": [
+          "Sheeko sheeko",
+          "Dawaco",
+          "Sheeko xariir",
+          "Libaax"
+        ],
+        "explain": "\"Sheeko sheeko\" = A story, a story! (the opening call).",
+        "explainFr": "« Sheeko sheeko » = Une histoire, une histoire ! (appel d'ouverture)."
+      },
+      {
+        "id": "so-k7c1-q16",
+        "type": "multiple-choice",
+        "question": "Who is greedy and foolish in the tales?",
+        "questionFr": "Qui est gourmand et sot dans les contes ?",
+        "correctAnswer": "The hyena",
+        "options": [
+          "The hyena",
+          "The fox",
+          "Awoowe",
+          "Xasan"
+        ],
+        "correctAnswerFr": "L'hyène",
+        "optionsFr": [
+          "L'hyène",
+          "Le renard",
+          "Awoowe",
+          "Xasan"
+        ]
+      },
+      {
+        "id": "so-k7c1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fox, jackal\" in Somali?",
+        "questionFr": "Comment dit-on « Renard, chacal » en somali ?",
+        "correctAnswer": "Dawaco",
+        "options": [
+          "Waraabe",
+          "Sheeko",
+          "Sheeko sheeko",
+          "Dawaco"
+        ],
+        "explain": "\"Dawaco\" = the fox (or jackal): small but clever in the tales.",
+        "explainFr": "« Dawaco » = le renard (ou chacal) : petit mais malin dans les contes."
+      },
+      {
+        "id": "so-k7c1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Story\" in Somali?",
+        "questionFr": "Comment dit-on « Histoire » en somali ?",
+        "correctAnswer": "Sheeko",
+        "options": [
+          "Waraabe",
+          "Sheeko",
+          "Sheeko sheeko",
+          "Sheeko xariir"
+        ],
+        "explain": "\"Sheeko\" = Story.",
+        "explainFr": "« Sheeko » = Histoire."
+      },
+      {
+        "id": "so-k7c1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hyena\" in Somali?",
+        "questionFr": "Comment dit-on « Hyène » en somali ?",
+        "correctAnswer": "Waraabe",
+        "options": [
+          "Sheeko xariir",
+          "Dawaco",
+          "Libaax",
+          "Waraabe"
+        ],
+        "explain": "\"Waraabe\" = the hyena: greedy and foolish in the tales.",
+        "explainFr": "« Waraabe » = l'hyène : gourmande et sotte dans les contes."
+      },
+      {
+        "id": "so-k7c1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lion\" in Somali?",
+        "questionFr": "Comment dit-on « Lion » en somali ?",
+        "correctAnswer": "Libaax",
+        "options": [
+          "Sheeko sheeko",
+          "Libaax",
+          "Sheeko xariir",
+          "Waraabe"
+        ],
+        "explain": "\"Libaax\" = Lion.",
+        "explainFr": "« Libaax » = Lion."
+      }
+    ]
+  },
+  {
+    "id": "so-k7c-2",
+    "stageId": "somali-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "The lion, the hyena and the camel",
+    "titleFr": "Le lion, l'hyène et le chameau",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "so-k7c2-q1",
+        "type": "multiple-choice",
+        "question": "The lion, the hyena and the fox go hunting together and catch a fat camel. Who must share it out?",
+        "questionFr": "Le lion, l'hyène et le renard chassent ensemble et attrapent un gros chameau. Qui doit le partager ?",
+        "correctAnswer": "The lion asks the hyena",
+        "options": [
+          "The lion asks the hyena",
+          "The fox eats it alone",
+          "They sell it",
+          "They let it go"
+        ],
+        "correctAnswerFr": "Le lion le demande à l'hyène",
+        "optionsFr": [
+          "Le lion le demande à l'hyène",
+          "Le renard le mange seul",
+          "Ils le vendent",
+          "Ils le relâchent"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Libaaxii wuxuu yiri, waraabe, qaybi!"
+        }
+      },
+      {
+        "id": "so-k7c2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ugaarsi\" mean?",
+        "questionFr": "Que veut dire « Ugaarsi » ?",
+        "correctAnswer": "Hunting",
+        "options": [
+          "Hunting",
+          "Share out, divide",
+          "Camel (male)",
+          "Equal"
+        ],
+        "correctAnswerFr": "La chasse",
+        "optionsFr": [
+          "La chasse",
+          "Partage, divise",
+          "Chameau (mâle)",
+          "Égal"
+        ],
+        "explain": "\"Ugaarsi\" = Hunting.",
+        "explainFr": "« Ugaarsi » = La chasse."
+      },
+      {
+        "id": "so-k7c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Awr\" mean?",
+        "questionFr": "Que veut dire « Awr » ?",
+        "correctAnswer": "Camel (male)",
+        "options": [
+          "King",
+          "Camel (male)",
+          "Equal",
+          "Share out, divide"
+        ],
+        "correctAnswerFr": "Chameau (mâle)",
+        "optionsFr": [
+          "Roi",
+          "Chameau (mâle)",
+          "Égal",
+          "Partage, divise"
+        ],
+        "explain": "\"Awr\" = Camel (male).",
+        "explainFr": "« Awr » = Chameau (mâle)."
+      },
+      {
+        "id": "so-k7c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Qaybi\" mean?",
+        "questionFr": "Que veut dire « Qaybi » ?",
+        "correctAnswer": "Share out, divide",
+        "options": [
+          "Equal",
+          "Hunting",
+          "Share out, divide",
+          "King"
+        ],
+        "correctAnswerFr": "Partage, divise",
+        "optionsFr": [
+          "Égal",
+          "La chasse",
+          "Partage, divise",
+          "Roi"
+        ],
+        "explain": "\"Qaybi\" = Share out, divide.",
+        "explainFr": "« Qaybi » = Partage, divise."
+      },
+      {
+        "id": "so-k7c2-q5",
+        "type": "multiple-choice",
+        "question": "The hyena cuts the camel into equal parts: one for each. How are the parts?",
+        "questionFr": "L'hyène coupe le chameau en parts égales : une pour chacun. Comment sont les parts ?",
+        "correctAnswer": "Siman",
+        "options": [
+          "Siman",
+          "Weyn",
+          "Yar",
+          "Qaali"
+        ],
+        "explain": "\"Siman\" = equal: the hyena gives the king the same as everyone.",
+        "explainFr": "« Siman » = égal : l'hyène donne au roi la même chose qu'à tous."
+      },
+      {
+        "id": "so-k7c2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Siman\" mean?",
+        "questionFr": "Que veut dire « Siman » ?",
+        "correctAnswer": "Equal",
+        "options": [
+          "Camel (male)",
+          "Share, part",
+          "Equal",
+          "King"
+        ],
+        "correctAnswerFr": "Égal",
+        "optionsFr": [
+          "Chameau (mâle)",
+          "Part",
+          "Égal",
+          "Roi"
+        ],
+        "explain": "\"Siman\" = Equal.",
+        "explainFr": "« Siman » = Égal."
+      },
+      {
+        "id": "so-k7c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Boqor\" mean?",
+        "questionFr": "Que veut dire « Boqor » ?",
+        "correctAnswer": "King",
+        "options": [
+          "Equal",
+          "Hunting",
+          "King",
+          "Share, part"
+        ],
+        "correctAnswerFr": "Roi",
+        "optionsFr": [
+          "Égal",
+          "La chasse",
+          "Roi",
+          "Part"
+        ],
+        "explain": "\"Boqor\" = King.",
+        "explainFr": "« Boqor » = Roi."
+      },
+      {
+        "id": "so-k7c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Qayb\" mean?",
+        "questionFr": "Que veut dire « Qayb » ?",
+        "correctAnswer": "Share, part",
+        "options": [
+          "Share, part",
+          "Camel (male)",
+          "Equal",
+          "King"
+        ],
+        "correctAnswerFr": "Part",
+        "optionsFr": [
+          "Part",
+          "Chameau (mâle)",
+          "Égal",
+          "Roi"
+        ],
+        "explain": "\"Qayb\" = Share, part.",
+        "explainFr": "« Qayb » = Part."
+      },
+      {
+        "id": "so-k7c2-q9",
+        "type": "multiple-choice",
+        "question": "Show Cabdi the way. Tap the road.",
+        "questionFr": "Montre le chemin à Cabdi. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "The lion walks to the camel: straight down the road!",
+        "explainFr": "Le lion va vers le chameau : tout droit sur la route !",
+        "place": {
+          "kind": "road",
+          "line": "Libaaxu wuxuu u socdaa xagga awrka, toos u soco!"
+        }
+      },
+      {
+        "id": "so-k7c2-q10",
+        "type": "type-answer",
+        "question": "Type \"Share out, divide\" in Somali",
+        "questionFr": "Écris « Partage, divise » en somali",
+        "correctAnswer": "Qaybi",
+        "explain": "\"Qaybi\" = Share out, divide.",
+        "explainFr": "« Qaybi » = Partage, divise."
+      },
+      {
+        "id": "so-k7c2-q11",
+        "type": "type-answer",
+        "question": "Type \"Hunting\" in Somali",
+        "questionFr": "Écris « La chasse » en somali",
+        "correctAnswer": "Ugaarsi",
+        "explain": "\"Ugaarsi\" = Hunting.",
+        "explainFr": "« Ugaarsi » = La chasse."
+      },
+      {
+        "id": "so-k7c2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Share out, divide\" in Somali?",
+        "questionFr": "Comment dit-on « Partage, divise » en somali ?",
+        "correctAnswer": "Qaybi",
+        "options": [
+          "Siman",
+          "Qaybi",
+          "Boqor",
+          "Awr"
+        ],
+        "explain": "\"Qaybi\" = Share out, divide.",
+        "explainFr": "« Qaybi » = Partage, divise."
+      },
+      {
+        "id": "so-k7c2-q13",
+        "type": "multiple-choice",
+        "question": "The lion is angry: the king gets only one share? What does he do to the hyena?",
+        "questionFr": "Le lion est fâché : le roi n'a qu'une part ? Que fait-il à l'hyène ?",
+        "correctAnswer": "He strikes him",
+        "options": [
+          "He strikes him",
+          "He thanks him",
+          "He gives him the camel",
+          "He sings to him"
+        ],
+        "correctAnswerFr": "Il le frappe",
+        "optionsFr": [
+          "Il le frappe",
+          "Il le remercie",
+          "Il lui donne le chameau",
+          "Il lui chante"
+        ]
+      },
+      {
+        "id": "so-k7c2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"King\" in Somali?",
+        "questionFr": "Comment dit-on « Roi » en somali ?",
+        "correctAnswer": "Boqor",
+        "options": [
+          "Siman",
+          "Awr",
+          "Boqor",
+          "Qaybi"
+        ],
+        "explain": "\"Boqor\" = King.",
+        "explainFr": "« Boqor » = Roi."
+      },
+      {
+        "id": "so-k7c2-q15",
+        "type": "type-answer",
+        "question": "Type \"Camel (male)\" in Somali",
+        "questionFr": "Écris « Chameau (mâle) » en somali",
+        "correctAnswer": "Awr",
+        "explain": "\"Awr\" = Camel (male).",
+        "explainFr": "« Awr » = Chameau (mâle)."
+      },
+      {
+        "id": "so-k7c2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hunting\" in Somali?",
+        "questionFr": "Comment dit-on « La chasse » en somali ?",
+        "correctAnswer": "Ugaarsi",
+        "options": [
+          "Boqor",
+          "Awr",
+          "Ugaarsi",
+          "Qaybi"
+        ],
+        "explain": "\"Ugaarsi\" = Hunting.",
+        "explainFr": "« Ugaarsi » = La chasse."
+      },
+      {
+        "id": "so-k7c2-q17",
+        "type": "multiple-choice",
+        "question": "In the tale, who is the \"boqor\" (king) of the animals?",
+        "questionFr": "Dans le conte, qui est le « boqor » (roi) des animaux ?",
+        "correctAnswer": "Libaax",
+        "options": [
+          "Libaax",
+          "Waraabe",
+          "Dawaco",
+          "Awr"
+        ]
+      },
+      {
+        "id": "so-k7c2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Share, part\" in Somali?",
+        "questionFr": "Comment dit-on « Part » en somali ?",
+        "correctAnswer": "Qayb",
+        "options": [
+          "Awr",
+          "Qaybi",
+          "Qayb",
+          "Boqor"
+        ],
+        "explain": "\"Qayb\" = Share, part.",
+        "explainFr": "« Qayb » = Part."
+      },
+      {
+        "id": "so-k7c2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Camel (male)\" in Somali?",
+        "questionFr": "Comment dit-on « Chameau (mâle) » en somali ?",
+        "correctAnswer": "Awr",
+        "options": [
+          "Boqor",
+          "Siman",
+          "Qayb",
+          "Awr"
+        ],
+        "explain": "\"Awr\" = Camel (male).",
+        "explainFr": "« Awr » = Chameau (mâle)."
+      },
+      {
+        "id": "so-k7c2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Equal\" in Somali?",
+        "questionFr": "Comment dit-on « Égal » en somali ?",
+        "correctAnswer": "Siman",
+        "options": [
+          "Ugaarsi",
+          "Siman",
+          "Awr",
+          "Boqor"
+        ],
+        "explain": "\"Siman\" = Equal.",
+        "explainFr": "« Siman » = Égal."
+      }
+    ]
+  },
+  {
+    "id": "so-k7c-3",
+    "stageId": "somali-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Madaxa waraabaha: the moral",
+    "titleFr": "Madaxa waraabaha : la morale",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "so-k7c3-q1",
+        "type": "multiple-choice",
+        "question": "Now the lion asks the fox to share. The fox gives almost all of it to the lion. The lion: \"Yaa ku baray?\" What does he ask?",
+        "questionFr": "Le lion demande au renard de partager. Le renard donne presque tout au lion. Le lion : « Yaa ku baray ? » Que demande-t-il ?",
+        "correctAnswer": "Who taught you?",
+        "options": [
+          "Who taught you?",
+          "Are you hungry?",
+          "Where is the camel?",
+          "What is your name?"
+        ],
+        "correctAnswerFr": "Qui t'a appris ?",
+        "optionsFr": [
+          "Qui t'a appris ?",
+          "As-tu faim ?",
+          "Où est le chameau ?",
+          "Comment t'appelles-tu ?"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Yaa ku baray?",
+          "reply": "Madaxa waraabaha!"
+        }
+      },
+      {
+        "id": "so-k7c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Caqli\" mean?",
+        "questionFr": "Que veut dire « Caqli » ?",
+        "correctAnswer": "Wisdom, good sense",
+        "options": [
+          "Strength, force",
+          "Wisdom, good sense",
+          "Who taught you?",
+          "Taught"
+        ],
+        "correctAnswerFr": "Sagesse, bon sens",
+        "optionsFr": [
+          "Force",
+          "Sagesse, bon sens",
+          "Qui t'a appris ?",
+          "A appris"
+        ],
+        "explain": "\"Caqli\" = Wisdom, good sense.",
+        "explainFr": "« Caqli » = Sagesse, bon sens."
+      },
+      {
+        "id": "so-k7c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Xoog\" mean?",
+        "questionFr": "Que veut dire « Xoog » ?",
+        "correctAnswer": "Strength, force",
+        "options": [
+          "Strength, force",
+          "Taught",
+          "Who taught you?",
+          "Wisdom, good sense"
+        ],
+        "correctAnswerFr": "Force",
+        "optionsFr": [
+          "Force",
+          "A appris",
+          "Qui t'a appris ?",
+          "Sagesse, bon sens"
+        ],
+        "explain": "\"Xoog\" = Strength, force.",
+        "explainFr": "« Xoog » = Force."
+      },
+      {
+        "id": "so-k7c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Cadaalad\" mean?",
+        "questionFr": "Que veut dire « Cadaalad » ?",
+        "correctAnswer": "Justice, fairness",
+        "options": [
+          "Justice, fairness",
+          "Who taught you?",
+          "Taught",
+          "Strength, force"
+        ],
+        "correctAnswerFr": "Justice",
+        "optionsFr": [
+          "Justice",
+          "Qui t'a appris ?",
+          "A appris",
+          "Force"
+        ],
+        "explain": "\"Cadaalad\" = Justice, fairness.",
+        "explainFr": "« Cadaalad » = Justice."
+      },
+      {
+        "id": "so-k7c3-q5",
+        "type": "multiple-choice",
+        "question": "The fox answers \"Madaxa waraabaha.\" What taught him?",
+        "questionFr": "Le renard répond « Madaxa waraabaha. » Qui lui a appris ?",
+        "correctAnswer": "What happened to the hyena",
+        "options": [
+          "What happened to the hyena",
+          "His teacher",
+          "His mother",
+          "A book"
+        ],
+        "correctAnswerFr": "Ce qui est arrivé à l'hyène",
+        "optionsFr": [
+          "Ce qui est arrivé à l'hyène",
+          "Son enseignant",
+          "Sa mère",
+          "Un livre"
+        ]
+      },
+      {
+        "id": "so-k7c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Yaa ku baray?\" mean?",
+        "questionFr": "Que veut dire « Yaa ku baray? » ?",
+        "correctAnswer": "Who taught you?",
+        "options": [
+          "Who taught you?",
+          "Taught",
+          "Strength, force",
+          "Wisdom, good sense"
+        ],
+        "correctAnswerFr": "Qui t'a appris ?",
+        "optionsFr": [
+          "Qui t'a appris ?",
+          "A appris",
+          "Force",
+          "Sagesse, bon sens"
+        ],
+        "explain": "\"Yaa ku baray?\" = Who taught you?",
+        "explainFr": "« Yaa ku baray? » = Qui t'a appris ?"
+      },
+      {
+        "id": "so-k7c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Baray\" mean?",
+        "questionFr": "Que veut dire « Baray » ?",
+        "correctAnswer": "Taught",
+        "options": [
+          "Wisdom, good sense",
+          "Justice, fairness",
+          "The hyena's head",
+          "Taught"
+        ],
+        "correctAnswerFr": "A appris",
+        "optionsFr": [
+          "Sagesse, bon sens",
+          "Justice",
+          "La tête de l'hyène",
+          "A appris"
+        ],
+        "explain": "\"Baray\" = Taught.",
+        "explainFr": "« Baray » = A appris."
+      },
+      {
+        "id": "so-k7c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Madaxa waraabaha\" mean?",
+        "questionFr": "Que veut dire « Madaxa waraabaha » ?",
+        "correctAnswer": "The hyena's head",
+        "options": [
+          "Justice, fairness",
+          "Wisdom, good sense",
+          "The hyena's head",
+          "Strength, force"
+        ],
+        "correctAnswerFr": "La tête de l'hyène",
+        "optionsFr": [
+          "Justice",
+          "Sagesse, bon sens",
+          "La tête de l'hyène",
+          "Force"
+        ],
+        "explain": "\"Madaxa waraabaha\" = the hyena's head: the fox learned from what happened to the hyena.",
+        "explainFr": "« Madaxa waraabaha » = la tête de l'hyène : le renard a appris de ce qui est arrivé à l'hyène."
+      },
+      {
+        "id": "so-k7c3-q9",
+        "type": "multiple-choice",
+        "question": "The fox is small, but he saves himself with ...?",
+        "questionFr": "Le renard est petit, mais il se sauve avec ... ?",
+        "correctAnswer": "Caqli",
+        "options": [
+          "Caqli",
+          "Xoog",
+          "Durbaan",
+          "Awr"
+        ]
+      },
+      {
+        "id": "so-k7c3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"The hyena's head\" in Somali?",
+        "questionFr": "Comment dit-on « La tête de l'hyène » en somali ?",
+        "correctAnswer": "Madaxa waraabaha",
+        "options": [
+          "Madaxa waraabaha",
+          "Cadaalad",
+          "Caqli",
+          "Baray"
+        ],
+        "explain": "\"Madaxa waraabaha\" = the hyena's head: the fox learned from what happened to the hyena.",
+        "explainFr": "« Madaxa waraabaha » = la tête de l'hyène : le renard a appris de ce qui est arrivé à l'hyène."
+      },
+      {
+        "id": "so-k7c3-q11",
+        "type": "type-answer",
+        "question": "Type \"Wisdom, good sense\" in Somali",
+        "questionFr": "Écris « Sagesse, bon sens » en somali",
+        "correctAnswer": "Caqli",
+        "explain": "\"Caqli\" = Wisdom, good sense.",
+        "explainFr": "« Caqli » = Sagesse, bon sens."
+      },
+      {
+        "id": "so-k7c3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Taught\" in Somali?",
+        "questionFr": "Comment dit-on « A appris » en somali ?",
+        "correctAnswer": "Baray",
+        "options": [
+          "Cadaalad",
+          "Madaxa waraabaha",
+          "Yaa ku baray?",
+          "Baray"
+        ],
+        "explain": "\"Baray\" = Taught.",
+        "explainFr": "« Baray » = A appris."
+      },
+      {
+        "id": "so-k7c3-q13",
+        "type": "multiple-choice",
+        "question": "The lion takes everything because he is strong. What does the tale say about power?",
+        "questionFr": "Le lion prend tout parce qu'il est fort. Que dit le conte du pouvoir ?",
+        "correctAnswer": "The strong often take more than is fair",
+        "options": [
+          "The strong often take more than is fair",
+          "Hyenas are fast",
+          "Camels are bad",
+          "Never go hunting"
+        ],
+        "correctAnswerFr": "Les forts prennent souvent plus que leur juste part",
+        "optionsFr": [
+          "Les forts prennent souvent plus que leur juste part",
+          "Les hyènes sont rapides",
+          "Les chameaux sont méchants",
+          "N'allez jamais chasser"
+        ],
+        "explain": "Somalis tell this tale about power and fairness (cadaalad): watch and learn, like the fox.",
+        "explainFr": "Les Somalis racontent ce conte sur le pouvoir et la justice (cadaalad) : observe et apprends, comme le renard."
+      },
+      {
+        "id": "so-k7c3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Justice, fairness\" in Somali?",
+        "questionFr": "Comment dit-on « Justice » en somali ?",
+        "correctAnswer": "Cadaalad",
+        "options": [
+          "Xoog",
+          "Cadaalad",
+          "Yaa ku baray?",
+          "Caqli"
+        ],
+        "explain": "\"Cadaalad\" = Justice, fairness.",
+        "explainFr": "« Cadaalad » = Justice."
+      },
+      {
+        "id": "so-k7c3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Strength, force\" in Somali?",
+        "questionFr": "Comment dit-on « Force » en somali ?",
+        "correctAnswer": "Xoog",
+        "options": [
+          "Caqli",
+          "Xoog",
+          "Yaa ku baray?",
+          "Cadaalad"
+        ],
+        "explain": "\"Xoog\" = Strength, force.",
+        "explainFr": "« Xoog » = Force."
+      },
+      {
+        "id": "so-k7c3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Who taught you?\" in Somali?",
+        "questionFr": "Comment dit-on « Qui t'a appris ? » en somali ?",
+        "correctAnswer": "Yaa ku baray?",
+        "options": [
+          "Baray",
+          "Cadaalad",
+          "Xoog",
+          "Yaa ku baray?"
+        ],
+        "explain": "\"Yaa ku baray?\" = Who taught you?",
+        "explainFr": "« Yaa ku baray? » = Qui t'a appris ?"
+      },
+      {
+        "id": "so-k7c3-q17",
+        "type": "type-answer",
+        "question": "Type the Somali word for \"wisdom\".",
+        "questionFr": "Écris le mot somali pour « sagesse ».",
+        "correctAnswer": "Caqli"
+      },
+      {
+        "id": "so-k7c3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wisdom, good sense\" in Somali?",
+        "questionFr": "Comment dit-on « Sagesse, bon sens » en somali ?",
+        "correctAnswer": "Caqli",
+        "options": [
+          "Yaa ku baray?",
+          "Caqli",
+          "Xoog",
+          "Madaxa waraabaha"
+        ],
+        "explain": "\"Caqli\" = Wisdom, good sense.",
+        "explainFr": "« Caqli » = Sagesse, bon sens."
+      },
+      {
+        "id": "so-k7c3-q19",
+        "type": "type-answer",
+        "question": "Type \"Justice, fairness\" in Somali",
+        "questionFr": "Écris « Justice » en somali",
+        "correctAnswer": "Cadaalad",
+        "explain": "\"Cadaalad\" = Justice, fairness.",
+        "explainFr": "« Cadaalad » = Justice."
+      },
+      {
+        "id": "so-k7c3-q20",
+        "type": "type-answer",
+        "question": "Type \"Strength, force\" in Somali",
+        "questionFr": "Écris « Force » en somali",
+        "correctAnswer": "Xoog",
+        "explain": "\"Xoog\" = Strength, force.",
+        "explainFr": "« Xoog » = Force."
+      }
+    ]
+  },
+  {
+    "id": "so-k7c-4",
+    "stageId": "somali-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Sheekadii waa dhammaatay: closing and telling your own",
+    "titleFr": "Sheekadii waa dhammaatay : finir et raconter la tienne",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "so-k7c4-q1",
+        "type": "multiple-choice",
+        "question": "Awoowe ends: \"Sheekadii waa dhammaatay.\" What does he say?",
+        "questionFr": "Awoowe finit : « Sheekadii waa dhammaatay. » Que dit-il ?",
+        "correctAnswer": "The story is over",
+        "options": [
+          "The story is over",
+          "Go to sleep now",
+          "Pay for the story",
+          "Forget the story"
+        ],
+        "correctAnswerFr": "L'histoire est finie",
+        "optionsFr": [
+          "L'histoire est finie",
+          "Dormez maintenant",
+          "Payez l'histoire",
+          "Oubliez l'histoire"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Sheekadii waa dhammaatay!",
+          "wave": true
+        }
+      },
+      {
+        "id": "so-k7c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Sheekadii waa dhammaatay\" mean?",
+        "questionFr": "Que veut dire « Sheekadii waa dhammaatay » ?",
+        "correctAnswer": "The story is over",
+        "options": [
+          "Tell us",
+          "Again",
+          "The story is over",
+          "Tell"
+        ],
+        "correctAnswerFr": "L'histoire est finie",
+        "optionsFr": [
+          "Raconte-nous",
+          "Encore",
+          "L'histoire est finie",
+          "Dis, raconte"
+        ],
+        "explain": "\"Sheekadii waa dhammaatay\" = The story is over.",
+        "explainFr": "« Sheekadii waa dhammaatay » = L'histoire est finie."
+      },
+      {
+        "id": "so-k7c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Waa macaan tahay\" mean?",
+        "questionFr": "Que veut dire « Waa macaan tahay » ?",
+        "correctAnswer": "It is sweet, it is lovely",
+        "options": [
+          "It is sweet, it is lovely",
+          "Then, after",
+          "Tell us",
+          "Again"
+        ],
+        "correctAnswerFr": "C'est doux, c'est bon",
+        "optionsFr": [
+          "C'est doux, c'est bon",
+          "Ensuite, après",
+          "Raconte-nous",
+          "Encore"
+        ],
+        "explain": "\"Waa macaan tahay\" = It is sweet, it is lovely.",
+        "explainFr": "« Waa macaan tahay » = C'est doux, c'est bon."
+      },
+      {
+        "id": "so-k7c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Noo sheeg\" mean?",
+        "questionFr": "Que veut dire « Noo sheeg » ?",
+        "correctAnswer": "Tell us",
+        "options": [
+          "Again",
+          "It is sweet, it is lovely",
+          "The story is over",
+          "Tell us"
+        ],
+        "correctAnswerFr": "Raconte-nous",
+        "optionsFr": [
+          "Encore",
+          "C'est doux, c'est bon",
+          "L'histoire est finie",
+          "Raconte-nous"
+        ],
+        "explain": "\"Noo sheeg\" = Tell us.",
+        "explainFr": "« Noo sheeg » = Raconte-nous."
+      },
+      {
+        "id": "so-k7c4-q5",
+        "type": "multiple-choice",
+        "question": "The children loved it: \"Mar kale! Mar kale!\" What do they want?",
+        "questionFr": "Les enfants ont adoré : « Mar kale ! Mar kale ! » Que veulent-ils ?",
+        "correctAnswer": "Again!",
+        "options": [
+          "Again!",
+          "Food!",
+          "Sleep!",
+          "Quiet!"
+        ],
+        "correctAnswerFr": "Encore !",
+        "optionsFr": [
+          "Encore !",
+          "À manger !",
+          "Dormir !",
+          "Silence !"
+        ]
+      },
+      {
+        "id": "so-k7c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Sheeg\" mean?",
+        "questionFr": "Que veut dire « Sheeg » ?",
+        "correctAnswer": "Tell",
+        "options": [
+          "Again",
+          "It is sweet, it is lovely",
+          "Tell",
+          "The story is over"
+        ],
+        "correctAnswerFr": "Dis, raconte",
+        "optionsFr": [
+          "Encore",
+          "C'est doux, c'est bon",
+          "Dis, raconte",
+          "L'histoire est finie"
+        ],
+        "explain": "\"Sheeg\" = Tell.",
+        "explainFr": "« Sheeg » = Dis, raconte."
+      },
+      {
+        "id": "so-k7c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Kadib\" mean?",
+        "questionFr": "Que veut dire « Kadib » ?",
+        "correctAnswer": "Then, after",
+        "options": [
+          "Then, after",
+          "Tell",
+          "Again",
+          "Tell us"
+        ],
+        "correctAnswerFr": "Ensuite, après",
+        "optionsFr": [
+          "Ensuite, après",
+          "Dis, raconte",
+          "Encore",
+          "Raconte-nous"
+        ],
+        "explain": "\"Kadib\" = Then, after.",
+        "explainFr": "« Kadib » = Ensuite, après."
+      },
+      {
+        "id": "so-k7c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Mar kale\" mean?",
+        "questionFr": "Que veut dire « Mar kale » ?",
+        "correctAnswer": "Again",
+        "options": [
+          "Then, after",
+          "The story is over",
+          "Again",
+          "Tell us"
+        ],
+        "correctAnswerFr": "Encore",
+        "optionsFr": [
+          "Ensuite, après",
+          "L'histoire est finie",
+          "Encore",
+          "Raconte-nous"
+        ],
+        "explain": "\"Mar kale\" = Again.",
+        "explainFr": "« Mar kale » = Encore."
+      },
+      {
+        "id": "so-k7c4-q9",
+        "type": "multiple-choice",
+        "question": "Awoowe: \"Hadda adigu, sheeko noo sheeg!\" What should you do?",
+        "questionFr": "Awoowe : « Hadda adigu, sheeko noo sheeg ! » Que dois-tu faire ?",
+        "correctAnswer": "Tell your own story",
+        "options": [
+          "Tell your own story",
+          "Go home",
+          "Eat",
+          "Dance"
+        ],
+        "correctAnswerFr": "Raconter ton histoire",
+        "optionsFr": [
+          "Raconter ton histoire",
+          "Rentrer",
+          "Manger",
+          "Danser"
+        ]
+      },
+      {
+        "id": "so-k7c4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"The story is over\" in Somali?",
+        "questionFr": "Comment dit-on « L'histoire est finie » en somali ?",
+        "correctAnswer": "Sheekadii waa dhammaatay",
+        "options": [
+          "Kadib",
+          "Mar kale",
+          "Sheekadii waa dhammaatay",
+          "Noo sheeg"
+        ],
+        "explain": "\"Sheekadii waa dhammaatay\" = The story is over.",
+        "explainFr": "« Sheekadii waa dhammaatay » = L'histoire est finie."
+      },
+      {
+        "id": "so-k7c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is sweet, it is lovely\" in Somali?",
+        "questionFr": "Comment dit-on « C'est doux, c'est bon » en somali ?",
+        "correctAnswer": "Waa macaan tahay",
+        "options": [
+          "Mar kale",
+          "Noo sheeg",
+          "Sheekadii waa dhammaatay",
+          "Waa macaan tahay"
+        ],
+        "explain": "\"Waa macaan tahay\" = It is sweet, it is lovely.",
+        "explainFr": "« Waa macaan tahay » = C'est doux, c'est bon."
+      },
+      {
+        "id": "so-k7c4-q12",
+        "type": "type-answer",
+        "question": "Type \"The story is over\" in Somali",
+        "questionFr": "Écris « L'histoire est finie » en somali",
+        "correctAnswer": "Sheekadii waa dhammaatay",
+        "explain": "\"Sheekadii waa dhammaatay\" = The story is over.",
+        "explainFr": "« Sheekadii waa dhammaatay » = L'histoire est finie."
+      },
+      {
+        "id": "so-k7c4-q13",
+        "type": "multiple-choice",
+        "question": "How do you start your own tale?",
+        "questionFr": "Comment commences-tu ton conte ?",
+        "correctAnswer": "Sheeko sheeko!",
+        "options": [
+          "Sheeko sheeko!",
+          "Sheekadii waa dhammaatay",
+          "Hambalyo",
+          "Habeen wanaagsan"
+        ]
+      },
+      {
+        "id": "so-k7c4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tell us\" in Somali?",
+        "questionFr": "Comment dit-on « Raconte-nous » en somali ?",
+        "correctAnswer": "Noo sheeg",
+        "options": [
+          "Kadib",
+          "Mar kale",
+          "Sheekadii waa dhammaatay",
+          "Noo sheeg"
+        ],
+        "explain": "\"Noo sheeg\" = Tell us.",
+        "explainFr": "« Noo sheeg » = Raconte-nous."
+      },
+      {
+        "id": "so-k7c4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Then, after\" in Somali?",
+        "questionFr": "Comment dit-on « Ensuite, après » en somali ?",
+        "correctAnswer": "Kadib",
+        "options": [
+          "Noo sheeg",
+          "Waa macaan tahay",
+          "Kadib",
+          "Sheeg"
+        ],
+        "explain": "\"Kadib\" = Then, after.",
+        "explainFr": "« Kadib » = Ensuite, après."
+      },
+      {
+        "id": "so-k7c4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tell\" in Somali?",
+        "questionFr": "Comment dit-on « Dis, raconte » en somali ?",
+        "correctAnswer": "Sheeg",
+        "options": [
+          "Noo sheeg",
+          "Mar kale",
+          "Sheeg",
+          "Waa macaan tahay"
+        ],
+        "explain": "\"Sheeg\" = Tell.",
+        "explainFr": "« Sheeg » = Dis, raconte."
+      },
+      {
+        "id": "so-k7c4-q17",
+        "type": "multiple-choice",
+        "question": "Do what Xasan says: \"Sheekadaadu waa macaan tahay! Ciyaar!\"",
+        "questionFr": "Fais ce que dit Xasan : « Sheekadaadu waa macaan tahay! Ciyaar! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Your story was great: dance!",
+        "explainFr": "Ton histoire était super : danse !",
+        "act": {
+          "scene": "obi",
+          "line": "Sheekadaadu waa macaan tahay! Ciyaar!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "so-k7c4-q18",
+        "type": "type-answer",
+        "question": "Type \"Tell us\" in Somali",
+        "questionFr": "Écris « Raconte-nous » en somali",
+        "correctAnswer": "Noo sheeg",
+        "explain": "\"Noo sheeg\" = Tell us.",
+        "explainFr": "« Noo sheeg » = Raconte-nous."
+      },
+      {
+        "id": "so-k7c4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Again\" in Somali?",
+        "questionFr": "Comment dit-on « Encore » en somali ?",
+        "correctAnswer": "Mar kale",
+        "options": [
+          "Sheeg",
+          "Mar kale",
+          "Noo sheeg",
+          "Kadib"
+        ],
+        "explain": "\"Mar kale\" = Again.",
+        "explainFr": "« Mar kale » = Encore."
+      },
+      {
+        "id": "so-k7c4-q20",
+        "type": "type-answer",
+        "question": "Type \"It is sweet, it is lovely\" in Somali",
+        "questionFr": "Écris « C'est doux, c'est bon » en somali",
+        "correctAnswer": "Waa macaan tahay",
+        "explain": "\"Waa macaan tahay\" = It is sweet, it is lovely.",
+        "explainFr": "« Waa macaan tahay » = C'est doux, c'est bon."
+      }
+    ]
+  },
+  {
+    "id": "so-k7c-5",
+    "stageId": "somali-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the tales chest",
+    "titleFr": "Révision : le coffre des contes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "so-k7c5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Who taught you?\" in Somali?",
+        "questionFr": "Comment dit-on « Qui t'a appris ? » en somali ?",
+        "correctAnswer": "Yaa ku baray?",
+        "options": [
+          "Baray",
+          "Cadaalad",
+          "Xoog",
+          "Yaa ku baray?"
+        ],
+        "explain": "\"Yaa ku baray?\" = Who taught you?",
+        "explainFr": "« Yaa ku baray? » = Qui t'a appris ?"
+      },
+      {
+        "id": "so-k7c5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Share, part\" in Somali?",
+        "questionFr": "Comment dit-on « Part » en somali ?",
+        "correctAnswer": "Qayb",
+        "options": [
+          "Awr",
+          "Qaybi",
+          "Qayb",
+          "Boqor"
+        ],
+        "explain": "\"Qayb\" = Share, part.",
+        "explainFr": "« Qayb » = Part."
+      },
+      {
+        "id": "so-k7c5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Taught\" in Somali?",
+        "questionFr": "Comment dit-on « A appris » en somali ?",
+        "correctAnswer": "Baray",
+        "options": [
+          "Cadaalad",
+          "Madaxa waraabaha",
+          "Yaa ku baray?",
+          "Baray"
+        ],
+        "explain": "\"Baray\" = Taught.",
+        "explainFr": "« Baray » = A appris."
+      },
+      {
+        "id": "so-k7c5-q4",
+        "type": "multiple-choice",
+        "question": "The hyena cuts the camel into equal parts: one for each. How are the parts?",
+        "questionFr": "L'hyène coupe le chameau en parts égales : une pour chacun. Comment sont les parts ?",
+        "correctAnswer": "Siman",
+        "options": [
+          "Siman",
+          "Weyn",
+          "Yar",
+          "Qaali"
+        ],
+        "explain": "\"Siman\" = equal: the hyena gives the king the same as everyone.",
+        "explainFr": "« Siman » = égal : l'hyène donne au roi la même chose qu'à tous."
+      },
+      {
+        "id": "so-k7c5-q5",
+        "type": "multiple-choice",
+        "question": "The fox is small, but he saves himself with ...?",
+        "questionFr": "Le renard est petit, mais il se sauve avec ... ?",
+        "correctAnswer": "Caqli",
+        "options": [
+          "Caqli",
+          "Xoog",
+          "Durbaan",
+          "Awr"
+        ]
+      },
+      {
+        "id": "so-k7c5-q6",
+        "type": "multiple-choice",
+        "question": "Do what Xasan says: \"Sheekadaadu waa macaan tahay! Ciyaar!\"",
+        "questionFr": "Fais ce que dit Xasan : « Sheekadaadu waa macaan tahay! Ciyaar! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Your story was great: dance!",
+        "explainFr": "Ton histoire était super : danse !",
+        "act": {
+          "scene": "obi",
+          "line": "Sheekadaadu waa macaan tahay! Ciyaar!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "so-k7c5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"The story is over\" in Somali?",
+        "questionFr": "Comment dit-on « L'histoire est finie » en somali ?",
+        "correctAnswer": "Sheekadii waa dhammaatay",
+        "options": [
+          "Kadib",
+          "Mar kale",
+          "Sheekadii waa dhammaatay",
+          "Noo sheeg"
+        ],
+        "explain": "\"Sheekadii waa dhammaatay\" = The story is over.",
+        "explainFr": "« Sheekadii waa dhammaatay » = L'histoire est finie."
+      },
+      {
+        "id": "so-k7c5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hunting\" in Somali?",
+        "questionFr": "Comment dit-on « La chasse » en somali ?",
+        "correctAnswer": "Ugaarsi",
+        "options": [
+          "Boqor",
+          "Awr",
+          "Ugaarsi",
+          "Qaybi"
+        ],
+        "explain": "\"Ugaarsi\" = Hunting.",
+        "explainFr": "« Ugaarsi » = La chasse."
+      },
+      {
+        "id": "so-k7c5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Folk tale\" in Somali?",
+        "questionFr": "Comment dit-on « Conte » en somali ?",
+        "correctAnswer": "Sheeko xariir",
+        "options": [
+          "Waraabe",
+          "Libaax",
+          "Dawaco",
+          "Sheeko xariir"
+        ],
+        "explain": "\"Sheeko xariir\" = a folk tale. The teller calls \"Sheeko sheeko!\" and the listeners answer \"Sheeko xariir!\"",
+        "explainFr": "« Sheeko xariir » = un conte. Le conteur lance « Sheeko sheeko ! » et le public répond « Sheeko xariir ! »"
+      },
+      {
+        "id": "so-k7c5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"The hyena's head\" in Somali?",
+        "questionFr": "Comment dit-on « La tête de l'hyène » en somali ?",
+        "correctAnswer": "Madaxa waraabaha",
+        "options": [
+          "Madaxa waraabaha",
+          "Cadaalad",
+          "Caqli",
+          "Baray"
+        ],
+        "explain": "\"Madaxa waraabaha\" = the hyena's head: the fox learned from what happened to the hyena.",
+        "explainFr": "« Madaxa waraabaha » = la tête de l'hyène : le renard a appris de ce qui est arrivé à l'hyène."
+      },
+      {
+        "id": "so-k7c5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Share out, divide\" in Somali?",
+        "questionFr": "Comment dit-on « Partage, divise » en somali ?",
+        "correctAnswer": "Qaybi",
+        "options": [
+          "Siman",
+          "Qaybi",
+          "Boqor",
+          "Awr"
+        ],
+        "explain": "\"Qaybi\" = Share out, divide.",
+        "explainFr": "« Qaybi » = Partage, divise."
+      },
+      {
+        "id": "so-k7c5-q12",
+        "type": "multiple-choice",
+        "question": "Do what Awoowe Nuur says: \"Dhegayso! Fadhiiso.\"",
+        "questionFr": "Fais ce que dit Awoowe Nuur : « Dhegayso! Fadhiiso. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Listen: sit down.",
+        "explainFr": "Écoute : assieds-toi.",
+        "act": {
+          "scene": "obi",
+          "line": "Dhegayso! Fadhiiso.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "so-k7c5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tell us\" in Somali?",
+        "questionFr": "Comment dit-on « Raconte-nous » en somali ?",
+        "correctAnswer": "Noo sheeg",
+        "options": [
+          "Kadib",
+          "Mar kale",
+          "Sheekadii waa dhammaatay",
+          "Noo sheeg"
+        ],
+        "explain": "\"Noo sheeg\" = Tell us.",
+        "explainFr": "« Noo sheeg » = Raconte-nous."
+      },
+      {
+        "id": "so-k7c5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Yaa ku baray?\" mean?",
+        "questionFr": "Que veut dire « Yaa ku baray? » ?",
+        "correctAnswer": "Who taught you?",
+        "options": [
+          "Who taught you?",
+          "Taught",
+          "Strength, force",
+          "Wisdom, good sense"
+        ],
+        "correctAnswerFr": "Qui t'a appris ?",
+        "optionsFr": [
+          "Qui t'a appris ?",
+          "A appris",
+          "Force",
+          "Sagesse, bon sens"
+        ],
+        "explain": "\"Yaa ku baray?\" = Who taught you?",
+        "explainFr": "« Yaa ku baray? » = Qui t'a appris ?"
+      },
+      {
+        "id": "so-k7c5-q15",
+        "type": "multiple-choice",
+        "question": "Show Cabdi the way. Tap the road.",
+        "questionFr": "Montre le chemin à Cabdi. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "The lion walks to the camel: straight down the road!",
+        "explainFr": "Le lion va vers le chameau : tout droit sur la route !",
+        "place": {
+          "kind": "road",
+          "line": "Libaaxu wuxuu u socdaa xagga awrka, toos u soco!"
+        }
+      },
+      {
+        "id": "so-k7c5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Libaax\" mean?",
+        "questionFr": "Que veut dire « Libaax » ?",
+        "correctAnswer": "Lion",
+        "options": [
+          "Hyena",
+          "Fox, jackal",
+          "Story",
+          "Lion"
+        ],
+        "correctAnswerFr": "Lion",
+        "optionsFr": [
+          "Hyène",
+          "Renard, chacal",
+          "Histoire",
+          "Lion"
+        ],
+        "explain": "\"Libaax\" = Lion.",
+        "explainFr": "« Libaax » = Lion."
+      },
+      {
+        "id": "so-k7c5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hyena\" in Somali?",
+        "questionFr": "Comment dit-on « Hyène » en somali ?",
+        "correctAnswer": "Waraabe",
+        "options": [
+          "Sheeko xariir",
+          "Dawaco",
+          "Libaax",
+          "Waraabe"
+        ],
+        "explain": "\"Waraabe\" = the hyena: greedy and foolish in the tales.",
+        "explainFr": "« Waraabe » = l'hyène : gourmande et sotte dans les contes."
+      },
+      {
+        "id": "so-k7c5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Noo sheeg\" mean?",
+        "questionFr": "Que veut dire « Noo sheeg » ?",
+        "correctAnswer": "Tell us",
+        "options": [
+          "Again",
+          "It is sweet, it is lovely",
+          "The story is over",
+          "Tell us"
+        ],
+        "correctAnswerFr": "Raconte-nous",
+        "optionsFr": [
+          "Encore",
+          "C'est doux, c'est bon",
+          "L'histoire est finie",
+          "Raconte-nous"
+        ],
+        "explain": "\"Noo sheeg\" = Tell us.",
+        "explainFr": "« Noo sheeg » = Raconte-nous."
+      },
+      {
+        "id": "so-k7c5-q19",
+        "type": "type-answer",
+        "question": "Type \"Story\" in Somali",
+        "questionFr": "Écris « Histoire » en somali",
+        "correctAnswer": "Sheeko",
+        "explain": "\"Sheeko\" = Story.",
+        "explainFr": "« Sheeko » = Histoire."
+      },
+      {
+        "id": "so-k7c5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Again\" in Somali?",
+        "questionFr": "Comment dit-on « Encore » en somali ?",
+        "correctAnswer": "Mar kale",
+        "options": [
+          "Sheeg",
+          "Mar kale",
+          "Noo sheeg",
+          "Kadib"
+        ],
+        "explain": "\"Mar kale\" = Again.",
+        "explainFr": "« Mar kale » = Encore."
+      }
+    ]
+  },
+  {
+    "id": "so-k7c-6",
+    "stageId": "somali-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Tales in the yard",
+    "titleFr": "Contes dans la cour",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "so-k7c6-q1",
+        "type": "multiple-choice",
+        "question": "After the feast, everyone sits in the yard. Awoowe: \"Dhegaysta!\" What comes?",
+        "questionFr": "Après la fête, tout le monde est dans la cour. Awoowe : « Dhegaysta ! » Que vient-il ?",
+        "correctAnswer": "A story",
+        "options": [
+          "A story",
+          "A meal",
+          "A drum",
+          "A test"
+        ],
+        "correctAnswerFr": "Une histoire",
+        "optionsFr": [
+          "Une histoire",
+          "Un repas",
+          "Un tambour",
+          "Une épreuve"
+        ]
+      },
+      {
+        "id": "so-k7c6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hunting\" in Somali?",
+        "questionFr": "Comment dit-on « La chasse » en somali ?",
+        "correctAnswer": "Ugaarsi",
+        "options": [
+          "Boqor",
+          "Awr",
+          "Ugaarsi",
+          "Qaybi"
+        ],
+        "explain": "\"Ugaarsi\" = Hunting.",
+        "explainFr": "« Ugaarsi » = La chasse."
+      },
+      {
+        "id": "so-k7c6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Strength, force\" in Somali?",
+        "questionFr": "Comment dit-on « Force » en somali ?",
+        "correctAnswer": "Xoog",
+        "options": [
+          "Caqli",
+          "Xoog",
+          "Yaa ku baray?",
+          "Cadaalad"
+        ],
+        "explain": "\"Xoog\" = Strength, force.",
+        "explainFr": "« Xoog » = Force."
+      },
+      {
+        "id": "so-k7c6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Awoowe Nuur says: \"Dhegayso! Fadhiiso.\"",
+        "questionFr": "Fais ce que dit Awoowe Nuur : « Dhegayso! Fadhiiso. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit for the story.",
+        "explainFr": "Assieds-toi pour l'histoire.",
+        "act": {
+          "scene": "obi",
+          "line": "Dhegayso! Fadhiiso.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "so-k7c6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fox, jackal\" in Somali?",
+        "questionFr": "Comment dit-on « Renard, chacal » en somali ?",
+        "correctAnswer": "Dawaco",
+        "options": [
+          "Waraabe",
+          "Sheeko",
+          "Sheeko sheeko",
+          "Dawaco"
+        ],
+        "explain": "\"Dawaco\" = the fox (or jackal): small but clever in the tales.",
+        "explainFr": "« Dawaco » = le renard (ou chacal) : petit mais malin dans les contes."
+      },
+      {
+        "id": "so-k7c6-q6",
+        "type": "multiple-choice",
+        "question": "The children loved it: \"Mar kale! Mar kale!\" What do they want?",
+        "questionFr": "Les enfants ont adoré : « Mar kale ! Mar kale ! » Que veulent-ils ?",
+        "correctAnswer": "Again!",
+        "options": [
+          "Again!",
+          "Food!",
+          "Sleep!",
+          "Quiet!"
+        ],
+        "correctAnswerFr": "Encore !",
+        "optionsFr": [
+          "Encore !",
+          "À manger !",
+          "Dormir !",
+          "Silence !"
+        ]
+      },
+      {
+        "id": "so-k7c6-q7",
+        "type": "multiple-choice",
+        "question": "Awoowe opens the tale. What does he say?",
+        "questionFr": "Awoowe ouvre le conte. Que dit-il ?",
+        "correctAnswer": "Sheeko sheeko!",
+        "options": [
+          "Sheeko sheeko!",
+          "Sheekadii waa dhammaatay",
+          "Si fiican baad u samaysay",
+          "Halkan ayaan ka degayaa"
+        ]
+      },
+      {
+        "id": "so-k7c6-q8",
+        "type": "type-answer",
+        "question": "Type \"Strength, force\" in Somali",
+        "questionFr": "Écris « Force » en somali",
+        "correctAnswer": "Xoog",
+        "explain": "\"Xoog\" = Strength, force.",
+        "explainFr": "« Xoog » = Force."
+      },
+      {
+        "id": "so-k7c6-q9",
+        "type": "multiple-choice",
+        "question": "The hyena cuts the camel into equal parts: one for each. How are the parts?",
+        "questionFr": "L'hyène coupe le chameau en parts égales : une pour chacun. Comment sont les parts ?",
+        "correctAnswer": "Siman",
+        "options": [
+          "Siman",
+          "Weyn",
+          "Yar",
+          "Qaali"
+        ],
+        "explain": "\"Siman\" = equal: the hyena gives the king the same as everyone.",
+        "explainFr": "« Siman » = égal : l'hyène donne au roi la même chose qu'à tous."
+      },
+      {
+        "id": "so-k7c6-q10",
+        "type": "multiple-choice",
+        "question": "In the tale, why does the lion strike the hyena?",
+        "questionFr": "Dans le conte, pourquoi le lion frappe-t-il l'hyène ?",
+        "correctAnswer": "The hyena gave the king only an equal share",
+        "options": [
+          "The hyena gave the king only an equal share",
+          "The hyena ate the camel",
+          "The hyena sang badly",
+          "The hyena was late"
+        ],
+        "correctAnswerFr": "L'hyène n'a donné au roi qu'une part égale",
+        "optionsFr": [
+          "L'hyène n'a donné au roi qu'une part égale",
+          "L'hyène a mangé le chameau",
+          "L'hyène a mal chanté",
+          "L'hyène était en retard"
+        ]
+      },
+      {
+        "id": "so-k7c6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Waraabe\" mean?",
+        "questionFr": "Que veut dire « Waraabe » ?",
+        "correctAnswer": "Hyena",
+        "options": [
+          "Hyena",
+          "Story",
+          "Folk tale",
+          "A story, a story! (the opening call)"
+        ],
+        "correctAnswerFr": "Hyène",
+        "optionsFr": [
+          "Hyène",
+          "Histoire",
+          "Conte",
+          "Une histoire, une histoire ! (appel d'ouverture)"
+        ],
+        "explain": "\"Waraabe\" = the hyena: greedy and foolish in the tales.",
+        "explainFr": "« Waraabe » = l'hyène : gourmande et sotte dans les contes."
+      },
+      {
+        "id": "so-k7c6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Yaa ku baray?\" mean?",
+        "questionFr": "Que veut dire « Yaa ku baray? » ?",
+        "correctAnswer": "Who taught you?",
+        "options": [
+          "Who taught you?",
+          "Taught",
+          "Strength, force",
+          "Wisdom, good sense"
+        ],
+        "correctAnswerFr": "Qui t'a appris ?",
+        "optionsFr": [
+          "Qui t'a appris ?",
+          "A appris",
+          "Force",
+          "Sagesse, bon sens"
+        ],
+        "explain": "\"Yaa ku baray?\" = Who taught you?",
+        "explainFr": "« Yaa ku baray? » = Qui t'a appris ?"
+      },
+      {
+        "id": "so-k7c6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Hodan says: \"Kolayga qaad, martida u gee.\"",
+        "questionFr": "Fais ce que dit Hodan : « Kolayga qaad, martida u gee. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Carry the basket to the guests.",
+        "explainFr": "Porte le panier aux invités.",
+        "act": {
+          "scene": "obi",
+          "line": "Kolayga qaad, martida u gee.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "so-k7c6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Taught\" in Somali?",
+        "questionFr": "Comment dit-on « A appris » en somali ?",
+        "correctAnswer": "Baray",
+        "options": [
+          "Cadaalad",
+          "Madaxa waraabaha",
+          "Yaa ku baray?",
+          "Baray"
+        ],
+        "explain": "\"Baray\" = Taught.",
+        "explainFr": "« Baray » = A appris."
+      },
+      {
+        "id": "so-k7c6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wisdom, good sense\" in Somali?",
+        "questionFr": "Comment dit-on « Sagesse, bon sens » en somali ?",
+        "correctAnswer": "Caqli",
+        "options": [
+          "Yaa ku baray?",
+          "Caqli",
+          "Xoog",
+          "Madaxa waraabaha"
+        ],
+        "explain": "\"Caqli\" = Wisdom, good sense.",
+        "explainFr": "« Caqli » = Sagesse, bon sens."
+      },
+      {
+        "id": "so-k7c6-q16",
+        "type": "multiple-choice",
+        "question": "Awoowe closes the tale. What does he say?",
+        "questionFr": "Awoowe termine le conte. Que dit-il ?",
+        "correctAnswer": "Sheekadii waa dhammaatay",
+        "options": [
+          "Sheekadii waa dhammaatay",
+          "Sheeko sheeko",
+          "Noo sheeg",
+          "Dhegayso"
+        ]
+      },
+      {
+        "id": "so-k7c6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Sheeg\" mean?",
+        "questionFr": "Que veut dire « Sheeg » ?",
+        "correctAnswer": "Tell",
+        "options": [
+          "Again",
+          "It is sweet, it is lovely",
+          "Tell",
+          "The story is over"
+        ],
+        "correctAnswerFr": "Dis, raconte",
+        "optionsFr": [
+          "Encore",
+          "C'est doux, c'est bon",
+          "Dis, raconte",
+          "L'histoire est finie"
+        ],
+        "explain": "\"Sheeg\" = Tell.",
+        "explainFr": "« Sheeg » = Dis, raconte."
+      },
+      {
+        "id": "so-k7c6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hyena\" in Somali?",
+        "questionFr": "Comment dit-on « Hyène » en somali ?",
+        "correctAnswer": "Waraabe",
+        "options": [
+          "Sheeko xariir",
+          "Dawaco",
+          "Libaax",
+          "Waraabe"
+        ],
+        "explain": "\"Waraabe\" = the hyena: greedy and foolish in the tales.",
+        "explainFr": "« Waraabe » = l'hyène : gourmande et sotte dans les contes."
+      },
+      {
+        "id": "so-k7c6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Justice, fairness\" in Somali?",
+        "questionFr": "Comment dit-on « Justice » en somali ?",
+        "correctAnswer": "Cadaalad",
+        "options": [
+          "Xoog",
+          "Cadaalad",
+          "Yaa ku baray?",
+          "Caqli"
+        ],
+        "explain": "\"Cadaalad\" = Justice, fairness.",
+        "explainFr": "« Cadaalad » = Justice."
+      },
+      {
+        "id": "so-k7c6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Madaxa waraabaha\" mean?",
+        "questionFr": "Que veut dire « Madaxa waraabaha » ?",
+        "correctAnswer": "The hyena's head",
+        "options": [
+          "Justice, fairness",
+          "Wisdom, good sense",
+          "The hyena's head",
+          "Strength, force"
+        ],
+        "correctAnswerFr": "La tête de l'hyène",
+        "optionsFr": [
+          "Justice",
+          "Sagesse, bon sens",
+          "La tête de l'hyène",
+          "Force"
+        ],
+        "explain": "\"Madaxa waraabaha\" = the hyena's head: the fox learned from what happened to the hyena.",
+        "explainFr": "« Madaxa waraabaha » = la tête de l'hyène : le renard a appris de ce qui est arrivé à l'hyène."
+      }
+    ]
+  },
+  {
+    "id": "so-k7c-7",
+    "stageId": "somali-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The tale test",
+    "titleFr": "L'épreuve des contes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "so-k7c7-q1",
+        "type": "multiple-choice",
+        "question": "The tale test. Who taught the fox to give the lion the biggest share?",
+        "questionFr": "L'épreuve des contes. Qui a appris au renard à donner la plus grosse part au lion ?",
+        "correctAnswer": "The hyena's head (what happened to the hyena)",
+        "options": [
+          "The hyena's head (what happened to the hyena)",
+          "The camel",
+          "His teacher",
+          "The king"
+        ],
+        "correctAnswerFr": "La tête de l'hyène (ce qui est arrivé à l'hyène)",
+        "optionsFr": [
+          "La tête de l'hyène (ce qui est arrivé à l'hyène)",
+          "Le chameau",
+          "Son enseignant",
+          "Le roi"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Yaa dawacada baray?"
+        }
+      },
+      {
+        "id": "so-k7c7-m1",
+        "type": "multiple-choice",
+        "question": "Do what Awoowe Nuur says: \"Dhegayso! Fadhiiso.\"",
+        "questionFr": "Fais ce que dit Awoowe Nuur : « Dhegayso! Fadhiiso. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit for the story.",
+        "explainFr": "Assieds-toi pour l'histoire.",
+        "act": {
+          "scene": "obi",
+          "line": "Dhegayso! Fadhiiso.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "so-k7c7-m2",
+        "type": "multiple-choice",
+        "question": "The fox is small, but he saves himself with ...?",
+        "questionFr": "Le renard est petit, mais il se sauve avec ... ?",
+        "correctAnswer": "Caqli",
+        "options": [
+          "Caqli",
+          "Xoog",
+          "Durbaan",
+          "Awr"
+        ]
+      },
+      {
+        "id": "so-k7c7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Qayb\" mean?",
+        "questionFr": "Que veut dire « Qayb » ?",
+        "correctAnswer": "Share, part",
+        "options": [
+          "Share, part",
+          "Camel (male)",
+          "Equal",
+          "King"
+        ],
+        "correctAnswerFr": "Part",
+        "optionsFr": [
+          "Part",
+          "Chameau (mâle)",
+          "Égal",
+          "Roi"
+        ],
+        "explain": "\"Qayb\" = Share, part.",
+        "explainFr": "« Qayb » = Part."
+      },
+      {
+        "id": "so-k7c7-m4",
+        "type": "type-answer",
+        "question": "Type \"Folk tale\" in Somali",
+        "questionFr": "Écris « Conte » en somali",
+        "correctAnswer": "Sheeko xariir",
+        "explain": "\"Sheeko xariir\" = a folk tale. The teller calls \"Sheeko sheeko!\" and the listeners answer \"Sheeko xariir!\"",
+        "explainFr": "« Sheeko xariir » = un conte. Le conteur lance « Sheeko sheeko ! » et le public répond « Sheeko xariir ! »"
+      },
+      {
+        "id": "so-k7c7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is sweet, it is lovely\" in Somali?",
+        "questionFr": "Comment dit-on « C'est doux, c'est bon » en somali ?",
+        "correctAnswer": "Waa macaan tahay",
+        "options": [
+          "Mar kale",
+          "Noo sheeg",
+          "Sheekadii waa dhammaatay",
+          "Waa macaan tahay"
+        ],
+        "explain": "\"Waa macaan tahay\" = It is sweet, it is lovely.",
+        "explainFr": "« Waa macaan tahay » = C'est doux, c'est bon."
+      },
+      {
+        "id": "so-k7c7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Share out, divide\" in Somali?",
+        "questionFr": "Comment dit-on « Partage, divise » en somali ?",
+        "correctAnswer": "Qaybi",
+        "options": [
+          "Siman",
+          "Qaybi",
+          "Boqor",
+          "Awr"
+        ],
+        "explain": "\"Qaybi\" = Share out, divide.",
+        "explainFr": "« Qaybi » = Partage, divise."
+      },
+      {
+        "id": "so-k7c7-m7",
+        "type": "type-answer",
+        "question": "Type \"It is sweet, it is lovely\" in Somali",
+        "questionFr": "Écris « C'est doux, c'est bon » en somali",
+        "correctAnswer": "Waa macaan tahay",
+        "explain": "\"Waa macaan tahay\" = It is sweet, it is lovely.",
+        "explainFr": "« Waa macaan tahay » = C'est doux, c'est bon."
+      },
+      {
+        "id": "so-k7c7-m8",
+        "type": "multiple-choice",
+        "question": "The lion takes everything because he is strong. What does the tale say about power?",
+        "questionFr": "Le lion prend tout parce qu'il est fort. Que dit le conte du pouvoir ?",
+        "correctAnswer": "The strong often take more than is fair",
+        "options": [
+          "The strong often take more than is fair",
+          "Hyenas are fast",
+          "Camels are bad",
+          "Never go hunting"
+        ],
+        "correctAnswerFr": "Les forts prennent souvent plus que leur juste part",
+        "optionsFr": [
+          "Les forts prennent souvent plus que leur juste part",
+          "Les hyènes sont rapides",
+          "Les chameaux sont méchants",
+          "N'allez jamais chasser"
+        ],
+        "explain": "Somalis tell this tale about power and fairness (cadaalad): watch and learn, like the fox.",
+        "explainFr": "Les Somalis racontent ce conte sur le pouvoir et la justice (cadaalad) : observe et apprends, comme le renard."
+      },
+      {
+        "id": "so-k7c7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Boqor\" mean?",
+        "questionFr": "Que veut dire « Boqor » ?",
+        "correctAnswer": "King",
+        "options": [
+          "Equal",
+          "Hunting",
+          "King",
+          "Share, part"
+        ],
+        "correctAnswerFr": "Roi",
+        "optionsFr": [
+          "Égal",
+          "La chasse",
+          "Roi",
+          "Part"
+        ],
+        "explain": "\"Boqor\" = King.",
+        "explainFr": "« Boqor » = Roi."
+      },
+      {
+        "id": "so-k7c7-m10",
+        "type": "type-answer",
+        "question": "Type \"Hunting\" in Somali",
+        "questionFr": "Écris « La chasse » en somali",
+        "correctAnswer": "Ugaarsi",
+        "explain": "\"Ugaarsi\" = Hunting.",
+        "explainFr": "« Ugaarsi » = La chasse."
+      },
+      {
+        "id": "so-k7c7-m11",
+        "type": "multiple-choice",
+        "question": "Do what Hodan says: \"Kolayga qaad, martida u gee.\"",
+        "questionFr": "Fais ce que dit Hodan : « Kolayga qaad, martida u gee. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Carry the basket to the guests.",
+        "explainFr": "Porte le panier aux invités.",
+        "act": {
+          "scene": "obi",
+          "line": "Kolayga qaad, martida u gee.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "so-k7c7-m12",
+        "type": "type-answer",
+        "question": "Type \"Justice, fairness\" in Somali",
+        "questionFr": "Écris « Justice » en somali",
+        "correctAnswer": "Cadaalad",
+        "explain": "\"Cadaalad\" = Justice, fairness.",
+        "explainFr": "« Cadaalad » = Justice."
+      },
+      {
+        "id": "so-k7c7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Sheekadii waa dhammaatay\" mean?",
+        "questionFr": "Que veut dire « Sheekadii waa dhammaatay » ?",
+        "correctAnswer": "The story is over",
+        "options": [
+          "Tell us",
+          "Again",
+          "The story is over",
+          "Tell"
+        ],
+        "correctAnswerFr": "L'histoire est finie",
+        "optionsFr": [
+          "Raconte-nous",
+          "Encore",
+          "L'histoire est finie",
+          "Dis, raconte"
+        ],
+        "explain": "\"Sheekadii waa dhammaatay\" = The story is over.",
+        "explainFr": "« Sheekadii waa dhammaatay » = L'histoire est finie."
+      },
+      {
+        "id": "so-k7c7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Story\" in Somali?",
+        "questionFr": "Comment dit-on « Histoire » en somali ?",
+        "correctAnswer": "Sheeko",
+        "options": [
+          "Waraabe",
+          "Sheeko",
+          "Sheeko sheeko",
+          "Sheeko xariir"
+        ],
+        "explain": "\"Sheeko\" = Story.",
+        "explainFr": "« Sheeko » = Histoire."
+      },
+      {
+        "id": "so-k7c7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Sheeko xariir\" mean?",
+        "questionFr": "Que veut dire « Sheeko xariir » ?",
+        "correctAnswer": "Folk tale",
+        "options": [
+          "A story, a story! (the opening call)",
+          "Folk tale",
+          "Story",
+          "Lion"
+        ],
+        "correctAnswerFr": "Conte",
+        "optionsFr": [
+          "Une histoire, une histoire ! (appel d'ouverture)",
+          "Conte",
+          "Histoire",
+          "Lion"
+        ],
+        "explain": "\"Sheeko xariir\" = a folk tale. The teller calls \"Sheeko sheeko!\" and the listeners answer \"Sheeko xariir!\"",
+        "explainFr": "« Sheeko xariir » = un conte. Le conteur lance « Sheeko sheeko ! » et le public répond « Sheeko xariir ! »"
+      },
+      {
+        "id": "so-k7c7-m16",
+        "type": "multiple-choice",
+        "question": "How do you start your own tale?",
+        "questionFr": "Comment commences-tu ton conte ?",
+        "correctAnswer": "Sheeko sheeko!",
+        "options": [
+          "Sheeko sheeko!",
+          "Sheekadii waa dhammaatay",
+          "Hambalyo",
+          "Habeen wanaagsan"
+        ]
+      },
+      {
+        "id": "so-k7c7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Libaax\" mean?",
+        "questionFr": "Que veut dire « Libaax » ?",
+        "correctAnswer": "Lion",
+        "options": [
+          "Hyena",
+          "Fox, jackal",
+          "Story",
+          "Lion"
+        ],
+        "correctAnswerFr": "Lion",
+        "optionsFr": [
+          "Hyène",
+          "Renard, chacal",
+          "Histoire",
+          "Lion"
+        ],
+        "explain": "\"Libaax\" = Lion.",
+        "explainFr": "« Libaax » = Lion."
+      },
+      {
+        "id": "so-k7c7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wisdom, good sense\" in Somali?",
+        "questionFr": "Comment dit-on « Sagesse, bon sens » en somali ?",
+        "correctAnswer": "Caqli",
+        "options": [
+          "Yaa ku baray?",
+          "Caqli",
+          "Xoog",
+          "Madaxa waraabaha"
+        ],
+        "explain": "\"Caqli\" = Wisdom, good sense.",
+        "explainFr": "« Caqli » = Sagesse, bon sens."
+      },
+      {
+        "id": "so-k7c7-q20",
+        "type": "multiple-choice",
+        "question": "Awoowe: \"Sheekada waad taqaannaa!\" What does he say?",
+        "questionFr": "Awoowe : « Sheekada waad taqaannaa ! » Que dit-il ?",
+        "correctAnswer": "You know the story!",
+        "options": [
+          "You know the story!",
+          "You are a fox!",
+          "You are a drummer!",
+          "You are a cook!"
+        ],
+        "correctAnswerFr": "Tu connais l'histoire !",
+        "optionsFr": [
+          "Tu connais l'histoire !",
+          "Tu es un renard !",
+          "Tu es un tambourineur !",
+          "Tu es un cuisinier !"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Sheekada waad taqaannaa!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-7
   // <<< new course end
   // Stage 1, Mission 1: Greetings
-  {
-    id: 'so-vocab-1-1',
-    stageId: 'somali-stage-1',
-    lessonNumber: 1,
-    type: 'vocabulary',
-    title: 'Basic Greetings',
-    titleFr: 'Salutations de base',
-    xpReward: 10,
-    exercises: [
-      {
-        id: 'so-v1-1-1',
-        type: 'multiple-choice',
-        question: 'How do you say "Hello" in Somali?',
-        questionFr: 'Comment dit-on "Bonjour" en Somali?',
-        correctAnswer: 'Salaan',
-        correctAnswerFr: 'Salaan',
-        options: ['Salaan', 'Nabadgelyo', 'Mahadsanid', 'Fadlan']
-      },
-      {
-        id: 'so-v1-1-2',
-        type: 'multiple-choice',
-        question: 'What does "Salaan" mean?',
-        questionFr: 'Que signifie "Salaan"?',
-        correctAnswer: 'Hello',
-        correctAnswerFr: 'Bonjour',
-        options: ['Hello', 'Goodbye', 'Thank you', 'Please'],
-        optionsFr: ['Bonjour', 'Au revoir', 'Merci', 'S\'il vous plaît']
-      },
-      {
-        id: 'so-v1-1-3',
-        type: 'type-answer',
-        question: 'Type the Somali word for "Goodbye"',
-        questionFr: 'Tapez le mot Somali pour "Au revoir"',
-        correctAnswer: 'Nabadgelyo',
-        correctAnswerFr: 'Nabadgelyo'
-      },
-      {
-        id: 'so-v1-1-4',
-        type: 'multiple-choice',
-        question: 'What is "Good morning" in Somali?',
-        questionFr: 'Comment dit-on "Bonjour" (matin) en Somali?',
-        correctAnswer: 'Subax wanaagsan',
-        correctAnswerFr: 'Subax wanaagsan',
-        options: ['Subax wanaagsan', 'Galab wanaagsan', 'Habeen wanaagsan', 'Salaan']
-      },
-      {
-        id: 'so-v1-1-5',
-        type: 'multiple-choice',
-        question: '"Sidee tahay?" means:',
-        questionFr: '"Sidee tahay?" signifie:',
-        correctAnswer: 'How are you?',
-        correctAnswerFr: 'Comment allez-vous?',
-        options: ['Hello', 'How are you?', 'Thank you', 'Goodbye'],
-        optionsFr: ['Bonjour', 'Comment allez-vous?', 'Merci', 'Au revoir']
-      },
-      {
-        id: 'so-v1-1-6',
-        type: 'type-answer',
-        question: 'Type "Thank you" in Somali',
-        questionFr: 'Tapez "Merci" en Somali',
-        correctAnswer: 'Mahadsanid',
-        correctAnswerFr: 'Mahadsanid'
-      },
-      {
-        id: 'so-v1-1-7',
-        type: 'multiple-choice',
-        question: 'What is "Please" in Somali?',
-        questionFr: 'Comment dit-on "S\'il vous plaît" en Somali?',
-        correctAnswer: 'Fadlan',
-        correctAnswerFr: 'Fadlan',
-        options: ['Fadlan', 'Mahadsanid', 'Nabadgelyo', 'Salaan']
-      },
-      {
-        id: 'so-v1-1-8',
-        type: 'multiple-choice',
-        question: 'How do you respond to "Sidee tahay?"?',
-        questionFr: 'Comment répondez-vous à "Sidee tahay?"?',
-        correctAnswer: 'Waan fiicanahay',
-        correctAnswerFr: 'Waan fiicanahay',
-        options: ['Waan fiicanahay', 'Salaan', 'Nabadgelyo', 'Mahadsanid']
-      },
-      {
-        id: 'so-v1-1-9',
-        type: 'type-answer',
-        question: 'Type "Excuse me" in Somali',
-        questionFr: 'Tapez "Excusez-moi" en Somali',
-        correctAnswer: 'Iga raali ahow',
-        correctAnswerFr: 'Iga raali ahow'
-      },
-      {
-        id: 'so-v1-1-10',
-        type: 'multiple-choice',
-        question: 'What is "Sorry" in Somali?',
-        questionFr: 'Comment dit-on "Désolé" en Somali?',
-        correctAnswer: 'Waan ka xumahay',
-        correctAnswerFr: 'Waan ka xumahay',
-        options: ['Waan ka xumahay', 'Mahadsanid', 'Fadlan', 'Nabadgelyo']
-      },
-      {
-        id: 'so-v1-1-11',
-        type: 'multiple-choice',
-        question: 'How do you say "Nice to meet you" in Somali?',
-        questionFr: 'Comment dit-on "Ravi de vous rencontrer" en Somali?',
-        correctAnswer: 'Waan ku faraxsanahay inaan ku barto',
-        correctAnswerFr: 'Waan ku faraxsanahay inaan ku barto',
-        options: ['Waan ku faraxsanahay inaan ku barto', 'Sidee tahay?', 'Salaan', 'Nabadgelyo']
-      },
-      {
-        id: 'so-v1-1-12',
-        type: 'type-answer',
-        question: 'Type "See you later" in Somali',
-        questionFr: 'Tapez "À bientôt" en Somali',
-        correctAnswer: 'Is arag dambe',
-        correctAnswerFr: 'Is arag dambe'
-      },
-      {
-        id: 'so-v1-1-13',
-        type: 'multiple-choice',
-        question: 'What is "You\'re welcome" in Somali?',
-        questionFr: 'Comment dit-on "De rien" en Somali?',
-        correctAnswer: 'Adiga ayaa mudan',
-        correctAnswerFr: 'Adiga ayaa mudan',
-        options: ['Adiga ayaa mudan', 'Fadlan', 'Raali ahaan', 'Salaan']
-      },
-      {
-        id: 'so-v1-1-14',
-        type: 'multiple-choice',
-        question: 'How do you say "Good evening" in Somali?',
-        questionFr: 'Comment dit-on "Bonsoir" en Somali?',
-        correctAnswer: 'Fiid wanaagsan',
-        correctAnswerFr: 'Fiid wanaagsan',
-        options: ['Fiid wanaagsan', 'Subax wanaagsan', 'Habeen wanaagsan', 'Salaan']
-      },
-      {
-        id: 'so-v1-1-15',
-        type: 'type-answer',
-        question: 'Type "Good night" in Somali',
-        questionFr: 'Tapez "Bonne nuit" en Somali',
-        correctAnswer: 'Habeen wanaagsan',
-        correctAnswerFr: 'Habeen wanaagsan'
-      },
-      {
-        id: 'so-v1-1-16',
-        type: 'multiple-choice',
-        question: 'What is "Yes" in Somali?',
-        questionFr: 'Comment dit-on "Oui" en Somali?',
-        correctAnswer: 'Haa',
-        correctAnswerFr: 'Haa',
-        options: ['Haa', 'Maya', 'Mahadsanid', 'Salaan']
-      },
-      {
-        id: 'so-v1-1-17',
-        type: 'multiple-choice',
-        question: 'How do you say "No" in Somali?',
-        questionFr: 'Comment dit-on "Non" en Somali?',
-        correctAnswer: 'Maya',
-        correctAnswerFr: 'Maya',
-        options: ['Maya', 'Haa', 'Nabadgelyo', 'Fadlan']
-      },
-      {
-        id: 'so-v1-1-18',
-        type: 'type-answer',
-        question: 'Type "Maybe" in Somali',
-        questionFr: 'Tapez "Peut-être" en Somali',
-        correctAnswer: 'Laga yaabaa',
-        correctAnswerFr: 'Laga yaabaa'
-      },
-      {
-        id: 'so-v1-1-19',
-        type: 'multiple-choice',
-        question: 'What is "I don\'t understand" in Somali?',
-        questionFr: 'Comment dit-on "Je ne comprends pas" en Somali?',
-        correctAnswer: 'Ma fahmin',
-        correctAnswerFr: 'Ma fahmin',
-        options: ['Ma fahmin', 'Mahadsanid', 'Nabadgelyo', 'Raali ahaan']
-      },
-      {
-        id: 'so-v1-1-20',
-        type: 'multiple-choice',
-        question: 'How do you say "I don\'t know" in Somali?',
-        questionFr: 'Comment dit-on "Je ne sais pas" en Somali?',
-        correctAnswer: 'Ma aqaan',
-        correctAnswerFr: 'Ma aqaan',
-        options: ['Ma aqaan', 'Mahadsanid', 'Nabadgelyo', 'Raali ahaan']
-      }
-    ]
-  },
   // Stage 1, Mission 2: Common Phrases
-  {
-    id: 'so-vocab-1-2',
-    stageId: 'somali-stage-1',
-    lessonNumber: 2,
-    type: 'vocabulary',
-    title: 'Common Phrases',
-    titleFr: 'Phrases courantes',
-    xpReward: 10,
-    exercises: [
-      {
-        id: 'so-v1-2-1',
-        type: 'multiple-choice',
-        question: 'How do you say "What is your name?" in Somali?',
-        questionFr: 'Comment dit-on "Comment vous appelez-vous?" en Somali?',
-        correctAnswer: 'Magacaagu waa maxay?',
-        correctAnswerFr: 'Magacaagu waa maxay?',
-        options: ['Magacaagu waa maxay?', 'Mahadsanid maxay?', 'Nabadgelyo maxay?', 'Fadlan maxay?']
-      },
-      {
-        id: 'so-v1-2-2',
-        type: 'type-answer',
-        question: 'Type "My name is..." in Somali',
-        questionFr: 'Tapez "Je m\'appelle..." en Somali',
-        correctAnswer: 'Magacaygu waa...',
-        correctAnswerFr: 'Magacaygu waa...'
-      },
-      {
-        id: 'so-v1-2-3',
-        type: 'multiple-choice',
-        question: 'What is "Where are you from?" in Somali?',
-        questionFr: 'Comment dit-on "D\'où venez-vous?" en Somali?',
-        correctAnswer: 'Halkee ka timid?',
-        correctAnswerFr: 'Halkee ka timid?',
-        options: ['Halkee ka timid?', 'Mahadsanid ka timid?', 'Nabadgelyo ka timid?', 'Fadlan ka timid?']
-      },
-      {
-        id: 'so-v1-2-4',
-        type: 'type-answer',
-        question: 'Type "I am from..." in Somali',
-        questionFr: 'Tapez "Je viens de..." en Somali',
-        correctAnswer: 'Waxaan ka imid...',
-        correctAnswerFr: 'Waxaan ka imid...'
-      },
-      {
-        id: 'so-v1-2-5',
-        type: 'multiple-choice',
-        question: 'How do you say "How old are you?" in Somali?',
-        questionFr: 'Comment dit-on "Quel âge avez-vous?" en Somali?',
-        correctAnswer: 'Imisa jir ayaad tahay?',
-        correctAnswerFr: 'Imisa jir ayaad tahay?',
-        options: ['Imisa jir ayaad tahay?', 'Mahadsanid jir?', 'Nabadgelyo jir?', 'Fadlan jir?']
-      },
-      {
-        id: 'so-v1-2-6',
-        type: 'type-answer',
-        question: 'Type "I am ... years old" in Somali',
-        questionFr: 'Tapez "J\'ai ... ans" en Somali',
-        correctAnswer: 'Waxaan ahay ... jir',
-        correctAnswerFr: 'Waxaan ahay ... jir'
-      },
-      {
-        id: 'so-v1-2-7',
-        type: 'multiple-choice',
-        question: 'What is "Where do you live?" in Somali?',
-        questionFr: 'Comment dit-on "Où habitez-vous?" en Somali?',
-        correctAnswer: 'Halkee ku nooshahay?',
-        correctAnswerFr: 'Halkee ku nooshahay?',
-        options: ['Halkee ku nooshahay?', 'Mahadsanid ku nooshahay?', 'Nabadgelyo ku nooshahay?', 'Fadlan ku nooshahay?']
-      },
-      {
-        id: 'so-v1-2-8',
-        type: 'type-answer',
-        question: 'Type "I live in..." in Somali',
-        questionFr: 'Tapez "J\'habite à..." en Somali',
-        correctAnswer: 'Waxaan ku noolahay...',
-        correctAnswerFr: 'Waxaan ku noolahay...'
-      },
-      {
-        id: 'so-v1-2-9',
-        type: 'multiple-choice',
-        question: 'How do you say "What do you do?" in Somali?',
-        questionFr: 'Comment dit-on "Que faites-vous?" en Somali?',
-        correctAnswer: 'Maxaad samaysaa?',
-        correctAnswerFr: 'Maxaad samaysaa?',
-        options: ['Maxaad samaysaa?', 'Mahadsanid samaysaa?', 'Nabadgelyo samaysaa?', 'Fadlan samaysaa?']
-      },
-      {
-        id: 'so-v1-2-10',
-        type: 'type-answer',
-        question: 'Type "I am a student" in Somali',
-        questionFr: 'Tapez "Je suis étudiant" en Somali',
-        correctAnswer: 'Waxaan ahay arday',
-        correctAnswerFr: 'Waxaan ahay arday'
-      },
-      {
-        id: 'so-v1-2-11',
-        type: 'multiple-choice',
-        question: 'What is "I am learning Somali" in Somali?',
-        questionFr: 'Comment dit-on "J\'apprends le Somali" en Somali?',
-        correctAnswer: 'Waxaan baranayaa Soomaali',
-        correctAnswerFr: 'Waxaan baranayaa Soomaali',
-        options: ['Waxaan baranayaa Soomaali', 'Mahadsanid Soomaali', 'Nabadgelyo Soomaali', 'Fadlan Soomaali']
-      },
-      {
-        id: 'so-v1-2-12',
-        type: 'type-answer',
-        question: 'Type "I speak a little Somali" in Somali',
-        questionFr: 'Tapez "Je parle un peu Somali" en Somali',
-        correctAnswer: 'Waxaan ku hadlaa Soomaali yar',
-        correctAnswerFr: 'Waxaan ku hadlaa Soomaali yar'
-      },
-      {
-        id: 'so-v1-2-13',
-        type: 'multiple-choice',
-        question: 'How do you say "I don\'t speak Somali well" in Somali?',
-        questionFr: 'Comment dit-on "Je ne parle pas bien Somali" en Somali?',
-        correctAnswer: 'Ma ku hadli karo Soomaali si fiican',
-        correctAnswerFr: 'Ma ku hadli karo Soomaali si fiican',
-        options: ['Ma ku hadli karo Soomaali si fiican', 'Mahadsanid Soomaali', 'Nabadgelyo Soomaali', 'Fadlan Soomaali']
-      },
-      {
-        id: 'so-v1-2-14',
-        type: 'type-answer',
-        question: 'Type "Can you help me?" in Somali',
-        questionFr: 'Tapez "Pouvez-vous m\'aider?" en Somali',
-        correctAnswer: 'Ma i caawin kartaa?',
-        correctAnswerFr: 'Ma i caawin kartaa?'
-      },
-      {
-        id: 'so-v1-2-15',
-        type: 'multiple-choice',
-        question: 'What is "Of course" in Somali?',
-        questionFr: 'Comment dit-on "Bien sûr" en Somali?',
-        correctAnswer: 'Hubaal',
-        correctAnswerFr: 'Hubaal',
-        options: ['Hubaal', 'Maya', 'Mahadsanid', 'Fadlan']
-      },
-      {
-        id: 'so-v1-2-16',
-        type: 'multiple-choice',
-        question: 'How do you say "I need help" in Somali?',
-        questionFr: 'Comment dit-on "J\'ai besoin d\'aide" en Somali?',
-        correctAnswer: 'Waxaan u baahanahay caawimaad',
-        correctAnswerFr: 'Waxaan u baahanahay caawimaad',
-        options: ['Waxaan u baahanahay caawimaad', 'Mahadsanid caawimaad', 'Nabadgelyo caawimaad', 'Fadlan caawimaad']
-      },
-      {
-        id: 'so-v1-2-17',
-        type: 'type-answer',
-        question: 'Type "Can you repeat that?" in Somali',
-        questionFr: 'Tapez "Pouvez-vous répéter?" en Somali',
-        correctAnswer: 'Ma dib u dhihi kartaa?',
-        correctAnswerFr: 'Ma dib u dhihi kartaa?'
-      },
-      {
-        id: 'so-v1-2-18',
-        type: 'multiple-choice',
-        question: 'What is "Speak slowly" in Somali?',
-        questionFr: 'Comment dit-on "Parlez lentement" en Somali?',
-        correctAnswer: 'Ku hadal si tartiib ah',
-        correctAnswerFr: 'Ku hadal si tartiib ah',
-        options: ['Ku hadal si tartiib ah', 'Ku hadal mahadsanid', 'Ku hadal nabadgelyo', 'Ku hadal fadlan']
-      },
-      {
-        id: 'so-v1-2-19',
-        type: 'type-answer',
-        question: 'Type "I understand" in Somali',
-        questionFr: 'Tapez "Je comprends" en Somali',
-        correctAnswer: 'Waan fahmay',
-        correctAnswerFr: 'Waan fahmay'
-      },
-      {
-        id: 'so-v1-2-20',
-        type: 'multiple-choice',
-        question: 'How do you say "That\'s correct" in Somali?',
-        questionFr: 'Comment dit-on "C\'est correct" en Somali?',
-        correctAnswer: 'Waa sax',
-        correctAnswerFr: 'Waa sax',
-        options: ['Waa sax', 'Waa khalad', 'Mahadsanid', 'Fadlan']
-      }
-    ]
-  },
   // Stage 1, Mission 3: Basic Words
-  {
-    id: 'so-vocab-1-3',
-    stageId: 'somali-stage-1',
-    lessonNumber: 3,
-    type: 'vocabulary',
-    title: 'Basic Words',
-    titleFr: 'Mots de base',
-    xpReward: 10,
-    exercises: [
-      {
-        id: 'so-v1-3-1',
-        type: 'multiple-choice',
-        question: 'What is "water" in Somali?',
-        questionFr: 'Comment dit-on "eau" en Somali?',
-        correctAnswer: 'Biyo',
-        correctAnswerFr: 'Biyo',
-        options: ['Biyo', 'Cunto', 'Guri', 'Qalin']
-      },
-      {
-        id: 'so-v1-3-2',
-        type: 'multiple-choice',
-        question: 'What is "food" in Somali?',
-        questionFr: 'Comment dit-on "nourriture" en Somali?',
-        correctAnswer: 'Cunto',
-        correctAnswerFr: 'Cunto',
-        options: ['Cunto', 'Biyo', 'Guri', 'Qalin']
-      },
-      {
-        id: 'so-v1-3-3',
-        type: 'type-answer',
-        question: 'Type "house" in Somali',
-        questionFr: 'Tapez "maison" en Somali',
-        correctAnswer: 'Guri',
-        correctAnswerFr: 'Guri'
-      },
-      {
-        id: 'so-v1-3-4',
-        type: 'multiple-choice',
-        question: 'What is "book" in Somali?',
-        questionFr: 'Comment dit-on "livre" en Somali?',
-        correctAnswer: 'Buug',
-        correctAnswerFr: 'Buug',
-        options: ['Buug', 'Qalin', 'Guri', 'Biyo']
-      },
-      {
-        id: 'so-v1-3-5',
-        type: 'multiple-choice',
-        question: 'What is "pen" in Somali?',
-        questionFr: 'Comment dit-on "stylo" en Somali?',
-        correctAnswer: 'Qalin',
-        correctAnswerFr: 'Qalin',
-        options: ['Qalin', 'Buug', 'Guri', 'Biyo']
-      },
-      {
-        id: 'so-v1-3-6',
-        type: 'type-answer',
-        question: 'Type "car" in Somali',
-        questionFr: 'Tapez "voiture" en Somali',
-        correctAnswer: 'Baabuur',
-        correctAnswerFr: 'Baabuur'
-      },
-      {
-        id: 'so-v1-3-7',
-        type: 'multiple-choice',
-        question: 'What is "money" in Somali?',
-        questionFr: 'Comment dit-on "argent" en Somali?',
-        correctAnswer: 'Lacag',
-        correctAnswerFr: 'Lacag',
-        options: ['Lacag', 'Baabuur', 'Guri', 'Biyo']
-      },
-      {
-        id: 'so-v1-3-8',
-        type: 'multiple-choice',
-        question: 'What is "time" in Somali?',
-        questionFr: 'Comment dit-on "temps" en Somali?',
-        correctAnswer: 'Waqti',
-        correctAnswerFr: 'Waqti',
-        options: ['Waqti', 'Lacag', 'Baabuur', 'Guri']
-      },
-      {
-        id: 'so-v1-3-9',
-        type: 'type-answer',
-        question: 'Type "day" in Somali',
-        questionFr: 'Tapez "jour" en Somali',
-        correctAnswer: 'Maalin',
-        correctAnswerFr: 'Maalin'
-      },
-      {
-        id: 'so-v1-3-10',
-        type: 'multiple-choice',
-        question: 'What is "night" in Somali?',
-        questionFr: 'Comment dit-on "nuit" en Somali?',
-        correctAnswer: 'Habeen',
-        correctAnswerFr: 'Habeen',
-        options: ['Habeen', 'Maalin', 'Waqti', 'Lacag']
-      },
-      {
-        id: 'so-v1-3-11',
-        type: 'multiple-choice',
-        question: 'What is "family" in Somali?',
-        questionFr: 'Comment dit-on "famille" en Somali?',
-        correctAnswer: 'Qoys',
-        correctAnswerFr: 'Qoys',
-        options: ['Qoys', 'Habeen', 'Maalin', 'Waqti']
-      },
-      {
-        id: 'so-v1-3-12',
-        type: 'type-answer',
-        question: 'Type "mother" in Somali',
-        questionFr: 'Tapez "mère" en Somali',
-        correctAnswer: 'Hooyo',
-        correctAnswerFr: 'Hooyo'
-      },
-      {
-        id: 'so-v1-3-13',
-        type: 'multiple-choice',
-        question: 'What is "father" in Somali?',
-        questionFr: 'Comment dit-on "père" en Somali?',
-        correctAnswer: 'Aabo',
-        correctAnswerFr: 'Aabo',
-        options: ['Aabo', 'Hooyo', 'Qoys', 'Habeen']
-      },
-      {
-        id: 'so-v1-3-14',
-        type: 'multiple-choice',
-        question: 'What is "brother" in Somali?',
-        questionFr: 'Comment dit-on "frère" en Somali?',
-        correctAnswer: 'Walaalka',
-        acceptedAnswers: ['Walaal'],
-        correctAnswerFr: 'Walaalka',
-        options: ['Walaalka', 'Aabo', 'Hooyo', 'Qoys']
-      },
-      {
-        id: 'so-v1-3-15',
-        type: 'type-answer',
-        question: 'Type "sister" in Somali',
-        questionFr: 'Tapez "sœur" en Somali',
-        correctAnswer: 'Walaasha',
-        correctAnswerFr: 'Walaasha'
-      },
-      {
-        id: 'so-v1-3-16',
-        type: 'multiple-choice',
-        question: 'What is "friend" in Somali?',
-        questionFr: 'Comment dit-on "ami" en Somali?',
-        correctAnswer: 'Saaxiib',
-        correctAnswerFr: 'Saaxiib',
-        options: ['Saaxiib', 'Walaal', 'Aabo', 'Hooyo']
-      },
-      {
-        id: 'so-v1-3-17',
-        type: 'multiple-choice',
-        question: 'What is "school" in Somali?',
-        questionFr: 'Comment dit-on "école" en Somali?',
-        correctAnswer: 'Dugsi',
-        correctAnswerFr: 'Dugsi',
-        options: ['Dugsi', 'Saaxiib', 'Walaal', 'Aabo']
-      },
-      {
-        id: 'so-v1-3-18',
-        type: 'type-answer',
-        question: 'Type "teacher" in Somali',
-        questionFr: 'Tapez "enseignant" en Somali',
-        correctAnswer: 'Macallin',
-        correctAnswerFr: 'Macallin'
-      },
-      {
-        id: 'so-v1-3-19',
-        type: 'multiple-choice',
-        question: 'What is "student" in Somali?',
-        questionFr: 'Comment dit-on "étudiant" en Somali?',
-        correctAnswer: 'Arday',
-        correctAnswerFr: 'Arday',
-        options: ['Arday', 'Macallin', 'Dugsi', 'Saaxiib']
-      },
-      {
-        id: 'so-v1-3-20',
-        type: 'multiple-choice',
-        question: 'What is "work" in Somali?',
-        questionFr: 'Comment dit-on "travail" en Somali?',
-        correctAnswer: 'Shaqo',
-        correctAnswerFr: 'Shaqo',
-        options: ['Shaqo', 'Arday', 'Macallin', 'Dugsi']
-      }
-    ]
-  },
   // Stage 1, Mission 4: Essential Vocabulary
-  {
-    id: 'so-vocab-1-4',
-    stageId: 'somali-stage-1',
-    lessonNumber: 4,
-    type: 'vocabulary',
-    title: 'Essential Vocabulary',
-    titleFr: 'Vocabulaire essentiel',
-    xpReward: 10,
-    exercises: [
-      {
-        id: 'so-v1-4-1',
-        type: 'multiple-choice',
-        question: 'What is "big" in Somali?',
-        questionFr: 'Comment dit-on "grand" en Somali?',
-        correctAnswer: 'Weyn',
-        correctAnswerFr: 'Weyn',
-        options: ['Weyn', 'Yar', 'Cusub', 'Qadiim']
-      },
-      {
-        id: 'so-v1-4-2',
-        type: 'multiple-choice',
-        question: 'What is "small" in Somali?',
-        questionFr: 'Comment dit-on "petit" en Somali?',
-        correctAnswer: 'Yar',
-        correctAnswerFr: 'Yar',
-        options: ['Yar', 'Weyn', 'Cusub', 'Qadiim']
-      },
-      {
-        id: 'so-v1-4-3',
-        type: 'type-answer',
-        question: 'Type "good" in Somali',
-        questionFr: 'Tapez "bon" en Somali',
-        correctAnswer: 'Wanaagsan',
-        correctAnswerFr: 'Wanaagsan'
-      },
-      {
-        id: 'so-v1-4-4',
-        type: 'multiple-choice',
-        question: 'What is "bad" in Somali?',
-        questionFr: 'Comment dit-on "mauvais" en Somali?',
-        correctAnswer: 'Xun',
-        correctAnswerFr: 'Xun',
-        options: ['Xun', 'Wanaagsan', 'Yar', 'Weyn']
-      },
-      {
-        id: 'so-v1-4-5',
-        type: 'multiple-choice',
-        question: 'What is "new" in Somali?',
-        questionFr: 'Comment dit-on "nouveau" en Somali?',
-        correctAnswer: 'Cusub',
-        correctAnswerFr: 'Cusub',
-        options: ['Cusub', 'Qadiim', 'Xun', 'Wanaagsan']
-      },
-      {
-        id: 'so-v1-4-6',
-        type: 'type-answer',
-        question: 'Type "old" in Somali',
-        questionFr: 'Tapez "vieux" en Somali',
-        correctAnswer: 'Duug',
-        acceptedAnswers: ['Qadiim'],
-        correctAnswerFr: 'Duug'
-      },
-      {
-        id: 'so-v1-4-7',
-        type: 'multiple-choice',
-        question: 'What is "hot" in Somali?',
-        questionFr: 'Comment dit-on "chaud" en Somali?',
-        correctAnswer: 'Kulul',
-        correctAnswerFr: 'Kulul',
-        options: ['Kulul', 'Qabow', 'Cusub', 'Qadiim']
-      },
-      {
-        id: 'so-v1-4-8',
-        type: 'multiple-choice',
-        question: 'What is "cold" in Somali?',
-        questionFr: 'Comment dit-on "froid" en Somali?',
-        correctAnswer: 'Qabow',
-        correctAnswerFr: 'Qabow',
-        options: ['Qabow', 'Kulul', 'Cusub', 'Qadiim']
-      },
-      {
-        id: 'so-v1-4-9',
-        type: 'type-answer',
-        question: 'Type "fast" in Somali',
-        questionFr: 'Tapez "rapide" en Somali',
-        correctAnswer: 'Dhaqso',
-        correctAnswerFr: 'Dhaqso'
-      },
-      {
-        id: 'so-v1-4-10',
-        type: 'multiple-choice',
-        question: 'What is "slow" in Somali?',
-        questionFr: 'Comment dit-on "lent" en Somali?',
-        correctAnswer: 'Gaabis',
-        correctAnswerFr: 'Gaabis',
-        options: ['Gaabis', 'Dhaqso', 'Qabow', 'Kulul']
-      },
-      {
-        id: 'so-v1-4-11',
-        type: 'multiple-choice',
-        question: 'What is "beautiful" in Somali?',
-        questionFr: 'Comment dit-on "beau" en Somali?',
-        correctAnswer: 'Qurux badan',
-        correctAnswerFr: 'Qurux badan',
-        options: ['Qurux badan', 'Gaagaaban', 'Dhaqso', 'Qabow']
-      },
-      {
-        id: 'so-v1-4-12',
-        type: 'type-answer',
-        question: 'Type "ugly" in Somali',
-        questionFr: 'Tapez "laid" en Somali',
-        correctAnswer: 'Fool xun',
-        correctAnswerFr: 'Fool xun'
-      },
-      {
-        id: 'so-v1-4-13',
-        type: 'multiple-choice',
-        question: 'What is "easy" in Somali?',
-        questionFr: 'Comment dit-on "facile" en Somali?',
-        correctAnswer: 'Fudud',
-        correctAnswerFr: 'Fudud',
-        options: ['Fudud', 'Adag', 'Qurux la\'aan', 'Qurux badan']
-      },
-      {
-        id: 'so-v1-4-14',
-        type: 'multiple-choice',
-        question: 'What is "difficult" in Somali?',
-        questionFr: 'Comment dit-on "difficile" en Somali?',
-        correctAnswer: 'Adag',
-        correctAnswerFr: 'Adag',
-        options: ['Adag', 'Fudud', 'Qurux la\'aan', 'Qurux badan']
-      },
-      {
-        id: 'so-v1-4-15',
-        type: 'type-answer',
-        question: 'Type "expensive" in Somali',
-        questionFr: 'Tapez "cher" en Somali',
-        correctAnswer: 'Qiimo badan',
-        correctAnswerFr: 'Qiimo badan'
-      },
-      {
-        id: 'so-v1-4-16',
-        type: 'multiple-choice',
-        question: 'What is "cheap" in Somali?',
-        questionFr: 'Comment dit-on "bon marché" en Somali?',
-        correctAnswer: 'Qiimo yar',
-        correctAnswerFr: 'Qiimo yar',
-        options: ['Qiimo yar', 'Qiimo badan', 'Adag', 'Fudud']
-      },
-      {
-        id: 'so-v1-4-17',
-        type: 'multiple-choice',
-        question: 'What is "clean" in Somali?',
-        questionFr: 'Comment dit-on "propre" en Somali?',
-        correctAnswer: 'Nadiif',
-        correctAnswerFr: 'Nadiif',
-        options: ['Nadiif', 'Wasakh', 'Qiimo yar', 'Qiimo badan']
-      },
-      {
-        id: 'so-v1-4-18',
-        type: 'type-answer',
-        question: 'Type "dirty" in Somali',
-        questionFr: 'Tapez "sale" en Somali',
-        correctAnswer: 'Wasakh',
-        correctAnswerFr: 'Wasakh'
-      },
-      {
-        id: 'so-v1-4-19',
-        type: 'multiple-choice',
-        question: 'What is "full" in Somali?',
-        questionFr: 'Comment dit-on "plein" en Somali?',
-        correctAnswer: 'Buuxa',
-        correctAnswerFr: 'Buuxa',
-        options: ['Buuxa', 'Madhan', 'Wasakh', 'Nadiif']
-      },
-      {
-        id: 'so-v1-4-20',
-        type: 'multiple-choice',
-        question: 'What is "empty" in Somali?',
-        questionFr: 'Comment dit-on "vide" en Somali?',
-        correctAnswer: 'Madhan',
-        correctAnswerFr: 'Madhan',
-        options: ['Madhan', 'Buuxa', 'Wasakh', 'Nadiif']
-      }
-    ]
-  },
   // Stage 1, Mission 5: Practice & Review
-  {
-    id: 'so-vocab-1-5',
-    stageId: 'somali-stage-1',
-    lessonNumber: 5,
-    type: 'vocabulary',
-    title: 'Practice & Review',
-    titleFr: 'Pratique et révision',
-    xpReward: 15,
-    exercises: [
-      {
-        id: 'so-v1-5-1',
-        type: 'multiple-choice',
-        question: 'What is "one" in Somali?',
-        questionFr: 'Comment dit-on "un" en Somali?',
-        correctAnswer: 'Kow',
-        correctAnswerFr: 'Kow',
-        options: ['Kow', 'Laba', 'Saddex', 'Afar']
-      },
-      {
-        id: 'so-v1-5-2',
-        type: 'multiple-choice',
-        question: 'What is "two" in Somali?',
-        questionFr: 'Comment dit-on "deux" en Somali?',
-        correctAnswer: 'Laba',
-        correctAnswerFr: 'Laba',
-        options: ['Laba', 'Kow', 'Saddex', 'Afar']
-      },
-      {
-        id: 'so-v1-5-3',
-        type: 'type-answer',
-        question: 'Type "three" in Somali',
-        questionFr: 'Tapez "trois" en Somali',
-        correctAnswer: 'Saddex',
-        correctAnswerFr: 'Saddex'
-      },
-      {
-        id: 'so-v1-5-4',
-        type: 'multiple-choice',
-        question: 'What is "four" in Somali?',
-        questionFr: 'Comment dit-on "quatre" en Somali?',
-        correctAnswer: 'Afar',
-        correctAnswerFr: 'Afar',
-        options: ['Afar', 'Saddex', 'Laba', 'Kow']
-      },
-      {
-        id: 'so-v1-5-5',
-        type: 'multiple-choice',
-        question: 'What is "five" in Somali?',
-        questionFr: 'Comment dit-on "cinq" en Somali?',
-        correctAnswer: 'Shan',
-        correctAnswerFr: 'Shan',
-        options: ['Shan', 'Afar', 'Saddex', 'Laba']
-      },
-      {
-        id: 'so-v1-5-6',
-        type: 'type-answer',
-        question: 'Type "six" in Somali',
-        questionFr: 'Tapez "six" en Somali',
-        correctAnswer: 'Lix',
-        correctAnswerFr: 'Lix'
-      },
-      {
-        id: 'so-v1-5-7',
-        type: 'multiple-choice',
-        question: 'What is "seven" in Somali?',
-        questionFr: 'Comment dit-on "sept" en Somali?',
-        correctAnswer: 'Todoba',
-        correctAnswerFr: 'Todoba',
-        options: ['Todoba', 'Lix', 'Shan', 'Afar']
-      },
-      {
-        id: 'so-v1-5-8',
-        type: 'multiple-choice',
-        question: 'What is "eight" in Somali?',
-        questionFr: 'Comment dit-on "huit" en Somali?',
-        correctAnswer: 'Siddeed',
-        correctAnswerFr: 'Siddeed',
-        options: ['Siddeed', 'Todoba', 'Lix', 'Shan']
-      },
-      {
-        id: 'so-v1-5-9',
-        type: 'type-answer',
-        question: 'Type "nine" in Somali',
-        questionFr: 'Tapez "neuf" en Somali',
-        correctAnswer: 'Sagaal',
-        correctAnswerFr: 'Sagaal'
-      },
-      {
-        id: 'so-v1-5-10',
-        type: 'multiple-choice',
-        question: 'What is "ten" in Somali?',
-        questionFr: 'Comment dit-on "dix" en Somali?',
-        correctAnswer: 'Toban',
-        correctAnswerFr: 'Toban',
-        options: ['Toban', 'Sagaal', 'Siddeed', 'Todoba']
-      },
-      {
-        id: 'so-v1-5-11',
-        type: 'multiple-choice',
-        question: 'What is "red" in Somali?',
-        questionFr: 'Comment dit-on "rouge" en Somali?',
-        correctAnswer: 'Casaan',
-        correctAnswerFr: 'Casaan',
-        options: ['Casaan', 'Cagaar', 'Buluug', 'Caddaan']
-      },
-      {
-        id: 'so-v1-5-12',
-        type: 'type-answer',
-        question: 'Type "blue" in Somali',
-        questionFr: 'Tapez "bleu" en Somali',
-        correctAnswer: 'Buluug',
-        correctAnswerFr: 'Buluug'
-      },
-      {
-        id: 'so-v1-5-13',
-        type: 'multiple-choice',
-        question: 'What is "green" in Somali?',
-        questionFr: 'Comment dit-on "vert" en Somali?',
-        correctAnswer: 'Cagaar',
-        correctAnswerFr: 'Cagaar',
-        options: ['Cagaar', 'Buluug', 'Casaan', 'Caddaan']
-      },
-      {
-        id: 'so-v1-5-14',
-        type: 'multiple-choice',
-        question: 'What is "white" in Somali?',
-        questionFr: 'Comment dit-on "blanc" en Somali?',
-        correctAnswer: 'Caddaan',
-        correctAnswerFr: 'Caddaan',
-        options: ['Caddaan', 'Cagaar', 'Buluug', 'Casaan']
-      },
-      {
-        id: 'so-v1-5-15',
-        type: 'type-answer',
-        question: 'Type "black" in Somali',
-        questionFr: 'Tapez "noir" en Somali',
-        correctAnswer: 'Madow',
-        correctAnswerFr: 'Madow'
-      },
-      {
-        id: 'so-v1-5-16',
-        type: 'multiple-choice',
-        question: 'What is "yellow" in Somali?',
-        questionFr: 'Comment dit-on "jaune" en Somali?',
-        correctAnswer: 'Jaale',
-        correctAnswerFr: 'Jaale',
-        options: ['Jaale', 'Madow', 'Caddaan', 'Cagaar']
-      },
-      {
-        id: 'so-v1-5-17',
-        type: 'multiple-choice',
-        question: 'What is "orange" in Somali?',
-        questionFr: 'Comment dit-on "orange" en Somali?',
-        correctAnswer: 'Liimi',
-        correctAnswerFr: 'Liimi',
-        options: ['Liimi', 'Jaale', 'Madow', 'Caddaan']
-      },
-      {
-        id: 'so-v1-5-18',
-        type: 'type-answer',
-        question: 'Type "purple" in Somali',
-        questionFr: 'Tapez "violet" en Somali',
-        correctAnswer: 'Basali',
-        acceptedAnswers: ['Guduud'],
-        correctAnswerFr: 'Basali'
-      },
-      {
-        id: 'so-v1-5-19',
-        type: 'multiple-choice',
-        question: 'What is "brown" in Somali?',
-        questionFr: 'Comment dit-on "marron" en Somali?',
-        correctAnswer: 'Bunni',
-        correctAnswerFr: 'Bunni',
-        options: ['Bunni', 'Midabka', 'Liimi', 'Jaale']
-      },
-      {
-        id: 'so-v1-5-20',
-        type: 'multiple-choice',
-        question: 'What is "gray" in Somali?',
-        questionFr: 'Comment dit-on "gris" en Somali?',
-        correctAnswer: 'Cawl',
-        correctAnswerFr: 'Cawl',
-        options: ['Cawl', 'Bunni', 'Midabka', 'Liimi']
-      }
-    ]
-  }
-  ,
   // Stage 1, Lesson 6: Self Introductions
   {
     id: 'so-s1-6',
@@ -41255,1193 +55635,10 @@ export const somaliLessons: Lesson[] = [
   },
   // ── STAGE 2 ────────────────────────────────────────────────────────────────
   // Stage 2, Lesson 1: Please & Thank You
-  {
-    id: 'so-s2-1',
-    stageId: 'somali-stage-2',
-    lessonNumber: 1,
-    type: 'vocabulary',
-    title: 'Please & Thank You',
-    titleFr: 'S\'il vous plaît & Merci',
-    xpReward: 15,
-    exercises: [
-      {
-        id: 'so-s2-1-1',
-        type: 'multiple-choice',
-        question: 'How do you say "Please" in Somali?',
-        questionFr: 'Comment dit-on "S\'il vous plaît" en Somali?',
-        correctAnswer: 'Fadlan',
-        options: ['Fadlan', 'Mahadsanid', 'Adiga ayaa mudan', 'Waad ku mahadsan tahay']
-      },
-      {
-        id: 'so-s2-1-2',
-        type: 'multiple-choice',
-        question: 'What does "Mahadsanid" mean?',
-        questionFr: 'Que signifie "Mahadsanid"?',
-        correctAnswer: 'Thank you',
-        options: ['Thank you', 'Please', 'You\'re welcome', 'Sorry']
-      },
-      {
-        id: 'so-s2-1-3',
-        type: 'type-answer',
-        question: 'Type "Thank you very much" in Somali',
-        questionFr: 'Tapez "Merci beaucoup" en Somali',
-        correctAnswer: 'Aad ayaad u mahadsan tahay'
-      },
-      {
-        id: 'so-s2-1-4',
-        type: 'multiple-choice',
-        question: 'How do you say "You\'re welcome" in Somali?',
-        questionFr: 'Comment dit-on "De rien" en Somali?',
-        correctAnswer: 'Adiga ayaa mudan',
-        options: ['Adiga ayaa mudan', 'Mahadsanid', 'Fadlan', 'Waan ku mahadsan tahay']
-      },
-      {
-        id: 'so-s2-1-5',
-        type: 'fill-blank',
-        question: 'Complete: "___ ayaa mudan" (You\'re welcome)',
-        questionFr: 'Complétez: "___ ayaa mudan" (De rien)',
-        correctAnswer: 'Adiga',
-        hint: 'The Somali word for "you"',
-        hintFr: 'Le mot Somali pour "toi/vous"'
-      },
-      {
-        id: 'so-s2-1-6',
-        type: 'multiple-choice',
-        question: '"Waad ku mahadsan tahay" means:',
-        questionFr: '"Waad ku mahadsan tahay" signifie:',
-        correctAnswer: 'I thank you',
-        options: ['I thank you', 'Thank you very much', 'You\'re welcome', 'Please']
-      },
-      {
-        id: 'so-s2-1-7',
-        type: 'type-answer',
-        question: 'Type "Please" in Somali',
-        questionFr: 'Tapez "S\'il vous plaît" en Somali',
-        correctAnswer: 'Fadlan'
-      },
-      {
-        id: 'so-s2-1-8',
-        type: 'multiple-choice',
-        question: 'Which phrase means "Thank you very much"?',
-        questionFr: 'Quelle phrase signifie "Merci beaucoup"?',
-        correctAnswer: 'Aad ayaad u mahadsan tahay',
-        options: ['Aad ayaad u mahadsan tahay', 'Mahadsanid', 'Fadlan', 'Adiga ayaa mudan']
-      },
-      {
-        id: 'so-s2-1-9',
-        type: 'fill-blank',
-        question: 'Complete: "Aad ayaad u ___ tahay" (Thank you very much)',
-        questionFr: 'Complétez: "Aad ayaad u ___ tahay" (Merci beaucoup)',
-        correctAnswer: 'mahadsan',
-        hint: 'The root word related to "thanks"',
-        hintFr: 'Le mot racine lié à "merci"'
-      },
-      {
-        id: 'so-s2-1-10',
-        type: 'type-answer',
-        question: 'Type "Thank you" in Somali',
-        questionFr: 'Tapez "Merci" en Somali',
-        correctAnswer: 'Mahadsanid'
-      },
-      {
-        id: 'so-s2-1-11',
-        type: 'multiple-choice',
-        question: 'When someone says "Mahadsanid" you reply with:',
-        questionFr: 'Quand quelqu\'un dit "Mahadsanid" vous répondez:',
-        correctAnswer: 'Adiga ayaa mudan',
-        options: ['Adiga ayaa mudan', 'Mahadsanid', 'Fadlan', 'Waan ku mahadsan tahay']
-      },
-      {
-        id: 'so-s2-1-12',
-        type: 'multiple-choice',
-        question: '"Fadlan" is placed in a sentence to mean:',
-        questionFr: '"Fadlan" est placé dans une phrase pour signifier:',
-        correctAnswer: 'Please',
-        options: ['Please', 'Thank you', 'Sorry', 'Welcome']
-      },
-      {
-        id: 'so-s2-1-13',
-        type: 'fill-blank',
-        question: 'Complete: "Waad ku ___ tahay" (I thank you)',
-        questionFr: 'Complétez: "Waad ku ___ tahay" (Je vous remercie)',
-        correctAnswer: 'mahadsan',
-        hint: 'Related to the word for thanks',
-        hintFr: 'Lié au mot pour remerciement'
-      },
-      {
-        id: 'so-s2-1-14',
-        type: 'type-answer',
-        question: 'Type "You\'re welcome" in Somali',
-        questionFr: 'Tapez "De rien" en Somali',
-        correctAnswer: 'Adiga ayaa mudan'
-      },
-      {
-        id: 'so-s2-1-15',
-        type: 'multiple-choice',
-        question: 'Which is the most formal way to say thank you in Somali?',
-        questionFr: 'Quelle est la façon la plus formelle de dire merci en Somali?',
-        correctAnswer: 'Aad ayaad u mahadsan tahay',
-        options: ['Aad ayaad u mahadsan tahay', 'Mahadsanid', 'Fadlan', 'Haa']
-      },
-      {
-        id: 'so-s2-1-16',
-        type: 'multiple-choice',
-        question: 'To ask someone politely for water you say:',
-        questionFr: 'Pour demander poliment de l\'eau vous dites:',
-        correctAnswer: 'Fadlan biyo i sii',
-        options: ['Fadlan biyo i sii', 'Biyo mahadsanid', 'Adiga biyo mudan', 'Biyo wanaagsan']
-      },
-      {
-        id: 'so-s2-1-17',
-        type: 'fill-blank',
-        question: 'Fill in: "Mahad___" (Thank you — common short form)',
-        questionFr: 'Remplissez: "Mahad___" (Merci — forme courte courante)',
-        correctAnswer: 'sanid',
-        hint: 'The suffix that completes "thanks"',
-        hintFr: 'Le suffixe qui complète "merci"'
-      },
-      {
-        id: 'so-s2-1-18',
-        type: 'type-answer',
-        question: 'Type "I thank you" in Somali',
-        questionFr: 'Tapez "Je vous remercie" en Somali',
-        correctAnswer: 'Waan kuu mahadcelinayaa'
-      },
-      {
-        id: 'so-s2-1-19',
-        type: 'multiple-choice',
-        question: 'What does "Fadlan" translate to?',
-        questionFr: 'Que signifie "Fadlan"?',
-        correctAnswer: 'Please',
-        options: ['Please', 'Thank you', 'Goodbye', 'Welcome']
-      },
-      {
-        id: 'so-s2-1-20',
-        type: 'type-answer',
-        question: 'Type "Thank you very much" in Somali',
-        questionFr: 'Tapez "Merci beaucoup" en Somali',
-        correctAnswer: 'Aad ayaad u mahadsan tahay'
-      }
-    ]
-  },
   // Stage 2, Lesson 2: Apologies
-  {
-    id: 'so-s2-2',
-    stageId: 'somali-stage-2',
-    lessonNumber: 2,
-    type: 'vocabulary',
-    title: 'Apologies',
-    titleFr: 'Excuses',
-    xpReward: 15,
-    exercises: [
-      {
-        id: 'so-s2-2-1',
-        type: 'multiple-choice',
-        question: 'How do you say "Sorry / Forgive me" in Somali?',
-        questionFr: 'Comment dit-on "Pardon / Excuse-moi" en Somali?',
-        correctAnswer: 'Raali ka ahow',
-        options: ['Raali ka ahow', 'Waa xun tahay', 'Adaa cafis leh', 'Maxaa dhacay?']
-      },
-      {
-        id: 'so-s2-2-2',
-        type: 'multiple-choice',
-        question: 'What does "Waan ka xumahay" mean?',
-        questionFr: 'Que signifie "Waan ka xumahay"?',
-        correctAnswer: 'I\'m sorry',
-        options: ['I\'m sorry', 'Forgive me', 'No problem', 'You are forgiven']
-      },
-      {
-        id: 'so-s2-2-3',
-        type: 'type-answer',
-        question: 'Type "Sorry / Forgive me" in Somali',
-        questionFr: 'Tapez "Pardon / Excuse-moi" en Somali',
-        correctAnswer: 'Raali ka ahow'
-      },
-      {
-        id: 'so-s2-2-4',
-        type: 'multiple-choice',
-        question: '"Waan ku cafiyay" means:',
-        questionFr: '"Waan ku cafiyay" signifie:',
-        correctAnswer: 'You are forgiven',
-        options: ['You are forgiven', 'I\'m sorry', 'No problem', 'Forgive me']
-      },
-      {
-        id: 'so-s2-2-5',
-        type: 'fill-blank',
-        question: 'Complete: "Raali ___ ahow" (Sorry / Forgive me)',
-        questionFr: 'Complétez: "Raali ___ ahow" (Pardon)',
-        correctAnswer: 'ka',
-        hint: 'A short preposition meaning "from/of"',
-        hintFr: 'Une courte préposition signifiant "de"'
-      },
-      {
-        id: 'so-s2-2-6',
-        type: 'multiple-choice',
-        question: 'How do you ask "Are you upset?" in Somali?',
-        questionFr: 'Comment demande-t-on "Es-tu fâché?" en Somali?',
-        correctAnswer: 'Raali ma ahid?',
-        options: ['Raali ma ahid?', 'Waa xun tahay?', 'Maxaa dhacay?', 'Adaa cafis leh?']
-      },
-      {
-        id: 'so-s2-2-7',
-        type: 'type-answer',
-        question: 'Type "I\'m sorry" in Somali',
-        questionFr: 'Tapez "Je suis désolé" en Somali',
-        correctAnswer: 'Waan ka xumahay'
-      },
-      {
-        id: 'so-s2-2-8',
-        type: 'multiple-choice',
-        question: '"Maxaa dhacay?" in this context means:',
-        questionFr: '"Maxaa dhacay?" dans ce contexte signifie:',
-        correctAnswer: 'No problem',
-        options: ['No problem', 'What happened?', 'Are you okay?', 'Forgive me']
-      },
-      {
-        id: 'so-s2-2-9',
-        type: 'fill-blank',
-        question: 'Complete: "Adaa ___ leh" (You are forgiven)',
-        questionFr: 'Complétez: "Adaa ___ leh" (Tu es pardonné)',
-        correctAnswer: 'cafis',
-        hint: 'The word meaning "forgiveness"',
-        hintFr: 'Le mot signifiant "pardon/grâce"'
-      },
-      {
-        id: 'so-s2-2-10',
-        type: 'type-answer',
-        question: 'Type "You are forgiven" in Somali',
-        questionFr: 'Tapez "Tu es pardonné" en Somali',
-        correctAnswer: 'Waan ku cafiyay'
-      },
-      {
-        id: 'so-s2-2-11',
-        type: 'multiple-choice',
-        question: 'Which phrase do you use when you accidentally bump into someone?',
-        questionFr: 'Quelle phrase utilise-t-on quand on bouscule quelqu\'un accidentellement?',
-        correctAnswer: 'Raali ka ahow',
-        options: ['Raali ka ahow', 'Adaa cafis leh', 'Mahadsanid', 'Ku soo dhawoow']
-      },
-      {
-        id: 'so-s2-2-12',
-        type: 'multiple-choice',
-        question: 'To tell someone "no problem" in Somali you say:',
-        questionFr: 'Pour dire "pas de problème" en Somali on dit:',
-        correctAnswer: 'Dhib ma leh',
-        options: ['Dhib ma leh', 'Raali ka ahow', 'Waa xun tahay', 'Raali ma ahid?']
-      },
-      {
-        id: 'so-s2-2-13',
-        type: 'fill-blank',
-        question: 'Complete: "Waa ___ tahay" (I\'m sorry)',
-        questionFr: 'Complétez: "Waa ___ tahay" (Je suis désolé)',
-        correctAnswer: 'xun',
-        hint: 'Means "bad/unpleasant"',
-        hintFr: 'Signifie "mauvais/désagréable"'
-      },
-      {
-        id: 'so-s2-2-14',
-        type: 'type-answer',
-        question: 'Type "Are you upset?" in Somali',
-        questionFr: 'Tapez "Es-tu fâché?" en Somali',
-        correctAnswer: 'Raali ma ahid?'
-      },
-      {
-        id: 'so-s2-2-15',
-        type: 'multiple-choice',
-        question: '"Waan ka xumahay" is most similar in meaning to:',
-        questionFr: '"Waan ka xumahay" est le plus proche en sens de:',
-        correctAnswer: 'I am sorry',
-        options: ['I am sorry', 'No problem', 'You are forgiven', 'Excuse me please']
-      },
-      {
-        id: 'so-s2-2-16',
-        type: 'multiple-choice',
-        question: 'Which phrase forgives the person who apologized?',
-        questionFr: 'Quelle phrase pardonne la personne qui s\'est excusée?',
-        correctAnswer: 'Waan ku cafiyay',
-        options: ['Waan ku cafiyay', 'Raali ka ahow', 'Waa xun tahay', 'Maxaa dhacay?']
-      },
-      {
-        id: 'so-s2-2-17',
-        type: 'fill-blank',
-        question: 'Complete: "___ ka ahow" (Forgive me)',
-        questionFr: 'Complétez: "___ ka ahow" (Pardonne-moi)',
-        correctAnswer: 'Raali',
-        hint: 'The first word of the apology phrase',
-        hintFr: 'Le premier mot de la phrase d\'excuse'
-      },
-      {
-        id: 'so-s2-2-18',
-        type: 'type-answer',
-        question: 'Type "No problem" in Somali (the expression used as a response to apologies)',
-        questionFr: 'Tapez "Pas de problème" en Somali (l\'expression utilisée en réponse aux excuses)',
-        correctAnswer: 'Dhib ma leh'
-      },
-      {
-        id: 'so-s2-2-19',
-        type: 'multiple-choice',
-        question: 'The phrase "Raali ma ahid?" literally checks if someone:',
-        questionFr: 'La phrase "Raali ma ahid?" vérifie littéralement si quelqu\'un:',
-        correctAnswer: 'Is not at ease / Is upset',
-        options: ['Is not at ease / Is upset', 'Is hungry', 'Is tired', 'Is leaving']
-      },
-      {
-        id: 'so-s2-2-20',
-        type: 'type-answer',
-        question: 'Type "Sorry / Forgive me" in Somali',
-        questionFr: 'Tapez "Désolé / Pardonne-moi" en Somali',
-        correctAnswer: 'Raali ka ahow'
-      }
-    ]
-  },
   // Stage 2, Lesson 3: Yes / No / Agreement
-  {
-    id: 'so-s2-3',
-    stageId: 'somali-stage-2',
-    lessonNumber: 3,
-    type: 'vocabulary',
-    title: 'Yes, No & Agreement',
-    titleFr: 'Oui, Non & Accord',
-    xpReward: 15,
-    exercises: [
-      {
-        id: 'so-s2-3-1',
-        type: 'multiple-choice',
-        question: 'How do you say "Yes" in Somali?',
-        questionFr: 'Comment dit-on "Oui" en Somali?',
-        correctAnswer: 'Haa',
-        options: ['Haa', 'Maya', 'Sax', 'Hubaal']
-      },
-      {
-        id: 'so-s2-3-2',
-        type: 'multiple-choice',
-        question: 'What does "Maya" mean?',
-        questionFr: 'Que signifie "Maya"?',
-        correctAnswer: 'No',
-        options: ['No', 'Yes', 'Correct', 'Maybe']
-      },
-      {
-        id: 'so-s2-3-3',
-        type: 'type-answer',
-        question: 'Type "Correct" in Somali',
-        questionFr: 'Tapez "Correct" en Somali',
-        correctAnswer: 'Sax'
-      },
-      {
-        id: 'so-s2-3-4',
-        type: 'multiple-choice',
-        question: '"Hubaal" means:',
-        questionFr: '"Hubaal" signifie:',
-        correctAnswer: 'Of course',
-        options: ['Of course', 'Maybe', 'No', 'I disagree']
-      },
-      {
-        id: 'so-s2-3-5',
-        type: 'fill-blank',
-        question: 'Complete: "Laga ___" (Maybe)',
-        questionFr: 'Complétez: "Laga ___" (Peut-être)',
-        correctAnswer: 'yaabo',
-        hint: 'Second part of the word for "maybe"',
-        hintFr: 'Deuxième partie du mot pour "peut-être"'
-      },
-      {
-        id: 'so-s2-3-6',
-        type: 'multiple-choice',
-        question: 'How do you say "I agree" in Somali?',
-        questionFr: 'Comment dit-on "Je suis d\'accord" en Somali?',
-        correctAnswer: 'Waan kugu raacsanahay',
-        options: ['Waan kugu raacsanahay', 'Kaama raacin', 'Haa', 'Laga yaabo']
-      },
-      {
-        id: 'so-s2-3-7',
-        type: 'type-answer',
-        question: 'Type "I disagree" in Somali',
-        questionFr: 'Tapez "Je ne suis pas d\'accord" en Somali',
-        correctAnswer: 'Kuma raacsani'
-      },
-      {
-        id: 'so-s2-3-8',
-        type: 'multiple-choice',
-        question: 'What does "Laga yaabo" mean?',
-        questionFr: 'Que signifie "Laga yaabo"?',
-        correctAnswer: 'Maybe',
-        options: ['Maybe', 'Of course', 'Yes', 'I agree']
-      },
-      {
-        id: 'so-s2-3-9',
-        type: 'fill-blank',
-        question: 'Complete: "Waan ku ___" (I agree)',
-        questionFr: 'Complétez: "Waan ku ___" (Je suis d\'accord)',
-        correctAnswer: 'raacaanaa',
-        hint: 'The verb meaning "to follow/agree"',
-        hintFr: 'Le verbe signifiant "suivre/être d\'accord"'
-      },
-      {
-        id: 'so-s2-3-10',
-        type: 'type-answer',
-        question: 'Type "Of course" in Somali',
-        questionFr: 'Tapez "Bien sûr" en Somali',
-        correctAnswer: 'Hubaal'
-      },
-      {
-        id: 'so-s2-3-11',
-        type: 'multiple-choice',
-        question: '"Sax" is used to mean:',
-        questionFr: '"Sax" est utilisé pour signifier:',
-        correctAnswer: 'Correct',
-        options: ['Correct', 'Yes', 'Of course', 'I agree']
-      },
-      {
-        id: 'so-s2-3-12',
-        type: 'multiple-choice',
-        question: 'If you want to politely disagree you say:',
-        questionFr: 'Si vous voulez poliment ne pas être d\'accord vous dites:',
-        correctAnswer: 'Kuma raacsani',
-        options: ['Kuma raacsani', 'Waan ku raacaanaa', 'Haa', 'Hubaal']
-      },
-      {
-        id: 'so-s2-3-13',
-        type: 'fill-blank',
-        question: 'Complete: "Kaama ___" (I disagree)',
-        questionFr: 'Complétez: "Kaama ___" (Je ne suis pas d\'accord)',
-        correctAnswer: 'raacin',
-        hint: 'The negative verb form of "to follow/agree"',
-        hintFr: 'La forme négative du verbe "suivre/être d\'accord"'
-      },
-      {
-        id: 'so-s2-3-14',
-        type: 'type-answer',
-        question: 'Type "No" in Somali',
-        questionFr: 'Tapez "Non" en Somali',
-        correctAnswer: 'Maya'
-      },
-      {
-        id: 'so-s2-3-15',
-        type: 'multiple-choice',
-        question: 'Which word means "correct" in Somali?',
-        questionFr: 'Quel mot signifie "correct" en Somali?',
-        correctAnswer: 'Sax',
-        options: ['Sax', 'Haa', 'Maya', 'Hubaal']
-      },
-      {
-        id: 'so-s2-3-16',
-        type: 'multiple-choice',
-        question: '"Haa" and "Hubaal" differ because:',
-        questionFr: '"Haa" et "Hubaal" diffèrent parce que:',
-        correctAnswer: 'Haa means yes; Hubaal means of course',
-        options: ['Haa means yes; Hubaal means of course', 'Haa means correct; Hubaal means yes', 'They are the same', 'Haa means maybe; Hubaal means yes']
-      },
-      {
-        id: 'so-s2-3-17',
-        type: 'fill-blank',
-        question: 'Complete: "___ yaabo" (Maybe)',
-        questionFr: 'Complétez: "___ yaabo" (Peut-être)',
-        correctAnswer: 'Laga',
-        hint: 'First part of the word for "maybe"',
-        hintFr: 'Première partie du mot pour "peut-être"'
-      },
-      {
-        id: 'so-s2-3-18',
-        type: 'type-answer',
-        question: 'Type "Yes" in Somali',
-        questionFr: 'Tapez "Oui" en Somali',
-        correctAnswer: 'Haa'
-      },
-      {
-        id: 'so-s2-3-19',
-        type: 'multiple-choice',
-        question: 'To strongly confirm something you say:',
-        questionFr: 'Pour confirmer fermement quelque chose on dit:',
-        correctAnswer: 'Hubaal',
-        options: ['Hubaal', 'Laga yaabo', 'Maya', 'Kaama raacin']
-      },
-      {
-        id: 'so-s2-3-20',
-        type: 'type-answer',
-        question: 'Type "I agree" in Somali',
-        questionFr: 'Tapez "Je suis d\'accord" en Somali',
-        correctAnswer: 'Waan kugu raacsanahay'
-      }
-    ]
-  },
   // Stage 2, Lesson 4: Welcome & Hospitality
-  {
-    id: 'so-s2-4',
-    stageId: 'somali-stage-2',
-    lessonNumber: 4,
-    type: 'vocabulary',
-    title: 'Welcome & Hospitality',
-    titleFr: 'Accueil & Hospitalité',
-    xpReward: 15,
-    exercises: [
-      {
-        id: 'so-s2-4-1',
-        type: 'multiple-choice',
-        question: 'How do you say "Welcome" in Somali?',
-        questionFr: 'Comment dit-on "Bienvenue" en Somali?',
-        correctAnswer: 'Ku soo dhawoow',
-        options: ['Ku soo dhawoow', 'Soo gal', 'Fariiso', 'Cunto cunso']
-      },
-      {
-        id: 'so-s2-4-2',
-        type: 'multiple-choice',
-        question: 'What does "Soo gal" mean?',
-        questionFr: 'Que signifie "Soo gal"?',
-        correctAnswer: 'Come in',
-        options: ['Come in', 'Sit down', 'Please eat', 'Welcome']
-      },
-      {
-        id: 'so-s2-4-3',
-        type: 'type-answer',
-        question: 'Type "Sit down" in Somali',
-        questionFr: 'Tapez "Asseyez-vous" en Somali',
-        correctAnswer: 'Fariiso'
-      },
-      {
-        id: 'so-s2-4-4',
-        type: 'multiple-choice',
-        question: '"Fadlan wax cun" means:',
-        questionFr: '"Fadlan wax cun" signifie:',
-        correctAnswer: 'Please eat',
-        options: ['Please eat', 'Come in', 'Sit down', 'Welcome']
-      },
-      {
-        id: 'so-s2-4-5',
-        type: 'fill-blank',
-        question: 'Complete: "Gurigayagu waa ___" (Our home is your home)',
-        questionFr: 'Complétez: "Gurigayagu waa ___" (Notre maison est la vôtre)',
-        correctAnswer: 'gurigaaga',
-        hint: 'The phrase meaning "your home"',
-        hintFr: 'La phrase signifiant "ta maison"'
-      },
-      {
-        id: 'so-s2-4-6',
-        type: 'multiple-choice',
-        question: 'How do you say "Come in" in Somali?',
-        questionFr: 'Comment dit-on "Entrez" en Somali?',
-        correctAnswer: 'Soo gal',
-        options: ['Soo gal', 'Fariiso', 'Cunto cunso', 'Ku soo dhawoow']
-      },
-      {
-        id: 'so-s2-4-7',
-        type: 'type-answer',
-        question: 'Type "Please eat" in Somali',
-        questionFr: 'Tapez "Mangez s\'il vous plaît" en Somali',
-        correctAnswer: 'Fadlan wax cun'
-      },
-      {
-        id: 'so-s2-4-8',
-        type: 'multiple-choice',
-        question: '"Gurigayagu waa gurigaaga" is the Somali way of saying:',
-        questionFr: '"Gurigayagu waa gurigaaga" est la façon Somali de dire:',
-        correctAnswer: 'Our home is your home',
-        options: ['Our home is your home', 'Welcome to our home', 'Please sit down', 'Come in please']
-      },
-      {
-        id: 'so-s2-4-9',
-        type: 'fill-blank',
-        question: 'Complete: "Soo ___" (Come in)',
-        questionFr: 'Complétez: "Soo ___" (Entrez)',
-        correctAnswer: 'gal',
-        hint: 'The verb meaning "to enter"',
-        hintFr: 'Le verbe signifiant "entrer"'
-      },
-      {
-        id: 'so-s2-4-10',
-        type: 'type-answer',
-        question: 'Type "Welcome" in Somali',
-        questionFr: 'Tapez "Bienvenue" en Somali',
-        correctAnswer: 'Ku soo dhawoow'
-      },
-      {
-        id: 'so-s2-4-11',
-        type: 'multiple-choice',
-        question: 'A Somali host would say ___ when guests arrive at the door:',
-        questionFr: 'Un hôte Somali dirait ___ quand les invités arrivent à la porte:',
-        correctAnswer: 'Ku soo dhawoow',
-        options: ['Ku soo dhawoow', 'Nabadgelyo', 'Mahadsanid', 'Raali ka ahow']
-      },
-      {
-        id: 'so-s2-4-12',
-        type: 'multiple-choice',
-        question: 'To invite guests inside you say:',
-        questionFr: 'Pour inviter des hôtes à l\'intérieur vous dites:',
-        correctAnswer: 'Soo gal',
-        options: ['Soo gal', 'Fariiso', 'Cunto cunso', 'Nabad gelyo']
-      },
-      {
-        id: 'so-s2-4-13',
-        type: 'fill-blank',
-        question: 'Complete: "___ cunso" (Please eat)',
-        questionFr: 'Complétez: "___ cunso" (Mangez s\'il vous plaît)',
-        correctAnswer: 'Cunto',
-        hint: 'The word for "food"',
-        hintFr: 'Le mot pour "nourriture"'
-      },
-      {
-        id: 'so-s2-4-14',
-        type: 'type-answer',
-        question: 'Type "Sit down" in Somali',
-        questionFr: 'Tapez "Asseyez-vous" en Somali',
-        correctAnswer: 'Fariiso'
-      },
-      {
-        id: 'so-s2-4-15',
-        type: 'multiple-choice',
-        question: '"Fariiso" is the command meaning:',
-        questionFr: '"Fariiso" est le commandement signifiant:',
-        correctAnswer: 'Sit down',
-        options: ['Sit down', 'Stand up', 'Come in', 'Eat']
-      },
-      {
-        id: 'so-s2-4-16',
-        type: 'multiple-choice',
-        question: 'Which phrase best expresses Somali hospitality?',
-        questionFr: 'Quelle phrase exprime le mieux l\'hospitalité Somali?',
-        correctAnswer: 'Gurigayagu waa gurigaaga',
-        options: ['Gurigayagu waa gurigaaga', 'Fadlan', 'Mahadsanid', 'Nabadgelyo']
-      },
-      {
-        id: 'so-s2-4-17',
-        type: 'fill-blank',
-        question: 'Complete: "Gurigayagu waa guriga___" (Our home is your home)',
-        questionFr: 'Complétez: "Gurigayagu waa guriga___" (Notre maison est la vôtre)',
-        correctAnswer: 'aga',
-        hint: 'The suffix meaning "yours"',
-        hintFr: 'Le suffixe signifiant "le tien/vôtre"'
-      },
-      {
-        id: 'so-s2-4-18',
-        type: 'type-answer',
-        question: 'Type "Come in" in Somali',
-        questionFr: 'Tapez "Entrez" en Somali',
-        correctAnswer: 'Soo gal'
-      },
-      {
-        id: 'so-s2-4-19',
-        type: 'multiple-choice',
-        question: 'After welcoming guests and seating them, you offer food by saying:',
-        questionFr: 'Après avoir accueilli les invités et les avoir assis vous leur offrez à manger en disant:',
-        correctAnswer: 'Fadlan wax cun',
-        options: ['Fadlan wax cun', 'Soo gal', 'Fariiso', 'Nabadgelyo']
-      },
-      {
-        id: 'so-s2-4-20',
-        type: 'type-answer',
-        question: 'Type "Our home is your home" in Somali',
-        questionFr: 'Tapez "Notre maison est la vôtre" en Somali',
-        correctAnswer: 'Gurigayagu waa gurigaaga'
-      }
-    ]
-  },
   // Stage 2, Lesson 5: Requests
-  {
-    id: 'so-s2-5',
-    stageId: 'somali-stage-2',
-    lessonNumber: 5,
-    type: 'vocabulary',
-    title: 'Making Requests',
-    titleFr: 'Faire des demandes',
-    xpReward: 15,
-    exercises: [
-      {
-        id: 'so-s2-5-1',
-        type: 'multiple-choice',
-        question: 'How do you say "I want" in Somali?',
-        questionFr: 'Comment dit-on "Je veux" en Somali?',
-        correctAnswer: 'Waxaan rabaa',
-        options: ['Waxaan rabaa', 'Waxaan u baahnahay', 'Ma awoodaa?', 'Waxaan raadinayaa']
-      },
-      {
-        id: 'so-s2-5-2',
-        type: 'multiple-choice',
-        question: 'What does "Waxaan u baahnahay" mean?',
-        questionFr: 'Que signifie "Waxaan u baahnahay"?',
-        correctAnswer: 'I need',
-        options: ['I need', 'I want', 'Can you?', 'Please help me']
-      },
-      {
-        id: 'so-s2-5-3',
-        type: 'type-answer',
-        question: 'Type "Can you?" in Somali',
-        questionFr: 'Tapez "Pouvez-vous?" en Somali',
-        correctAnswer: 'Ma awoodaa?'
-      },
-      {
-        id: 'so-s2-5-4',
-        type: 'multiple-choice',
-        question: '"Fadlan i caawi" means:',
-        questionFr: '"Fadlan i caawi" signifie:',
-        correctAnswer: 'Please help me',
-        options: ['Please help me', 'I want', 'I need', 'I am looking for']
-      },
-      {
-        id: 'so-s2-5-5',
-        type: 'fill-blank',
-        question: 'Complete: "Waxaan ___" (I want)',
-        questionFr: 'Complétez: "Waxaan ___" (Je veux)',
-        correctAnswer: 'rabaa',
-        hint: 'The verb meaning "to want"',
-        hintFr: 'Le verbe signifiant "vouloir"'
-      },
-      {
-        id: 'so-s2-5-6',
-        type: 'multiple-choice',
-        question: 'How do you say "I am looking for" in Somali?',
-        questionFr: 'Comment dit-on "Je cherche" en Somali?',
-        correctAnswer: 'Waxaan raadinayaa',
-        options: ['Waxaan raadinayaa', 'Waxaan rabaa', 'Waxaan u baahnahay', 'Ma awoodaa?']
-      },
-      {
-        id: 'so-s2-5-7',
-        type: 'type-answer',
-        question: 'Type "I need" in Somali',
-        questionFr: 'Tapez "J\'ai besoin" en Somali',
-        correctAnswer: 'Waxaan u baahnahay'
-      },
-      {
-        id: 'so-s2-5-8',
-        type: 'multiple-choice',
-        question: '"Ma awoodaa?" is used to:',
-        questionFr: '"Ma awoodaa?" est utilisé pour:',
-        correctAnswer: 'Ask if someone is able/can do something',
-        options: ['Ask if someone is able/can do something', 'Say thank you', 'Ask for food', 'Say welcome']
-      },
-      {
-        id: 'so-s2-5-9',
-        type: 'fill-blank',
-        question: 'Complete: "Fadlan iiga ___" (Please help me)',
-        questionFr: 'Complétez: "Fadlan iiga ___" (Aidez-moi s\'il vous plaît)',
-        correctAnswer: 'caawiyo',
-        hint: 'The verb meaning "to help" (command form)',
-        hintFr: 'Le verbe signifiant "aider" (forme impérative)'
-      },
-      {
-        id: 'so-s2-5-10',
-        type: 'type-answer',
-        question: 'Type "I am looking for" in Somali',
-        questionFr: 'Tapez "Je cherche" en Somali',
-        correctAnswer: 'Waxaan raadinayaa'
-      },
-      {
-        id: 'so-s2-5-11',
-        type: 'multiple-choice',
-        question: 'To express a need (not just a want) you use:',
-        questionFr: 'Pour exprimer un besoin (pas seulement un désir) vous utilisez:',
-        correctAnswer: 'Waxaan u baahnahay',
-        options: ['Waxaan u baahnahay', 'Waxaan rabaa', 'Ma awoodaa?', 'Waxaan raadinayaa']
-      },
-      {
-        id: 'so-s2-5-12',
-        type: 'multiple-choice',
-        question: 'Which phrase asks for assistance?',
-        questionFr: 'Quelle phrase demande de l\'aide?',
-        correctAnswer: 'Fadlan i caawi',
-        options: ['Fadlan i caawi', 'Waxaan rabaa', 'Ma awoodaa?', 'Waxaan raadinayaa']
-      },
-      {
-        id: 'so-s2-5-13',
-        type: 'fill-blank',
-        question: 'Complete: "Waxaan u ___" (I need)',
-        questionFr: 'Complétez: "Waxaan u ___" (J\'ai besoin)',
-        correctAnswer: 'baahnahay',
-        hint: 'The verb phrase meaning "to need"',
-        hintFr: 'Le groupe verbal signifiant "avoir besoin"'
-      },
-      {
-        id: 'so-s2-5-14',
-        type: 'type-answer',
-        question: 'Type "Please help me" in Somali',
-        questionFr: 'Tapez "Aidez-moi s\'il vous plaît" en Somali',
-        correctAnswer: 'Fadlan i caawi'
-      },
-      {
-        id: 'so-s2-5-15',
-        type: 'multiple-choice',
-        question: '"Waxaan raadinayaa" is used when you are:',
-        questionFr: '"Waxaan raadinayaa" est utilisé quand vous:',
-        correctAnswer: 'Looking for something',
-        options: ['Looking for something', 'Offering food', 'Greeting someone', 'Leaving']
-      },
-      {
-        id: 'so-s2-5-16',
-        type: 'multiple-choice',
-        question: 'To politely ask a favor you start with:',
-        questionFr: 'Pour demander poliment une faveur vous commencez par:',
-        correctAnswer: 'Fadlan',
-        options: ['Fadlan', 'Haa', 'Maya', 'Hubaal']
-      },
-      {
-        id: 'so-s2-5-17',
-        type: 'fill-blank',
-        question: 'Complete: "Waxaan ___ayaa" (I am looking for)',
-        questionFr: 'Complétez: "Waxaan ___ayaa" (Je cherche)',
-        correctAnswer: 'raadin',
-        hint: 'The root verb meaning "to search"',
-        hintFr: 'Le verbe racine signifiant "chercher"'
-      },
-      {
-        id: 'so-s2-5-18',
-        type: 'type-answer',
-        question: 'Type "I want" in Somali',
-        questionFr: 'Tapez "Je veux" en Somali',
-        correctAnswer: 'Waxaan rabaa'
-      },
-      {
-        id: 'so-s2-5-19',
-        type: 'multiple-choice',
-        question: '"Ma awoodaa?" literally means:',
-        questionFr: '"Ma awoodaa?" signifie littéralement:',
-        correctAnswer: 'Are you able?',
-        options: ['Are you able?', 'Do you want?', 'Do you need?', 'Do you understand?']
-      },
-      {
-        id: 'so-s2-5-20',
-        type: 'type-answer',
-        question: 'Type "Can you?" in Somali',
-        questionFr: 'Tapez "Pouvez-vous?" en Somali',
-        correctAnswer: 'Ma awoodaa?'
-      }
-    ]
-  },
   // Stage 2, Lesson 6: Compliments
-  {
-    id: 'so-s2-6',
-    stageId: 'somali-stage-2',
-    lessonNumber: 6,
-    type: 'vocabulary',
-    title: 'Giving Compliments',
-    titleFr: 'Faire des compliments',
-    xpReward: 15,
-    exercises: [
-      {
-        id: 'so-s2-6-1',
-        type: 'multiple-choice',
-        question: 'How do you say "I am very happy" in Somali?',
-        questionFr: 'Comment dit-on "Je suis très heureux" en Somali?',
-        correctAnswer: 'Aad baan ugu faraxsanahay',
-        options: ['Aad baan ugu faraxsanahay', 'Waa qurux badan tahay', 'Si fiican ayaad u samaaysay', 'Waa fiican tahay']
-      },
-      {
-        id: 'so-s2-6-2',
-        type: 'multiple-choice',
-        question: 'What does "Waa qurux badan tahay" mean?',
-        questionFr: 'Que signifie "Waa qurux badan tahay"?',
-        correctAnswer: 'You are beautiful',
-        options: ['You are beautiful', 'You are smart', 'Well done', 'It is good']
-      },
-      {
-        id: 'so-s2-6-3',
-        type: 'type-answer',
-        question: 'Type "You are very smart" in Somali',
-        questionFr: 'Tapez "Vous êtes très intelligent" en Somali',
-        correctAnswer: 'Aad ayaad u caqli badan tahay'
-      },
-      {
-        id: 'so-s2-6-4',
-        type: 'multiple-choice',
-        question: '"Si fiican ayaad u samaaysay" means:',
-        questionFr: '"Si fiican ayaad u samaaysay" signifie:',
-        correctAnswer: 'Well done',
-        options: ['Well done', 'You are beautiful', 'I am happy', 'It is good']
-      },
-      {
-        id: 'so-s2-6-5',
-        type: 'fill-blank',
-        question: 'Complete: "Waa ___ tahay" (It is good)',
-        questionFr: 'Complétez: "Waa ___ tahay" (C\'est bien)',
-        correctAnswer: 'fiican',
-        hint: 'The adjective meaning "good/fine"',
-        hintFr: 'L\'adjectif signifiant "bien/bon"'
-      },
-      {
-        id: 'so-s2-6-6',
-        type: 'multiple-choice',
-        question: 'How do you say "It is good" in Somali?',
-        questionFr: 'Comment dit-on "C\'est bien" en Somali?',
-        correctAnswer: 'Waa fiican yahay',
-        options: ['Waa fiican yahay', 'Waa xun tahay', 'Aad baan ugu faraxsanahay', 'Si fiican ayaad u samaaysay']
-      },
-      {
-        id: 'so-s2-6-7',
-        type: 'type-answer',
-        question: 'Type "You are beautiful" in Somali',
-        questionFr: 'Tapez "Tu es beau/belle" en Somali',
-        correctAnswer: 'Waad qurux badan tahay'
-      },
-      {
-        id: 'so-s2-6-8',
-        type: 'multiple-choice',
-        question: '"Aad baan ugu faraxsanahay" expresses:',
-        questionFr: '"Aad baan ugu faraxsanahay" exprime:',
-        correctAnswer: 'Great happiness',
-        options: ['Great happiness', 'Sadness', 'Surprise', 'Disagreement']
-      },
-      {
-        id: 'so-s2-6-9',
-        type: 'fill-blank',
-        question: 'Complete: "Aad ayaad u ___ tahay" (You are very smart)',
-        questionFr: 'Complétez: "Aad ayaad u ___ tahay" (Vous êtes très intelligent)',
-        correctAnswer: 'caqoon',
-        hint: 'The adjective meaning "smart/wise"',
-        hintFr: 'L\'adjectif signifiant "intelligent/sage"'
-      },
-      {
-        id: 'so-s2-6-10',
-        type: 'type-answer',
-        question: 'Type "Well done" in Somali',
-        questionFr: 'Tapez "Bien fait" en Somali',
-        correctAnswer: 'Si fiican ayaad u samaysay'
-      },
-      {
-        id: 'so-s2-6-11',
-        type: 'multiple-choice',
-        question: 'To praise someone\'s work you say:',
-        questionFr: 'Pour féliciter quelqu\'un pour son travail vous dites:',
-        correctAnswer: 'Si fiican ayaad u samaysay',
-        options: ['Si fiican ayaad u samaysay', 'Waa qurux badan tahay', 'Aad baan ugu faraxsanahay', 'Raali ka ahow']
-      },
-      {
-        id: 'so-s2-6-12',
-        type: 'multiple-choice',
-        question: '"Qurux badan" in Somali means:',
-        questionFr: '"Qurux badan" en Somali signifie:',
-        correctAnswer: 'Very beautiful',
-        options: ['Very beautiful', 'Very smart', 'Very happy', 'Very good']
-      },
-      {
-        id: 'so-s2-6-13',
-        type: 'fill-blank',
-        question: 'Complete: "Aad baan ugu ___" (I am very happy)',
-        questionFr: 'Complétez: "Aad baan ugu ___" (Je suis très heureux)',
-        correctAnswer: 'faraxsanahay',
-        hint: 'The adjective phrase meaning "happy/joyful"',
-        hintFr: 'L\'adjectif signifiant "heureux/joyeux"'
-      },
-      {
-        id: 'so-s2-6-14',
-        type: 'type-answer',
-        question: 'Type "I am very happy" in Somali',
-        questionFr: 'Tapez "Je suis très heureux" en Somali',
-        correctAnswer: 'Aad baan ugu faraxsanahay'
-      },
-      {
-        id: 'so-s2-6-15',
-        type: 'multiple-choice',
-        question: 'Which phrase is a compliment about appearance?',
-        questionFr: 'Quelle phrase est un compliment sur l\'apparence?',
-        correctAnswer: 'Waad qurux badan tahay',
-        options: ['Waad qurux badan tahay', 'Si fiican ayaad u samaaysay', 'Aad baan ugu faraxsanahay', 'Waa fiican tahay']
-      },
-      {
-        id: 'so-s2-6-16',
-        type: 'multiple-choice',
-        question: 'Which phrase is a compliment about intelligence?',
-        questionFr: 'Quelle phrase est un compliment sur l\'intelligence?',
-        correctAnswer: 'Aad ayaad u caqli badan tahay',
-        options: ['Aad ayaad u caqli badan tahay', 'Waa qurux badan tahay', 'Si fiican ayaad u samaaysay', 'Aad baan ugu faraxsanahay']
-      },
-      {
-        id: 'so-s2-6-17',
-        type: 'fill-blank',
-        question: 'Complete: "Si ___ ayaad u samaaysay" (Well done)',
-        questionFr: 'Complétez: "Si ___ ayaad u samaaysay" (Bien fait)',
-        correctAnswer: 'fiican',
-        hint: 'Means "good/well"',
-        hintFr: 'Signifie "bien/bon"'
-      },
-      {
-        id: 'so-s2-6-18',
-        type: 'type-answer',
-        question: 'Type "It is good" in Somali',
-        questionFr: 'Tapez "C\'est bien" en Somali',
-        correctAnswer: 'Waa fiican yahay'
-      },
-      {
-        id: 'so-s2-6-19',
-        type: 'multiple-choice',
-        question: '"Caqli" in Somali refers to:',
-        questionFr: '"Caqli" en Somali fait référence à:',
-        correctAnswer: 'Being smart/wise',
-        options: ['Being smart/wise', 'Being beautiful', 'Being happy', 'Being kind']
-      },
-      {
-        id: 'so-s2-6-20',
-        type: 'type-answer',
-        question: 'Type "You are very smart" in Somali',
-        questionFr: 'Tapez "Vous êtes très intelligent" en Somali',
-        correctAnswer: 'Aad ayaad u caqli badan tahay'
-      }
-    ]
-  },
   // Stage 2, Lesson 7: Review — Polite & Formal Speech
-  {
-    id: 'so-s2-7',
-    stageId: 'somali-stage-2',
-    lessonNumber: 7,
-    type: 'vocabulary',
-    title: 'Stage 2 Review',
-    titleFr: 'Révision Étape 2',
-    xpReward: 20,
-    exercises: [
-      {
-        id: 'so-s2-7-1',
-        type: 'multiple-choice',
-        question: 'What is "Please" in Somali?',
-        questionFr: 'Comment dit-on "S\'il vous plaît" en Somali?',
-        correctAnswer: 'Fadlan',
-        options: ['Fadlan', 'Mahadsanid', 'Raali ka ahow', 'Haa']
-      },
-      {
-        id: 'so-s2-7-2',
-        type: 'multiple-choice',
-        question: 'What does "Raali ka ahow" mean?',
-        questionFr: 'Que signifie "Raali ka ahow"?',
-        correctAnswer: 'Sorry / Forgive me',
-        options: ['Sorry / Forgive me', 'Thank you', 'Welcome', 'Sit down']
-      },
-      {
-        id: 'so-s2-7-3',
-        type: 'type-answer',
-        question: 'Type "You\'re welcome" in Somali',
-        questionFr: 'Tapez "De rien" en Somali',
-        correctAnswer: 'Adiga ayaa mudan'
-      },
-      {
-        id: 'so-s2-7-4',
-        type: 'multiple-choice',
-        question: '"Fariiso" means:',
-        questionFr: '"Fariiso" signifie:',
-        correctAnswer: 'Sit down',
-        options: ['Sit down', 'Come in', 'Please eat', 'Welcome']
-      },
-      {
-        id: 'so-s2-7-5',
-        type: 'fill-blank',
-        question: 'Complete: "Waxaan ___" (I want)',
-        questionFr: 'Complétez: "Waxaan ___" (Je veux)',
-        correctAnswer: 'rabaa',
-        hint: 'The verb for "want"',
-        hintFr: 'Le verbe pour "vouloir"'
-      },
-      {
-        id: 'so-s2-7-6',
-        type: 'multiple-choice',
-        question: 'How do you say "Of course" in Somali?',
-        questionFr: 'Comment dit-on "Bien sûr" en Somali?',
-        correctAnswer: 'Hubaal',
-        options: ['Hubaal', 'Haa', 'Sax', 'Laga yaabo']
-      },
-      {
-        id: 'so-s2-7-7',
-        type: 'type-answer',
-        question: 'Type "I need" in Somali',
-        questionFr: 'Tapez "J\'ai besoin" en Somali',
-        correctAnswer: 'Waxaan u baahnahay'
-      },
-      {
-        id: 'so-s2-7-8',
-        type: 'multiple-choice',
-        question: '"Waan ku cafiyay" is used to say:',
-        questionFr: '"Waan ku cafiyay" est utilisé pour dire:',
-        correctAnswer: 'You are forgiven',
-        options: ['You are forgiven', 'Please help me', 'I agree', 'Come in']
-      },
-      {
-        id: 'so-s2-7-9',
-        type: 'fill-blank',
-        question: 'Complete: "Aad ayaad u ___ tahay" (You are very smart)',
-        questionFr: 'Complétez: "Aad ayaad u ___ tahay" (Vous êtes très intelligent)',
-        correctAnswer: 'caqoon',
-        hint: 'The word for "smart"',
-        hintFr: 'Le mot pour "intelligent"'
-      },
-      {
-        id: 'so-s2-7-10',
-        type: 'multiple-choice',
-        question: 'Which phrase means "Please help me"?',
-        questionFr: 'Quelle phrase signifie "Aidez-moi s\'il vous plaît"?',
-        correctAnswer: 'Fadlan i caawi',
-        options: ['Fadlan i caawi', 'Ma awoodaa?', 'Waxaan raadinayaa', 'Soo gal']
-      },
-      {
-        id: 'so-s2-7-11',
-        type: 'type-answer',
-        question: 'Type "Maybe" in Somali',
-        questionFr: 'Tapez "Peut-être" en Somali',
-        correctAnswer: 'Laga yaabo'
-      },
-      {
-        id: 'so-s2-7-12',
-        type: 'multiple-choice',
-        question: '"Gurigayagu waa gurigaaga" expresses:',
-        questionFr: '"Gurigayagu waa gurigaaga" exprime:',
-        correctAnswer: 'Somali hospitality',
-        options: ['Somali hospitality', 'An apology', 'A request', 'A compliment on appearance']
-      },
-      {
-        id: 'so-s2-7-13',
-        type: 'fill-blank',
-        question: 'Complete: "Soo ___" (Come in)',
-        questionFr: 'Complétez: "Soo ___" (Entrez)',
-        correctAnswer: 'gal',
-        hint: 'The verb for "enter"',
-        hintFr: 'Le verbe pour "entrer"'
-      },
-      {
-        id: 'so-s2-7-14',
-        type: 'type-answer',
-        question: 'Type "Well done" in Somali',
-        questionFr: 'Tapez "Bien fait" en Somali',
-        correctAnswer: 'Si fiican ayaad u samaysay'
-      },
-      {
-        id: 'so-s2-7-15',
-        type: 'multiple-choice',
-        question: '"Waan ku raacaanaa" means:',
-        questionFr: '"Waan ku raacaanaa" signifie:',
-        correctAnswer: 'I agree',
-        options: ['I agree', 'I disagree', 'Of course', 'Maybe']
-      },
-      {
-        id: 'so-s2-7-16',
-        type: 'multiple-choice',
-        question: 'To say "Thank you very much" in Somali you say:',
-        questionFr: 'Pour dire "Merci beaucoup" en Somali on dit:',
-        correctAnswer: 'Aad ayaad u mahadsan tahay',
-        options: ['Aad ayaad u mahadsan tahay', 'Mahadsanid', 'Fadlan', 'Waa fiican tahay']
-      },
-      {
-        id: 'so-s2-7-17',
-        type: 'fill-blank',
-        question: 'Complete: "Waa qurux ___ tahay" (You are beautiful)',
-        questionFr: 'Complétez: "Waa qurux ___ tahay" (Tu es beau/belle)',
-        correctAnswer: 'badan',
-        hint: 'Means "much/many" — here intensifying "beautiful"',
-        hintFr: 'Signifie "beaucoup/très" — ici intensifiant "beau"'
-      },
-      {
-        id: 'so-s2-7-18',
-        type: 'type-answer',
-        question: 'Type "I disagree" in Somali',
-        questionFr: 'Tapez "Je ne suis pas d\'accord" en Somali',
-        correctAnswer: 'Kuma raacsani'
-      },
-      {
-        id: 'so-s2-7-19',
-        type: 'multiple-choice',
-        question: '"Fadlan wax cun" is said by a Somali host to:',
-        questionFr: '"Fadlan wax cun" est dit par un hôte Somali pour:',
-        correctAnswer: 'Invite guests to eat',
-        options: ['Invite guests to eat', 'Ask guests to leave', 'Greet guests at the door', 'Apologize to guests']
-      },
-      {
-        id: 'so-s2-7-20',
-        type: 'type-answer',
-        question: 'Type "I am very happy" in Somali',
-        questionFr: 'Tapez "Je suis très heureux" en Somali',
-        correctAnswer: 'Aad baan ugu faraxsanahay'
-      }
-    ]
-  }
 ];

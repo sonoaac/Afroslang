@@ -82,3 +82,29 @@ Larajasse's "dhawow", "bidih" and "korrah" count as hits. It also reports which 
   - "booqo" -> **i soo arag**
 - Days: Isniin, Talaado, Arbaca (Larajasse "arbaha"), Khamiis, Jimce, Sabti, Axad.
 - Sick = buka (Larajasse "ill, a., ... (sick) buka").
+
+## Stage 6 (so6.json: 107 words, 22 phrases)
+- Found: 82 of 107 (63 also in the modern texts).
+- Roots and Larajasse spellings for the words not found as written:
+  - hungry **gaajaysan**: Larajasse "gajaisan, a., hungry"; the modern texts have gaajaysan.
+  - thirsty: harraad (phrasebook "harraadantahay").
+  - full: dhereg (Larajasse); stir **walaaq** (Larajasse "stir, v.tr., ... walah"); hare **bakayle** (Larajasse "bakatla").
+  - Inflected forms of found roots: karinno / karinaynaa (karis), cusbada (cusbo), qadadu, cashadu, deyrka, bisaddu, xaaqayaa, qubeysanayaa.
+- Changed after the check:
+  - "a cook" = "karise" (not found) -> **Cunto karinta waad taqaannaa** ("you know cooking"), from Larajasse "cook, n., deriya karis, sor karis".
+- Dish names, not in the dictionaries: canjeero, sambuusi, bariis iskukaris. Source them from the food references in notes/somali-dishes.md, then native review.
+
+## Stage 7 (so7.json: 102 words, 23 phrases)
+- Found: 87 of 102 (68 also in the modern texts).
+- Not found as written. These are inflected forms of found roots:
+  - xorriyadda, durbaanka, heesno, garaacday, bislaaday, buluugga, magacyadayada, qaraabadayda, sheekadaadu, dhegaysta, ugaarsi (ugaar)
+- Larajasse spellings for the roots:
+  - fox **dawaco** = Larajasse "dawa'o"
+  - divide **qaybi** = Larajasse "haibi"
+  - prayer **duco** = Larajasse "du'o"
+- xalwo is the name of a sweet; native review.
+- Tale sources:
+  - Opening "Sheeko sheeko!" / "Sheeko xariir!": USAID 2030 "The Next Generation of Storytellers" (Mogadishu Book Fair). The novel text has "Sheeko xariireed".
+  - The tale of the lion, the hyena and the fox sharing the camel: "The Lion, King of the Animals", ethiopianfolktales.com (Somalia, narrated by Osman Abdulahi Ahmed), and the "parable of predation" in Somali animal tales (Lilius 2006).
+  - The closing "Sheekadii waa dhammaatay" is plain Somali, not a sourced formula; native review.
+- Names: SBS Cultural Atlas, Somali naming. A person's name is followed by the father's and the grandfather's names; male twins are often Xasan + Xuseen. No seventh-day naming detail was found, so the lessons say only "magac bixin".
