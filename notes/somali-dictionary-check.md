@@ -43,3 +43,17 @@ Larajasse's "dhawow", "bidih" and "korrah" count as hits. It also reports which 
     shaqayno (shaqo; the modern texts have shaqaysto, shaqeeyaan)
   - wadajir (wada + jir)
 - Martisoor (hospitality) and Bismillaah are not in the old dictionaries. Martisoor = marti (guest) + soor (food); native check needed.
+
+## Stage 3 (so3.json: 100 words, 40 phrases)
+- Found: 83 of 100 (69 also in the modern texts).
+- Changed after the check:
+  - firewood = **xaabo**: Larajasse "habo = fuel, firewood". Wood is "hori, pl. -yo" = qori / qoryo.
+  - point at the board: "farta ku fiiq" -> **tilmaan** (point out); tilmaan is in the modern texts.
+  - wipe the board: "masax" -> **tirtir** (wipe off, erase); the phrasebook has "tirtire".
+  - birthday wish: "Cimri dheer" -> **Cimrigaagu ha raago**, from Larajasse's "'emrigagu ha rago, may your life be prolonged".
+    The novel has "Cimrigaygu".
+  - bless = barakee: Larajasse "bless, v.tr., barakadai".
+- Not found as written. These are inflected forms of found roots:
+  - boorsadaada, sabuuradda, buugaagtiinna, saxamada, qalinkaaga, nasashada, dhalashadayda, tirinta / tirodan (tiri),
+    dhammaanteen (dhammaan), bislaatay (Larajasse "bisishahai" = ripe)
+- macallimad (woman teacher) = macallin + -ad, the usual feminine ending; native check needed.
