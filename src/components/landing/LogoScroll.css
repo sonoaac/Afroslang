@@ -1,6 +1,6 @@
 /* The logo scroll section under the map (12/16). The section is tall; its stage sticks to the screen while you
    scroll through it, so the scroll plays the frames. */
-.lsx { position: relative; height: 420svh; background: #ffdbf6; }   /* = the map sea (.adm), one colour all the way down */
+.lsx { position: relative; height: 480svh; background: #ffdbf6; }   /* = the map sea (.adm), one colour all the way down */
 .lsx--still { height: 100svh; }
 .lsx-stage { position: sticky; top: 0; height: 100svh; overflow: hidden; display: flex; align-items: center; justify-content: center; }
 .lsx-zoom { width: min(92vw, 70svh, 560px); aspect-ratio: 1; transform-origin: 50% 50%; will-change: transform; }

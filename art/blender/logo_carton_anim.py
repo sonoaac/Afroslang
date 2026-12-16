@@ -15,6 +15,7 @@ args = sys.argv[sys.argv.index('--') + 1:]
 OUTD = os.path.abspath(args[0])
 WIDTH = int(args[1]) if len(args) > 1 else 640
 NF = int(args[2]) if len(args) > 2 else 72
+NI = 20          # 12/16 user: "54 is to fall out first" = an intro: 54 drops in from above (squash + bounce), then the pour
 MODE = args[3] if len(args) > 3 else 'pour'
 NS = int(args[4]) if len(args) > 4 else 28
 LABEL_JSON = args[5] if len(args) > 5 else ''
@@ -236,6 +237,47 @@ def main():
     cam.data.ortho_scale = span
     cam.data.shift_x = (max(xs) + min(xs)) / 2 / span
     cam.data.shift_y = (max(ys) + min(ys)) / 2 / span
+    # ── 12/16: the intro. Everything above moves NI frames later; "54" drops in first ────────
+    def all_fcurves():
+        for a in bpy.data.actions:
+            if getattr(a, 'layers', None):
+                for L in a.layers:
+                    for st in L.strips:
+                        for cb in st.channelbags:
+                            yield from cb.fcurves
+            elif hasattr(a, 'fcurves'):
+                yield from a.fcurves
+    for fc in all_fcurves():
+        for kp in fc.keyframe_points:
+            kp.co.x += NI; kp.handle_left.x += NI; kp.handle_right.x += NI
+        fc.update()
+    END = NF + NI
+    sc.frame_start, sc.frame_end = 1, END
+    p54 = bpy.data.objects['Print_54']
+    L0, S0 = p54.location.copy(), p54.scale.copy()
+    xax = (p54.matrix_world.to_3x3() @ Vector((1, 0, 0))).normalized()
+    w54 = max(v.co.x for v in p54.data.vertices) - min(v.co.x for v in p54.data.vertices)
+    HGT = 2.6
+    # (height above its spot, width stretch, height stretch) per frame; local y = up for the standing text
+    def drop(f):
+        if f <= 11:
+            t = (f - 1) / 10
+            sy = 1.0 + 0.14 * max(0.0, (t - 0.55) / 0.45)            # stretches as it speeds up
+            return HGT * (1 - t * t), 1 / math.sqrt(sy), sy
+        hop = {12: (0, 1.26, 0.70), 13: (0.07, 0.93, 1.12), 14: (0.13, 0.98, 1.04), 15: (0.15, 1, 1),
+               16: (0.10, 1, 1), 17: (0, 1.08, 0.9), 18: (0, 0.98, 1.03), 19: (0, 1.01, 0.99)}
+        return hop.get(f, (0, 1, 1))
+    for f in range(1, NI + 1):
+        z, sx, sy = drop(f)
+        p54.scale = (S0.x * sx, S0.y * sy, S0.z)
+        p54.location = L0 + Vector((0, 0, z)) - xax * (w54 * (sx - 1) / 2)      # squash about its middle, feet down
+        p54.keyframe_insert('location', frame=f); p54.keyframe_insert('scale', frame=f)
+    # "ling" squashes a little where the pour lands on it, and springs back
+    hit = t_pour + 5 + NI
+    ls0 = ling.scale.copy()
+    for f, (sx, sy) in ((hit - 1, (1, 1)), (hit + 2, (1.04, 0.93)), (hit + 5, (0.99, 1.03)), (hit + 8, (1, 1))):
+        ling.scale = (ls0.x * sx, ls0.y * sy, ls0.z); ling.keyframe_insert('scale', frame=f)
+
     if MODE == 'spin':
         # the empty carton (straw and all) turns half round on its own spot; "ling" stays
         bpy.context.view_layer.update()
@@ -244,26 +286,26 @@ def main():
         sc.collection.objects.link(piv)
         piv.location = (c.x, c.y, 0)
         bpy.context.view_layer.update()
-        sc.frame_set(NF)                        # freeze everything at the end of the pour, then hang it on the pivot
+        sc.frame_set(END)                       # freeze everything at the end of the pour, then hang it on the pivot
         for o in carton_parts + straw_parts + [inside]:
             mw = o.matrix_world.copy()
             if o.animation_data:
                 o.animation_data_clear()
             o.parent = piv
             o.matrix_world = mw
-        for f, a in ((NF, 0.0), (NF + NS, math.pi)):
-            piv.rotation_euler = (0, 0, a); piv.keyframe_insert('rotation_euler', frame=f, index=2)
-        for fc in (piv.animation_data.action.fcurves if hasattr(piv.animation_data.action, 'fcurves') else []):
-            for kp in fc.keyframe_points:
-                kp.interpolation = 'SINE'; kp.easing = 'EASE_IN_OUT'
-        sc.frame_start, sc.frame_end = NF + 1, NF + NS
+        for i in range(NS + 1):                 # half a turn that swings a little past and settles back (ease-out-back)
+            t = i / NS
+            e = 1 + 2.3 * (t - 1) ** 3 + 1.3 * (t - 1) ** 2
+            e = e if t > 0.5 else 4 * t * t * t   # ease in from rest
+            piv.rotation_euler = (0, 0, math.pi * e); piv.keyframe_insert('rotation_euler', frame=END + i, index=2)
+        sc.frame_start, sc.frame_end = END + 1, END + NS
         if LABEL_JSON:
             import json
             from bpy_extras.object_utils import world_to_camera_view
-            sc.frame_set(NF + NS)
+            sc.frame_set(END + NS)
             pts = [world_to_camera_view(sc, cam, label.matrix_world @ v.co) for v in label.data.vertices]
             xs, ys = [p.x for p in pts], [1 - p.y for p in pts]
-            json.dump({'pour': NF, 'spin': NS, 'label': {'x': min(xs), 'y': min(ys), 'w': max(xs) - min(xs), 'h': max(ys) - min(ys)}},
+            json.dump({'pour': END, 'spin': NS, 'label': {'x': min(xs), 'y': min(ys), 'w': max(xs) - min(xs), 'h': max(ys) - min(ys)}},
                       open(LABEL_JSON, 'w'), indent=1)
             print('label', LABEL_JSON)
     sc.render.filepath = os.path.join(OUTD, 'f_')

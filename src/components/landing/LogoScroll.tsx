@@ -1,6 +1,6 @@
 // ── The logo scroll section under the map (12/16, user) ─────────────────────────────────────────────────────
-// Scrolling plays it: the glass carton pours its bissap up the straw into "ling" (frames 1-48), the empty carton
-// spins round to its back (49-76), then the view zooms onto the INGREDIENTS label and the label's text appears as
+// Scrolling plays it: "54" drops onto the carton (squash + bounce, 12/16), the glass carton pours its bissap up the straw into "ling" (frames 1-68), the empty carton
+// spins round to its back (69-96), then the view zooms onto the INGREDIENTS label and the label's text appears as
 // real page text, so it is sharp on every screen. Frames: art/blender/logo_carton_anim.py (pour + spin) ->
 // public/logo_scroll/NN.webp; the label's box in the last frame: logoScroll.json. Frames load only when the section
 // comes near, and people who turn motion off get the last frame + the text, no scroll play.
@@ -17,7 +17,7 @@ const src = (n: number) => `/logo_scroll/${String(n).padStart(2, '0')}.webp`;
 const clamp = (v: number, a = 0, b = 1) => Math.min(b, Math.max(a, v));
 const ease = (t: number) => t * t * (3 - 2 * t);
 // share of the scroll for each part
-const POUR_END = 0.48, SPIN_END = 0.72, ZOOM_END = 0.9;
+const POUR_END = 0.56, SPIN_END = 0.76, ZOOM_END = 0.91;   // the pour part starts with "54" dropping in (frames 1-20)
 
 export function LogoScroll() {
   const sec = useRef<HTMLElement>(null);
