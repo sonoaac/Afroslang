@@ -123,10 +123,11 @@ def black_ink():
     return m
 
 
-def logo_text(body, size, loc, m, name, outline=0.03, spacing=1.06, shadow=0.055):
+def logo_text(body, size, loc, m, name, outline=0.03, spacing=1.06, shadow=0.055, tilt=0.0):
     """Text in the header logo's look (.lp-brand): Comic Sans bold, wide letter spacing, a thick BLACK outline and a
     black drop shadow down and to the right (the CSS text-shadow), as a child so it follows every move and squash."""
-    bpy.ops.object.text_add(location=loc, rotation=(math.pi / 2, 0, 0))
+    # tilt = degrees, turned about the view axis round the text's bottom-left corner (CSS rotate + origin 0% 100%)
+    bpy.ops.object.text_add(location=loc, rotation=(math.pi / 2, math.radians(tilt), 0))
     o = bpy.context.object
     o.name = name
     o.data.body = body
@@ -212,7 +213,8 @@ def main():
     top = add('cube', loc=(base.x, base.y, 0.05 + h - 0.12), scale=((w - 0.1) / 2, (d - 0.1) / 2, 0.01))
     finish(top, mat('#7a0f2e', 0.3), smooth=False, outline=0)
     # "54" higher on the front, the bird sticker under it (texts keep their look)
-    logo_text('54', 0.78, (base.x - 0.39, base.y - 0.33, 1.02), mat('#ffffff', 0.5), 'Print_54', outline=0.022, shadow=0.04)
+    # 12/16 user: tilted like the header logo (.lp-brand-54: rotate(-14deg) about its bottom-left, 1.12x the LING size)
+    logo_text('54', 0.84, (base.x - 0.34, base.y - 0.33, 0.9), mat('#ffffff', 0.5), 'Print_54', outline=0.022, shadow=0.04, tilt=-14 - math.degrees(TILT))   # the carton's own lean takes 8 deg off, so 14 on screen
     sticker(Vector((base.x, base.y - d / 2 - 0.02, 0.55)), 0.7)
     label = sticker(Vector((base.x, base.y + d / 2 + 0.02, 0.95)), 0.74, file='carton_label.png', back=True)
     carton_parts = ui.PARTS[n0:]
