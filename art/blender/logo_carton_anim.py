@@ -31,7 +31,8 @@ ui, add, finish, mat, text, smooth, lean, carton = G['ui'], G['add'], G['finish'
 lin = ui.lin
 BISSAP, INK54, STRAW, TILT = G['BISSAP'], G['INK54'], G['STRAW'], G['TILT']
 WINE = '#9a1236'                                   # the bissap in the glass (same as the bissap-cup logo)
-EMPTY = '#f8e6ee'                                  # "ling" before it fills: pale pink glass
+EMPTY = '#ffffff'                                  # "LING" before it fills: white, like the logo's 54
+LOGO_RED = '#b00020'                               # 12/16 user: the texts look like the header logo (54 white, LING red, black ink + drop shadow)
 
 
 def key(obj, path, frame, value, index=-1):
@@ -78,7 +79,7 @@ def fill_mat(level_frames):
     lt = nt.nodes.new('ShaderNodeMath'); lt.operation = 'LESS_THAN'
     mix = nt.nodes.new('ShaderNodeMix'); mix.data_type = 'RGBA'
     mix.inputs['A'].default_value = (*lin(EMPTY), 1)
-    mix.inputs['B'].default_value = (*lin(BISSAP), 1)
+    mix.inputs['B'].default_value = (*lin(LOGO_RED), 1)
     nt.links.new(geo.outputs['Position'], sep.inputs[0])
     nt.links.new(sep.outputs['Z'], lt.inputs[0])
     nt.links.new(lvl.outputs[0], lt.inputs[1])
@@ -107,6 +108,48 @@ def flow(points, r, m, name):
     bpy.context.scene.collection.objects.link(o)
     cu.materials.append(m)
     return o                      # not in ui.PARTS: frame() only handles meshes
+
+
+def black_ink():
+    m = bpy.data.materials.new('ink_black')
+    m.use_backface_culling = True             # the inverted-hull outline only shows round the edges (as ui_icons ink)
+    m.use_nodes = True
+    nt = m.node_tree
+    nt.nodes.clear()
+    e = nt.nodes.new('ShaderNodeEmission')
+    e.inputs['Color'].default_value = (0, 0, 0, 1)
+    o = nt.nodes.new('ShaderNodeOutputMaterial')
+    nt.links.new(e.outputs[0], o.inputs[0])
+    return m
+
+
+def logo_text(body, size, loc, m, name, outline=0.03, spacing=1.06, shadow=0.055):
+    """Text in the header logo's look (.lp-brand): Comic Sans bold, wide letter spacing, a thick BLACK outline and a
+    black drop shadow down and to the right (the CSS text-shadow), as a child so it follows every move and squash."""
+    bpy.ops.object.text_add(location=loc, rotation=(math.pi / 2, 0, 0))
+    o = bpy.context.object
+    o.name = name
+    o.data.body = body
+    o.data.font = bpy.data.fonts.load(G['FONT'], check_existing=True)
+    o.data.size = size
+    o.data.space_character = spacing
+    o.data.extrude = 0.03
+    o.data.bevel_depth = 0.012
+    o.data.align_x = 'LEFT'
+    bpy.ops.object.convert(target='MESH')
+    finish(o, m, smooth=False, outline=outline)
+    blk = black_ink()
+    o.data.materials[1] = blk
+    sh = o.copy()
+    sh.data = o.data.copy()
+    sh.name = name + '_Shadow'
+    sh.data.materials[0] = blk
+    sh.data.materials[1] = blk
+    bpy.context.scene.collection.objects.link(sh)
+    sh.parent = o
+    sh.matrix_parent_inverse.identity()
+    sh.location, sh.rotation_euler, sh.scale = (shadow, -shadow, 0.09), (0, 0, 0), (1, 1, 1)   # local: x right, y up, +z = away from the camera (behind)
+    return o
 
 
 def sticker(c, w, rot=0.0, file='logo_sticker.png', back=False):
@@ -169,7 +212,7 @@ def main():
     top = add('cube', loc=(base.x, base.y, 0.05 + h - 0.12), scale=((w - 0.1) / 2, (d - 0.1) / 2, 0.01))
     finish(top, mat('#7a0f2e', 0.3), smooth=False, outline=0)
     # "54" higher on the front, the bird sticker under it (texts keep their look)
-    text('54', 0.78, (base.x - 0.37, base.y - 0.33, 1.02), mat(INK54, 0.45), extrude=0.03, outline=0.018, name='Print_54')
+    logo_text('54', 0.78, (base.x - 0.39, base.y - 0.33, 1.02), mat('#ffffff', 0.5), 'Print_54', outline=0.022, shadow=0.04)
     sticker(Vector((base.x, base.y - d / 2 - 0.02, 0.55)), 0.7)
     label = sticker(Vector((base.x, base.y + d / 2 + 0.02, 0.95)), 0.74, file='carton_label.png', back=True)
     carton_parts = ui.PARTS[n0:]
@@ -189,10 +232,10 @@ def main():
 
     # ── "ling": pale glass that fills red from the bottom ────────────────────────────────────
     lx = -0.45
-    ling = text('ling', 1.55, (lx, 0, 0.0), mat(BISSAP, 0.5), extrude=0.14, outline=0.03, name='Ling')
+    ling = logo_text('LING', 1.3, (lx, 0, 0.0), mat(LOGO_RED, 0.5), 'Ling', outline=0.032, shadow=0.07)
     lv = [ling.matrix_world @ v.co for v in ling.data.vertices]
     zmin, zmax = min(v.z for v in lv), max(v.z for v in lv)
-    lvl = [v for v in lv if v.x < lx + 0.45]
+    lvl = [v for v in lv if v.x < lx + 0.45 and v.z > zmax - 0.25]        # the top of the L's upright
     ltop = Vector(((min(v.x for v in lvl) + max(v.x for v in lvl)) / 2, 0, max(v.z for v in lvl) - 0.03))
     ling.data.materials[0] = fill_mat([(1, zmin - 0.05), (t_pour + 4, zmin - 0.05), (t_full, zmax + 0.05), (NF, zmax + 0.05)])
 
