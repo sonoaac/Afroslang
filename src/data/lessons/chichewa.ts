@@ -32153,6 +32153,7799 @@ export const chichewaLessons: Lesson[] = [
     ]
   },
   // <<< stage-4
+  // >>> stage-5 (art/lessons/chichewa_stage5.py)
+  {
+    "id": "ny-k5a-1",
+    "stageId": "chichewa-stage-5",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Msika waukulu: at the cloth stall",
+    "titleFr": "Msika waukulu : au stand de tissus",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k5a1-q1",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Chonde, ndipatseni chitenje.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Chonde, ndipatseni chitenje. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "The chitenje is the queen of cloths at the market.",
+        "explainFr": "Le chitenje est la reine des tissus au marché.",
+        "act": {
+          "scene": "cloth",
+          "line": "Chonde, ndipatseni chitenje.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k5a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Msika waukulu\" mean?",
+        "questionFr": "Que veut dire « Msika waukulu » ?",
+        "correctAnswer": "The big market",
+        "options": [
+          "Clothes",
+          "Buy (polite)",
+          "The big market",
+          "Bag, pocket"
+        ],
+        "correctAnswerFr": "Le grand marché",
+        "optionsFr": [
+          "Vêtements",
+          "Achetez",
+          "Le grand marché",
+          "Sac, poche"
+        ],
+        "explain": "\"Msika waukulu\" = the big market. Old Town market in Lilongwe and Limbe market in Blantyre are among the biggest in Malawi.",
+        "explainFr": "« Msika waukulu » = le grand marché. Le marché d'Old Town à Lilongwe et celui de Limbe à Blantyre sont parmi les plus grands du Malawi."
+      },
+      {
+        "id": "ny-k5a1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Zovala\" mean?",
+        "questionFr": "Que veut dire « Zovala » ?",
+        "correctAnswer": "Clothes",
+        "options": [
+          "To wear, to dress",
+          "Customer",
+          "Clothes",
+          "The big market"
+        ],
+        "correctAnswerFr": "Vêtements",
+        "optionsFr": [
+          "S'habiller, porter",
+          "Client",
+          "Vêtements",
+          "Le grand marché"
+        ],
+        "explain": "\"Zovala\" = Clothes.",
+        "explainFr": "« Zovala » = Vêtements."
+      },
+      {
+        "id": "ny-k5a1-q4",
+        "type": "multiple-choice",
+        "question": "Do what Agogo Banda asks: \"Ndikufuna malaya awa.\"",
+        "questionFr": "Fais ce que demande Agogo Banda : « Ndikufuna malaya awa. »",
+        "correctAnswer": "Give the shirt",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals"
+        ],
+        "correctAnswerFr": "Donne la chemise",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales"
+        ],
+        "explain": "\"Malaya awa\" = this shirt.",
+        "explainFr": "« Malaya awa » = cette chemise.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ndikufuna malaya awa.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ny-k5a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Kuvala\" mean?",
+        "questionFr": "Que veut dire « Kuvala » ?",
+        "correctAnswer": "To wear, to dress",
+        "options": [
+          "Bag, pocket",
+          "Buy (polite)",
+          "To wear, to dress",
+          "Clothes"
+        ],
+        "correctAnswerFr": "S'habiller, porter",
+        "optionsFr": [
+          "Sac, poche",
+          "Achetez",
+          "S'habiller, porter",
+          "Vêtements"
+        ],
+        "explain": "\"Kuvala bwino\" = to dress well.",
+        "explainFr": "« Kuvala bwino » = bien s'habiller."
+      },
+      {
+        "id": "ny-k5a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Gulani\" mean?",
+        "questionFr": "Que veut dire « Gulani » ?",
+        "correctAnswer": "Buy (polite)",
+        "options": [
+          "Bag, pocket",
+          "Clothes",
+          "Customer",
+          "Buy (polite)"
+        ],
+        "correctAnswerFr": "Achetez",
+        "optionsFr": [
+          "Sac, poche",
+          "Vêtements",
+          "Client",
+          "Achetez"
+        ],
+        "explain": "\"Gulani\" = Buy (polite).",
+        "explainFr": "« Gulani » = Achetez."
+      },
+      {
+        "id": "ny-k5a1-q7",
+        "type": "multiple-choice",
+        "question": "Do what Kondwani asks: \"Ndipatseni thumba.\"",
+        "questionFr": "Fais ce que demande Kondwani : « Ndipatseni thumba. »",
+        "correctAnswer": "Give the bag",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le sac",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "\"Thumba\" = bag.",
+        "explainFr": "« Thumba » = sac.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ndipatseni thumba.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ny-k5a1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Wogula\" mean?",
+        "questionFr": "Que veut dire « Wogula » ?",
+        "correctAnswer": "Customer",
+        "options": [
+          "Bag, pocket",
+          "The big market",
+          "To wear, to dress",
+          "Customer"
+        ],
+        "correctAnswerFr": "Client",
+        "optionsFr": [
+          "Sac, poche",
+          "Le grand marché",
+          "S'habiller, porter",
+          "Client"
+        ],
+        "explain": "\"Wogula\" = customer (the one who buys); \"wogulitsa\" = seller.",
+        "explainFr": "« Wogula » = client (celui qui achète) ; « wogulitsa » = vendeur."
+      },
+      {
+        "id": "ny-k5a1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Thumba\" mean?",
+        "questionFr": "Que veut dire « Thumba » ?",
+        "correctAnswer": "Bag, pocket",
+        "options": [
+          "Clothes",
+          "Bag, pocket",
+          "Buy (polite)",
+          "To wear, to dress"
+        ],
+        "correctAnswerFr": "Sac, poche",
+        "optionsFr": [
+          "Vêtements",
+          "Sac, poche",
+          "Achetez",
+          "S'habiller, porter"
+        ],
+        "explain": "\"Thumba\" = Bag, pocket.",
+        "explainFr": "« Thumba » = Sac, poche."
+      },
+      {
+        "id": "ny-k5a1-q10",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Duku lokongola, chonde.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Duku lokongola, chonde. »",
+        "correctAnswer": "Give the head-tie",
+        "options": [
+          "Give the cap",
+          "Give the sandals",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le foulard",
+        "optionsFr": [
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "\"Lokongola\" = pretty: the pretty head-tie.",
+        "explainFr": "« Lokongola » = joli : le joli foulard.",
+        "act": {
+          "scene": "cloth",
+          "line": "Duku lokongola, chonde.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k5a1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Clothes\" in Chichewa?",
+        "questionFr": "Comment dit-on « Vêtements » en chichewa ?",
+        "correctAnswer": "Zovala",
+        "options": [
+          "Thumba",
+          "Kuvala",
+          "Zovala",
+          "Wogula"
+        ],
+        "explain": "\"Zovala\" = Clothes.",
+        "explainFr": "« Zovala » = Vêtements."
+      },
+      {
+        "id": "ny-k5a1-q12",
+        "type": "type-answer",
+        "question": "Type \"The big market\" in Chichewa",
+        "questionFr": "Écris « Le grand marché » en chichewa",
+        "correctAnswer": "Msika waukulu",
+        "explain": "\"Msika waukulu\" = the big market. Old Town market in Lilongwe and Limbe market in Blantyre are among the biggest in Malawi.",
+        "explainFr": "« Msika waukulu » = le grand marché. Le marché d'Old Town à Lilongwe et celui de Limbe à Blantyre sont parmi les plus grands du Malawi."
+      },
+      {
+        "id": "ny-k5a1-q13",
+        "type": "multiple-choice",
+        "question": "A seller calls you \"Wogula!\" What does it mean?",
+        "questionFr": "Une vendeuse t'appelle « Wogula ! » Que veut-il dire ?",
+        "correctAnswer": "Customer",
+        "options": [
+          "Customer",
+          "Thief",
+          "Teacher",
+          "Stranger"
+        ],
+        "correctAnswerFr": "Client",
+        "optionsFr": [
+          "Client",
+          "Voleur",
+          "Enseignant",
+          "Étranger"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Wogula, bwerani!",
+          "wave": true,
+          "reply": "Moni!"
+        }
+      },
+      {
+        "id": "ny-k5a1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"The big market\" in Chichewa?",
+        "questionFr": "Comment dit-on « Le grand marché » en chichewa ?",
+        "correctAnswer": "Msika waukulu",
+        "options": [
+          "Kuvala",
+          "Wogula",
+          "Msika waukulu",
+          "Zovala"
+        ],
+        "explain": "\"Msika waukulu\" = the big market. Old Town market in Lilongwe and Limbe market in Blantyre are among the biggest in Malawi.",
+        "explainFr": "« Msika waukulu » = le grand marché. Le marché d'Old Town à Lilongwe et celui de Limbe à Blantyre sont parmi les plus grands du Malawi."
+      },
+      {
+        "id": "ny-k5a1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bag, pocket\" in Chichewa?",
+        "questionFr": "Comment dit-on « Sac, poche » en chichewa ?",
+        "correctAnswer": "Thumba",
+        "options": [
+          "Thumba",
+          "Msika waukulu",
+          "Kuvala",
+          "Zovala"
+        ],
+        "explain": "\"Thumba\" = Bag, pocket.",
+        "explainFr": "« Thumba » = Sac, poche."
+      },
+      {
+        "id": "ny-k5a1-q16",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Tengani ndalama, wogula.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Tengani ndalama, wogula. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "Take the money.",
+        "explainFr": "Prends l'argent.",
+        "act": {
+          "scene": "cloth",
+          "line": "Tengani ndalama, wogula.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "ny-k5a1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Buy (polite)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Achetez » en chichewa ?",
+        "correctAnswer": "Gulani",
+        "options": [
+          "Zovala",
+          "Kuvala",
+          "Gulani",
+          "Wogula"
+        ],
+        "explain": "\"Gulani\" = Buy (polite).",
+        "explainFr": "« Gulani » = Achetez."
+      },
+      {
+        "id": "ny-k5a1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"To wear, to dress\" in Chichewa?",
+        "questionFr": "Comment dit-on « S'habiller, porter » en chichewa ?",
+        "correctAnswer": "Kuvala",
+        "options": [
+          "Zovala",
+          "Gulani",
+          "Msika waukulu",
+          "Kuvala"
+        ],
+        "explain": "\"Kuvala bwino\" = to dress well.",
+        "explainFr": "« Kuvala bwino » = bien s'habiller."
+      },
+      {
+        "id": "ny-k5a1-q19",
+        "type": "multiple-choice",
+        "question": "Do what Kondwani asks: \"Ndikufuna nsapato izi.\"",
+        "questionFr": "Fais ce que demande Kondwani : « Ndikufuna nsapato izi. »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "The shoes (\"izi\" = these).",
+        "explainFr": "Les chaussures (« izi » = celles-ci).",
+        "act": {
+          "scene": "cloth",
+          "line": "Ndikufuna nsapato izi.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ny-k5a1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Customer\" in Chichewa?",
+        "questionFr": "Comment dit-on « Client » en chichewa ?",
+        "correctAnswer": "Wogula",
+        "options": [
+          "Thumba",
+          "Wogula",
+          "Msika waukulu",
+          "Gulani"
+        ],
+        "explain": "\"Wogula\" = customer (the one who buys); \"wogulitsa\" = seller.",
+        "explainFr": "« Wogula » = client (celui qui achète) ; « wogulitsa » = vendeur."
+      }
+    ]
+  },
+  {
+    "id": "ny-k5a-2",
+    "stageId": "chichewa-stage-5",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Lolemba to Lamulungu: the days",
+    "titleFr": "Lolemba à Lamulungu : les jours",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k5a2-q1",
+        "type": "multiple-choice",
+        "question": "Chichewa days after Monday are counted: Lachiwiri = the second. Which day is Lachiwiri?",
+        "questionFr": "En chichewa les jours après lundi se comptent : Lachiwiri = le deuxième. Quel jour est Lachiwiri ?",
+        "correctAnswer": "Tuesday",
+        "options": [
+          "Tuesday",
+          "Sunday",
+          "Friday",
+          "Wednesday"
+        ],
+        "correctAnswerFr": "Mardi",
+        "optionsFr": [
+          "Mardi",
+          "Dimanche",
+          "Vendredi",
+          "Mercredi"
+        ],
+        "explain": "Lachiwiri 2, Lachitatu 3, Lachinayi 4, Lachisanu 5: like the numbers -wiri, -tatu, -nayi, -sanu.",
+        "explainFr": "Lachiwiri 2, Lachitatu 3, Lachinayi 4, Lachisanu 5 : comme les nombres -wiri, -tatu, -nayi, -sanu."
+      },
+      {
+        "id": "ny-k5a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Lolemba\" mean?",
+        "questionFr": "Que veut dire « Lolemba » ?",
+        "correctAnswer": "Monday",
+        "options": [
+          "Monday",
+          "Saturday",
+          "Tuesday",
+          "Friday"
+        ],
+        "correctAnswerFr": "Lundi",
+        "optionsFr": [
+          "Lundi",
+          "Samedi",
+          "Mardi",
+          "Vendredi"
+        ],
+        "explain": "\"Lolemba\" = Monday: the day the week of work opens.",
+        "explainFr": "« Lolemba » = lundi : le jour où la semaine de travail s'ouvre."
+      },
+      {
+        "id": "ny-k5a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Lachiwiri\" mean?",
+        "questionFr": "Que veut dire « Lachiwiri » ?",
+        "correctAnswer": "Tuesday",
+        "options": [
+          "Thursday",
+          "Tuesday",
+          "Saturday",
+          "Monday"
+        ],
+        "correctAnswerFr": "Mardi",
+        "optionsFr": [
+          "Jeudi",
+          "Mardi",
+          "Samedi",
+          "Lundi"
+        ],
+        "explain": "\"Lachiwiri\" = the second (day): -wiri = two.",
+        "explainFr": "« Lachiwiri » = le deuxième (jour) : -wiri = deux."
+      },
+      {
+        "id": "ny-k5a2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Lachitatu\" mean?",
+        "questionFr": "Que veut dire « Lachitatu » ?",
+        "correctAnswer": "Wednesday",
+        "options": [
+          "Wednesday",
+          "Tuesday",
+          "Sunday",
+          "Monday"
+        ],
+        "correctAnswerFr": "Mercredi",
+        "optionsFr": [
+          "Mercredi",
+          "Mardi",
+          "Dimanche",
+          "Lundi"
+        ],
+        "explain": "\"Lachitatu\" = Wednesday.",
+        "explainFr": "« Lachitatu » = Mercredi."
+      },
+      {
+        "id": "ny-k5a2-q5",
+        "type": "multiple-choice",
+        "question": "Lero ndi Lolemba. Mawa ndi ...?",
+        "questionFr": "Lero ndi Lolemba. Mawa ndi ... ?",
+        "correctAnswer": "Lachiwiri",
+        "options": [
+          "Lachiwiri",
+          "Lamulungu",
+          "Lachisanu",
+          "Loweruka"
+        ],
+        "explain": "Today Monday, tomorrow Tuesday.",
+        "explainFr": "Aujourd'hui lundi, demain mardi."
+      },
+      {
+        "id": "ny-k5a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Lachinayi\" mean?",
+        "questionFr": "Que veut dire « Lachinayi » ?",
+        "correctAnswer": "Thursday",
+        "options": [
+          "Sunday",
+          "Thursday",
+          "Wednesday",
+          "Saturday"
+        ],
+        "correctAnswerFr": "Jeudi",
+        "optionsFr": [
+          "Dimanche",
+          "Jeudi",
+          "Mercredi",
+          "Samedi"
+        ],
+        "explain": "\"Lachinayi\" = Thursday.",
+        "explainFr": "« Lachinayi » = Jeudi."
+      },
+      {
+        "id": "ny-k5a2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Lachisanu\" mean?",
+        "questionFr": "Que veut dire « Lachisanu » ?",
+        "correctAnswer": "Friday",
+        "options": [
+          "Friday",
+          "Tuesday",
+          "Monday",
+          "Thursday"
+        ],
+        "correctAnswerFr": "Vendredi",
+        "optionsFr": [
+          "Vendredi",
+          "Mardi",
+          "Lundi",
+          "Jeudi"
+        ],
+        "explain": "\"Lachisanu\" = Friday.",
+        "explainFr": "« Lachisanu » = Vendredi."
+      },
+      {
+        "id": "ny-k5a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Loweruka\" mean?",
+        "questionFr": "Que veut dire « Loweruka » ?",
+        "correctAnswer": "Saturday",
+        "options": [
+          "Friday",
+          "Monday",
+          "Tuesday",
+          "Saturday"
+        ],
+        "correctAnswerFr": "Samedi",
+        "optionsFr": [
+          "Vendredi",
+          "Lundi",
+          "Mardi",
+          "Samedi"
+        ],
+        "explain": "\"Loweruka\" = Saturday.",
+        "explainFr": "« Loweruka » = Samedi."
+      },
+      {
+        "id": "ny-k5a2-q9",
+        "type": "multiple-choice",
+        "question": "The family goes to church on Sunday. Which day?",
+        "questionFr": "La famille va à l'église le dimanche. Quel jour ?",
+        "correctAnswer": "Lamulungu",
+        "options": [
+          "Lamulungu",
+          "Loweruka",
+          "Lolemba",
+          "Lachinayi"
+        ]
+      },
+      {
+        "id": "ny-k5a2-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Lamulungu\" mean?",
+        "questionFr": "Que veut dire « Lamulungu » ?",
+        "correctAnswer": "Sunday",
+        "options": [
+          "Wednesday",
+          "Monday",
+          "Sunday",
+          "Tuesday"
+        ],
+        "correctAnswerFr": "Dimanche",
+        "optionsFr": [
+          "Mercredi",
+          "Lundi",
+          "Dimanche",
+          "Mardi"
+        ],
+        "explain": "\"Lamulungu\" = the day of God (Mulungu): the day of church.",
+        "explainFr": "« Lamulungu » = le jour de Dieu (Mulungu) : le jour de l'église."
+      },
+      {
+        "id": "ny-k5a2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Monday\" in Chichewa?",
+        "questionFr": "Comment dit-on « Lundi » en chichewa ?",
+        "correctAnswer": "Lolemba",
+        "options": [
+          "Lachisanu",
+          "Lolemba",
+          "Loweruka",
+          "Lachitatu"
+        ],
+        "explain": "\"Lolemba\" = Monday: the day the week of work opens.",
+        "explainFr": "« Lolemba » = lundi : le jour où la semaine de travail s'ouvre."
+      },
+      {
+        "id": "ny-k5a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Friday\" in Chichewa?",
+        "questionFr": "Comment dit-on « Vendredi » en chichewa ?",
+        "correctAnswer": "Lachisanu",
+        "options": [
+          "Lachiwiri",
+          "Lamulungu",
+          "Lachisanu",
+          "Lachinayi"
+        ],
+        "explain": "\"Lachisanu\" = Friday.",
+        "explainFr": "« Lachisanu » = Vendredi."
+      },
+      {
+        "id": "ny-k5a2-q13",
+        "type": "multiple-choice",
+        "question": "Friday is day five. Which day?",
+        "questionFr": "Vendredi est le jour cinq. Lequel ?",
+        "correctAnswer": "Lachisanu",
+        "options": [
+          "Lachisanu",
+          "Lachitatu",
+          "Loweruka",
+          "Lamulungu"
+        ]
+      },
+      {
+        "id": "ny-k5a2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thursday\" in Chichewa?",
+        "questionFr": "Comment dit-on « Jeudi » en chichewa ?",
+        "correctAnswer": "Lachinayi",
+        "options": [
+          "Lolemba",
+          "Lachisanu",
+          "Lachitatu",
+          "Lachinayi"
+        ],
+        "explain": "\"Lachinayi\" = Thursday.",
+        "explainFr": "« Lachinayi » = Jeudi."
+      },
+      {
+        "id": "ny-k5a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wednesday\" in Chichewa?",
+        "questionFr": "Comment dit-on « Mercredi » en chichewa ?",
+        "correctAnswer": "Lachitatu",
+        "options": [
+          "Lachitatu",
+          "Lachiwiri",
+          "Lachinayi",
+          "Lamulungu"
+        ],
+        "explain": "\"Lachitatu\" = Wednesday.",
+        "explainFr": "« Lachitatu » = Mercredi."
+      },
+      {
+        "id": "ny-k5a2-q16",
+        "type": "type-answer",
+        "question": "Type \"Monday\" in Chichewa",
+        "questionFr": "Écris « Lundi » en chichewa",
+        "correctAnswer": "Lolemba",
+        "explain": "\"Lolemba\" = Monday: the day the week of work opens.",
+        "explainFr": "« Lolemba » = lundi : le jour où la semaine de travail s'ouvre."
+      },
+      {
+        "id": "ny-k5a2-q17",
+        "type": "type-answer",
+        "question": "Type \"Saturday\" in Chichewa.",
+        "questionFr": "Écris « samedi » en chichewa.",
+        "correctAnswer": "Loweruka"
+      },
+      {
+        "id": "ny-k5a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tuesday\" in Chichewa?",
+        "questionFr": "Comment dit-on « Mardi » en chichewa ?",
+        "correctAnswer": "Lachiwiri",
+        "options": [
+          "Lachiwiri",
+          "Lolemba",
+          "Loweruka",
+          "Lamulungu"
+        ],
+        "explain": "\"Lachiwiri\" = the second (day): -wiri = two.",
+        "explainFr": "« Lachiwiri » = le deuxième (jour) : -wiri = deux."
+      },
+      {
+        "id": "ny-k5a2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sunday\" in Chichewa?",
+        "questionFr": "Comment dit-on « Dimanche » en chichewa ?",
+        "correctAnswer": "Lamulungu",
+        "options": [
+          "Lachitatu",
+          "Lachisanu",
+          "Lamulungu",
+          "Lachinayi"
+        ],
+        "explain": "\"Lamulungu\" = the day of God (Mulungu): the day of church.",
+        "explainFr": "« Lamulungu » = le jour de Dieu (Mulungu) : le jour de l'église."
+      },
+      {
+        "id": "ny-k5a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Saturday\" in Chichewa?",
+        "questionFr": "Comment dit-on « Samedi » en chichewa ?",
+        "correctAnswer": "Loweruka",
+        "options": [
+          "Loweruka",
+          "Lachiwiri",
+          "Lachisanu",
+          "Lachinayi"
+        ],
+        "explain": "\"Loweruka\" = Saturday.",
+        "explainFr": "« Loweruka » = Samedi."
+      }
+    ]
+  },
+  {
+    "id": "ny-k5a-3",
+    "stageId": "chichewa-stage-5",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Tsitsani! Bargaining",
+    "titleFr": "Tsitsani ! Marchander",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k5a3-q1",
+        "type": "multiple-choice",
+        "question": "The chitenje is 30 kwacha. You think it is too much. What do you say?",
+        "questionFr": "Le chitenje coûte 30 kwacha. Tu trouves ça trop. Que dis-tu ?",
+        "correctAnswer": "Zachuluka, tsitsani",
+        "options": [
+          "Zachuluka, tsitsani",
+          "Ndipatseni chenji",
+          "Ndi chokongola",
+          "Zikomo"
+        ]
+      },
+      {
+        "id": "ny-k5a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Tsitsani\" mean?",
+        "questionFr": "Que veut dire « Tsitsani » ?",
+        "correctAnswer": "Lower it (polite)",
+        "options": [
+          "Lower it (polite)",
+          "I agree, deal",
+          "It is too much",
+          "I cannot"
+        ],
+        "correctAnswerFr": "Baissez",
+        "optionsFr": [
+          "Baissez",
+          "D'accord, marché conclu",
+          "C'est trop",
+          "Je ne peux pas"
+        ],
+        "explain": "\"Tsitsani\" = Lower it (polite).",
+        "explainFr": "« Tsitsani » = Baissez."
+      },
+      {
+        "id": "ny-k5a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Onjezerani\" mean?",
+        "questionFr": "Que veut dire « Onjezerani » ?",
+        "correctAnswer": "Add a little more",
+        "options": [
+          "Lower it (polite)",
+          "It is too much",
+          "I agree, deal",
+          "Add a little more"
+        ],
+        "correctAnswerFr": "Ajoutez un peu",
+        "optionsFr": [
+          "Baissez",
+          "C'est trop",
+          "D'accord, marché conclu",
+          "Ajoutez un peu"
+        ],
+        "explain": "\"Onjezerani\" = add some more: a good customer asks for a little extra.",
+        "explainFr": "« Onjezerani » = ajoutez-en : un bon client demande un petit plus."
+      },
+      {
+        "id": "ny-k5a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ndavomera\" mean?",
+        "questionFr": "Que veut dire « Ndavomera » ?",
+        "correctAnswer": "I agree, deal",
+        "options": [
+          "It is too much",
+          "I cannot",
+          "I agree, deal",
+          "To pay"
+        ],
+        "correctAnswerFr": "D'accord, marché conclu",
+        "optionsFr": [
+          "C'est trop",
+          "Je ne peux pas",
+          "D'accord, marché conclu",
+          "Payer"
+        ],
+        "explain": "\"Ndavomera\" = I agree, deal.",
+        "explainFr": "« Ndavomera » = D'accord, marché conclu."
+      },
+      {
+        "id": "ny-k5a3-q5",
+        "type": "multiple-choice",
+        "question": "The seller: \"Sindingathe kutsitsa.\" What does she mean?",
+        "questionFr": "La vendeuse : « Sindingathe kutsitsa. » Que veut-elle dire ?",
+        "correctAnswer": "I cannot lower it",
+        "options": [
+          "I cannot lower it",
+          "I will lower it",
+          "It is free",
+          "Come tomorrow"
+        ],
+        "correctAnswerFr": "Je ne peux pas baisser",
+        "optionsFr": [
+          "Je ne peux pas baisser",
+          "Je vais baisser",
+          "C'est gratuit",
+          "Reviens demain"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Sindingathe kutsitsa."
+        }
+      },
+      {
+        "id": "ny-k5a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Sindingathe\" mean?",
+        "questionFr": "Que veut dire « Sindingathe » ?",
+        "correctAnswer": "I cannot",
+        "options": [
+          "I agree, deal",
+          "It is too much",
+          "I cannot",
+          "Lower it (polite)"
+        ],
+        "correctAnswerFr": "Je ne peux pas",
+        "optionsFr": [
+          "D'accord, marché conclu",
+          "C'est trop",
+          "Je ne peux pas",
+          "Baissez"
+        ],
+        "explain": "\"Sindingathe\" = I cannot.",
+        "explainFr": "« Sindingathe » = Je ne peux pas."
+      },
+      {
+        "id": "ny-k5a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Zachuluka\" mean?",
+        "questionFr": "Que veut dire « Zachuluka » ?",
+        "correctAnswer": "It is too much",
+        "options": [
+          "I cannot",
+          "Lower it (polite)",
+          "It is too much",
+          "To pay"
+        ],
+        "correctAnswerFr": "C'est trop",
+        "optionsFr": [
+          "Je ne peux pas",
+          "Baissez",
+          "C'est trop",
+          "Payer"
+        ],
+        "explain": "\"Zachuluka\" = It is too much.",
+        "explainFr": "« Zachuluka » = C'est trop."
+      },
+      {
+        "id": "ny-k5a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kulipira\" mean?",
+        "questionFr": "Que veut dire « Kulipira » ?",
+        "correctAnswer": "To pay",
+        "options": [
+          "To pay",
+          "I agree, deal",
+          "Add a little more",
+          "I cannot"
+        ],
+        "correctAnswerFr": "Payer",
+        "optionsFr": [
+          "Payer",
+          "D'accord, marché conclu",
+          "Ajoutez un peu",
+          "Je ne peux pas"
+        ],
+        "explain": "\"Kulipira\" = To pay.",
+        "explainFr": "« Kulipira » = Payer."
+      },
+      {
+        "id": "ny-k5a3-q9",
+        "type": "multiple-choice",
+        "question": "Chikondi brought things for the shop and says: \"Ndavomera, lipirani kwacha makumi atatu.\" Pay with K10 notes.",
+        "questionFr": "Chikondi a livré la boutique et dit : « Ndavomera, lipirani kwacha makumi atatu. » Paie avec des billets de 10 K.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "Deal: thirty kwacha.",
+        "explainFr": "Marché conclu : trente kwacha.",
+        "act": {
+          "scene": "shop",
+          "line": "Ndavomera, lipirani kwacha makumi atatu.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ny-k5a3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"To pay\" in Chichewa?",
+        "questionFr": "Comment dit-on « Payer » en chichewa ?",
+        "correctAnswer": "Kulipira",
+        "options": [
+          "Kulipira",
+          "Onjezerani",
+          "Sindingathe",
+          "Tsitsani"
+        ],
+        "explain": "\"Kulipira\" = To pay.",
+        "explainFr": "« Kulipira » = Payer."
+      },
+      {
+        "id": "ny-k5a3-q11",
+        "type": "type-answer",
+        "question": "Type \"Lower it (polite)\" in Chichewa",
+        "questionFr": "Écris « Baissez » en chichewa",
+        "correctAnswer": "Tsitsani",
+        "explain": "\"Tsitsani\" = Lower it (polite).",
+        "explainFr": "« Tsitsani » = Baissez."
+      },
+      {
+        "id": "ny-k5a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lower it (polite)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Baissez » en chichewa ?",
+        "correctAnswer": "Tsitsani",
+        "options": [
+          "Sindingathe",
+          "Onjezerani",
+          "Kulipira",
+          "Tsitsani"
+        ],
+        "explain": "\"Tsitsani\" = Lower it (polite).",
+        "explainFr": "« Tsitsani » = Baissez."
+      },
+      {
+        "id": "ny-k5a3-q13",
+        "type": "multiple-choice",
+        "question": "You buy a lot. You smile and ask for a little extra. What do you say?",
+        "questionFr": "Tu achètes beaucoup. Tu souris et demandes un petit plus. Que dis-tu ?",
+        "correctAnswer": "Onjezerani",
+        "options": [
+          "Onjezerani",
+          "Tsitsani",
+          "Sindingathe",
+          "Zatha"
+        ]
+      },
+      {
+        "id": "ny-k5a3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I agree, deal\" in Chichewa?",
+        "questionFr": "Comment dit-on « D'accord, marché conclu » en chichewa ?",
+        "correctAnswer": "Ndavomera",
+        "options": [
+          "Sindingathe",
+          "Zachuluka",
+          "Ndavomera",
+          "Tsitsani"
+        ],
+        "explain": "\"Ndavomera\" = I agree, deal.",
+        "explainFr": "« Ndavomera » = D'accord, marché conclu."
+      },
+      {
+        "id": "ny-k5a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Add a little more\" in Chichewa?",
+        "questionFr": "Comment dit-on « Ajoutez un peu » en chichewa ?",
+        "correctAnswer": "Onjezerani",
+        "options": [
+          "Tsitsani",
+          "Ndavomera",
+          "Sindingathe",
+          "Onjezerani"
+        ],
+        "explain": "\"Onjezerani\" = add some more: a good customer asks for a little extra.",
+        "explainFr": "« Onjezerani » = ajoutez-en : un bon client demande un petit plus."
+      },
+      {
+        "id": "ny-k5a3-q16",
+        "type": "type-answer",
+        "question": "Type \"I agree, deal\" in Chichewa",
+        "questionFr": "Écris « D'accord, marché conclu » en chichewa",
+        "correctAnswer": "Ndavomera",
+        "explain": "\"Ndavomera\" = I agree, deal.",
+        "explainFr": "« Ndavomera » = D'accord, marché conclu."
+      },
+      {
+        "id": "ny-k5a3-q17",
+        "type": "multiple-choice",
+        "question": "Agogo Banda brought things for the shop and says: \"Zonse pamodzi kwacha makumi asanu.\" Pay with K10 notes.",
+        "questionFr": "Agogo Banda a livré la boutique et dit : « Zonse pamodzi kwacha makumi asanu. » Paie avec des billets de 10 K.",
+        "correctAnswer": "50",
+        "options": [
+          "40",
+          "50",
+          "60",
+          "70"
+        ],
+        "explain": "Fifty kwacha in all.",
+        "explainFr": "Cinquante kwacha en tout.",
+        "act": {
+          "scene": "shop",
+          "line": "Zonse pamodzi kwacha makumi asanu.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ny-k5a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is too much\" in Chichewa?",
+        "questionFr": "Comment dit-on « C'est trop » en chichewa ?",
+        "correctAnswer": "Zachuluka",
+        "options": [
+          "Kulipira",
+          "Sindingathe",
+          "Zachuluka",
+          "Ndavomera"
+        ],
+        "explain": "\"Zachuluka\" = It is too much.",
+        "explainFr": "« Zachuluka » = C'est trop."
+      },
+      {
+        "id": "ny-k5a3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"I cannot\" in Chichewa?",
+        "questionFr": "Comment dit-on « Je ne peux pas » en chichewa ?",
+        "correctAnswer": "Sindingathe",
+        "options": [
+          "Onjezerani",
+          "Ndavomera",
+          "Sindingathe",
+          "Tsitsani"
+        ],
+        "explain": "\"Sindingathe\" = I cannot.",
+        "explainFr": "« Sindingathe » = Je ne peux pas."
+      },
+      {
+        "id": "ny-k5a3-q20",
+        "type": "type-answer",
+        "question": "Type \"Add a little more\" in Chichewa",
+        "questionFr": "Écris « Ajoutez un peu » en chichewa",
+        "correctAnswer": "Onjezerani",
+        "explain": "\"Onjezerani\" = add some more: a good customer asks for a little extra.",
+        "explainFr": "« Onjezerani » = ajoutez-en : un bon client demande un petit plus."
+      }
+    ]
+  },
+  {
+    "id": "ny-k5a-4",
+    "stageId": "chichewa-stage-5",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Mutu, maso, dzanja: the body",
+    "titleFr": "Mutu, maso, dzanja : le corps",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k5a4-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Mutu\" mean?",
+        "questionFr": "Que veut dire « Mutu » ?",
+        "correctAnswer": "Head",
+        "options": [
+          "Nose",
+          "Head",
+          "Mouth",
+          "Leg, foot"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Nez",
+          "Tête",
+          "Bouche",
+          "Jambe, pied"
+        ],
+        "explain": "\"Mutu\" = Head.",
+        "explainFr": "« Mutu » = Tête."
+      },
+      {
+        "id": "ny-k5a4-q2",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Gwirani mutu wanu.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Gwirani mutu wanu. »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Gwirani\" = hold, touch; \"mutu wanu\" = your head.",
+        "explainFr": "« Gwirani » = tenez, touchez ; « mutu wanu » = votre tête.",
+        "act": {
+          "scene": "body",
+          "line": "Gwirani mutu wanu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k5a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Maso\" mean?",
+        "questionFr": "Que veut dire « Maso » ?",
+        "correctAnswer": "Eyes",
+        "options": [
+          "Hand, arm",
+          "Nose",
+          "Leg, foot",
+          "Eyes"
+        ],
+        "correctAnswerFr": "Yeux",
+        "optionsFr": [
+          "Main, bras",
+          "Nez",
+          "Jambe, pied",
+          "Yeux"
+        ],
+        "explain": "\"Diso\" = an eye, \"maso\" = eyes.",
+        "explainFr": "« Diso » = un œil, « maso » = des yeux."
+      },
+      {
+        "id": "ny-k5a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Mphuno\" mean?",
+        "questionFr": "Que veut dire « Mphuno » ?",
+        "correctAnswer": "Nose",
+        "options": [
+          "Nose",
+          "Mouth",
+          "Ear",
+          "Hand, arm"
+        ],
+        "correctAnswerFr": "Nez",
+        "optionsFr": [
+          "Nez",
+          "Bouche",
+          "Oreille",
+          "Main, bras"
+        ],
+        "explain": "\"Mphuno\" = Nose.",
+        "explainFr": "« Mphuno » = Nez."
+      },
+      {
+        "id": "ny-k5a4-q5",
+        "type": "multiple-choice",
+        "question": "Do what Kondwani says: \"Gwirani maso anu.\"",
+        "questionFr": "Fais ce que dit Kondwani : « Gwirani maso anu. »",
+        "correctAnswer": "Eyes",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Yeux",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Maso\" = eyes.",
+        "explainFr": "« Maso » = yeux.",
+        "act": {
+          "scene": "body",
+          "line": "Gwirani maso anu.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ny-k5a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Pakamwa\" mean?",
+        "questionFr": "Que veut dire « Pakamwa » ?",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Eyes",
+          "Leg, foot",
+          "Mouth",
+          "Hand, arm"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Yeux",
+          "Jambe, pied",
+          "Bouche",
+          "Main, bras"
+        ],
+        "explain": "\"Pakamwa\" = Mouth.",
+        "explainFr": "« Pakamwa » = Bouche."
+      },
+      {
+        "id": "ny-k5a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Khutu\" mean?",
+        "questionFr": "Que veut dire « Khutu » ?",
+        "correctAnswer": "Ear",
+        "options": [
+          "Mouth",
+          "Head",
+          "Ear",
+          "Leg, foot"
+        ],
+        "correctAnswerFr": "Oreille",
+        "optionsFr": [
+          "Bouche",
+          "Tête",
+          "Oreille",
+          "Jambe, pied"
+        ],
+        "explain": "\"Khutu\" = Ear.",
+        "explainFr": "« Khutu » = Oreille."
+      },
+      {
+        "id": "ny-k5a4-q8",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Gwirani mphuno yanu.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Gwirani mphuno yanu. »",
+        "correctAnswer": "Nose",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Nez",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Mphuno\" = nose.",
+        "explainFr": "« Mphuno » = nez.",
+        "act": {
+          "scene": "body",
+          "line": "Gwirani mphuno yanu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k5a4-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Dzanja\" mean?",
+        "questionFr": "Que veut dire « Dzanja » ?",
+        "correctAnswer": "Hand, arm",
+        "options": [
+          "Head",
+          "Leg, foot",
+          "Ear",
+          "Hand, arm"
+        ],
+        "correctAnswerFr": "Main, bras",
+        "optionsFr": [
+          "Tête",
+          "Jambe, pied",
+          "Oreille",
+          "Main, bras"
+        ],
+        "explain": "\"Dzanja\" = Hand, arm.",
+        "explainFr": "« Dzanja » = Main, bras."
+      },
+      {
+        "id": "ny-k5a4-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Mwendo\" mean?",
+        "questionFr": "Que veut dire « Mwendo » ?",
+        "correctAnswer": "Leg, foot",
+        "options": [
+          "Hand, arm",
+          "Leg, foot",
+          "Mouth",
+          "Eyes"
+        ],
+        "correctAnswerFr": "Jambe, pied",
+        "optionsFr": [
+          "Main, bras",
+          "Jambe, pied",
+          "Bouche",
+          "Yeux"
+        ],
+        "explain": "\"Mwendo\" = Leg, foot.",
+        "explainFr": "« Mwendo » = Jambe, pied."
+      },
+      {
+        "id": "ny-k5a4-q11",
+        "type": "multiple-choice",
+        "question": "Do what Agogo Banda says: \"Gwirani pakamwa panu.\"",
+        "questionFr": "Fais ce que dit Agogo Banda : « Gwirani pakamwa panu. »",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Pakamwa\" = mouth.",
+        "explainFr": "« Pakamwa » = bouche.",
+        "act": {
+          "scene": "body",
+          "line": "Gwirani pakamwa panu.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ny-k5a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hand, arm\" in Chichewa?",
+        "questionFr": "Comment dit-on « Main, bras » en chichewa ?",
+        "correctAnswer": "Dzanja",
+        "options": [
+          "Mwendo",
+          "Pakamwa",
+          "Dzanja",
+          "Mphuno"
+        ],
+        "explain": "\"Dzanja\" = Hand, arm.",
+        "explainFr": "« Dzanja » = Main, bras."
+      },
+      {
+        "id": "ny-k5a4-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mouth\" in Chichewa?",
+        "questionFr": "Comment dit-on « Bouche » en chichewa ?",
+        "correctAnswer": "Pakamwa",
+        "options": [
+          "Pakamwa",
+          "Khutu",
+          "Mwendo",
+          "Mphuno"
+        ],
+        "explain": "\"Pakamwa\" = Mouth.",
+        "explainFr": "« Pakamwa » = Bouche."
+      },
+      {
+        "id": "ny-k5a4-q14",
+        "type": "multiple-choice",
+        "question": "Do what Kondwani says: \"Gwirani khutu lanu.\"",
+        "questionFr": "Fais ce que dit Kondwani : « Gwirani khutu lanu. »",
+        "correctAnswer": "Ear",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Ear"
+        ],
+        "correctAnswerFr": "Oreille",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Oreille"
+        ],
+        "explain": "\"Khutu\" = ear.",
+        "explainFr": "« Khutu » = oreille.",
+        "act": {
+          "scene": "body",
+          "line": "Gwirani khutu lanu.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ny-k5a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ear\" in Chichewa?",
+        "questionFr": "Comment dit-on « Oreille » en chichewa ?",
+        "correctAnswer": "Khutu",
+        "options": [
+          "Khutu",
+          "Pakamwa",
+          "Dzanja",
+          "Mutu"
+        ],
+        "explain": "\"Khutu\" = Ear.",
+        "explainFr": "« Khutu » = Oreille."
+      },
+      {
+        "id": "ny-k5a4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Head\" in Chichewa?",
+        "questionFr": "Comment dit-on « Tête » en chichewa ?",
+        "correctAnswer": "Mutu",
+        "options": [
+          "Khutu",
+          "Dzanja",
+          "Mutu",
+          "Mwendo"
+        ],
+        "explain": "\"Mutu\" = Head.",
+        "explainFr": "« Mutu » = Tête."
+      },
+      {
+        "id": "ny-k5a4-q17",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Ndionetseni dzanja lanu.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Ndionetseni dzanja lanu. »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "\"Ndionetseni\" = show me. Dzanja = hand.",
+        "explainFr": "« Ndionetseni » = montrez-moi. Dzanja = main.",
+        "act": {
+          "scene": "body",
+          "line": "Ndionetseni dzanja lanu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k5a4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nose\" in Chichewa?",
+        "questionFr": "Comment dit-on « Nez » en chichewa ?",
+        "correctAnswer": "Mphuno",
+        "options": [
+          "Pakamwa",
+          "Mphuno",
+          "Dzanja",
+          "Maso"
+        ],
+        "explain": "\"Mphuno\" = Nose.",
+        "explainFr": "« Mphuno » = Nez."
+      },
+      {
+        "id": "ny-k5a4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eyes\" in Chichewa?",
+        "questionFr": "Comment dit-on « Yeux » en chichewa ?",
+        "correctAnswer": "Maso",
+        "options": [
+          "Maso",
+          "Mwendo",
+          "Pakamwa",
+          "Dzanja"
+        ],
+        "explain": "\"Diso\" = an eye, \"maso\" = eyes.",
+        "explainFr": "« Diso » = un œil, « maso » = des yeux."
+      },
+      {
+        "id": "ny-k5a4-q20",
+        "type": "multiple-choice",
+        "question": "Do what Agogo Banda says: \"Gwirani mwendo wanu.\"",
+        "questionFr": "Fais ce que dit Agogo Banda : « Gwirani mwendo wanu. »",
+        "correctAnswer": "Leg and foot",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Leg and foot"
+        ],
+        "correctAnswerFr": "Jambe et pied",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Jambe et pied"
+        ],
+        "explain": "\"Mwendo\" = leg and foot.",
+        "explainFr": "« Mwendo » = jambe et pied.",
+        "act": {
+          "scene": "body",
+          "line": "Gwirani mwendo wanu.",
+          "npc": "elder"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ny-k5a-5",
+    "stageId": "chichewa-stage-5",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the market chest",
+    "titleFr": "Révision : le coffre du marché",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k5a5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Onjezerani\" mean?",
+        "questionFr": "Que veut dire « Onjezerani » ?",
+        "correctAnswer": "Add a little more",
+        "options": [
+          "Lower it (polite)",
+          "It is too much",
+          "I agree, deal",
+          "Add a little more"
+        ],
+        "correctAnswerFr": "Ajoutez un peu",
+        "optionsFr": [
+          "Baissez",
+          "C'est trop",
+          "D'accord, marché conclu",
+          "Ajoutez un peu"
+        ],
+        "explain": "\"Onjezerani\" = add some more: a good customer asks for a little extra.",
+        "explainFr": "« Onjezerani » = ajoutez-en : un bon client demande un petit plus."
+      },
+      {
+        "id": "ny-k5a5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wednesday\" in Chichewa?",
+        "questionFr": "Comment dit-on « Mercredi » en chichewa ?",
+        "correctAnswer": "Lachitatu",
+        "options": [
+          "Lachitatu",
+          "Lachiwiri",
+          "Lachinayi",
+          "Lamulungu"
+        ],
+        "explain": "\"Lachitatu\" = Wednesday.",
+        "explainFr": "« Lachitatu » = Mercredi."
+      },
+      {
+        "id": "ny-k5a5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"To pay\" in Chichewa?",
+        "questionFr": "Comment dit-on « Payer » en chichewa ?",
+        "correctAnswer": "Kulipira",
+        "options": [
+          "Kulipira",
+          "Onjezerani",
+          "Sindingathe",
+          "Tsitsani"
+        ],
+        "explain": "\"Kulipira\" = To pay.",
+        "explainFr": "« Kulipira » = Payer."
+      },
+      {
+        "id": "ny-k5a5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sunday\" in Chichewa?",
+        "questionFr": "Comment dit-on « Dimanche » en chichewa ?",
+        "correctAnswer": "Lamulungu",
+        "options": [
+          "Lachitatu",
+          "Lachisanu",
+          "Lamulungu",
+          "Lachinayi"
+        ],
+        "explain": "\"Lamulungu\" = the day of God (Mulungu): the day of church.",
+        "explainFr": "« Lamulungu » = le jour de Dieu (Mulungu) : le jour de l'église."
+      },
+      {
+        "id": "ny-k5a5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Wogula\" mean?",
+        "questionFr": "Que veut dire « Wogula » ?",
+        "correctAnswer": "Customer",
+        "options": [
+          "Bag, pocket",
+          "The big market",
+          "To wear, to dress",
+          "Customer"
+        ],
+        "correctAnswerFr": "Client",
+        "optionsFr": [
+          "Sac, poche",
+          "Le grand marché",
+          "S'habiller, porter",
+          "Client"
+        ],
+        "explain": "\"Wogula\" = customer (the one who buys); \"wogulitsa\" = seller.",
+        "explainFr": "« Wogula » = client (celui qui achète) ; « wogulitsa » = vendeur."
+      },
+      {
+        "id": "ny-k5a5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mouth\" in Chichewa?",
+        "questionFr": "Comment dit-on « Bouche » en chichewa ?",
+        "correctAnswer": "Pakamwa",
+        "options": [
+          "Pakamwa",
+          "Khutu",
+          "Mwendo",
+          "Mphuno"
+        ],
+        "explain": "\"Pakamwa\" = Mouth.",
+        "explainFr": "« Pakamwa » = Bouche."
+      },
+      {
+        "id": "ny-k5a5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Loweruka\" mean?",
+        "questionFr": "Que veut dire « Loweruka » ?",
+        "correctAnswer": "Saturday",
+        "options": [
+          "Friday",
+          "Monday",
+          "Tuesday",
+          "Saturday"
+        ],
+        "correctAnswerFr": "Samedi",
+        "optionsFr": [
+          "Vendredi",
+          "Lundi",
+          "Mardi",
+          "Samedi"
+        ],
+        "explain": "\"Loweruka\" = Saturday.",
+        "explainFr": "« Loweruka » = Samedi."
+      },
+      {
+        "id": "ny-k5a5-q8",
+        "type": "type-answer",
+        "question": "Type \"Saturday\" in Chichewa.",
+        "questionFr": "Écris « samedi » en chichewa.",
+        "correctAnswer": "Loweruka"
+      },
+      {
+        "id": "ny-k5a5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Mutu\" mean?",
+        "questionFr": "Que veut dire « Mutu » ?",
+        "correctAnswer": "Head",
+        "options": [
+          "Nose",
+          "Head",
+          "Mouth",
+          "Leg, foot"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Nez",
+          "Tête",
+          "Bouche",
+          "Jambe, pied"
+        ],
+        "explain": "\"Mutu\" = Head.",
+        "explainFr": "« Mutu » = Tête."
+      },
+      {
+        "id": "ny-k5a5-q10",
+        "type": "multiple-choice",
+        "question": "Chikondi brought things for the shop and says: \"Ndavomera, lipirani kwacha makumi atatu.\" Pay with K10 notes.",
+        "questionFr": "Chikondi a livré la boutique et dit : « Ndavomera, lipirani kwacha makumi atatu. » Paie avec des billets de 10 K.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "Deal: thirty kwacha.",
+        "explainFr": "Marché conclu : trente kwacha.",
+        "act": {
+          "scene": "shop",
+          "line": "Ndavomera, lipirani kwacha makumi atatu.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ny-k5a5-q11",
+        "type": "multiple-choice",
+        "question": "Do what Agogo Banda says: \"Gwirani mwendo wanu.\"",
+        "questionFr": "Fais ce que dit Agogo Banda : « Gwirani mwendo wanu. »",
+        "correctAnswer": "Leg and foot",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Leg and foot"
+        ],
+        "correctAnswerFr": "Jambe et pied",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Jambe et pied"
+        ],
+        "explain": "\"Mwendo\" = leg and foot.",
+        "explainFr": "« Mwendo » = jambe et pied.",
+        "act": {
+          "scene": "body",
+          "line": "Gwirani mwendo wanu.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ny-k5a5-q12",
+        "type": "multiple-choice",
+        "question": "The family goes to church on Sunday. Which day?",
+        "questionFr": "La famille va à l'église le dimanche. Quel jour ?",
+        "correctAnswer": "Lamulungu",
+        "options": [
+          "Lamulungu",
+          "Loweruka",
+          "Lolemba",
+          "Lachinayi"
+        ]
+      },
+      {
+        "id": "ny-k5a5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Customer\" in Chichewa?",
+        "questionFr": "Comment dit-on « Client » en chichewa ?",
+        "correctAnswer": "Wogula",
+        "options": [
+          "Thumba",
+          "Wogula",
+          "Msika waukulu",
+          "Gulani"
+        ],
+        "explain": "\"Wogula\" = customer (the one who buys); \"wogulitsa\" = seller.",
+        "explainFr": "« Wogula » = client (celui qui achète) ; « wogulitsa » = vendeur."
+      },
+      {
+        "id": "ny-k5a5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Dzanja\" mean?",
+        "questionFr": "Que veut dire « Dzanja » ?",
+        "correctAnswer": "Hand, arm",
+        "options": [
+          "Head",
+          "Leg, foot",
+          "Ear",
+          "Hand, arm"
+        ],
+        "correctAnswerFr": "Main, bras",
+        "optionsFr": [
+          "Tête",
+          "Jambe, pied",
+          "Oreille",
+          "Main, bras"
+        ],
+        "explain": "\"Dzanja\" = Hand, arm.",
+        "explainFr": "« Dzanja » = Main, bras."
+      },
+      {
+        "id": "ny-k5a5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I agree, deal\" in Chichewa?",
+        "questionFr": "Comment dit-on « D'accord, marché conclu » en chichewa ?",
+        "correctAnswer": "Ndavomera",
+        "options": [
+          "Sindingathe",
+          "Zachuluka",
+          "Ndavomera",
+          "Tsitsani"
+        ],
+        "explain": "\"Ndavomera\" = I agree, deal.",
+        "explainFr": "« Ndavomera » = D'accord, marché conclu."
+      },
+      {
+        "id": "ny-k5a5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Gulani\" mean?",
+        "questionFr": "Que veut dire « Gulani » ?",
+        "correctAnswer": "Buy (polite)",
+        "options": [
+          "Bag, pocket",
+          "Clothes",
+          "Customer",
+          "Buy (polite)"
+        ],
+        "correctAnswerFr": "Achetez",
+        "optionsFr": [
+          "Sac, poche",
+          "Vêtements",
+          "Client",
+          "Achetez"
+        ],
+        "explain": "\"Gulani\" = Buy (polite).",
+        "explainFr": "« Gulani » = Achetez."
+      },
+      {
+        "id": "ny-k5a5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"I cannot\" in Chichewa?",
+        "questionFr": "Comment dit-on « Je ne peux pas » en chichewa ?",
+        "correctAnswer": "Sindingathe",
+        "options": [
+          "Onjezerani",
+          "Ndavomera",
+          "Sindingathe",
+          "Tsitsani"
+        ],
+        "explain": "\"Sindingathe\" = I cannot.",
+        "explainFr": "« Sindingathe » = Je ne peux pas."
+      },
+      {
+        "id": "ny-k5a5-q18",
+        "type": "multiple-choice",
+        "question": "Do what Kondwani asks: \"Ndikufuna nsapato izi.\"",
+        "questionFr": "Fais ce que demande Kondwani : « Ndikufuna nsapato izi. »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "The shoes (\"izi\" = these).",
+        "explainFr": "Les chaussures (« izi » = celles-ci).",
+        "act": {
+          "scene": "cloth",
+          "line": "Ndikufuna nsapato izi.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ny-k5a5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Kuvala\" mean?",
+        "questionFr": "Que veut dire « Kuvala » ?",
+        "correctAnswer": "To wear, to dress",
+        "options": [
+          "Bag, pocket",
+          "Buy (polite)",
+          "To wear, to dress",
+          "Clothes"
+        ],
+        "correctAnswerFr": "S'habiller, porter",
+        "optionsFr": [
+          "Sac, poche",
+          "Achetez",
+          "S'habiller, porter",
+          "Vêtements"
+        ],
+        "explain": "\"Kuvala bwino\" = to dress well.",
+        "explainFr": "« Kuvala bwino » = bien s'habiller."
+      },
+      {
+        "id": "ny-k5a5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Mwendo\" mean?",
+        "questionFr": "Que veut dire « Mwendo » ?",
+        "correctAnswer": "Leg, foot",
+        "options": [
+          "Hand, arm",
+          "Leg, foot",
+          "Mouth",
+          "Eyes"
+        ],
+        "correctAnswerFr": "Jambe, pied",
+        "optionsFr": [
+          "Main, bras",
+          "Jambe, pied",
+          "Bouche",
+          "Yeux"
+        ],
+        "explain": "\"Mwendo\" = Leg, foot.",
+        "explainFr": "« Mwendo » = Jambe, pied."
+      }
+    ]
+  },
+  {
+    "id": "ny-k5a-6",
+    "stageId": "chichewa-stage-5",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A Saturday at the big market",
+    "titleFr": "Un samedi au grand marché",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k5a6-q1",
+        "type": "multiple-choice",
+        "question": "Saturday morning: Chikondi says \"Tiyeni ku msika waukulu!\" What does she want?",
+        "questionFr": "Samedi matin : Chikondi dit « Tiyeni ku msika waukulu ! » Que veut-elle ?",
+        "correctAnswer": "To go to the big market",
+        "options": [
+          "To go to the big market",
+          "To sleep",
+          "To cook",
+          "To go to school"
+        ],
+        "correctAnswerFr": "Aller au grand marché",
+        "optionsFr": [
+          "Aller au grand marché",
+          "Dormir",
+          "Cuisiner",
+          "Aller à l'école"
+        ],
+        "explain": "\"Tiyeni\" = let us go.",
+        "explainFr": "« Tiyeni » = allons-y.",
+        "talk": {
+          "who": "ada",
+          "line": "Tiyeni ku msika waukulu!",
+          "wave": true
+        }
+      },
+      {
+        "id": "ny-k5a6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Lachisanu\" mean?",
+        "questionFr": "Que veut dire « Lachisanu » ?",
+        "correctAnswer": "Friday",
+        "options": [
+          "Friday",
+          "Tuesday",
+          "Monday",
+          "Thursday"
+        ],
+        "correctAnswerFr": "Vendredi",
+        "optionsFr": [
+          "Vendredi",
+          "Mardi",
+          "Lundi",
+          "Jeudi"
+        ],
+        "explain": "\"Lachisanu\" = Friday.",
+        "explainFr": "« Lachisanu » = Vendredi."
+      },
+      {
+        "id": "ny-k5a6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Dzanja\" mean?",
+        "questionFr": "Que veut dire « Dzanja » ?",
+        "correctAnswer": "Hand, arm",
+        "options": [
+          "Head",
+          "Leg, foot",
+          "Ear",
+          "Hand, arm"
+        ],
+        "correctAnswerFr": "Main, bras",
+        "optionsFr": [
+          "Tête",
+          "Jambe, pied",
+          "Oreille",
+          "Main, bras"
+        ],
+        "explain": "\"Dzanja\" = Hand, arm.",
+        "explainFr": "« Dzanja » = Main, bras."
+      },
+      {
+        "id": "ny-k5a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Chonde, ndipatseni chitenje.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Chonde, ndipatseni chitenje. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "The chitenje.",
+        "explainFr": "Le chitenje.",
+        "act": {
+          "scene": "cloth",
+          "line": "Chonde, ndipatseni chitenje.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k5a6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Wogula\" mean?",
+        "questionFr": "Que veut dire « Wogula » ?",
+        "correctAnswer": "Customer",
+        "options": [
+          "Bag, pocket",
+          "The big market",
+          "To wear, to dress",
+          "Customer"
+        ],
+        "correctAnswerFr": "Client",
+        "optionsFr": [
+          "Sac, poche",
+          "Le grand marché",
+          "S'habiller, porter",
+          "Client"
+        ],
+        "explain": "\"Wogula\" = customer (the one who buys); \"wogulitsa\" = seller.",
+        "explainFr": "« Wogula » = client (celui qui achète) ; « wogulitsa » = vendeur."
+      },
+      {
+        "id": "ny-k5a6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Zovala\" mean?",
+        "questionFr": "Que veut dire « Zovala » ?",
+        "correctAnswer": "Clothes",
+        "options": [
+          "To wear, to dress",
+          "Customer",
+          "Clothes",
+          "The big market"
+        ],
+        "correctAnswerFr": "Vêtements",
+        "optionsFr": [
+          "S'habiller, porter",
+          "Client",
+          "Vêtements",
+          "Le grand marché"
+        ],
+        "explain": "\"Zovala\" = Clothes.",
+        "explainFr": "« Zovala » = Vêtements."
+      },
+      {
+        "id": "ny-k5a6-q7",
+        "type": "multiple-choice",
+        "question": "Too dear! What do you say?",
+        "questionFr": "Trop cher ! Que dis-tu ?",
+        "correctAnswer": "Zachuluka, tsitsani",
+        "options": [
+          "Zachuluka, tsitsani",
+          "Ndipatseni chenji",
+          "Sindingathe",
+          "Tiyeni"
+        ]
+      },
+      {
+        "id": "ny-k5a6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Mphuno\" mean?",
+        "questionFr": "Que veut dire « Mphuno » ?",
+        "correctAnswer": "Nose",
+        "options": [
+          "Nose",
+          "Mouth",
+          "Ear",
+          "Hand, arm"
+        ],
+        "correctAnswerFr": "Nez",
+        "optionsFr": [
+          "Nez",
+          "Bouche",
+          "Oreille",
+          "Main, bras"
+        ],
+        "explain": "\"Mphuno\" = Nose.",
+        "explainFr": "« Mphuno » = Nez."
+      },
+      {
+        "id": "ny-k5a6-q9",
+        "type": "multiple-choice",
+        "question": "The chitenje is 30 kwacha. You think it is too much. What do you say?",
+        "questionFr": "Le chitenje coûte 30 kwacha. Tu trouves ça trop. Que dis-tu ?",
+        "correctAnswer": "Zachuluka, tsitsani",
+        "options": [
+          "Zachuluka, tsitsani",
+          "Ndipatseni chenji",
+          "Ndi chokongola",
+          "Zikomo"
+        ]
+      },
+      {
+        "id": "ny-k5a6-q10",
+        "type": "multiple-choice",
+        "question": "Chikondi brought things for the shop and says: \"Ndavomera, kwacha makumi anayi.\" Pay with K10 notes.",
+        "questionFr": "Chikondi a livré la boutique et dit : « Ndavomera, kwacha makumi anayi. » Paie avec des billets de 10 K.",
+        "correctAnswer": "40",
+        "options": [
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "explain": "Forty kwacha.",
+        "explainFr": "Quarante kwacha.",
+        "act": {
+          "scene": "shop",
+          "line": "Ndavomera, kwacha makumi anayi.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ny-k5a6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Lachiwiri\" mean?",
+        "questionFr": "Que veut dire « Lachiwiri » ?",
+        "correctAnswer": "Tuesday",
+        "options": [
+          "Thursday",
+          "Tuesday",
+          "Saturday",
+          "Monday"
+        ],
+        "correctAnswerFr": "Mardi",
+        "optionsFr": [
+          "Jeudi",
+          "Mardi",
+          "Samedi",
+          "Lundi"
+        ],
+        "explain": "\"Lachiwiri\" = the second (day): -wiri = two.",
+        "explainFr": "« Lachiwiri » = le deuxième (jour) : -wiri = deux."
+      },
+      {
+        "id": "ny-k5a6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sunday\" in Chichewa?",
+        "questionFr": "Comment dit-on « Dimanche » en chichewa ?",
+        "correctAnswer": "Lamulungu",
+        "options": [
+          "Lachitatu",
+          "Lachisanu",
+          "Lamulungu",
+          "Lachinayi"
+        ],
+        "explain": "\"Lamulungu\" = the day of God (Mulungu): the day of church.",
+        "explainFr": "« Lamulungu » = le jour de Dieu (Mulungu) : le jour de l'église."
+      },
+      {
+        "id": "ny-k5a6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Agogo Banda says: \"Anthu ambiri! Ndionetseni dzanja lanu.\"",
+        "questionFr": "Fais ce que dit Agogo Banda : « Anthu ambiri! Ndionetseni dzanja lanu. »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "Big crowd: give Agogo your hand so you don't get lost.",
+        "explainFr": "Grande foule : donne la main à Agogo pour ne pas te perdre.",
+        "act": {
+          "scene": "body",
+          "line": "Anthu ambiri! Ndionetseni dzanja lanu.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ny-k5a6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Friday\" in Chichewa?",
+        "questionFr": "Comment dit-on « Vendredi » en chichewa ?",
+        "correctAnswer": "Lachisanu",
+        "options": [
+          "Lachiwiri",
+          "Lamulungu",
+          "Lachisanu",
+          "Lachinayi"
+        ],
+        "explain": "\"Lachisanu\" = Friday.",
+        "explainFr": "« Lachisanu » = Vendredi."
+      },
+      {
+        "id": "ny-k5a6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is too much\" in Chichewa?",
+        "questionFr": "Comment dit-on « C'est trop » en chichewa ?",
+        "correctAnswer": "Zachuluka",
+        "options": [
+          "Kulipira",
+          "Sindingathe",
+          "Zachuluka",
+          "Ndavomera"
+        ],
+        "explain": "\"Zachuluka\" = It is too much.",
+        "explainFr": "« Zachuluka » = C'est trop."
+      },
+      {
+        "id": "ny-k5a6-q16",
+        "type": "multiple-choice",
+        "question": "Do what Kondwani asks: \"Ndikufuna nsapato izi.\"",
+        "questionFr": "Fais ce que demande Kondwani : « Ndikufuna nsapato izi. »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "New shoes for Kondwani.",
+        "explainFr": "Des chaussures pour Kondwani.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ndikufuna nsapato izi.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ny-k5a6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Maso\" mean?",
+        "questionFr": "Que veut dire « Maso » ?",
+        "correctAnswer": "Eyes",
+        "options": [
+          "Hand, arm",
+          "Nose",
+          "Leg, foot",
+          "Eyes"
+        ],
+        "correctAnswerFr": "Yeux",
+        "optionsFr": [
+          "Main, bras",
+          "Nez",
+          "Jambe, pied",
+          "Yeux"
+        ],
+        "explain": "\"Diso\" = an eye, \"maso\" = eyes.",
+        "explainFr": "« Diso » = un œil, « maso » = des yeux."
+      },
+      {
+        "id": "ny-k5a6-q18",
+        "type": "type-answer",
+        "question": "Type \"Lower it (polite)\" in Chichewa",
+        "questionFr": "Écris « Baissez » en chichewa",
+        "correctAnswer": "Tsitsani",
+        "explain": "\"Tsitsani\" = Lower it (polite).",
+        "explainFr": "« Tsitsani » = Baissez."
+      },
+      {
+        "id": "ny-k5a6-q19",
+        "type": "multiple-choice",
+        "question": "The family goes to church on Sunday. Which day?",
+        "questionFr": "La famille va à l'église le dimanche. Quel jour ?",
+        "correctAnswer": "Lamulungu",
+        "options": [
+          "Lamulungu",
+          "Loweruka",
+          "Lolemba",
+          "Lachinayi"
+        ]
+      },
+      {
+        "id": "ny-k5a6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thursday\" in Chichewa?",
+        "questionFr": "Comment dit-on « Jeudi » en chichewa ?",
+        "correctAnswer": "Lachinayi",
+        "options": [
+          "Lolemba",
+          "Lachisanu",
+          "Lachitatu",
+          "Lachinayi"
+        ],
+        "explain": "\"Lachinayi\" = Thursday.",
+        "explainFr": "« Lachinayi » = Jeudi."
+      }
+    ]
+  },
+  {
+    "id": "ny-k5a-7",
+    "stageId": "chichewa-stage-5",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The market test",
+    "titleFr": "L'épreuve du marché",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k5a7-q1",
+        "type": "multiple-choice",
+        "question": "The market test. A seller asks 50 kwacha for a shirt worth 30. Best answer?",
+        "questionFr": "L'épreuve du marché. Une vendeuse demande 50 kwacha pour une chemise qui en vaut 30. Meilleure réponse ?",
+        "correctAnswer": "Zodula, tsitsani pang'ono",
+        "options": [
+          "Zodula, tsitsani pang'ono",
+          "Ndavomera, ndipatseni",
+          "Sindikufuna malaya",
+          "Ndipatseni chenji"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Kwacha makumi asanu!"
+        }
+      },
+      {
+        "id": "ny-k5a7-m1",
+        "type": "multiple-choice",
+        "question": "Chichewa days after Monday are counted: Lachiwiri = the second. Which day is Lachiwiri?",
+        "questionFr": "En chichewa les jours après lundi se comptent : Lachiwiri = le deuxième. Quel jour est Lachiwiri ?",
+        "correctAnswer": "Tuesday",
+        "options": [
+          "Tuesday",
+          "Sunday",
+          "Friday",
+          "Wednesday"
+        ],
+        "correctAnswerFr": "Mardi",
+        "optionsFr": [
+          "Mardi",
+          "Dimanche",
+          "Vendredi",
+          "Mercredi"
+        ],
+        "explain": "Lachiwiri 2, Lachitatu 3, Lachinayi 4, Lachisanu 5: like the numbers -wiri, -tatu, -nayi, -sanu.",
+        "explainFr": "Lachiwiri 2, Lachitatu 3, Lachinayi 4, Lachisanu 5 : comme les nombres -wiri, -tatu, -nayi, -sanu."
+      },
+      {
+        "id": "ny-k5a7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hand, arm\" in Chichewa?",
+        "questionFr": "Comment dit-on « Main, bras » en chichewa ?",
+        "correctAnswer": "Dzanja",
+        "options": [
+          "Mwendo",
+          "Pakamwa",
+          "Dzanja",
+          "Mphuno"
+        ],
+        "explain": "\"Dzanja\" = Hand, arm.",
+        "explainFr": "« Dzanja » = Main, bras."
+      },
+      {
+        "id": "ny-k5a7-m3",
+        "type": "multiple-choice",
+        "question": "Chikondi brought things for the shop and says: \"Ndavomera, kwacha makumi anayi.\" Pay with K10 notes.",
+        "questionFr": "Chikondi a livré la boutique et dit : « Ndavomera, kwacha makumi anayi. » Paie avec des billets de 10 K.",
+        "correctAnswer": "40",
+        "options": [
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "explain": "Forty kwacha.",
+        "explainFr": "Quarante kwacha.",
+        "act": {
+          "scene": "shop",
+          "line": "Ndavomera, kwacha makumi anayi.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ny-k5a7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tuesday\" in Chichewa?",
+        "questionFr": "Comment dit-on « Mardi » en chichewa ?",
+        "correctAnswer": "Lachiwiri",
+        "options": [
+          "Lachiwiri",
+          "Lolemba",
+          "Loweruka",
+          "Lamulungu"
+        ],
+        "explain": "\"Lachiwiri\" = the second (day): -wiri = two.",
+        "explainFr": "« Lachiwiri » = le deuxième (jour) : -wiri = deux."
+      },
+      {
+        "id": "ny-k5a7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Zovala\" mean?",
+        "questionFr": "Que veut dire « Zovala » ?",
+        "correctAnswer": "Clothes",
+        "options": [
+          "To wear, to dress",
+          "Customer",
+          "Clothes",
+          "The big market"
+        ],
+        "correctAnswerFr": "Vêtements",
+        "optionsFr": [
+          "S'habiller, porter",
+          "Client",
+          "Vêtements",
+          "Le grand marché"
+        ],
+        "explain": "\"Zovala\" = Clothes.",
+        "explainFr": "« Zovala » = Vêtements."
+      },
+      {
+        "id": "ny-k5a7-m6",
+        "type": "multiple-choice",
+        "question": "Lero ndi Lolemba. Mawa ndi ...?",
+        "questionFr": "Lero ndi Lolemba. Mawa ndi ... ?",
+        "correctAnswer": "Lachiwiri",
+        "options": [
+          "Lachiwiri",
+          "Lamulungu",
+          "Lachisanu",
+          "Loweruka"
+        ],
+        "explain": "Today Monday, tomorrow Tuesday.",
+        "explainFr": "Aujourd'hui lundi, demain mardi."
+      },
+      {
+        "id": "ny-k5a7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Dzanja\" mean?",
+        "questionFr": "Que veut dire « Dzanja » ?",
+        "correctAnswer": "Hand, arm",
+        "options": [
+          "Head",
+          "Leg, foot",
+          "Ear",
+          "Hand, arm"
+        ],
+        "correctAnswerFr": "Main, bras",
+        "optionsFr": [
+          "Tête",
+          "Jambe, pied",
+          "Oreille",
+          "Main, bras"
+        ],
+        "explain": "\"Dzanja\" = Hand, arm.",
+        "explainFr": "« Dzanja » = Main, bras."
+      },
+      {
+        "id": "ny-k5a7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"I cannot\" in Chichewa?",
+        "questionFr": "Comment dit-on « Je ne peux pas » en chichewa ?",
+        "correctAnswer": "Sindingathe",
+        "options": [
+          "Onjezerani",
+          "Ndavomera",
+          "Sindingathe",
+          "Tsitsani"
+        ],
+        "explain": "\"Sindingathe\" = I cannot.",
+        "explainFr": "« Sindingathe » = Je ne peux pas."
+      },
+      {
+        "id": "ny-k5a7-m9",
+        "type": "type-answer",
+        "question": "Type \"I agree, deal\" in Chichewa",
+        "questionFr": "Écris « D'accord, marché conclu » en chichewa",
+        "correctAnswer": "Ndavomera",
+        "explain": "\"Ndavomera\" = I agree, deal.",
+        "explainFr": "« Ndavomera » = D'accord, marché conclu."
+      },
+      {
+        "id": "ny-k5a7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Wogula\" mean?",
+        "questionFr": "Que veut dire « Wogula » ?",
+        "correctAnswer": "Customer",
+        "options": [
+          "Bag, pocket",
+          "The big market",
+          "To wear, to dress",
+          "Customer"
+        ],
+        "correctAnswerFr": "Client",
+        "optionsFr": [
+          "Sac, poche",
+          "Le grand marché",
+          "S'habiller, porter",
+          "Client"
+        ],
+        "explain": "\"Wogula\" = customer (the one who buys); \"wogulitsa\" = seller.",
+        "explainFr": "« Wogula » = client (celui qui achète) ; « wogulitsa » = vendeur."
+      },
+      {
+        "id": "ny-k5a7-m11",
+        "type": "type-answer",
+        "question": "Type \"Lower it (polite)\" in Chichewa",
+        "questionFr": "Écris « Baissez » en chichewa",
+        "correctAnswer": "Tsitsani",
+        "explain": "\"Tsitsani\" = Lower it (polite).",
+        "explainFr": "« Tsitsani » = Baissez."
+      },
+      {
+        "id": "ny-k5a7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Kulipira\" mean?",
+        "questionFr": "Que veut dire « Kulipira » ?",
+        "correctAnswer": "To pay",
+        "options": [
+          "To pay",
+          "I agree, deal",
+          "Add a little more",
+          "I cannot"
+        ],
+        "correctAnswerFr": "Payer",
+        "optionsFr": [
+          "Payer",
+          "D'accord, marché conclu",
+          "Ajoutez un peu",
+          "Je ne peux pas"
+        ],
+        "explain": "\"Kulipira\" = To pay.",
+        "explainFr": "« Kulipira » = Payer."
+      },
+      {
+        "id": "ny-k5a7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ear\" in Chichewa?",
+        "questionFr": "Comment dit-on « Oreille » en chichewa ?",
+        "correctAnswer": "Khutu",
+        "options": [
+          "Khutu",
+          "Pakamwa",
+          "Dzanja",
+          "Mutu"
+        ],
+        "explain": "\"Khutu\" = Ear.",
+        "explainFr": "« Khutu » = Oreille."
+      },
+      {
+        "id": "ny-k5a7-m14",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Chonde, ndipatseni chitenje.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Chonde, ndipatseni chitenje. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "The chitenje.",
+        "explainFr": "Le chitenje.",
+        "act": {
+          "scene": "cloth",
+          "line": "Chonde, ndipatseni chitenje.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k5a7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Clothes\" in Chichewa?",
+        "questionFr": "Comment dit-on « Vêtements » en chichewa ?",
+        "correctAnswer": "Zovala",
+        "options": [
+          "Thumba",
+          "Kuvala",
+          "Zovala",
+          "Wogula"
+        ],
+        "explain": "\"Zovala\" = Clothes.",
+        "explainFr": "« Zovala » = Vêtements."
+      },
+      {
+        "id": "ny-k5a7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Mwendo\" mean?",
+        "questionFr": "Que veut dire « Mwendo » ?",
+        "correctAnswer": "Leg, foot",
+        "options": [
+          "Hand, arm",
+          "Leg, foot",
+          "Mouth",
+          "Eyes"
+        ],
+        "correctAnswerFr": "Jambe, pied",
+        "optionsFr": [
+          "Main, bras",
+          "Jambe, pied",
+          "Bouche",
+          "Yeux"
+        ],
+        "explain": "\"Mwendo\" = Leg, foot.",
+        "explainFr": "« Mwendo » = Jambe, pied."
+      },
+      {
+        "id": "ny-k5a7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thursday\" in Chichewa?",
+        "questionFr": "Comment dit-on « Jeudi » en chichewa ?",
+        "correctAnswer": "Lachinayi",
+        "options": [
+          "Lolemba",
+          "Lachisanu",
+          "Lachitatu",
+          "Lachinayi"
+        ],
+        "explain": "\"Lachinayi\" = Thursday.",
+        "explainFr": "« Lachinayi » = Jeudi."
+      },
+      {
+        "id": "ny-k5a7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Customer\" in Chichewa?",
+        "questionFr": "Comment dit-on « Client » en chichewa ?",
+        "correctAnswer": "Wogula",
+        "options": [
+          "Thumba",
+          "Wogula",
+          "Msika waukulu",
+          "Gulani"
+        ],
+        "explain": "\"Wogula\" = customer (the one who buys); \"wogulitsa\" = seller.",
+        "explainFr": "« Wogula » = client (celui qui achète) ; « wogulitsa » = vendeur."
+      },
+      {
+        "id": "ny-k5a7-q20",
+        "type": "multiple-choice",
+        "question": "The seller laughs: \"Ndinu mwana wa msika!\" What are you?",
+        "questionFr": "La vendeuse rit : « Ndinu mwana wa msika ! » Que es-tu ?",
+        "correctAnswer": "A child of the market",
+        "options": [
+          "A child of the market",
+          "A stranger",
+          "A drummer",
+          "A teacher"
+        ],
+        "correctAnswerFr": "Un enfant du marché",
+        "optionsFr": [
+          "Un enfant du marché",
+          "Un étranger",
+          "Un tambourineur",
+          "Un enseignant"
+        ],
+        "explain": "\"Mwana wa msika\" = child of the market: your title for this stage!",
+        "explainFr": "« Mwana wa msika » = enfant du marché : ton titre !",
+        "talk": {
+          "who": "ada",
+          "line": "Ndinu mwana wa msika!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "ny-k5b-1",
+    "stageId": "chichewa-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Ndikudwala: I am sick",
+    "titleFr": "Ndikudwala : je suis malade",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k5b1-q1",
+        "type": "multiple-choice",
+        "question": "Kondwani looks pale: \"Ndikudwala.\" What is wrong?",
+        "questionFr": "Kondwani est pâle : « Ndikudwala. » Qu'est-ce qui ne va pas ?",
+        "correctAnswer": "He is sick",
+        "options": [
+          "He is sick",
+          "He is hungry",
+          "He is happy",
+          "He is late"
+        ],
+        "correctAnswerFr": "Il est malade",
+        "optionsFr": [
+          "Il est malade",
+          "Il a faim",
+          "Il est content",
+          "Il est en retard"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Ndikudwala..."
+        }
+      },
+      {
+        "id": "ny-k5b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ndikudwala\" mean?",
+        "questionFr": "Que veut dire « Ndikudwala » ?",
+        "correctAnswer": "I am sick",
+        "options": [
+          "I am tired",
+          "I am sick",
+          "I am well",
+          "Fever, malaria"
+        ],
+        "correctAnswerFr": "Je suis malade",
+        "optionsFr": [
+          "Je suis fatigué",
+          "Je suis malade",
+          "Je vais bien",
+          "Fièvre, paludisme"
+        ],
+        "explain": "\"Kudwala\" = to be sick: \"ndikudwala\" = I am sick.",
+        "explainFr": "« Kudwala » = être malade : « ndikudwala » = je suis malade."
+      },
+      {
+        "id": "ny-k5b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Matenda\" mean?",
+        "questionFr": "Que veut dire « Matenda » ?",
+        "correctAnswer": "Sickness",
+        "options": [
+          "I am well",
+          "I am tired",
+          "I am sick",
+          "Sickness"
+        ],
+        "correctAnswerFr": "Maladie",
+        "optionsFr": [
+          "Je vais bien",
+          "Je suis fatigué",
+          "Je suis malade",
+          "Maladie"
+        ],
+        "explain": "\"Matenda\" = Sickness.",
+        "explainFr": "« Matenda » = Maladie."
+      },
+      {
+        "id": "ny-k5b1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Malungo\" mean?",
+        "questionFr": "Que veut dire « Malungo » ?",
+        "correctAnswer": "Fever, malaria",
+        "options": [
+          "Fever, malaria",
+          "Sickness",
+          "Body",
+          "I am well"
+        ],
+        "correctAnswerFr": "Fièvre, paludisme",
+        "optionsFr": [
+          "Fièvre, paludisme",
+          "Maladie",
+          "Corps",
+          "Je vais bien"
+        ],
+        "explain": "\"Malungo\" = fever, malaria: common in the rainy season.",
+        "explainFr": "« Malungo » = fièvre, paludisme : courant à la saison des pluies."
+      },
+      {
+        "id": "ny-k5b1-q5",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Gwirani mutu wanu. Ndi wotentha?\"",
+        "questionFr": "Fais ce que dit Chikondi : « Gwirani mutu wanu. Ndi wotentha? »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Feel your head: is it hot? A hot body can mean malungo (fever).",
+        "explainFr": "Touche ta tête : est-elle chaude ? Un corps chaud peut vouloir dire malungo (fièvre).",
+        "act": {
+          "scene": "body",
+          "line": "Gwirani mutu wanu. Ndi wotentha?",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k5b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ndatopa\" mean?",
+        "questionFr": "Que veut dire « Ndatopa » ?",
+        "correctAnswer": "I am tired",
+        "options": [
+          "I am tired",
+          "I am sick",
+          "Body",
+          "Sickness"
+        ],
+        "correctAnswerFr": "Je suis fatigué",
+        "optionsFr": [
+          "Je suis fatigué",
+          "Je suis malade",
+          "Corps",
+          "Maladie"
+        ],
+        "explain": "\"Ndatopa\" = I am tired.",
+        "explainFr": "« Ndatopa » = Je suis fatigué."
+      },
+      {
+        "id": "ny-k5b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Thupi\" mean?",
+        "questionFr": "Que veut dire « Thupi » ?",
+        "correctAnswer": "Body",
+        "options": [
+          "I am tired",
+          "I am well",
+          "Body",
+          "I am sick"
+        ],
+        "correctAnswerFr": "Corps",
+        "optionsFr": [
+          "Je suis fatigué",
+          "Je vais bien",
+          "Corps",
+          "Je suis malade"
+        ],
+        "explain": "\"Thupi\" = Body.",
+        "explainFr": "« Thupi » = Corps."
+      },
+      {
+        "id": "ny-k5b1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ndili bwino\" mean?",
+        "questionFr": "Que veut dire « Ndili bwino » ?",
+        "correctAnswer": "I am well",
+        "options": [
+          "I am sick",
+          "Body",
+          "Fever, malaria",
+          "I am well"
+        ],
+        "correctAnswerFr": "Je vais bien",
+        "optionsFr": [
+          "Je suis malade",
+          "Corps",
+          "Fièvre, paludisme",
+          "Je vais bien"
+        ],
+        "explain": "\"Ndili bwino\" = I am well.",
+        "explainFr": "« Ndili bwino » = Je vais bien."
+      },
+      {
+        "id": "ny-k5b1-q9",
+        "type": "multiple-choice",
+        "question": "Chikondi asks \"Muli bwanji?\" You feel fine. What do you say?",
+        "questionFr": "Chikondi demande « Muli bwanji ? » Tu vas bien. Que dis-tu ?",
+        "correctAnswer": "Ndili bwino",
+        "options": [
+          "Ndili bwino",
+          "Ndikudwala",
+          "Ndatopa",
+          "Matenda"
+        ]
+      },
+      {
+        "id": "ny-k5b1-q10",
+        "type": "type-answer",
+        "question": "Type \"Sickness\" in Chichewa",
+        "questionFr": "Écris « Maladie » en chichewa",
+        "correctAnswer": "Matenda",
+        "explain": "\"Matenda\" = Sickness.",
+        "explainFr": "« Matenda » = Maladie."
+      },
+      {
+        "id": "ny-k5b1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am well\" in Chichewa?",
+        "questionFr": "Comment dit-on « Je vais bien » en chichewa ?",
+        "correctAnswer": "Ndili bwino",
+        "options": [
+          "Ndili bwino",
+          "Ndikudwala",
+          "Matenda",
+          "Malungo"
+        ],
+        "explain": "\"Ndili bwino\" = I am well.",
+        "explainFr": "« Ndili bwino » = Je vais bien."
+      },
+      {
+        "id": "ny-k5b1-q12",
+        "type": "type-answer",
+        "question": "Type \"Fever, malaria\" in Chichewa",
+        "questionFr": "Écris « Fièvre, paludisme » en chichewa",
+        "correctAnswer": "Malungo",
+        "explain": "\"Malungo\" = fever, malaria: common in the rainy season.",
+        "explainFr": "« Malungo » = fièvre, paludisme : courant à la saison des pluies."
+      },
+      {
+        "id": "ny-k5b1-q13",
+        "type": "multiple-choice",
+        "question": "\"Malungo\" is common in the rainy season. What is it?",
+        "questionFr": "« Malungo » est courant à la saison des pluies. Qu'est-ce que c'est ?",
+        "correctAnswer": "Fever",
+        "options": [
+          "Fever",
+          "A food",
+          "A dance",
+          "A cloth"
+        ],
+        "correctAnswerFr": "La fièvre",
+        "optionsFr": [
+          "La fièvre",
+          "Un plat",
+          "Une danse",
+          "Un tissu"
+        ]
+      },
+      {
+        "id": "ny-k5b1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am sick\" in Chichewa?",
+        "questionFr": "Comment dit-on « Je suis malade » en chichewa ?",
+        "correctAnswer": "Ndikudwala",
+        "options": [
+          "Thupi",
+          "Malungo",
+          "Matenda",
+          "Ndikudwala"
+        ],
+        "explain": "\"Kudwala\" = to be sick: \"ndikudwala\" = I am sick.",
+        "explainFr": "« Kudwala » = être malade : « ndikudwala » = je suis malade."
+      },
+      {
+        "id": "ny-k5b1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am tired\" in Chichewa?",
+        "questionFr": "Comment dit-on « Je suis fatigué » en chichewa ?",
+        "correctAnswer": "Ndatopa",
+        "options": [
+          "Malungo",
+          "Thupi",
+          "Ndili bwino",
+          "Ndatopa"
+        ],
+        "explain": "\"Ndatopa\" = I am tired.",
+        "explainFr": "« Ndatopa » = Je suis fatigué."
+      },
+      {
+        "id": "ny-k5b1-q16",
+        "type": "type-answer",
+        "question": "Type \"I am sick\" in Chichewa",
+        "questionFr": "Écris « Je suis malade » en chichewa",
+        "correctAnswer": "Ndikudwala",
+        "explain": "\"Kudwala\" = to be sick: \"ndikudwala\" = I am sick.",
+        "explainFr": "« Kudwala » = être malade : « ndikudwala » = je suis malade."
+      },
+      {
+        "id": "ny-k5b1-q17",
+        "type": "type-answer",
+        "question": "Say you are tired.",
+        "questionFr": "Dis que tu es fatigué.",
+        "correctAnswer": "Ndatopa"
+      },
+      {
+        "id": "ny-k5b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sickness\" in Chichewa?",
+        "questionFr": "Comment dit-on « Maladie » en chichewa ?",
+        "correctAnswer": "Matenda",
+        "options": [
+          "Ndatopa",
+          "Thupi",
+          "Ndili bwino",
+          "Matenda"
+        ],
+        "explain": "\"Matenda\" = Sickness.",
+        "explainFr": "« Matenda » = Maladie."
+      },
+      {
+        "id": "ny-k5b1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fever, malaria\" in Chichewa?",
+        "questionFr": "Comment dit-on « Fièvre, paludisme » en chichewa ?",
+        "correctAnswer": "Malungo",
+        "options": [
+          "Ndili bwino",
+          "Malungo",
+          "Ndikudwala",
+          "Ndatopa"
+        ],
+        "explain": "\"Malungo\" = fever, malaria: common in the rainy season.",
+        "explainFr": "« Malungo » = fièvre, paludisme : courant à la saison des pluies."
+      },
+      {
+        "id": "ny-k5b1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Body\" in Chichewa?",
+        "questionFr": "Comment dit-on « Corps » en chichewa ?",
+        "correctAnswer": "Thupi",
+        "options": [
+          "Ndikudwala",
+          "Ndatopa",
+          "Thupi",
+          "Matenda"
+        ],
+        "explain": "\"Thupi\" = Body.",
+        "explainFr": "« Thupi » = Corps."
+      }
+    ]
+  },
+  {
+    "id": "ny-k5b-2",
+    "stageId": "chichewa-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Mukumva kupweteka kuti? Where it hurts",
+    "titleFr": "Mukumva kupweteka kuti ? Où tu as mal",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k5b2-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Mutu ukupweteka\" mean?",
+        "questionFr": "Que veut dire « Mutu ukupweteka » ?",
+        "correctAnswer": "My head hurts",
+        "options": [
+          "Belly",
+          "My head hurts",
+          "Where does it hurt?",
+          "My belly hurts"
+        ],
+        "correctAnswerFr": "J'ai mal à la tête",
+        "optionsFr": [
+          "Ventre",
+          "J'ai mal à la tête",
+          "Où avez-vous mal ?",
+          "J'ai mal au ventre"
+        ],
+        "explain": "\"... ukupweteka\" = ... is hurting: \"mutu ukupweteka\" = the head hurts.",
+        "explainFr": "« ... ukupweteka » = ... fait mal : « mutu ukupweteka » = la tête fait mal."
+      },
+      {
+        "id": "ny-k5b2-q2",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Kodi mutu ukupweteka? Gwirani.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Kodi mutu ukupweteka? Gwirani. »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Does your head hurt? Touch it.",
+        "explainFr": "Tu as mal à la tête ? Touche-la.",
+        "act": {
+          "scene": "body",
+          "line": "Kodi mutu ukupweteka? Gwirani.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k5b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Mimba ikupweteka\" mean?",
+        "questionFr": "Que veut dire « Mimba ikupweteka » ?",
+        "correctAnswer": "My belly hurts",
+        "options": [
+          "My head hurts",
+          "Belly",
+          "My belly hurts",
+          "Where does it hurt?"
+        ],
+        "correctAnswerFr": "J'ai mal au ventre",
+        "optionsFr": [
+          "J'ai mal à la tête",
+          "Ventre",
+          "J'ai mal au ventre",
+          "Où avez-vous mal ?"
+        ],
+        "explain": "\"Mimba ikupweteka\" = My belly hurts.",
+        "explainFr": "« Mimba ikupweteka » = J'ai mal au ventre."
+      },
+      {
+        "id": "ny-k5b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Mimba\" mean?",
+        "questionFr": "Que veut dire « Mimba » ?",
+        "correctAnswer": "Belly",
+        "options": [
+          "Belly",
+          "Where does it hurt?",
+          "My belly hurts",
+          "My head hurts"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Ventre",
+          "Où avez-vous mal ?",
+          "J'ai mal au ventre",
+          "J'ai mal à la tête"
+        ],
+        "explain": "\"Mimba\" = Belly.",
+        "explainFr": "« Mimba » = Ventre."
+      },
+      {
+        "id": "ny-k5b2-q5",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Kodi mimba ikupweteka? Ndionetseni.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Kodi mimba ikupweteka? Ndionetseni. »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "\"Mimba\" = belly.",
+        "explainFr": "« Mimba » = ventre.",
+        "act": {
+          "scene": "body",
+          "line": "Kodi mimba ikupweteka? Ndionetseni.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k5b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mukumva kupweteka kuti?\" mean?",
+        "questionFr": "Que veut dire « Mukumva kupweteka kuti? » ?",
+        "correctAnswer": "Where does it hurt?",
+        "options": [
+          "Where does it hurt?",
+          "I fell down",
+          "Belly",
+          "My head hurts"
+        ],
+        "correctAnswerFr": "Où avez-vous mal ?",
+        "optionsFr": [
+          "Où avez-vous mal ?",
+          "Je suis tombé",
+          "Ventre",
+          "J'ai mal à la tête"
+        ],
+        "explain": "\"Mukumva kupweteka kuti?\" = Where does it hurt?",
+        "explainFr": "« Mukumva kupweteka kuti? » = Où avez-vous mal ?"
+      },
+      {
+        "id": "ny-k5b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ululu\" mean?",
+        "questionFr": "Que veut dire « Ululu » ?",
+        "correctAnswer": "Pain",
+        "options": [
+          "My head hurts",
+          "Where does it hurt?",
+          "Pain",
+          "I fell down"
+        ],
+        "correctAnswerFr": "Douleur",
+        "optionsFr": [
+          "J'ai mal à la tête",
+          "Où avez-vous mal ?",
+          "Douleur",
+          "Je suis tombé"
+        ],
+        "explain": "\"Ululu\" = Pain.",
+        "explainFr": "« Ululu » = Douleur."
+      },
+      {
+        "id": "ny-k5b2-q8",
+        "type": "multiple-choice",
+        "question": "Do what Kondwani says: \"Mwagwa! Kodi mwendo ukupweteka? Ndionetseni.\"",
+        "questionFr": "Fais ce que dit Kondwani : « Mwagwa! Kodi mwendo ukupweteka? Ndionetseni. »",
+        "correctAnswer": "Leg and foot",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Leg and foot"
+        ],
+        "correctAnswerFr": "Jambe et pied",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Jambe et pied"
+        ],
+        "explain": "Kondwani fell: does your leg hurt?",
+        "explainFr": "Kondwani est tombé : ta jambe fait mal ?",
+        "act": {
+          "scene": "body",
+          "line": "Mwagwa! Kodi mwendo ukupweteka? Ndionetseni.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ny-k5b2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ndagwa\" mean?",
+        "questionFr": "Que veut dire « Ndagwa » ?",
+        "correctAnswer": "I fell down",
+        "options": [
+          "My head hurts",
+          "Belly",
+          "Pain",
+          "I fell down"
+        ],
+        "correctAnswerFr": "Je suis tombé",
+        "optionsFr": [
+          "J'ai mal à la tête",
+          "Ventre",
+          "Douleur",
+          "Je suis tombé"
+        ],
+        "explain": "\"Ndagwa\" = I fell down.",
+        "explainFr": "« Ndagwa » = Je suis tombé."
+      },
+      {
+        "id": "ny-k5b2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Belly\" in Chichewa?",
+        "questionFr": "Comment dit-on « Ventre » en chichewa ?",
+        "correctAnswer": "Mimba",
+        "options": [
+          "Mukumva kupweteka kuti?",
+          "Mimba ikupweteka",
+          "Mimba",
+          "Ululu"
+        ],
+        "explain": "\"Mimba\" = Belly.",
+        "explainFr": "« Mimba » = Ventre."
+      },
+      {
+        "id": "ny-k5b2-q11",
+        "type": "multiple-choice",
+        "question": "Do what Agogo Banda says: \"Kodi khutu likupweteka? Gwirani.\"",
+        "questionFr": "Fais ce que dit Agogo Banda : « Kodi khutu likupweteka? Gwirani. »",
+        "correctAnswer": "Ear",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Ear"
+        ],
+        "correctAnswerFr": "Oreille",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Oreille"
+        ],
+        "explain": "Earache?",
+        "explainFr": "Mal à l'oreille ?",
+        "act": {
+          "scene": "body",
+          "line": "Kodi khutu likupweteka? Gwirani.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ny-k5b2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"My belly hurts\" in Chichewa?",
+        "questionFr": "Comment dit-on « J'ai mal au ventre » en chichewa ?",
+        "correctAnswer": "Mimba ikupweteka",
+        "options": [
+          "Mukumva kupweteka kuti?",
+          "Mimba",
+          "Ululu",
+          "Mimba ikupweteka"
+        ],
+        "explain": "\"Mimba ikupweteka\" = My belly hurts.",
+        "explainFr": "« Mimba ikupweteka » = J'ai mal au ventre."
+      },
+      {
+        "id": "ny-k5b2-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pain\" in Chichewa?",
+        "questionFr": "Comment dit-on « Douleur » en chichewa ?",
+        "correctAnswer": "Ululu",
+        "options": [
+          "Mimba ikupweteka",
+          "Mimba",
+          "Ululu",
+          "Mukumva kupweteka kuti?"
+        ],
+        "explain": "\"Ululu\" = Pain.",
+        "explainFr": "« Ululu » = Douleur."
+      },
+      {
+        "id": "ny-k5b2-q14",
+        "type": "multiple-choice",
+        "question": "The doctor asks \"Mukumva kupweteka kuti?\" What does she want?",
+        "questionFr": "Le médecin demande « Mukumva kupweteka kuti ? » Que veut-elle ?",
+        "correctAnswer": "Where it hurts",
+        "options": [
+          "Where it hurts",
+          "Your name",
+          "Your money",
+          "Your age"
+        ],
+        "correctAnswerFr": "Où tu as mal",
+        "optionsFr": [
+          "Où tu as mal",
+          "Ton nom",
+          "Ton argent",
+          "Ton âge"
+        ]
+      },
+      {
+        "id": "ny-k5b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"My head hurts\" in Chichewa?",
+        "questionFr": "Comment dit-on « J'ai mal à la tête » en chichewa ?",
+        "correctAnswer": "Mutu ukupweteka",
+        "options": [
+          "Mutu ukupweteka",
+          "Ululu",
+          "Mimba ikupweteka",
+          "Ndagwa"
+        ],
+        "explain": "\"... ukupweteka\" = ... is hurting: \"mutu ukupweteka\" = the head hurts.",
+        "explainFr": "« ... ukupweteka » = ... fait mal : « mutu ukupweteka » = la tête fait mal."
+      },
+      {
+        "id": "ny-k5b2-q16",
+        "type": "type-answer",
+        "question": "Type \"My belly hurts\" in Chichewa",
+        "questionFr": "Écris « J'ai mal au ventre » en chichewa",
+        "correctAnswer": "Mimba ikupweteka",
+        "explain": "\"Mimba ikupweteka\" = My belly hurts.",
+        "explainFr": "« Mimba ikupweteka » = J'ai mal au ventre."
+      },
+      {
+        "id": "ny-k5b2-q17",
+        "type": "type-answer",
+        "question": "Say your head hurts.",
+        "questionFr": "Dis que tu as mal à la tête.",
+        "correctAnswer": "Mutu ukupweteka"
+      },
+      {
+        "id": "ny-k5b2-q18",
+        "type": "type-answer",
+        "question": "Type \"My head hurts\" in Chichewa",
+        "questionFr": "Écris « J'ai mal à la tête » en chichewa",
+        "correctAnswer": "Mutu ukupweteka",
+        "explain": "\"... ukupweteka\" = ... is hurting: \"mutu ukupweteka\" = the head hurts.",
+        "explainFr": "« ... ukupweteka » = ... fait mal : « mutu ukupweteka » = la tête fait mal."
+      },
+      {
+        "id": "ny-k5b2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where does it hurt?\" in Chichewa?",
+        "questionFr": "Comment dit-on « Où avez-vous mal ? » en chichewa ?",
+        "correctAnswer": "Mukumva kupweteka kuti?",
+        "options": [
+          "Ndagwa",
+          "Mukumva kupweteka kuti?",
+          "Ululu",
+          "Mimba ikupweteka"
+        ],
+        "explain": "\"Mukumva kupweteka kuti?\" = Where does it hurt?",
+        "explainFr": "« Mukumva kupweteka kuti? » = Où avez-vous mal ?"
+      },
+      {
+        "id": "ny-k5b2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"I fell down\" in Chichewa?",
+        "questionFr": "Comment dit-on « Je suis tombé » en chichewa ?",
+        "correctAnswer": "Ndagwa",
+        "options": [
+          "Mukumva kupweteka kuti?",
+          "Mimba",
+          "Ndagwa",
+          "Ululu"
+        ],
+        "explain": "\"Ndagwa\" = I fell down.",
+        "explainFr": "« Ndagwa » = Je suis tombé."
+      }
+    ]
+  },
+  {
+    "id": "ny-k5b-3",
+    "stageId": "chichewa-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Chipatala: doctor and medicine",
+    "titleFr": "Chipatala : médecin et médicament",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k5b3-q1",
+        "type": "multiple-choice",
+        "question": "You have a high fever. Where do you go?",
+        "questionFr": "Tu as une forte fièvre. Où vas-tu ?",
+        "correctAnswer": "Chipatala",
+        "options": [
+          "Chipatala",
+          "Msika",
+          "Sukulu",
+          "Khitchini"
+        ]
+      },
+      {
+        "id": "ny-k5b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Chipatala\" mean?",
+        "questionFr": "Que veut dire « Chipatala » ?",
+        "correctAnswer": "Hospital, clinic",
+        "options": [
+          "Rest (polite)",
+          "Take the medicine",
+          "Hospital, clinic",
+          "Sick person, patient"
+        ],
+        "correctAnswerFr": "Hôpital, clinique",
+        "optionsFr": [
+          "Reposez-vous",
+          "Prenez le médicament",
+          "Hôpital, clinique",
+          "Malade, patient"
+        ],
+        "explain": "\"Chipatala\" = Hospital, clinic.",
+        "explainFr": "« Chipatala » = Hôpital, clinique."
+      },
+      {
+        "id": "ny-k5b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Dokotala\" mean?",
+        "questionFr": "Que veut dire « Dokotala » ?",
+        "correctAnswer": "Doctor",
+        "options": [
+          "Doctor",
+          "Medicine",
+          "Hospital, clinic",
+          "Rest (polite)"
+        ],
+        "correctAnswerFr": "Médecin",
+        "optionsFr": [
+          "Médecin",
+          "Médicament",
+          "Hôpital, clinique",
+          "Reposez-vous"
+        ],
+        "explain": "\"Dokotala\" = Doctor.",
+        "explainFr": "« Dokotala » = Médecin."
+      },
+      {
+        "id": "ny-k5b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Mankhwala\" mean?",
+        "questionFr": "Que veut dire « Mankhwala » ?",
+        "correctAnswer": "Medicine",
+        "options": [
+          "Sick person, patient",
+          "Take the medicine",
+          "Doctor",
+          "Medicine"
+        ],
+        "correctAnswerFr": "Médicament",
+        "optionsFr": [
+          "Malade, patient",
+          "Prenez le médicament",
+          "Médecin",
+          "Médicament"
+        ],
+        "explain": "\"Mankhwala\" = Medicine.",
+        "explainFr": "« Mankhwala » = Médicament."
+      },
+      {
+        "id": "ny-k5b3-q5",
+        "type": "multiple-choice",
+        "question": "The doctor: \"Imwani mankhwala awa katatu pa tsiku.\" What must you do?",
+        "questionFr": "Le médecin : « Imwani mankhwala awa katatu pa tsiku. » Que dois-tu faire ?",
+        "correctAnswer": "Take this medicine three times a day",
+        "options": [
+          "Take this medicine three times a day",
+          "Eat three times a day",
+          "Come back in three days",
+          "Sleep for three days"
+        ],
+        "correctAnswerFr": "Prendre ce médicament trois fois par jour",
+        "optionsFr": [
+          "Prendre ce médicament trois fois par jour",
+          "Manger trois fois par jour",
+          "Revenir dans trois jours",
+          "Dormir trois jours"
+        ],
+        "explain": "\"Katatu\" = three times; \"pa tsiku\" = a day.",
+        "explainFr": "« Katatu » = trois fois ; « pa tsiku » = par jour."
+      },
+      {
+        "id": "ny-k5b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Imwani mankhwala\" mean?",
+        "questionFr": "Que veut dire « Imwani mankhwala » ?",
+        "correctAnswer": "Take the medicine",
+        "options": [
+          "Take the medicine",
+          "Medicine",
+          "Sick person, patient",
+          "Hospital, clinic"
+        ],
+        "correctAnswerFr": "Prenez le médicament",
+        "optionsFr": [
+          "Prenez le médicament",
+          "Médicament",
+          "Malade, patient",
+          "Hôpital, clinique"
+        ],
+        "explain": "\"Imwani\" = drink: medicine is \"drunk\" in Chichewa.",
+        "explainFr": "« Imwani » = buvez : on « boit » un médicament en chichewa."
+      },
+      {
+        "id": "ny-k5b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Pumulani\" mean?",
+        "questionFr": "Que veut dire « Pumulani » ?",
+        "correctAnswer": "Rest (polite)",
+        "options": [
+          "Rest (polite)",
+          "Doctor",
+          "Sick person, patient",
+          "Hospital, clinic"
+        ],
+        "correctAnswerFr": "Reposez-vous",
+        "optionsFr": [
+          "Reposez-vous",
+          "Médecin",
+          "Malade, patient",
+          "Hôpital, clinique"
+        ],
+        "explain": "\"Pumulani\" = Rest (polite).",
+        "explainFr": "« Pumulani » = Reposez-vous."
+      },
+      {
+        "id": "ny-k5b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Wodwala\" mean?",
+        "questionFr": "Que veut dire « Wodwala » ?",
+        "correctAnswer": "Sick person, patient",
+        "options": [
+          "Sick person, patient",
+          "Hospital, clinic",
+          "Doctor",
+          "Rest (polite)"
+        ],
+        "correctAnswerFr": "Malade, patient",
+        "optionsFr": [
+          "Malade, patient",
+          "Hôpital, clinique",
+          "Médecin",
+          "Reposez-vous"
+        ],
+        "explain": "\"Wodwala\" = Sick person, patient.",
+        "explainFr": "« Wodwala » = Malade, patient."
+      },
+      {
+        "id": "ny-k5b3-q9",
+        "type": "multiple-choice",
+        "question": "Agogo Banda brought things for the shop and says: \"Mankhwala ndi kwacha makumi awiri.\" Pay with K10 notes.",
+        "questionFr": "Agogo Banda a livré la boutique et dit : « Mankhwala ndi kwacha makumi awiri. » Paie avec des billets de 10 K.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "The medicine costs twenty kwacha.",
+        "explainFr": "Le médicament coûte vingt kwacha.",
+        "act": {
+          "scene": "shop",
+          "line": "Mankhwala ndi kwacha makumi awiri.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ny-k5b3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rest (polite)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Reposez-vous » en chichewa ?",
+        "correctAnswer": "Pumulani",
+        "options": [
+          "Mankhwala",
+          "Wodwala",
+          "Pumulani",
+          "Dokotala"
+        ],
+        "explain": "\"Pumulani\" = Rest (polite).",
+        "explainFr": "« Pumulani » = Reposez-vous."
+      },
+      {
+        "id": "ny-k5b3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Medicine\" in Chichewa?",
+        "questionFr": "Comment dit-on « Médicament » en chichewa ?",
+        "correctAnswer": "Mankhwala",
+        "options": [
+          "Wodwala",
+          "Dokotala",
+          "Mankhwala",
+          "Imwani mankhwala"
+        ],
+        "explain": "\"Mankhwala\" = Medicine.",
+        "explainFr": "« Mankhwala » = Médicament."
+      },
+      {
+        "id": "ny-k5b3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Take the medicine\" in Chichewa?",
+        "questionFr": "Comment dit-on « Prenez le médicament » en chichewa ?",
+        "correctAnswer": "Imwani mankhwala",
+        "options": [
+          "Dokotala",
+          "Wodwala",
+          "Mankhwala",
+          "Imwani mankhwala"
+        ],
+        "explain": "\"Imwani\" = drink: medicine is \"drunk\" in Chichewa.",
+        "explainFr": "« Imwani » = buvez : on « boit » un médicament en chichewa."
+      },
+      {
+        "id": "ny-k5b3-q13",
+        "type": "multiple-choice",
+        "question": "The doctor says \"Pumulani!\" What should you do?",
+        "questionFr": "Le médecin dit « Pumulani ! » Que dois-tu faire ?",
+        "correctAnswer": "Rest",
+        "options": [
+          "Rest",
+          "Run",
+          "Dance",
+          "Shop"
+        ],
+        "correctAnswerFr": "Te reposer",
+        "optionsFr": [
+          "Te reposer",
+          "Courir",
+          "Danser",
+          "Faire des courses"
+        ]
+      },
+      {
+        "id": "ny-k5b3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sick person, patient\" in Chichewa?",
+        "questionFr": "Comment dit-on « Malade, patient » en chichewa ?",
+        "correctAnswer": "Wodwala",
+        "options": [
+          "Wodwala",
+          "Chipatala",
+          "Dokotala",
+          "Mankhwala"
+        ],
+        "explain": "\"Wodwala\" = Sick person, patient.",
+        "explainFr": "« Wodwala » = Malade, patient."
+      },
+      {
+        "id": "ny-k5b3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Doctor\" in Chichewa?",
+        "questionFr": "Comment dit-on « Médecin » en chichewa ?",
+        "correctAnswer": "Dokotala",
+        "options": [
+          "Mankhwala",
+          "Imwani mankhwala",
+          "Pumulani",
+          "Dokotala"
+        ],
+        "explain": "\"Dokotala\" = Doctor.",
+        "explainFr": "« Dokotala » = Médecin."
+      },
+      {
+        "id": "ny-k5b3-q16",
+        "type": "type-answer",
+        "question": "Type \"Hospital, clinic\" in Chichewa",
+        "questionFr": "Écris « Hôpital, clinique » en chichewa",
+        "correctAnswer": "Chipatala",
+        "explain": "\"Chipatala\" = Hospital, clinic.",
+        "explainFr": "« Chipatala » = Hôpital, clinique."
+      },
+      {
+        "id": "ny-k5b3-q17",
+        "type": "multiple-choice",
+        "question": "Who works at the chipatala?",
+        "questionFr": "Qui travaille au chipatala ?",
+        "correctAnswer": "Dokotala",
+        "options": [
+          "Dokotala",
+          "Wogulitsa",
+          "Mphunzitsi",
+          "Wogula"
+        ]
+      },
+      {
+        "id": "ny-k5b3-q18",
+        "type": "type-answer",
+        "question": "Type \"Medicine\" in Chichewa",
+        "questionFr": "Écris « Médicament » en chichewa",
+        "correctAnswer": "Mankhwala",
+        "explain": "\"Mankhwala\" = Medicine.",
+        "explainFr": "« Mankhwala » = Médicament."
+      },
+      {
+        "id": "ny-k5b3-q19",
+        "type": "type-answer",
+        "question": "Type \"Doctor\" in Chichewa",
+        "questionFr": "Écris « Médecin » en chichewa",
+        "correctAnswer": "Dokotala",
+        "explain": "\"Dokotala\" = Doctor.",
+        "explainFr": "« Dokotala » = Médecin."
+      },
+      {
+        "id": "ny-k5b3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hospital, clinic\" in Chichewa?",
+        "questionFr": "Comment dit-on « Hôpital, clinique » en chichewa ?",
+        "correctAnswer": "Chipatala",
+        "options": [
+          "Chipatala",
+          "Wodwala",
+          "Dokotala",
+          "Imwani mankhwala"
+        ],
+        "explain": "\"Chipatala\" = Hospital, clinic.",
+        "explainFr": "« Chipatala » = Hôpital, clinique."
+      }
+    ]
+  },
+  {
+    "id": "ny-k5b-4",
+    "stageId": "chichewa-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Chirani msanga: get well",
+    "titleFr": "Chirani msanga : bon rétablissement",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k5b4-q1",
+        "type": "multiple-choice",
+        "question": "Kondwani is sick. What do you wish him?",
+        "questionFr": "Kondwani est malade. Que lui souhaites-tu ?",
+        "correctAnswer": "Chirani msanga",
+        "options": [
+          "Chirani msanga",
+          "Zikomo kwambiri",
+          "Mwachita bwino",
+          "Ulendo wabwino"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Ndikudwala...",
+          "reply": "Zikomo!"
+        }
+      },
+      {
+        "id": "ny-k5b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Chirani msanga\" mean?",
+        "questionFr": "Que veut dire « Chirani msanga » ?",
+        "correctAnswer": "Get well soon",
+        "options": [
+          "Health",
+          "I am better now",
+          "Get well soon",
+          "It hurts"
+        ],
+        "correctAnswerFr": "Bon rétablissement",
+        "optionsFr": [
+          "Santé",
+          "Je suis guéri",
+          "Bon rétablissement",
+          "Ça fait mal"
+        ],
+        "explain": "\"Chirani msanga\" = heal quickly: said to someone who is sick.",
+        "explainFr": "« Chirani msanga » = guérissez vite : à quelqu'un de malade."
+      },
+      {
+        "id": "ny-k5b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Mphamvu\" mean?",
+        "questionFr": "Que veut dire « Mphamvu » ?",
+        "correctAnswer": "Strength",
+        "options": [
+          "Come and see me",
+          "Get well soon",
+          "Strength",
+          "It hurts"
+        ],
+        "correctAnswerFr": "Force",
+        "optionsFr": [
+          "Venez me voir",
+          "Bon rétablissement",
+          "Force",
+          "Ça fait mal"
+        ],
+        "explain": "\"Mphamvu\" = Strength.",
+        "explainFr": "« Mphamvu » = Force."
+      },
+      {
+        "id": "ny-k5b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Zikupweteka\" mean?",
+        "questionFr": "Que veut dire « Zikupweteka » ?",
+        "correctAnswer": "It hurts",
+        "options": [
+          "Come and see me",
+          "Strength",
+          "It hurts",
+          "Health"
+        ],
+        "correctAnswerFr": "Ça fait mal",
+        "optionsFr": [
+          "Venez me voir",
+          "Force",
+          "Ça fait mal",
+          "Santé"
+        ],
+        "explain": "\"Zikupweteka\" = It hurts.",
+        "explainFr": "« Zikupweteka » = Ça fait mal."
+      },
+      {
+        "id": "ny-k5b4-q5",
+        "type": "multiple-choice",
+        "question": "Three days later Kondwani smiles: \"Ndachira!\" How is he?",
+        "questionFr": "Trois jours plus tard Kondwani sourit : « Ndachira ! » Comment va-t-il ?",
+        "correctAnswer": "Better",
+        "options": [
+          "Better",
+          "Worse",
+          "Hungry",
+          "Lost"
+        ],
+        "correctAnswerFr": "Mieux",
+        "optionsFr": [
+          "Mieux",
+          "Plus mal",
+          "Il a faim",
+          "Perdu"
+        ]
+      },
+      {
+        "id": "ny-k5b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Thanzi\" mean?",
+        "questionFr": "Que veut dire « Thanzi » ?",
+        "correctAnswer": "Health",
+        "options": [
+          "Strength",
+          "Health",
+          "Come and see me",
+          "It hurts"
+        ],
+        "correctAnswerFr": "Santé",
+        "optionsFr": [
+          "Force",
+          "Santé",
+          "Venez me voir",
+          "Ça fait mal"
+        ],
+        "explain": "\"Thanzi\" = Health.",
+        "explainFr": "« Thanzi » = Santé."
+      },
+      {
+        "id": "ny-k5b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ndachira\" mean?",
+        "questionFr": "Que veut dire « Ndachira » ?",
+        "correctAnswer": "I am better now",
+        "options": [
+          "Come and see me",
+          "I am better now",
+          "Get well soon",
+          "It hurts"
+        ],
+        "correctAnswerFr": "Je suis guéri",
+        "optionsFr": [
+          "Venez me voir",
+          "Je suis guéri",
+          "Bon rétablissement",
+          "Ça fait mal"
+        ],
+        "explain": "\"Ndachira\" = I am better now.",
+        "explainFr": "« Ndachira » = Je suis guéri."
+      },
+      {
+        "id": "ny-k5b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Bwerani mudzandione\" mean?",
+        "questionFr": "Que veut dire « Bwerani mudzandione » ?",
+        "correctAnswer": "Come and see me",
+        "options": [
+          "Come and see me",
+          "It hurts",
+          "Strength",
+          "Get well soon"
+        ],
+        "correctAnswerFr": "Venez me voir",
+        "optionsFr": [
+          "Venez me voir",
+          "Ça fait mal",
+          "Force",
+          "Bon rétablissement"
+        ],
+        "explain": "\"Bwerani mudzandione\" = Come and see me.",
+        "explainFr": "« Bwerani mudzandione » = Venez me voir."
+      },
+      {
+        "id": "ny-k5b4-q9",
+        "type": "multiple-choice",
+        "question": "What is \"mphamvu\"?",
+        "questionFr": "Qu'est-ce que « mphamvu » ?",
+        "correctAnswer": "Strength",
+        "options": [
+          "Strength",
+          "Medicine",
+          "Pain",
+          "Doctor"
+        ],
+        "correctAnswerFr": "Force",
+        "optionsFr": [
+          "Force",
+          "Médicament",
+          "Douleur",
+          "Médecin"
+        ]
+      },
+      {
+        "id": "ny-k5b4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Strength\" in Chichewa?",
+        "questionFr": "Comment dit-on « Force » en chichewa ?",
+        "correctAnswer": "Mphamvu",
+        "options": [
+          "Thanzi",
+          "Zikupweteka",
+          "Bwerani mudzandione",
+          "Mphamvu"
+        ],
+        "explain": "\"Mphamvu\" = Strength.",
+        "explainFr": "« Mphamvu » = Force."
+      },
+      {
+        "id": "ny-k5b4-q11",
+        "type": "type-answer",
+        "question": "Type \"Strength\" in Chichewa",
+        "questionFr": "Écris « Force » en chichewa",
+        "correctAnswer": "Mphamvu",
+        "explain": "\"Mphamvu\" = Strength.",
+        "explainFr": "« Mphamvu » = Force."
+      },
+      {
+        "id": "ny-k5b4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am better now\" in Chichewa?",
+        "questionFr": "Comment dit-on « Je suis guéri » en chichewa ?",
+        "correctAnswer": "Ndachira",
+        "options": [
+          "Mphamvu",
+          "Ndachira",
+          "Chirani msanga",
+          "Thanzi"
+        ],
+        "explain": "\"Ndachira\" = I am better now.",
+        "explainFr": "« Ndachira » = Je suis guéri."
+      },
+      {
+        "id": "ny-k5b4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Agogo Banda says: \"Ndionetseni dzanja lanu, ndikuthandizani.\"",
+        "questionFr": "Fais ce que dit Agogo Banda : « Ndionetseni dzanja lanu, ndikuthandizani. »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "\"Ndikuthandizani\" = I will help you.",
+        "explainFr": "« Ndikuthandizani » = je vais vous aider.",
+        "act": {
+          "scene": "body",
+          "line": "Ndionetseni dzanja lanu, ndikuthandizani.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ny-k5b4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"It hurts\" in Chichewa?",
+        "questionFr": "Comment dit-on « Ça fait mal » en chichewa ?",
+        "correctAnswer": "Zikupweteka",
+        "options": [
+          "Ndachira",
+          "Thanzi",
+          "Zikupweteka",
+          "Chirani msanga"
+        ],
+        "explain": "\"Zikupweteka\" = It hurts.",
+        "explainFr": "« Zikupweteka » = Ça fait mal."
+      },
+      {
+        "id": "ny-k5b4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Get well soon\" in Chichewa?",
+        "questionFr": "Comment dit-on « Bon rétablissement » en chichewa ?",
+        "correctAnswer": "Chirani msanga",
+        "options": [
+          "Mphamvu",
+          "Bwerani mudzandione",
+          "Chirani msanga",
+          "Ndachira"
+        ],
+        "explain": "\"Chirani msanga\" = heal quickly: said to someone who is sick.",
+        "explainFr": "« Chirani msanga » = guérissez vite : à quelqu'un de malade."
+      },
+      {
+        "id": "ny-k5b4-q16",
+        "type": "type-answer",
+        "question": "Type \"Get well soon\" in Chichewa",
+        "questionFr": "Écris « Bon rétablissement » en chichewa",
+        "correctAnswer": "Chirani msanga",
+        "explain": "\"Chirani msanga\" = heal quickly: said to someone who is sick.",
+        "explainFr": "« Chirani msanga » = guérissez vite : à quelqu'un de malade."
+      },
+      {
+        "id": "ny-k5b4-q17",
+        "type": "type-answer",
+        "question": "Wish someone a quick recovery.",
+        "questionFr": "Souhaite un bon rétablissement.",
+        "correctAnswer": "Chirani msanga"
+      },
+      {
+        "id": "ny-k5b4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Health\" in Chichewa?",
+        "questionFr": "Comment dit-on « Santé » en chichewa ?",
+        "correctAnswer": "Thanzi",
+        "options": [
+          "Thanzi",
+          "Ndachira",
+          "Bwerani mudzandione",
+          "Chirani msanga"
+        ],
+        "explain": "\"Thanzi\" = Health.",
+        "explainFr": "« Thanzi » = Santé."
+      },
+      {
+        "id": "ny-k5b4-q19",
+        "type": "type-answer",
+        "question": "Type \"It hurts\" in Chichewa",
+        "questionFr": "Écris « Ça fait mal » en chichewa",
+        "correctAnswer": "Zikupweteka",
+        "explain": "\"Zikupweteka\" = It hurts.",
+        "explainFr": "« Zikupweteka » = Ça fait mal."
+      },
+      {
+        "id": "ny-k5b4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come and see me\" in Chichewa?",
+        "questionFr": "Comment dit-on « Venez me voir » en chichewa ?",
+        "correctAnswer": "Bwerani mudzandione",
+        "options": [
+          "Chirani msanga",
+          "Bwerani mudzandione",
+          "Thanzi",
+          "Mphamvu"
+        ],
+        "explain": "\"Bwerani mudzandione\" = Come and see me.",
+        "explainFr": "« Bwerani mudzandione » = Venez me voir."
+      }
+    ]
+  },
+  {
+    "id": "ny-k5b-5",
+    "stageId": "chichewa-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the health chest",
+    "titleFr": "Révision : le coffre de la santé",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k5b5-q1",
+        "type": "type-answer",
+        "question": "Type \"Hospital, clinic\" in Chichewa",
+        "questionFr": "Écris « Hôpital, clinique » en chichewa",
+        "correctAnswer": "Chipatala",
+        "explain": "\"Chipatala\" = Hospital, clinic.",
+        "explainFr": "« Chipatala » = Hôpital, clinique."
+      },
+      {
+        "id": "ny-k5b5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sick person, patient\" in Chichewa?",
+        "questionFr": "Comment dit-on « Malade, patient » en chichewa ?",
+        "correctAnswer": "Wodwala",
+        "options": [
+          "Wodwala",
+          "Chipatala",
+          "Dokotala",
+          "Mankhwala"
+        ],
+        "explain": "\"Wodwala\" = Sick person, patient.",
+        "explainFr": "« Wodwala » = Malade, patient."
+      },
+      {
+        "id": "ny-k5b5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Take the medicine\" in Chichewa?",
+        "questionFr": "Comment dit-on « Prenez le médicament » en chichewa ?",
+        "correctAnswer": "Imwani mankhwala",
+        "options": [
+          "Dokotala",
+          "Wodwala",
+          "Mankhwala",
+          "Imwani mankhwala"
+        ],
+        "explain": "\"Imwani\" = drink: medicine is \"drunk\" in Chichewa.",
+        "explainFr": "« Imwani » = buvez : on « boit » un médicament en chichewa."
+      },
+      {
+        "id": "ny-k5b5-q4",
+        "type": "multiple-choice",
+        "question": "The doctor asks \"Mukumva kupweteka kuti?\" What does she want?",
+        "questionFr": "Le médecin demande « Mukumva kupweteka kuti ? » Que veut-elle ?",
+        "correctAnswer": "Where it hurts",
+        "options": [
+          "Where it hurts",
+          "Your name",
+          "Your money",
+          "Your age"
+        ],
+        "correctAnswerFr": "Où tu as mal",
+        "optionsFr": [
+          "Où tu as mal",
+          "Ton nom",
+          "Ton argent",
+          "Ton âge"
+        ]
+      },
+      {
+        "id": "ny-k5b5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Ndili bwino\" mean?",
+        "questionFr": "Que veut dire « Ndili bwino » ?",
+        "correctAnswer": "I am well",
+        "options": [
+          "I am sick",
+          "Body",
+          "Fever, malaria",
+          "I am well"
+        ],
+        "correctAnswerFr": "Je vais bien",
+        "optionsFr": [
+          "Je suis malade",
+          "Corps",
+          "Fièvre, paludisme",
+          "Je vais bien"
+        ],
+        "explain": "\"Ndili bwino\" = I am well.",
+        "explainFr": "« Ndili bwino » = Je vais bien."
+      },
+      {
+        "id": "ny-k5b5-q6",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Kodi mimba ikupweteka? Ndionetseni.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Kodi mimba ikupweteka? Ndionetseni. »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "\"Mimba\" = belly.",
+        "explainFr": "« Mimba » = ventre.",
+        "act": {
+          "scene": "body",
+          "line": "Kodi mimba ikupweteka? Ndionetseni.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k5b5-q7",
+        "type": "multiple-choice",
+        "question": "Do what Agogo Banda says: \"Ndionetseni dzanja lanu, ndikuthandizani.\"",
+        "questionFr": "Fais ce que dit Agogo Banda : « Ndionetseni dzanja lanu, ndikuthandizani. »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "\"Ndikuthandizani\" = I will help you.",
+        "explainFr": "« Ndikuthandizani » = je vais vous aider.",
+        "act": {
+          "scene": "body",
+          "line": "Ndionetseni dzanja lanu, ndikuthandizani.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ny-k5b5-q8",
+        "type": "multiple-choice",
+        "question": "Three days later Kondwani smiles: \"Ndachira!\" How is he?",
+        "questionFr": "Trois jours plus tard Kondwani sourit : « Ndachira ! » Comment va-t-il ?",
+        "correctAnswer": "Better",
+        "options": [
+          "Better",
+          "Worse",
+          "Hungry",
+          "Lost"
+        ],
+        "correctAnswerFr": "Mieux",
+        "optionsFr": [
+          "Mieux",
+          "Plus mal",
+          "Il a faim",
+          "Perdu"
+        ]
+      },
+      {
+        "id": "ny-k5b5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ndatopa\" mean?",
+        "questionFr": "Que veut dire « Ndatopa » ?",
+        "correctAnswer": "I am tired",
+        "options": [
+          "I am tired",
+          "I am sick",
+          "Body",
+          "Sickness"
+        ],
+        "correctAnswerFr": "Je suis fatigué",
+        "optionsFr": [
+          "Je suis fatigué",
+          "Je suis malade",
+          "Corps",
+          "Maladie"
+        ],
+        "explain": "\"Ndatopa\" = I am tired.",
+        "explainFr": "« Ndatopa » = Je suis fatigué."
+      },
+      {
+        "id": "ny-k5b5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Bwerani mudzandione\" mean?",
+        "questionFr": "Que veut dire « Bwerani mudzandione » ?",
+        "correctAnswer": "Come and see me",
+        "options": [
+          "Come and see me",
+          "It hurts",
+          "Strength",
+          "Get well soon"
+        ],
+        "correctAnswerFr": "Venez me voir",
+        "optionsFr": [
+          "Venez me voir",
+          "Ça fait mal",
+          "Force",
+          "Bon rétablissement"
+        ],
+        "explain": "\"Bwerani mudzandione\" = Come and see me.",
+        "explainFr": "« Bwerani mudzandione » = Venez me voir."
+      },
+      {
+        "id": "ny-k5b5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Ndikudwala\" mean?",
+        "questionFr": "Que veut dire « Ndikudwala » ?",
+        "correctAnswer": "I am sick",
+        "options": [
+          "I am tired",
+          "I am sick",
+          "I am well",
+          "Fever, malaria"
+        ],
+        "correctAnswerFr": "Je suis malade",
+        "optionsFr": [
+          "Je suis fatigué",
+          "Je suis malade",
+          "Je vais bien",
+          "Fièvre, paludisme"
+        ],
+        "explain": "\"Kudwala\" = to be sick: \"ndikudwala\" = I am sick.",
+        "explainFr": "« Kudwala » = être malade : « ndikudwala » = je suis malade."
+      },
+      {
+        "id": "ny-k5b5-q12",
+        "type": "type-answer",
+        "question": "Wish someone a quick recovery.",
+        "questionFr": "Souhaite un bon rétablissement.",
+        "correctAnswer": "Chirani msanga"
+      },
+      {
+        "id": "ny-k5b5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Ululu\" mean?",
+        "questionFr": "Que veut dire « Ululu » ?",
+        "correctAnswer": "Pain",
+        "options": [
+          "My head hurts",
+          "Where does it hurt?",
+          "Pain",
+          "I fell down"
+        ],
+        "correctAnswerFr": "Douleur",
+        "optionsFr": [
+          "J'ai mal à la tête",
+          "Où avez-vous mal ?",
+          "Douleur",
+          "Je suis tombé"
+        ],
+        "explain": "\"Ululu\" = Pain.",
+        "explainFr": "« Ululu » = Douleur."
+      },
+      {
+        "id": "ny-k5b5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pain\" in Chichewa?",
+        "questionFr": "Comment dit-on « Douleur » en chichewa ?",
+        "correctAnswer": "Ululu",
+        "options": [
+          "Mimba ikupweteka",
+          "Mimba",
+          "Ululu",
+          "Mukumva kupweteka kuti?"
+        ],
+        "explain": "\"Ululu\" = Pain.",
+        "explainFr": "« Ululu » = Douleur."
+      },
+      {
+        "id": "ny-k5b5-q15",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Gwirani mutu wanu. Ndi wotentha?\"",
+        "questionFr": "Fais ce que dit Chikondi : « Gwirani mutu wanu. Ndi wotentha? »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Feel your head: is it hot? A hot body can mean malungo (fever).",
+        "explainFr": "Touche ta tête : est-elle chaude ? Un corps chaud peut vouloir dire malungo (fièvre).",
+        "act": {
+          "scene": "body",
+          "line": "Gwirani mutu wanu. Ndi wotentha?",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k5b5-q16",
+        "type": "type-answer",
+        "question": "Type \"My belly hurts\" in Chichewa",
+        "questionFr": "Écris « J'ai mal au ventre » en chichewa",
+        "correctAnswer": "Mimba ikupweteka",
+        "explain": "\"Mimba ikupweteka\" = My belly hurts.",
+        "explainFr": "« Mimba ikupweteka » = J'ai mal au ventre."
+      },
+      {
+        "id": "ny-k5b5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Doctor\" in Chichewa?",
+        "questionFr": "Comment dit-on « Médecin » en chichewa ?",
+        "correctAnswer": "Dokotala",
+        "options": [
+          "Mankhwala",
+          "Imwani mankhwala",
+          "Pumulani",
+          "Dokotala"
+        ],
+        "explain": "\"Dokotala\" = Doctor.",
+        "explainFr": "« Dokotala » = Médecin."
+      },
+      {
+        "id": "ny-k5b5-q18",
+        "type": "type-answer",
+        "question": "Type \"Get well soon\" in Chichewa",
+        "questionFr": "Écris « Bon rétablissement » en chichewa",
+        "correctAnswer": "Chirani msanga",
+        "explain": "\"Chirani msanga\" = heal quickly: said to someone who is sick.",
+        "explainFr": "« Chirani msanga » = guérissez vite : à quelqu'un de malade."
+      },
+      {
+        "id": "ny-k5b5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Thupi\" mean?",
+        "questionFr": "Que veut dire « Thupi » ?",
+        "correctAnswer": "Body",
+        "options": [
+          "I am tired",
+          "I am well",
+          "Body",
+          "I am sick"
+        ],
+        "correctAnswerFr": "Corps",
+        "optionsFr": [
+          "Je suis fatigué",
+          "Je vais bien",
+          "Corps",
+          "Je suis malade"
+        ],
+        "explain": "\"Thupi\" = Body.",
+        "explainFr": "« Thupi » = Corps."
+      },
+      {
+        "id": "ny-k5b5-q20",
+        "type": "multiple-choice",
+        "question": "Agogo Banda brought things for the shop and says: \"Mankhwala ndi kwacha makumi awiri.\" Pay with K10 notes.",
+        "questionFr": "Agogo Banda a livré la boutique et dit : « Mankhwala ndi kwacha makumi awiri. » Paie avec des billets de 10 K.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "The medicine costs twenty kwacha.",
+        "explainFr": "Le médicament coûte vingt kwacha.",
+        "act": {
+          "scene": "shop",
+          "line": "Mankhwala ndi kwacha makumi awiri.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      }
+    ]
+  },
+  {
+    "id": "ny-k5b-6",
+    "stageId": "chichewa-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A day at the clinic",
+    "titleFr": "Une journée à la clinique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k5b6-q1",
+        "type": "multiple-choice",
+        "question": "Chikondi wakes up: \"Ndikudwala, mutu ukupweteka.\" What is wrong?",
+        "questionFr": "Chikondi se réveille : « Ndikudwala, mutu ukupweteka. » Qu'est-ce qui ne va pas ?",
+        "correctAnswer": "She is sick, her head hurts",
+        "options": [
+          "She is sick, her head hurts",
+          "She is hungry",
+          "She is happy",
+          "She is late"
+        ],
+        "correctAnswerFr": "Elle est malade, elle a mal à la tête",
+        "optionsFr": [
+          "Elle est malade, elle a mal à la tête",
+          "Elle a faim",
+          "Elle est contente",
+          "Elle est en retard"
+        ]
+      },
+      {
+        "id": "ny-k5b6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Belly\" in Chichewa?",
+        "questionFr": "Comment dit-on « Ventre » en chichewa ?",
+        "correctAnswer": "Mimba",
+        "options": [
+          "Mukumva kupweteka kuti?",
+          "Mimba ikupweteka",
+          "Mimba",
+          "Ululu"
+        ],
+        "explain": "\"Mimba\" = Belly.",
+        "explainFr": "« Mimba » = Ventre."
+      },
+      {
+        "id": "ny-k5b6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Matenda\" mean?",
+        "questionFr": "Que veut dire « Matenda » ?",
+        "correctAnswer": "Sickness",
+        "options": [
+          "I am well",
+          "I am tired",
+          "I am sick",
+          "Sickness"
+        ],
+        "correctAnswerFr": "Maladie",
+        "optionsFr": [
+          "Je vais bien",
+          "Je suis fatigué",
+          "Je suis malade",
+          "Maladie"
+        ],
+        "explain": "\"Matenda\" = Sickness.",
+        "explainFr": "« Matenda » = Maladie."
+      },
+      {
+        "id": "ny-k5b6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Gwirani mutu wanu.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Gwirani mutu wanu. »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Amayi checks: feel your head.",
+        "explainFr": "Amayi vérifie : touche ta tête.",
+        "act": {
+          "scene": "body",
+          "line": "Gwirani mutu wanu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k5b6-q5",
+        "type": "type-answer",
+        "question": "Type \"Fever, malaria\" in Chichewa",
+        "questionFr": "Écris « Fièvre, paludisme » en chichewa",
+        "correctAnswer": "Malungo",
+        "explain": "\"Malungo\" = fever, malaria: common in the rainy season.",
+        "explainFr": "« Malungo » = fièvre, paludisme : courant à la saison des pluies."
+      },
+      {
+        "id": "ny-k5b6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Chirani msanga\" mean?",
+        "questionFr": "Que veut dire « Chirani msanga » ?",
+        "correctAnswer": "Get well soon",
+        "options": [
+          "Health",
+          "I am better now",
+          "Get well soon",
+          "It hurts"
+        ],
+        "correctAnswerFr": "Bon rétablissement",
+        "optionsFr": [
+          "Santé",
+          "Je suis guéri",
+          "Bon rétablissement",
+          "Ça fait mal"
+        ],
+        "explain": "\"Chirani msanga\" = heal quickly: said to someone who is sick.",
+        "explainFr": "« Chirani msanga » = guérissez vite : à quelqu'un de malade."
+      },
+      {
+        "id": "ny-k5b6-q7",
+        "type": "multiple-choice",
+        "question": "Hot head! Where do you take Chikondi?",
+        "questionFr": "Tête chaude ! Où emmènes-tu Chikondi ?",
+        "correctAnswer": "Chipatala",
+        "options": [
+          "Chipatala",
+          "Msika",
+          "Sukulu",
+          "Khitchini"
+        ]
+      },
+      {
+        "id": "ny-k5b6-q8",
+        "type": "type-answer",
+        "question": "Wish someone a quick recovery.",
+        "questionFr": "Souhaite un bon rétablissement.",
+        "correctAnswer": "Chirani msanga"
+      },
+      {
+        "id": "ny-k5b6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sickness\" in Chichewa?",
+        "questionFr": "Comment dit-on « Maladie » en chichewa ?",
+        "correctAnswer": "Matenda",
+        "options": [
+          "Ndatopa",
+          "Thupi",
+          "Ndili bwino",
+          "Matenda"
+        ],
+        "explain": "\"Matenda\" = Sickness.",
+        "explainFr": "« Matenda » = Maladie."
+      },
+      {
+        "id": "ny-k5b6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Agogo Banda says: \"Mukumva kupweteka kuti? Ndionetseni.\"",
+        "questionFr": "Fais ce que dit Agogo Banda : « Mukumva kupweteka kuti? Ndionetseni. »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "The doctor asks where it hurts: the belly.",
+        "explainFr": "Le médecin demande où ça fait mal : le ventre.",
+        "act": {
+          "scene": "body",
+          "line": "Mukumva kupweteka kuti? Ndionetseni.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ny-k5b6-q11",
+        "type": "type-answer",
+        "question": "Say your head hurts.",
+        "questionFr": "Dis que tu as mal à la tête.",
+        "correctAnswer": "Mutu ukupweteka"
+      },
+      {
+        "id": "ny-k5b6-q12",
+        "type": "multiple-choice",
+        "question": "What is \"mphamvu\"?",
+        "questionFr": "Qu'est-ce que « mphamvu » ?",
+        "correctAnswer": "Strength",
+        "options": [
+          "Strength",
+          "Medicine",
+          "Pain",
+          "Doctor"
+        ],
+        "correctAnswerFr": "Force",
+        "optionsFr": [
+          "Force",
+          "Médicament",
+          "Douleur",
+          "Médecin"
+        ]
+      },
+      {
+        "id": "ny-k5b6-q13",
+        "type": "multiple-choice",
+        "question": "Agogo Banda brought things for the shop and says: \"Mankhwala ndi kwacha makumi atatu.\" Pay with K10 notes.",
+        "questionFr": "Agogo Banda a livré la boutique et dit : « Mankhwala ndi kwacha makumi atatu. » Paie avec des billets de 10 K.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "Pay for the medicine.",
+        "explainFr": "Paie le médicament.",
+        "act": {
+          "scene": "shop",
+          "line": "Mankhwala ndi kwacha makumi atatu.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ny-k5b6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"It hurts\" in Chichewa?",
+        "questionFr": "Comment dit-on « Ça fait mal » en chichewa ?",
+        "correctAnswer": "Zikupweteka",
+        "options": [
+          "Ndachira",
+          "Thanzi",
+          "Zikupweteka",
+          "Chirani msanga"
+        ],
+        "explain": "\"Zikupweteka\" = It hurts.",
+        "explainFr": "« Zikupweteka » = Ça fait mal."
+      },
+      {
+        "id": "ny-k5b6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where does it hurt?\" in Chichewa?",
+        "questionFr": "Comment dit-on « Où avez-vous mal ? » en chichewa ?",
+        "correctAnswer": "Mukumva kupweteka kuti?",
+        "options": [
+          "Ndagwa",
+          "Mukumva kupweteka kuti?",
+          "Ululu",
+          "Mimba ikupweteka"
+        ],
+        "explain": "\"Mukumva kupweteka kuti?\" = Where does it hurt?",
+        "explainFr": "« Mukumva kupweteka kuti? » = Où avez-vous mal ?"
+      },
+      {
+        "id": "ny-k5b6-q16",
+        "type": "multiple-choice",
+        "question": "You leave. What do you say to Chikondi?",
+        "questionFr": "Tu pars. Que dis-tu à Chikondi ?",
+        "correctAnswer": "Chirani msanga",
+        "options": [
+          "Chirani msanga",
+          "Zikomo kwambiri",
+          "Tsitsani",
+          "Onjezerani"
+        ]
+      },
+      {
+        "id": "ny-k5b6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Ndikudwala\" mean?",
+        "questionFr": "Que veut dire « Ndikudwala » ?",
+        "correctAnswer": "I am sick",
+        "options": [
+          "I am tired",
+          "I am sick",
+          "I am well",
+          "Fever, malaria"
+        ],
+        "correctAnswerFr": "Je suis malade",
+        "optionsFr": [
+          "Je suis fatigué",
+          "Je suis malade",
+          "Je vais bien",
+          "Fièvre, paludisme"
+        ],
+        "explain": "\"Kudwala\" = to be sick: \"ndikudwala\" = I am sick.",
+        "explainFr": "« Kudwala » = être malade : « ndikudwala » = je suis malade."
+      },
+      {
+        "id": "ny-k5b6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Bwerani mudzandione\" mean?",
+        "questionFr": "Que veut dire « Bwerani mudzandione » ?",
+        "correctAnswer": "Come and see me",
+        "options": [
+          "Come and see me",
+          "It hurts",
+          "Strength",
+          "Get well soon"
+        ],
+        "correctAnswerFr": "Venez me voir",
+        "optionsFr": [
+          "Venez me voir",
+          "Ça fait mal",
+          "Force",
+          "Bon rétablissement"
+        ],
+        "explain": "\"Bwerani mudzandione\" = Come and see me.",
+        "explainFr": "« Bwerani mudzandione » = Venez me voir."
+      },
+      {
+        "id": "ny-k5b6-q19",
+        "type": "type-answer",
+        "question": "Type \"Sickness\" in Chichewa",
+        "questionFr": "Écris « Maladie » en chichewa",
+        "correctAnswer": "Matenda",
+        "explain": "\"Matenda\" = Sickness.",
+        "explainFr": "« Matenda » = Maladie."
+      },
+      {
+        "id": "ny-k5b6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Ndachira\" mean?",
+        "questionFr": "Que veut dire « Ndachira » ?",
+        "correctAnswer": "I am better now",
+        "options": [
+          "Come and see me",
+          "I am better now",
+          "Get well soon",
+          "It hurts"
+        ],
+        "correctAnswerFr": "Je suis guéri",
+        "optionsFr": [
+          "Venez me voir",
+          "Je suis guéri",
+          "Bon rétablissement",
+          "Ça fait mal"
+        ],
+        "explain": "\"Ndachira\" = I am better now.",
+        "explainFr": "« Ndachira » = Je suis guéri."
+      }
+    ]
+  },
+  {
+    "id": "ny-k5b-7",
+    "stageId": "chichewa-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The health test",
+    "titleFr": "L'épreuve de la santé",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k5b7-q1",
+        "type": "multiple-choice",
+        "question": "The health test. Your belly hurts. Tell the doctor.",
+        "questionFr": "L'épreuve de la santé. Tu as mal au ventre. Dis-le au médecin.",
+        "correctAnswer": "Mimba ikupweteka",
+        "options": [
+          "Mimba ikupweteka",
+          "Mutu ukupweteka",
+          "Ndili bwino",
+          "Ndatopa"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Mukumva kupweteka kuti?"
+        }
+      },
+      {
+        "id": "ny-k5b7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am better now\" in Chichewa?",
+        "questionFr": "Comment dit-on « Je suis guéri » en chichewa ?",
+        "correctAnswer": "Ndachira",
+        "options": [
+          "Mphamvu",
+          "Ndachira",
+          "Chirani msanga",
+          "Thanzi"
+        ],
+        "explain": "\"Ndachira\" = I am better now.",
+        "explainFr": "« Ndachira » = Je suis guéri."
+      },
+      {
+        "id": "ny-k5b7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Mukumva kupweteka kuti?\" mean?",
+        "questionFr": "Que veut dire « Mukumva kupweteka kuti? » ?",
+        "correctAnswer": "Where does it hurt?",
+        "options": [
+          "Where does it hurt?",
+          "I fell down",
+          "Belly",
+          "My head hurts"
+        ],
+        "correctAnswerFr": "Où avez-vous mal ?",
+        "optionsFr": [
+          "Où avez-vous mal ?",
+          "Je suis tombé",
+          "Ventre",
+          "J'ai mal à la tête"
+        ],
+        "explain": "\"Mukumva kupweteka kuti?\" = Where does it hurt?",
+        "explainFr": "« Mukumva kupweteka kuti? » = Où avez-vous mal ?"
+      },
+      {
+        "id": "ny-k5b7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hospital, clinic\" in Chichewa?",
+        "questionFr": "Comment dit-on « Hôpital, clinique » en chichewa ?",
+        "correctAnswer": "Chipatala",
+        "options": [
+          "Chipatala",
+          "Wodwala",
+          "Dokotala",
+          "Imwani mankhwala"
+        ],
+        "explain": "\"Chipatala\" = Hospital, clinic.",
+        "explainFr": "« Chipatala » = Hôpital, clinique."
+      },
+      {
+        "id": "ny-k5b7-m4",
+        "type": "multiple-choice",
+        "question": "Who works at the chipatala?",
+        "questionFr": "Qui travaille au chipatala ?",
+        "correctAnswer": "Dokotala",
+        "options": [
+          "Dokotala",
+          "Wogulitsa",
+          "Mphunzitsi",
+          "Wogula"
+        ]
+      },
+      {
+        "id": "ny-k5b7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Dokotala\" mean?",
+        "questionFr": "Que veut dire « Dokotala » ?",
+        "correctAnswer": "Doctor",
+        "options": [
+          "Doctor",
+          "Medicine",
+          "Hospital, clinic",
+          "Rest (polite)"
+        ],
+        "correctAnswerFr": "Médecin",
+        "optionsFr": [
+          "Médecin",
+          "Médicament",
+          "Hôpital, clinique",
+          "Reposez-vous"
+        ],
+        "explain": "\"Dokotala\" = Doctor.",
+        "explainFr": "« Dokotala » = Médecin."
+      },
+      {
+        "id": "ny-k5b7-m6",
+        "type": "type-answer",
+        "question": "Type \"My belly hurts\" in Chichewa",
+        "questionFr": "Écris « J'ai mal au ventre » en chichewa",
+        "correctAnswer": "Mimba ikupweteka",
+        "explain": "\"Mimba ikupweteka\" = My belly hurts.",
+        "explainFr": "« Mimba ikupweteka » = J'ai mal au ventre."
+      },
+      {
+        "id": "ny-k5b7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Zikupweteka\" mean?",
+        "questionFr": "Que veut dire « Zikupweteka » ?",
+        "correctAnswer": "It hurts",
+        "options": [
+          "Come and see me",
+          "Strength",
+          "It hurts",
+          "Health"
+        ],
+        "correctAnswerFr": "Ça fait mal",
+        "optionsFr": [
+          "Venez me voir",
+          "Force",
+          "Ça fait mal",
+          "Santé"
+        ],
+        "explain": "\"Zikupweteka\" = It hurts.",
+        "explainFr": "« Zikupweteka » = Ça fait mal."
+      },
+      {
+        "id": "ny-k5b7-m8",
+        "type": "type-answer",
+        "question": "Say you are tired.",
+        "questionFr": "Dis que tu es fatigué.",
+        "correctAnswer": "Ndatopa"
+      },
+      {
+        "id": "ny-k5b7-m9",
+        "type": "multiple-choice",
+        "question": "Do what Agogo Banda says: \"Mukumva kupweteka kuti? Ndionetseni.\"",
+        "questionFr": "Fais ce que dit Agogo Banda : « Mukumva kupweteka kuti? Ndionetseni. »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "The doctor asks where it hurts: the belly.",
+        "explainFr": "Le médecin demande où ça fait mal : le ventre.",
+        "act": {
+          "scene": "body",
+          "line": "Mukumva kupweteka kuti? Ndionetseni.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ny-k5b7-m10",
+        "type": "type-answer",
+        "question": "Type \"Get well soon\" in Chichewa",
+        "questionFr": "Écris « Bon rétablissement » en chichewa",
+        "correctAnswer": "Chirani msanga",
+        "explain": "\"Chirani msanga\" = heal quickly: said to someone who is sick.",
+        "explainFr": "« Chirani msanga » = guérissez vite : à quelqu'un de malade."
+      },
+      {
+        "id": "ny-k5b7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Get well soon\" in Chichewa?",
+        "questionFr": "Comment dit-on « Bon rétablissement » en chichewa ?",
+        "correctAnswer": "Chirani msanga",
+        "options": [
+          "Mphamvu",
+          "Bwerani mudzandione",
+          "Chirani msanga",
+          "Ndachira"
+        ],
+        "explain": "\"Chirani msanga\" = heal quickly: said to someone who is sick.",
+        "explainFr": "« Chirani msanga » = guérissez vite : à quelqu'un de malade."
+      },
+      {
+        "id": "ny-k5b7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Mutu ukupweteka\" mean?",
+        "questionFr": "Que veut dire « Mutu ukupweteka » ?",
+        "correctAnswer": "My head hurts",
+        "options": [
+          "Belly",
+          "My head hurts",
+          "Where does it hurt?",
+          "My belly hurts"
+        ],
+        "correctAnswerFr": "J'ai mal à la tête",
+        "optionsFr": [
+          "Ventre",
+          "J'ai mal à la tête",
+          "Où avez-vous mal ?",
+          "J'ai mal au ventre"
+        ],
+        "explain": "\"... ukupweteka\" = ... is hurting: \"mutu ukupweteka\" = the head hurts.",
+        "explainFr": "« ... ukupweteka » = ... fait mal : « mutu ukupweteka » = la tête fait mal."
+      },
+      {
+        "id": "ny-k5b7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Matenda\" mean?",
+        "questionFr": "Que veut dire « Matenda » ?",
+        "correctAnswer": "Sickness",
+        "options": [
+          "I am well",
+          "I am tired",
+          "I am sick",
+          "Sickness"
+        ],
+        "correctAnswerFr": "Maladie",
+        "optionsFr": [
+          "Je vais bien",
+          "Je suis fatigué",
+          "Je suis malade",
+          "Maladie"
+        ],
+        "explain": "\"Matenda\" = Sickness.",
+        "explainFr": "« Matenda » = Maladie."
+      },
+      {
+        "id": "ny-k5b7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"My belly hurts\" in Chichewa?",
+        "questionFr": "Comment dit-on « J'ai mal au ventre » en chichewa ?",
+        "correctAnswer": "Mimba ikupweteka",
+        "options": [
+          "Mukumva kupweteka kuti?",
+          "Mimba",
+          "Ululu",
+          "Mimba ikupweteka"
+        ],
+        "explain": "\"Mimba ikupweteka\" = My belly hurts.",
+        "explainFr": "« Mimba ikupweteka » = J'ai mal au ventre."
+      },
+      {
+        "id": "ny-k5b7-m15",
+        "type": "multiple-choice",
+        "question": "Agogo Banda brought things for the shop and says: \"Mankhwala ndi kwacha makumi atatu.\" Pay with K10 notes.",
+        "questionFr": "Agogo Banda a livré la boutique et dit : « Mankhwala ndi kwacha makumi atatu. » Paie avec des billets de 10 K.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "Pay for the medicine.",
+        "explainFr": "Paie le médicament.",
+        "act": {
+          "scene": "shop",
+          "line": "Mankhwala ndi kwacha makumi atatu.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ny-k5b7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am sick\" in Chichewa?",
+        "questionFr": "Comment dit-on « Je suis malade » en chichewa ?",
+        "correctAnswer": "Ndikudwala",
+        "options": [
+          "Thupi",
+          "Malungo",
+          "Matenda",
+          "Ndikudwala"
+        ],
+        "explain": "\"Kudwala\" = to be sick: \"ndikudwala\" = I am sick.",
+        "explainFr": "« Kudwala » = être malade : « ndikudwala » = je suis malade."
+      },
+      {
+        "id": "ny-k5b7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Take the medicine\" in Chichewa?",
+        "questionFr": "Comment dit-on « Prenez le médicament » en chichewa ?",
+        "correctAnswer": "Imwani mankhwala",
+        "options": [
+          "Dokotala",
+          "Wodwala",
+          "Mankhwala",
+          "Imwani mankhwala"
+        ],
+        "explain": "\"Imwani\" = drink: medicine is \"drunk\" in Chichewa.",
+        "explainFr": "« Imwani » = buvez : on « boit » un médicament en chichewa."
+      },
+      {
+        "id": "ny-k5b7-m18",
+        "type": "multiple-choice",
+        "question": "\"Malungo\" is common in the rainy season. What is it?",
+        "questionFr": "« Malungo » est courant à la saison des pluies. Qu'est-ce que c'est ?",
+        "correctAnswer": "Fever",
+        "options": [
+          "Fever",
+          "A food",
+          "A dance",
+          "A cloth"
+        ],
+        "correctAnswerFr": "La fièvre",
+        "optionsFr": [
+          "La fièvre",
+          "Un plat",
+          "Une danse",
+          "Un tissu"
+        ]
+      },
+      {
+        "id": "ny-k5b7-q20",
+        "type": "multiple-choice",
+        "question": "The doctor: \"Mumadzisamalira bwino!\" What does he say?",
+        "questionFr": "Le médecin : « Mumadzisamalira bwino ! » Que dit-il ?",
+        "correctAnswer": "You take good care of yourself!",
+        "options": [
+          "You take good care of yourself!",
+          "You are very sick!",
+          "Go to the market!",
+          "Buy a shirt!"
+        ],
+        "correctAnswerFr": "Tu prends bien soin de toi !",
+        "optionsFr": [
+          "Tu prends bien soin de toi !",
+          "Tu es très malade !",
+          "Va au marché !",
+          "Achète une chemise !"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Mumadzisamalira bwino!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "ny-k5c-1",
+    "stageId": "chichewa-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Minibasi, basi: getting around",
+    "titleFr": "Minibasi, basi : se déplacer",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k5c1-q1",
+        "type": "multiple-choice",
+        "question": "A conductor shouts \"Lilongwe! Lilongwe!\" from a minibus. What is the minibus called?",
+        "questionFr": "Un receveur crie « Lilongwe ! Lilongwe ! » depuis un minibus. Comment ça se dit ?",
+        "correctAnswer": "Minibasi",
+        "options": [
+          "Minibasi",
+          "Lole",
+          "Galimoto",
+          "Msewu"
+        ]
+      },
+      {
+        "id": "ny-k5c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Minibasi\" mean?",
+        "questionFr": "Que veut dire « Minibasi » ?",
+        "correctAnswer": "Minibus taxi",
+        "options": [
+          "Car",
+          "Journey, trip",
+          "Minibus taxi",
+          "Road"
+        ],
+        "correctAnswerFr": "Minibus",
+        "optionsFr": [
+          "Voiture",
+          "Voyage",
+          "Minibus",
+          "Route"
+        ],
+        "explain": "\"Minibasi\" = the minibus taxi: a conductor shouts where it goes.",
+        "explainFr": "« Minibasi » = le minibus : un receveur crie la destination."
+      },
+      {
+        "id": "ny-k5c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Galimoto\" mean?",
+        "questionFr": "Que veut dire « Galimoto » ?",
+        "correctAnswer": "Car",
+        "options": [
+          "Car",
+          "Truck",
+          "Minibus taxi",
+          "Bus"
+        ],
+        "correctAnswerFr": "Voiture",
+        "optionsFr": [
+          "Voiture",
+          "Camion",
+          "Minibus",
+          "Bus"
+        ],
+        "explain": "\"Galimoto\" = Car.",
+        "explainFr": "« Galimoto » = Voiture."
+      },
+      {
+        "id": "ny-k5c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Basi\" mean?",
+        "questionFr": "Que veut dire « Basi » ?",
+        "correctAnswer": "Bus",
+        "options": [
+          "Car",
+          "Bus",
+          "Minibus taxi",
+          "Road"
+        ],
+        "correctAnswerFr": "Bus",
+        "optionsFr": [
+          "Voiture",
+          "Bus",
+          "Minibus",
+          "Route"
+        ],
+        "explain": "\"Basi\" = the big bus between towns.",
+        "explainFr": "« Basi » = le grand bus entre les villes."
+      },
+      {
+        "id": "ny-k5c1-q5",
+        "type": "multiple-choice",
+        "question": "Show Kondwani the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kondwani. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Siteji ya minibasi\" = the minibus stop, on the right.",
+        "explainFr": "« Siteji ya minibasi » = l'arrêt du minibus, à droite.",
+        "place": {
+          "kind": "road",
+          "line": "Siteji ya minibasi ili kumanja."
+        }
+      },
+      {
+        "id": "ny-k5c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Lole\" mean?",
+        "questionFr": "Que veut dire « Lole » ?",
+        "correctAnswer": "Truck",
+        "options": [
+          "Road",
+          "Truck",
+          "Minibus taxi",
+          "Bus"
+        ],
+        "correctAnswerFr": "Camion",
+        "optionsFr": [
+          "Route",
+          "Camion",
+          "Minibus",
+          "Bus"
+        ],
+        "explain": "\"Lole\" = Truck.",
+        "explainFr": "« Lole » = Camion."
+      },
+      {
+        "id": "ny-k5c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Msewu\" mean?",
+        "questionFr": "Que veut dire « Msewu » ?",
+        "correctAnswer": "Road",
+        "options": [
+          "Road",
+          "Truck",
+          "Journey, trip",
+          "Minibus taxi"
+        ],
+        "correctAnswerFr": "Route",
+        "optionsFr": [
+          "Route",
+          "Camion",
+          "Voyage",
+          "Minibus"
+        ],
+        "explain": "\"Msewu\" = Road.",
+        "explainFr": "« Msewu » = Route."
+      },
+      {
+        "id": "ny-k5c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ulendo\" mean?",
+        "questionFr": "Que veut dire « Ulendo » ?",
+        "correctAnswer": "Journey, trip",
+        "options": [
+          "Car",
+          "Journey, trip",
+          "Bus",
+          "Truck"
+        ],
+        "correctAnswerFr": "Voyage",
+        "optionsFr": [
+          "Voiture",
+          "Voyage",
+          "Bus",
+          "Camion"
+        ],
+        "explain": "\"Ulendo\" = Journey, trip.",
+        "explainFr": "« Ulendo » = Voyage."
+      },
+      {
+        "id": "ny-k5c1-q9",
+        "type": "multiple-choice",
+        "question": "You travel to a far town with big bags. Which is the long-distance one?",
+        "questionFr": "Tu pars pour une ville lointaine avec de gros sacs. Lequel fait les longs trajets ?",
+        "correctAnswer": "Basi",
+        "options": [
+          "Basi",
+          "Lole",
+          "Mwendo",
+          "Msewu"
+        ]
+      },
+      {
+        "id": "ny-k5c1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bus\" in Chichewa?",
+        "questionFr": "Comment dit-on « Bus » en chichewa ?",
+        "correctAnswer": "Basi",
+        "options": [
+          "Minibasi",
+          "Msewu",
+          "Basi",
+          "Ulendo"
+        ],
+        "explain": "\"Basi\" = the big bus between towns.",
+        "explainFr": "« Basi » = le grand bus entre les villes."
+      },
+      {
+        "id": "ny-k5c1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Minibus taxi\" in Chichewa?",
+        "questionFr": "Comment dit-on « Minibus » en chichewa ?",
+        "correctAnswer": "Minibasi",
+        "options": [
+          "Lole",
+          "Galimoto",
+          "Msewu",
+          "Minibasi"
+        ],
+        "explain": "\"Minibasi\" = the minibus taxi: a conductor shouts where it goes.",
+        "explainFr": "« Minibasi » = le minibus : un receveur crie la destination."
+      },
+      {
+        "id": "ny-k5c1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Car\" in Chichewa?",
+        "questionFr": "Comment dit-on « Voiture » en chichewa ?",
+        "correctAnswer": "Galimoto",
+        "options": [
+          "Galimoto",
+          "Msewu",
+          "Ulendo",
+          "Basi"
+        ],
+        "explain": "\"Galimoto\" = Car.",
+        "explainFr": "« Galimoto » = Voiture."
+      },
+      {
+        "id": "ny-k5c1-q13",
+        "type": "multiple-choice",
+        "question": "Show Kondwani the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kondwani. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Tsatirani msewu\" = follow the road: go straight to the market.",
+        "explainFr": "« Tsatirani msewu » = suivez la route : tout droit vers le marché.",
+        "place": {
+          "kind": "road",
+          "line": "Tsatirani msewu, pitani molunjika ku msika."
+        }
+      },
+      {
+        "id": "ny-k5c1-q14",
+        "type": "type-answer",
+        "question": "Type \"Minibus taxi\" in Chichewa",
+        "questionFr": "Écris « Minibus » en chichewa",
+        "correctAnswer": "Minibasi",
+        "explain": "\"Minibasi\" = the minibus taxi: a conductor shouts where it goes.",
+        "explainFr": "« Minibasi » = le minibus : un receveur crie la destination."
+      },
+      {
+        "id": "ny-k5c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Road\" in Chichewa?",
+        "questionFr": "Comment dit-on « Route » en chichewa ?",
+        "correctAnswer": "Msewu",
+        "options": [
+          "Msewu",
+          "Lole",
+          "Basi",
+          "Minibasi"
+        ],
+        "explain": "\"Msewu\" = Road.",
+        "explainFr": "« Msewu » = Route."
+      },
+      {
+        "id": "ny-k5c1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Truck\" in Chichewa?",
+        "questionFr": "Comment dit-on « Camion » en chichewa ?",
+        "correctAnswer": "Lole",
+        "options": [
+          "Ulendo",
+          "Lole",
+          "Basi",
+          "Galimoto"
+        ],
+        "explain": "\"Lole\" = Truck.",
+        "explainFr": "« Lole » = Camion."
+      },
+      {
+        "id": "ny-k5c1-q17",
+        "type": "multiple-choice",
+        "question": "\"Ulendo\" means ...?",
+        "questionFr": "« Ulendo » veut dire ... ?",
+        "correctAnswer": "Journey",
+        "options": [
+          "Journey",
+          "Car",
+          "Road",
+          "Market"
+        ],
+        "correctAnswerFr": "Voyage",
+        "optionsFr": [
+          "Voyage",
+          "Voiture",
+          "Route",
+          "Marché"
+        ]
+      },
+      {
+        "id": "ny-k5c1-q18",
+        "type": "type-answer",
+        "question": "Type \"Bus\" in Chichewa",
+        "questionFr": "Écris « Bus » en chichewa",
+        "correctAnswer": "Basi",
+        "explain": "\"Basi\" = the big bus between towns.",
+        "explainFr": "« Basi » = le grand bus entre les villes."
+      },
+      {
+        "id": "ny-k5c1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Journey, trip\" in Chichewa?",
+        "questionFr": "Comment dit-on « Voyage » en chichewa ?",
+        "correctAnswer": "Ulendo",
+        "options": [
+          "Ulendo",
+          "Msewu",
+          "Galimoto",
+          "Lole"
+        ],
+        "explain": "\"Ulendo\" = Journey, trip.",
+        "explainFr": "« Ulendo » = Voyage."
+      },
+      {
+        "id": "ny-k5c1-q20",
+        "type": "type-answer",
+        "question": "Type \"Car\" in Chichewa",
+        "questionFr": "Écris « Voiture » en chichewa",
+        "correctAnswer": "Galimoto",
+        "explain": "\"Galimoto\" = Car.",
+        "explainFr": "« Galimoto » = Voiture."
+      }
+    ]
+  },
+  {
+    "id": "ny-k5c-2",
+    "stageId": "chichewa-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Pafupi, kutali: near and far",
+    "titleFr": "Pafupi, kutali : près et loin",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k5c2-q1",
+        "type": "multiple-choice",
+        "question": "Agogo's house is two minutes away. Chikondi: \"Ili pafupi, tiyeni wapansi.\" What should you do?",
+        "questionFr": "La maison d'Agogo est à deux minutes. Chikondi : « Ili pafupi, tiyeni wapansi. » Que dois-tu faire ?",
+        "correctAnswer": "Walk, it is near",
+        "options": [
+          "Walk, it is near",
+          "Take a bus",
+          "Wait",
+          "Go home"
+        ],
+        "correctAnswerFr": "Marcher, c'est près",
+        "optionsFr": [
+          "Marcher, c'est près",
+          "Prendre un bus",
+          "Attendre",
+          "Rentrer"
+        ]
+      },
+      {
+        "id": "ny-k5c2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Pafupi\" mean?",
+        "questionFr": "Que veut dire « Pafupi » ?",
+        "correctAnswer": "Near",
+        "options": [
+          "Near",
+          "On foot",
+          "Slowly",
+          "Very far"
+        ],
+        "correctAnswerFr": "Près",
+        "optionsFr": [
+          "Près",
+          "À pied",
+          "Doucement",
+          "Très loin"
+        ],
+        "explain": "\"Pafupi\" = Near.",
+        "explainFr": "« Pafupi » = Près."
+      },
+      {
+        "id": "ny-k5c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kutali kwambiri\" mean?",
+        "questionFr": "Que veut dire « Kutali kwambiri » ?",
+        "correctAnswer": "Very far",
+        "options": [
+          "Slowly",
+          "Very far",
+          "Near",
+          "Hurry (polite)"
+        ],
+        "correctAnswerFr": "Très loin",
+        "optionsFr": [
+          "Doucement",
+          "Très loin",
+          "Près",
+          "Dépêchez-vous"
+        ],
+        "explain": "\"Kutali kwambiri\" = Very far.",
+        "explainFr": "« Kutali kwambiri » = Très loin."
+      },
+      {
+        "id": "ny-k5c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Wapansi\" mean?",
+        "questionFr": "Que veut dire « Wapansi » ?",
+        "correctAnswer": "On foot",
+        "options": [
+          "Very far",
+          "It will take long",
+          "On foot",
+          "Near"
+        ],
+        "correctAnswerFr": "À pied",
+        "optionsFr": [
+          "Très loin",
+          "Ça va prendre du temps",
+          "À pied",
+          "Près"
+        ],
+        "explain": "\"Kuyenda wapansi\" = to go on foot.",
+        "explainFr": "« Kuyenda wapansi » = aller à pied."
+      },
+      {
+        "id": "ny-k5c2-q5",
+        "type": "multiple-choice",
+        "question": "Blantyre is far from the village. Which fits?",
+        "questionFr": "Blantyre est loin du village. Lequel convient ?",
+        "correctAnswer": "Kutali kwambiri",
+        "options": [
+          "Kutali kwambiri",
+          "Pafupi",
+          "Wapansi",
+          "Fulumirani"
+        ]
+      },
+      {
+        "id": "ny-k5c2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Zitenga nthawi\" mean?",
+        "questionFr": "Que veut dire « Zitenga nthawi » ?",
+        "correctAnswer": "It will take long",
+        "options": [
+          "Very far",
+          "Hurry (polite)",
+          "It will take long",
+          "Near"
+        ],
+        "correctAnswerFr": "Ça va prendre du temps",
+        "optionsFr": [
+          "Très loin",
+          "Dépêchez-vous",
+          "Ça va prendre du temps",
+          "Près"
+        ],
+        "explain": "\"Zitenga nthawi\" = It will take long.",
+        "explainFr": "« Zitenga nthawi » = Ça va prendre du temps."
+      },
+      {
+        "id": "ny-k5c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Fulumirani\" mean?",
+        "questionFr": "Que veut dire « Fulumirani » ?",
+        "correctAnswer": "Hurry (polite)",
+        "options": [
+          "Hurry (polite)",
+          "Near",
+          "Very far",
+          "It will take long"
+        ],
+        "correctAnswerFr": "Dépêchez-vous",
+        "optionsFr": [
+          "Dépêchez-vous",
+          "Près",
+          "Très loin",
+          "Ça va prendre du temps"
+        ],
+        "explain": "\"Fulumirani\" = Hurry (polite).",
+        "explainFr": "« Fulumirani » = Dépêchez-vous."
+      },
+      {
+        "id": "ny-k5c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Pang'onopang'ono\" mean?",
+        "questionFr": "Que veut dire « Pang'onopang'ono » ?",
+        "correctAnswer": "Slowly",
+        "options": [
+          "Very far",
+          "It will take long",
+          "Slowly",
+          "On foot"
+        ],
+        "correctAnswerFr": "Doucement",
+        "optionsFr": [
+          "Très loin",
+          "Ça va prendre du temps",
+          "Doucement",
+          "À pied"
+        ],
+        "explain": "\"Pang'onopang'ono\" = Slowly.",
+        "explainFr": "« Pang'onopang'ono » = Doucement."
+      },
+      {
+        "id": "ny-k5c2-q9",
+        "type": "multiple-choice",
+        "question": "Show Kondwani the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kondwani. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Near: go left on foot.",
+        "explainFr": "Près : à gauche, à pied.",
+        "place": {
+          "kind": "road",
+          "line": "Ili pafupi. Pitani kumanzere wapansi."
+        }
+      },
+      {
+        "id": "ny-k5c2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Slowly\" in Chichewa?",
+        "questionFr": "Comment dit-on « Doucement » en chichewa ?",
+        "correctAnswer": "Pang'onopang'ono",
+        "options": [
+          "Pang'onopang'ono",
+          "Fulumirani",
+          "Zitenga nthawi",
+          "Pafupi"
+        ],
+        "explain": "\"Pang'onopang'ono\" = Slowly.",
+        "explainFr": "« Pang'onopang'ono » = Doucement."
+      },
+      {
+        "id": "ny-k5c2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Very far\" in Chichewa?",
+        "questionFr": "Comment dit-on « Très loin » en chichewa ?",
+        "correctAnswer": "Kutali kwambiri",
+        "options": [
+          "Kutali kwambiri",
+          "Fulumirani",
+          "Pafupi",
+          "Zitenga nthawi"
+        ],
+        "explain": "\"Kutali kwambiri\" = Very far.",
+        "explainFr": "« Kutali kwambiri » = Très loin."
+      },
+      {
+        "id": "ny-k5c2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"It will take long\" in Chichewa?",
+        "questionFr": "Comment dit-on « Ça va prendre du temps » en chichewa ?",
+        "correctAnswer": "Zitenga nthawi",
+        "options": [
+          "Kutali kwambiri",
+          "Pafupi",
+          "Zitenga nthawi",
+          "Fulumirani"
+        ],
+        "explain": "\"Zitenga nthawi\" = It will take long.",
+        "explainFr": "« Zitenga nthawi » = Ça va prendre du temps."
+      },
+      {
+        "id": "ny-k5c2-q13",
+        "type": "multiple-choice",
+        "question": "The minibus goes too fast. What do you say?",
+        "questionFr": "Le minibus va trop vite. Que dis-tu ?",
+        "correctAnswer": "Pang'onopang'ono!",
+        "options": [
+          "Pang'onopang'ono!",
+          "Fulumirani!",
+          "Zitenga nthawi",
+          "Wapansi"
+        ]
+      },
+      {
+        "id": "ny-k5c2-q14",
+        "type": "type-answer",
+        "question": "Type \"Very far\" in Chichewa",
+        "questionFr": "Écris « Très loin » en chichewa",
+        "correctAnswer": "Kutali kwambiri",
+        "explain": "\"Kutali kwambiri\" = Very far.",
+        "explainFr": "« Kutali kwambiri » = Très loin."
+      },
+      {
+        "id": "ny-k5c2-q15",
+        "type": "type-answer",
+        "question": "Type \"Near\" in Chichewa",
+        "questionFr": "Écris « Près » en chichewa",
+        "correctAnswer": "Pafupi",
+        "explain": "\"Pafupi\" = Near.",
+        "explainFr": "« Pafupi » = Près."
+      },
+      {
+        "id": "ny-k5c2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Near\" in Chichewa?",
+        "questionFr": "Comment dit-on « Près » en chichewa ?",
+        "correctAnswer": "Pafupi",
+        "options": [
+          "Wapansi",
+          "Pang'onopang'ono",
+          "Pafupi",
+          "Kutali kwambiri"
+        ],
+        "explain": "\"Pafupi\" = Near.",
+        "explainFr": "« Pafupi » = Près."
+      },
+      {
+        "id": "ny-k5c2-q17",
+        "type": "multiple-choice",
+        "question": "Show Kondwani the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kondwani. Touche la route.",
+        "correctAnswer": "Turn back",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Fais demi-tour",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Lost: turn back.",
+        "explainFr": "Perdu : fais demi-tour.",
+        "place": {
+          "kind": "road",
+          "line": "Mwasochera? Bwererani."
+        }
+      },
+      {
+        "id": "ny-k5c2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hurry (polite)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Dépêchez-vous » en chichewa ?",
+        "correctAnswer": "Fulumirani",
+        "options": [
+          "Pafupi",
+          "Pang'onopang'ono",
+          "Zitenga nthawi",
+          "Fulumirani"
+        ],
+        "explain": "\"Fulumirani\" = Hurry (polite).",
+        "explainFr": "« Fulumirani » = Dépêchez-vous."
+      },
+      {
+        "id": "ny-k5c2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"On foot\" in Chichewa?",
+        "questionFr": "Comment dit-on « À pied » en chichewa ?",
+        "correctAnswer": "Wapansi",
+        "options": [
+          "Kutali kwambiri",
+          "Pafupi",
+          "Wapansi",
+          "Pang'onopang'ono"
+        ],
+        "explain": "\"Kuyenda wapansi\" = to go on foot.",
+        "explainFr": "« Kuyenda wapansi » = aller à pied."
+      },
+      {
+        "id": "ny-k5c2-q20",
+        "type": "type-answer",
+        "question": "Type \"On foot\" in Chichewa",
+        "questionFr": "Écris « À pied » en chichewa",
+        "correctAnswer": "Wapansi",
+        "explain": "\"Kuyenda wapansi\" = to go on foot.",
+        "explainFr": "« Kuyenda wapansi » = aller à pied."
+      }
+    ]
+  },
+  {
+    "id": "ny-k5c-3",
+    "stageId": "chichewa-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Ndikutsika pano! On the minibus",
+    "titleFr": "Ndikutsika pano ! Dans le minibus",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k5c3-q1",
+        "type": "multiple-choice",
+        "question": "The minibus reaches your stop. What do you say?",
+        "questionFr": "Le minibus arrive à ton arrêt. Que dis-tu ?",
+        "correctAnswer": "Ndikutsika pano!",
+        "options": [
+          "Ndikutsika pano!",
+          "Ndidikireni!",
+          "Fulumirani!",
+          "Mwafika!"
+        ]
+      },
+      {
+        "id": "ny-k5c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ndikutsika pano\" mean?",
+        "questionFr": "Que veut dire « Ndikutsika pano » ?",
+        "correctAnswer": "I am getting off here",
+        "options": [
+          "Here",
+          "Wait for me",
+          "Fare",
+          "I am getting off here"
+        ],
+        "correctAnswerFr": "Je descends ici",
+        "optionsFr": [
+          "Ici",
+          "Attendez-moi",
+          "Le prix du trajet",
+          "Je descends ici"
+        ],
+        "explain": "\"Kutsika\" = to get down: \"ndikutsika pano\" = I am getting off here.",
+        "explainFr": "« Kutsika » = descendre : « ndikutsika pano » = je descends ici."
+      },
+      {
+        "id": "ny-k5c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Imani pano\" mean?",
+        "questionFr": "Que veut dire « Imani pano » ?",
+        "correctAnswer": "Stop here",
+        "options": [
+          "Wait for me",
+          "Stop, station",
+          "I am getting off here",
+          "Stop here"
+        ],
+        "correctAnswerFr": "Arrêtez-vous ici",
+        "optionsFr": [
+          "Attendez-moi",
+          "Arrêt, gare",
+          "Je descends ici",
+          "Arrêtez-vous ici"
+        ],
+        "explain": "\"Imani pano\" = Stop here.",
+        "explainFr": "« Imani pano » = Arrêtez-vous ici."
+      },
+      {
+        "id": "ny-k5c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ndidikireni\" mean?",
+        "questionFr": "Que veut dire « Ndidikireni » ?",
+        "correctAnswer": "Wait for me",
+        "options": [
+          "Wait for me",
+          "Here",
+          "Stop, station",
+          "I am getting off here"
+        ],
+        "correctAnswerFr": "Attendez-moi",
+        "optionsFr": [
+          "Attendez-moi",
+          "Ici",
+          "Arrêt, gare",
+          "Je descends ici"
+        ],
+        "explain": "\"Ndidikireni\" = Wait for me.",
+        "explainFr": "« Ndidikireni » = Attendez-moi."
+      },
+      {
+        "id": "ny-k5c3-q5",
+        "type": "multiple-choice",
+        "question": "Kondwani brought things for the shop and says: \"Ndalama ya minibasi kwacha khumi.\" Pay with K10 notes.",
+        "questionFr": "Kondwani a livré la boutique et dit : « Ndalama ya minibasi kwacha khumi. » Paie avec des billets de 10 K.",
+        "correctAnswer": "10",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "\"Ndalama ya minibasi\" = the fare: ten kwacha.",
+        "explainFr": "« Ndalama ya minibasi » = le prix du trajet : dix kwacha.",
+        "act": {
+          "scene": "shop",
+          "line": "Ndalama ya minibasi kwacha khumi.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ny-k5c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ndalama ya minibasi\" mean?",
+        "questionFr": "Que veut dire « Ndalama ya minibasi » ?",
+        "correctAnswer": "Fare",
+        "options": [
+          "Wait for me",
+          "Stop here",
+          "I am getting off here",
+          "Fare"
+        ],
+        "correctAnswerFr": "Le prix du trajet",
+        "optionsFr": [
+          "Attendez-moi",
+          "Arrêtez-vous ici",
+          "Je descends ici",
+          "Le prix du trajet"
+        ],
+        "explain": "\"Ndalama ya minibasi\" = minibus money: the fare.",
+        "explainFr": "« Ndalama ya minibasi » = l'argent du minibus : le prix du trajet."
+      },
+      {
+        "id": "ny-k5c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Siteji\" mean?",
+        "questionFr": "Que veut dire « Siteji » ?",
+        "correctAnswer": "Stop, station",
+        "options": [
+          "Stop here",
+          "Stop, station",
+          "Here",
+          "I am getting off here"
+        ],
+        "correctAnswerFr": "Arrêt, gare",
+        "optionsFr": [
+          "Arrêtez-vous ici",
+          "Arrêt, gare",
+          "Ici",
+          "Je descends ici"
+        ],
+        "explain": "\"Siteji\" = Stop, station.",
+        "explainFr": "« Siteji » = Arrêt, gare."
+      },
+      {
+        "id": "ny-k5c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Pano\" mean?",
+        "questionFr": "Que veut dire « Pano » ?",
+        "correctAnswer": "Here",
+        "options": [
+          "Here",
+          "Stop, station",
+          "I am getting off here",
+          "Stop here"
+        ],
+        "correctAnswerFr": "Ici",
+        "optionsFr": [
+          "Ici",
+          "Arrêt, gare",
+          "Je descends ici",
+          "Arrêtez-vous ici"
+        ],
+        "explain": "\"Pano\" = Here.",
+        "explainFr": "« Pano » = Ici."
+      },
+      {
+        "id": "ny-k5c3-q9",
+        "type": "multiple-choice",
+        "question": "You are running to the minibus. What do you shout?",
+        "questionFr": "Tu cours vers le minibus. Que cries-tu ?",
+        "correctAnswer": "Ndidikireni!",
+        "options": [
+          "Ndidikireni!",
+          "Ndikutsika pano!",
+          "Imani pano!",
+          "Zitenga nthawi!"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Fulumirani! Minibasi ikunyamuka!"
+        }
+      },
+      {
+        "id": "ny-k5c3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wait for me\" in Chichewa?",
+        "questionFr": "Comment dit-on « Attendez-moi » en chichewa ?",
+        "correctAnswer": "Ndidikireni",
+        "options": [
+          "Siteji",
+          "Ndalama ya minibasi",
+          "Ndidikireni",
+          "Pano"
+        ],
+        "explain": "\"Ndidikireni\" = Wait for me.",
+        "explainFr": "« Ndidikireni » = Attendez-moi."
+      },
+      {
+        "id": "ny-k5c3-q11",
+        "type": "type-answer",
+        "question": "Type \"Wait for me\" in Chichewa",
+        "questionFr": "Écris « Attendez-moi » en chichewa",
+        "correctAnswer": "Ndidikireni",
+        "explain": "\"Ndidikireni\" = Wait for me.",
+        "explainFr": "« Ndidikireni » = Attendez-moi."
+      },
+      {
+        "id": "ny-k5c3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fare\" in Chichewa?",
+        "questionFr": "Comment dit-on « Le prix du trajet » en chichewa ?",
+        "correctAnswer": "Ndalama ya minibasi",
+        "options": [
+          "Siteji",
+          "Ndikutsika pano",
+          "Ndidikireni",
+          "Ndalama ya minibasi"
+        ],
+        "explain": "\"Ndalama ya minibasi\" = minibus money: the fare.",
+        "explainFr": "« Ndalama ya minibasi » = l'argent du minibus : le prix du trajet."
+      },
+      {
+        "id": "ny-k5c3-q13",
+        "type": "multiple-choice",
+        "question": "The car must stop at the gate. What do you say?",
+        "questionFr": "La voiture doit s'arrêter au portail. Que dis-tu ?",
+        "correctAnswer": "Imani pano",
+        "options": [
+          "Imani pano",
+          "Pitani molunjika",
+          "Ndidikireni",
+          "Fulumirani"
+        ]
+      },
+      {
+        "id": "ny-k5c3-q14",
+        "type": "type-answer",
+        "question": "Type \"I am getting off here\" in Chichewa",
+        "questionFr": "Écris « Je descends ici » en chichewa",
+        "correctAnswer": "Ndikutsika pano",
+        "explain": "\"Kutsika\" = to get down: \"ndikutsika pano\" = I am getting off here.",
+        "explainFr": "« Kutsika » = descendre : « ndikutsika pano » = je descends ici."
+      },
+      {
+        "id": "ny-k5c3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Here\" in Chichewa?",
+        "questionFr": "Comment dit-on « Ici » en chichewa ?",
+        "correctAnswer": "Pano",
+        "options": [
+          "Pano",
+          "Imani pano",
+          "Ndalama ya minibasi",
+          "Ndikutsika pano"
+        ],
+        "explain": "\"Pano\" = Here.",
+        "explainFr": "« Pano » = Ici."
+      },
+      {
+        "id": "ny-k5c3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am getting off here\" in Chichewa?",
+        "questionFr": "Comment dit-on « Je descends ici » en chichewa ?",
+        "correctAnswer": "Ndikutsika pano",
+        "options": [
+          "Imani pano",
+          "Ndikutsika pano",
+          "Ndidikireni",
+          "Pano"
+        ],
+        "explain": "\"Kutsika\" = to get down: \"ndikutsika pano\" = I am getting off here.",
+        "explainFr": "« Kutsika » = descendre : « ndikutsika pano » = je descends ici."
+      },
+      {
+        "id": "ny-k5c3-q17",
+        "type": "multiple-choice",
+        "question": "Kondwani brought things for the shop and says: \"Tili awiri, ndalama ya minibasi kwacha makumi awiri.\" Pay with K10 notes.",
+        "questionFr": "Kondwani a livré la boutique et dit : « Tili awiri, ndalama ya minibasi kwacha makumi awiri. » Paie avec des billets de 10 K.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "\"Tili awiri\" = we are two: twenty kwacha.",
+        "explainFr": "« Tili awiri » = nous sommes deux : vingt kwacha.",
+        "act": {
+          "scene": "shop",
+          "line": "Tili awiri, ndalama ya minibasi kwacha makumi awiri.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ny-k5c3-q18",
+        "type": "type-answer",
+        "question": "Type \"Stop here\" in Chichewa",
+        "questionFr": "Écris « Arrêtez-vous ici » en chichewa",
+        "correctAnswer": "Imani pano",
+        "explain": "\"Imani pano\" = Stop here.",
+        "explainFr": "« Imani pano » = Arrêtez-vous ici."
+      },
+      {
+        "id": "ny-k5c3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stop here\" in Chichewa?",
+        "questionFr": "Comment dit-on « Arrêtez-vous ici » en chichewa ?",
+        "correctAnswer": "Imani pano",
+        "options": [
+          "Ndalama ya minibasi",
+          "Imani pano",
+          "Siteji",
+          "Ndikutsika pano"
+        ],
+        "explain": "\"Imani pano\" = Stop here.",
+        "explainFr": "« Imani pano » = Arrêtez-vous ici."
+      },
+      {
+        "id": "ny-k5c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stop, station\" in Chichewa?",
+        "questionFr": "Comment dit-on « Arrêt, gare » en chichewa ?",
+        "correctAnswer": "Siteji",
+        "options": [
+          "Ndidikireni",
+          "Ndalama ya minibasi",
+          "Ndikutsika pano",
+          "Siteji"
+        ],
+        "explain": "\"Siteji\" = Stop, station.",
+        "explainFr": "« Siteji » = Arrêt, gare."
+      }
+    ]
+  },
+  {
+    "id": "ny-k5c-4",
+    "stageId": "chichewa-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Ulendo wabwino, mwafika? Leaving and arriving",
+    "titleFr": "Ulendo wabwino, mwafika ? Partir et arriver",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k5c4-q1",
+        "type": "multiple-choice",
+        "question": "Kondwani leaves for Lilongwe. What do you say?",
+        "questionFr": "Kondwani part pour Lilongwe. Que dis-tu ?",
+        "correctAnswer": "Ulendo wabwino",
+        "options": [
+          "Ulendo wabwino",
+          "Mwafika bwino",
+          "Ndafika",
+          "Imani pano"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Ndikupita ku Lilongwe!",
+          "wave": true,
+          "reply": "Zikomo!"
+        }
+      },
+      {
+        "id": "ny-k5c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ulendo wabwino\" mean?",
+        "questionFr": "Que veut dire « Ulendo wabwino » ?",
+        "correctAnswer": "Safe journey",
+        "options": [
+          "Home village",
+          "Welcome back",
+          "I am back, I have arrived",
+          "Safe journey"
+        ],
+        "correctAnswerFr": "Bon voyage",
+        "optionsFr": [
+          "Le village natal",
+          "Bon retour",
+          "Je suis arrivé",
+          "Bon voyage"
+        ],
+        "explain": "\"Ulendo wabwino\" = Safe journey.",
+        "explainFr": "« Ulendo wabwino » = Bon voyage."
+      },
+      {
+        "id": "ny-k5c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Mwafika bwino\" mean?",
+        "questionFr": "Que veut dire « Mwafika bwino » ?",
+        "correctAnswer": "Welcome back",
+        "options": [
+          "I am back, I have arrived",
+          "Town, city",
+          "Welcome back",
+          "You are back?"
+        ],
+        "correctAnswerFr": "Bon retour",
+        "optionsFr": [
+          "Je suis arrivé",
+          "Ville",
+          "Bon retour",
+          "Vous êtes arrivé ?"
+        ],
+        "explain": "\"Mwafika bwino\" = Welcome back.",
+        "explainFr": "« Mwafika bwino » = Bon retour."
+      },
+      {
+        "id": "ny-k5c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Mwafika?\" mean?",
+        "questionFr": "Que veut dire « Mwafika? » ?",
+        "correctAnswer": "You are back?",
+        "options": [
+          "Town, city",
+          "You are back?",
+          "Home village",
+          "Welcome back"
+        ],
+        "correctAnswerFr": "Vous êtes arrivé ?",
+        "optionsFr": [
+          "Ville",
+          "Vous êtes arrivé ?",
+          "Le village natal",
+          "Bon retour"
+        ],
+        "explain": "\"Mwafika?\" = you have arrived? A warm welcome home. Answer \"Inde, ndafika\".",
+        "explainFr": "« Mwafika ? » = vous êtes arrivé ? Un bon accueil. Réponds « Inde, ndafika »."
+      },
+      {
+        "id": "ny-k5c4-q5",
+        "type": "multiple-choice",
+        "question": "Kondwani comes back. Amayi says \"Mwafika?\" What does he answer?",
+        "questionFr": "Kondwani revient. Amayi dit « Mwafika ? » Que répond-il ?",
+        "correctAnswer": "Inde, ndafika",
+        "options": [
+          "Inde, ndafika",
+          "Ayi, ndikutsika pano",
+          "Ulendo wabwino",
+          "Ndidikireni"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Mwafika?",
+          "wave": true,
+          "reply": "Inde, ndafika!"
+        }
+      },
+      {
+        "id": "ny-k5c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ndafika\" mean?",
+        "questionFr": "Que veut dire « Ndafika » ?",
+        "correctAnswer": "I am back, I have arrived",
+        "options": [
+          "Town, city",
+          "Home village",
+          "Welcome back",
+          "I am back, I have arrived"
+        ],
+        "correctAnswerFr": "Je suis arrivé",
+        "optionsFr": [
+          "Ville",
+          "Le village natal",
+          "Bon retour",
+          "Je suis arrivé"
+        ],
+        "explain": "\"Ndafika\" = I am back, I have arrived.",
+        "explainFr": "« Ndafika » = Je suis arrivé."
+      },
+      {
+        "id": "ny-k5c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Mzinda\" mean?",
+        "questionFr": "Que veut dire « Mzinda » ?",
+        "correctAnswer": "Town, city",
+        "options": [
+          "Safe journey",
+          "Welcome back",
+          "Town, city",
+          "I am back, I have arrived"
+        ],
+        "correctAnswerFr": "Ville",
+        "optionsFr": [
+          "Bon voyage",
+          "Bon retour",
+          "Ville",
+          "Je suis arrivé"
+        ],
+        "explain": "\"Mzinda\" = Town, city.",
+        "explainFr": "« Mzinda » = Ville."
+      },
+      {
+        "id": "ny-k5c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kumudzi\" mean?",
+        "questionFr": "Que veut dire « Kumudzi » ?",
+        "correctAnswer": "Home village",
+        "options": [
+          "Welcome back",
+          "I am back, I have arrived",
+          "Home village",
+          "Town, city"
+        ],
+        "correctAnswerFr": "Le village natal",
+        "optionsFr": [
+          "Bon retour",
+          "Je suis arrivé",
+          "Le village natal",
+          "Ville"
+        ],
+        "explain": "\"Kumudzi\" = home in the village, where the family comes from.",
+        "explainFr": "« Kumudzi » = le chez-soi au village, d'où vient la famille."
+      },
+      {
+        "id": "ny-k5c4-q9",
+        "type": "multiple-choice",
+        "question": "Lilongwe is a big ...?",
+        "questionFr": "Lilongwe est une grande ... ?",
+        "correctAnswer": "Mzinda",
+        "options": [
+          "Mzinda",
+          "Kumudzi",
+          "Msewu",
+          "Siteji"
+        ]
+      },
+      {
+        "id": "ny-k5c4-q10",
+        "type": "type-answer",
+        "question": "Type \"Safe journey\" in Chichewa",
+        "questionFr": "Écris « Bon voyage » en chichewa",
+        "correctAnswer": "Ulendo wabwino",
+        "explain": "\"Ulendo wabwino\" = Safe journey.",
+        "explainFr": "« Ulendo wabwino » = Bon voyage."
+      },
+      {
+        "id": "ny-k5c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Safe journey\" in Chichewa?",
+        "questionFr": "Comment dit-on « Bon voyage » en chichewa ?",
+        "correctAnswer": "Ulendo wabwino",
+        "options": [
+          "Ndafika",
+          "Ulendo wabwino",
+          "Mwafika bwino",
+          "Mzinda"
+        ],
+        "explain": "\"Ulendo wabwino\" = Safe journey.",
+        "explainFr": "« Ulendo wabwino » = Bon voyage."
+      },
+      {
+        "id": "ny-k5c4-q12",
+        "type": "type-answer",
+        "question": "Type \"Welcome back\" in Chichewa",
+        "questionFr": "Écris « Bon retour » en chichewa",
+        "correctAnswer": "Mwafika bwino",
+        "explain": "\"Mwafika bwino\" = Welcome back.",
+        "explainFr": "« Mwafika bwino » = Bon retour."
+      },
+      {
+        "id": "ny-k5c4-q13",
+        "type": "multiple-choice",
+        "question": "Show Kondwani the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kondwani. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "The village road: right.",
+        "explainFr": "La route du village : à droite.",
+        "place": {
+          "kind": "road",
+          "line": "Msewu wopita kumudzi, pitani kumanja."
+        }
+      },
+      {
+        "id": "ny-k5c4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Town, city\" in Chichewa?",
+        "questionFr": "Comment dit-on « Ville » en chichewa ?",
+        "correctAnswer": "Mzinda",
+        "options": [
+          "Mwafika?",
+          "Mzinda",
+          "Mwafika bwino",
+          "Ndafika"
+        ],
+        "explain": "\"Mzinda\" = Town, city.",
+        "explainFr": "« Mzinda » = Ville."
+      },
+      {
+        "id": "ny-k5c4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am back, I have arrived\" in Chichewa?",
+        "questionFr": "Comment dit-on « Je suis arrivé » en chichewa ?",
+        "correctAnswer": "Ndafika",
+        "options": [
+          "Mwafika bwino",
+          "Ndafika",
+          "Mwafika?",
+          "Mzinda"
+        ],
+        "explain": "\"Ndafika\" = I am back, I have arrived.",
+        "explainFr": "« Ndafika » = Je suis arrivé."
+      },
+      {
+        "id": "ny-k5c4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"You are back?\" in Chichewa?",
+        "questionFr": "Comment dit-on « Vous êtes arrivé ? » en chichewa ?",
+        "correctAnswer": "Mwafika?",
+        "options": [
+          "Mzinda",
+          "Ndafika",
+          "Mwafika?",
+          "Kumudzi"
+        ],
+        "explain": "\"Mwafika?\" = you have arrived? A warm welcome home. Answer \"Inde, ndafika\".",
+        "explainFr": "« Mwafika ? » = vous êtes arrivé ? Un bon accueil. Réponds « Inde, ndafika »."
+      },
+      {
+        "id": "ny-k5c4-q17",
+        "type": "type-answer",
+        "question": "Wish someone a safe journey.",
+        "questionFr": "Souhaite bon voyage.",
+        "correctAnswer": "Ulendo wabwino"
+      },
+      {
+        "id": "ny-k5c4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Welcome back\" in Chichewa?",
+        "questionFr": "Comment dit-on « Bon retour » en chichewa ?",
+        "correctAnswer": "Mwafika bwino",
+        "options": [
+          "Kumudzi",
+          "Mzinda",
+          "Mwafika?",
+          "Mwafika bwino"
+        ],
+        "explain": "\"Mwafika bwino\" = Welcome back.",
+        "explainFr": "« Mwafika bwino » = Bon retour."
+      },
+      {
+        "id": "ny-k5c4-q19",
+        "type": "type-answer",
+        "question": "Type \"You are back?\" in Chichewa",
+        "questionFr": "Écris « Vous êtes arrivé ? » en chichewa",
+        "correctAnswer": "Mwafika",
+        "explain": "\"Mwafika?\" = you have arrived? A warm welcome home. Answer \"Inde, ndafika\".",
+        "explainFr": "« Mwafika ? » = vous êtes arrivé ? Un bon accueil. Réponds « Inde, ndafika »."
+      },
+      {
+        "id": "ny-k5c4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Home village\" in Chichewa?",
+        "questionFr": "Comment dit-on « Le village natal » en chichewa ?",
+        "correctAnswer": "Kumudzi",
+        "options": [
+          "Kumudzi",
+          "Mwafika bwino",
+          "Ulendo wabwino",
+          "Mwafika?"
+        ],
+        "explain": "\"Kumudzi\" = home in the village, where the family comes from.",
+        "explainFr": "« Kumudzi » = le chez-soi au village, d'où vient la famille."
+      }
+    ]
+  },
+  {
+    "id": "ny-k5c-5",
+    "stageId": "chichewa-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the travel chest",
+    "titleFr": "Révision : le coffre du voyage",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k5c5-q1",
+        "type": "type-answer",
+        "question": "Type \"Car\" in Chichewa",
+        "questionFr": "Écris « Voiture » en chichewa",
+        "correctAnswer": "Galimoto",
+        "explain": "\"Galimoto\" = Car.",
+        "explainFr": "« Galimoto » = Voiture."
+      },
+      {
+        "id": "ny-k5c5-q2",
+        "type": "multiple-choice",
+        "question": "Show Kondwani the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kondwani. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Tsatirani msewu\" = follow the road: go straight to the market.",
+        "explainFr": "« Tsatirani msewu » = suivez la route : tout droit vers le marché.",
+        "place": {
+          "kind": "road",
+          "line": "Tsatirani msewu, pitani molunjika ku msika."
+        }
+      },
+      {
+        "id": "ny-k5c5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ndafika\" mean?",
+        "questionFr": "Que veut dire « Ndafika » ?",
+        "correctAnswer": "I am back, I have arrived",
+        "options": [
+          "Town, city",
+          "Home village",
+          "Welcome back",
+          "I am back, I have arrived"
+        ],
+        "correctAnswerFr": "Je suis arrivé",
+        "optionsFr": [
+          "Ville",
+          "Le village natal",
+          "Bon retour",
+          "Je suis arrivé"
+        ],
+        "explain": "\"Ndafika\" = I am back, I have arrived.",
+        "explainFr": "« Ndafika » = Je suis arrivé."
+      },
+      {
+        "id": "ny-k5c5-q4",
+        "type": "type-answer",
+        "question": "Type \"Wait for me\" in Chichewa",
+        "questionFr": "Écris « Attendez-moi » en chichewa",
+        "correctAnswer": "Ndidikireni",
+        "explain": "\"Ndidikireni\" = Wait for me.",
+        "explainFr": "« Ndidikireni » = Attendez-moi."
+      },
+      {
+        "id": "ny-k5c5-q5",
+        "type": "type-answer",
+        "question": "Type \"Minibus taxi\" in Chichewa",
+        "questionFr": "Écris « Minibus » en chichewa",
+        "correctAnswer": "Minibasi",
+        "explain": "\"Minibasi\" = the minibus taxi: a conductor shouts where it goes.",
+        "explainFr": "« Minibasi » = le minibus : un receveur crie la destination."
+      },
+      {
+        "id": "ny-k5c5-q6",
+        "type": "type-answer",
+        "question": "Type \"On foot\" in Chichewa",
+        "questionFr": "Écris « À pied » en chichewa",
+        "correctAnswer": "Wapansi",
+        "explain": "\"Kuyenda wapansi\" = to go on foot.",
+        "explainFr": "« Kuyenda wapansi » = aller à pied."
+      },
+      {
+        "id": "ny-k5c5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ulendo wabwino\" mean?",
+        "questionFr": "Que veut dire « Ulendo wabwino » ?",
+        "correctAnswer": "Safe journey",
+        "options": [
+          "Home village",
+          "Welcome back",
+          "I am back, I have arrived",
+          "Safe journey"
+        ],
+        "correctAnswerFr": "Bon voyage",
+        "optionsFr": [
+          "Le village natal",
+          "Bon retour",
+          "Je suis arrivé",
+          "Bon voyage"
+        ],
+        "explain": "\"Ulendo wabwino\" = Safe journey.",
+        "explainFr": "« Ulendo wabwino » = Bon voyage."
+      },
+      {
+        "id": "ny-k5c5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am getting off here\" in Chichewa?",
+        "questionFr": "Comment dit-on « Je descends ici » en chichewa ?",
+        "correctAnswer": "Ndikutsika pano",
+        "options": [
+          "Imani pano",
+          "Ndikutsika pano",
+          "Ndidikireni",
+          "Pano"
+        ],
+        "explain": "\"Kutsika\" = to get down: \"ndikutsika pano\" = I am getting off here.",
+        "explainFr": "« Kutsika » = descendre : « ndikutsika pano » = je descends ici."
+      },
+      {
+        "id": "ny-k5c5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Zitenga nthawi\" mean?",
+        "questionFr": "Que veut dire « Zitenga nthawi » ?",
+        "correctAnswer": "It will take long",
+        "options": [
+          "Very far",
+          "Hurry (polite)",
+          "It will take long",
+          "Near"
+        ],
+        "correctAnswerFr": "Ça va prendre du temps",
+        "optionsFr": [
+          "Très loin",
+          "Dépêchez-vous",
+          "Ça va prendre du temps",
+          "Près"
+        ],
+        "explain": "\"Zitenga nthawi\" = It will take long.",
+        "explainFr": "« Zitenga nthawi » = Ça va prendre du temps."
+      },
+      {
+        "id": "ny-k5c5-q10",
+        "type": "multiple-choice",
+        "question": "Show Kondwani the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kondwani. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "The village road: right.",
+        "explainFr": "La route du village : à droite.",
+        "place": {
+          "kind": "road",
+          "line": "Msewu wopita kumudzi, pitani kumanja."
+        }
+      },
+      {
+        "id": "ny-k5c5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Truck\" in Chichewa?",
+        "questionFr": "Comment dit-on « Camion » en chichewa ?",
+        "correctAnswer": "Lole",
+        "options": [
+          "Ulendo",
+          "Lole",
+          "Basi",
+          "Galimoto"
+        ],
+        "explain": "\"Lole\" = Truck.",
+        "explainFr": "« Lole » = Camion."
+      },
+      {
+        "id": "ny-k5c5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Road\" in Chichewa?",
+        "questionFr": "Comment dit-on « Route » en chichewa ?",
+        "correctAnswer": "Msewu",
+        "options": [
+          "Msewu",
+          "Lole",
+          "Basi",
+          "Minibasi"
+        ],
+        "explain": "\"Msewu\" = Road.",
+        "explainFr": "« Msewu » = Route."
+      },
+      {
+        "id": "ny-k5c5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Imani pano\" mean?",
+        "questionFr": "Que veut dire « Imani pano » ?",
+        "correctAnswer": "Stop here",
+        "options": [
+          "Wait for me",
+          "Stop, station",
+          "I am getting off here",
+          "Stop here"
+        ],
+        "correctAnswerFr": "Arrêtez-vous ici",
+        "optionsFr": [
+          "Attendez-moi",
+          "Arrêt, gare",
+          "Je descends ici",
+          "Arrêtez-vous ici"
+        ],
+        "explain": "\"Imani pano\" = Stop here.",
+        "explainFr": "« Imani pano » = Arrêtez-vous ici."
+      },
+      {
+        "id": "ny-k5c5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Slowly\" in Chichewa?",
+        "questionFr": "Comment dit-on « Doucement » en chichewa ?",
+        "correctAnswer": "Pang'onopang'ono",
+        "options": [
+          "Pang'onopang'ono",
+          "Fulumirani",
+          "Zitenga nthawi",
+          "Pafupi"
+        ],
+        "explain": "\"Pang'onopang'ono\" = Slowly.",
+        "explainFr": "« Pang'onopang'ono » = Doucement."
+      },
+      {
+        "id": "ny-k5c5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"You are back?\" in Chichewa?",
+        "questionFr": "Comment dit-on « Vous êtes arrivé ? » en chichewa ?",
+        "correctAnswer": "Mwafika?",
+        "options": [
+          "Mzinda",
+          "Ndafika",
+          "Mwafika?",
+          "Kumudzi"
+        ],
+        "explain": "\"Mwafika?\" = you have arrived? A warm welcome home. Answer \"Inde, ndafika\".",
+        "explainFr": "« Mwafika ? » = vous êtes arrivé ? Un bon accueil. Réponds « Inde, ndafika »."
+      },
+      {
+        "id": "ny-k5c5-q16",
+        "type": "type-answer",
+        "question": "Type \"I am getting off here\" in Chichewa",
+        "questionFr": "Écris « Je descends ici » en chichewa",
+        "correctAnswer": "Ndikutsika pano",
+        "explain": "\"Kutsika\" = to get down: \"ndikutsika pano\" = I am getting off here.",
+        "explainFr": "« Kutsika » = descendre : « ndikutsika pano » = je descends ici."
+      },
+      {
+        "id": "ny-k5c5-q17",
+        "type": "multiple-choice",
+        "question": "Blantyre is far from the village. Which fits?",
+        "questionFr": "Blantyre est loin du village. Lequel convient ?",
+        "correctAnswer": "Kutali kwambiri",
+        "options": [
+          "Kutali kwambiri",
+          "Pafupi",
+          "Wapansi",
+          "Fulumirani"
+        ]
+      },
+      {
+        "id": "ny-k5c5-q18",
+        "type": "multiple-choice",
+        "question": "Kondwani brought things for the shop and says: \"Tili awiri, ndalama ya minibasi kwacha makumi awiri.\" Pay with K10 notes.",
+        "questionFr": "Kondwani a livré la boutique et dit : « Tili awiri, ndalama ya minibasi kwacha makumi awiri. » Paie avec des billets de 10 K.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "\"Tili awiri\" = we are two: twenty kwacha.",
+        "explainFr": "« Tili awiri » = nous sommes deux : vingt kwacha.",
+        "act": {
+          "scene": "shop",
+          "line": "Tili awiri, ndalama ya minibasi kwacha makumi awiri.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ny-k5c5-q19",
+        "type": "type-answer",
+        "question": "Type \"Welcome back\" in Chichewa",
+        "questionFr": "Écris « Bon retour » en chichewa",
+        "correctAnswer": "Mwafika bwino",
+        "explain": "\"Mwafika bwino\" = Welcome back.",
+        "explainFr": "« Mwafika bwino » = Bon retour."
+      },
+      {
+        "id": "ny-k5c5-q20",
+        "type": "multiple-choice",
+        "question": "Show Kondwani the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kondwani. Touche la route.",
+        "correctAnswer": "Turn back",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Fais demi-tour",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Lost: turn back.",
+        "explainFr": "Perdu : fais demi-tour.",
+        "place": {
+          "kind": "road",
+          "line": "Mwasochera? Bwererani."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ny-k5c-6",
+    "stageId": "chichewa-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A trip to the big market",
+    "titleFr": "Un voyage au grand marché",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k5c6-q1",
+        "type": "multiple-choice",
+        "question": "You go to the big market by minibus. The conductor shouts. Which minibus?",
+        "questionFr": "Tu vas au grand marché en minibus. Le receveur crie. Quel minibus ?",
+        "correctAnswer": "The one shouting \"Msika!\"",
+        "options": [
+          "The one shouting \"Msika!\"",
+          "The one shouting \"Mzuzu!\"",
+          "Any minibus",
+          "No minibus"
+        ],
+        "correctAnswerFr": "Celui qui crie « Msika ! »",
+        "optionsFr": [
+          "Celui qui crie « Msika ! »",
+          "Celui qui crie « Mzuzu ! »",
+          "N'importe lequel",
+          "Aucun"
+        ]
+      },
+      {
+        "id": "ny-k5c6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hurry (polite)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Dépêchez-vous » en chichewa ?",
+        "correctAnswer": "Fulumirani",
+        "options": [
+          "Pafupi",
+          "Pang'onopang'ono",
+          "Zitenga nthawi",
+          "Fulumirani"
+        ],
+        "explain": "\"Fulumirani\" = Hurry (polite).",
+        "explainFr": "« Fulumirani » = Dépêchez-vous."
+      },
+      {
+        "id": "ny-k5c6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kumudzi\" mean?",
+        "questionFr": "Que veut dire « Kumudzi » ?",
+        "correctAnswer": "Home village",
+        "options": [
+          "Welcome back",
+          "I am back, I have arrived",
+          "Home village",
+          "Town, city"
+        ],
+        "correctAnswerFr": "Le village natal",
+        "optionsFr": [
+          "Bon retour",
+          "Je suis arrivé",
+          "Le village natal",
+          "Ville"
+        ],
+        "explain": "\"Kumudzi\" = home in the village, where the family comes from.",
+        "explainFr": "« Kumudzi » = le chez-soi au village, d'où vient la famille."
+      },
+      {
+        "id": "ny-k5c6-q4",
+        "type": "multiple-choice",
+        "question": "Kondwani brought things for the shop and says: \"Ndalama ya minibasi kwacha khumi.\" Pay with K10 notes.",
+        "questionFr": "Kondwani a livré la boutique et dit : « Ndalama ya minibasi kwacha khumi. » Paie avec des billets de 10 K.",
+        "correctAnswer": "10",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "The fare.",
+        "explainFr": "Le prix du trajet.",
+        "act": {
+          "scene": "shop",
+          "line": "Ndalama ya minibasi kwacha khumi.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ny-k5c6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Here\" in Chichewa?",
+        "questionFr": "Comment dit-on « Ici » en chichewa ?",
+        "correctAnswer": "Pano",
+        "options": [
+          "Pano",
+          "Imani pano",
+          "Ndalama ya minibasi",
+          "Ndikutsika pano"
+        ],
+        "explain": "\"Pano\" = Here.",
+        "explainFr": "« Pano » = Ici."
+      },
+      {
+        "id": "ny-k5c6-q6",
+        "type": "multiple-choice",
+        "question": "Agogo's house is two minutes away. Chikondi: \"Ili pafupi, tiyeni wapansi.\" What should you do?",
+        "questionFr": "La maison d'Agogo est à deux minutes. Chikondi : « Ili pafupi, tiyeni wapansi. » Que dois-tu faire ?",
+        "correctAnswer": "Walk, it is near",
+        "options": [
+          "Walk, it is near",
+          "Take a bus",
+          "Wait",
+          "Go home"
+        ],
+        "correctAnswerFr": "Marcher, c'est près",
+        "optionsFr": [
+          "Marcher, c'est près",
+          "Prendre un bus",
+          "Attendre",
+          "Rentrer"
+        ]
+      },
+      {
+        "id": "ny-k5c6-q7",
+        "type": "multiple-choice",
+        "question": "Your stop! You say:",
+        "questionFr": "Ton arrêt ! Tu dis :",
+        "correctAnswer": "Ndikutsika pano!",
+        "options": [
+          "Ndikutsika pano!",
+          "Ndidikireni!",
+          "Ulendo wabwino!",
+          "Mwafika!"
+        ]
+      },
+      {
+        "id": "ny-k5c6-q8",
+        "type": "type-answer",
+        "question": "Type \"Minibus taxi\" in Chichewa",
+        "questionFr": "Écris « Minibus » en chichewa",
+        "correctAnswer": "Minibasi",
+        "explain": "\"Minibasi\" = the minibus taxi: a conductor shouts where it goes.",
+        "explainFr": "« Minibasi » = le minibus : un receveur crie la destination."
+      },
+      {
+        "id": "ny-k5c6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Kutali kwambiri\" mean?",
+        "questionFr": "Que veut dire « Kutali kwambiri » ?",
+        "correctAnswer": "Very far",
+        "options": [
+          "Slowly",
+          "Very far",
+          "Near",
+          "Hurry (polite)"
+        ],
+        "correctAnswerFr": "Très loin",
+        "optionsFr": [
+          "Doucement",
+          "Très loin",
+          "Près",
+          "Dépêchez-vous"
+        ],
+        "explain": "\"Kutali kwambiri\" = Very far.",
+        "explainFr": "« Kutali kwambiri » = Très loin."
+      },
+      {
+        "id": "ny-k5c6-q10",
+        "type": "multiple-choice",
+        "question": "Show Kondwani the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kondwani. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Straight to the market.",
+        "explainFr": "Tout droit vers le marché.",
+        "place": {
+          "kind": "road",
+          "line": "Msika, pitani molunjika!"
+        }
+      },
+      {
+        "id": "ny-k5c6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am getting off here\" in Chichewa?",
+        "questionFr": "Comment dit-on « Je descends ici » en chichewa ?",
+        "correctAnswer": "Ndikutsika pano",
+        "options": [
+          "Imani pano",
+          "Ndikutsika pano",
+          "Ndidikireni",
+          "Pano"
+        ],
+        "explain": "\"Kutsika\" = to get down: \"ndikutsika pano\" = I am getting off here.",
+        "explainFr": "« Kutsika » = descendre : « ndikutsika pano » = je descends ici."
+      },
+      {
+        "id": "ny-k5c6-q12",
+        "type": "type-answer",
+        "question": "Type \"Welcome back\" in Chichewa",
+        "questionFr": "Écris « Bon retour » en chichewa",
+        "correctAnswer": "Mwafika bwino",
+        "explain": "\"Mwafika bwino\" = Welcome back.",
+        "explainFr": "« Mwafika bwino » = Bon retour."
+      },
+      {
+        "id": "ny-k5c6-q13",
+        "type": "multiple-choice",
+        "question": "Show Kondwani the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kondwani. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Home: left.",
+        "explainFr": "La maison : à gauche.",
+        "place": {
+          "kind": "road",
+          "line": "Bwererani kunyumba, pitani kumanzere."
+        }
+      },
+      {
+        "id": "ny-k5c6-q14",
+        "type": "multiple-choice",
+        "question": "The minibus goes too fast. What do you say?",
+        "questionFr": "Le minibus va trop vite. Que dis-tu ?",
+        "correctAnswer": "Pang'onopang'ono!",
+        "options": [
+          "Pang'onopang'ono!",
+          "Fulumirani!",
+          "Zitenga nthawi",
+          "Wapansi"
+        ]
+      },
+      {
+        "id": "ny-k5c6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Wapansi\" mean?",
+        "questionFr": "Que veut dire « Wapansi » ?",
+        "correctAnswer": "On foot",
+        "options": [
+          "Very far",
+          "It will take long",
+          "On foot",
+          "Near"
+        ],
+        "correctAnswerFr": "À pied",
+        "optionsFr": [
+          "Très loin",
+          "Ça va prendre du temps",
+          "À pied",
+          "Près"
+        ],
+        "explain": "\"Kuyenda wapansi\" = to go on foot.",
+        "explainFr": "« Kuyenda wapansi » = aller à pied."
+      },
+      {
+        "id": "ny-k5c6-q16",
+        "type": "multiple-choice",
+        "question": "Amayi at the door: \"Mwafika?\"",
+        "questionFr": "Amayi à la porte : « Mwafika ? »",
+        "correctAnswer": "Inde, ndafika",
+        "options": [
+          "Inde, ndafika",
+          "Ulendo wabwino",
+          "Ndikutsika pano",
+          "Fulumirani"
+        ]
+      },
+      {
+        "id": "ny-k5c6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Welcome back\" in Chichewa?",
+        "questionFr": "Comment dit-on « Bon retour » en chichewa ?",
+        "correctAnswer": "Mwafika bwino",
+        "options": [
+          "Kumudzi",
+          "Mzinda",
+          "Mwafika?",
+          "Mwafika bwino"
+        ],
+        "explain": "\"Mwafika bwino\" = Welcome back.",
+        "explainFr": "« Mwafika bwino » = Bon retour."
+      },
+      {
+        "id": "ny-k5c6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Very far\" in Chichewa?",
+        "questionFr": "Comment dit-on « Très loin » en chichewa ?",
+        "correctAnswer": "Kutali kwambiri",
+        "options": [
+          "Kutali kwambiri",
+          "Fulumirani",
+          "Pafupi",
+          "Zitenga nthawi"
+        ],
+        "explain": "\"Kutali kwambiri\" = Very far.",
+        "explainFr": "« Kutali kwambiri » = Très loin."
+      },
+      {
+        "id": "ny-k5c6-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Basi\" mean?",
+        "questionFr": "Que veut dire « Basi » ?",
+        "correctAnswer": "Bus",
+        "options": [
+          "Car",
+          "Bus",
+          "Minibus taxi",
+          "Road"
+        ],
+        "correctAnswerFr": "Bus",
+        "optionsFr": [
+          "Voiture",
+          "Bus",
+          "Minibus",
+          "Route"
+        ],
+        "explain": "\"Basi\" = the big bus between towns.",
+        "explainFr": "« Basi » = le grand bus entre les villes."
+      },
+      {
+        "id": "ny-k5c6-q20",
+        "type": "multiple-choice",
+        "question": "A conductor shouts \"Lilongwe! Lilongwe!\" from a minibus. What is the minibus called?",
+        "questionFr": "Un receveur crie « Lilongwe ! Lilongwe ! » depuis un minibus. Comment ça se dit ?",
+        "correctAnswer": "Minibasi",
+        "options": [
+          "Minibasi",
+          "Lole",
+          "Galimoto",
+          "Msewu"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ny-k5c-7",
+    "stageId": "chichewa-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The travel test",
+    "titleFr": "L'épreuve du voyage",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k5c7-q1",
+        "type": "multiple-choice",
+        "question": "The travel test. You want the minibus to wait. What do you shout?",
+        "questionFr": "L'épreuve du voyage. Tu veux que le minibus attende. Que cries-tu ?",
+        "correctAnswer": "Ndidikireni!",
+        "options": [
+          "Ndidikireni!",
+          "Ndikutsika pano!",
+          "Ulendo wabwino!",
+          "Pang'onopang'ono!"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Minibasi ikunyamuka!"
+        }
+      },
+      {
+        "id": "ny-k5c7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Home village\" in Chichewa?",
+        "questionFr": "Comment dit-on « Le village natal » en chichewa ?",
+        "correctAnswer": "Kumudzi",
+        "options": [
+          "Kumudzi",
+          "Mwafika bwino",
+          "Ulendo wabwino",
+          "Mwafika?"
+        ],
+        "explain": "\"Kumudzi\" = home in the village, where the family comes from.",
+        "explainFr": "« Kumudzi » = le chez-soi au village, d'où vient la famille."
+      },
+      {
+        "id": "ny-k5c7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Kumudzi\" mean?",
+        "questionFr": "Que veut dire « Kumudzi » ?",
+        "correctAnswer": "Home village",
+        "options": [
+          "Welcome back",
+          "I am back, I have arrived",
+          "Home village",
+          "Town, city"
+        ],
+        "correctAnswerFr": "Le village natal",
+        "optionsFr": [
+          "Bon retour",
+          "Je suis arrivé",
+          "Le village natal",
+          "Ville"
+        ],
+        "explain": "\"Kumudzi\" = home in the village, where the family comes from.",
+        "explainFr": "« Kumudzi » = le chez-soi au village, d'où vient la famille."
+      },
+      {
+        "id": "ny-k5c7-m3",
+        "type": "multiple-choice",
+        "question": "Show Kondwani the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kondwani. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Straight to the market.",
+        "explainFr": "Tout droit vers le marché.",
+        "place": {
+          "kind": "road",
+          "line": "Msika, pitani molunjika!"
+        }
+      },
+      {
+        "id": "ny-k5c7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Wapansi\" mean?",
+        "questionFr": "Que veut dire « Wapansi » ?",
+        "correctAnswer": "On foot",
+        "options": [
+          "Very far",
+          "It will take long",
+          "On foot",
+          "Near"
+        ],
+        "correctAnswerFr": "À pied",
+        "optionsFr": [
+          "Très loin",
+          "Ça va prendre du temps",
+          "À pied",
+          "Près"
+        ],
+        "explain": "\"Kuyenda wapansi\" = to go on foot.",
+        "explainFr": "« Kuyenda wapansi » = aller à pied."
+      },
+      {
+        "id": "ny-k5c7-m5",
+        "type": "multiple-choice",
+        "question": "Kondwani brought things for the shop and says: \"Ndalama ya minibasi kwacha khumi.\" Pay with K10 notes.",
+        "questionFr": "Kondwani a livré la boutique et dit : « Ndalama ya minibasi kwacha khumi. » Paie avec des billets de 10 K.",
+        "correctAnswer": "10",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "The fare.",
+        "explainFr": "Le prix du trajet.",
+        "act": {
+          "scene": "shop",
+          "line": "Ndalama ya minibasi kwacha khumi.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ny-k5c7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Pafupi\" mean?",
+        "questionFr": "Que veut dire « Pafupi » ?",
+        "correctAnswer": "Near",
+        "options": [
+          "Near",
+          "On foot",
+          "Slowly",
+          "Very far"
+        ],
+        "correctAnswerFr": "Près",
+        "optionsFr": [
+          "Près",
+          "À pied",
+          "Doucement",
+          "Très loin"
+        ],
+        "explain": "\"Pafupi\" = Near.",
+        "explainFr": "« Pafupi » = Près."
+      },
+      {
+        "id": "ny-k5c7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Here\" in Chichewa?",
+        "questionFr": "Comment dit-on « Ici » en chichewa ?",
+        "correctAnswer": "Pano",
+        "options": [
+          "Pano",
+          "Imani pano",
+          "Ndalama ya minibasi",
+          "Ndikutsika pano"
+        ],
+        "explain": "\"Pano\" = Here.",
+        "explainFr": "« Pano » = Ici."
+      },
+      {
+        "id": "ny-k5c7-m8",
+        "type": "multiple-choice",
+        "question": "Lilongwe is a big ...?",
+        "questionFr": "Lilongwe est une grande ... ?",
+        "correctAnswer": "Mzinda",
+        "options": [
+          "Mzinda",
+          "Kumudzi",
+          "Msewu",
+          "Siteji"
+        ]
+      },
+      {
+        "id": "ny-k5c7-m9",
+        "type": "type-answer",
+        "question": "Type \"I am getting off here\" in Chichewa",
+        "questionFr": "Écris « Je descends ici » en chichewa",
+        "correctAnswer": "Ndikutsika pano",
+        "explain": "\"Kutsika\" = to get down: \"ndikutsika pano\" = I am getting off here.",
+        "explainFr": "« Kutsika » = descendre : « ndikutsika pano » = je descends ici."
+      },
+      {
+        "id": "ny-k5c7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Msewu\" mean?",
+        "questionFr": "Que veut dire « Msewu » ?",
+        "correctAnswer": "Road",
+        "options": [
+          "Road",
+          "Truck",
+          "Journey, trip",
+          "Minibus taxi"
+        ],
+        "correctAnswerFr": "Route",
+        "optionsFr": [
+          "Route",
+          "Camion",
+          "Voyage",
+          "Minibus"
+        ],
+        "explain": "\"Msewu\" = Road.",
+        "explainFr": "« Msewu » = Route."
+      },
+      {
+        "id": "ny-k5c7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Road\" in Chichewa?",
+        "questionFr": "Comment dit-on « Route » en chichewa ?",
+        "correctAnswer": "Msewu",
+        "options": [
+          "Msewu",
+          "Lole",
+          "Basi",
+          "Minibasi"
+        ],
+        "explain": "\"Msewu\" = Road.",
+        "explainFr": "« Msewu » = Route."
+      },
+      {
+        "id": "ny-k5c7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Ndikutsika pano\" mean?",
+        "questionFr": "Que veut dire « Ndikutsika pano » ?",
+        "correctAnswer": "I am getting off here",
+        "options": [
+          "Here",
+          "Wait for me",
+          "Fare",
+          "I am getting off here"
+        ],
+        "correctAnswerFr": "Je descends ici",
+        "optionsFr": [
+          "Ici",
+          "Attendez-moi",
+          "Le prix du trajet",
+          "Je descends ici"
+        ],
+        "explain": "\"Kutsika\" = to get down: \"ndikutsika pano\" = I am getting off here.",
+        "explainFr": "« Kutsika » = descendre : « ndikutsika pano » = je descends ici."
+      },
+      {
+        "id": "ny-k5c7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"It will take long\" in Chichewa?",
+        "questionFr": "Comment dit-on « Ça va prendre du temps » en chichewa ?",
+        "correctAnswer": "Zitenga nthawi",
+        "options": [
+          "Kutali kwambiri",
+          "Pafupi",
+          "Zitenga nthawi",
+          "Fulumirani"
+        ],
+        "explain": "\"Zitenga nthawi\" = It will take long.",
+        "explainFr": "« Zitenga nthawi » = Ça va prendre du temps."
+      },
+      {
+        "id": "ny-k5c7-m14",
+        "type": "type-answer",
+        "question": "Type \"Bus\" in Chichewa",
+        "questionFr": "Écris « Bus » en chichewa",
+        "correctAnswer": "Basi",
+        "explain": "\"Basi\" = the big bus between towns.",
+        "explainFr": "« Basi » = le grand bus entre les villes."
+      },
+      {
+        "id": "ny-k5c7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Mwafika?\" mean?",
+        "questionFr": "Que veut dire « Mwafika? » ?",
+        "correctAnswer": "You are back?",
+        "options": [
+          "Town, city",
+          "You are back?",
+          "Home village",
+          "Welcome back"
+        ],
+        "correctAnswerFr": "Vous êtes arrivé ?",
+        "optionsFr": [
+          "Ville",
+          "Vous êtes arrivé ?",
+          "Le village natal",
+          "Bon retour"
+        ],
+        "explain": "\"Mwafika?\" = you have arrived? A warm welcome home. Answer \"Inde, ndafika\".",
+        "explainFr": "« Mwafika ? » = vous êtes arrivé ? Un bon accueil. Réponds « Inde, ndafika »."
+      },
+      {
+        "id": "ny-k5c7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stop, station\" in Chichewa?",
+        "questionFr": "Comment dit-on « Arrêt, gare » en chichewa ?",
+        "correctAnswer": "Siteji",
+        "options": [
+          "Ndidikireni",
+          "Ndalama ya minibasi",
+          "Ndikutsika pano",
+          "Siteji"
+        ],
+        "explain": "\"Siteji\" = Stop, station.",
+        "explainFr": "« Siteji » = Arrêt, gare."
+      },
+      {
+        "id": "ny-k5c7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Car\" in Chichewa?",
+        "questionFr": "Comment dit-on « Voiture » en chichewa ?",
+        "correctAnswer": "Galimoto",
+        "options": [
+          "Galimoto",
+          "Msewu",
+          "Ulendo",
+          "Basi"
+        ],
+        "explain": "\"Galimoto\" = Car.",
+        "explainFr": "« Galimoto » = Voiture."
+      },
+      {
+        "id": "ny-k5c7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Zitenga nthawi\" mean?",
+        "questionFr": "Que veut dire « Zitenga nthawi » ?",
+        "correctAnswer": "It will take long",
+        "options": [
+          "Very far",
+          "Hurry (polite)",
+          "It will take long",
+          "Near"
+        ],
+        "correctAnswerFr": "Ça va prendre du temps",
+        "optionsFr": [
+          "Très loin",
+          "Dépêchez-vous",
+          "Ça va prendre du temps",
+          "Près"
+        ],
+        "explain": "\"Zitenga nthawi\" = It will take long.",
+        "explainFr": "« Zitenga nthawi » = Ça va prendre du temps."
+      },
+      {
+        "id": "ny-k5c7-q20",
+        "type": "multiple-choice",
+        "question": "Kondwani: \"Mukudziwa njira!\" What does he say?",
+        "questionFr": "Kondwani : « Mukudziwa njira ! » Que dit-il ?",
+        "correctAnswer": "You know the way!",
+        "options": [
+          "You know the way!",
+          "You are lost!",
+          "Pay the fare!",
+          "Go home!"
+        ],
+        "correctAnswerFr": "Tu connais le chemin !",
+        "optionsFr": [
+          "Tu connais le chemin !",
+          "Tu es perdu !",
+          "Paie le trajet !",
+          "Rentre !"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Mukudziwa njira!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-5
   // <<< new course end
   // Stage 1, Mission 1: Basic Greetings
   {

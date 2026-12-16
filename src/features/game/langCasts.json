@@ -18934,6 +18934,363 @@
      "Réussis l'épreuve de Agogo Banda"
     ]
    }
+  ],
+  "4-0": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Chikondi",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Msika waukulu",
+    "gloss": [
+     "The big market",
+     "Le grand marché"
+    ],
+    "help": [
+     "Chikondi needs your help",
+     "Chikondi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Chikondi",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Lamulungu",
+    "gloss": [
+     "Sunday",
+     "Dimanche"
+    ],
+    "help": [
+     "Chikondi needs your help",
+     "Chikondi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Chikondi",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Tsitsani",
+    "gloss": [
+     "Lower it (polite)",
+     "Baissez"
+    ],
+    "help": [
+     "Chikondi needs your help",
+     "Chikondi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Chikondi",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Mutu",
+    "gloss": [
+     "Head",
+     "Tête"
+    ],
+    "help": [
+     "Chikondi needs your help",
+     "Chikondi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Bokosi",
+    "sprite": "items/akpati",
+    "line": "Onjezerani",
+    "gloss": [
+     "Add a little more",
+     "Ajoutez un peu"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Chikondi",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Lachisanu",
+    "gloss": [
+     "Friday",
+     "Vendredi"
+    ],
+    "help": [
+     "Chikondi needs your help",
+     "Chikondi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Agogo Banda",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Zovala",
+    "gloss": [
+     "Clothes",
+     "Vêtements"
+    ],
+    "help": [
+     "Pass Agogo Banda's test",
+     "Réussis l'épreuve de Agogo Banda"
+    ]
+   }
+  ],
+  "4-1": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Kondwani",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Ndikudwala...",
+    "gloss": [
+     "I am sick",
+     "Je suis malade"
+    ],
+    "help": [
+     "Kondwani needs your help",
+     "Kondwani a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Chikondi",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Mutu ukupweteka",
+    "gloss": [
+     "My head hurts",
+     "J'ai mal à la tête"
+    ],
+    "help": [
+     "Chikondi needs your help",
+     "Chikondi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Agogo Banda",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Chipatala",
+    "gloss": [
+     "Hospital, clinic",
+     "Hôpital, clinique"
+    ],
+    "help": [
+     "Agogo Banda needs your help",
+     "Agogo Banda a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Kondwani",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Ndikudwala...",
+    "gloss": [
+     "I am sick",
+     "Je suis malade"
+    ],
+    "help": [
+     "Kondwani needs your help",
+     "Kondwani a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Bokosi",
+    "sprite": "items/akpati",
+    "line": "Ndili bwino",
+    "gloss": [
+     "I am well",
+     "Je vais bien"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Agogo Banda",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Matenda",
+    "gloss": [
+     "Sickness",
+     "Maladie"
+    ],
+    "help": [
+     "Agogo Banda needs your help",
+     "Agogo Banda a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Agogo Banda",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Mukumva kupweteka kuti?",
+    "gloss": [
+     "Where does it hurt?",
+     "Où avez-vous mal ?"
+    ],
+    "help": [
+     "Pass Agogo Banda's test",
+     "Réussis l'épreuve de Agogo Banda"
+    ]
+   }
+  ],
+  "4-2": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Kondwani",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Minibasi",
+    "gloss": [
+     "Minibus taxi",
+     "Minibus"
+    ],
+    "help": [
+     "Kondwani needs your help",
+     "Kondwani a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Chikondi",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Pafupi",
+    "gloss": [
+     "Near",
+     "Près"
+    ],
+    "help": [
+     "Chikondi needs your help",
+     "Chikondi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Kondwani",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Ndikutsika pano",
+    "gloss": [
+     "I am getting off here",
+     "Je descends ici"
+    ],
+    "help": [
+     "Kondwani needs your help",
+     "Kondwani a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Kondwani",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Mwafika?",
+    "gloss": [
+     "You are back?",
+     "Vous êtes arrivé ?"
+    ],
+    "help": [
+     "Kondwani needs your help",
+     "Kondwani a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Bokosi",
+    "sprite": "items/akpati",
+    "line": "Ndafika",
+    "gloss": [
+     "I am back, I have arrived",
+     "Je suis arrivé"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Kondwani",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Kumudzi",
+    "gloss": [
+     "Home village",
+     "Le village natal"
+    ],
+    "help": [
+     "Kondwani needs your help",
+     "Kondwani a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Agogo Banda",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Kumudzi",
+    "gloss": [
+     "Home village",
+     "Le village natal"
+    ],
+    "help": [
+     "Pass Agogo Banda's test",
+     "Réussis l'épreuve de Agogo Banda"
+    ]
+   }
   ]
  }
 }
