@@ -1,0 +1,266 @@
+// ── Somali word list for the talking guide (12/16, the Igbo blueprint: igboWords.ts) ─────────────────────────────
+// Every word the new Somali course uses (art/lessons/somali_*.py), with its meaning and an English-style "say it" guide.
+// Somali of Somalia in the official Latin spelling (1972): c = the deep throat sound, x = a breathy h, kh = loch, dh = a
+// curled-back d, q = a deep k, ' = a catch in the breath; double vowels are long. Pitch accent is not written; say-it
+// guides put the stressed syllable in CAPS. "(throat c)" / "(breathy h)" mark the sounds English lacks.
+// Used for the word cards after each answer, "you picked X: X means ...", and `npm run check:language`.
+// Sources: art/SOMALI_RESEARCH.md; dictionary check notes/somali-dictionary-check.md. NEEDS native review.
+export interface SomaliWord { mean: string; meanFr: string; say: string }
+export const SOMALI_WORDS: Record<string, SomaliWord> = {
+  // ── Stage 1 Fagaaraha (12/16). NEEDS native review. ──
+  'assalaamu':  { mean: 'peace (greeting)', meanFr: 'paix (salutation)', say: 'a-sa-LAA-moo' },
+  'calaykum':   { mean: 'be upon you', meanFr: 'sur vous', say: '(throat c)a-LAY-koom' },
+  'wacalaykum': { mean: 'and upon you', meanFr: 'et sur vous', say: 'wa-(throat c)a-LAY-koom' },
+  'salaam':     { mean: 'peace', meanFr: 'paix', say: 'sa-LAAM' },
+  'is':         { mean: 'yourself, each other', meanFr: "toi-même, l'un l'autre", say: 'is' },
+  'ka':         { mean: 'from, about', meanFr: 'de, à propos', say: 'ka' },
+  'warran':     { mean: 'give news', meanFr: 'donne des nouvelles', say: 'WAR-ran' },
+  'warrama':    { mean: 'give news (to many)', meanFr: 'donnez des nouvelles', say: 'war-RA-ma' },
+  'waan':       { mean: 'I (waa + aan)', meanFr: 'je (waa + aan)', say: 'waan' },
+  'waa':        { mean: 'it is', meanFr: "c'est", say: 'waa' },
+  'fiicnahay':  { mean: 'am well', meanFr: 'vais bien', say: 'feech-NA-hai' },
+  'fiicannahay': { mean: 'are well (we)', meanFr: 'allons bien (nous)', say: 'fee-chan-NA-hai' },
+  'fiican':     { mean: 'good, well', meanFr: 'bon, bien', say: 'FEE-chan' },
+  'adiguna':    { mean: 'and you', meanFr: 'et toi', say: 'a-dee-GOO-na' },
+  'adiga':      { mean: 'you', meanFr: 'toi', say: 'a-DEE-ga' },
+  'adigana':    { mean: 'you too', meanFr: 'toi aussi', say: 'a-dee-GA-na' },
+  'magac':      { mean: 'name', meanFr: 'nom', say: 'MA-gac' },
+  'magacaa':    { mean: 'your name', meanFr: 'ton nom', say: 'ma-ga-(throat c)AA' },
+  'magacaygu':  { mean: 'my name', meanFr: 'mon nom', say: 'ma-ga-(throat c)AI-goo' },
+  'mahadsanid': { mean: 'thank you', meanFr: 'merci', say: 'ma-had-SA-nid' },
+  'adaa':       { mean: 'it is you who', meanFr: "c'est toi qui", say: 'a-DAA' },
+  'mudan':      { mean: 'deserve', meanFr: 'mérites', say: 'MOO-dan' },
+  'soo':        { mean: 'toward here', meanFr: 'vers ici', say: 'soh' },
+  'dhawoow':    { mean: 'come near (welcome)', meanFr: 'approche (bienvenue)', say: 'dha-WOH' },
+  'dhawaada':   { mean: 'come near, all of you', meanFr: 'approchez', say: 'dha-WAA-da' },
+  'qaado':      { mean: 'take', meanFr: 'prends', say: 'QAA-doh' },
+  'albaab':     { mean: 'door', meanFr: 'porte', say: 'al-BAAB' },
+  'albaabka':   { mean: 'the door', meanFr: 'la porte', say: 'al-BAAB-ka' },
+  'nal':        { mean: 'light, lamp', meanFr: 'lumière, lampe', say: 'nal' },
+  'nalka':      { mean: 'the light', meanFr: 'la lumière', say: 'NAL-ka' },
+  'guri':       { mean: 'house, home', meanFr: 'maison', say: 'GOO-ree' },
+  'fur':        { mean: 'open', meanFr: 'ouvre', say: 'foor' },
+  'xir':        { mean: 'close', meanFr: 'ferme', say: '(breathy h)eer' },
+  'shid':       { mean: 'switch on, light', meanFr: 'allume', say: 'sheed' },
+  'dami':       { mean: 'put out, switch off', meanFr: 'éteins', say: 'DA-mee' },
+  'fadlan':     { mean: 'please', meanFr: "s'il te plaît", say: 'FAD-lan' },
+  'caano':      { mean: 'milk', meanFr: 'lait', say: '(throat c)AA-noh' },
+  'biyo':       { mean: 'water', meanFr: 'eau', say: 'BEE-yoh' },
+  'kac':        { mean: 'stand up', meanFr: 'lève-toi', say: 'kac' },
+  'fahmay':     { mean: 'understood', meanFr: 'compris', say: 'FAH-mai' },
+  'ma':         { mean: 'not; (question)', meanFr: 'ne ... pas ; (question)', say: 'ma' },
+  'fahmin':     { mean: 'understood (not)', meanFr: 'compris (pas)', say: 'FAH-min' },
+  'ku':         { mean: 'it, you; in', meanFr: 'le ; dans', say: 'koo' },
+  'celi':       { mean: 'repeat, send back', meanFr: 'répète', say: '(throat c)E-lee' },
+  'tartiib':    { mean: 'slowly', meanFr: 'doucement', say: 'tar-TEEB' },
+  'suuq':       { mean: 'market', meanFr: 'marché', say: 'sooq' },
+  'suuqa':      { mean: 'the market', meanFr: 'le marché', say: 'SOO-qa' },
+  'suuqu':      { mean: 'the market (subject)', meanFr: 'le marché (sujet)', say: 'SOO-qoo' },
+  'dugsi':      { mean: 'school', meanFr: 'école', say: 'DOOG-see' },
+  'midig':      { mean: 'right', meanFr: 'droite', say: 'MEE-dig' },
+  'bidix':      { mean: 'left', meanFr: 'gauche', say: 'BEE-dih' },
+  'toos':       { mean: 'straight', meanFr: 'droit', say: 'tohs' },
+  'u':          { mean: 'to, toward', meanFr: 'vers', say: 'oo' },
+  'soco':       { mean: 'walk, go', meanFr: 'marche', say: 'SO-co' },
+  'leexo':      { mean: 'turn', meanFr: 'tourne', say: 'LEH-hoh' },
+  'dib':        { mean: 'back', meanFr: 'en arrière', say: 'dib' },
+  'noqo':       { mean: 'return', meanFr: 'reviens', say: 'NO-qoh' },
+  'kursi':      { mean: 'chair', meanFr: 'chaise', say: 'KOOR-see' },
+  'kursiga':    { mean: 'the chair', meanFr: 'la chaise', say: 'koor-SEE-ga' },
+  'sanduuq':    { mean: 'box, chest', meanFr: 'coffre', say: 'san-DOOQ' },
+  'sanduuqa':   { mean: 'the box', meanFr: 'le coffre', say: 'san-DOO-qa' },
+  'xaggee':     { mean: 'where', meanFr: 'où', say: '(breathy h)ag-GEH' },
+  'buu':        { mean: 'it, he (focus)', meanFr: 'il (focus)', say: 'boo' },
+  'yaal':       { mean: 'lies, is (a place)', meanFr: 'se trouve', say: 'yaal' },
+  'kubbad':      { mean: 'ball', meanFr: 'ballon', say: 'KOOB-bad' },
+  'kubbadda':    { mean: 'the ball', meanFr: 'le ballon', say: 'koob-BAD-da' },
+  'saar':       { mean: 'put on', meanFr: 'pose sur', say: 'saar' },
+  'dushiisa':   { mean: 'on top of it', meanFr: 'dessus', say: 'doo-SHEE-sa' },
+  'dhig':       { mean: 'put, place', meanFr: 'mets, pose', say: 'dhig' },
+  'hoostiisa':  { mean: 'under it', meanFr: 'dessous', say: 'hoh-STEE-sa' },
+  'geli':       { mean: 'put in', meanFr: 'mets dedans', say: 'GE-lee' },
+  'agtiisa':    { mean: 'beside it', meanFr: 'à côté', say: 'ag-TEE-sa' },
+  'subax':      { mean: 'morning', meanFr: 'matin', say: 'SOO-bah' },
+  'wanaagsan':  { mean: 'good', meanFr: 'bon', say: 'wa-naag-SAN' },
+  'galab':      { mean: 'afternoon', meanFr: 'après-midi', say: 'GA-lab' },
+  'fiid':       { mean: 'evening', meanFr: 'soir', say: 'feed' },
+  'habeen':     { mean: 'night', meanFr: 'nuit', say: 'ha-BEHN' },
+  'iga':        { mean: 'from me', meanFr: 'de moi', say: 'EE-ga' },
+  'raali':      { mean: 'pleased, content', meanFr: 'content', say: 'RAA-lee' },
+  'ahaw':       { mean: 'be', meanFr: 'sois', say: 'a-HOW' },
+  'haa':        { mean: 'yes', meanFr: 'oui', say: 'haa' },
+  'maya':       { mean: 'no', meanFr: 'non', say: 'MA-ya' },
+  'aan':        { mean: 'I; let us', meanFr: 'je ; allons', say: 'aan' },
+  'tagno':      { mean: 'go (we)', meanFr: 'allons', say: 'TAG-noh' },
+  'i':          { mean: 'me', meanFr: 'me, moi', say: 'ee' },
+  'sii':        { mean: 'give', meanFr: 'donne', say: 'see' },
+  'dhab':       { mean: 'really', meanFr: 'vraiment', say: 'dhab' },
+  'ilaa':       { mean: 'until', meanFr: "jusqu'à", say: 'ee-LAA' },
+  'berri':      { mean: 'tomorrow', meanFr: 'demain', say: 'BER-ree' },
+  'aad':        { mean: 'very; you (focus)', meanFr: 'très ; tu (focus)', say: 'aad' },
+  'ilmaha':     { mean: 'the children; child of', meanFr: "les enfants ; l'enfant de", say: 'IL-ma-ha' },
+  'magaalada':  { mean: 'the town', meanFr: 'la ville', say: 'ma-gaa-LA-da' },
+  'nabad':      { mean: 'peace', meanFr: 'paix', say: 'NA-bad' },
+  'baa':        { mean: '(focus word)', meanFr: '(mot de focus)', say: 'baa' },
+  'qorraxdu':   { mean: 'the sun', meanFr: 'le soleil', say: 'qor-RAH-doo' },
+  'baxday':     { mean: 'came out', meanFr: 'est sorti', say: 'BAH-dai' },
+  'si':         { mean: 'way, manner', meanFr: 'manière', say: 'see' },
+  'uma':        { mean: 'did not (to)', meanFr: "n'ai pas", say: 'OO-ma' },
+  'seexan':     { mean: 'slept', meanFr: 'dormi', say: 'SEH-han' },
+  'fadhiiso':   { mean: 'sit down', meanFr: 'assieds-toi', say: 'fa-DHEE-soh' },
+  'maanta':     { mean: 'today', meanFr: "aujourd'hui", say: 'MAAN-ta' },
+  'duhur':      { mean: 'midday', meanFr: 'midi', say: 'DOO-hoor' },
+  'kulayl':     { mean: 'heat, hot', meanFr: 'chaleur', say: 'koo-LAIL' },
+  'kaalay':     { mean: 'come', meanFr: 'viens', say: 'KAA-lai' },
+  'halkan':     { mean: 'here', meanFr: 'ici', say: 'HAL-kan' },
+  'keen':       { mean: 'bring', meanFr: 'apporte', say: 'kehn' },
+  'naso':       { mean: 'rest', meanFr: 'repose-toi', say: 'NA-soh' },
+  'awoowe':     { mean: 'grandfather', meanFr: 'grand-père', say: 'a-WOH-weh' },
+  'mugdi':      { mean: 'darkness', meanFr: 'obscurité', say: 'MOOG-dee' },
+  'daalanahay': { mean: 'am tired', meanFr: 'suis fatigué', say: 'daa-la-NA-hai' },
+  'sidoo':      { mean: 'the same way', meanFr: 'de même', say: 'see-DOH' },
+  'kale':       { mean: 'also, other', meanFr: 'aussi, autre', say: 'KA-leh' },
+  'shalay':     { mean: 'yesterday', meanFr: 'hier', say: 'SHA-lai' },
+  'arag':       { mean: 'see', meanFr: 'vois', say: 'A-rag' },
+  'kolay':    { mean: 'basket', meanFr: 'panier', say: 'KO-lai' },
+  'kolayga':  { mean: 'the basket', meanFr: 'le panier', say: 'ko-LAI-ga' },
+  'ayaan':      { mean: 'I (focus)', meanFr: 'je (focus)', say: 'a-YAAN' },
+  'tagay':      { mean: 'went', meanFr: 'suis allé', say: 'TA-gai' },
+  'salaanta':   { mean: 'the greeting', meanFr: 'la salutation', say: 'sa-LAAN-ta' },
+  'salaan':     { mean: 'greeting; greet', meanFr: 'salutation ; salue', say: 'sa-LAAN' },
+  'waad':       { mean: 'you (waa + aad)', meanFr: 'tu (waa + aad)', say: 'waad' },
+  'taqaannaa':  { mean: 'know', meanFr: 'sais', say: 'ta-qaan-NAA' },
+  'maalin':     { mean: 'day', meanFr: 'jour', say: 'MAA-lin' },
+  'alxamdulillaah': { mean: 'praise God', meanFr: 'Dieu merci', say: 'al-(breathy h)am-doo-lil-LAAH' },
+  'muddo':      { mean: 'a time, a while', meanFr: 'une période', say: 'MOOD-doh' },
+  'dheer':      { mean: 'long', meanFr: 'long', say: 'dhehr' },
+  'walaal':     { mean: 'brother, sister', meanFr: 'frère, sœur', say: 'wa-LAAL' },
+  'ilmo':       { mean: 'child', meanFr: 'enfant', say: 'IL-moh' },
+  'aabo':       { mean: 'father', meanFr: 'père', say: 'AA-boh' },
+  'hooyo':      { mean: 'mother', meanFr: 'mère', say: 'HOH-yoh' },
+  'ayeeyo':     { mean: 'grandmother', meanFr: 'grand-mère', say: 'a-YEH-yoh' },
+  'adeer':      { mean: 'uncle, sir', meanFr: 'oncle, monsieur', say: 'a-DEHR' },
+  'eedo':       { mean: 'aunt, madam', meanFr: 'tante, madame', say: 'EH-doh' },
+  'gacan':      { mean: 'hand', meanFr: 'main', say: 'ga-(throat c)AN' },
+  'gacanta':    { mean: 'the hand', meanFr: 'la main', say: 'ga-(throat c)AN-ta' },
+  'dhammaan':   { mean: 'everyone, all', meanFr: 'tout le monde', say: 'dham-MAAN' },
+  'tagayaa':    { mean: 'am going', meanFr: "m'en vais", say: 'ta-ga-YAA' },
+  'nabadgelyo': { mean: 'goodbye (go in peace)', meanFr: 'au revoir (va en paix)', say: 'na-bad-GEL-yoh' },
+  'noqday':     { mean: 'came back', meanFr: 'suis revenu', say: 'NOQ-dai' },
+  'qoys':       { mean: 'family', meanFr: 'famille', say: 'qois' },
+  'reerku':     { mean: 'the family (subject)', meanFr: 'la famille (sujet)', say: 'REHR-koo' },
+  'reer':       { mean: 'household, family', meanFr: 'famille, maisonnée', say: 'rehr' },
+  'hooyadaa':   { mean: 'your mother', meanFr: 'ta mère', say: 'hoh-ya-DAA' },
+  'ii':         { mean: 'for me, to me', meanFr: 'pour moi', say: 'ee' },
+  'xumahay':    { mean: 'feel bad', meanFr: 'suis désolé', say: '(breathy h)oo-MA-hai' },
+  'carruur':    { mean: 'children', meanFr: 'enfants', say: '(throat c)ar-ROOR' },
+  'ay':         { mean: 'ow!', meanFr: 'aïe !', say: 'ai' },
+  'shaahan':    { mean: 'this tea', meanFr: 'ce thé', say: 'SHAA-han' },
+  'shaah':      { mean: 'tea', meanFr: 'thé', say: 'shaah' },
+  'baad':       { mean: 'you (focus)', meanFr: 'tu (focus)', say: 'baad' },
+  'tahay':      { mean: 'are', meanFr: 'es', say: 'TA-hai' },
+  'hodan':      { mean: 'Hodan (a name: rich, plenty)', meanFr: 'Hodan (un prénom : riche)', say: 'HO-dan' },
+  'cabdi':      { mean: 'Cabdi (a name)', meanFr: 'Cabdi (un prénom)', say: '(throat c)AB-dee' },
+  'nuur':       { mean: 'Nuur (a name: light)', meanFr: 'Nuur (un prénom : lumière)', say: 'noor' },
+  'xasan':      { mean: 'Xasan (a name)', meanFr: 'Xasan (un prénom)', say: '(breathy h)A-san' },
+  'muqdisho':   { mean: 'Mogadishu', meanFr: 'Mogadiscio', say: 'mooq-DEE-shoh' },
+}
+
+export interface SomaliPhrase { mean: string; meanFr: string; lit?: string; litFr?: string }
+export const SOMALI_PHRASES: Record<string, SomaliPhrase> = {
+  // Stage 1 Fagaaraha (12/16), NEEDS native review
+  'Assalaamu calaykum': { mean: 'Hello', meanFr: 'Bonjour', lit: 'peace upon-you', litFr: 'paix sur-vous' },
+  'Wacalaykum salaam': { mean: 'Hello (the answer)', meanFr: 'Bonjour (la réponse)', lit: 'and-upon-you peace', litFr: 'et-sur-vous paix' },
+  'Is ka warran':      { mean: 'How are you', meanFr: 'Comment ça va', lit: 'yourself about give-news', litFr: 'toi-même de donne-nouvelles' },
+  'Waan fiicnahay':    { mean: 'I am fine', meanFr: 'Je vais bien', lit: 'I am-well', litFr: 'je vais-bien' },
+  'Adiguna':           { mean: 'And you', meanFr: 'Et toi', lit: 'you-and', litFr: 'toi-et' },
+  'Magacaa':           { mean: 'What is your name', meanFr: "Comment tu t'appelles", lit: 'your-name', litFr: 'ton-nom' },
+  'Adaa mudan':        { mean: 'You deserve it (you are welcome)', meanFr: "C'est toi qui le mérites (de rien)", lit: 'you-it-is deserve', litFr: "c'est-toi mérites" },
+  'Xir albaabka':      { mean: 'Close the door', meanFr: 'Ferme la porte', lit: 'close the-door', litFr: 'ferme la-porte' },
+  'Fur albaabka':      { mean: 'Open the door', meanFr: 'Ouvre la porte', lit: 'open the-door', litFr: 'ouvre la-porte' },
+  'Shid nalka':        { mean: 'Switch on the light', meanFr: 'Allume la lumière', lit: 'switch-on the-light', litFr: 'allume la-lumière' },
+  'Dami nalka':        { mean: 'Put out the light', meanFr: 'Éteins la lumière', lit: 'put-out the-light', litFr: 'éteins la-lumière' },
+  'Waa fiican':        { mean: 'It is good', meanFr: "C'est bien", lit: 'it-is good', litFr: "c'est bien" },
+  'Waan fahmay':       { mean: 'I understand', meanFr: 'Je comprends', lit: 'I understood', litFr: "j'ai compris" },
+  'Ma fahmin':         { mean: 'I do not understand', meanFr: 'Je ne comprends pas', lit: 'not understood', litFr: 'pas compris' },
+  'Ku celi':           { mean: 'Say it again', meanFr: 'Répète', lit: 'it repeat', litFr: 'le répète' },
+  'Toos u soco':       { mean: 'Go straight', meanFr: 'Va tout droit', lit: 'straight to walk', litFr: 'droit vers marche' },
+  'Midig u leexo':     { mean: 'Turn right', meanFr: 'Tourne à droite', lit: 'right to turn', litFr: 'droite vers tourne' },
+  'Bidix u leexo':     { mean: 'Turn left', meanFr: 'Tourne à gauche', lit: 'left to turn', litFr: 'gauche vers tourne' },
+  'Dib u noqo':        { mean: 'Go back', meanFr: 'Fais demi-tour', lit: 'back to return', litFr: 'arrière vers reviens' },
+  'Suuqu xaggee buu yaal': { mean: 'Where is the market', meanFr: 'Où est le marché', lit: 'the-market where it lies', litFr: 'le-marché où il se-trouve' },
+  'Subax wanaagsan':   { mean: 'Good morning', meanFr: 'Bonjour (le matin)', lit: 'morning good', litFr: 'matin bon' },
+  'Galab wanaagsan':   { mean: 'Good afternoon', meanFr: 'Bon après-midi', lit: 'afternoon good', litFr: 'après-midi bon' },
+  'Fiid wanaagsan':    { mean: 'Good evening', meanFr: 'Bonsoir', lit: 'evening good', litFr: 'soir bon' },
+  'Habeen wanaagsan':  { mean: 'Good night', meanFr: 'Bonne nuit', lit: 'night good', litFr: 'nuit bonne' },
+  'Iga raali ahaw':    { mean: 'Excuse me, forgive me', meanFr: 'Excuse-moi, pardonne-moi', lit: 'from-me content be', litFr: 'de-moi content sois' },
+  'Fadlan, biyo i sii': { mean: 'Please give me water', meanFr: "S'il te plaît, donne-moi de l'eau", lit: 'please water me give', litFr: "s'il-te-plaît eau me donne" },
+  'Ma nabad baa':      { mean: 'Is it peace (are you well)', meanFr: 'Tout va bien', lit: 'question peace is', litFr: 'question paix est' },
+  'Waa nabad':         { mean: 'It is peace (all is well)', meanFr: 'Tout va bien', lit: 'it-is peace', litFr: "c'est paix" },
+  'Adigana sidoo kale': { mean: 'You too', meanFr: 'Toi aussi', lit: 'you-too the-same also', litFr: 'toi-aussi de-même aussi' },
+  'Ilaa berri':        { mean: 'See you tomorrow', meanFr: 'À demain', lit: 'until tomorrow', litFr: "jusqu'à demain" },
+  'Aad u fiican':      { mean: 'Very good', meanFr: 'Très bien', lit: 'very to good', litFr: 'très vers bien' },
+  'Waa kulayl':        { mean: 'It is hot', meanFr: 'Il fait chaud', lit: 'it-is heat', litFr: "c'est chaleur" },
+  'Kaalay halkan':     { mean: 'Come here', meanFr: 'Viens ici', lit: 'come here', litFr: 'viens ici' },
+  'Biyo keen':         { mean: 'Bring water', meanFr: "Apporte de l'eau", lit: 'water bring', litFr: 'eau apporte' },
+  'Waa mugdi':         { mean: 'It is dark', meanFr: 'Il fait sombre', lit: 'it-is darkness', litFr: "c'est obscurité" },
+  'Waan daalanahay':   { mean: 'I am tired', meanFr: 'Je suis fatigué', lit: 'I am-tired', litFr: 'je suis-fatigué' },
+  'Is arag':           { mean: 'See you', meanFr: 'À bientôt', lit: 'each-other see', litFr: "l'un-l'autre vois" },
+  'Aan tagno':         { mean: "Let's go", meanFr: 'Allons-y', lit: 'let-us go', litFr: 'allons aller' },
+  'Muddo dheer':       { mean: 'Long time no see', meanFr: 'Ça fait longtemps', lit: 'a-while long', litFr: 'une-période longue' },
+  'Gacanta midig':     { mean: 'The right hand', meanFr: 'La main droite', lit: 'the-hand right', litFr: 'la-main droite' },
+  'Is ka warrama':     { mean: 'How are you all', meanFr: 'Comment allez-vous', lit: 'yourselves about give-news', litFr: 'vous-mêmes de donnez-nouvelles' },
+  'Waan fiicannahay':  { mean: 'We are fine', meanFr: 'Nous allons bien', lit: 'we are-well', litFr: 'nous allons-bien' },
+  'Waan tagayaa':      { mean: 'I am going', meanFr: "Je m'en vais", lit: 'I am-going', litFr: "je m'en-vais" },
+  'Soo dhawoow':       { mean: 'Welcome', meanFr: 'Bienvenue', lit: 'toward come-near', litFr: 'vers approche' },
+  'Reerku ma nabad baa': { mean: 'Is the family well', meanFr: 'La famille va bien', lit: 'the-family question peace is', litFr: 'la-famille question paix est' },
+  'Hooyadaa ii salaan': { mean: 'Greet your mother for me', meanFr: 'Salue ta mère pour moi', lit: 'your-mother for-me greet', litFr: 'ta-mère pour-moi salue' },
+  'Waan ka xumahay':   { mean: 'I am sorry', meanFr: 'Je suis désolé', lit: 'I about feel-bad', litFr: 'je de suis-désolé' },
+  'Waa nabad, alxamdulillaah': { mean: 'All is well, praise God', meanFr: 'Tout va bien, Dieu merci', lit: 'it-is peace praise-God', litFr: "c'est paix Dieu-merci" },
+  'Ilmo wanaagsan baad tahay': { mean: 'You are a good child', meanFr: 'Tu es un bon enfant', lit: 'child good you are', litFr: 'enfant bon tu es' },
+  'Salaanta waad taqaannaa': { mean: 'You know how to greet', meanFr: 'Tu sais saluer', lit: 'the-greeting you know', litFr: 'la-salutation tu sais' },
+  'Qorraxdu waa soo baxday': { mean: 'The sun is up', meanFr: 'Le soleil est levé', lit: 'the-sun it-is toward came-out', litFr: "le-soleil c'est vers est-sorti" },
+  'Waan soo noqday':   { mean: 'I am back', meanFr: 'Je suis rentré', lit: 'I toward came-back', litFr: 'je vers suis-revenu' },
+  'Shalay ayaan suuqa tagay': { mean: 'Yesterday I went to the market', meanFr: 'Hier je suis allé au marché', lit: 'yesterday I the-market went', litFr: 'hier je le-marché suis-allé' },
+  'Magacaygu waa Hodan': { mean: 'My name is Hodan', meanFr: "Je m'appelle Hodan", lit: 'my-name is Hodan', litFr: 'mon-nom est Hodan' },
+}
+
+/** Words with more than one meaning: the other meaning must never be offered as a WRONG option. */
+export interface SomaliAlso { main: string; also: string[]; note: string; noteFr: string }
+export const SOMALI_ALSO: Record<string, SomaliAlso> = {
+  'walaal':  { main: 'brother, sister', also: ['brother', 'sister', 'friend', 'sibling'], note: 'walaal = brother or sister; also said to a friend', noteFr: 'walaal = frère ou sœur ; aussi à un ami' },
+  'adeer':   { main: 'uncle', also: ['older man', 'sir', 'uncle'], note: "adeer = father's brother; also any older man", noteFr: 'adeer = oncle paternel ; aussi tout homme plus âgé' },
+  'eedo':    { main: 'aunt', also: ['older woman', 'madam', 'aunt'], note: "eedo = father's sister; also an older woman", noteFr: 'eedo = tante paternelle ; aussi une femme plus âgée' },
+  'nabad':   { main: 'peace', also: ['fine', 'well', 'safe'], note: 'nabad = peace; "waa nabad" = all is well', noteFr: 'nabad = paix ; « waa nabad » = tout va bien' },
+}
+
+const strip = (s: string) => s.toLowerCase().normalize('NFC').replace(/[’‘]/g, "'").replace(/[?!.,…"“”]/g, '').replace(/\s+/g, ' ').trim();
+export const somaliKey = strip;
+
+export function somaliPhrase(text: string): SomaliPhrase | undefined {
+  return SOMALI_PHRASES[strip(text)];
+}
+
+export interface BrokenWord { word: string; mean: string; say: string }
+
+/** Word-by-word breakdown of a Somali phrase; null when a word isn't in the list. */
+export function somaliBreakdown(text: string, en: boolean): BrokenWord[] | null {
+  const words = strip(text).split(' ').filter(Boolean);
+  if (!words.length || words.length > 8) return null;
+  const out: BrokenWord[] = [];
+  for (const w of words) {
+    const e = SOMALI_WORDS[w];
+    if (!e) return null;
+    out.push({ word: w, mean: en ? e.mean : e.meanFr, say: e.say });
+  }
+  return out;
+}
+
+/** English -> the Somali phrase that says it. */
+export function somaliFor(english: string): string | undefined {
+  const bare = (s: string) => strip(s).replace(/^(the|a|an) /, '');
+  const t = bare(english);
+  for (const [sw, p] of Object.entries(SOMALI_PHRASES)) if (bare(p.mean) === t) return sw;
+  for (const [sw, w] of Object.entries(SOMALI_WORDS)) if (w.mean.split(/,|;| \(/).some(m => bare(m) === t)) return sw;
+  return undefined;
+}

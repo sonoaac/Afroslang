@@ -1,0 +1,25 @@
+# Somali dictionary check (12/16)
+
+Every Somali word in the new course is checked with `sodict.py` (scratchpad) against full texts on archive.org:
+- **Larajasse 1897**, Somali-English and English-Somali dictionary (cu31924026888820), old spelling
+- **Kirk 1905**, A grammar of the Somali language (grammarofsomalil00kirkuoft) + Notes on the Somali language
+- **Sampson**, Practical grammar (practicalgramma00sampgoog)
+- **ERIC ED036423**, a Peace Corps / FSI Somali course
+- **Modern Somali spelling**: a Somali phrasebook (SomaliPhrasebook) and the 2016 novel *Ilmada Ilmaha*
+
+The checker folds old spellings to the modern Latin script (kh->h, x->h, dh->d, c dropped, w->u, y->i, doubles collapsed), so
+Larajasse's "dhawow", "bidih" and "korrah" count as hits. It also reports which words appear in the modern texts.
+
+## Stage 1 (so1.json: 156 words, 54 phrases)
+- Found: 147 of 156 (131 also in the modern texts).
+- Changed after the check:
+  - basket "dambiil" -> **kolay**: Larajasse has "kolai = basket", and the phrasebook has "kubbadda kolayga" (basketball).
+  - ball "kubad" -> **kubbad**: the phrasebook spelling.
+- Not found as written. Each one is an inflected form, or a loan from Arabic:
+  - assalaamu / calaykum / wacalaykum: Arabic greeting; Kirk writes "Salam aleikum".
+  - alxamdulillaah: Arabic; the novel has "Alxamdu…".
+  - suuqu, qorraxdu, reerku: subject forms of suuq, qorrax, reer, which are all found.
+  - shaahan: shaah (found) + "-an" = this.
+- Found in old spelling only (the modern sources are short): salaam, dhawoow, shid, dami, leexo, agtiisa, tagay, taqaannaa,
+  eedo, tagayaa, hodan.
+- Every line still needs native review (especially the focus words baa / ayaa / waa and the verb endings).
