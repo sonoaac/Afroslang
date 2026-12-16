@@ -39,6 +39,11 @@ PATCHES = [
      "            (acacia if random.random() < 0.5 else palm)(p, random.uniform(0.8, 1.0))"),
     # a sandy field instead of the red yam mounds
     ("'mound': mat('Mound', '#9c4e2b', vary=0.1, scale=3),", "'mound': mat('Mound', '#cfae74', vary=0.1, scale=3),"),
+    # the school compound: a white-washed wall with a blue top instead of red mud
+    ("box((p.x, p.y, h / 2), (sx, sy, h), mat('CompoundWall', '#c27a4b'), bv=0.04)",
+     "box((p.x, p.y, h / 2), (sx, sy, h), mat('CompoundWall', '#eeeae0'), bv=0.04)"),
+    ("'mudDark': tex_mat('MudDark', 'adobe', ['#94603e', '#7a4c31'], bump=0.3),",
+     "'mudDark': tex_mat('MudDark', 'adobe', ['#3f7fbf', '#2f6aa8'], bump=0.1),"),
     # the Somali pictures + place ids
     ("'ground': '/world/igbo/ground.webp'", "'ground': '/world/somali/ground.webp'"),
     ("f'/world/igbo/place_{pid}.webp'", "f'/world/somali/place_{pid}.webp'"),
