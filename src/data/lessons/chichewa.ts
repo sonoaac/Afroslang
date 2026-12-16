@@ -24231,6 +24231,7928 @@ export const chichewaLessons: Lesson[] = [
     ]
   },
   // <<< stage-3
+  // >>> stage-4 (art/lessons/chichewa_stage4.py)
+  {
+    "id": "ny-k4a-1",
+    "stageId": "chichewa-stage-4",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Mayi Phiri's shop: what is for sale",
+    "titleFr": "La boutique de Mayi Phiri : ce qui est à vendre",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k4a1-q1",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Chonde, ndipatseni sopo.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Chonde, ndipatseni sopo. »",
+        "correctAnswer": "Give the soap",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le savon",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "\"Sopo\" = soap.",
+        "explainFr": "« Sopo » = savon.",
+        "act": {
+          "scene": "shop",
+          "line": "Chonde, ndipatseni sopo.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k4a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Sopo\" mean?",
+        "questionFr": "Que veut dire « Sopo » ?",
+        "correctAnswer": "Soap",
+        "options": [
+          "Rice",
+          "Soap",
+          "Sugar",
+          "Bread"
+        ],
+        "correctAnswerFr": "Savon",
+        "optionsFr": [
+          "Riz",
+          "Savon",
+          "Sucre",
+          "Pain"
+        ],
+        "explain": "\"Sopo\" = Soap.",
+        "explainFr": "« Sopo » = Savon."
+      },
+      {
+        "id": "ny-k4a1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Buledi\" mean?",
+        "questionFr": "Que veut dire « Buledi » ?",
+        "correctAnswer": "Bread",
+        "options": [
+          "Bread",
+          "Rice",
+          "Eggs",
+          "Soap"
+        ],
+        "correctAnswerFr": "Pain",
+        "optionsFr": [
+          "Pain",
+          "Riz",
+          "Œufs",
+          "Savon"
+        ],
+        "explain": "\"Buledi\" = Bread.",
+        "explainFr": "« Buledi » = Pain."
+      },
+      {
+        "id": "ny-k4a1-q4",
+        "type": "multiple-choice",
+        "question": "Do what Kondwani asks: \"Ndipatseni buledi.\"",
+        "questionFr": "Fais ce que demande Kondwani : « Ndipatseni buledi. »",
+        "correctAnswer": "Give the bread",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le pain",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"Buledi\" = bread.",
+        "explainFr": "« Buledi » = pain.",
+        "act": {
+          "scene": "shop",
+          "line": "Ndipatseni buledi.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ny-k4a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Mazira\" mean?",
+        "questionFr": "Que veut dire « Mazira » ?",
+        "correctAnswer": "Eggs",
+        "options": [
+          "Oil",
+          "Bread",
+          "Rice",
+          "Eggs"
+        ],
+        "correctAnswerFr": "Œufs",
+        "optionsFr": [
+          "Huile",
+          "Pain",
+          "Riz",
+          "Œufs"
+        ],
+        "explain": "\"Dzira\" = one egg, \"mazira\" = eggs.",
+        "explainFr": "« Dzira » = un œuf, « mazira » = des œufs."
+      },
+      {
+        "id": "ny-k4a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mafuta\" mean?",
+        "questionFr": "Que veut dire « Mafuta » ?",
+        "correctAnswer": "Oil",
+        "options": [
+          "Eggs",
+          "Soap",
+          "Oil",
+          "Seller"
+        ],
+        "correctAnswerFr": "Huile",
+        "optionsFr": [
+          "Œufs",
+          "Savon",
+          "Huile",
+          "Vendeur"
+        ],
+        "explain": "\"Mafuta\" = cooking oil.",
+        "explainFr": "« Mafuta » = huile de cuisine."
+      },
+      {
+        "id": "ny-k4a1-q7",
+        "type": "multiple-choice",
+        "question": "Do what Agogo Banda asks: \"Ndikufuna mazira.\"",
+        "questionFr": "Fais ce que demande Agogo Banda : « Ndikufuna mazira. »",
+        "correctAnswer": "Give the eggs",
+        "options": [
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil",
+          "Give the rice"
+        ],
+        "correctAnswerFr": "Donne les œufs",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le riz"
+        ],
+        "explain": "\"Mazira\" = eggs.",
+        "explainFr": "« Mazira » = œufs.",
+        "act": {
+          "scene": "shop",
+          "line": "Ndikufuna mazira.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ny-k4a1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Mpunga\" mean?",
+        "questionFr": "Que veut dire « Mpunga » ?",
+        "correctAnswer": "Rice",
+        "options": [
+          "Soap",
+          "Bread",
+          "Rice",
+          "Oil"
+        ],
+        "correctAnswerFr": "Riz",
+        "optionsFr": [
+          "Savon",
+          "Pain",
+          "Riz",
+          "Huile"
+        ],
+        "explain": "\"Mpunga\" = Rice.",
+        "explainFr": "« Mpunga » = Riz."
+      },
+      {
+        "id": "ny-k4a1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Shuga\" mean?",
+        "questionFr": "Que veut dire « Shuga » ?",
+        "correctAnswer": "Sugar",
+        "options": [
+          "Oil",
+          "Eggs",
+          "Sugar",
+          "Rice"
+        ],
+        "correctAnswerFr": "Sucre",
+        "optionsFr": [
+          "Huile",
+          "Œufs",
+          "Sucre",
+          "Riz"
+        ],
+        "explain": "\"Shuga\" = Sugar.",
+        "explainFr": "« Shuga » = Sucre."
+      },
+      {
+        "id": "ny-k4a1-q10",
+        "type": "multiple-choice",
+        "question": "Do what Agogo Banda asks: \"Ndipatseni mafuta, mwana wanga.\"",
+        "questionFr": "Fais ce que demande Agogo Banda : « Ndipatseni mafuta, mwana wanga. »",
+        "correctAnswer": "Give the oil",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the oil",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne l'huile",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le sucre"
+        ],
+        "explain": "\"Mafuta\" = oil.",
+        "explainFr": "« Mafuta » = huile.",
+        "act": {
+          "scene": "shop",
+          "line": "Ndipatseni mafuta, mwana wanga.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ny-k4a1-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Wogulitsa\" mean?",
+        "questionFr": "Que veut dire « Wogulitsa » ?",
+        "correctAnswer": "Seller",
+        "options": [
+          "Bread",
+          "Seller",
+          "Rice",
+          "Soap"
+        ],
+        "correctAnswerFr": "Vendeur",
+        "optionsFr": [
+          "Pain",
+          "Vendeur",
+          "Riz",
+          "Savon"
+        ],
+        "explain": "\"Wogulitsa\" = seller: from kugulitsa = to sell.",
+        "explainFr": "« Wogulitsa » = vendeur : de kugulitsa = vendre."
+      },
+      {
+        "id": "ny-k4a1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rice\" in Chichewa?",
+        "questionFr": "Comment dit-on « Riz » en chichewa ?",
+        "correctAnswer": "Mpunga",
+        "options": [
+          "Buledi",
+          "Wogulitsa",
+          "Mpunga",
+          "Mafuta"
+        ],
+        "explain": "\"Mpunga\" = Rice.",
+        "explainFr": "« Mpunga » = Riz."
+      },
+      {
+        "id": "ny-k4a1-q13",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Kodi mpunga ulipo? Ndipatseni.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Kodi mpunga ulipo? Ndipatseni. »",
+        "correctAnswer": "Give the rice",
+        "options": [
+          "Give the bread",
+          "Give the oil",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le riz",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne l'huile",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"Kodi mpunga ulipo?\" = is there rice? \"Ndipatseni\" = give me.",
+        "explainFr": "« Kodi mpunga ulipo ? » = il y a du riz ? « Ndipatseni » = donnez-moi.",
+        "act": {
+          "scene": "shop",
+          "line": "Kodi mpunga ulipo? Ndipatseni.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k4a1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Soap\" in Chichewa?",
+        "questionFr": "Comment dit-on « Savon » en chichewa ?",
+        "correctAnswer": "Sopo",
+        "options": [
+          "Wogulitsa",
+          "Shuga",
+          "Mafuta",
+          "Sopo"
+        ],
+        "explain": "\"Sopo\" = Soap.",
+        "explainFr": "« Sopo » = Savon."
+      },
+      {
+        "id": "ny-k4a1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sugar\" in Chichewa?",
+        "questionFr": "Comment dit-on « Sucre » en chichewa ?",
+        "correctAnswer": "Shuga",
+        "options": [
+          "Sopo",
+          "Mafuta",
+          "Mpunga",
+          "Shuga"
+        ],
+        "explain": "\"Shuga\" = Sugar.",
+        "explainFr": "« Shuga » = Sucre."
+      },
+      {
+        "id": "ny-k4a1-q16",
+        "type": "multiple-choice",
+        "question": "Do what Kondwani asks: \"Ndipatseni shuga pang'ono.\"",
+        "questionFr": "Fais ce que demande Kondwani : « Ndipatseni shuga pang'ono. »",
+        "correctAnswer": "Give the sugar",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le sucre",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"Shuga\" = sugar, \"pang'ono\" = a little.",
+        "explainFr": "« Shuga » = sucre, « pang'ono » = un peu.",
+        "act": {
+          "scene": "shop",
+          "line": "Ndipatseni shuga pang'ono.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ny-k4a1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bread\" in Chichewa?",
+        "questionFr": "Comment dit-on « Pain » en chichewa ?",
+        "correctAnswer": "Buledi",
+        "options": [
+          "Shuga",
+          "Sopo",
+          "Buledi",
+          "Mafuta"
+        ],
+        "explain": "\"Buledi\" = Bread.",
+        "explainFr": "« Buledi » = Pain."
+      },
+      {
+        "id": "ny-k4a1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eggs\" in Chichewa?",
+        "questionFr": "Comment dit-on « Œufs » en chichewa ?",
+        "correctAnswer": "Mazira",
+        "options": [
+          "Mpunga",
+          "Sopo",
+          "Mazira",
+          "Buledi"
+        ],
+        "explain": "\"Dzira\" = one egg, \"mazira\" = eggs.",
+        "explainFr": "« Dzira » = un œuf, « mazira » = des œufs."
+      },
+      {
+        "id": "ny-k4a1-q19",
+        "type": "multiple-choice",
+        "question": "Mayi Phiri says \"Ndinu wogulitsa wabwino!\" What are you?",
+        "questionFr": "Mayi Phiri dit « Ndinu wogulitsa wabwino ! » Que es-tu ?",
+        "correctAnswer": "A good seller",
+        "options": [
+          "A good seller",
+          "A good cook",
+          "A teacher",
+          "A drummer"
+        ],
+        "correctAnswerFr": "Un bon vendeur",
+        "optionsFr": [
+          "Un bon vendeur",
+          "Un bon cuisinier",
+          "Un enseignant",
+          "Un tambourineur"
+        ]
+      },
+      {
+        "id": "ny-k4a1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Oil\" in Chichewa?",
+        "questionFr": "Comment dit-on « Huile » en chichewa ?",
+        "correctAnswer": "Mafuta",
+        "options": [
+          "Wogulitsa",
+          "Buledi",
+          "Mafuta",
+          "Shuga"
+        ],
+        "explain": "\"Mafuta\" = cooking oil.",
+        "explainFr": "« Mafuta » = huile de cuisine."
+      }
+    ]
+  },
+  {
+    "id": "ny-k4a-2",
+    "stageId": "chichewa-stage-4",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Yofiira, yoyera, yakuda: colours",
+    "titleFr": "Yofiira, yoyera, yakuda : les couleurs",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k4a2-q1",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Ndipatseni kapu yofiira.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Ndipatseni kapu yofiira. »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Kapu yofiira\" = the red cup: the colour comes after.",
+        "explainFr": "« Kapu yofiira » = la tasse rouge : la couleur vient après.",
+        "act": {
+          "scene": "shop",
+          "line": "Ndipatseni kapu yofiira.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k4a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Yofiira\" mean?",
+        "questionFr": "Que veut dire « Yofiira » ?",
+        "correctAnswer": "Red",
+        "options": [
+          "Cup",
+          "Red",
+          "White",
+          "Yellow"
+        ],
+        "correctAnswerFr": "Rouge",
+        "optionsFr": [
+          "Tasse",
+          "Rouge",
+          "Blanc",
+          "Jaune"
+        ],
+        "explain": "The colour comes after the thing and agrees with it: \"kapu yofiira\" = a red cup.",
+        "explainFr": "La couleur vient après la chose et s'accorde : « kapu yofiira » = une tasse rouge."
+      },
+      {
+        "id": "ny-k4a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Yoyera\" mean?",
+        "questionFr": "Que veut dire « Yoyera » ?",
+        "correctAnswer": "White",
+        "options": [
+          "Red",
+          "Cup",
+          "White",
+          "Green"
+        ],
+        "correctAnswerFr": "Blanc",
+        "optionsFr": [
+          "Rouge",
+          "Tasse",
+          "Blanc",
+          "Vert"
+        ],
+        "explain": "\"Yoyera\" = White.",
+        "explainFr": "« Yoyera » = Blanc."
+      },
+      {
+        "id": "ny-k4a2-q4",
+        "type": "multiple-choice",
+        "question": "Do what Agogo Banda asks: \"Ndikufuna kapu yoyera.\"",
+        "questionFr": "Fais ce que demande Agogo Banda : « Ndikufuna kapu yoyera. »",
+        "correctAnswer": "Give the white cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse blanche",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Yoyera\" = white.",
+        "explainFr": "« Yoyera » = blanc.",
+        "act": {
+          "scene": "shop",
+          "line": "Ndikufuna kapu yoyera.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ny-k4a2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Yakuda\" mean?",
+        "questionFr": "Que veut dire « Yakuda » ?",
+        "correctAnswer": "Black",
+        "options": [
+          "Yellow",
+          "Cup",
+          "Black",
+          "Green"
+        ],
+        "correctAnswerFr": "Noir",
+        "optionsFr": [
+          "Jaune",
+          "Tasse",
+          "Noir",
+          "Vert"
+        ],
+        "explain": "\"Yakuda\" = Black.",
+        "explainFr": "« Yakuda » = Noir."
+      },
+      {
+        "id": "ny-k4a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Yachikasu\" mean?",
+        "questionFr": "Que veut dire « Yachikasu » ?",
+        "correctAnswer": "Yellow",
+        "options": [
+          "Yellow",
+          "Red",
+          "White",
+          "Black"
+        ],
+        "correctAnswerFr": "Jaune",
+        "optionsFr": [
+          "Jaune",
+          "Rouge",
+          "Blanc",
+          "Noir"
+        ],
+        "explain": "\"Yachikasu\" = Yellow.",
+        "explainFr": "« Yachikasu » = Jaune."
+      },
+      {
+        "id": "ny-k4a2-q7",
+        "type": "multiple-choice",
+        "question": "Do what Kondwani asks: \"Kapu yakuda, chonde.\"",
+        "questionFr": "Fais ce que demande Kondwani : « Kapu yakuda, chonde. »",
+        "correctAnswer": "Give the black cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse noire",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Yakuda\" = black.",
+        "explainFr": "« Yakuda » = noir.",
+        "act": {
+          "scene": "shop",
+          "line": "Kapu yakuda, chonde.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ny-k4a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Yobiriwira\" mean?",
+        "questionFr": "Que veut dire « Yobiriwira » ?",
+        "correctAnswer": "Green",
+        "options": [
+          "Green",
+          "Black",
+          "White",
+          "Cup"
+        ],
+        "correctAnswerFr": "Vert",
+        "optionsFr": [
+          "Vert",
+          "Noir",
+          "Blanc",
+          "Tasse"
+        ],
+        "explain": "\"Yobiriwira\" = Green.",
+        "explainFr": "« Yobiriwira » = Vert."
+      },
+      {
+        "id": "ny-k4a2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Kapu\" mean?",
+        "questionFr": "Que veut dire « Kapu » ?",
+        "correctAnswer": "Cup",
+        "options": [
+          "Green",
+          "Black",
+          "Yellow",
+          "Cup"
+        ],
+        "correctAnswerFr": "Tasse",
+        "optionsFr": [
+          "Vert",
+          "Noir",
+          "Jaune",
+          "Tasse"
+        ],
+        "explain": "\"Kapu\" = Cup.",
+        "explainFr": "« Kapu » = Tasse."
+      },
+      {
+        "id": "ny-k4a2-q10",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Ndipatseni kapu yachikasu.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Ndipatseni kapu yachikasu. »",
+        "correctAnswer": "Give the yellow cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse jaune",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Yachikasu\" = yellow.",
+        "explainFr": "« Yachikasu » = jaune.",
+        "act": {
+          "scene": "shop",
+          "line": "Ndipatseni kapu yachikasu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k4a2-q11",
+        "type": "type-answer",
+        "question": "Type \"Red\" in Chichewa",
+        "questionFr": "Écris « Rouge » en chichewa",
+        "correctAnswer": "Yofiira",
+        "explain": "The colour comes after the thing and agrees with it: \"kapu yofiira\" = a red cup.",
+        "explainFr": "La couleur vient après la chose et s'accorde : « kapu yofiira » = une tasse rouge."
+      },
+      {
+        "id": "ny-k4a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yellow\" in Chichewa?",
+        "questionFr": "Comment dit-on « Jaune » en chichewa ?",
+        "correctAnswer": "Yachikasu",
+        "options": [
+          "Kapu",
+          "Yoyera",
+          "Yobiriwira",
+          "Yachikasu"
+        ],
+        "explain": "\"Yachikasu\" = Yellow.",
+        "explainFr": "« Yachikasu » = Jaune."
+      },
+      {
+        "id": "ny-k4a2-q13",
+        "type": "multiple-choice",
+        "question": "Malawi's flag has black, red and green stripes and a red rising sun. Which word is red?",
+        "questionFr": "Le drapeau du Malawi a des bandes noire, rouge et verte et un soleil levant rouge. Quel mot veut dire rouge ?",
+        "correctAnswer": "Yofiira",
+        "options": [
+          "Yofiira",
+          "Yoyera",
+          "Yachikasu",
+          "Yakuda"
+        ],
+        "explain": "The rising sun on the black stripe stands for the dawn of hope and freedom for Africa.",
+        "explainFr": "Le soleil levant sur la bande noire représente l'aube de l'espoir et de la liberté pour l'Afrique."
+      },
+      {
+        "id": "ny-k4a2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Green\" in Chichewa?",
+        "questionFr": "Comment dit-on « Vert » en chichewa ?",
+        "correctAnswer": "Yobiriwira",
+        "options": [
+          "Yachikasu",
+          "Yakuda",
+          "Kapu",
+          "Yobiriwira"
+        ],
+        "explain": "\"Yobiriwira\" = Green.",
+        "explainFr": "« Yobiriwira » = Vert."
+      },
+      {
+        "id": "ny-k4a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Black\" in Chichewa?",
+        "questionFr": "Comment dit-on « Noir » en chichewa ?",
+        "correctAnswer": "Yakuda",
+        "options": [
+          "Kapu",
+          "Yachikasu",
+          "Yoyera",
+          "Yakuda"
+        ],
+        "explain": "\"Yakuda\" = Black.",
+        "explainFr": "« Yakuda » = Noir."
+      },
+      {
+        "id": "ny-k4a2-q16",
+        "type": "multiple-choice",
+        "question": "Do what Agogo Banda asks: \"Kapu yofiira, osati yoyera.\"",
+        "questionFr": "Fais ce que demande Agogo Banda : « Kapu yofiira, osati yoyera. »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Osati\" = not: the red one, not the white one.",
+        "explainFr": "« Osati » = pas : la rouge, pas la blanche.",
+        "act": {
+          "scene": "shop",
+          "line": "Kapu yofiira, osati yoyera.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ny-k4a2-q17",
+        "type": "type-answer",
+        "question": "Type \"White\" in Chichewa",
+        "questionFr": "Écris « Blanc » en chichewa",
+        "correctAnswer": "Yoyera",
+        "explain": "\"Yoyera\" = White.",
+        "explainFr": "« Yoyera » = Blanc."
+      },
+      {
+        "id": "ny-k4a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cup\" in Chichewa?",
+        "questionFr": "Comment dit-on « Tasse » en chichewa ?",
+        "correctAnswer": "Kapu",
+        "options": [
+          "Yakuda",
+          "Yobiriwira",
+          "Yachikasu",
+          "Kapu"
+        ],
+        "explain": "\"Kapu\" = Cup.",
+        "explainFr": "« Kapu » = Tasse."
+      },
+      {
+        "id": "ny-k4a2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Red\" in Chichewa?",
+        "questionFr": "Comment dit-on « Rouge » en chichewa ?",
+        "correctAnswer": "Yofiira",
+        "options": [
+          "Yobiriwira",
+          "Kapu",
+          "Yofiira",
+          "Yachikasu"
+        ],
+        "explain": "The colour comes after the thing and agrees with it: \"kapu yofiira\" = a red cup.",
+        "explainFr": "La couleur vient après la chose et s'accorde : « kapu yofiira » = une tasse rouge."
+      },
+      {
+        "id": "ny-k4a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"White\" in Chichewa?",
+        "questionFr": "Comment dit-on « Blanc » en chichewa ?",
+        "correctAnswer": "Yoyera",
+        "options": [
+          "Yakuda",
+          "Kapu",
+          "Yofiira",
+          "Yoyera"
+        ],
+        "explain": "\"Yoyera\" = White.",
+        "explainFr": "« Yoyera » = Blanc."
+      }
+    ]
+  },
+  {
+    "id": "ny-k4a-3",
+    "stageId": "chichewa-stage-4",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Kwacha: paying in kwacha",
+    "titleFr": "Kwacha : payer en kwacha",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k4a3-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Kwacha\" mean?",
+        "questionFr": "Que veut dire « Kwacha » ?",
+        "correctAnswer": "Kwacha, the money of Malawi",
+        "options": [
+          "Kwacha, the money of Malawi",
+          "Pay (polite)",
+          "Give me the change",
+          "Fifty"
+        ],
+        "correctAnswerFr": "Kwacha, la monnaie du Malawi",
+        "optionsFr": [
+          "Kwacha, la monnaie du Malawi",
+          "Payez",
+          "Rendez-moi la monnaie",
+          "Cinquante"
+        ],
+        "explain": "\"Kwacha\" = the money of Malawi; the word also means dawn. Prices are written K: K30 = kwacha makumi atatu.",
+        "explainFr": "« Kwacha » = la monnaie du Malawi ; le mot veut aussi dire l'aube. Les prix s'écrivent K : K30 = kwacha makumi atatu."
+      },
+      {
+        "id": "ny-k4a3-q2",
+        "type": "multiple-choice",
+        "question": "Agogo Banda brought things for the shop and says: \"Kwacha makumi awiri.\" Pay with K10 notes.",
+        "questionFr": "Agogo Banda a livré la boutique et dit : « Kwacha makumi awiri. » Paie avec des billets de 10 K.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "\"Kwacha makumi awiri\" = twenty kwacha: two K10 notes.",
+        "explainFr": "« Kwacha makumi awiri » = vingt kwacha : deux billets de 10.",
+        "act": {
+          "scene": "shop",
+          "line": "Kwacha makumi awiri.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ny-k4a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Makumi atatu\" mean?",
+        "questionFr": "Que veut dire « Makumi atatu » ?",
+        "correctAnswer": "Thirty",
+        "options": [
+          "Pay (polite)",
+          "Thirty",
+          "Kwacha, the money of Malawi",
+          "Fifty"
+        ],
+        "correctAnswerFr": "Trente",
+        "optionsFr": [
+          "Payez",
+          "Trente",
+          "Kwacha, la monnaie du Malawi",
+          "Cinquante"
+        ],
+        "explain": "\"Makumi atatu\" = Thirty.",
+        "explainFr": "« Makumi atatu » = Trente."
+      },
+      {
+        "id": "ny-k4a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Makumi anayi\" mean?",
+        "questionFr": "Que veut dire « Makumi anayi » ?",
+        "correctAnswer": "Forty",
+        "options": [
+          "Pay (polite)",
+          "Forty",
+          "Thirty",
+          "Fifty"
+        ],
+        "correctAnswerFr": "Quarante",
+        "optionsFr": [
+          "Payez",
+          "Quarante",
+          "Trente",
+          "Cinquante"
+        ],
+        "explain": "\"Makumi anayi\" = Forty.",
+        "explainFr": "« Makumi anayi » = Quarante."
+      },
+      {
+        "id": "ny-k4a3-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Makumi asanu\" mean?",
+        "questionFr": "Que veut dire « Makumi asanu » ?",
+        "correctAnswer": "Fifty",
+        "options": [
+          "Fifty",
+          "Kwacha, the money of Malawi",
+          "Pay (polite)",
+          "Thirty"
+        ],
+        "correctAnswerFr": "Cinquante",
+        "optionsFr": [
+          "Cinquante",
+          "Kwacha, la monnaie du Malawi",
+          "Payez",
+          "Trente"
+        ],
+        "explain": "\"Makumi asanu\" = Fifty.",
+        "explainFr": "« Makumi asanu » = Cinquante."
+      },
+      {
+        "id": "ny-k4a3-q6",
+        "type": "multiple-choice",
+        "question": "Chikondi brought things for the shop and says: \"Lipirani kwacha makumi atatu.\" Pay with K10 notes.",
+        "questionFr": "Chikondi a livré la boutique et dit : « Lipirani kwacha makumi atatu. » Paie avec des billets de 10 K.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "\"Makumi atatu\" = thirty.",
+        "explainFr": "« Makumi atatu » = trente.",
+        "act": {
+          "scene": "shop",
+          "line": "Lipirani kwacha makumi atatu.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ny-k4a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Lipirani\" mean?",
+        "questionFr": "Que veut dire « Lipirani » ?",
+        "correctAnswer": "Pay (polite)",
+        "options": [
+          "Give me the change",
+          "Forty",
+          "Thirty",
+          "Pay (polite)"
+        ],
+        "correctAnswerFr": "Payez",
+        "optionsFr": [
+          "Rendez-moi la monnaie",
+          "Quarante",
+          "Trente",
+          "Payez"
+        ],
+        "explain": "\"Lipirani\" = Pay (polite).",
+        "explainFr": "« Lipirani » = Payez."
+      },
+      {
+        "id": "ny-k4a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ndipatseni chenji\" mean?",
+        "questionFr": "Que veut dire « Ndipatseni chenji » ?",
+        "correctAnswer": "Give me the change",
+        "options": [
+          "Give me the change",
+          "Forty",
+          "Kwacha, the money of Malawi",
+          "Thirty"
+        ],
+        "correctAnswerFr": "Rendez-moi la monnaie",
+        "optionsFr": [
+          "Rendez-moi la monnaie",
+          "Quarante",
+          "Kwacha, la monnaie du Malawi",
+          "Trente"
+        ],
+        "explain": "\"Ndipatseni chenji\" = Give me the change.",
+        "explainFr": "« Ndipatseni chenji » = Rendez-moi la monnaie."
+      },
+      {
+        "id": "ny-k4a3-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pay (polite)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Payez » en chichewa ?",
+        "correctAnswer": "Lipirani",
+        "options": [
+          "Makumi asanu",
+          "Makumi anayi",
+          "Lipirani",
+          "Makumi atatu"
+        ],
+        "explain": "\"Lipirani\" = Pay (polite).",
+        "explainFr": "« Lipirani » = Payez."
+      },
+      {
+        "id": "ny-k4a3-q10",
+        "type": "multiple-choice",
+        "question": "Kondwani brought things for the shop and says: \"Zonse pamodzi kwacha makumi anayi.\" Pay with K10 notes.",
+        "questionFr": "Kondwani a livré la boutique et dit : « Zonse pamodzi kwacha makumi anayi. » Paie avec des billets de 10 K.",
+        "correctAnswer": "40",
+        "options": [
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "explain": "\"Zonse pamodzi\" = all together: forty kwacha.",
+        "explainFr": "« Zonse pamodzi » = le tout : quarante kwacha.",
+        "act": {
+          "scene": "shop",
+          "line": "Zonse pamodzi kwacha makumi anayi.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ny-k4a3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Kwacha, the money of Malawi\" in Chichewa?",
+        "questionFr": "Comment dit-on « Kwacha, la monnaie du Malawi » en chichewa ?",
+        "correctAnswer": "Kwacha",
+        "options": [
+          "Kwacha",
+          "Makumi atatu",
+          "Makumi asanu",
+          "Ndipatseni chenji"
+        ],
+        "explain": "\"Kwacha\" = the money of Malawi; the word also means dawn. Prices are written K: K30 = kwacha makumi atatu.",
+        "explainFr": "« Kwacha » = la monnaie du Malawi ; le mot veut aussi dire l'aube. Les prix s'écrivent K : K30 = kwacha makumi atatu."
+      },
+      {
+        "id": "ny-k4a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fifty\" in Chichewa?",
+        "questionFr": "Comment dit-on « Cinquante » en chichewa ?",
+        "correctAnswer": "Makumi asanu",
+        "options": [
+          "Makumi asanu",
+          "Makumi atatu",
+          "Ndipatseni chenji",
+          "Lipirani"
+        ],
+        "explain": "\"Makumi asanu\" = Fifty.",
+        "explainFr": "« Makumi asanu » = Cinquante."
+      },
+      {
+        "id": "ny-k4a3-q13",
+        "type": "type-answer",
+        "question": "Type \"Thirty\" in Chichewa",
+        "questionFr": "Écris « Trente » en chichewa",
+        "correctAnswer": "Makumi atatu",
+        "explain": "\"Makumi atatu\" = Thirty.",
+        "explainFr": "« Makumi atatu » = Trente."
+      },
+      {
+        "id": "ny-k4a3-q14",
+        "type": "multiple-choice",
+        "question": "Agogo Banda brought things for the shop and says: \"Kwacha makumi asanu.\" Pay with K10 notes.",
+        "questionFr": "Agogo Banda a livré la boutique et dit : « Kwacha makumi asanu. » Paie avec des billets de 10 K.",
+        "correctAnswer": "50",
+        "options": [
+          "40",
+          "50",
+          "60",
+          "70"
+        ],
+        "explain": "\"Makumi asanu\" = fifty.",
+        "explainFr": "« Makumi asanu » = cinquante.",
+        "act": {
+          "scene": "shop",
+          "line": "Kwacha makumi asanu.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ny-k4a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Forty\" in Chichewa?",
+        "questionFr": "Comment dit-on « Quarante » en chichewa ?",
+        "correctAnswer": "Makumi anayi",
+        "options": [
+          "Lipirani",
+          "Ndipatseni chenji",
+          "Makumi anayi",
+          "Makumi atatu"
+        ],
+        "explain": "\"Makumi anayi\" = Forty.",
+        "explainFr": "« Makumi anayi » = Quarante."
+      },
+      {
+        "id": "ny-k4a3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Give me the change\" in Chichewa?",
+        "questionFr": "Comment dit-on « Rendez-moi la monnaie » en chichewa ?",
+        "correctAnswer": "Ndipatseni chenji",
+        "options": [
+          "Lipirani",
+          "Makumi anayi",
+          "Ndipatseni chenji",
+          "Makumi atatu"
+        ],
+        "explain": "\"Ndipatseni chenji\" = Give me the change.",
+        "explainFr": "« Ndipatseni chenji » = Rendez-moi la monnaie."
+      },
+      {
+        "id": "ny-k4a3-q17",
+        "type": "multiple-choice",
+        "question": "You paid too much. What do you ask for?",
+        "questionFr": "Tu as trop payé. Que demandes-tu ?",
+        "correctAnswer": "Ndipatseni chenji",
+        "options": [
+          "Ndipatseni chenji",
+          "Ndipatseni sopo",
+          "Lipirani",
+          "Pitani bwino"
+        ],
+        "explain": "\"Chenji\" = change (the money back).",
+        "explainFr": "« Chenji » = la monnaie."
+      },
+      {
+        "id": "ny-k4a3-q18",
+        "type": "type-answer",
+        "question": "Type \"Kwacha, the money of Malawi\" in Chichewa",
+        "questionFr": "Écris « Kwacha, la monnaie du Malawi » en chichewa",
+        "correctAnswer": "Kwacha",
+        "explain": "\"Kwacha\" = the money of Malawi; the word also means dawn. Prices are written K: K30 = kwacha makumi atatu.",
+        "explainFr": "« Kwacha » = la monnaie du Malawi ; le mot veut aussi dire l'aube. Les prix s'écrivent K : K30 = kwacha makumi atatu."
+      },
+      {
+        "id": "ny-k4a3-q19",
+        "type": "type-answer",
+        "question": "Type \"Forty\" in Chichewa",
+        "questionFr": "Écris « Quarante » en chichewa",
+        "correctAnswer": "Makumi anayi",
+        "explain": "\"Makumi anayi\" = Forty.",
+        "explainFr": "« Makumi anayi » = Quarante."
+      },
+      {
+        "id": "ny-k4a3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thirty\" in Chichewa?",
+        "questionFr": "Comment dit-on « Trente » en chichewa ?",
+        "correctAnswer": "Makumi atatu",
+        "options": [
+          "Ndipatseni chenji",
+          "Makumi atatu",
+          "Lipirani",
+          "Makumi asanu"
+        ],
+        "explain": "\"Makumi atatu\" = Thirty.",
+        "explainFr": "« Makumi atatu » = Trente."
+      }
+    ]
+  },
+  {
+    "id": "ny-k4a-4",
+    "stageId": "chichewa-stage-4",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Pamwamba, mkati, pansi: on, in, under",
+    "titleFr": "Pamwamba, mkati, pansi : sur, dans, sous",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k4a4-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Pamwamba pa\" mean?",
+        "questionFr": "Que veut dire « Pamwamba pa » ?",
+        "correctAnswer": "On, on top of",
+        "options": [
+          "Basket",
+          "Under",
+          "Put",
+          "On, on top of"
+        ],
+        "correctAnswerFr": "Sur",
+        "optionsFr": [
+          "Panier",
+          "Sous",
+          "Mets",
+          "Sur"
+        ],
+        "explain": "\"Pamwamba pa\" = On, on top of.",
+        "explainFr": "« Pamwamba pa » = Sur."
+      },
+      {
+        "id": "ny-k4a4-q2",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Ika sopo pa tebulo.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Ika sopo pa tebulo. »",
+        "correctAnswer": "Put the soap on the table",
+        "options": [
+          "Put the soap on the table",
+          "Put the soap in the basket",
+          "Put the soap under the bench",
+          "Put the bread on the table"
+        ],
+        "correctAnswerFr": "Mets le savon sur la table",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets le savon dans le panier",
+          "Mets le savon sous le banc",
+          "Mets le pain sur la table"
+        ],
+        "explain": "\"Pa tebulo\" = on the table.",
+        "explainFr": "« Pa tebulo » = sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "Ika sopo pa tebulo.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ny-k4a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Mkati mwa\" mean?",
+        "questionFr": "Que veut dire « Mkati mwa » ?",
+        "correctAnswer": "In, inside",
+        "options": [
+          "In, inside",
+          "Under",
+          "Put",
+          "Bench"
+        ],
+        "correctAnswerFr": "Dans",
+        "optionsFr": [
+          "Dans",
+          "Sous",
+          "Mets",
+          "Banc"
+        ],
+        "explain": "\"Mkati mwa\" = In, inside.",
+        "explainFr": "« Mkati mwa » = Dans."
+      },
+      {
+        "id": "ny-k4a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Pansi pa\" mean?",
+        "questionFr": "Que veut dire « Pansi pa » ?",
+        "correctAnswer": "Under",
+        "options": [
+          "On, on top of",
+          "In, inside",
+          "Under",
+          "Basket"
+        ],
+        "correctAnswerFr": "Sous",
+        "optionsFr": [
+          "Sur",
+          "Dans",
+          "Sous",
+          "Panier"
+        ],
+        "explain": "\"Pansi pa\" = Under.",
+        "explainFr": "« Pansi pa » = Sous."
+      },
+      {
+        "id": "ny-k4a4-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Ika\" mean?",
+        "questionFr": "Que veut dire « Ika » ?",
+        "correctAnswer": "Put",
+        "options": [
+          "Bench",
+          "Put",
+          "On, on top of",
+          "In, inside"
+        ],
+        "correctAnswerFr": "Mets",
+        "optionsFr": [
+          "Banc",
+          "Mets",
+          "Sur",
+          "Dans"
+        ],
+        "explain": "\"Ika ... pa tebulo\" = put on the table, \"ika ... mu dengu\" = put in the basket, \"ika ... pansi pa benchi\" = put under the bench.",
+        "explainFr": "« Ika ... pa tebulo » = mets sur la table, « ika ... mu dengu » = mets dans le panier, « ika ... pansi pa benchi » = mets sous le banc."
+      },
+      {
+        "id": "ny-k4a4-q6",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Ika buledi mu dengu.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Ika buledi mu dengu. »",
+        "correctAnswer": "Put the bread in the basket",
+        "options": [
+          "Put the bread on the table",
+          "Put the bread in the basket",
+          "Put the bread under the bench",
+          "Put the eggs in the basket"
+        ],
+        "correctAnswerFr": "Mets le pain dans le panier",
+        "optionsFr": [
+          "Mets le pain sur la table",
+          "Mets le pain dans le panier",
+          "Mets le pain sous le banc",
+          "Mets les œufs dans le panier"
+        ],
+        "explain": "\"Mu dengu\" = in the basket.",
+        "explainFr": "« Mu dengu » = dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Ika buledi mu dengu.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ny-k4a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Dengu\" mean?",
+        "questionFr": "Que veut dire « Dengu » ?",
+        "correctAnswer": "Basket",
+        "options": [
+          "Basket",
+          "Under",
+          "On, on top of",
+          "Put"
+        ],
+        "correctAnswerFr": "Panier",
+        "optionsFr": [
+          "Panier",
+          "Sous",
+          "Sur",
+          "Mets"
+        ],
+        "explain": "\"Dengu\" = Basket.",
+        "explainFr": "« Dengu » = Panier."
+      },
+      {
+        "id": "ny-k4a4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Benchi\" mean?",
+        "questionFr": "Que veut dire « Benchi » ?",
+        "correctAnswer": "Bench",
+        "options": [
+          "Bench",
+          "In, inside",
+          "Put",
+          "On, on top of"
+        ],
+        "correctAnswerFr": "Banc",
+        "optionsFr": [
+          "Banc",
+          "Dans",
+          "Mets",
+          "Sur"
+        ],
+        "explain": "\"Benchi\" = Bench.",
+        "explainFr": "« Benchi » = Banc."
+      },
+      {
+        "id": "ny-k4a4-q9",
+        "type": "type-answer",
+        "question": "Type \"Under\" in Chichewa",
+        "questionFr": "Écris « Sous » en chichewa",
+        "correctAnswer": "Pansi pa",
+        "explain": "\"Pansi pa\" = Under.",
+        "explainFr": "« Pansi pa » = Sous."
+      },
+      {
+        "id": "ny-k4a4-q10",
+        "type": "multiple-choice",
+        "question": "Do what Agogo Banda says: \"Ika mafuta pansi pa benchi.\"",
+        "questionFr": "Fais ce que dit Agogo Banda : « Ika mafuta pansi pa benchi. »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the oil on the table",
+          "Put the oil in the basket",
+          "Put the oil under the bench",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets l'huile sur la table",
+          "Mets l'huile dans le panier",
+          "Mets l'huile sous le banc",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "\"Pansi pa benchi\" = under the bench.",
+        "explainFr": "« Pansi pa benchi » = sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Ika mafuta pansi pa benchi.",
+          "npc": "elder",
+          "put": true
+        }
+      },
+      {
+        "id": "ny-k4a4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Put\" in Chichewa?",
+        "questionFr": "Comment dit-on « Mets » en chichewa ?",
+        "correctAnswer": "Ika",
+        "options": [
+          "Mkati mwa",
+          "Ika",
+          "Pamwamba pa",
+          "Dengu"
+        ],
+        "explain": "\"Ika ... pa tebulo\" = put on the table, \"ika ... mu dengu\" = put in the basket, \"ika ... pansi pa benchi\" = put under the bench.",
+        "explainFr": "« Ika ... pa tebulo » = mets sur la table, « ika ... mu dengu » = mets dans le panier, « ika ... pansi pa benchi » = mets sous le banc."
+      },
+      {
+        "id": "ny-k4a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"On, on top of\" in Chichewa?",
+        "questionFr": "Comment dit-on « Sur » en chichewa ?",
+        "correctAnswer": "Pamwamba pa",
+        "options": [
+          "Pamwamba pa",
+          "Ika",
+          "Dengu",
+          "Mkati mwa"
+        ],
+        "explain": "\"Pamwamba pa\" = On, on top of.",
+        "explainFr": "« Pamwamba pa » = Sur."
+      },
+      {
+        "id": "ny-k4a4-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Basket\" in Chichewa?",
+        "questionFr": "Comment dit-on « Panier » en chichewa ?",
+        "correctAnswer": "Dengu",
+        "options": [
+          "Pamwamba pa",
+          "Mkati mwa",
+          "Pansi pa",
+          "Dengu"
+        ],
+        "explain": "\"Dengu\" = Basket.",
+        "explainFr": "« Dengu » = Panier."
+      },
+      {
+        "id": "ny-k4a4-q14",
+        "type": "multiple-choice",
+        "question": "Do what Kondwani says: \"Ika mazira pa tebulo, pang'onopang'ono!\"",
+        "questionFr": "Fais ce que dit Kondwani : « Ika mazira pa tebulo, pang'onopang'ono! »",
+        "correctAnswer": "Put the eggs on the table",
+        "options": [
+          "Put the eggs on the table",
+          "Put the eggs in the basket",
+          "Put the eggs under the bench",
+          "Put the sugar on the table"
+        ],
+        "correctAnswerFr": "Mets les œufs sur la table",
+        "optionsFr": [
+          "Mets les œufs sur la table",
+          "Mets les œufs dans le panier",
+          "Mets les œufs sous le banc",
+          "Mets le sucre sur la table"
+        ],
+        "explain": "Eggs on the table: slowly!",
+        "explainFr": "Les œufs sur la table : doucement !",
+        "act": {
+          "scene": "shop",
+          "line": "Ika mazira pa tebulo, pang'onopang'ono!",
+          "npc": "ugo",
+          "put": true
+        }
+      },
+      {
+        "id": "ny-k4a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Under\" in Chichewa?",
+        "questionFr": "Comment dit-on « Sous » en chichewa ?",
+        "correctAnswer": "Pansi pa",
+        "options": [
+          "Pansi pa",
+          "Ika",
+          "Pamwamba pa",
+          "Dengu"
+        ],
+        "explain": "\"Pansi pa\" = Under.",
+        "explainFr": "« Pansi pa » = Sous."
+      },
+      {
+        "id": "ny-k4a4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bench\" in Chichewa?",
+        "questionFr": "Comment dit-on « Banc » en chichewa ?",
+        "correctAnswer": "Benchi",
+        "options": [
+          "Pansi pa",
+          "Ika",
+          "Benchi",
+          "Pamwamba pa"
+        ],
+        "explain": "\"Benchi\" = Bench.",
+        "explainFr": "« Benchi » = Banc."
+      },
+      {
+        "id": "ny-k4a4-q17",
+        "type": "type-answer",
+        "question": "Type \"On, on top of\" in Chichewa",
+        "questionFr": "Écris « Sur » en chichewa",
+        "correctAnswer": "Pamwamba pa",
+        "explain": "\"Pamwamba pa\" = On, on top of.",
+        "explainFr": "« Pamwamba pa » = Sur."
+      },
+      {
+        "id": "ny-k4a4-q18",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Ika shuga mu dengu.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Ika shuga mu dengu. »",
+        "correctAnswer": "Put the sugar in the basket",
+        "options": [
+          "Put the soap in the basket",
+          "Put the sugar on the table",
+          "Put the sugar in the basket",
+          "Put the sugar under the bench"
+        ],
+        "correctAnswerFr": "Mets le sucre dans le panier",
+        "optionsFr": [
+          "Mets le savon dans le panier",
+          "Mets le sucre sur la table",
+          "Mets le sucre dans le panier",
+          "Mets le sucre sous le banc"
+        ],
+        "explain": "Sugar in the basket.",
+        "explainFr": "Le sucre dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Ika shuga mu dengu.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ny-k4a4-q19",
+        "type": "type-answer",
+        "question": "Type \"In, inside\" in Chichewa",
+        "questionFr": "Écris « Dans » en chichewa",
+        "correctAnswer": "Mkati mwa",
+        "explain": "\"Mkati mwa\" = In, inside.",
+        "explainFr": "« Mkati mwa » = Dans."
+      },
+      {
+        "id": "ny-k4a4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"In, inside\" in Chichewa?",
+        "questionFr": "Comment dit-on « Dans » en chichewa ?",
+        "correctAnswer": "Mkati mwa",
+        "options": [
+          "Mkati mwa",
+          "Benchi",
+          "Pamwamba pa",
+          "Ika"
+        ],
+        "explain": "\"Mkati mwa\" = In, inside.",
+        "explainFr": "« Mkati mwa » = Dans."
+      }
+    ]
+  },
+  {
+    "id": "ny-k4a-5",
+    "stageId": "chichewa-stage-4",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the shop chest",
+    "titleFr": "Révision : le coffre de la boutique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k4a5-q1",
+        "type": "multiple-choice",
+        "question": "Mayi Phiri says \"Ndinu wogulitsa wabwino!\" What are you?",
+        "questionFr": "Mayi Phiri dit « Ndinu wogulitsa wabwino ! » Que es-tu ?",
+        "correctAnswer": "A good seller",
+        "options": [
+          "A good seller",
+          "A good cook",
+          "A teacher",
+          "A drummer"
+        ],
+        "correctAnswerFr": "Un bon vendeur",
+        "optionsFr": [
+          "Un bon vendeur",
+          "Un bon cuisinier",
+          "Un enseignant",
+          "Un tambourineur"
+        ]
+      },
+      {
+        "id": "ny-k4a5-q2",
+        "type": "type-answer",
+        "question": "Type \"Under\" in Chichewa",
+        "questionFr": "Écris « Sous » en chichewa",
+        "correctAnswer": "Pansi pa",
+        "explain": "\"Pansi pa\" = Under.",
+        "explainFr": "« Pansi pa » = Sous."
+      },
+      {
+        "id": "ny-k4a5-q3",
+        "type": "multiple-choice",
+        "question": "Do what Kondwani asks: \"Ndipatseni shuga pang'ono.\"",
+        "questionFr": "Fais ce que demande Kondwani : « Ndipatseni shuga pang'ono. »",
+        "correctAnswer": "Give the sugar",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le sucre",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"Shuga\" = sugar, \"pang'ono\" = a little.",
+        "explainFr": "« Shuga » = sucre, « pang'ono » = un peu.",
+        "act": {
+          "scene": "shop",
+          "line": "Ndipatseni shuga pang'ono.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ny-k4a5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Yobiriwira\" mean?",
+        "questionFr": "Que veut dire « Yobiriwira » ?",
+        "correctAnswer": "Green",
+        "options": [
+          "Green",
+          "Black",
+          "White",
+          "Cup"
+        ],
+        "correctAnswerFr": "Vert",
+        "optionsFr": [
+          "Vert",
+          "Noir",
+          "Blanc",
+          "Tasse"
+        ],
+        "explain": "\"Yobiriwira\" = Green.",
+        "explainFr": "« Yobiriwira » = Vert."
+      },
+      {
+        "id": "ny-k4a5-q5",
+        "type": "multiple-choice",
+        "question": "Kondwani brought things for the shop and says: \"Zonse pamodzi kwacha makumi anayi.\" Pay with K10 notes.",
+        "questionFr": "Kondwani a livré la boutique et dit : « Zonse pamodzi kwacha makumi anayi. » Paie avec des billets de 10 K.",
+        "correctAnswer": "40",
+        "options": [
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "explain": "\"Zonse pamodzi\" = all together: forty kwacha.",
+        "explainFr": "« Zonse pamodzi » = le tout : quarante kwacha.",
+        "act": {
+          "scene": "shop",
+          "line": "Zonse pamodzi kwacha makumi anayi.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ny-k4a5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eggs\" in Chichewa?",
+        "questionFr": "Comment dit-on « Œufs » en chichewa ?",
+        "correctAnswer": "Mazira",
+        "options": [
+          "Mpunga",
+          "Sopo",
+          "Mazira",
+          "Buledi"
+        ],
+        "explain": "\"Dzira\" = one egg, \"mazira\" = eggs.",
+        "explainFr": "« Dzira » = un œuf, « mazira » = des œufs."
+      },
+      {
+        "id": "ny-k4a5-q7",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Ika shuga mu dengu.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Ika shuga mu dengu. »",
+        "correctAnswer": "Put the sugar in the basket",
+        "options": [
+          "Put the soap in the basket",
+          "Put the sugar on the table",
+          "Put the sugar in the basket",
+          "Put the sugar under the bench"
+        ],
+        "correctAnswerFr": "Mets le sucre dans le panier",
+        "optionsFr": [
+          "Mets le savon dans le panier",
+          "Mets le sucre sur la table",
+          "Mets le sucre dans le panier",
+          "Mets le sucre sous le banc"
+        ],
+        "explain": "Sugar in the basket.",
+        "explainFr": "Le sucre dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Ika shuga mu dengu.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ny-k4a5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cup\" in Chichewa?",
+        "questionFr": "Comment dit-on « Tasse » en chichewa ?",
+        "correctAnswer": "Kapu",
+        "options": [
+          "Yakuda",
+          "Yobiriwira",
+          "Yachikasu",
+          "Kapu"
+        ],
+        "explain": "\"Kapu\" = Cup.",
+        "explainFr": "« Kapu » = Tasse."
+      },
+      {
+        "id": "ny-k4a5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Pamwamba pa\" mean?",
+        "questionFr": "Que veut dire « Pamwamba pa » ?",
+        "correctAnswer": "On, on top of",
+        "options": [
+          "Basket",
+          "Under",
+          "Put",
+          "On, on top of"
+        ],
+        "correctAnswerFr": "Sur",
+        "optionsFr": [
+          "Panier",
+          "Sous",
+          "Mets",
+          "Sur"
+        ],
+        "explain": "\"Pamwamba pa\" = On, on top of.",
+        "explainFr": "« Pamwamba pa » = Sur."
+      },
+      {
+        "id": "ny-k4a5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bread\" in Chichewa?",
+        "questionFr": "Comment dit-on « Pain » en chichewa ?",
+        "correctAnswer": "Buledi",
+        "options": [
+          "Shuga",
+          "Sopo",
+          "Buledi",
+          "Mafuta"
+        ],
+        "explain": "\"Buledi\" = Bread.",
+        "explainFr": "« Buledi » = Pain."
+      },
+      {
+        "id": "ny-k4a5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Green\" in Chichewa?",
+        "questionFr": "Comment dit-on « Vert » en chichewa ?",
+        "correctAnswer": "Yobiriwira",
+        "options": [
+          "Yachikasu",
+          "Yakuda",
+          "Kapu",
+          "Yobiriwira"
+        ],
+        "explain": "\"Yobiriwira\" = Green.",
+        "explainFr": "« Yobiriwira » = Vert."
+      },
+      {
+        "id": "ny-k4a5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rice\" in Chichewa?",
+        "questionFr": "Comment dit-on « Riz » en chichewa ?",
+        "correctAnswer": "Mpunga",
+        "options": [
+          "Buledi",
+          "Wogulitsa",
+          "Mpunga",
+          "Mafuta"
+        ],
+        "explain": "\"Mpunga\" = Rice.",
+        "explainFr": "« Mpunga » = Riz."
+      },
+      {
+        "id": "ny-k4a5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Makumi asanu\" mean?",
+        "questionFr": "Que veut dire « Makumi asanu » ?",
+        "correctAnswer": "Fifty",
+        "options": [
+          "Fifty",
+          "Kwacha, the money of Malawi",
+          "Pay (polite)",
+          "Thirty"
+        ],
+        "correctAnswerFr": "Cinquante",
+        "optionsFr": [
+          "Cinquante",
+          "Kwacha, la monnaie du Malawi",
+          "Payez",
+          "Trente"
+        ],
+        "explain": "\"Makumi asanu\" = Fifty.",
+        "explainFr": "« Makumi asanu » = Cinquante."
+      },
+      {
+        "id": "ny-k4a5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pay (polite)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Payez » en chichewa ?",
+        "correctAnswer": "Lipirani",
+        "options": [
+          "Makumi asanu",
+          "Makumi anayi",
+          "Lipirani",
+          "Makumi atatu"
+        ],
+        "explain": "\"Lipirani\" = Pay (polite).",
+        "explainFr": "« Lipirani » = Payez."
+      },
+      {
+        "id": "ny-k4a5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Ndipatseni chenji\" mean?",
+        "questionFr": "Que veut dire « Ndipatseni chenji » ?",
+        "correctAnswer": "Give me the change",
+        "options": [
+          "Give me the change",
+          "Forty",
+          "Kwacha, the money of Malawi",
+          "Thirty"
+        ],
+        "correctAnswerFr": "Rendez-moi la monnaie",
+        "optionsFr": [
+          "Rendez-moi la monnaie",
+          "Quarante",
+          "Kwacha, la monnaie du Malawi",
+          "Trente"
+        ],
+        "explain": "\"Ndipatseni chenji\" = Give me the change.",
+        "explainFr": "« Ndipatseni chenji » = Rendez-moi la monnaie."
+      },
+      {
+        "id": "ny-k4a5-q16",
+        "type": "multiple-choice",
+        "question": "Do what Kondwani asks: \"Kapu yakuda, chonde.\"",
+        "questionFr": "Fais ce que demande Kondwani : « Kapu yakuda, chonde. »",
+        "correctAnswer": "Give the black cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse noire",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Yakuda\" = black.",
+        "explainFr": "« Yakuda » = noir.",
+        "act": {
+          "scene": "shop",
+          "line": "Kapu yakuda, chonde.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ny-k4a5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Put\" in Chichewa?",
+        "questionFr": "Comment dit-on « Mets » en chichewa ?",
+        "correctAnswer": "Ika",
+        "options": [
+          "Mkati mwa",
+          "Ika",
+          "Pamwamba pa",
+          "Dengu"
+        ],
+        "explain": "\"Ika ... pa tebulo\" = put on the table, \"ika ... mu dengu\" = put in the basket, \"ika ... pansi pa benchi\" = put under the bench.",
+        "explainFr": "« Ika ... pa tebulo » = mets sur la table, « ika ... mu dengu » = mets dans le panier, « ika ... pansi pa benchi » = mets sous le banc."
+      },
+      {
+        "id": "ny-k4a5-q18",
+        "type": "type-answer",
+        "question": "Type \"In, inside\" in Chichewa",
+        "questionFr": "Écris « Dans » en chichewa",
+        "correctAnswer": "Mkati mwa",
+        "explain": "\"Mkati mwa\" = In, inside.",
+        "explainFr": "« Mkati mwa » = Dans."
+      },
+      {
+        "id": "ny-k4a5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Forty\" in Chichewa?",
+        "questionFr": "Comment dit-on « Quarante » en chichewa ?",
+        "correctAnswer": "Makumi anayi",
+        "options": [
+          "Lipirani",
+          "Ndipatseni chenji",
+          "Makumi anayi",
+          "Makumi atatu"
+        ],
+        "explain": "\"Makumi anayi\" = Forty.",
+        "explainFr": "« Makumi anayi » = Quarante."
+      },
+      {
+        "id": "ny-k4a5-q20",
+        "type": "type-answer",
+        "question": "Type \"White\" in Chichewa",
+        "questionFr": "Écris « Blanc » en chichewa",
+        "correctAnswer": "Yoyera",
+        "explain": "\"Yoyera\" = White.",
+        "explainFr": "« Yoyera » = Blanc."
+      }
+    ]
+  },
+  {
+    "id": "ny-k4a-6",
+    "stageId": "chichewa-stage-4",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A day at the shop",
+    "titleFr": "Une journée à la boutique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k4a6-q1",
+        "type": "multiple-choice",
+        "question": "Mayi Phiri opens her shop: \"Moni! Bwerani mudzandithandize.\" What does she want?",
+        "questionFr": "Mayi Phiri ouvre sa boutique : « Moni ! Bwerani mudzandithandize. » Que veut-elle ?",
+        "correctAnswer": "Help",
+        "options": [
+          "Help",
+          "Money",
+          "Water",
+          "A song"
+        ],
+        "correctAnswerFr": "De l'aide",
+        "optionsFr": [
+          "De l'aide",
+          "De l'argent",
+          "De l'eau",
+          "Une chanson"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Moni! Bwerani mudzandithandize.",
+          "wave": true
+        }
+      },
+      {
+        "id": "ny-k4a6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rice\" in Chichewa?",
+        "questionFr": "Comment dit-on « Riz » en chichewa ?",
+        "correctAnswer": "Mpunga",
+        "options": [
+          "Buledi",
+          "Wogulitsa",
+          "Mpunga",
+          "Mafuta"
+        ],
+        "explain": "\"Mpunga\" = Rice.",
+        "explainFr": "« Mpunga » = Riz."
+      },
+      {
+        "id": "ny-k4a6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Yakuda\" mean?",
+        "questionFr": "Que veut dire « Yakuda » ?",
+        "correctAnswer": "Black",
+        "options": [
+          "Yellow",
+          "Cup",
+          "Black",
+          "Green"
+        ],
+        "correctAnswerFr": "Noir",
+        "optionsFr": [
+          "Jaune",
+          "Tasse",
+          "Noir",
+          "Vert"
+        ],
+        "explain": "\"Yakuda\" = Black.",
+        "explainFr": "« Yakuda » = Noir."
+      },
+      {
+        "id": "ny-k4a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Kondwani asks: \"Ndipatseni buledi ndi mazira... buledi choyamba.\"",
+        "questionFr": "Fais ce que demande Kondwani : « Ndipatseni buledi ndi mazira... buledi choyamba. »",
+        "correctAnswer": "Give the bread",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le pain",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "Bread first (\"choyamba\" = first).",
+        "explainFr": "Le pain d'abord (« choyamba » = d'abord).",
+        "act": {
+          "scene": "shop",
+          "line": "Ndipatseni buledi ndi mazira... buledi choyamba.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ny-k4a6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Red\" in Chichewa?",
+        "questionFr": "Comment dit-on « Rouge » en chichewa ?",
+        "correctAnswer": "Yofiira",
+        "options": [
+          "Yobiriwira",
+          "Kapu",
+          "Yofiira",
+          "Yachikasu"
+        ],
+        "explain": "The colour comes after the thing and agrees with it: \"kapu yofiira\" = a red cup.",
+        "explainFr": "La couleur vient après la chose et s'accorde : « kapu yofiira » = une tasse rouge."
+      },
+      {
+        "id": "ny-k4a6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Give me the change\" in Chichewa?",
+        "questionFr": "Comment dit-on « Rendez-moi la monnaie » en chichewa ?",
+        "correctAnswer": "Ndipatseni chenji",
+        "options": [
+          "Lipirani",
+          "Makumi anayi",
+          "Ndipatseni chenji",
+          "Makumi atatu"
+        ],
+        "explain": "\"Ndipatseni chenji\" = Give me the change.",
+        "explainFr": "« Ndipatseni chenji » = Rendez-moi la monnaie."
+      },
+      {
+        "id": "ny-k4a6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Agogo Banda asks: \"Kapu yachikasu.\"",
+        "questionFr": "Fais ce que demande Agogo Banda : « Kapu yachikasu. »",
+        "correctAnswer": "Give the yellow cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse jaune",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "The yellow cup.",
+        "explainFr": "La tasse jaune.",
+        "act": {
+          "scene": "shop",
+          "line": "Kapu yachikasu.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ny-k4a6-q8",
+        "type": "multiple-choice",
+        "question": "Mayi Phiri says \"Ndinu wogulitsa wabwino!\" What are you?",
+        "questionFr": "Mayi Phiri dit « Ndinu wogulitsa wabwino ! » Que es-tu ?",
+        "correctAnswer": "A good seller",
+        "options": [
+          "A good seller",
+          "A good cook",
+          "A teacher",
+          "A drummer"
+        ],
+        "correctAnswerFr": "Un bon vendeur",
+        "optionsFr": [
+          "Un bon vendeur",
+          "Un bon cuisinier",
+          "Un enseignant",
+          "Un tambourineur"
+        ]
+      },
+      {
+        "id": "ny-k4a6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yellow\" in Chichewa?",
+        "questionFr": "Comment dit-on « Jaune » en chichewa ?",
+        "correctAnswer": "Yachikasu",
+        "options": [
+          "Kapu",
+          "Yoyera",
+          "Yobiriwira",
+          "Yachikasu"
+        ],
+        "explain": "\"Yachikasu\" = Yellow.",
+        "explainFr": "« Yachikasu » = Jaune."
+      },
+      {
+        "id": "ny-k4a6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Ika mpunga mu dengu.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Ika mpunga mu dengu. »",
+        "correctAnswer": "Put the rice in the basket",
+        "options": [
+          "Put the soap in the basket",
+          "Put the rice on the table",
+          "Put the rice in the basket",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets le riz dans le panier",
+        "optionsFr": [
+          "Mets le savon dans le panier",
+          "Mets le riz sur la table",
+          "Mets le riz dans le panier",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Rice in the basket.",
+        "explainFr": "Le riz dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Ika mpunga mu dengu.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ny-k4a6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Green\" in Chichewa?",
+        "questionFr": "Comment dit-on « Vert » en chichewa ?",
+        "correctAnswer": "Yobiriwira",
+        "options": [
+          "Yachikasu",
+          "Yakuda",
+          "Kapu",
+          "Yobiriwira"
+        ],
+        "explain": "\"Yobiriwira\" = Green.",
+        "explainFr": "« Yobiriwira » = Vert."
+      },
+      {
+        "id": "ny-k4a6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Put\" in Chichewa?",
+        "questionFr": "Comment dit-on « Mets » en chichewa ?",
+        "correctAnswer": "Ika",
+        "options": [
+          "Mkati mwa",
+          "Ika",
+          "Pamwamba pa",
+          "Dengu"
+        ],
+        "explain": "\"Ika ... pa tebulo\" = put on the table, \"ika ... mu dengu\" = put in the basket, \"ika ... pansi pa benchi\" = put under the bench.",
+        "explainFr": "« Ika ... pa tebulo » = mets sur la table, « ika ... mu dengu » = mets dans le panier, « ika ... pansi pa benchi » = mets sous le banc."
+      },
+      {
+        "id": "ny-k4a6-q13",
+        "type": "multiple-choice",
+        "question": "Agogo Banda brought things for the shop and says: \"Kwacha makumi atatu.\" Pay with K10 notes.",
+        "questionFr": "Agogo Banda a livré la boutique et dit : « Kwacha makumi atatu. » Paie avec des billets de 10 K.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "Thirty kwacha for the delivery.",
+        "explainFr": "Trente kwacha pour la livraison.",
+        "act": {
+          "scene": "shop",
+          "line": "Kwacha makumi atatu.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ny-k4a6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eggs\" in Chichewa?",
+        "questionFr": "Comment dit-on « Œufs » en chichewa ?",
+        "correctAnswer": "Mazira",
+        "options": [
+          "Mpunga",
+          "Sopo",
+          "Mazira",
+          "Buledi"
+        ],
+        "explain": "\"Dzira\" = one egg, \"mazira\" = eggs.",
+        "explainFr": "« Dzira » = un œuf, « mazira » = des œufs."
+      },
+      {
+        "id": "ny-k4a6-q15",
+        "type": "type-answer",
+        "question": "Type \"White\" in Chichewa",
+        "questionFr": "Écris « Blanc » en chichewa",
+        "correctAnswer": "Yoyera",
+        "explain": "\"Yoyera\" = White.",
+        "explainFr": "« Yoyera » = Blanc."
+      },
+      {
+        "id": "ny-k4a6-q16",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Ndipatseni mafuta.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Ndipatseni mafuta. »",
+        "correctAnswer": "Give the oil",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the oil",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne l'huile",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le sucre"
+        ],
+        "explain": "Oil for the relish.",
+        "explainFr": "De l'huile pour la sauce.",
+        "act": {
+          "scene": "shop",
+          "line": "Ndipatseni mafuta.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k4a6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fifty\" in Chichewa?",
+        "questionFr": "Comment dit-on « Cinquante » en chichewa ?",
+        "correctAnswer": "Makumi asanu",
+        "options": [
+          "Makumi asanu",
+          "Makumi atatu",
+          "Ndipatseni chenji",
+          "Lipirani"
+        ],
+        "explain": "\"Makumi asanu\" = Fifty.",
+        "explainFr": "« Makumi asanu » = Cinquante."
+      },
+      {
+        "id": "ny-k4a6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Sopo\" mean?",
+        "questionFr": "Que veut dire « Sopo » ?",
+        "correctAnswer": "Soap",
+        "options": [
+          "Rice",
+          "Soap",
+          "Sugar",
+          "Bread"
+        ],
+        "correctAnswerFr": "Savon",
+        "optionsFr": [
+          "Riz",
+          "Savon",
+          "Sucre",
+          "Pain"
+        ],
+        "explain": "\"Sopo\" = Soap.",
+        "explainFr": "« Sopo » = Savon."
+      },
+      {
+        "id": "ny-k4a6-q19",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Ndibweretsereni mbale, tidye!\"",
+        "questionFr": "Fais ce que demande Chikondi : « Ndibweretsereni mbale, tidye! »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Tidye\" = let us eat: lunch at the shop.",
+        "explainFr": "« Tidye » = mangeons : le déjeuner à la boutique.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndibweretsereni mbale, tidye!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k4a6-q20",
+        "type": "type-answer",
+        "question": "Type \"Thirty\" in Chichewa",
+        "questionFr": "Écris « Trente » en chichewa",
+        "correctAnswer": "Makumi atatu",
+        "explain": "\"Makumi atatu\" = Thirty.",
+        "explainFr": "« Makumi atatu » = Trente."
+      }
+    ]
+  },
+  {
+    "id": "ny-k4a-7",
+    "stageId": "chichewa-stage-4",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The shop test",
+    "titleFr": "L'épreuve de la boutique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k4a7-q1",
+        "type": "multiple-choice",
+        "question": "The shop test. A woman wants the white cup and some soap. What does she say?",
+        "questionFr": "L'épreuve de la boutique. Une femme veut la tasse blanche et du savon. Que dit-elle ?",
+        "correctAnswer": "Ndipatseni kapu yoyera ndi sopo",
+        "options": [
+          "Ndipatseni kapu yoyera ndi sopo",
+          "Ndipatseni kapu yakuda ndi buledi",
+          "Ndipatseni mpunga ndi mafuta",
+          "Ndipatseni mazira"
+        ],
+        "explain": "\"Ndi\" between two things = and: kapu yoyera NDI sopo.",
+        "explainFr": "« Ndi » entre deux choses = et : kapu yoyera NDI sopo.",
+        "talk": {
+          "who": "ada",
+          "line": "Chonde..."
+        }
+      },
+      {
+        "id": "ny-k4a7-m1",
+        "type": "multiple-choice",
+        "question": "Malawi's flag has black, red and green stripes and a red rising sun. Which word is red?",
+        "questionFr": "Le drapeau du Malawi a des bandes noire, rouge et verte et un soleil levant rouge. Quel mot veut dire rouge ?",
+        "correctAnswer": "Yofiira",
+        "options": [
+          "Yofiira",
+          "Yoyera",
+          "Yachikasu",
+          "Yakuda"
+        ],
+        "explain": "The rising sun on the black stripe stands for the dawn of hope and freedom for Africa.",
+        "explainFr": "Le soleil levant sur la bande noire représente l'aube de l'espoir et de la liberté pour l'Afrique."
+      },
+      {
+        "id": "ny-k4a7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thirty\" in Chichewa?",
+        "questionFr": "Comment dit-on « Trente » en chichewa ?",
+        "correctAnswer": "Makumi atatu",
+        "options": [
+          "Ndipatseni chenji",
+          "Makumi atatu",
+          "Lipirani",
+          "Makumi asanu"
+        ],
+        "explain": "\"Makumi atatu\" = Thirty.",
+        "explainFr": "« Makumi atatu » = Trente."
+      },
+      {
+        "id": "ny-k4a7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"In, inside\" in Chichewa?",
+        "questionFr": "Comment dit-on « Dans » en chichewa ?",
+        "correctAnswer": "Mkati mwa",
+        "options": [
+          "Mkati mwa",
+          "Benchi",
+          "Pamwamba pa",
+          "Ika"
+        ],
+        "explain": "\"Mkati mwa\" = In, inside.",
+        "explainFr": "« Mkati mwa » = Dans."
+      },
+      {
+        "id": "ny-k4a7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Sopo\" mean?",
+        "questionFr": "Que veut dire « Sopo » ?",
+        "correctAnswer": "Soap",
+        "options": [
+          "Rice",
+          "Soap",
+          "Sugar",
+          "Bread"
+        ],
+        "correctAnswerFr": "Savon",
+        "optionsFr": [
+          "Riz",
+          "Savon",
+          "Sucre",
+          "Pain"
+        ],
+        "explain": "\"Sopo\" = Soap.",
+        "explainFr": "« Sopo » = Savon."
+      },
+      {
+        "id": "ny-k4a7-m5",
+        "type": "multiple-choice",
+        "question": "You paid too much. What do you ask for?",
+        "questionFr": "Tu as trop payé. Que demandes-tu ?",
+        "correctAnswer": "Ndipatseni chenji",
+        "options": [
+          "Ndipatseni chenji",
+          "Ndipatseni sopo",
+          "Lipirani",
+          "Pitani bwino"
+        ],
+        "explain": "\"Chenji\" = change (the money back).",
+        "explainFr": "« Chenji » = la monnaie."
+      },
+      {
+        "id": "ny-k4a7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Dengu\" mean?",
+        "questionFr": "Que veut dire « Dengu » ?",
+        "correctAnswer": "Basket",
+        "options": [
+          "Basket",
+          "Under",
+          "On, on top of",
+          "Put"
+        ],
+        "correctAnswerFr": "Panier",
+        "optionsFr": [
+          "Panier",
+          "Sous",
+          "Sur",
+          "Mets"
+        ],
+        "explain": "\"Dengu\" = Basket.",
+        "explainFr": "« Dengu » = Panier."
+      },
+      {
+        "id": "ny-k4a7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Black\" in Chichewa?",
+        "questionFr": "Comment dit-on « Noir » en chichewa ?",
+        "correctAnswer": "Yakuda",
+        "options": [
+          "Kapu",
+          "Yachikasu",
+          "Yoyera",
+          "Yakuda"
+        ],
+        "explain": "\"Yakuda\" = Black.",
+        "explainFr": "« Yakuda » = Noir."
+      },
+      {
+        "id": "ny-k4a7-m8",
+        "type": "type-answer",
+        "question": "Type \"White\" in Chichewa",
+        "questionFr": "Écris « Blanc » en chichewa",
+        "correctAnswer": "Yoyera",
+        "explain": "\"Yoyera\" = White.",
+        "explainFr": "« Yoyera » = Blanc."
+      },
+      {
+        "id": "ny-k4a7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cup\" in Chichewa?",
+        "questionFr": "Comment dit-on « Tasse » en chichewa ?",
+        "correctAnswer": "Kapu",
+        "options": [
+          "Yakuda",
+          "Yobiriwira",
+          "Yachikasu",
+          "Kapu"
+        ],
+        "explain": "\"Kapu\" = Cup.",
+        "explainFr": "« Kapu » = Tasse."
+      },
+      {
+        "id": "ny-k4a7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pay (polite)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Payez » en chichewa ?",
+        "correctAnswer": "Lipirani",
+        "options": [
+          "Makumi asanu",
+          "Makumi anayi",
+          "Lipirani",
+          "Makumi atatu"
+        ],
+        "explain": "\"Lipirani\" = Pay (polite).",
+        "explainFr": "« Lipirani » = Payez."
+      },
+      {
+        "id": "ny-k4a7-m11",
+        "type": "type-answer",
+        "question": "Type \"Forty\" in Chichewa",
+        "questionFr": "Écris « Quarante » en chichewa",
+        "correctAnswer": "Makumi anayi",
+        "explain": "\"Makumi anayi\" = Forty.",
+        "explainFr": "« Makumi anayi » = Quarante."
+      },
+      {
+        "id": "ny-k4a7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Mazira\" mean?",
+        "questionFr": "Que veut dire « Mazira » ?",
+        "correctAnswer": "Eggs",
+        "options": [
+          "Oil",
+          "Bread",
+          "Rice",
+          "Eggs"
+        ],
+        "correctAnswerFr": "Œufs",
+        "optionsFr": [
+          "Huile",
+          "Pain",
+          "Riz",
+          "Œufs"
+        ],
+        "explain": "\"Dzira\" = one egg, \"mazira\" = eggs.",
+        "explainFr": "« Dzira » = un œuf, « mazira » = des œufs."
+      },
+      {
+        "id": "ny-k4a7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Oil\" in Chichewa?",
+        "questionFr": "Comment dit-on « Huile » en chichewa ?",
+        "correctAnswer": "Mafuta",
+        "options": [
+          "Wogulitsa",
+          "Buledi",
+          "Mafuta",
+          "Shuga"
+        ],
+        "explain": "\"Mafuta\" = cooking oil.",
+        "explainFr": "« Mafuta » = huile de cuisine."
+      },
+      {
+        "id": "ny-k4a7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bread\" in Chichewa?",
+        "questionFr": "Comment dit-on « Pain » en chichewa ?",
+        "correctAnswer": "Buledi",
+        "options": [
+          "Shuga",
+          "Sopo",
+          "Buledi",
+          "Mafuta"
+        ],
+        "explain": "\"Buledi\" = Bread.",
+        "explainFr": "« Buledi » = Pain."
+      },
+      {
+        "id": "ny-k4a7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Ika\" mean?",
+        "questionFr": "Que veut dire « Ika » ?",
+        "correctAnswer": "Put",
+        "options": [
+          "Bench",
+          "Put",
+          "On, on top of",
+          "In, inside"
+        ],
+        "correctAnswerFr": "Mets",
+        "optionsFr": [
+          "Banc",
+          "Mets",
+          "Sur",
+          "Dans"
+        ],
+        "explain": "\"Ika ... pa tebulo\" = put on the table, \"ika ... mu dengu\" = put in the basket, \"ika ... pansi pa benchi\" = put under the bench.",
+        "explainFr": "« Ika ... pa tebulo » = mets sur la table, « ika ... mu dengu » = mets dans le panier, « ika ... pansi pa benchi » = mets sous le banc."
+      },
+      {
+        "id": "ny-k4a7-m16",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Ndibweretsereni mbale, tidye!\"",
+        "questionFr": "Fais ce que demande Chikondi : « Ndibweretsereni mbale, tidye! »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Tidye\" = let us eat: lunch at the shop.",
+        "explainFr": "« Tidye » = mangeons : le déjeuner à la boutique.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndibweretsereni mbale, tidye!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k4a7-m17",
+        "type": "multiple-choice",
+        "question": "Do what Kondwani asks: \"Ndipatseni buledi ndi mazira... buledi choyamba.\"",
+        "questionFr": "Fais ce que demande Kondwani : « Ndipatseni buledi ndi mazira... buledi choyamba. »",
+        "correctAnswer": "Give the bread",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le pain",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "Bread first (\"choyamba\" = first).",
+        "explainFr": "Le pain d'abord (« choyamba » = d'abord).",
+        "act": {
+          "scene": "shop",
+          "line": "Ndipatseni buledi ndi mazira... buledi choyamba.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ny-k4a7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bench\" in Chichewa?",
+        "questionFr": "Comment dit-on « Banc » en chichewa ?",
+        "correctAnswer": "Benchi",
+        "options": [
+          "Pansi pa",
+          "Ika",
+          "Benchi",
+          "Pamwamba pa"
+        ],
+        "explain": "\"Benchi\" = Bench.",
+        "explainFr": "« Benchi » = Banc."
+      },
+      {
+        "id": "ny-k4a7-q20",
+        "type": "multiple-choice",
+        "question": "Mayi Phiri: \"Ndinu wogulitsa!\" What are you now?",
+        "questionFr": "Mayi Phiri : « Ndinu wogulitsa ! » Que es-tu maintenant ?",
+        "correctAnswer": "A seller",
+        "options": [
+          "A seller",
+          "A teacher",
+          "A cook",
+          "A guest"
+        ],
+        "correctAnswerFr": "Un vendeur",
+        "optionsFr": [
+          "Un vendeur",
+          "Un enseignant",
+          "Un cuisinier",
+          "Un invité"
+        ],
+        "explain": "\"Wogulitsa\" = a seller: your title for this stage!",
+        "explainFr": "« Wogulitsa » = un vendeur : ton titre !",
+        "talk": {
+          "who": "ada",
+          "line": "Mwachita bwino! Ndinu wogulitsa!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "ny-k4b-1",
+    "stageId": "chichewa-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Ndikufuna, sindikufuna: I want, I don't want",
+    "titleFr": "Ndikufuna, sindikufuna : je veux, je ne veux pas",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k4b1-q1",
+        "type": "multiple-choice",
+        "question": "Mayi Phiri asks a child \"Mukufuna chiyani?\" What does she ask?",
+        "questionFr": "Mayi Phiri demande à un enfant « Mukufuna chiyani ? » Que demande-t-elle ?",
+        "correctAnswer": "What do you want?",
+        "options": [
+          "What do you want?",
+          "Where do you live?",
+          "How old are you?",
+          "Who are you?"
+        ],
+        "correctAnswerFr": "Que veux-tu ?",
+        "optionsFr": [
+          "Que veux-tu ?",
+          "Où habites-tu ?",
+          "Quel âge as-tu ?",
+          "Qui es-tu ?"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Mukufuna chiyani?",
+          "reply": "Ndikufuna buledi!"
+        }
+      },
+      {
+        "id": "ny-k4b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ndikufuna\" mean?",
+        "questionFr": "Que veut dire « Ndikufuna » ?",
+        "correctAnswer": "I want",
+        "options": [
+          "A little",
+          "I want",
+          "A lot, many",
+          "I don't want"
+        ],
+        "correctAnswerFr": "Je veux",
+        "optionsFr": [
+          "Un peu",
+          "Je veux",
+          "Beaucoup",
+          "Je ne veux pas"
+        ],
+        "explain": "\"Ndikufuna\" = I want.",
+        "explainFr": "« Ndikufuna » = Je veux."
+      },
+      {
+        "id": "ny-k4b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Sindikufuna\" mean?",
+        "questionFr": "Que veut dire « Sindikufuna » ?",
+        "correctAnswer": "I don't want",
+        "options": [
+          "I want",
+          "A little",
+          "What do you want?",
+          "I don't want"
+        ],
+        "correctAnswerFr": "Je ne veux pas",
+        "optionsFr": [
+          "Je veux",
+          "Un peu",
+          "Que voulez-vous ?",
+          "Je ne veux pas"
+        ],
+        "explain": "\"Ndikufuna\" = I want; \"sindikufuna\" = I do not want (si- at the start again).",
+        "explainFr": "« Ndikufuna » = je veux ; « sindikufuna » = je ne veux pas (encore si- au début)."
+      },
+      {
+        "id": "ny-k4b1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Mukufuna chiyani?\" mean?",
+        "questionFr": "Que veut dire « Mukufuna chiyani? » ?",
+        "correctAnswer": "What do you want?",
+        "options": [
+          "What do you want?",
+          "A lot, many",
+          "A little",
+          "I don't want"
+        ],
+        "correctAnswerFr": "Que voulez-vous ?",
+        "optionsFr": [
+          "Que voulez-vous ?",
+          "Beaucoup",
+          "Un peu",
+          "Je ne veux pas"
+        ],
+        "explain": "\"Mukufuna chiyani?\" = What do you want?",
+        "explainFr": "« Mukufuna chiyani? » = Que voulez-vous ?"
+      },
+      {
+        "id": "ny-k4b1-q5",
+        "type": "multiple-choice",
+        "question": "Do what Kondwani asks: \"Ndikufuna shuga pang'ono.\"",
+        "questionFr": "Fais ce que demande Kondwani : « Ndikufuna shuga pang'ono. »",
+        "correctAnswer": "Give the sugar",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le sucre",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"Pang'ono\" = a little.",
+        "explainFr": "« Pang'ono » = un peu.",
+        "act": {
+          "scene": "shop",
+          "line": "Ndikufuna shuga pang'ono.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ny-k4b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Zina\" mean?",
+        "questionFr": "Que veut dire « Zina » ?",
+        "correctAnswer": "Some, others",
+        "options": [
+          "Some, others",
+          "I want",
+          "What do you want?",
+          "I don't want"
+        ],
+        "correctAnswerFr": "Certains, autres",
+        "optionsFr": [
+          "Certains, autres",
+          "Je veux",
+          "Que voulez-vous ?",
+          "Je ne veux pas"
+        ],
+        "explain": "\"Zina\" = Some, others.",
+        "explainFr": "« Zina » = Certains, autres."
+      },
+      {
+        "id": "ny-k4b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Pang'ono\" mean?",
+        "questionFr": "Que veut dire « Pang'ono » ?",
+        "correctAnswer": "A little",
+        "options": [
+          "What do you want?",
+          "I don't want",
+          "I want",
+          "A little"
+        ],
+        "correctAnswerFr": "Un peu",
+        "optionsFr": [
+          "Que voulez-vous ?",
+          "Je ne veux pas",
+          "Je veux",
+          "Un peu"
+        ],
+        "explain": "\"Pang'ono\" = A little.",
+        "explainFr": "« Pang'ono » = Un peu."
+      },
+      {
+        "id": "ny-k4b1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Zambiri\" mean?",
+        "questionFr": "Que veut dire « Zambiri » ?",
+        "correctAnswer": "A lot, many",
+        "options": [
+          "A little",
+          "A lot, many",
+          "Some, others",
+          "What do you want?"
+        ],
+        "correctAnswerFr": "Beaucoup",
+        "optionsFr": [
+          "Un peu",
+          "Beaucoup",
+          "Certains, autres",
+          "Que voulez-vous ?"
+        ],
+        "explain": "\"Zambiri\" = A lot, many.",
+        "explainFr": "« Zambiri » = Beaucoup."
+      },
+      {
+        "id": "ny-k4b1-q9",
+        "type": "multiple-choice",
+        "question": "You are offered very hot chilli relish, but you do not want it. What do you say?",
+        "questionFr": "On te propose une sauce très pimentée, mais tu n'en veux pas. Que dis-tu ?",
+        "correctAnswer": "Ayi, sindikufuna, zikomo",
+        "options": [
+          "Ayi, sindikufuna, zikomo",
+          "Inde, ndikufuna",
+          "Ndipatseni zina",
+          "Pepani"
+        ],
+        "explain": "\"Sindikufuna\" = I don't want; add \"zikomo\" to be kind.",
+        "explainFr": "« Sindikufuna » = je ne veux pas ; ajoute « zikomo » pour être gentil."
+      },
+      {
+        "id": "ny-k4b1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"A little\" in Chichewa?",
+        "questionFr": "Comment dit-on « Un peu » en chichewa ?",
+        "correctAnswer": "Pang'ono",
+        "options": [
+          "Pang'ono",
+          "Mukufuna chiyani?",
+          "Zambiri",
+          "Zina"
+        ],
+        "explain": "\"Pang'ono\" = A little.",
+        "explainFr": "« Pang'ono » = Un peu."
+      },
+      {
+        "id": "ny-k4b1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't want\" in Chichewa?",
+        "questionFr": "Comment dit-on « Je ne veux pas » en chichewa ?",
+        "correctAnswer": "Sindikufuna",
+        "options": [
+          "Ndikufuna",
+          "Zina",
+          "Mukufuna chiyani?",
+          "Sindikufuna"
+        ],
+        "explain": "\"Ndikufuna\" = I want; \"sindikufuna\" = I do not want (si- at the start again).",
+        "explainFr": "« Ndikufuna » = je veux ; « sindikufuna » = je ne veux pas (encore si- au début)."
+      },
+      {
+        "id": "ny-k4b1-q12",
+        "type": "type-answer",
+        "question": "Type \"I don't want\" in Chichewa",
+        "questionFr": "Écris « Je ne veux pas » en chichewa",
+        "correctAnswer": "Sindikufuna",
+        "explain": "\"Ndikufuna\" = I want; \"sindikufuna\" = I do not want (si- at the start again).",
+        "explainFr": "« Ndikufuna » = je veux ; « sindikufuna » = je ne veux pas (encore si- au début)."
+      },
+      {
+        "id": "ny-k4b1-q13",
+        "type": "multiple-choice",
+        "question": "Do what Agogo Banda asks: \"Ndikufuna mazira ambiri!\"",
+        "questionFr": "Fais ce que demande Agogo Banda : « Ndikufuna mazira ambiri! »",
+        "correctAnswer": "Give the eggs",
+        "options": [
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil",
+          "Give the rice"
+        ],
+        "correctAnswerFr": "Donne les œufs",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le riz"
+        ],
+        "explain": "\"Ambiri\" = a lot (it agrees with mazira).",
+        "explainFr": "« Ambiri » = beaucoup (s'accorde avec mazira).",
+        "act": {
+          "scene": "shop",
+          "line": "Ndikufuna mazira ambiri!",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ny-k4b1-q14",
+        "type": "type-answer",
+        "question": "Type \"What do you want?\" in Chichewa",
+        "questionFr": "Écris « Que voulez-vous ? » en chichewa",
+        "correctAnswer": "Mukufuna chiyani",
+        "explain": "\"Mukufuna chiyani?\" = What do you want?",
+        "explainFr": "« Mukufuna chiyani? » = Que voulez-vous ?"
+      },
+      {
+        "id": "ny-k4b1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"What do you want?\" in Chichewa?",
+        "questionFr": "Comment dit-on « Que voulez-vous ? » en chichewa ?",
+        "correctAnswer": "Mukufuna chiyani?",
+        "options": [
+          "Zina",
+          "Mukufuna chiyani?",
+          "Zambiri",
+          "Sindikufuna"
+        ],
+        "explain": "\"Mukufuna chiyani?\" = What do you want?",
+        "explainFr": "« Mukufuna chiyani? » = Que voulez-vous ?"
+      },
+      {
+        "id": "ny-k4b1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Some, others\" in Chichewa?",
+        "questionFr": "Comment dit-on « Certains, autres » en chichewa ?",
+        "correctAnswer": "Zina",
+        "options": [
+          "Zambiri",
+          "Mukufuna chiyani?",
+          "Pang'ono",
+          "Zina"
+        ],
+        "explain": "\"Zina\" = Some, others.",
+        "explainFr": "« Zina » = Certains, autres."
+      },
+      {
+        "id": "ny-k4b1-q17",
+        "type": "type-answer",
+        "question": "Say you want rice.",
+        "questionFr": "Dis que tu veux du riz.",
+        "correctAnswer": "Ndikufuna mpunga"
+      },
+      {
+        "id": "ny-k4b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"I want\" in Chichewa?",
+        "questionFr": "Comment dit-on « Je veux » en chichewa ?",
+        "correctAnswer": "Ndikufuna",
+        "options": [
+          "Zambiri",
+          "Pang'ono",
+          "Ndikufuna",
+          "Zina"
+        ],
+        "explain": "\"Ndikufuna\" = I want.",
+        "explainFr": "« Ndikufuna » = Je veux."
+      },
+      {
+        "id": "ny-k4b1-q19",
+        "type": "type-answer",
+        "question": "Type \"I want\" in Chichewa",
+        "questionFr": "Écris « Je veux » en chichewa",
+        "correctAnswer": "Ndikufuna",
+        "explain": "\"Ndikufuna\" = I want.",
+        "explainFr": "« Ndikufuna » = Je veux."
+      },
+      {
+        "id": "ny-k4b1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"A lot, many\" in Chichewa?",
+        "questionFr": "Comment dit-on « Beaucoup » en chichewa ?",
+        "correctAnswer": "Zambiri",
+        "options": [
+          "Zambiri",
+          "Zina",
+          "Ndikufuna",
+          "Sindikufuna"
+        ],
+        "explain": "\"Zambiri\" = A lot, many.",
+        "explainFr": "« Zambiri » = Beaucoup."
+      }
+    ]
+  },
+  {
+    "id": "ny-k4b-2",
+    "stageId": "chichewa-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Ndili ndi ndalama: having, buying, selling",
+    "titleFr": "Ndili ndi ndalama : avoir, acheter, vendre",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k4b2-q1",
+        "type": "multiple-choice",
+        "question": "Kondwani wants bread but says \"Ndilibe ndalama.\" What is his problem?",
+        "questionFr": "Kondwani veut du pain mais dit « Ndilibe ndalama. » Quel est son problème ?",
+        "correctAnswer": "He has no money",
+        "options": [
+          "He has no money",
+          "He is not hungry",
+          "He is lost",
+          "He is tired"
+        ],
+        "correctAnswerFr": "Il n'a pas d'argent",
+        "optionsFr": [
+          "Il n'a pas d'argent",
+          "Il n'a pas faim",
+          "Il est perdu",
+          "Il est fatigué"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Ndilibe ndalama..."
+        }
+      },
+      {
+        "id": "ny-k4b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ndili ndi ndalama\" mean?",
+        "questionFr": "Que veut dire « Ndili ndi ndalama » ?",
+        "correctAnswer": "I have money",
+        "options": [
+          "To buy",
+          "I don't have money",
+          "He, she sells",
+          "I have money"
+        ],
+        "correctAnswerFr": "J'ai de l'argent",
+        "optionsFr": [
+          "Acheter",
+          "Je n'ai pas d'argent",
+          "Il, elle vend",
+          "J'ai de l'argent"
+        ],
+        "explain": "\"Ndili ndi ndalama\" = I have money.",
+        "explainFr": "« Ndili ndi ndalama » = J'ai de l'argent."
+      },
+      {
+        "id": "ny-k4b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ndilibe ndalama\" mean?",
+        "questionFr": "Que veut dire « Ndilibe ndalama » ?",
+        "correctAnswer": "I don't have money",
+        "options": [
+          "To sell",
+          "I have money",
+          "I don't have money",
+          "I am buying"
+        ],
+        "correctAnswerFr": "Je n'ai pas d'argent",
+        "optionsFr": [
+          "Vendre",
+          "J'ai de l'argent",
+          "Je n'ai pas d'argent",
+          "J'achète"
+        ],
+        "explain": "\"Ndilibe ndalama\" = I don't have money.",
+        "explainFr": "« Ndilibe ndalama » = Je n'ai pas d'argent."
+      },
+      {
+        "id": "ny-k4b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kugula\" mean?",
+        "questionFr": "Que veut dire « Kugula » ?",
+        "correctAnswer": "To buy",
+        "options": [
+          "I don't have money",
+          "To buy",
+          "To sell",
+          "I have money"
+        ],
+        "correctAnswerFr": "Acheter",
+        "optionsFr": [
+          "Je n'ai pas d'argent",
+          "Acheter",
+          "Vendre",
+          "J'ai de l'argent"
+        ],
+        "explain": "\"Kugula\" = To buy.",
+        "explainFr": "« Kugula » = Acheter."
+      },
+      {
+        "id": "ny-k4b2-q5",
+        "type": "multiple-choice",
+        "question": "Which word means \"to sell\"?",
+        "questionFr": "Quel mot veut dire « vendre » ?",
+        "correctAnswer": "Kugulitsa",
+        "options": [
+          "Kugulitsa",
+          "Kugula",
+          "Kulipira",
+          "Kuika"
+        ]
+      },
+      {
+        "id": "ny-k4b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kugulitsa\" mean?",
+        "questionFr": "Que veut dire « Kugulitsa » ?",
+        "correctAnswer": "To sell",
+        "options": [
+          "I have money",
+          "To buy",
+          "I am buying",
+          "To sell"
+        ],
+        "correctAnswerFr": "Vendre",
+        "optionsFr": [
+          "J'ai de l'argent",
+          "Acheter",
+          "J'achète",
+          "Vendre"
+        ],
+        "explain": "\"Kugula\" = buy, \"kugulitsa\" = sell (make someone buy).",
+        "explainFr": "« Kugula » = acheter, « kugulitsa » = vendre (faire acheter)."
+      },
+      {
+        "id": "ny-k4b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ndikugula\" mean?",
+        "questionFr": "Que veut dire « Ndikugula » ?",
+        "correctAnswer": "I am buying",
+        "options": [
+          "I don't have money",
+          "I am buying",
+          "To sell",
+          "He, she sells"
+        ],
+        "correctAnswerFr": "J'achète",
+        "optionsFr": [
+          "Je n'ai pas d'argent",
+          "J'achète",
+          "Vendre",
+          "Il, elle vend"
+        ],
+        "explain": "\"Ndikugula\" = I am buying.",
+        "explainFr": "« Ndikugula » = J'achète."
+      },
+      {
+        "id": "ny-k4b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Amagulitsa\" mean?",
+        "questionFr": "Que veut dire « Amagulitsa » ?",
+        "correctAnswer": "He, she sells",
+        "options": [
+          "He, she sells",
+          "I don't have money",
+          "I am buying",
+          "To buy"
+        ],
+        "correctAnswerFr": "Il, elle vend",
+        "optionsFr": [
+          "Il, elle vend",
+          "Je n'ai pas d'argent",
+          "J'achète",
+          "Acheter"
+        ],
+        "explain": "\"Amagulitsa\" = He, she sells.",
+        "explainFr": "« Amagulitsa » = Il, elle vend."
+      },
+      {
+        "id": "ny-k4b2-q9",
+        "type": "multiple-choice",
+        "question": "\"Mayi Phiri amagulitsa buledi.\" What does she do?",
+        "questionFr": "« Mayi Phiri amagulitsa buledi. » Que fait-elle ?",
+        "correctAnswer": "She sells bread",
+        "options": [
+          "She sells bread",
+          "She buys bread",
+          "She eats bread",
+          "She bakes bread"
+        ],
+        "correctAnswerFr": "Elle vend du pain",
+        "optionsFr": [
+          "Elle vend du pain",
+          "Elle achète du pain",
+          "Elle mange du pain",
+          "Elle fait du pain"
+        ]
+      },
+      {
+        "id": "ny-k4b2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't have money\" in Chichewa?",
+        "questionFr": "Comment dit-on « Je n'ai pas d'argent » en chichewa ?",
+        "correctAnswer": "Ndilibe ndalama",
+        "options": [
+          "Kugulitsa",
+          "Kugula",
+          "Ndilibe ndalama",
+          "Ndili ndi ndalama"
+        ],
+        "explain": "\"Ndilibe ndalama\" = I don't have money.",
+        "explainFr": "« Ndilibe ndalama » = Je n'ai pas d'argent."
+      },
+      {
+        "id": "ny-k4b2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"He, she sells\" in Chichewa?",
+        "questionFr": "Comment dit-on « Il, elle vend » en chichewa ?",
+        "correctAnswer": "Amagulitsa",
+        "options": [
+          "Ndilibe ndalama",
+          "Kugulitsa",
+          "Amagulitsa",
+          "Ndikugula"
+        ],
+        "explain": "\"Amagulitsa\" = He, she sells.",
+        "explainFr": "« Amagulitsa » = Il, elle vend."
+      },
+      {
+        "id": "ny-k4b2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have money\" in Chichewa?",
+        "questionFr": "Comment dit-on « J'ai de l'argent » en chichewa ?",
+        "correctAnswer": "Ndili ndi ndalama",
+        "options": [
+          "Amagulitsa",
+          "Kugula",
+          "Ndili ndi ndalama",
+          "Ndikugula"
+        ],
+        "explain": "\"Ndili ndi ndalama\" = I have money.",
+        "explainFr": "« Ndili ndi ndalama » = J'ai de l'argent."
+      },
+      {
+        "id": "ny-k4b2-q13",
+        "type": "multiple-choice",
+        "question": "Chikondi brought things for the shop and says: \"Muli ndi ndalama? Lipirani kwacha makumi awiri.\" Pay with K10 notes.",
+        "questionFr": "Chikondi a livré la boutique et dit : « Muli ndi ndalama? Lipirani kwacha makumi awiri. » Paie avec des billets de 10 K.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "\"Muli ndi ndalama?\" = do you have money?",
+        "explainFr": "« Muli ndi ndalama ? » = avez-vous de l'argent ?",
+        "act": {
+          "scene": "shop",
+          "line": "Muli ndi ndalama? Lipirani kwacha makumi awiri.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ny-k4b2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am buying\" in Chichewa?",
+        "questionFr": "Comment dit-on « J'achète » en chichewa ?",
+        "correctAnswer": "Ndikugula",
+        "options": [
+          "Ndikugula",
+          "Kugula",
+          "Ndilibe ndalama",
+          "Amagulitsa"
+        ],
+        "explain": "\"Ndikugula\" = I am buying.",
+        "explainFr": "« Ndikugula » = J'achète."
+      },
+      {
+        "id": "ny-k4b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"To buy\" in Chichewa?",
+        "questionFr": "Comment dit-on « Acheter » en chichewa ?",
+        "correctAnswer": "Kugula",
+        "options": [
+          "Kugulitsa",
+          "Kugula",
+          "Ndikugula",
+          "Ndilibe ndalama"
+        ],
+        "explain": "\"Kugula\" = To buy.",
+        "explainFr": "« Kugula » = Acheter."
+      },
+      {
+        "id": "ny-k4b2-q16",
+        "type": "type-answer",
+        "question": "Type \"To buy\" in Chichewa",
+        "questionFr": "Écris « Acheter » en chichewa",
+        "correctAnswer": "Kugula",
+        "explain": "\"Kugula\" = To buy.",
+        "explainFr": "« Kugula » = Acheter."
+      },
+      {
+        "id": "ny-k4b2-q17",
+        "type": "type-answer",
+        "question": "Say you have money.",
+        "questionFr": "Dis que tu as de l'argent.",
+        "correctAnswer": "Ndili ndi ndalama"
+      },
+      {
+        "id": "ny-k4b2-q18",
+        "type": "type-answer",
+        "question": "Type \"I don't have money\" in Chichewa",
+        "questionFr": "Écris « Je n'ai pas d'argent » en chichewa",
+        "correctAnswer": "Ndilibe ndalama",
+        "explain": "\"Ndilibe ndalama\" = I don't have money.",
+        "explainFr": "« Ndilibe ndalama » = Je n'ai pas d'argent."
+      },
+      {
+        "id": "ny-k4b2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"To sell\" in Chichewa?",
+        "questionFr": "Comment dit-on « Vendre » en chichewa ?",
+        "correctAnswer": "Kugulitsa",
+        "options": [
+          "Ndilibe ndalama",
+          "Kugula",
+          "Amagulitsa",
+          "Kugulitsa"
+        ],
+        "explain": "\"Kugula\" = buy, \"kugulitsa\" = sell (make someone buy).",
+        "explainFr": "« Kugula » = acheter, « kugulitsa » = vendre (faire acheter)."
+      },
+      {
+        "id": "ny-k4b2-q20",
+        "type": "type-answer",
+        "question": "Type \"I have money\" in Chichewa",
+        "questionFr": "Écris « J'ai de l'argent » en chichewa",
+        "correctAnswer": "Ndili ndi ndalama",
+        "explain": "\"Ndili ndi ndalama\" = I have money.",
+        "explainFr": "« Ndili ndi ndalama » = J'ai de l'argent."
+      }
+    ]
+  },
+  {
+    "id": "ny-k4b-3",
+    "stageId": "chichewa-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Zilipo, zatha: there is, sold out",
+    "titleFr": "Zilipo, zatha : il y en a, épuisé",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k4b3-q1",
+        "type": "multiple-choice",
+        "question": "Agogo asks \"Kodi mazira alipo?\" There are eggs. What do you answer?",
+        "questionFr": "Agogo demande « Kodi mazira alipo ? » Il y a des œufs. Que réponds-tu ?",
+        "correctAnswer": "Inde, alipo",
+        "options": [
+          "Inde, alipo",
+          "Ayi, palibe",
+          "Zatha",
+          "Sindikufuna"
+        ],
+        "explain": "\"Alipo\" = they are here: it agrees with mazira.",
+        "explainFr": "« Alipo » = ils sont là : s'accorde avec mazira.",
+        "talk": {
+          "who": "elder",
+          "line": "Kodi mazira alipo?"
+        }
+      },
+      {
+        "id": "ny-k4b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Zilipo\" mean?",
+        "questionFr": "Que veut dire « Zilipo » ?",
+        "correctAnswer": "There is some",
+        "options": [
+          "Tomorrow",
+          "Come again",
+          "There is none",
+          "There is some"
+        ],
+        "correctAnswerFr": "Il y en a",
+        "optionsFr": [
+          "Demain",
+          "Revenez",
+          "Il n'y en a pas",
+          "Il y en a"
+        ],
+        "explain": "\"Zilipo\" = There is some.",
+        "explainFr": "« Zilipo » = Il y en a."
+      },
+      {
+        "id": "ny-k4b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Palibe\" mean?",
+        "questionFr": "Que veut dire « Palibe » ?",
+        "correctAnswer": "There is none",
+        "options": [
+          "There is none",
+          "Come again",
+          "Come back tomorrow",
+          "It is finished"
+        ],
+        "correctAnswerFr": "Il n'y en a pas",
+        "optionsFr": [
+          "Il n'y en a pas",
+          "Revenez",
+          "Revenez demain",
+          "C'est fini"
+        ],
+        "explain": "\"Palibe\" = there is none; you met it in \"Palibe vuto\" = no problem.",
+        "explainFr": "« Palibe » = il n'y en a pas ; tu l'as vu dans « Palibe vuto » = pas de problème."
+      },
+      {
+        "id": "ny-k4b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Zatha\" mean?",
+        "questionFr": "Que veut dire « Zatha » ?",
+        "correctAnswer": "It is finished",
+        "options": [
+          "Come back tomorrow",
+          "Tomorrow",
+          "It is finished",
+          "There is none"
+        ],
+        "correctAnswerFr": "C'est fini",
+        "optionsFr": [
+          "Revenez demain",
+          "Demain",
+          "C'est fini",
+          "Il n'y en a pas"
+        ],
+        "explain": "\"Zatha\" = It is finished.",
+        "explainFr": "« Zatha » = C'est fini."
+      },
+      {
+        "id": "ny-k4b3-q5",
+        "type": "multiple-choice",
+        "question": "All the bread is sold. What does Mayi Phiri say?",
+        "questionFr": "Tout le pain est vendu. Que dit Mayi Phiri ?",
+        "correctAnswer": "Buledi watha",
+        "options": [
+          "Buledi watha",
+          "Buledi ulipo",
+          "Ndikufuna buledi",
+          "Ndikugula buledi"
+        ],
+        "explain": "\"Watha\" = it is finished, sold out (zatha agrees with buledi: watha).",
+        "explainFr": "« Watha » = c'est fini, épuisé."
+      },
+      {
+        "id": "ny-k4b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mawa\" mean?",
+        "questionFr": "Que veut dire « Mawa » ?",
+        "correctAnswer": "Tomorrow",
+        "options": [
+          "Come back tomorrow",
+          "Tomorrow",
+          "It is finished",
+          "There is some"
+        ],
+        "correctAnswerFr": "Demain",
+        "optionsFr": [
+          "Revenez demain",
+          "Demain",
+          "C'est fini",
+          "Il y en a"
+        ],
+        "explain": "\"Mawa\" = Tomorrow.",
+        "explainFr": "« Mawa » = Demain."
+      },
+      {
+        "id": "ny-k4b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Bweraninso\" mean?",
+        "questionFr": "Que veut dire « Bweraninso » ?",
+        "correctAnswer": "Come again",
+        "options": [
+          "There is some",
+          "There is none",
+          "Come again",
+          "Tomorrow"
+        ],
+        "correctAnswerFr": "Revenez",
+        "optionsFr": [
+          "Il y en a",
+          "Il n'y en a pas",
+          "Revenez",
+          "Demain"
+        ],
+        "explain": "\"-nso\" at the end = again: bwerani = come, bweraninso = come again.",
+        "explainFr": "« -nso » à la fin = encore : bwerani = venez, bweraninso = revenez."
+      },
+      {
+        "id": "ny-k4b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Bweraninso mawa\" mean?",
+        "questionFr": "Que veut dire « Bweraninso mawa » ?",
+        "correctAnswer": "Come back tomorrow",
+        "options": [
+          "Come back tomorrow",
+          "Tomorrow",
+          "It is finished",
+          "There is none"
+        ],
+        "correctAnswerFr": "Revenez demain",
+        "optionsFr": [
+          "Revenez demain",
+          "Demain",
+          "C'est fini",
+          "Il n'y en a pas"
+        ],
+        "explain": "\"Bweraninso mawa\" = Come back tomorrow.",
+        "explainFr": "« Bweraninso mawa » = Revenez demain."
+      },
+      {
+        "id": "ny-k4b3-q9",
+        "type": "multiple-choice",
+        "question": "\"Mpunga palibe. Bweraninso mawa.\" What should the customer do?",
+        "questionFr": "« Mpunga palibe. Bweraninso mawa. » Que doit faire le client ?",
+        "correctAnswer": "Come back tomorrow",
+        "options": [
+          "Come back tomorrow",
+          "Pay now",
+          "Take the rice",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Revenir demain",
+        "optionsFr": [
+          "Revenir demain",
+          "Payer maintenant",
+          "Prendre le riz",
+          "S'asseoir"
+        ]
+      },
+      {
+        "id": "ny-k4b3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tomorrow\" in Chichewa?",
+        "questionFr": "Comment dit-on « Demain » en chichewa ?",
+        "correctAnswer": "Mawa",
+        "options": [
+          "Bweraninso mawa",
+          "Zatha",
+          "Zilipo",
+          "Mawa"
+        ],
+        "explain": "\"Mawa\" = Tomorrow.",
+        "explainFr": "« Mawa » = Demain."
+      },
+      {
+        "id": "ny-k4b3-q11",
+        "type": "type-answer",
+        "question": "Type \"There is some\" in Chichewa",
+        "questionFr": "Écris « Il y en a » en chichewa",
+        "correctAnswer": "Zilipo",
+        "explain": "\"Zilipo\" = There is some.",
+        "explainFr": "« Zilipo » = Il y en a."
+      },
+      {
+        "id": "ny-k4b3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"There is none\" in Chichewa?",
+        "questionFr": "Comment dit-on « Il n'y en a pas » en chichewa ?",
+        "correctAnswer": "Palibe",
+        "options": [
+          "Zilipo",
+          "Zatha",
+          "Palibe",
+          "Bweraninso"
+        ],
+        "explain": "\"Palibe\" = there is none; you met it in \"Palibe vuto\" = no problem.",
+        "explainFr": "« Palibe » = il n'y en a pas ; tu l'as vu dans « Palibe vuto » = pas de problème."
+      },
+      {
+        "id": "ny-k4b3-q13",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Kodi sopo ilipo? Ndipatseni imodzi.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Kodi sopo ilipo? Ndipatseni imodzi. »",
+        "correctAnswer": "Give the soap",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le savon",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "There is soap: give her one (\"imodzi\" = one).",
+        "explainFr": "Il y a du savon : donne-lui en un (« imodzi » = un).",
+        "act": {
+          "scene": "shop",
+          "line": "Kodi sopo ilipo? Ndipatseni imodzi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k4b3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is finished\" in Chichewa?",
+        "questionFr": "Comment dit-on « C'est fini » en chichewa ?",
+        "correctAnswer": "Zatha",
+        "options": [
+          "Bweraninso mawa",
+          "Zatha",
+          "Palibe",
+          "Bweraninso"
+        ],
+        "explain": "\"Zatha\" = It is finished.",
+        "explainFr": "« Zatha » = C'est fini."
+      },
+      {
+        "id": "ny-k4b3-q15",
+        "type": "type-answer",
+        "question": "Type \"It is finished\" in Chichewa",
+        "questionFr": "Écris « C'est fini » en chichewa",
+        "correctAnswer": "Zatha",
+        "explain": "\"Zatha\" = It is finished.",
+        "explainFr": "« Zatha » = C'est fini."
+      },
+      {
+        "id": "ny-k4b3-q16",
+        "type": "type-answer",
+        "question": "Type \"There is none\" in Chichewa",
+        "questionFr": "Écris « Il n'y en a pas » en chichewa",
+        "correctAnswer": "Palibe",
+        "explain": "\"Palibe\" = there is none; you met it in \"Palibe vuto\" = no problem.",
+        "explainFr": "« Palibe » = il n'y en a pas ; tu l'as vu dans « Palibe vuto » = pas de problème."
+      },
+      {
+        "id": "ny-k4b3-q17",
+        "type": "type-answer",
+        "question": "Say \"it is finished\".",
+        "questionFr": "Dis « c'est fini ».",
+        "correctAnswer": "Zatha"
+      },
+      {
+        "id": "ny-k4b3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come again\" in Chichewa?",
+        "questionFr": "Comment dit-on « Revenez » en chichewa ?",
+        "correctAnswer": "Bweraninso",
+        "options": [
+          "Zilipo",
+          "Palibe",
+          "Bweraninso",
+          "Mawa"
+        ],
+        "explain": "\"-nso\" at the end = again: bwerani = come, bweraninso = come again.",
+        "explainFr": "« -nso » à la fin = encore : bwerani = venez, bweraninso = revenez."
+      },
+      {
+        "id": "ny-k4b3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"There is some\" in Chichewa?",
+        "questionFr": "Comment dit-on « Il y en a » en chichewa ?",
+        "correctAnswer": "Zilipo",
+        "options": [
+          "Palibe",
+          "Zilipo",
+          "Bweraninso mawa",
+          "Mawa"
+        ],
+        "explain": "\"Zilipo\" = There is some.",
+        "explainFr": "« Zilipo » = Il y en a."
+      },
+      {
+        "id": "ny-k4b3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come back tomorrow\" in Chichewa?",
+        "questionFr": "Comment dit-on « Revenez demain » en chichewa ?",
+        "correctAnswer": "Bweraninso mawa",
+        "options": [
+          "Bweraninso",
+          "Palibe",
+          "Mawa",
+          "Bweraninso mawa"
+        ],
+        "explain": "\"Bweraninso mawa\" = Come back tomorrow.",
+        "explainFr": "« Bweraninso mawa » = Revenez demain."
+      }
+    ]
+  },
+  {
+    "id": "ny-k4b-4",
+    "stageId": "chichewa-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Ndi changa, ndi chako: mine and yours",
+    "titleFr": "Ndi changa, ndi chako : à moi et à toi",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k4b4-q1",
+        "type": "multiple-choice",
+        "question": "A bag is left in the shop. Mayi Phiri asks \"Ichi ndi cha ndani?\" What does she ask?",
+        "questionFr": "Un sac est oublié à la boutique. Mayi Phiri demande « Ichi ndi cha ndani ? » Que demande-t-elle ?",
+        "correctAnswer": "Whose is this?",
+        "options": [
+          "Whose is this?",
+          "What is this?",
+          "How much is this?",
+          "Where is this?"
+        ],
+        "correctAnswerFr": "À qui est-ce ?",
+        "optionsFr": [
+          "À qui est-ce ?",
+          "Qu'est-ce que c'est ?",
+          "Combien ça coûte ?",
+          "Où est-ce ?"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ichi ndi cha ndani?",
+          "reply": "Ndi changa!"
+        }
+      },
+      {
+        "id": "ny-k4b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ndi changa\" mean?",
+        "questionFr": "Que veut dire « Ndi changa » ?",
+        "correctAnswer": "It is mine",
+        "options": [
+          "It is mine",
+          "Whose is it?",
+          "This",
+          "My bag"
+        ],
+        "correctAnswerFr": "C'est à moi",
+        "optionsFr": [
+          "C'est à moi",
+          "C'est à qui ?",
+          "Ceci",
+          "Mon sac"
+        ],
+        "explain": "\"Changa\" = mine, for a chi- thing (chikwama, chipewa); it changes with the thing.",
+        "explainFr": "« Changa » = à moi, pour une chose en chi- (chikwama, chipewa) ; il change avec la chose."
+      },
+      {
+        "id": "ny-k4b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ndi chako\" mean?",
+        "questionFr": "Que veut dire « Ndi chako » ?",
+        "correctAnswer": "It is yours",
+        "options": [
+          "Whose is it?",
+          "That",
+          "It is mine",
+          "It is yours"
+        ],
+        "correctAnswerFr": "C'est à toi",
+        "optionsFr": [
+          "C'est à qui ?",
+          "Cela",
+          "C'est à moi",
+          "C'est à toi"
+        ],
+        "explain": "\"Ndi chako\" = It is yours.",
+        "explainFr": "« Ndi chako » = C'est à toi."
+      },
+      {
+        "id": "ny-k4b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ndi cha ndani?\" mean?",
+        "questionFr": "Que veut dire « Ndi cha ndani? » ?",
+        "correctAnswer": "Whose is it?",
+        "options": [
+          "That",
+          "Whose is it?",
+          "It is mine",
+          "This"
+        ],
+        "correctAnswerFr": "C'est à qui ?",
+        "optionsFr": [
+          "Cela",
+          "C'est à qui ?",
+          "C'est à moi",
+          "Ceci"
+        ],
+        "explain": "\"Ndi cha ndani?\" = Whose is it?",
+        "explainFr": "« Ndi cha ndani? » = C'est à qui ?"
+      },
+      {
+        "id": "ny-k4b4-q5",
+        "type": "multiple-choice",
+        "question": "The bag is yours. What do you say?",
+        "questionFr": "Le sac est à toi. Que dis-tu ?",
+        "correctAnswer": "Ndi changa, chikwama changa",
+        "options": [
+          "Ndi changa, chikwama changa",
+          "Ndi chako",
+          "Zatha",
+          "Sindikufuna"
+        ]
+      },
+      {
+        "id": "ny-k4b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ichi\" mean?",
+        "questionFr": "Que veut dire « Ichi » ?",
+        "correctAnswer": "This",
+        "options": [
+          "That",
+          "My bag",
+          "It is mine",
+          "This"
+        ],
+        "correctAnswerFr": "Ceci",
+        "optionsFr": [
+          "Cela",
+          "Mon sac",
+          "C'est à moi",
+          "Ceci"
+        ],
+        "explain": "\"Ichi\" = This.",
+        "explainFr": "« Ichi » = Ceci."
+      },
+      {
+        "id": "ny-k4b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Icho\" mean?",
+        "questionFr": "Que veut dire « Icho » ?",
+        "correctAnswer": "That",
+        "options": [
+          "That",
+          "This",
+          "My bag",
+          "Whose is it?"
+        ],
+        "correctAnswerFr": "Cela",
+        "optionsFr": [
+          "Cela",
+          "Ceci",
+          "Mon sac",
+          "C'est à qui ?"
+        ],
+        "explain": "\"Icho\" = That.",
+        "explainFr": "« Icho » = Cela."
+      },
+      {
+        "id": "ny-k4b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Chikwama changa\" mean?",
+        "questionFr": "Que veut dire « Chikwama changa » ?",
+        "correctAnswer": "My bag",
+        "options": [
+          "That",
+          "This",
+          "It is yours",
+          "My bag"
+        ],
+        "correctAnswerFr": "Mon sac",
+        "optionsFr": [
+          "Cela",
+          "Ceci",
+          "C'est à toi",
+          "Mon sac"
+        ],
+        "explain": "\"Chikwama changa\" = My bag.",
+        "explainFr": "« Chikwama changa » = Mon sac."
+      },
+      {
+        "id": "ny-k4b4-q9",
+        "type": "multiple-choice",
+        "question": "Do what Kondwani asks: \"Kapu iyi ndi yanga. Ndipatseni.\"",
+        "questionFr": "Fais ce que demande Kondwani : « Kapu iyi ndi yanga. Ndipatseni. »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Kapu iyi\" = this cup (the red one he points at); \"yanga\" = mine, for kapu.",
+        "explainFr": "« Kapu iyi » = cette tasse (la rouge) ; « yanga » = à moi, pour kapu.",
+        "act": {
+          "scene": "shop",
+          "line": "Kapu iyi ndi yanga. Ndipatseni.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ny-k4b4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Whose is it?\" in Chichewa?",
+        "questionFr": "Comment dit-on « C'est à qui ? » en chichewa ?",
+        "correctAnswer": "Ndi cha ndani?",
+        "options": [
+          "Icho",
+          "Ndi chako",
+          "Ndi changa",
+          "Ndi cha ndani?"
+        ],
+        "explain": "\"Ndi cha ndani?\" = Whose is it?",
+        "explainFr": "« Ndi cha ndani? » = C'est à qui ?"
+      },
+      {
+        "id": "ny-k4b4-q11",
+        "type": "type-answer",
+        "question": "Type \"Whose is it?\" in Chichewa",
+        "questionFr": "Écris « C'est à qui ? » en chichewa",
+        "correctAnswer": "Ndi cha ndani",
+        "explain": "\"Ndi cha ndani?\" = Whose is it?",
+        "explainFr": "« Ndi cha ndani? » = C'est à qui ?"
+      },
+      {
+        "id": "ny-k4b4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is mine\" in Chichewa?",
+        "questionFr": "Comment dit-on « C'est à moi » en chichewa ?",
+        "correctAnswer": "Ndi changa",
+        "options": [
+          "Ndi cha ndani?",
+          "Ndi chako",
+          "Icho",
+          "Ndi changa"
+        ],
+        "explain": "\"Changa\" = mine, for a chi- thing (chikwama, chipewa); it changes with the thing.",
+        "explainFr": "« Changa » = à moi, pour une chose en chi- (chikwama, chipewa) ; il change avec la chose."
+      },
+      {
+        "id": "ny-k4b4-q13",
+        "type": "multiple-choice",
+        "question": "\"Buledi uyu ndi wako.\" Whose bread?",
+        "questionFr": "« Buledi uyu ndi wako. » À qui est le pain ?",
+        "correctAnswer": "Yours",
+        "options": [
+          "Yours",
+          "Mine",
+          "Nobody's",
+          "Agogo's"
+        ],
+        "correctAnswerFr": "À toi",
+        "optionsFr": [
+          "À toi",
+          "À moi",
+          "À personne",
+          "À Agogo"
+        ]
+      },
+      {
+        "id": "ny-k4b4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is yours\" in Chichewa?",
+        "questionFr": "Comment dit-on « C'est à toi » en chichewa ?",
+        "correctAnswer": "Ndi chako",
+        "options": [
+          "Icho",
+          "Ndi chako",
+          "Ndi changa",
+          "Chikwama changa"
+        ],
+        "explain": "\"Ndi chako\" = It is yours.",
+        "explainFr": "« Ndi chako » = C'est à toi."
+      },
+      {
+        "id": "ny-k4b4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"This\" in Chichewa?",
+        "questionFr": "Comment dit-on « Ceci » en chichewa ?",
+        "correctAnswer": "Ichi",
+        "options": [
+          "Ndi cha ndani?",
+          "Icho",
+          "Chikwama changa",
+          "Ichi"
+        ],
+        "explain": "\"Ichi\" = This.",
+        "explainFr": "« Ichi » = Ceci."
+      },
+      {
+        "id": "ny-k4b4-q16",
+        "type": "type-answer",
+        "question": "Type \"It is mine\" in Chichewa",
+        "questionFr": "Écris « C'est à moi » en chichewa",
+        "correctAnswer": "Ndi changa",
+        "explain": "\"Changa\" = mine, for a chi- thing (chikwama, chipewa); it changes with the thing.",
+        "explainFr": "« Changa » = à moi, pour une chose en chi- (chikwama, chipewa) ; il change avec la chose."
+      },
+      {
+        "id": "ny-k4b4-q17",
+        "type": "type-answer",
+        "question": "Say \"it is mine\" (a chi- thing).",
+        "questionFr": "Dis « c'est à moi » (une chose en chi-).",
+        "correctAnswer": "Ndi changa"
+      },
+      {
+        "id": "ny-k4b4-q18",
+        "type": "type-answer",
+        "question": "Type \"It is yours\" in Chichewa",
+        "questionFr": "Écris « C'est à toi » en chichewa",
+        "correctAnswer": "Ndi chako",
+        "explain": "\"Ndi chako\" = It is yours.",
+        "explainFr": "« Ndi chako » = C'est à toi."
+      },
+      {
+        "id": "ny-k4b4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"That\" in Chichewa?",
+        "questionFr": "Comment dit-on « Cela » en chichewa ?",
+        "correctAnswer": "Icho",
+        "options": [
+          "Ndi changa",
+          "Icho",
+          "Chikwama changa",
+          "Ndi cha ndani?"
+        ],
+        "explain": "\"Icho\" = That.",
+        "explainFr": "« Icho » = Cela."
+      },
+      {
+        "id": "ny-k4b4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"My bag\" in Chichewa?",
+        "questionFr": "Comment dit-on « Mon sac » en chichewa ?",
+        "correctAnswer": "Chikwama changa",
+        "options": [
+          "Ndi chako",
+          "Chikwama changa",
+          "Ndi cha ndani?",
+          "Ichi"
+        ],
+        "explain": "\"Chikwama changa\" = My bag.",
+        "explainFr": "« Chikwama changa » = Mon sac."
+      }
+    ]
+  },
+  {
+    "id": "ny-k4b-5",
+    "stageId": "chichewa-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the wants chest",
+    "titleFr": "Révision : le coffre des envies",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k4b5-q1",
+        "type": "multiple-choice",
+        "question": "Chikondi brought things for the shop and says: \"Muli ndi ndalama? Lipirani kwacha makumi awiri.\" Pay with K10 notes.",
+        "questionFr": "Chikondi a livré la boutique et dit : « Muli ndi ndalama? Lipirani kwacha makumi awiri. » Paie avec des billets de 10 K.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "\"Muli ndi ndalama?\" = do you have money?",
+        "explainFr": "« Muli ndi ndalama ? » = avez-vous de l'argent ?",
+        "act": {
+          "scene": "shop",
+          "line": "Muli ndi ndalama? Lipirani kwacha makumi awiri.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ny-k4b5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ndi cha ndani?\" mean?",
+        "questionFr": "Que veut dire « Ndi cha ndani? » ?",
+        "correctAnswer": "Whose is it?",
+        "options": [
+          "That",
+          "Whose is it?",
+          "It is mine",
+          "This"
+        ],
+        "correctAnswerFr": "C'est à qui ?",
+        "optionsFr": [
+          "Cela",
+          "C'est à qui ?",
+          "C'est à moi",
+          "Ceci"
+        ],
+        "explain": "\"Ndi cha ndani?\" = Whose is it?",
+        "explainFr": "« Ndi cha ndani? » = C'est à qui ?"
+      },
+      {
+        "id": "ny-k4b5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Mukufuna chiyani?\" mean?",
+        "questionFr": "Que veut dire « Mukufuna chiyani? » ?",
+        "correctAnswer": "What do you want?",
+        "options": [
+          "What do you want?",
+          "A lot, many",
+          "A little",
+          "I don't want"
+        ],
+        "correctAnswerFr": "Que voulez-vous ?",
+        "optionsFr": [
+          "Que voulez-vous ?",
+          "Beaucoup",
+          "Un peu",
+          "Je ne veux pas"
+        ],
+        "explain": "\"Mukufuna chiyani?\" = What do you want?",
+        "explainFr": "« Mukufuna chiyani? » = Que voulez-vous ?"
+      },
+      {
+        "id": "ny-k4b5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Some, others\" in Chichewa?",
+        "questionFr": "Comment dit-on « Certains, autres » en chichewa ?",
+        "correctAnswer": "Zina",
+        "options": [
+          "Zambiri",
+          "Mukufuna chiyani?",
+          "Pang'ono",
+          "Zina"
+        ],
+        "explain": "\"Zina\" = Some, others.",
+        "explainFr": "« Zina » = Certains, autres."
+      },
+      {
+        "id": "ny-k4b5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Zambiri\" mean?",
+        "questionFr": "Que veut dire « Zambiri » ?",
+        "correctAnswer": "A lot, many",
+        "options": [
+          "A little",
+          "A lot, many",
+          "Some, others",
+          "What do you want?"
+        ],
+        "correctAnswerFr": "Beaucoup",
+        "optionsFr": [
+          "Un peu",
+          "Beaucoup",
+          "Certains, autres",
+          "Que voulez-vous ?"
+        ],
+        "explain": "\"Zambiri\" = A lot, many.",
+        "explainFr": "« Zambiri » = Beaucoup."
+      },
+      {
+        "id": "ny-k4b5-q6",
+        "type": "multiple-choice",
+        "question": "\"Mpunga palibe. Bweraninso mawa.\" What should the customer do?",
+        "questionFr": "« Mpunga palibe. Bweraninso mawa. » Que doit faire le client ?",
+        "correctAnswer": "Come back tomorrow",
+        "options": [
+          "Come back tomorrow",
+          "Pay now",
+          "Take the rice",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Revenir demain",
+        "optionsFr": [
+          "Revenir demain",
+          "Payer maintenant",
+          "Prendre le riz",
+          "S'asseoir"
+        ]
+      },
+      {
+        "id": "ny-k4b5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come back tomorrow\" in Chichewa?",
+        "questionFr": "Comment dit-on « Revenez demain » en chichewa ?",
+        "correctAnswer": "Bweraninso mawa",
+        "options": [
+          "Bweraninso",
+          "Palibe",
+          "Mawa",
+          "Bweraninso mawa"
+        ],
+        "explain": "\"Bweraninso mawa\" = Come back tomorrow.",
+        "explainFr": "« Bweraninso mawa » = Revenez demain."
+      },
+      {
+        "id": "ny-k4b5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"To buy\" in Chichewa?",
+        "questionFr": "Comment dit-on « Acheter » en chichewa ?",
+        "correctAnswer": "Kugula",
+        "options": [
+          "Kugulitsa",
+          "Kugula",
+          "Ndikugula",
+          "Ndilibe ndalama"
+        ],
+        "explain": "\"Kugula\" = To buy.",
+        "explainFr": "« Kugula » = Acheter."
+      },
+      {
+        "id": "ny-k4b5-q9",
+        "type": "type-answer",
+        "question": "Type \"I have money\" in Chichewa",
+        "questionFr": "Écris « J'ai de l'argent » en chichewa",
+        "correctAnswer": "Ndili ndi ndalama",
+        "explain": "\"Ndili ndi ndalama\" = I have money.",
+        "explainFr": "« Ndili ndi ndalama » = J'ai de l'argent."
+      },
+      {
+        "id": "ny-k4b5-q10",
+        "type": "multiple-choice",
+        "question": "Do what Agogo Banda asks: \"Ndikufuna mazira ambiri!\"",
+        "questionFr": "Fais ce que demande Agogo Banda : « Ndikufuna mazira ambiri! »",
+        "correctAnswer": "Give the eggs",
+        "options": [
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil",
+          "Give the rice"
+        ],
+        "correctAnswerFr": "Donne les œufs",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le riz"
+        ],
+        "explain": "\"Ambiri\" = a lot (it agrees with mazira).",
+        "explainFr": "« Ambiri » = beaucoup (s'accorde avec mazira).",
+        "act": {
+          "scene": "shop",
+          "line": "Ndikufuna mazira ambiri!",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ny-k4b5-q11",
+        "type": "multiple-choice",
+        "question": "Do what Kondwani asks: \"Kapu iyi ndi yanga. Ndipatseni.\"",
+        "questionFr": "Fais ce que demande Kondwani : « Kapu iyi ndi yanga. Ndipatseni. »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Kapu iyi\" = this cup (the red one he points at); \"yanga\" = mine, for kapu.",
+        "explainFr": "« Kapu iyi » = cette tasse (la rouge) ; « yanga » = à moi, pour kapu.",
+        "act": {
+          "scene": "shop",
+          "line": "Kapu iyi ndi yanga. Ndipatseni.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ny-k4b5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Bweraninso mawa\" mean?",
+        "questionFr": "Que veut dire « Bweraninso mawa » ?",
+        "correctAnswer": "Come back tomorrow",
+        "options": [
+          "Come back tomorrow",
+          "Tomorrow",
+          "It is finished",
+          "There is none"
+        ],
+        "correctAnswerFr": "Revenez demain",
+        "optionsFr": [
+          "Revenez demain",
+          "Demain",
+          "C'est fini",
+          "Il n'y en a pas"
+        ],
+        "explain": "\"Bweraninso mawa\" = Come back tomorrow.",
+        "explainFr": "« Bweraninso mawa » = Revenez demain."
+      },
+      {
+        "id": "ny-k4b5-q13",
+        "type": "type-answer",
+        "question": "Type \"It is yours\" in Chichewa",
+        "questionFr": "Écris « C'est à toi » en chichewa",
+        "correctAnswer": "Ndi chako",
+        "explain": "\"Ndi chako\" = It is yours.",
+        "explainFr": "« Ndi chako » = C'est à toi."
+      },
+      {
+        "id": "ny-k4b5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Icho\" mean?",
+        "questionFr": "Que veut dire « Icho » ?",
+        "correctAnswer": "That",
+        "options": [
+          "That",
+          "This",
+          "My bag",
+          "Whose is it?"
+        ],
+        "correctAnswerFr": "Cela",
+        "optionsFr": [
+          "Cela",
+          "Ceci",
+          "Mon sac",
+          "C'est à qui ?"
+        ],
+        "explain": "\"Icho\" = That.",
+        "explainFr": "« Icho » = Cela."
+      },
+      {
+        "id": "ny-k4b5-q15",
+        "type": "type-answer",
+        "question": "Type \"To buy\" in Chichewa",
+        "questionFr": "Écris « Acheter » en chichewa",
+        "correctAnswer": "Kugula",
+        "explain": "\"Kugula\" = To buy.",
+        "explainFr": "« Kugula » = Acheter."
+      },
+      {
+        "id": "ny-k4b5-q16",
+        "type": "type-answer",
+        "question": "Type \"There is some\" in Chichewa",
+        "questionFr": "Écris « Il y en a » en chichewa",
+        "correctAnswer": "Zilipo",
+        "explain": "\"Zilipo\" = There is some.",
+        "explainFr": "« Zilipo » = Il y en a."
+      },
+      {
+        "id": "ny-k4b5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Ndi chako\" mean?",
+        "questionFr": "Que veut dire « Ndi chako » ?",
+        "correctAnswer": "It is yours",
+        "options": [
+          "Whose is it?",
+          "That",
+          "It is mine",
+          "It is yours"
+        ],
+        "correctAnswerFr": "C'est à toi",
+        "optionsFr": [
+          "C'est à qui ?",
+          "Cela",
+          "C'est à moi",
+          "C'est à toi"
+        ],
+        "explain": "\"Ndi chako\" = It is yours.",
+        "explainFr": "« Ndi chako » = C'est à toi."
+      },
+      {
+        "id": "ny-k4b5-q18",
+        "type": "multiple-choice",
+        "question": "\"Mayi Phiri amagulitsa buledi.\" What does she do?",
+        "questionFr": "« Mayi Phiri amagulitsa buledi. » Que fait-elle ?",
+        "correctAnswer": "She sells bread",
+        "options": [
+          "She sells bread",
+          "She buys bread",
+          "She eats bread",
+          "She bakes bread"
+        ],
+        "correctAnswerFr": "Elle vend du pain",
+        "optionsFr": [
+          "Elle vend du pain",
+          "Elle achète du pain",
+          "Elle mange du pain",
+          "Elle fait du pain"
+        ]
+      },
+      {
+        "id": "ny-k4b5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"I want\" in Chichewa?",
+        "questionFr": "Comment dit-on « Je veux » en chichewa ?",
+        "correctAnswer": "Ndikufuna",
+        "options": [
+          "Zambiri",
+          "Pang'ono",
+          "Ndikufuna",
+          "Zina"
+        ],
+        "explain": "\"Ndikufuna\" = I want.",
+        "explainFr": "« Ndikufuna » = Je veux."
+      },
+      {
+        "id": "ny-k4b5-q20",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Kodi sopo ilipo? Ndipatseni imodzi.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Kodi sopo ilipo? Ndipatseni imodzi. »",
+        "correctAnswer": "Give the soap",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le savon",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "There is soap: give her one (\"imodzi\" = one).",
+        "explainFr": "Il y a du savon : donne-lui en un (« imodzi » = un).",
+        "act": {
+          "scene": "shop",
+          "line": "Kodi sopo ilipo? Ndipatseni imodzi.",
+          "npc": "woman"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ny-k4b-6",
+    "stageId": "chichewa-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A busy afternoon at the shop",
+    "titleFr": "Un après-midi chargé à la boutique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k4b6-q1",
+        "type": "multiple-choice",
+        "question": "A child comes in: \"Ndikufuna buledi, koma ndilibe ndalama.\" What does it mean?",
+        "questionFr": "Un enfant entre : « Ndikufuna buledi, koma ndilibe ndalama. » Que veut-il dire ?",
+        "correctAnswer": "I want bread, but I have no money",
+        "options": [
+          "I want bread, but I have no money",
+          "I have bread and money",
+          "I sell bread",
+          "I do not want bread"
+        ],
+        "correctAnswerFr": "Je veux du pain, mais je n'ai pas d'argent",
+        "optionsFr": [
+          "Je veux du pain, mais je n'ai pas d'argent",
+          "J'ai du pain et de l'argent",
+          "Je vends du pain",
+          "Je ne veux pas de pain"
+        ],
+        "explain": "\"Koma\" = but.",
+        "explainFr": "« Koma » = mais."
+      },
+      {
+        "id": "ny-k4b6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"This\" in Chichewa?",
+        "questionFr": "Comment dit-on « Ceci » en chichewa ?",
+        "correctAnswer": "Ichi",
+        "options": [
+          "Ndi cha ndani?",
+          "Icho",
+          "Chikwama changa",
+          "Ichi"
+        ],
+        "explain": "\"Ichi\" = This.",
+        "explainFr": "« Ichi » = Ceci."
+      },
+      {
+        "id": "ny-k4b6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kugulitsa\" mean?",
+        "questionFr": "Que veut dire « Kugulitsa » ?",
+        "correctAnswer": "To sell",
+        "options": [
+          "I have money",
+          "To buy",
+          "I am buying",
+          "To sell"
+        ],
+        "correctAnswerFr": "Vendre",
+        "optionsFr": [
+          "J'ai de l'argent",
+          "Acheter",
+          "J'achète",
+          "Vendre"
+        ],
+        "explain": "\"Kugula\" = buy, \"kugulitsa\" = sell (make someone buy).",
+        "explainFr": "« Kugula » = acheter, « kugulitsa » = vendre (faire acheter)."
+      },
+      {
+        "id": "ny-k4b6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Tenga buledi uyu, ndi mphatso.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Tenga buledi uyu, ndi mphatso. »",
+        "correctAnswer": "Give the bread",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le pain",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "Mayi Phiri gives it as a gift (\"mphatso\"): hand him the bread.",
+        "explainFr": "Mayi Phiri l'offre (« mphatso ») : donne-lui le pain.",
+        "act": {
+          "scene": "shop",
+          "line": "Tenga buledi uyu, ndi mphatso.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k4b6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Ndilibe ndalama\" mean?",
+        "questionFr": "Que veut dire « Ndilibe ndalama » ?",
+        "correctAnswer": "I don't have money",
+        "options": [
+          "To sell",
+          "I have money",
+          "I don't have money",
+          "I am buying"
+        ],
+        "correctAnswerFr": "Je n'ai pas d'argent",
+        "optionsFr": [
+          "Vendre",
+          "J'ai de l'argent",
+          "Je n'ai pas d'argent",
+          "J'achète"
+        ],
+        "explain": "\"Ndilibe ndalama\" = I don't have money.",
+        "explainFr": "« Ndilibe ndalama » = Je n'ai pas d'argent."
+      },
+      {
+        "id": "ny-k4b6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ndi cha ndani?\" mean?",
+        "questionFr": "Que veut dire « Ndi cha ndani? » ?",
+        "correctAnswer": "Whose is it?",
+        "options": [
+          "That",
+          "Whose is it?",
+          "It is mine",
+          "This"
+        ],
+        "correctAnswerFr": "C'est à qui ?",
+        "optionsFr": [
+          "Cela",
+          "C'est à qui ?",
+          "C'est à moi",
+          "Ceci"
+        ],
+        "explain": "\"Ndi cha ndani?\" = Whose is it?",
+        "explainFr": "« Ndi cha ndani? » = C'est à qui ?"
+      },
+      {
+        "id": "ny-k4b6-q7",
+        "type": "multiple-choice",
+        "question": "Agogo asks for sugar. It is sold out. What do you say?",
+        "questionFr": "Agogo demande du sucre. Il n'y en a plus. Que dis-tu ?",
+        "correctAnswer": "Shuga yatha, Agogo",
+        "options": [
+          "Shuga yatha, Agogo",
+          "Shuga ilipo, Agogo",
+          "Ndikufuna shuga, Agogo",
+          "Ndi changa, Agogo"
+        ]
+      },
+      {
+        "id": "ny-k4b6-q8",
+        "type": "type-answer",
+        "question": "Type \"I want\" in Chichewa",
+        "questionFr": "Écris « Je veux » en chichewa",
+        "correctAnswer": "Ndikufuna",
+        "explain": "\"Ndikufuna\" = I want.",
+        "explainFr": "« Ndikufuna » = Je veux."
+      },
+      {
+        "id": "ny-k4b6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Whose is it?\" in Chichewa?",
+        "questionFr": "Comment dit-on « C'est à qui ? » en chichewa ?",
+        "correctAnswer": "Ndi cha ndani?",
+        "options": [
+          "Icho",
+          "Ndi chako",
+          "Ndi changa",
+          "Ndi cha ndani?"
+        ],
+        "explain": "\"Ndi cha ndani?\" = Whose is it?",
+        "explainFr": "« Ndi cha ndani? » = C'est à qui ?"
+      },
+      {
+        "id": "ny-k4b6-q10",
+        "type": "multiple-choice",
+        "question": "Agogo Banda brought things for the shop and says: \"Muli ndi ndalama? Kwacha makumi anayi.\" Pay with K10 notes.",
+        "questionFr": "Agogo Banda a livré la boutique et dit : « Muli ndi ndalama? Kwacha makumi anayi. » Paie avec des billets de 10 K.",
+        "correctAnswer": "40",
+        "options": [
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "explain": "Forty kwacha.",
+        "explainFr": "Quarante kwacha.",
+        "act": {
+          "scene": "shop",
+          "line": "Muli ndi ndalama? Kwacha makumi anayi.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ny-k4b6-q11",
+        "type": "type-answer",
+        "question": "Say \"it is finished\".",
+        "questionFr": "Dis « c'est fini ».",
+        "correctAnswer": "Zatha"
+      },
+      {
+        "id": "ny-k4b6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come back tomorrow\" in Chichewa?",
+        "questionFr": "Comment dit-on « Revenez demain » en chichewa ?",
+        "correctAnswer": "Bweraninso mawa",
+        "options": [
+          "Bweraninso",
+          "Palibe",
+          "Mawa",
+          "Bweraninso mawa"
+        ],
+        "explain": "\"Bweraninso mawa\" = Come back tomorrow.",
+        "explainFr": "« Bweraninso mawa » = Revenez demain."
+      },
+      {
+        "id": "ny-k4b6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Ika sopo pansi pa benchi.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Ika sopo pansi pa benchi. »",
+        "correctAnswer": "Put the soap under the bench",
+        "options": [
+          "Put the soap on the table",
+          "Put the soap in the basket",
+          "Put the soap under the bench",
+          "Put the bread under the bench"
+        ],
+        "correctAnswerFr": "Mets le savon sous le banc",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets le savon dans le panier",
+          "Mets le savon sous le banc",
+          "Mets le pain sous le banc"
+        ],
+        "explain": "Soap under the bench.",
+        "explainFr": "Le savon sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Ika sopo pansi pa benchi.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ny-k4b6-q14",
+        "type": "type-answer",
+        "question": "Say \"it is mine\" (a chi- thing).",
+        "questionFr": "Dis « c'est à moi » (une chose en chi-).",
+        "correctAnswer": "Ndi changa"
+      },
+      {
+        "id": "ny-k4b6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Ndikugula\" mean?",
+        "questionFr": "Que veut dire « Ndikugula » ?",
+        "correctAnswer": "I am buying",
+        "options": [
+          "I don't have money",
+          "I am buying",
+          "To sell",
+          "He, she sells"
+        ],
+        "correctAnswerFr": "J'achète",
+        "optionsFr": [
+          "Je n'ai pas d'argent",
+          "J'achète",
+          "Vendre",
+          "Il, elle vend"
+        ],
+        "explain": "\"Ndikugula\" = I am buying.",
+        "explainFr": "« Ndikugula » = J'achète."
+      },
+      {
+        "id": "ny-k4b6-q16",
+        "type": "multiple-choice",
+        "question": "Closing time. Mayi Phiri: \"Lero ndagulitsa zambiri!\" How was the day?",
+        "questionFr": "La fermeture. Mayi Phiri : « Lero ndagulitsa zambiri ! » Comment était la journée ?",
+        "correctAnswer": "She sold a lot",
+        "options": [
+          "She sold a lot",
+          "She bought a lot",
+          "She slept a lot",
+          "She sold nothing"
+        ],
+        "correctAnswerFr": "Elle a beaucoup vendu",
+        "optionsFr": [
+          "Elle a beaucoup vendu",
+          "Elle a beaucoup acheté",
+          "Elle a beaucoup dormi",
+          "Elle n'a rien vendu"
+        ]
+      },
+      {
+        "id": "ny-k4b6-q17",
+        "type": "multiple-choice",
+        "question": "The bag is yours. What do you say?",
+        "questionFr": "Le sac est à toi. Que dis-tu ?",
+        "correctAnswer": "Ndi changa, chikwama changa",
+        "options": [
+          "Ndi changa, chikwama changa",
+          "Ndi chako",
+          "Zatha",
+          "Sindikufuna"
+        ]
+      },
+      {
+        "id": "ny-k4b6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Zatha\" mean?",
+        "questionFr": "Que veut dire « Zatha » ?",
+        "correctAnswer": "It is finished",
+        "options": [
+          "Come back tomorrow",
+          "Tomorrow",
+          "It is finished",
+          "There is none"
+        ],
+        "correctAnswerFr": "C'est fini",
+        "optionsFr": [
+          "Revenez demain",
+          "Demain",
+          "C'est fini",
+          "Il n'y en a pas"
+        ],
+        "explain": "\"Zatha\" = It is finished.",
+        "explainFr": "« Zatha » = C'est fini."
+      },
+      {
+        "id": "ny-k4b6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come again\" in Chichewa?",
+        "questionFr": "Comment dit-on « Revenez » en chichewa ?",
+        "correctAnswer": "Bweraninso",
+        "options": [
+          "Zilipo",
+          "Palibe",
+          "Bweraninso",
+          "Mawa"
+        ],
+        "explain": "\"-nso\" at the end = again: bwerani = come, bweraninso = come again.",
+        "explainFr": "« -nso » à la fin = encore : bwerani = venez, bweraninso = revenez."
+      },
+      {
+        "id": "ny-k4b6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Amagulitsa\" mean?",
+        "questionFr": "Que veut dire « Amagulitsa » ?",
+        "correctAnswer": "He, she sells",
+        "options": [
+          "He, she sells",
+          "I don't have money",
+          "I am buying",
+          "To buy"
+        ],
+        "correctAnswerFr": "Il, elle vend",
+        "optionsFr": [
+          "Il, elle vend",
+          "Je n'ai pas d'argent",
+          "J'achète",
+          "Acheter"
+        ],
+        "explain": "\"Amagulitsa\" = He, she sells.",
+        "explainFr": "« Amagulitsa » = Il, elle vend."
+      }
+    ]
+  },
+  {
+    "id": "ny-k4b-7",
+    "stageId": "chichewa-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The trader test",
+    "titleFr": "L'épreuve du commerçant",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k4b7-q1",
+        "type": "multiple-choice",
+        "question": "The trader test. A customer: \"Kodi mpunga ulipo?\" There is none. Best answer?",
+        "questionFr": "L'épreuve du commerçant. Un client : « Kodi mpunga ulipo ? » Il n'y en a pas. Meilleure réponse ?",
+        "correctAnswer": "Ayi, palibe. Bweraninso mawa",
+        "options": [
+          "Ayi, palibe. Bweraninso mawa",
+          "Inde, ulipo",
+          "Ndikufuna mpunga",
+          "Ndi changa"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Kodi mpunga ulipo?"
+        }
+      },
+      {
+        "id": "ny-k4b7-m1",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi says: \"Ika sopo pansi pa benchi.\"",
+        "questionFr": "Fais ce que dit Chikondi : « Ika sopo pansi pa benchi. »",
+        "correctAnswer": "Put the soap under the bench",
+        "options": [
+          "Put the soap on the table",
+          "Put the soap in the basket",
+          "Put the soap under the bench",
+          "Put the bread under the bench"
+        ],
+        "correctAnswerFr": "Mets le savon sous le banc",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets le savon dans le panier",
+          "Mets le savon sous le banc",
+          "Mets le pain sous le banc"
+        ],
+        "explain": "Soap under the bench.",
+        "explainFr": "Le savon sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Ika sopo pansi pa benchi.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ny-k4b7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come again\" in Chichewa?",
+        "questionFr": "Comment dit-on « Revenez » en chichewa ?",
+        "correctAnswer": "Bweraninso",
+        "options": [
+          "Zilipo",
+          "Palibe",
+          "Bweraninso",
+          "Mawa"
+        ],
+        "explain": "\"-nso\" at the end = again: bwerani = come, bweraninso = come again.",
+        "explainFr": "« -nso » à la fin = encore : bwerani = venez, bweraninso = revenez."
+      },
+      {
+        "id": "ny-k4b7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is mine\" in Chichewa?",
+        "questionFr": "Comment dit-on « C'est à moi » en chichewa ?",
+        "correctAnswer": "Ndi changa",
+        "options": [
+          "Ndi cha ndani?",
+          "Ndi chako",
+          "Icho",
+          "Ndi changa"
+        ],
+        "explain": "\"Changa\" = mine, for a chi- thing (chikwama, chipewa); it changes with the thing.",
+        "explainFr": "« Changa » = à moi, pour une chose en chi- (chikwama, chipewa) ; il change avec la chose."
+      },
+      {
+        "id": "ny-k4b7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"To sell\" in Chichewa?",
+        "questionFr": "Comment dit-on « Vendre » en chichewa ?",
+        "correctAnswer": "Kugulitsa",
+        "options": [
+          "Ndilibe ndalama",
+          "Kugula",
+          "Amagulitsa",
+          "Kugulitsa"
+        ],
+        "explain": "\"Kugula\" = buy, \"kugulitsa\" = sell (make someone buy).",
+        "explainFr": "« Kugula » = acheter, « kugulitsa » = vendre (faire acheter)."
+      },
+      {
+        "id": "ny-k4b7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Zina\" mean?",
+        "questionFr": "Que veut dire « Zina » ?",
+        "correctAnswer": "Some, others",
+        "options": [
+          "Some, others",
+          "I want",
+          "What do you want?",
+          "I don't want"
+        ],
+        "correctAnswerFr": "Certains, autres",
+        "optionsFr": [
+          "Certains, autres",
+          "Je veux",
+          "Que voulez-vous ?",
+          "Je ne veux pas"
+        ],
+        "explain": "\"Zina\" = Some, others.",
+        "explainFr": "« Zina » = Certains, autres."
+      },
+      {
+        "id": "ny-k4b7-m6",
+        "type": "type-answer",
+        "question": "Type \"There is none\" in Chichewa",
+        "questionFr": "Écris « Il n'y en a pas » en chichewa",
+        "correctAnswer": "Palibe",
+        "explain": "\"Palibe\" = there is none; you met it in \"Palibe vuto\" = no problem.",
+        "explainFr": "« Palibe » = il n'y en a pas ; tu l'as vu dans « Palibe vuto » = pas de problème."
+      },
+      {
+        "id": "ny-k4b7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tomorrow\" in Chichewa?",
+        "questionFr": "Comment dit-on « Demain » en chichewa ?",
+        "correctAnswer": "Mawa",
+        "options": [
+          "Bweraninso mawa",
+          "Zatha",
+          "Zilipo",
+          "Mawa"
+        ],
+        "explain": "\"Mawa\" = Tomorrow.",
+        "explainFr": "« Mawa » = Demain."
+      },
+      {
+        "id": "ny-k4b7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Sindikufuna\" mean?",
+        "questionFr": "Que veut dire « Sindikufuna » ?",
+        "correctAnswer": "I don't want",
+        "options": [
+          "I want",
+          "A little",
+          "What do you want?",
+          "I don't want"
+        ],
+        "correctAnswerFr": "Je ne veux pas",
+        "optionsFr": [
+          "Je veux",
+          "Un peu",
+          "Que voulez-vous ?",
+          "Je ne veux pas"
+        ],
+        "explain": "\"Ndikufuna\" = I want; \"sindikufuna\" = I do not want (si- at the start again).",
+        "explainFr": "« Ndikufuna » = je veux ; « sindikufuna » = je ne veux pas (encore si- au début)."
+      },
+      {
+        "id": "ny-k4b7-m9",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Tenga buledi uyu, ndi mphatso.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Tenga buledi uyu, ndi mphatso. »",
+        "correctAnswer": "Give the bread",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le pain",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "Mayi Phiri gives it as a gift (\"mphatso\"): hand him the bread.",
+        "explainFr": "Mayi Phiri l'offre (« mphatso ») : donne-lui le pain.",
+        "act": {
+          "scene": "shop",
+          "line": "Tenga buledi uyu, ndi mphatso.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k4b7-m10",
+        "type": "type-answer",
+        "question": "Type \"Whose is it?\" in Chichewa",
+        "questionFr": "Écris « C'est à qui ? » en chichewa",
+        "correctAnswer": "Ndi cha ndani",
+        "explain": "\"Ndi cha ndani?\" = Whose is it?",
+        "explainFr": "« Ndi cha ndani? » = C'est à qui ?"
+      },
+      {
+        "id": "ny-k4b7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Ndili ndi ndalama\" mean?",
+        "questionFr": "Que veut dire « Ndili ndi ndalama » ?",
+        "correctAnswer": "I have money",
+        "options": [
+          "To buy",
+          "I don't have money",
+          "He, she sells",
+          "I have money"
+        ],
+        "correctAnswerFr": "J'ai de l'argent",
+        "optionsFr": [
+          "Acheter",
+          "Je n'ai pas d'argent",
+          "Il, elle vend",
+          "J'ai de l'argent"
+        ],
+        "explain": "\"Ndili ndi ndalama\" = I have money.",
+        "explainFr": "« Ndili ndi ndalama » = J'ai de l'argent."
+      },
+      {
+        "id": "ny-k4b7-m12",
+        "type": "type-answer",
+        "question": "Type \"I don't have money\" in Chichewa",
+        "questionFr": "Écris « Je n'ai pas d'argent » en chichewa",
+        "correctAnswer": "Ndilibe ndalama",
+        "explain": "\"Ndilibe ndalama\" = I don't have money.",
+        "explainFr": "« Ndilibe ndalama » = Je n'ai pas d'argent."
+      },
+      {
+        "id": "ny-k4b7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"What do you want?\" in Chichewa?",
+        "questionFr": "Comment dit-on « Que voulez-vous ? » en chichewa ?",
+        "correctAnswer": "Mukufuna chiyani?",
+        "options": [
+          "Zina",
+          "Mukufuna chiyani?",
+          "Zambiri",
+          "Sindikufuna"
+        ],
+        "explain": "\"Mukufuna chiyani?\" = What do you want?",
+        "explainFr": "« Mukufuna chiyani? » = Que voulez-vous ?"
+      },
+      {
+        "id": "ny-k4b7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"Ndi changa\" mean?",
+        "questionFr": "Que veut dire « Ndi changa » ?",
+        "correctAnswer": "It is mine",
+        "options": [
+          "It is mine",
+          "Whose is it?",
+          "This",
+          "My bag"
+        ],
+        "correctAnswerFr": "C'est à moi",
+        "optionsFr": [
+          "C'est à moi",
+          "C'est à qui ?",
+          "Ceci",
+          "Mon sac"
+        ],
+        "explain": "\"Changa\" = mine, for a chi- thing (chikwama, chipewa); it changes with the thing.",
+        "explainFr": "« Changa » = à moi, pour une chose en chi- (chikwama, chipewa) ; il change avec la chose."
+      },
+      {
+        "id": "ny-k4b7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Pang'ono\" mean?",
+        "questionFr": "Que veut dire « Pang'ono » ?",
+        "correctAnswer": "A little",
+        "options": [
+          "What do you want?",
+          "I don't want",
+          "I want",
+          "A little"
+        ],
+        "correctAnswerFr": "Un peu",
+        "optionsFr": [
+          "Que voulez-vous ?",
+          "Je ne veux pas",
+          "Je veux",
+          "Un peu"
+        ],
+        "explain": "\"Pang'ono\" = A little.",
+        "explainFr": "« Pang'ono » = Un peu."
+      },
+      {
+        "id": "ny-k4b7-m16",
+        "type": "type-answer",
+        "question": "Type \"I have money\" in Chichewa",
+        "questionFr": "Écris « J'ai de l'argent » en chichewa",
+        "correctAnswer": "Ndili ndi ndalama",
+        "explain": "\"Ndili ndi ndalama\" = I have money.",
+        "explainFr": "« Ndili ndi ndalama » = J'ai de l'argent."
+      },
+      {
+        "id": "ny-k4b7-m17",
+        "type": "type-answer",
+        "question": "Say \"it is finished\".",
+        "questionFr": "Dis « c'est fini ».",
+        "correctAnswer": "Zatha"
+      },
+      {
+        "id": "ny-k4b7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Ndi chako\" mean?",
+        "questionFr": "Que veut dire « Ndi chako » ?",
+        "correctAnswer": "It is yours",
+        "options": [
+          "Whose is it?",
+          "That",
+          "It is mine",
+          "It is yours"
+        ],
+        "correctAnswerFr": "C'est à toi",
+        "optionsFr": [
+          "C'est à qui ?",
+          "Cela",
+          "C'est à moi",
+          "C'est à toi"
+        ],
+        "explain": "\"Ndi chako\" = It is yours.",
+        "explainFr": "« Ndi chako » = C'est à toi."
+      },
+      {
+        "id": "ny-k4b7-q20",
+        "type": "multiple-choice",
+        "question": "Mayi Phiri: \"Mukudziwa kugulitsa!\" What does she say?",
+        "questionFr": "Mayi Phiri : « Mukudziwa kugulitsa ! » Que dit-elle ?",
+        "correctAnswer": "You know how to sell!",
+        "options": [
+          "You know how to sell!",
+          "You are late!",
+          "Go home!",
+          "Buy bread!"
+        ],
+        "correctAnswerFr": "Tu sais vendre !",
+        "optionsFr": [
+          "Tu sais vendre !",
+          "Tu es en retard !",
+          "Rentre !",
+          "Achète du pain !"
+        ],
+        "explain": "\"Mukudziwa\" = you know, \"kugulitsa\" = to sell.",
+        "explainFr": "« Mukudziwa » = vous savez, « kugulitsa » = vendre.",
+        "talk": {
+          "who": "ada",
+          "line": "Mukudziwa kugulitsa!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "ny-k4c-1",
+    "stageId": "chichewa-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Chachikulu, chaching'ono: big and small",
+    "titleFr": "Chachikulu, chaching'ono : grand et petit",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k4c1-q1",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Ndipatseni chitenje chachikulu.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Ndipatseni chitenje chachikulu. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "\"Chitenje chachikulu\" = the big wrap cloth.",
+        "explainFr": "« Chitenje chachikulu » = le grand pagne.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ndipatseni chitenje chachikulu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k4c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Chachikulu\" mean?",
+        "questionFr": "Que veut dire « Chachikulu » ?",
+        "correctAnswer": "Big (a chi- thing)",
+        "options": [
+          "Wrap cloth",
+          "Shirt",
+          "Small (a chi- thing)",
+          "Big (a chi- thing)"
+        ],
+        "correctAnswerFr": "Grand (chose en chi-)",
+        "optionsFr": [
+          "Pagne",
+          "Chemise",
+          "Petit (chose en chi-)",
+          "Grand (chose en chi-)"
+        ],
+        "explain": "\"Chachikulu\" = big, for a chi- thing: chitenje chachikulu. It changes with the thing.",
+        "explainFr": "« Chachikulu » = grand, pour une chose en chi- : chitenje chachikulu. Il change avec la chose."
+      },
+      {
+        "id": "ny-k4c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Chaching'ono\" mean?",
+        "questionFr": "Que veut dire « Chaching'ono » ?",
+        "correctAnswer": "Small (a chi- thing)",
+        "options": [
+          "Big (a chi- thing)",
+          "Wrap cloth",
+          "Small (a chi- thing)",
+          "Hat, cap"
+        ],
+        "correctAnswerFr": "Petit (chose en chi-)",
+        "optionsFr": [
+          "Grand (chose en chi-)",
+          "Pagne",
+          "Petit (chose en chi-)",
+          "Chapeau, bonnet"
+        ],
+        "explain": "\"Chaching'ono\" = Small (a chi- thing).",
+        "explainFr": "« Chaching'ono » = Petit (chose en chi-)."
+      },
+      {
+        "id": "ny-k4c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Nsalu\" mean?",
+        "questionFr": "Que veut dire « Nsalu » ?",
+        "correctAnswer": "Cloth",
+        "options": [
+          "Big (a chi- thing)",
+          "Shirt",
+          "Cloth",
+          "Small (a chi- thing)"
+        ],
+        "correctAnswerFr": "Tissu",
+        "optionsFr": [
+          "Grand (chose en chi-)",
+          "Chemise",
+          "Tissu",
+          "Petit (chose en chi-)"
+        ],
+        "explain": "\"Nsalu\" = Cloth.",
+        "explainFr": "« Nsalu » = Tissu."
+      },
+      {
+        "id": "ny-k4c1-q5",
+        "type": "multiple-choice",
+        "question": "Do what Kondwani asks: \"Ndikufuna chipewa chaching'ono.\"",
+        "questionFr": "Fais ce que demande Kondwani : « Ndikufuna chipewa chaching'ono. »",
+        "correctAnswer": "Give the cap",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals"
+        ],
+        "correctAnswerFr": "Donne le bonnet",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales"
+        ],
+        "explain": "\"Chipewa chaching'ono\" = the small cap.",
+        "explainFr": "« Chipewa chaching'ono » = le petit bonnet.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ndikufuna chipewa chaching'ono.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ny-k4c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Chitenje\" mean?",
+        "questionFr": "Que veut dire « Chitenje » ?",
+        "correctAnswer": "Wrap cloth",
+        "options": [
+          "Hat, cap",
+          "Wrap cloth",
+          "Cloth",
+          "Shirt"
+        ],
+        "correctAnswerFr": "Pagne",
+        "optionsFr": [
+          "Chapeau, bonnet",
+          "Pagne",
+          "Tissu",
+          "Chemise"
+        ],
+        "explain": "\"Chitenje\" = the bright printed wrap women tie over a skirt or carry a baby in.",
+        "explainFr": "« Chitenje » = le pagne imprimé que les femmes nouent ou utilisent pour porter un bébé."
+      },
+      {
+        "id": "ny-k4c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Malaya\" mean?",
+        "questionFr": "Que veut dire « Malaya » ?",
+        "correctAnswer": "Shirt",
+        "options": [
+          "Wrap cloth",
+          "Shirt",
+          "Cloth",
+          "Hat, cap"
+        ],
+        "correctAnswerFr": "Chemise",
+        "optionsFr": [
+          "Pagne",
+          "Chemise",
+          "Tissu",
+          "Chapeau, bonnet"
+        ],
+        "explain": "\"Malaya\" = Shirt.",
+        "explainFr": "« Malaya » = Chemise."
+      },
+      {
+        "id": "ny-k4c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Chipewa\" mean?",
+        "questionFr": "Que veut dire « Chipewa » ?",
+        "correctAnswer": "Hat, cap",
+        "options": [
+          "Hat, cap",
+          "Big (a chi- thing)",
+          "Cloth",
+          "Shirt"
+        ],
+        "correctAnswerFr": "Chapeau, bonnet",
+        "optionsFr": [
+          "Chapeau, bonnet",
+          "Grand (chose en chi-)",
+          "Tissu",
+          "Chemise"
+        ],
+        "explain": "\"Chipewa\" = Hat, cap.",
+        "explainFr": "« Chipewa » = Chapeau, bonnet."
+      },
+      {
+        "id": "ny-k4c1-q9",
+        "type": "multiple-choice",
+        "question": "Which cloth do women wrap and carry babies in?",
+        "questionFr": "Quel tissu les femmes nouent-elles pour porter les bébés ?",
+        "correctAnswer": "Chitenje",
+        "options": [
+          "Chitenje",
+          "Sopo",
+          "Buledi",
+          "Kapu"
+        ]
+      },
+      {
+        "id": "ny-k4c1-q10",
+        "type": "type-answer",
+        "question": "Type \"Big (a chi- thing)\" in Chichewa",
+        "questionFr": "Écris « Grand (chose en chi-) » en chichewa",
+        "correctAnswer": "Chachikulu",
+        "explain": "\"Chachikulu\" = big, for a chi- thing: chitenje chachikulu. It changes with the thing.",
+        "explainFr": "« Chachikulu » = grand, pour une chose en chi- : chitenje chachikulu. Il change avec la chose."
+      },
+      {
+        "id": "ny-k4c1-q11",
+        "type": "type-answer",
+        "question": "Type \"Small (a chi- thing)\" in Chichewa",
+        "questionFr": "Écris « Petit (chose en chi-) » en chichewa",
+        "correctAnswer": "Chaching'ono",
+        "explain": "\"Chaching'ono\" = Small (a chi- thing).",
+        "explainFr": "« Chaching'ono » = Petit (chose en chi-)."
+      },
+      {
+        "id": "ny-k4c1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Small (a chi- thing)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Petit (chose en chi-) » en chichewa ?",
+        "correctAnswer": "Chaching'ono",
+        "options": [
+          "Chaching'ono",
+          "Chitenje",
+          "Malaya",
+          "Chachikulu"
+        ],
+        "explain": "\"Chaching'ono\" = Small (a chi- thing).",
+        "explainFr": "« Chaching'ono » = Petit (chose en chi-)."
+      },
+      {
+        "id": "ny-k4c1-q13",
+        "type": "multiple-choice",
+        "question": "Do what Agogo Banda asks: \"Ndipatseni malaya.\"",
+        "questionFr": "Fais ce que demande Agogo Banda : « Ndipatseni malaya. »",
+        "correctAnswer": "Give the shirt",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne la chemise",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "\"Malaya\" = shirt.",
+        "explainFr": "« Malaya » = chemise.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ndipatseni malaya.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ny-k4c1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hat, cap\" in Chichewa?",
+        "questionFr": "Comment dit-on « Chapeau, bonnet » en chichewa ?",
+        "correctAnswer": "Chipewa",
+        "options": [
+          "Malaya",
+          "Chitenje",
+          "Chipewa",
+          "Chachikulu"
+        ],
+        "explain": "\"Chipewa\" = Hat, cap.",
+        "explainFr": "« Chipewa » = Chapeau, bonnet."
+      },
+      {
+        "id": "ny-k4c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cloth\" in Chichewa?",
+        "questionFr": "Comment dit-on « Tissu » en chichewa ?",
+        "correctAnswer": "Nsalu",
+        "options": [
+          "Malaya",
+          "Chaching'ono",
+          "Chitenje",
+          "Nsalu"
+        ],
+        "explain": "\"Nsalu\" = Cloth.",
+        "explainFr": "« Nsalu » = Tissu."
+      },
+      {
+        "id": "ny-k4c1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shirt\" in Chichewa?",
+        "questionFr": "Comment dit-on « Chemise » en chichewa ?",
+        "correctAnswer": "Malaya",
+        "options": [
+          "Chitenje",
+          "Chaching'ono",
+          "Malaya",
+          "Chachikulu"
+        ],
+        "explain": "\"Malaya\" = Shirt.",
+        "explainFr": "« Malaya » = Chemise."
+      },
+      {
+        "id": "ny-k4c1-q17",
+        "type": "multiple-choice",
+        "question": "Chikondi's chitenje is very big. Which word fits?",
+        "questionFr": "Le chitenje de Chikondi est très grand. Quel mot convient ?",
+        "correctAnswer": "Chachikulu",
+        "options": [
+          "Chachikulu",
+          "Chaching'ono",
+          "Zatha",
+          "Palibe"
+        ]
+      },
+      {
+        "id": "ny-k4c1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wrap cloth\" in Chichewa?",
+        "questionFr": "Comment dit-on « Pagne » en chichewa ?",
+        "correctAnswer": "Chitenje",
+        "options": [
+          "Chachikulu",
+          "Chitenje",
+          "Chipewa",
+          "Chaching'ono"
+        ],
+        "explain": "\"Chitenje\" = the bright printed wrap women tie over a skirt or carry a baby in.",
+        "explainFr": "« Chitenje » = le pagne imprimé que les femmes nouent ou utilisent pour porter un bébé."
+      },
+      {
+        "id": "ny-k4c1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Big (a chi- thing)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Grand (chose en chi-) » en chichewa ?",
+        "correctAnswer": "Chachikulu",
+        "options": [
+          "Chaching'ono",
+          "Malaya",
+          "Chitenje",
+          "Chachikulu"
+        ],
+        "explain": "\"Chachikulu\" = big, for a chi- thing: chitenje chachikulu. It changes with the thing.",
+        "explainFr": "« Chachikulu » = grand, pour une chose en chi- : chitenje chachikulu. Il change avec la chose."
+      },
+      {
+        "id": "ny-k4c1-q20",
+        "type": "type-answer",
+        "question": "Type \"Cloth\" in Chichewa",
+        "questionFr": "Écris « Tissu » en chichewa",
+        "correctAnswer": "Nsalu",
+        "explain": "\"Nsalu\" = Cloth.",
+        "explainFr": "« Nsalu » = Tissu."
+      }
+    ]
+  },
+  {
+    "id": "ny-k4c-2",
+    "stageId": "chichewa-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Chatsopano, chakale: new and old at the chitenje stall",
+    "titleFr": "Chatsopano, chakale : neuf et vieux au stand de pagnes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k4c2-q1",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Ndikufuna nsapato zatsopano.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Ndikufuna nsapato zatsopano. »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cloth",
+          "Give the sandals",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne les sandales",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "\"Nsapato zatsopano\" = new shoes.",
+        "explainFr": "« Nsapato zatsopano » = des chaussures neuves.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ndikufuna nsapato zatsopano.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k4c2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Chatsopano\" mean?",
+        "questionFr": "Que veut dire « Chatsopano » ?",
+        "correctAnswer": "New (a chi- thing)",
+        "options": [
+          "Shoes",
+          "Look (polite)",
+          "New (a chi- thing)",
+          "Old (a chi- thing)"
+        ],
+        "correctAnswerFr": "Neuf (chose en chi-)",
+        "optionsFr": [
+          "Chaussures",
+          "Regardez",
+          "Neuf (chose en chi-)",
+          "Vieux (chose en chi-)"
+        ],
+        "explain": "\"Chatsopano\" = new, for a chi- thing; shoes (nsapato) are \"zatsopano\".",
+        "explainFr": "« Chatsopano » = neuf, pour une chose en chi- ; les chaussures (nsapato) sont « zatsopano »."
+      },
+      {
+        "id": "ny-k4c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Chakale\" mean?",
+        "questionFr": "Que veut dire « Chakale » ?",
+        "correctAnswer": "Old (a chi- thing)",
+        "options": [
+          "Old (a chi- thing)",
+          "Shoes",
+          "Head-tie",
+          "New (a chi- thing)"
+        ],
+        "correctAnswerFr": "Vieux (chose en chi-)",
+        "optionsFr": [
+          "Vieux (chose en chi-)",
+          "Chaussures",
+          "Foulard",
+          "Neuf (chose en chi-)"
+        ],
+        "explain": "\"Chakale\" = Old (a chi- thing).",
+        "explainFr": "« Chakale » = Vieux (chose en chi-)."
+      },
+      {
+        "id": "ny-k4c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Nsapato\" mean?",
+        "questionFr": "Que veut dire « Nsapato » ?",
+        "correctAnswer": "Shoes",
+        "options": [
+          "Beautiful (a chi- thing)",
+          "Shoes",
+          "New (a chi- thing)",
+          "Head-tie"
+        ],
+        "correctAnswerFr": "Chaussures",
+        "optionsFr": [
+          "Beau (chose en chi-)",
+          "Chaussures",
+          "Neuf (chose en chi-)",
+          "Foulard"
+        ],
+        "explain": "\"Nsapato\" = Shoes.",
+        "explainFr": "« Nsapato » = Chaussures."
+      },
+      {
+        "id": "ny-k4c2-q5",
+        "type": "multiple-choice",
+        "question": "Do what Agogo Banda asks: \"Ndipatseni duku lokongola.\"",
+        "questionFr": "Fais ce que demande Agogo Banda : « Ndipatseni duku lokongola. »",
+        "correctAnswer": "Give the head-tie",
+        "options": [
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals",
+          "Give the head-tie"
+        ],
+        "correctAnswerFr": "Donne le foulard",
+        "optionsFr": [
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le foulard"
+        ],
+        "explain": "\"Duku\" = head-tie; \"lokongola\" = beautiful (it agrees with duku).",
+        "explainFr": "« Duku » = foulard ; « lokongola » = beau (s'accorde avec duku).",
+        "act": {
+          "scene": "cloth",
+          "line": "Ndipatseni duku lokongola.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ny-k4c2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Duku\" mean?",
+        "questionFr": "Que veut dire « Duku » ?",
+        "correctAnswer": "Head-tie",
+        "options": [
+          "New (a chi- thing)",
+          "Beautiful (a chi- thing)",
+          "Head-tie",
+          "Look (polite)"
+        ],
+        "correctAnswerFr": "Foulard",
+        "optionsFr": [
+          "Neuf (chose en chi-)",
+          "Beau (chose en chi-)",
+          "Foulard",
+          "Regardez"
+        ],
+        "explain": "\"Duku\" = Head-tie.",
+        "explainFr": "« Duku » = Foulard."
+      },
+      {
+        "id": "ny-k4c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Chokongola\" mean?",
+        "questionFr": "Que veut dire « Chokongola » ?",
+        "correctAnswer": "Beautiful (a chi- thing)",
+        "options": [
+          "Shoes",
+          "Head-tie",
+          "Beautiful (a chi- thing)",
+          "New (a chi- thing)"
+        ],
+        "correctAnswerFr": "Beau (chose en chi-)",
+        "optionsFr": [
+          "Chaussures",
+          "Foulard",
+          "Beau (chose en chi-)",
+          "Neuf (chose en chi-)"
+        ],
+        "explain": "\"Chokongola\" = Beautiful (a chi- thing).",
+        "explainFr": "« Chokongola » = Beau (chose en chi-)."
+      },
+      {
+        "id": "ny-k4c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Taonani\" mean?",
+        "questionFr": "Que veut dire « Taonani » ?",
+        "correctAnswer": "Look (polite)",
+        "options": [
+          "Head-tie",
+          "Look (polite)",
+          "Beautiful (a chi- thing)",
+          "Old (a chi- thing)"
+        ],
+        "correctAnswerFr": "Regardez",
+        "optionsFr": [
+          "Foulard",
+          "Regardez",
+          "Beau (chose en chi-)",
+          "Vieux (chose en chi-)"
+        ],
+        "explain": "\"Taonani\" = Look (polite).",
+        "explainFr": "« Taonani » = Regardez."
+      },
+      {
+        "id": "ny-k4c2-q9",
+        "type": "multiple-choice",
+        "question": "\"Nsapato zanga ndi zakale.\" What are her shoes like?",
+        "questionFr": "« Nsapato zanga ndi zakale. » Comment sont ses chaussures ?",
+        "correctAnswer": "Old",
+        "options": [
+          "Old",
+          "New",
+          "Big",
+          "Red"
+        ],
+        "correctAnswerFr": "Vieilles",
+        "optionsFr": [
+          "Vieilles",
+          "Neuves",
+          "Grandes",
+          "Rouges"
+        ]
+      },
+      {
+        "id": "ny-k4c2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Old (a chi- thing)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Vieux (chose en chi-) » en chichewa ?",
+        "correctAnswer": "Chakale",
+        "options": [
+          "Taonani",
+          "Chatsopano",
+          "Duku",
+          "Chakale"
+        ],
+        "explain": "\"Chakale\" = Old (a chi- thing).",
+        "explainFr": "« Chakale » = Vieux (chose en chi-)."
+      },
+      {
+        "id": "ny-k4c2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shoes\" in Chichewa?",
+        "questionFr": "Comment dit-on « Chaussures » en chichewa ?",
+        "correctAnswer": "Nsapato",
+        "options": [
+          "Chokongola",
+          "Nsapato",
+          "Duku",
+          "Chakale"
+        ],
+        "explain": "\"Nsapato\" = Shoes.",
+        "explainFr": "« Nsapato » = Chaussures."
+      },
+      {
+        "id": "ny-k4c2-q12",
+        "type": "type-answer",
+        "question": "Type \"New (a chi- thing)\" in Chichewa",
+        "questionFr": "Écris « Neuf (chose en chi-) » en chichewa",
+        "correctAnswer": "Chatsopano",
+        "explain": "\"Chatsopano\" = new, for a chi- thing; shoes (nsapato) are \"zatsopano\".",
+        "explainFr": "« Chatsopano » = neuf, pour une chose en chi- ; les chaussures (nsapato) sont « zatsopano »."
+      },
+      {
+        "id": "ny-k4c2-q13",
+        "type": "multiple-choice",
+        "question": "Chikondi holds up a chitenje: \"Taonani! Ndi chokongola!\" What does she say?",
+        "questionFr": "Chikondi montre un chitenje : « Taonani ! Ndi chokongola ! » Que dit-elle ?",
+        "correctAnswer": "Look! It is beautiful!",
+        "options": [
+          "Look! It is beautiful!",
+          "Look! It is old!",
+          "Buy it now!",
+          "It is finished!"
+        ],
+        "correctAnswerFr": "Regardez ! C'est beau !",
+        "optionsFr": [
+          "Regardez ! C'est beau !",
+          "Regardez ! C'est vieux !",
+          "Achetez-le !",
+          "C'est fini !"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Taonani! Ndi chokongola!",
+          "wave": true
+        }
+      },
+      {
+        "id": "ny-k4c2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Beautiful (a chi- thing)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Beau (chose en chi-) » en chichewa ?",
+        "correctAnswer": "Chokongola",
+        "options": [
+          "Chokongola",
+          "Duku",
+          "Chakale",
+          "Taonani"
+        ],
+        "explain": "\"Chokongola\" = Beautiful (a chi- thing).",
+        "explainFr": "« Chokongola » = Beau (chose en chi-)."
+      },
+      {
+        "id": "ny-k4c2-q15",
+        "type": "type-answer",
+        "question": "Type \"Old (a chi- thing)\" in Chichewa",
+        "questionFr": "Écris « Vieux (chose en chi-) » en chichewa",
+        "correctAnswer": "Chakale",
+        "explain": "\"Chakale\" = Old (a chi- thing).",
+        "explainFr": "« Chakale » = Vieux (chose en chi-)."
+      },
+      {
+        "id": "ny-k4c2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Head-tie\" in Chichewa?",
+        "questionFr": "Comment dit-on « Foulard » en chichewa ?",
+        "correctAnswer": "Duku",
+        "options": [
+          "Chatsopano",
+          "Chakale",
+          "Duku",
+          "Nsapato"
+        ],
+        "explain": "\"Duku\" = Head-tie.",
+        "explainFr": "« Duku » = Foulard."
+      },
+      {
+        "id": "ny-k4c2-q17",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Tengani ndalama.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Tengani ndalama. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "Sold: take the money.",
+        "explainFr": "Vendu : prends l'argent.",
+        "act": {
+          "scene": "cloth",
+          "line": "Tengani ndalama.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "ny-k4c2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"New (a chi- thing)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Neuf (chose en chi-) » en chichewa ?",
+        "correctAnswer": "Chatsopano",
+        "options": [
+          "Chakale",
+          "Nsapato",
+          "Chokongola",
+          "Chatsopano"
+        ],
+        "explain": "\"Chatsopano\" = new, for a chi- thing; shoes (nsapato) are \"zatsopano\".",
+        "explainFr": "« Chatsopano » = neuf, pour une chose en chi- ; les chaussures (nsapato) sont « zatsopano »."
+      },
+      {
+        "id": "ny-k4c2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Look (polite)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Regardez » en chichewa ?",
+        "correctAnswer": "Taonani",
+        "options": [
+          "Taonani",
+          "Chatsopano",
+          "Duku",
+          "Chakale"
+        ],
+        "explain": "\"Taonani\" = Look (polite).",
+        "explainFr": "« Taonani » = Regardez."
+      },
+      {
+        "id": "ny-k4c2-q20",
+        "type": "type-answer",
+        "question": "Type \"Shoes\" in Chichewa",
+        "questionFr": "Écris « Chaussures » en chichewa",
+        "correctAnswer": "Nsapato",
+        "explain": "\"Nsapato\" = Shoes.",
+        "explainFr": "« Nsapato » = Chaussures."
+      }
+    ]
+  },
+  {
+    "id": "ny-k4c-3",
+    "stageId": "chichewa-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Chotentha, chozizira: hot and cold",
+    "titleFr": "Chotentha, chozizira : chaud et froid",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k4c3-q1",
+        "type": "multiple-choice",
+        "question": "Kondwani tastes the food too fast: \"Chotentha!\" What happened?",
+        "questionFr": "Kondwani goûte le repas trop vite : « Chotentha ! » Que se passe-t-il ?",
+        "correctAnswer": "It is hot",
+        "options": [
+          "It is hot",
+          "It is cold",
+          "It is old",
+          "It is finished"
+        ],
+        "correctAnswerFr": "C'est chaud",
+        "optionsFr": [
+          "C'est chaud",
+          "C'est froid",
+          "C'est vieux",
+          "C'est fini"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Chotentha!"
+        }
+      },
+      {
+        "id": "ny-k4c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Chotentha\" mean?",
+        "questionFr": "Que veut dire « Chotentha » ?",
+        "correctAnswer": "Hot (a chi- thing)",
+        "options": [
+          "Hot (a chi- thing)",
+          "To be cold",
+          "Cold water",
+          "Nsima"
+        ],
+        "correctAnswerFr": "Chaud (chose en chi-)",
+        "optionsFr": [
+          "Chaud (chose en chi-)",
+          "Être froid",
+          "Eau froide",
+          "Nsima"
+        ],
+        "explain": "\"Kutentha\" = to be hot: \"chakudya ndi chotentha\" = the food is hot.",
+        "explainFr": "« Kutentha » = être chaud : « chakudya ndi chotentha » = le repas est chaud."
+      },
+      {
+        "id": "ny-k4c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Chozizira\" mean?",
+        "questionFr": "Que veut dire « Chozizira » ?",
+        "correctAnswer": "Cold (a chi- thing)",
+        "options": [
+          "Nsima",
+          "Relish",
+          "Cold water",
+          "Cold (a chi- thing)"
+        ],
+        "correctAnswerFr": "Froid (chose en chi-)",
+        "optionsFr": [
+          "Nsima",
+          "Sauce",
+          "Eau froide",
+          "Froid (chose en chi-)"
+        ],
+        "explain": "\"Chozizira\" = Cold (a chi- thing).",
+        "explainFr": "« Chozizira » = Froid (chose en chi-)."
+      },
+      {
+        "id": "ny-k4c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ndiwo\" mean?",
+        "questionFr": "Que veut dire « Ndiwo » ?",
+        "correctAnswer": "Relish",
+        "options": [
+          "Cold water",
+          "To be cold",
+          "Relish",
+          "Hot (a chi- thing)"
+        ],
+        "correctAnswerFr": "Sauce",
+        "optionsFr": [
+          "Eau froide",
+          "Être froid",
+          "Sauce",
+          "Chaud (chose en chi-)"
+        ],
+        "explain": "\"Ndiwo\" = the relish eaten with nsima: greens, beans, fish or meat.",
+        "explainFr": "« Ndiwo » = la sauce mangée avec la nsima : légumes, haricots, poisson ou viande."
+      },
+      {
+        "id": "ny-k4c3-q5",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Ndiwo zazizira. Ndibweretsereni nkhuni.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Ndiwo zazizira. Ndibweretsereni nkhuni. »",
+        "correctAnswer": "Bring the firewood",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte le bois",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "The relish has gone cold (\"zazizira\"): bring firewood to warm it.",
+        "explainFr": "La sauce est froide (« zazizira ») : apporte du bois pour la chauffer.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndiwo zazizira. Ndibweretsereni nkhuni.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k4c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Nsima\" mean?",
+        "questionFr": "Que veut dire « Nsima » ?",
+        "correctAnswer": "Nsima",
+        "options": [
+          "To be cold",
+          "Hot (a chi- thing)",
+          "Nsima",
+          "Cold (a chi- thing)"
+        ],
+        "correctAnswerFr": "Nsima",
+        "optionsFr": [
+          "Être froid",
+          "Chaud (chose en chi-)",
+          "Nsima",
+          "Froid (chose en chi-)"
+        ],
+        "explain": "\"Nsima\" = thick white maize porridge: the meal of every day in Malawi.",
+        "explainFr": "« Nsima » = bouillie épaisse de maïs blanc : le repas de tous les jours au Malawi."
+      },
+      {
+        "id": "ny-k4c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Madzi ozizira\" mean?",
+        "questionFr": "Que veut dire « Madzi ozizira » ?",
+        "correctAnswer": "Cold water",
+        "options": [
+          "Relish",
+          "Hot (a chi- thing)",
+          "Cold water",
+          "Cold (a chi- thing)"
+        ],
+        "correctAnswerFr": "Eau froide",
+        "optionsFr": [
+          "Sauce",
+          "Chaud (chose en chi-)",
+          "Eau froide",
+          "Froid (chose en chi-)"
+        ],
+        "explain": "\"Madzi ozizira\" = Cold water.",
+        "explainFr": "« Madzi ozizira » = Eau froide."
+      },
+      {
+        "id": "ny-k4c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kuzizira\" mean?",
+        "questionFr": "Que veut dire « Kuzizira » ?",
+        "correctAnswer": "To be cold",
+        "options": [
+          "To be cold",
+          "Relish",
+          "Cold (a chi- thing)",
+          "Hot (a chi- thing)"
+        ],
+        "correctAnswerFr": "Être froid",
+        "optionsFr": [
+          "Être froid",
+          "Sauce",
+          "Froid (chose en chi-)",
+          "Chaud (chose en chi-)"
+        ],
+        "explain": "\"Kuzizira\" = To be cold.",
+        "explainFr": "« Kuzizira » = Être froid."
+      },
+      {
+        "id": "ny-k4c3-q9",
+        "type": "multiple-choice",
+        "question": "A hot day. What do you ask for?",
+        "questionFr": "Une journée chaude. Que demandes-tu ?",
+        "correctAnswer": "Madzi ozizira",
+        "options": [
+          "Madzi ozizira",
+          "Ndiwo",
+          "Nkhuni",
+          "Chitenje chachikulu"
+        ]
+      },
+      {
+        "id": "ny-k4c3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cold water\" in Chichewa?",
+        "questionFr": "Comment dit-on « Eau froide » en chichewa ?",
+        "correctAnswer": "Madzi ozizira",
+        "options": [
+          "Nsima",
+          "Madzi ozizira",
+          "Kuzizira",
+          "Ndiwo"
+        ],
+        "explain": "\"Madzi ozizira\" = Cold water.",
+        "explainFr": "« Madzi ozizira » = Eau froide."
+      },
+      {
+        "id": "ny-k4c3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"To be cold\" in Chichewa?",
+        "questionFr": "Comment dit-on « Être froid » en chichewa ?",
+        "correctAnswer": "Kuzizira",
+        "options": [
+          "Chozizira",
+          "Nsima",
+          "Kuzizira",
+          "Ndiwo"
+        ],
+        "explain": "\"Kuzizira\" = To be cold.",
+        "explainFr": "« Kuzizira » = Être froid."
+      },
+      {
+        "id": "ny-k4c3-q12",
+        "type": "type-answer",
+        "question": "Type \"Relish\" in Chichewa",
+        "questionFr": "Écris « Sauce » en chichewa",
+        "correctAnswer": "Ndiwo",
+        "explain": "\"Ndiwo\" = the relish eaten with nsima: greens, beans, fish or meat.",
+        "explainFr": "« Ndiwo » = la sauce mangée avec la nsima : légumes, haricots, poisson ou viande."
+      },
+      {
+        "id": "ny-k4c3-q13",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Ndibweretsereni nsima ndi ndiwo.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Ndibweretsereni nsima ndi ndiwo. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "Bring the nsima and relish.",
+        "explainFr": "Apporte la nsima et la sauce.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndibweretsereni nsima ndi ndiwo.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k4c3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Relish\" in Chichewa?",
+        "questionFr": "Comment dit-on « Sauce » en chichewa ?",
+        "correctAnswer": "Ndiwo",
+        "options": [
+          "Ndiwo",
+          "Chotentha",
+          "Kuzizira",
+          "Madzi ozizira"
+        ],
+        "explain": "\"Ndiwo\" = the relish eaten with nsima: greens, beans, fish or meat.",
+        "explainFr": "« Ndiwo » = la sauce mangée avec la nsima : légumes, haricots, poisson ou viande."
+      },
+      {
+        "id": "ny-k4c3-q15",
+        "type": "type-answer",
+        "question": "Type \"Cold (a chi- thing)\" in Chichewa",
+        "questionFr": "Écris « Froid (chose en chi-) » en chichewa",
+        "correctAnswer": "Chozizira",
+        "explain": "\"Chozizira\" = Cold (a chi- thing).",
+        "explainFr": "« Chozizira » = Froid (chose en chi-)."
+      },
+      {
+        "id": "ny-k4c3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hot (a chi- thing)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Chaud (chose en chi-) » en chichewa ?",
+        "correctAnswer": "Chotentha",
+        "options": [
+          "Kuzizira",
+          "Madzi ozizira",
+          "Ndiwo",
+          "Chotentha"
+        ],
+        "explain": "\"Kutentha\" = to be hot: \"chakudya ndi chotentha\" = the food is hot.",
+        "explainFr": "« Kutentha » = être chaud : « chakudya ndi chotentha » = le repas est chaud."
+      },
+      {
+        "id": "ny-k4c3-q17",
+        "type": "type-answer",
+        "question": "Say \"cold\" (a chi- thing).",
+        "questionFr": "Dis « froid » (une chose en chi-).",
+        "correctAnswer": "Chozizira"
+      },
+      {
+        "id": "ny-k4c3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cold (a chi- thing)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Froid (chose en chi-) » en chichewa ?",
+        "correctAnswer": "Chozizira",
+        "options": [
+          "Chozizira",
+          "Nsima",
+          "Ndiwo",
+          "Madzi ozizira"
+        ],
+        "explain": "\"Chozizira\" = Cold (a chi- thing).",
+        "explainFr": "« Chozizira » = Froid (chose en chi-)."
+      },
+      {
+        "id": "ny-k4c3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nsima\" in Chichewa?",
+        "questionFr": "Comment dit-on « Nsima » en chichewa ?",
+        "correctAnswer": "Nsima",
+        "options": [
+          "Nsima",
+          "Chozizira",
+          "Ndiwo",
+          "Kuzizira"
+        ],
+        "explain": "\"Nsima\" = thick white maize porridge: the meal of every day in Malawi.",
+        "explainFr": "« Nsima » = bouillie épaisse de maïs blanc : le repas de tous les jours au Malawi."
+      },
+      {
+        "id": "ny-k4c3-q20",
+        "type": "type-answer",
+        "question": "Type \"Hot (a chi- thing)\" in Chichewa",
+        "questionFr": "Écris « Chaud (chose en chi-) » en chichewa",
+        "correctAnswer": "Chotentha",
+        "explain": "\"Kutentha\" = to be hot: \"chakudya ndi chotentha\" = the food is hot.",
+        "explainFr": "« Kutentha » = être chaud : « chakudya ndi chotentha » = le repas est chaud."
+      }
+    ]
+  },
+  {
+    "id": "ny-k4c-4",
+    "stageId": "chichewa-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Zodula: dear, cheap, heavy, light",
+    "titleFr": "Zodula : cher, pas cher, lourd, léger",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k4c4-q1",
+        "type": "multiple-choice",
+        "question": "The chitenje is 50 kwacha. Chikondi gasps: \"Zodula!\" What does she mean?",
+        "questionFr": "Le chitenje coûte 50 kwacha. Chikondi s'exclame : « Zodula ! » Que veut-elle dire ?",
+        "correctAnswer": "It is expensive",
+        "options": [
+          "It is expensive",
+          "It is cheap",
+          "It is heavy",
+          "It is beautiful"
+        ],
+        "correctAnswerFr": "C'est cher",
+        "optionsFr": [
+          "C'est cher",
+          "Ce n'est pas cher",
+          "C'est lourd",
+          "C'est beau"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Zodula!"
+        }
+      },
+      {
+        "id": "ny-k4c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Zodula\" mean?",
+        "questionFr": "Que veut dire « Zodula » ?",
+        "correctAnswer": "Expensive",
+        "options": [
+          "Light (a chi- thing)",
+          "Expensive",
+          "Cheap",
+          "Price"
+        ],
+        "correctAnswerFr": "Cher",
+        "optionsFr": [
+          "Léger (chose en chi-)",
+          "Cher",
+          "Pas cher",
+          "Prix"
+        ],
+        "explain": "\"Zodula\" = Expensive.",
+        "explainFr": "« Zodula » = Cher."
+      },
+      {
+        "id": "ny-k4c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Zotchipa\" mean?",
+        "questionFr": "Que veut dire « Zotchipa » ?",
+        "correctAnswer": "Cheap",
+        "options": [
+          "Light (a chi- thing)",
+          "Heavy (a chi- thing)",
+          "Cheap",
+          "Expensive"
+        ],
+        "correctAnswerFr": "Pas cher",
+        "optionsFr": [
+          "Léger (chose en chi-)",
+          "Lourd (chose en chi-)",
+          "Pas cher",
+          "Cher"
+        ],
+        "explain": "\"Zotchipa\" = Cheap.",
+        "explainFr": "« Zotchipa » = Pas cher."
+      },
+      {
+        "id": "ny-k4c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Tsitsani mtengo\" mean?",
+        "questionFr": "Que veut dire « Tsitsani mtengo » ?",
+        "correctAnswer": "Lower the price",
+        "options": [
+          "Lower the price",
+          "Heavy (a chi- thing)",
+          "Price",
+          "Cheap"
+        ],
+        "correctAnswerFr": "Baissez le prix",
+        "optionsFr": [
+          "Baissez le prix",
+          "Lourd (chose en chi-)",
+          "Prix",
+          "Pas cher"
+        ],
+        "explain": "\"Mtengo\" = price (and also tree); \"tsitsani\" = bring it down.",
+        "explainFr": "« Mtengo » = prix (et aussi arbre) ; « tsitsani » = faites-le descendre."
+      },
+      {
+        "id": "ny-k4c4-q5",
+        "type": "multiple-choice",
+        "question": "Chikondi wants a lower price. What does she say?",
+        "questionFr": "Chikondi veut un prix plus bas. Que dit-elle ?",
+        "correctAnswer": "Tsitsani mtengo",
+        "options": [
+          "Tsitsani mtengo",
+          "Zotchipa",
+          "Ndipatseni chenji",
+          "Ndi chokongola"
+        ],
+        "explain": "\"Tsitsani mtengo\" = bring the price down.",
+        "explainFr": "« Tsitsani mtengo » = baissez le prix."
+      },
+      {
+        "id": "ny-k4c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Cholemera\" mean?",
+        "questionFr": "Que veut dire « Cholemera » ?",
+        "correctAnswer": "Heavy (a chi- thing)",
+        "options": [
+          "Heavy (a chi- thing)",
+          "Light (a chi- thing)",
+          "Price",
+          "Cheap"
+        ],
+        "correctAnswerFr": "Lourd (chose en chi-)",
+        "optionsFr": [
+          "Lourd (chose en chi-)",
+          "Léger (chose en chi-)",
+          "Prix",
+          "Pas cher"
+        ],
+        "explain": "\"Cholemera\" = Heavy (a chi- thing).",
+        "explainFr": "« Cholemera » = Lourd (chose en chi-)."
+      },
+      {
+        "id": "ny-k4c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Chopepuka\" mean?",
+        "questionFr": "Que veut dire « Chopepuka » ?",
+        "correctAnswer": "Light (a chi- thing)",
+        "options": [
+          "Light (a chi- thing)",
+          "Heavy (a chi- thing)",
+          "Expensive",
+          "Lower the price"
+        ],
+        "correctAnswerFr": "Léger (chose en chi-)",
+        "optionsFr": [
+          "Léger (chose en chi-)",
+          "Lourd (chose en chi-)",
+          "Cher",
+          "Baissez le prix"
+        ],
+        "explain": "\"Chopepuka\" = Light (a chi- thing).",
+        "explainFr": "« Chopepuka » = Léger (chose en chi-)."
+      },
+      {
+        "id": "ny-k4c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Mtengo\" mean?",
+        "questionFr": "Que veut dire « Mtengo » ?",
+        "correctAnswer": "Price",
+        "options": [
+          "Lower the price",
+          "Price",
+          "Expensive",
+          "Light (a chi- thing)"
+        ],
+        "correctAnswerFr": "Prix",
+        "optionsFr": [
+          "Baissez le prix",
+          "Prix",
+          "Cher",
+          "Léger (chose en chi-)"
+        ],
+        "explain": "\"Mtengo\" = Price.",
+        "explainFr": "« Mtengo » = Prix."
+      },
+      {
+        "id": "ny-k4c4-q9",
+        "type": "multiple-choice",
+        "question": "Kondwani lifts the sack of rice: \"Cholemera!\" How is it?",
+        "questionFr": "Kondwani soulève le sac de riz : « Cholemera ! » Comment est-il ?",
+        "correctAnswer": "Heavy",
+        "options": [
+          "Heavy",
+          "Light",
+          "Cheap",
+          "Cold"
+        ],
+        "correctAnswerFr": "Lourd",
+        "optionsFr": [
+          "Lourd",
+          "Léger",
+          "Pas cher",
+          "Froid"
+        ]
+      },
+      {
+        "id": "ny-k4c4-q10",
+        "type": "type-answer",
+        "question": "Type \"Expensive\" in Chichewa",
+        "questionFr": "Écris « Cher » en chichewa",
+        "correctAnswer": "Zodula",
+        "explain": "\"Zodula\" = Expensive.",
+        "explainFr": "« Zodula » = Cher."
+      },
+      {
+        "id": "ny-k4c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cheap\" in Chichewa?",
+        "questionFr": "Comment dit-on « Pas cher » en chichewa ?",
+        "correctAnswer": "Zotchipa",
+        "options": [
+          "Tsitsani mtengo",
+          "Zotchipa",
+          "Mtengo",
+          "Chopepuka"
+        ],
+        "explain": "\"Zotchipa\" = Cheap.",
+        "explainFr": "« Zotchipa » = Pas cher."
+      },
+      {
+        "id": "ny-k4c4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lower the price\" in Chichewa?",
+        "questionFr": "Comment dit-on « Baissez le prix » en chichewa ?",
+        "correctAnswer": "Tsitsani mtengo",
+        "options": [
+          "Mtengo",
+          "Cholemera",
+          "Tsitsani mtengo",
+          "Zodula"
+        ],
+        "explain": "\"Mtengo\" = price (and also tree); \"tsitsani\" = bring it down.",
+        "explainFr": "« Mtengo » = prix (et aussi arbre) ; « tsitsani » = faites-le descendre."
+      },
+      {
+        "id": "ny-k4c4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Agogo Banda asks: \"Zotchipa! Ndipatseni chitenje.\"",
+        "questionFr": "Fais ce que demande Agogo Banda : « Zotchipa! Ndipatseni chitenje. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales"
+        ],
+        "explain": "A cheap price: he buys the cloth.",
+        "explainFr": "Un bon prix : il achète le pagne.",
+        "act": {
+          "scene": "cloth",
+          "line": "Zotchipa! Ndipatseni chitenje.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ny-k4c4-q14",
+        "type": "type-answer",
+        "question": "Type \"Cheap\" in Chichewa",
+        "questionFr": "Écris « Pas cher » en chichewa",
+        "correctAnswer": "Zotchipa",
+        "explain": "\"Zotchipa\" = Cheap.",
+        "explainFr": "« Zotchipa » = Pas cher."
+      },
+      {
+        "id": "ny-k4c4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Heavy (a chi- thing)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Lourd (chose en chi-) » en chichewa ?",
+        "correctAnswer": "Cholemera",
+        "options": [
+          "Cholemera",
+          "Zodula",
+          "Zotchipa",
+          "Mtengo"
+        ],
+        "explain": "\"Cholemera\" = Heavy (a chi- thing).",
+        "explainFr": "« Cholemera » = Lourd (chose en chi-)."
+      },
+      {
+        "id": "ny-k4c4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Expensive\" in Chichewa?",
+        "questionFr": "Comment dit-on « Cher » en chichewa ?",
+        "correctAnswer": "Zodula",
+        "options": [
+          "Zodula",
+          "Mtengo",
+          "Zotchipa",
+          "Cholemera"
+        ],
+        "explain": "\"Zodula\" = Expensive.",
+        "explainFr": "« Zodula » = Cher."
+      },
+      {
+        "id": "ny-k4c4-q17",
+        "type": "multiple-choice",
+        "question": "A feather is ... ?",
+        "questionFr": "Une plume est ... ?",
+        "correctAnswer": "Chopepuka",
+        "options": [
+          "Chopepuka",
+          "Cholemera",
+          "Zodula",
+          "Chotentha"
+        ]
+      },
+      {
+        "id": "ny-k4c4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Price\" in Chichewa?",
+        "questionFr": "Comment dit-on « Prix » en chichewa ?",
+        "correctAnswer": "Mtengo",
+        "options": [
+          "Zodula",
+          "Chopepuka",
+          "Mtengo",
+          "Tsitsani mtengo"
+        ],
+        "explain": "\"Mtengo\" = Price.",
+        "explainFr": "« Mtengo » = Prix."
+      },
+      {
+        "id": "ny-k4c4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Light (a chi- thing)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Léger (chose en chi-) » en chichewa ?",
+        "correctAnswer": "Chopepuka",
+        "options": [
+          "Tsitsani mtengo",
+          "Chopepuka",
+          "Cholemera",
+          "Zodula"
+        ],
+        "explain": "\"Chopepuka\" = Light (a chi- thing).",
+        "explainFr": "« Chopepuka » = Léger (chose en chi-)."
+      },
+      {
+        "id": "ny-k4c4-q20",
+        "type": "type-answer",
+        "question": "Type \"Lower the price\" in Chichewa",
+        "questionFr": "Écris « Baissez le prix » en chichewa",
+        "correctAnswer": "Tsitsani mtengo",
+        "explain": "\"Mtengo\" = price (and also tree); \"tsitsani\" = bring it down.",
+        "explainFr": "« Mtengo » = prix (et aussi arbre) ; « tsitsani » = faites-le descendre."
+      }
+    ]
+  },
+  {
+    "id": "ny-k4c-5",
+    "stageId": "chichewa-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the describing chest",
+    "titleFr": "Révision : le coffre des descriptions",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k4c5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Chakale\" mean?",
+        "questionFr": "Que veut dire « Chakale » ?",
+        "correctAnswer": "Old (a chi- thing)",
+        "options": [
+          "Old (a chi- thing)",
+          "Shoes",
+          "Head-tie",
+          "New (a chi- thing)"
+        ],
+        "correctAnswerFr": "Vieux (chose en chi-)",
+        "optionsFr": [
+          "Vieux (chose en chi-)",
+          "Chaussures",
+          "Foulard",
+          "Neuf (chose en chi-)"
+        ],
+        "explain": "\"Chakale\" = Old (a chi- thing).",
+        "explainFr": "« Chakale » = Vieux (chose en chi-)."
+      },
+      {
+        "id": "ny-k4c5-q2",
+        "type": "type-answer",
+        "question": "Type \"New (a chi- thing)\" in Chichewa",
+        "questionFr": "Écris « Neuf (chose en chi-) » en chichewa",
+        "correctAnswer": "Chatsopano",
+        "explain": "\"Chatsopano\" = new, for a chi- thing; shoes (nsapato) are \"zatsopano\".",
+        "explainFr": "« Chatsopano » = neuf, pour une chose en chi- ; les chaussures (nsapato) sont « zatsopano »."
+      },
+      {
+        "id": "ny-k4c5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Cholemera\" mean?",
+        "questionFr": "Que veut dire « Cholemera » ?",
+        "correctAnswer": "Heavy (a chi- thing)",
+        "options": [
+          "Heavy (a chi- thing)",
+          "Light (a chi- thing)",
+          "Price",
+          "Cheap"
+        ],
+        "correctAnswerFr": "Lourd (chose en chi-)",
+        "optionsFr": [
+          "Lourd (chose en chi-)",
+          "Léger (chose en chi-)",
+          "Prix",
+          "Pas cher"
+        ],
+        "explain": "\"Cholemera\" = Heavy (a chi- thing).",
+        "explainFr": "« Cholemera » = Lourd (chose en chi-)."
+      },
+      {
+        "id": "ny-k4c5-q4",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Ndikufuna nsapato zatsopano.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Ndikufuna nsapato zatsopano. »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cloth",
+          "Give the sandals",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne les sandales",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "\"Nsapato zatsopano\" = new shoes.",
+        "explainFr": "« Nsapato zatsopano » = des chaussures neuves.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ndikufuna nsapato zatsopano.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k4c5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Chitenje\" mean?",
+        "questionFr": "Que veut dire « Chitenje » ?",
+        "correctAnswer": "Wrap cloth",
+        "options": [
+          "Hat, cap",
+          "Wrap cloth",
+          "Cloth",
+          "Shirt"
+        ],
+        "correctAnswerFr": "Pagne",
+        "optionsFr": [
+          "Chapeau, bonnet",
+          "Pagne",
+          "Tissu",
+          "Chemise"
+        ],
+        "explain": "\"Chitenje\" = the bright printed wrap women tie over a skirt or carry a baby in.",
+        "explainFr": "« Chitenje » = le pagne imprimé que les femmes nouent ou utilisent pour porter un bébé."
+      },
+      {
+        "id": "ny-k4c5-q6",
+        "type": "type-answer",
+        "question": "Type \"Relish\" in Chichewa",
+        "questionFr": "Écris « Sauce » en chichewa",
+        "correctAnswer": "Ndiwo",
+        "explain": "\"Ndiwo\" = the relish eaten with nsima: greens, beans, fish or meat.",
+        "explainFr": "« Ndiwo » = la sauce mangée avec la nsima : légumes, haricots, poisson ou viande."
+      },
+      {
+        "id": "ny-k4c5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Kuzizira\" mean?",
+        "questionFr": "Que veut dire « Kuzizira » ?",
+        "correctAnswer": "To be cold",
+        "options": [
+          "To be cold",
+          "Relish",
+          "Cold (a chi- thing)",
+          "Hot (a chi- thing)"
+        ],
+        "correctAnswerFr": "Être froid",
+        "optionsFr": [
+          "Être froid",
+          "Sauce",
+          "Froid (chose en chi-)",
+          "Chaud (chose en chi-)"
+        ],
+        "explain": "\"Kuzizira\" = To be cold.",
+        "explainFr": "« Kuzizira » = Être froid."
+      },
+      {
+        "id": "ny-k4c5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nsima\" in Chichewa?",
+        "questionFr": "Comment dit-on « Nsima » en chichewa ?",
+        "correctAnswer": "Nsima",
+        "options": [
+          "Nsima",
+          "Chozizira",
+          "Ndiwo",
+          "Kuzizira"
+        ],
+        "explain": "\"Nsima\" = thick white maize porridge: the meal of every day in Malawi.",
+        "explainFr": "« Nsima » = bouillie épaisse de maïs blanc : le repas de tous les jours au Malawi."
+      },
+      {
+        "id": "ny-k4c5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Malaya\" mean?",
+        "questionFr": "Que veut dire « Malaya » ?",
+        "correctAnswer": "Shirt",
+        "options": [
+          "Wrap cloth",
+          "Shirt",
+          "Cloth",
+          "Hat, cap"
+        ],
+        "correctAnswerFr": "Chemise",
+        "optionsFr": [
+          "Pagne",
+          "Chemise",
+          "Tissu",
+          "Chapeau, bonnet"
+        ],
+        "explain": "\"Malaya\" = Shirt.",
+        "explainFr": "« Malaya » = Chemise."
+      },
+      {
+        "id": "ny-k4c5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Relish\" in Chichewa?",
+        "questionFr": "Comment dit-on « Sauce » en chichewa ?",
+        "correctAnswer": "Ndiwo",
+        "options": [
+          "Ndiwo",
+          "Chotentha",
+          "Kuzizira",
+          "Madzi ozizira"
+        ],
+        "explain": "\"Ndiwo\" = the relish eaten with nsima: greens, beans, fish or meat.",
+        "explainFr": "« Ndiwo » = la sauce mangée avec la nsima : légumes, haricots, poisson ou viande."
+      },
+      {
+        "id": "ny-k4c5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Beautiful (a chi- thing)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Beau (chose en chi-) » en chichewa ?",
+        "correctAnswer": "Chokongola",
+        "options": [
+          "Chokongola",
+          "Duku",
+          "Chakale",
+          "Taonani"
+        ],
+        "explain": "\"Chokongola\" = Beautiful (a chi- thing).",
+        "explainFr": "« Chokongola » = Beau (chose en chi-)."
+      },
+      {
+        "id": "ny-k4c5-q12",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Ndipatseni chitenje chachikulu.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Ndipatseni chitenje chachikulu. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "\"Chitenje chachikulu\" = the big wrap cloth.",
+        "explainFr": "« Chitenje chachikulu » = le grand pagne.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ndipatseni chitenje chachikulu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k4c5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Chatsopano\" mean?",
+        "questionFr": "Que veut dire « Chatsopano » ?",
+        "correctAnswer": "New (a chi- thing)",
+        "options": [
+          "Shoes",
+          "Look (polite)",
+          "New (a chi- thing)",
+          "Old (a chi- thing)"
+        ],
+        "correctAnswerFr": "Neuf (chose en chi-)",
+        "optionsFr": [
+          "Chaussures",
+          "Regardez",
+          "Neuf (chose en chi-)",
+          "Vieux (chose en chi-)"
+        ],
+        "explain": "\"Chatsopano\" = new, for a chi- thing; shoes (nsapato) are \"zatsopano\".",
+        "explainFr": "« Chatsopano » = neuf, pour une chose en chi- ; les chaussures (nsapato) sont « zatsopano »."
+      },
+      {
+        "id": "ny-k4c5-q14",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Ndibweretsereni nsima ndi ndiwo.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Ndibweretsereni nsima ndi ndiwo. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "Bring the nsima and relish.",
+        "explainFr": "Apporte la nsima et la sauce.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndibweretsereni nsima ndi ndiwo.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k4c5-q15",
+        "type": "multiple-choice",
+        "question": "Do what Agogo Banda asks: \"Zotchipa! Ndipatseni chitenje.\"",
+        "questionFr": "Fais ce que demande Agogo Banda : « Zotchipa! Ndipatseni chitenje. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales"
+        ],
+        "explain": "A cheap price: he buys the cloth.",
+        "explainFr": "Un bon prix : il achète le pagne.",
+        "act": {
+          "scene": "cloth",
+          "line": "Zotchipa! Ndipatseni chitenje.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ny-k4c5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Mtengo\" mean?",
+        "questionFr": "Que veut dire « Mtengo » ?",
+        "correctAnswer": "Price",
+        "options": [
+          "Lower the price",
+          "Price",
+          "Expensive",
+          "Light (a chi- thing)"
+        ],
+        "correctAnswerFr": "Prix",
+        "optionsFr": [
+          "Baissez le prix",
+          "Prix",
+          "Cher",
+          "Léger (chose en chi-)"
+        ],
+        "explain": "\"Mtengo\" = Price.",
+        "explainFr": "« Mtengo » = Prix."
+      },
+      {
+        "id": "ny-k4c5-q17",
+        "type": "type-answer",
+        "question": "Type \"Cloth\" in Chichewa",
+        "questionFr": "Écris « Tissu » en chichewa",
+        "correctAnswer": "Nsalu",
+        "explain": "\"Nsalu\" = Cloth.",
+        "explainFr": "« Nsalu » = Tissu."
+      },
+      {
+        "id": "ny-k4c5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Chaching'ono\" mean?",
+        "questionFr": "Que veut dire « Chaching'ono » ?",
+        "correctAnswer": "Small (a chi- thing)",
+        "options": [
+          "Big (a chi- thing)",
+          "Wrap cloth",
+          "Small (a chi- thing)",
+          "Hat, cap"
+        ],
+        "correctAnswerFr": "Petit (chose en chi-)",
+        "optionsFr": [
+          "Grand (chose en chi-)",
+          "Pagne",
+          "Petit (chose en chi-)",
+          "Chapeau, bonnet"
+        ],
+        "explain": "\"Chaching'ono\" = Small (a chi- thing).",
+        "explainFr": "« Chaching'ono » = Petit (chose en chi-)."
+      },
+      {
+        "id": "ny-k4c5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Expensive\" in Chichewa?",
+        "questionFr": "Comment dit-on « Cher » en chichewa ?",
+        "correctAnswer": "Zodula",
+        "options": [
+          "Zodula",
+          "Mtengo",
+          "Zotchipa",
+          "Cholemera"
+        ],
+        "explain": "\"Zodula\" = Expensive.",
+        "explainFr": "« Zodula » = Cher."
+      },
+      {
+        "id": "ny-k4c5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Price\" in Chichewa?",
+        "questionFr": "Comment dit-on « Prix » en chichewa ?",
+        "correctAnswer": "Mtengo",
+        "options": [
+          "Zodula",
+          "Chopepuka",
+          "Mtengo",
+          "Tsitsani mtengo"
+        ],
+        "explain": "\"Mtengo\" = Price.",
+        "explainFr": "« Mtengo » = Prix."
+      }
+    ]
+  },
+  {
+    "id": "ny-k4c-6",
+    "stageId": "chichewa-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Shopping at the chitenje stall",
+    "titleFr": "Les courses au stand de pagnes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k4c6-q1",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Ndipatseni chitenje chachikulu.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Ndipatseni chitenje chachikulu. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "The big wrap cloth.",
+        "explainFr": "Le grand pagne.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ndipatseni chitenje chachikulu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k4c6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Cholemera\" mean?",
+        "questionFr": "Que veut dire « Cholemera » ?",
+        "correctAnswer": "Heavy (a chi- thing)",
+        "options": [
+          "Heavy (a chi- thing)",
+          "Light (a chi- thing)",
+          "Price",
+          "Cheap"
+        ],
+        "correctAnswerFr": "Lourd (chose en chi-)",
+        "optionsFr": [
+          "Lourd (chose en chi-)",
+          "Léger (chose en chi-)",
+          "Prix",
+          "Pas cher"
+        ],
+        "explain": "\"Cholemera\" = Heavy (a chi- thing).",
+        "explainFr": "« Cholemera » = Lourd (chose en chi-)."
+      },
+      {
+        "id": "ny-k4c6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Old (a chi- thing)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Vieux (chose en chi-) » en chichewa ?",
+        "correctAnswer": "Chakale",
+        "options": [
+          "Taonani",
+          "Chatsopano",
+          "Duku",
+          "Chakale"
+        ],
+        "explain": "\"Chakale\" = Old (a chi- thing).",
+        "explainFr": "« Chakale » = Vieux (chose en chi-)."
+      },
+      {
+        "id": "ny-k4c6-q4",
+        "type": "multiple-choice",
+        "question": "Chikondi: \"Zodula. Tsitsani mtengo!\" What is she doing?",
+        "questionFr": "Chikondi : « Zodula. Tsitsani mtengo ! » Que fait-elle ?",
+        "correctAnswer": "Bargaining",
+        "options": [
+          "Bargaining",
+          "Singing",
+          "Cooking",
+          "Sleeping"
+        ],
+        "correctAnswerFr": "Elle marchande",
+        "optionsFr": [
+          "Elle marchande",
+          "Elle chante",
+          "Elle cuisine",
+          "Elle dort"
+        ]
+      },
+      {
+        "id": "ny-k4c6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Chachikulu\" mean?",
+        "questionFr": "Que veut dire « Chachikulu » ?",
+        "correctAnswer": "Big (a chi- thing)",
+        "options": [
+          "Wrap cloth",
+          "Shirt",
+          "Small (a chi- thing)",
+          "Big (a chi- thing)"
+        ],
+        "correctAnswerFr": "Grand (chose en chi-)",
+        "optionsFr": [
+          "Pagne",
+          "Chemise",
+          "Petit (chose en chi-)",
+          "Grand (chose en chi-)"
+        ],
+        "explain": "\"Chachikulu\" = big, for a chi- thing: chitenje chachikulu. It changes with the thing.",
+        "explainFr": "« Chachikulu » = grand, pour une chose en chi- : chitenje chachikulu. Il change avec la chose."
+      },
+      {
+        "id": "ny-k4c6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Heavy (a chi- thing)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Lourd (chose en chi-) » en chichewa ?",
+        "correctAnswer": "Cholemera",
+        "options": [
+          "Cholemera",
+          "Zodula",
+          "Zotchipa",
+          "Mtengo"
+        ],
+        "explain": "\"Cholemera\" = Heavy (a chi- thing).",
+        "explainFr": "« Cholemera » = Lourd (chose en chi-)."
+      },
+      {
+        "id": "ny-k4c6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Kondwani asks: \"Ndikufuna nsapato zatsopano.\"",
+        "questionFr": "Fais ce que demande Kondwani : « Ndikufuna nsapato zatsopano. »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cloth",
+          "Give the sandals",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne les sandales",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "New shoes.",
+        "explainFr": "Des chaussures neuves.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ndikufuna nsapato zatsopano.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ny-k4c6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Small (a chi- thing)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Petit (chose en chi-) » en chichewa ?",
+        "correctAnswer": "Chaching'ono",
+        "options": [
+          "Chaching'ono",
+          "Chitenje",
+          "Malaya",
+          "Chachikulu"
+        ],
+        "explain": "\"Chaching'ono\" = Small (a chi- thing).",
+        "explainFr": "« Chaching'ono » = Petit (chose en chi-)."
+      },
+      {
+        "id": "ny-k4c6-q9",
+        "type": "multiple-choice",
+        "question": "\"Nsapato zanga ndi zakale.\" What are her shoes like?",
+        "questionFr": "« Nsapato zanga ndi zakale. » Comment sont ses chaussures ?",
+        "correctAnswer": "Old",
+        "options": [
+          "Old",
+          "New",
+          "Big",
+          "Red"
+        ],
+        "correctAnswerFr": "Vieilles",
+        "optionsFr": [
+          "Vieilles",
+          "Neuves",
+          "Grandes",
+          "Rouges"
+        ]
+      },
+      {
+        "id": "ny-k4c6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Tengani ndalama.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Tengani ndalama. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "Take the money.",
+        "explainFr": "Prends l'argent.",
+        "act": {
+          "scene": "cloth",
+          "line": "Tengani ndalama.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "ny-k4c6-q11",
+        "type": "type-answer",
+        "question": "Type \"New (a chi- thing)\" in Chichewa",
+        "questionFr": "Écris « Neuf (chose en chi-) » en chichewa",
+        "correctAnswer": "Chatsopano",
+        "explain": "\"Chatsopano\" = new, for a chi- thing; shoes (nsapato) are \"zatsopano\".",
+        "explainFr": "« Chatsopano » = neuf, pour une chose en chi- ; les chaussures (nsapato) sont « zatsopano »."
+      },
+      {
+        "id": "ny-k4c6-q12",
+        "type": "multiple-choice",
+        "question": "Kondwani lifts the sack of rice: \"Cholemera!\" How is it?",
+        "questionFr": "Kondwani soulève le sac de riz : « Cholemera ! » Comment est-il ?",
+        "correctAnswer": "Heavy",
+        "options": [
+          "Heavy",
+          "Light",
+          "Cheap",
+          "Cold"
+        ],
+        "correctAnswerFr": "Lourd",
+        "optionsFr": [
+          "Lourd",
+          "Léger",
+          "Pas cher",
+          "Froid"
+        ]
+      },
+      {
+        "id": "ny-k4c6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Ndibweretsereni madzi ozizira, kwatentha lero.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Ndibweretsereni madzi ozizira, kwatentha lero. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "A hot day (\"kwatentha\"): bring cold water.",
+        "explainFr": "Une journée chaude (« kwatentha ») : apporte de l'eau froide.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndibweretsereni madzi ozizira, kwatentha lero.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k4c6-q14",
+        "type": "type-answer",
+        "question": "Type \"Small (a chi- thing)\" in Chichewa",
+        "questionFr": "Écris « Petit (chose en chi-) » en chichewa",
+        "correctAnswer": "Chaching'ono",
+        "explain": "\"Chaching'ono\" = Small (a chi- thing).",
+        "explainFr": "« Chaching'ono » = Petit (chose en chi-)."
+      },
+      {
+        "id": "ny-k4c6-q15",
+        "type": "type-answer",
+        "question": "Type \"Lower the price\" in Chichewa",
+        "questionFr": "Écris « Baissez le prix » en chichewa",
+        "correctAnswer": "Tsitsani mtengo",
+        "explain": "\"Mtengo\" = price (and also tree); \"tsitsani\" = bring it down.",
+        "explainFr": "« Mtengo » = prix (et aussi arbre) ; « tsitsani » = faites-le descendre."
+      },
+      {
+        "id": "ny-k4c6-q16",
+        "type": "multiple-choice",
+        "question": "The sack of rice is \"cholemera\". Who helps Kondwani carry it?",
+        "questionFr": "Le sac de riz est « cholemera ». Qui aide Kondwani à le porter ?",
+        "correctAnswer": "You",
+        "options": [
+          "You",
+          "Nobody",
+          "The goat",
+          "The wind"
+        ],
+        "correctAnswerFr": "Toi",
+        "optionsFr": [
+          "Toi",
+          "Personne",
+          "La chèvre",
+          "Le vent"
+        ]
+      },
+      {
+        "id": "ny-k4c6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Chaching'ono\" mean?",
+        "questionFr": "Que veut dire « Chaching'ono » ?",
+        "correctAnswer": "Small (a chi- thing)",
+        "options": [
+          "Big (a chi- thing)",
+          "Wrap cloth",
+          "Small (a chi- thing)",
+          "Hat, cap"
+        ],
+        "correctAnswerFr": "Petit (chose en chi-)",
+        "optionsFr": [
+          "Grand (chose en chi-)",
+          "Pagne",
+          "Petit (chose en chi-)",
+          "Chapeau, bonnet"
+        ],
+        "explain": "\"Chaching'ono\" = Small (a chi- thing).",
+        "explainFr": "« Chaching'ono » = Petit (chose en chi-)."
+      },
+      {
+        "id": "ny-k4c6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Nsalu\" mean?",
+        "questionFr": "Que veut dire « Nsalu » ?",
+        "correctAnswer": "Cloth",
+        "options": [
+          "Big (a chi- thing)",
+          "Shirt",
+          "Cloth",
+          "Small (a chi- thing)"
+        ],
+        "correctAnswerFr": "Tissu",
+        "optionsFr": [
+          "Grand (chose en chi-)",
+          "Chemise",
+          "Tissu",
+          "Petit (chose en chi-)"
+        ],
+        "explain": "\"Nsalu\" = Cloth.",
+        "explainFr": "« Nsalu » = Tissu."
+      },
+      {
+        "id": "ny-k4c6-q19",
+        "type": "type-answer",
+        "question": "Type \"Big (a chi- thing)\" in Chichewa",
+        "questionFr": "Écris « Grand (chose en chi-) » en chichewa",
+        "correctAnswer": "Chachikulu",
+        "explain": "\"Chachikulu\" = big, for a chi- thing: chitenje chachikulu. It changes with the thing.",
+        "explainFr": "« Chachikulu » = grand, pour une chose en chi- : chitenje chachikulu. Il change avec la chose."
+      },
+      {
+        "id": "ny-k4c6-q20",
+        "type": "type-answer",
+        "question": "Type \"Cold (a chi- thing)\" in Chichewa",
+        "questionFr": "Écris « Froid (chose en chi-) » en chichewa",
+        "correctAnswer": "Chozizira",
+        "explain": "\"Chozizira\" = Cold (a chi- thing).",
+        "explainFr": "« Chozizira » = Froid (chose en chi-)."
+      }
+    ]
+  },
+  {
+    "id": "ny-k4c-7",
+    "stageId": "chichewa-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The describing test",
+    "titleFr": "L'épreuve des descriptions",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k4c7-q1",
+        "type": "multiple-choice",
+        "question": "The describing test. A big, new, beautiful chitenje. Which is right?",
+        "questionFr": "L'épreuve des descriptions. Un grand chitenje neuf et beau. Lequel est juste ?",
+        "correctAnswer": "Chitenje chachikulu, chatsopano, chokongola",
+        "options": [
+          "Chitenje chachikulu, chatsopano, chokongola",
+          "Chitenje chaching'ono, chakale",
+          "Chitenje chotentha",
+          "Chitenje chatha"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Taonani chitenje ichi!",
+          "wave": true
+        }
+      },
+      {
+        "id": "ny-k4c7-m1",
+        "type": "type-answer",
+        "question": "Type \"Small (a chi- thing)\" in Chichewa",
+        "questionFr": "Écris « Petit (chose en chi-) » en chichewa",
+        "correctAnswer": "Chaching'ono",
+        "explain": "\"Chaching'ono\" = Small (a chi- thing).",
+        "explainFr": "« Chaching'ono » = Petit (chose en chi-)."
+      },
+      {
+        "id": "ny-k4c7-m2",
+        "type": "multiple-choice",
+        "question": "\"Nsapato zanga ndi zakale.\" What are her shoes like?",
+        "questionFr": "« Nsapato zanga ndi zakale. » Comment sont ses chaussures ?",
+        "correctAnswer": "Old",
+        "options": [
+          "Old",
+          "New",
+          "Big",
+          "Red"
+        ],
+        "correctAnswerFr": "Vieilles",
+        "optionsFr": [
+          "Vieilles",
+          "Neuves",
+          "Grandes",
+          "Rouges"
+        ]
+      },
+      {
+        "id": "ny-k4c7-m3",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Ndibweretsereni madzi ozizira, kwatentha lero.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Ndibweretsereni madzi ozizira, kwatentha lero. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "A hot day (\"kwatentha\"): bring cold water.",
+        "explainFr": "Une journée chaude (« kwatentha ») : apporte de l'eau froide.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndibweretsereni madzi ozizira, kwatentha lero.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k4c7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Chachikulu\" mean?",
+        "questionFr": "Que veut dire « Chachikulu » ?",
+        "correctAnswer": "Big (a chi- thing)",
+        "options": [
+          "Wrap cloth",
+          "Shirt",
+          "Small (a chi- thing)",
+          "Big (a chi- thing)"
+        ],
+        "correctAnswerFr": "Grand (chose en chi-)",
+        "optionsFr": [
+          "Pagne",
+          "Chemise",
+          "Petit (chose en chi-)",
+          "Grand (chose en chi-)"
+        ],
+        "explain": "\"Chachikulu\" = big, for a chi- thing: chitenje chachikulu. It changes with the thing.",
+        "explainFr": "« Chachikulu » = grand, pour une chose en chi- : chitenje chachikulu. Il change avec la chose."
+      },
+      {
+        "id": "ny-k4c7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Tsitsani mtengo\" mean?",
+        "questionFr": "Que veut dire « Tsitsani mtengo » ?",
+        "correctAnswer": "Lower the price",
+        "options": [
+          "Lower the price",
+          "Heavy (a chi- thing)",
+          "Price",
+          "Cheap"
+        ],
+        "correctAnswerFr": "Baissez le prix",
+        "optionsFr": [
+          "Baissez le prix",
+          "Lourd (chose en chi-)",
+          "Prix",
+          "Pas cher"
+        ],
+        "explain": "\"Mtengo\" = price (and also tree); \"tsitsani\" = bring it down.",
+        "explainFr": "« Mtengo » = prix (et aussi arbre) ; « tsitsani » = faites-le descendre."
+      },
+      {
+        "id": "ny-k4c7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Nsapato\" mean?",
+        "questionFr": "Que veut dire « Nsapato » ?",
+        "correctAnswer": "Shoes",
+        "options": [
+          "Beautiful (a chi- thing)",
+          "Shoes",
+          "New (a chi- thing)",
+          "Head-tie"
+        ],
+        "correctAnswerFr": "Chaussures",
+        "optionsFr": [
+          "Beau (chose en chi-)",
+          "Chaussures",
+          "Neuf (chose en chi-)",
+          "Foulard"
+        ],
+        "explain": "\"Nsapato\" = Shoes.",
+        "explainFr": "« Nsapato » = Chaussures."
+      },
+      {
+        "id": "ny-k4c7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Ndiwo\" mean?",
+        "questionFr": "Que veut dire « Ndiwo » ?",
+        "correctAnswer": "Relish",
+        "options": [
+          "Cold water",
+          "To be cold",
+          "Relish",
+          "Hot (a chi- thing)"
+        ],
+        "correctAnswerFr": "Sauce",
+        "optionsFr": [
+          "Eau froide",
+          "Être froid",
+          "Sauce",
+          "Chaud (chose en chi-)"
+        ],
+        "explain": "\"Ndiwo\" = the relish eaten with nsima: greens, beans, fish or meat.",
+        "explainFr": "« Ndiwo » = la sauce mangée avec la nsima : légumes, haricots, poisson ou viande."
+      },
+      {
+        "id": "ny-k4c7-m8",
+        "type": "multiple-choice",
+        "question": "Kondwani lifts the sack of rice: \"Cholemera!\" How is it?",
+        "questionFr": "Kondwani soulève le sac de riz : « Cholemera ! » Comment est-il ?",
+        "correctAnswer": "Heavy",
+        "options": [
+          "Heavy",
+          "Light",
+          "Cheap",
+          "Cold"
+        ],
+        "correctAnswerFr": "Lourd",
+        "optionsFr": [
+          "Lourd",
+          "Léger",
+          "Pas cher",
+          "Froid"
+        ]
+      },
+      {
+        "id": "ny-k4c7-m9",
+        "type": "multiple-choice",
+        "question": "Do what Kondwani asks: \"Ndikufuna nsapato zatsopano.\"",
+        "questionFr": "Fais ce que demande Kondwani : « Ndikufuna nsapato zatsopano. »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cloth",
+          "Give the sandals",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne les sandales",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "New shoes.",
+        "explainFr": "Des chaussures neuves.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ndikufuna nsapato zatsopano.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ny-k4c7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Duku\" mean?",
+        "questionFr": "Que veut dire « Duku » ?",
+        "correctAnswer": "Head-tie",
+        "options": [
+          "New (a chi- thing)",
+          "Beautiful (a chi- thing)",
+          "Head-tie",
+          "Look (polite)"
+        ],
+        "correctAnswerFr": "Foulard",
+        "optionsFr": [
+          "Neuf (chose en chi-)",
+          "Beau (chose en chi-)",
+          "Foulard",
+          "Regardez"
+        ],
+        "explain": "\"Duku\" = Head-tie.",
+        "explainFr": "« Duku » = Foulard."
+      },
+      {
+        "id": "ny-k4c7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"To be cold\" in Chichewa?",
+        "questionFr": "Comment dit-on « Être froid » en chichewa ?",
+        "correctAnswer": "Kuzizira",
+        "options": [
+          "Chozizira",
+          "Nsima",
+          "Kuzizira",
+          "Ndiwo"
+        ],
+        "explain": "\"Kuzizira\" = To be cold.",
+        "explainFr": "« Kuzizira » = Être froid."
+      },
+      {
+        "id": "ny-k4c7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Malaya\" mean?",
+        "questionFr": "Que veut dire « Malaya » ?",
+        "correctAnswer": "Shirt",
+        "options": [
+          "Wrap cloth",
+          "Shirt",
+          "Cloth",
+          "Hat, cap"
+        ],
+        "correctAnswerFr": "Chemise",
+        "optionsFr": [
+          "Pagne",
+          "Chemise",
+          "Tissu",
+          "Chapeau, bonnet"
+        ],
+        "explain": "\"Malaya\" = Shirt.",
+        "explainFr": "« Malaya » = Chemise."
+      },
+      {
+        "id": "ny-k4c7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cold (a chi- thing)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Froid (chose en chi-) » en chichewa ?",
+        "correctAnswer": "Chozizira",
+        "options": [
+          "Chozizira",
+          "Nsima",
+          "Ndiwo",
+          "Madzi ozizira"
+        ],
+        "explain": "\"Chozizira\" = Cold (a chi- thing).",
+        "explainFr": "« Chozizira » = Froid (chose en chi-)."
+      },
+      {
+        "id": "ny-k4c7-m14",
+        "type": "type-answer",
+        "question": "Type \"Hot (a chi- thing)\" in Chichewa",
+        "questionFr": "Écris « Chaud (chose en chi-) » en chichewa",
+        "correctAnswer": "Chotentha",
+        "explain": "\"Kutentha\" = to be hot: \"chakudya ndi chotentha\" = the food is hot.",
+        "explainFr": "« Kutentha » = être chaud : « chakudya ndi chotentha » = le repas est chaud."
+      },
+      {
+        "id": "ny-k4c7-m15",
+        "type": "type-answer",
+        "question": "Type \"Old (a chi- thing)\" in Chichewa",
+        "questionFr": "Écris « Vieux (chose en chi-) » en chichewa",
+        "correctAnswer": "Chakale",
+        "explain": "\"Chakale\" = Old (a chi- thing).",
+        "explainFr": "« Chakale » = Vieux (chose en chi-)."
+      },
+      {
+        "id": "ny-k4c7-m16",
+        "type": "multiple-choice",
+        "question": "Chikondi wants a lower price. What does she say?",
+        "questionFr": "Chikondi veut un prix plus bas. Que dit-elle ?",
+        "correctAnswer": "Tsitsani mtengo",
+        "options": [
+          "Tsitsani mtengo",
+          "Zotchipa",
+          "Ndipatseni chenji",
+          "Ndi chokongola"
+        ],
+        "explain": "\"Tsitsani mtengo\" = bring the price down.",
+        "explainFr": "« Tsitsani mtengo » = baissez le prix."
+      },
+      {
+        "id": "ny-k4c7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shirt\" in Chichewa?",
+        "questionFr": "Comment dit-on « Chemise » en chichewa ?",
+        "correctAnswer": "Malaya",
+        "options": [
+          "Chitenje",
+          "Chaching'ono",
+          "Malaya",
+          "Chachikulu"
+        ],
+        "explain": "\"Malaya\" = Shirt.",
+        "explainFr": "« Malaya » = Chemise."
+      },
+      {
+        "id": "ny-k4c7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Price\" in Chichewa?",
+        "questionFr": "Comment dit-on « Prix » en chichewa ?",
+        "correctAnswer": "Mtengo",
+        "options": [
+          "Zodula",
+          "Chopepuka",
+          "Mtengo",
+          "Tsitsani mtengo"
+        ],
+        "explain": "\"Mtengo\" = Price.",
+        "explainFr": "« Mtengo » = Prix."
+      },
+      {
+        "id": "ny-k4c7-q20",
+        "type": "multiple-choice",
+        "question": "Mayi Phiri: \"Mukudziwa kufotokoza zinthu!\" What does she say?",
+        "questionFr": "Mayi Phiri : « Mukudziwa kufotokoza zinthu ! » Que dit-elle ?",
+        "correctAnswer": "You can describe things!",
+        "options": [
+          "You can describe things!",
+          "You are late!",
+          "Go home!",
+          "Buy the cloth!"
+        ],
+        "correctAnswerFr": "Tu sais décrire les choses !",
+        "optionsFr": [
+          "Tu sais décrire les choses !",
+          "Tu es en retard !",
+          "Rentre !",
+          "Achète le pagne !"
+        ],
+        "explain": "\"Zinthu\" = things, \"kufotokoza\" = to explain, describe.",
+        "explainFr": "« Zinthu » = les choses, « kufotokoza » = expliquer, décrire.",
+        "talk": {
+          "who": "ada",
+          "line": "Mukudziwa kufotokoza zinthu!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-4
   // <<< new course end
   // Stage 1, Mission 1: Basic Greetings
   {
