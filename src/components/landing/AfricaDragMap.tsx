@@ -65,7 +65,7 @@ export function AfricaDragMap({ onSelectLanguage, userProgressMap = {} }: Props)
   const [country, setCountry] = useState<string | null>(null);
   const [hint, setHint] = useState(true);
   // Names / Flags switch (12/15): the countries view shows each country's flag instead of its name
-  const [flags, setFlags] = useState(() => localStorage.getItem('afroslang_map_flags') === '1');
+  const [flags, setFlags] = useState(() => localStorage.getItem('afroslang_map_flags') !== '0');   // flags by default (user 12/15)
   const flipFlags = (on: boolean) => { setFlags(on); localStorage.setItem('afroslang_map_flags', on ? '1' : '0'); };
   const pos = useRef({ x: 0, y: 0 });
   const vel = useRef({ x: 0, y: 0 });
