@@ -1,0 +1,234 @@
+# 54ling loading-screen logo (12/16, user): logo_carton.py's carton made of SEE-THROUGH GLASS with bissap inside, the
+# drawn bird sticker (art/ui_renders/logo_sticker.png) on the front under "54", animated: the bissap level drops as it
+# runs up the bendy straw, pours into "ling", and "ling" fills bissap red from the bottom up. "54" and "ling" keep the
+# look of logo_carton.py (the last frame = the still logo). For the APK / site loading screen.
+#   blender -b -P art/blender/logo_carton_anim.py -- <frames_dir> [width=640] [frames=72]
+# Frames are transparent PNGs; art/blender/frames_to_webp.py packs them into one looping animated WebP.
+import bpy, os, sys, math
+from mathutils import Vector
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+args = sys.argv[sys.argv.index('--') + 1:]
+OUTD = os.path.abspath(args[0])
+WIDTH = int(args[1]) if len(args) > 1 else 640
+NF = int(args[2]) if len(args) > 2 else 72
+os.makedirs(OUTD, exist_ok=True)
+
+# logo_carton.py's builders without its main(): carton, text, tube, smooth, lean, colours
+_S = open(os.path.join(HERE, 'logo_carton.py'), encoding='utf-8').read()
+_S = _S[:_S.index('\ndef main():')]
+_S = _S.replace("OUT = os.path.abspath(args[0])\nWIDTH = int(args[1]) if len(args) > 1 else 1600", "OUT = ''\nWIDTH = 0")
+G = {'__file__': os.path.join(HERE, 'logo_carton.py'), '__name__': 'logo_carton'}
+exec(compile(_S, os.path.join(HERE, 'logo_carton.py'), 'exec'), G)
+ui, add, finish, mat, text, smooth, lean, carton = G['ui'], G['add'], G['finish'], G['mat'], G['text'], G['smooth'], G['lean'], G['carton']
+lin = ui.lin
+BISSAP, INK54, STRAW, TILT = G['BISSAP'], G['INK54'], G['STRAW'], G['TILT']
+WINE = '#9a1236'                                   # the bissap in the glass (same as the bissap-cup logo)
+EMPTY = '#f8e6ee'                                  # "ling" before it fills: pale pink glass
+
+
+def key(obj, path, frame, value, index=-1):
+    """Set + keyframe a value (smooth ease)."""
+    if index >= 0:
+        getattr(obj, path)[index] = value
+    else:
+        setattr(obj, path, value)
+    obj.keyframe_insert(path, frame=frame, index=index)
+
+
+def glass_mat(name, hexs, alpha, rough=0.08):
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    b = m.node_tree.nodes['Principled BSDF']
+    b.inputs['Base Color'].default_value = (*lin(hexs), 1)
+    b.inputs['Roughness'].default_value = rough
+    b.inputs['Alpha'].default_value = alpha
+    for k in ('Coat Weight', 'Clearcoat'):
+        if k in b.inputs:
+            b.inputs[k].default_value = 0.6
+    try:
+        m.surface_render_method = 'BLENDED'
+    except AttributeError:
+        m.blend_method = 'BLEND'
+    m.use_backface_culling = True
+    return m
+
+
+def set_mat(o, m):
+    o.data.materials[0] = m
+
+
+def fill_mat(level_frames):
+    """'ling': pale glass below nothing, bissap red below a rising world-z level (keyframed)."""
+    m = bpy.data.materials.new('LingFill')
+    m.use_nodes = True
+    nt = m.node_tree
+    b = nt.nodes['Principled BSDF']
+    b.inputs['Roughness'].default_value = 0.5
+    geo = nt.nodes.new('ShaderNodeNewGeometry')
+    sep = nt.nodes.new('ShaderNodeSeparateXYZ')
+    lvl = nt.nodes.new('ShaderNodeValue'); lvl.name = 'Level'
+    lt = nt.nodes.new('ShaderNodeMath'); lt.operation = 'LESS_THAN'
+    mix = nt.nodes.new('ShaderNodeMix'); mix.data_type = 'RGBA'
+    mix.inputs['A'].default_value = (*lin(EMPTY), 1)
+    mix.inputs['B'].default_value = (*lin(BISSAP), 1)
+    nt.links.new(geo.outputs['Position'], sep.inputs[0])
+    nt.links.new(sep.outputs['Z'], lt.inputs[0])
+    nt.links.new(lvl.outputs[0], lt.inputs[1])
+    nt.links.new(lt.outputs[0], mix.inputs['Factor'])
+    nt.links.new(mix.outputs['Result'], b.inputs['Base Color'])
+    for f, v in level_frames:
+        lvl.outputs[0].default_value = v
+        lvl.outputs[0].keyframe_insert('default_value', frame=f)
+    return m
+
+
+def flow(points, r, m, name):
+    """A tube kept as a curve, so its length can grow (bevel_factor_start / end keyframes)."""
+    pts = smooth(points, 14)
+    cu = bpy.data.curves.new(name, 'CURVE')
+    cu.dimensions = '3D'
+    cu.bevel_depth = r
+    cu.bevel_resolution = 5
+    cu.use_fill_caps = True
+    cu.bevel_factor_mapping_start = cu.bevel_factor_mapping_end = 'SPLINE'
+    sp = cu.splines.new('POLY')
+    sp.points.add(len(pts) - 1)
+    for pt, p in zip(sp.points, pts):
+        pt.co = (p.x, p.y, p.z, 1)
+    o = bpy.data.objects.new(name, cu)
+    bpy.context.scene.collection.objects.link(o)
+    cu.materials.append(m)
+    return o                      # not in ui.PARTS: frame() only handles meshes
+
+
+def sticker(c, w, rot=0.0):
+    """The drawn bird logo as a die-cut sticker on the carton front (facing -y)."""
+    img = bpy.data.images.load(os.path.join(HERE, '..', 'ui_renders', 'logo_sticker.png'))
+    h = w * img.size[1] / img.size[0]
+    bpy.ops.mesh.primitive_plane_add(size=1, location=c, rotation=(math.pi / 2, rot, 0))
+    o = bpy.context.object
+    o.scale = (w, h, 1)
+    bpy.ops.object.transform_apply(scale=True)
+    m = bpy.data.materials.new('Sticker')
+    m.use_nodes = True
+    nt = m.node_tree
+    b = nt.nodes['Principled BSDF']
+    t = nt.nodes.new('ShaderNodeTexImage'); t.image = img
+    nt.links.new(t.outputs['Color'], b.inputs['Base Color'])
+    nt.links.new(t.outputs['Alpha'], b.inputs['Alpha'])
+    b.inputs['Roughness'].default_value = 0.45
+    try:
+        m.surface_render_method = 'BLENDED'
+    except AttributeError:
+        m.blend_method = 'BLEND'
+    o.data.materials.append(m)
+    ui.PARTS.append(o)
+    return o
+
+
+def main():
+    sc = ui.setup()
+    sc.render.resolution_x, sc.render.resolution_y = WIDTH, WIDTH
+    sc.render.image_settings.file_format = 'PNG'
+    sc.render.image_settings.color_mode = 'RGBA'
+    sc.frame_start, sc.frame_end, sc.render.fps = 1, NF, 24
+    F = lambda t: max(1, round(t * NF))                       # time 0..1 -> frame
+    t_straw, t_pour, t_full, t_stop = F(0.12), F(0.3), F(0.78), F(0.86)
+
+    # ── the glass carton with bissap inside, the bird sticker under "54" ─────────────────────
+    base = Vector((-1.25, 0, 0))
+    w, d, h = 0.9, 0.62, 1.85
+    n0 = len(ui.PARTS)
+    hole = carton(base, w, d, h)
+    RING = G['RING']
+    glass = glass_mat('Glass', '#f7fbfd', 0.12, 0.04)
+    frost = glass_mat('Frost', '#eef2f5', 0.55, 0.3)
+    for o in ui.PARTS[n0:]:
+        if o.name.startswith('Juice_Carton'):
+            set_mat(o, glass)
+        elif o.data.materials and o.data.materials[0] is not None and o.name != 'Cube':
+            set_mat(o, frost)
+    # the bissap: origin at the bottom so scaling z drops the level
+    bpy.ops.mesh.primitive_cube_add(size=1, location=(base.x, base.y, 0.05))
+    liq = bpy.context.object
+    liq.name = 'Bissap_Inside'
+    for v in liq.data.vertices:
+        v.co.z += 0.5
+    liq.scale = (w - 0.1, d - 0.1, h - 0.12)
+    bpy.ops.object.transform_apply(scale=True)
+    finish(liq, mat(WINE, 0.25), smooth=False, bevel=0.03, outline=0)
+    top = add('cube', loc=(base.x, base.y, 0.05 + h - 0.12), scale=((w - 0.1) / 2, (d - 0.1) / 2, 0.01))
+    finish(top, mat('#7a0f2e', 0.3), smooth=False, outline=0)
+    # "54" higher on the front, the bird sticker under it (texts keep their look)
+    text('54', 0.78, (base.x - 0.37, base.y - 0.33, 1.02), mat(INK54, 0.45), extrude=0.03, outline=0.018, name='Print_54')
+    sticker(Vector((base.x, base.y - d / 2 - 0.02, 0.55)), 0.7)
+    carton_parts = ui.PARTS[n0:]
+    lean(carton_parts, Vector((base.x, 0, 0)), TILT)
+    bpy.context.view_layer.update()
+    hole = RING.matrix_world @ (sum((Vector(c) for c in RING.bound_box), Vector()) / 8)
+    # the level drops while it pours (the top disc rides the level)
+    for f, s in ((1, 1.0), (t_pour, 0.97), (t_full, 0.2), (NF, 0.2)):
+        key(liq, 'scale', f, s, 2)
+    lv0 = top.location.copy()
+    drop = (h - 0.12) * (1 - 0.2)
+    axis = (liq.matrix_world.to_3x3() @ Vector((0, 0, 1))).normalized()        # the carton's own up (it leans)
+    lean_dir = Vector((math.sin(TILT), 0, math.cos(TILT)))
+    for f, k in ((1, 0.0), (t_pour, 0.03), (t_full, 1.0), (NF, 1.0)):
+        top.location = lv0 - axis * drop * k
+        top.keyframe_insert('location', frame=f)
+
+    # ── "ling": pale glass that fills red from the bottom ────────────────────────────────────
+    lx = -0.45
+    ling = text('ling', 1.55, (lx, 0, 0.0), mat(BISSAP, 0.5), extrude=0.14, outline=0.03, name='Ling')
+    lv = [ling.matrix_world @ v.co for v in ling.data.vertices]
+    zmin, zmax = min(v.z for v in lv), max(v.z for v in lv)
+    lvl = [v for v in lv if v.x < lx + 0.45]
+    ltop = Vector(((min(v.x for v in lvl) + max(v.x for v in lvl)) / 2, 0, max(v.z for v in lvl) - 0.03))
+    ling.data.materials[0] = fill_mat([(1, zmin - 0.05), (t_pour + 4, zmin - 0.05), (t_full, zmax + 0.05), (NF, zmax + 0.05)])
+
+    # ── the straw (clear, so the bissap shows rising inside) and the pour ────────────────────
+    up = hole + lean_dir * 0.6
+    elbow = up + Vector((0.16, 0, 0.16))
+    tip = Vector((ltop.x, 0, up.z + 0.05))
+    over = Vector(((elbow.x + tip.x) / 2, 0, up.z + 0.32))
+    path = [hole - lean_dir * 0.12, up, elbow, over, tip]
+    G['tube'](path, 0.045, glass_mat('Straw', STRAW, 0.45, 0.15), 'Straw', outline=0.02)
+    for k in range(4):                                                              # the ribs of the bendy elbow
+        p = up.lerp(elbow, 0.1 + k * 0.27)
+        rib = add('torus', loc=tuple(p), rot=(0, math.radians(-25), 0), major_radius=0.052, minor_radius=0.012, major_segments=16, minor_segments=6)
+        finish(rib, glass_mat('Rib', STRAW, 0.55, 0.15), outline=0.01)
+    red = mat(BISSAP, 0.4)
+    inside = flow(path, 0.03, red, 'StrawBissap')
+    pour = flow([tip + Vector((0, 0, -0.02)), tip.lerp(ltop, 0.5), ltop + Vector((0, 0, 0.02))], 0.036, red, 'Pour')
+    for f, e in ((1, 0.0), (t_straw, 0.0), (t_pour, 1.0), (NF, 1.0)):
+        inside.data.bevel_factor_end = e; inside.data.keyframe_insert('bevel_factor_end', frame=f)
+    for f, s in ((1, 0.0), (t_full, 0.0), (t_stop, 1.0), (NF, 1.0)):                # the straw empties last
+        inside.data.bevel_factor_start = s; inside.data.keyframe_insert('bevel_factor_start', frame=f)
+    for f, e in ((1, 0.0), (t_pour, 0.0), (t_pour + 5, 1.0), (NF, 1.0)):
+        pour.data.bevel_factor_end = e; pour.data.keyframe_insert('bevel_factor_end', frame=f)
+    for f, s in ((1, 0.0), (t_stop, 0.0), (t_stop + 5, 1.0), (NF, 1.0)):
+        pour.data.bevel_factor_start = s; pour.data.keyframe_insert('bevel_factor_start', frame=f)
+    splash = add('uv_sphere', loc=tuple(ltop + Vector((0, 0, 0.02))), radius=1, segments=16, ring_count=8, scale=(0.1, 0.06, 0.05))
+    bpy.ops.object.transform_apply(scale=True)
+    finish(splash, red, outline=0.015)
+    for f, s in ((1, 0.01), (t_pour + 4, 0.01), (t_pour + 8, 1.15), (t_pour + 12, 1.0), (t_stop + 4, 1.0), (t_stop + 8, 0.01), (NF, 0.01)):
+        splash.scale = (s, s, s); splash.keyframe_insert('scale', frame=f)
+
+    # frame on the finished logo (same framing as the still)
+    ui.VIEW['carton'] = (0, -0.06)
+    ui.frame(sc, 'carton')
+    cam = sc.camera
+    inv = cam.matrix_world.inverted()
+    loc = [inv @ (o.matrix_world @ Vector(c)) for o in ui.PARTS if o.type == 'MESH' for c in o.bound_box]
+    xs, ys = [p.x for p in loc], [p.y for p in loc]
+    span = max(max(xs) - min(xs), max(ys) - min(ys)) * 1.08
+    cam.data.ortho_scale = span
+    cam.data.shift_x = (max(xs) + min(xs)) / 2 / span
+    cam.data.shift_y = (max(ys) + min(ys)) / 2 / span
+    sc.render.filepath = os.path.join(OUTD, 'f_')
+    bpy.ops.render.render(animation=True)
+    print('frames', OUTD, NF)
+
+
+main()
