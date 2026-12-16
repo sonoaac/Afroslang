@@ -8120,6 +8120,8025 @@ export const wolofLessons: Lesson[] = [
     ]
   },
   // <<< stage-1
+  // >>> stage-2 (art/lessons/wolof_stage2.py)
+  {
+    "id": "wo-k2a-1",
+    "stageId": "wolof-stage-2",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Dalal ak jàmm! Arriving at Maam's house",
+    "titleFr": "Dalal ak jàmm ! Arriver chez Maam",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k2a1-q1",
+        "type": "multiple-choice",
+        "question": "You reach Maam Ndiaye's house. He greets you at the door. What does he say?",
+        "questionFr": "Tu arrives chez Maam Ndiaye. Il t'accueille à la porte. Que dit-il ?",
+        "correctAnswer": "Welcome",
+        "options": [
+          "Welcome",
+          "Goodbye",
+          "Sorry",
+          "Go away"
+        ],
+        "correctAnswerFr": "Bienvenue",
+        "optionsFr": [
+          "Bienvenue",
+          "Au revoir",
+          "Pardon",
+          "Va-t-en"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Dalal ak jàmm, sama doom!",
+          "wave": true,
+          "reply": "Jërëjëf, Maam!"
+        }
+      },
+      {
+        "id": "wo-k2a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Pénc\" mean?",
+        "questionFr": "Que veut dire « Pénc » ?",
+        "correctAnswer": "Meeting place of the neighbourhood",
+        "options": [
+          "Meeting place of the neighbourhood",
+          "Come in, help yourself",
+          "Hospitality",
+          "Come in"
+        ],
+        "correctAnswerFr": "Place de réunion du quartier",
+        "optionsFr": [
+          "Place de réunion du quartier",
+          "Entre, sers-toi",
+          "Hospitalité",
+          "Entre"
+        ],
+        "explain": "\"Pénc\" = the open place where the elders meet and talk.",
+        "explainFr": "« Pénc » = la place où les anciens se réunissent et parlent."
+      },
+      {
+        "id": "wo-k2a1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Gan\" mean?",
+        "questionFr": "Que veut dire « Gan » ?",
+        "correctAnswer": "Guest, visitor",
+        "options": [
+          "Hospitality",
+          "Sit here",
+          "Guest, visitor",
+          "Come in"
+        ],
+        "correctAnswerFr": "Invité, visiteur",
+        "optionsFr": [
+          "Hospitalité",
+          "Assieds-toi ici",
+          "Invité, visiteur",
+          "Entre"
+        ],
+        "explain": "\"Gan\" = Guest, visitor.",
+        "explainFr": "« Gan » = Invité, visiteur."
+      },
+      {
+        "id": "wo-k2a1-q4",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye says: \"Dalal ak jàmm. Toogal fii.\"",
+        "questionFr": "Fais ce que dit Maam Ndiaye : « Dalal ak jàmm. Toogal fii. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "The elder welcomes you and asks you to sit.",
+        "explainFr": "L'ancien t'accueille et te demande de t'asseoir.",
+        "act": {
+          "scene": "obi",
+          "line": "Dalal ak jàmm. Toogal fii.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k2a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Teraanga\" mean?",
+        "questionFr": "Que veut dire « Teraanga » ?",
+        "correctAnswer": "Hospitality",
+        "options": [
+          "Guest, visitor",
+          "Hospitality",
+          "Sit here",
+          "Come in"
+        ],
+        "correctAnswerFr": "Hospitalité",
+        "optionsFr": [
+          "Invité, visiteur",
+          "Hospitalité",
+          "Assieds-toi ici",
+          "Entre"
+        ],
+        "explain": "\"Teraanga\" = welcoming guests: Senegal calls itself the land of teraanga.",
+        "explainFr": "« Teraanga » = l'accueil des invités : le Sénégal se dit pays de la teraanga."
+      },
+      {
+        "id": "wo-k2a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Bismillaay\" mean?",
+        "questionFr": "Que veut dire « Bismillaay » ?",
+        "correctAnswer": "Come in, help yourself",
+        "options": [
+          "Meeting place of the neighbourhood",
+          "Hospitality",
+          "Guest, visitor",
+          "Come in, help yourself"
+        ],
+        "correctAnswerFr": "Entre, sers-toi",
+        "optionsFr": [
+          "Place de réunion du quartier",
+          "Hospitalité",
+          "Invité, visiteur",
+          "Entre, sers-toi"
+        ],
+        "explain": "\"Bismillaay\" = in the name of God: said to invite someone in, or to eat.",
+        "explainFr": "« Bismillaay » = au nom de Dieu : pour inviter quelqu'un à entrer, ou à manger."
+      },
+      {
+        "id": "wo-k2a1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Duggal\" mean?",
+        "questionFr": "Que veut dire « Duggal » ?",
+        "correctAnswer": "Come in",
+        "options": [
+          "Guest, visitor",
+          "Hospitality",
+          "Come in, help yourself",
+          "Come in"
+        ],
+        "correctAnswerFr": "Entre",
+        "optionsFr": [
+          "Invité, visiteur",
+          "Hospitalité",
+          "Entre, sers-toi",
+          "Entre"
+        ],
+        "explain": "\"Duggal\" = Come in.",
+        "explainFr": "« Duggal » = Entre."
+      },
+      {
+        "id": "wo-k2a1-q8",
+        "type": "multiple-choice",
+        "question": "A guest sits down in a Senegalese home. What comes first?",
+        "questionFr": "Un invité s'assoit dans une maison sénégalaise. Que vient-il en premier ?",
+        "correctAnswer": "Water to drink",
+        "options": [
+          "Water to drink",
+          "A bill to pay",
+          "A song",
+          "A test"
+        ],
+        "correctAnswerFr": "De l'eau à boire",
+        "optionsFr": [
+          "De l'eau à boire",
+          "Une note à payer",
+          "Une chanson",
+          "Un examen"
+        ],
+        "explain": "Teraanga: the host offers water and a seat first, then the long greetings; later comes attaaya, green tea in three rounds.",
+        "explainFr": "La teraanga : l'hôte offre d'abord de l'eau et un siège, puis les longues salutations ; ensuite vient l'attaaya, le thé vert en trois tours."
+      },
+      {
+        "id": "wo-k2a1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Toogal fii\" mean?",
+        "questionFr": "Que veut dire « Toogal fii » ?",
+        "correctAnswer": "Sit here",
+        "options": [
+          "Come in, help yourself",
+          "Come in",
+          "Sit here",
+          "Hospitality"
+        ],
+        "correctAnswerFr": "Assieds-toi ici",
+        "optionsFr": [
+          "Entre, sers-toi",
+          "Entre",
+          "Assieds-toi ici",
+          "Hospitalité"
+        ],
+        "explain": "\"Toogal\" = sit down, \"fii\" = here.",
+        "explainFr": "« Toogal » = assieds-toi, « fii » = ici."
+      },
+      {
+        "id": "wo-k2a1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Meeting place of the neighbourhood\" in Wolof?",
+        "questionFr": "Comment dit-on « Place de réunion du quartier » en wolof ?",
+        "correctAnswer": "Pénc",
+        "options": [
+          "Gan",
+          "Pénc",
+          "Toogal fii",
+          "Bismillaay"
+        ],
+        "explain": "\"Pénc\" = the open place where the elders meet and talk.",
+        "explainFr": "« Pénc » = la place où les anciens se réunissent et parlent."
+      },
+      {
+        "id": "wo-k2a1-q11",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Indil ndox ngir gan gi.\"",
+        "questionFr": "Fais ce que dit Awa : « Indil ndox ngir gan gi. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Ngir gan gi\" = for the guest.",
+        "explainFr": "« Ngir gan gi » = pour l'invité.",
+        "act": {
+          "scene": "obi",
+          "line": "Indil ndox ngir gan gi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k2a1-q12",
+        "type": "type-answer",
+        "question": "Type \"Meeting place of the neighbourhood\" in Wolof",
+        "questionFr": "Écris « Place de réunion du quartier » en wolof",
+        "correctAnswer": "Pénc",
+        "explain": "\"Pénc\" = the open place where the elders meet and talk.",
+        "explainFr": "« Pénc » = la place où les anciens se réunissent et parlent."
+      },
+      {
+        "id": "wo-k2a1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come in, help yourself\" in Wolof?",
+        "questionFr": "Comment dit-on « Entre, sers-toi » en wolof ?",
+        "correctAnswer": "Bismillaay",
+        "options": [
+          "Toogal fii",
+          "Bismillaay",
+          "Pénc",
+          "Duggal"
+        ],
+        "explain": "\"Bismillaay\" = in the name of God: said to invite someone in, or to eat.",
+        "explainFr": "« Bismillaay » = au nom de Dieu : pour inviter quelqu'un à entrer, ou à manger."
+      },
+      {
+        "id": "wo-k2a1-q14",
+        "type": "multiple-choice",
+        "question": "At the door you say \"Salaam aleekum\". Maam answers \"Bismillaay, duggal!\" What does he mean?",
+        "questionFr": "À la porte tu dis « Salaam aleekum ». Maam répond « Bismillaay, duggal ! » Que veut-il dire ?",
+        "correctAnswer": "Come in",
+        "options": [
+          "Come in",
+          "Go away",
+          "Sit down",
+          "Wait"
+        ],
+        "correctAnswerFr": "Entre",
+        "optionsFr": [
+          "Entre",
+          "Va-t-en",
+          "Assieds-toi",
+          "Attends"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Bismillaay, duggal!",
+          "wave": true
+        }
+      },
+      {
+        "id": "wo-k2a1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come in\" in Wolof?",
+        "questionFr": "Comment dit-on « Entre » en wolof ?",
+        "correctAnswer": "Duggal",
+        "options": [
+          "Bismillaay",
+          "Toogal fii",
+          "Duggal",
+          "Gan"
+        ],
+        "explain": "\"Duggal\" = Come in.",
+        "explainFr": "« Duggal » = Entre."
+      },
+      {
+        "id": "wo-k2a1-q16",
+        "type": "type-answer",
+        "question": "Type \"Guest, visitor\" in Wolof",
+        "questionFr": "Écris « Invité, visiteur » en wolof",
+        "correctAnswer": "Gan",
+        "explain": "\"Gan\" = Guest, visitor.",
+        "explainFr": "« Gan » = Invité, visiteur."
+      },
+      {
+        "id": "wo-k2a1-q17",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Kaay fii, gan gi.\"",
+        "questionFr": "Fais ce que dit Awa : « Kaay fii, gan gi. »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Ramasse le panier"
+        ],
+        "explain": "Awa calls the guest over: you!",
+        "explainFr": "Awa appelle l'invité : toi !",
+        "act": {
+          "scene": "obi",
+          "line": "Kaay fii, gan gi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k2a1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hospitality\" in Wolof?",
+        "questionFr": "Comment dit-on « Hospitalité » en wolof ?",
+        "correctAnswer": "Teraanga",
+        "options": [
+          "Toogal fii",
+          "Gan",
+          "Bismillaay",
+          "Teraanga"
+        ],
+        "explain": "\"Teraanga\" = welcoming guests: Senegal calls itself the land of teraanga.",
+        "explainFr": "« Teraanga » = l'accueil des invités : le Sénégal se dit pays de la teraanga."
+      },
+      {
+        "id": "wo-k2a1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Guest, visitor\" in Wolof?",
+        "questionFr": "Comment dit-on « Invité, visiteur » en wolof ?",
+        "correctAnswer": "Gan",
+        "options": [
+          "Toogal fii",
+          "Bismillaay",
+          "Gan",
+          "Duggal"
+        ],
+        "explain": "\"Gan\" = Guest, visitor.",
+        "explainFr": "« Gan » = Invité, visiteur."
+      },
+      {
+        "id": "wo-k2a1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sit here\" in Wolof?",
+        "questionFr": "Comment dit-on « Assieds-toi ici » en wolof ?",
+        "correctAnswer": "Toogal fii",
+        "options": [
+          "Teraanga",
+          "Duggal",
+          "Toogal fii",
+          "Gan"
+        ],
+        "explain": "\"Toogal\" = sit down, \"fii\" = here.",
+        "explainFr": "« Toogal » = assieds-toi, « fii » = ici."
+      }
+    ]
+  },
+  {
+    "id": "wo-k2a-2",
+    "stageId": "wolof-stage-2",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Su la neexee, jërëjëf: please and thank you",
+    "titleFr": "Su la neexee, jërëjëf : s'il te plaît et merci",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k2a2-q1",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye says: \"Su la neexee, may ma ndox, sama doom.\"",
+        "questionFr": "Fais ce que dit Maam Ndiaye : « Su la neexee, may ma ndox, sama doom. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "\"May ma ndox\" = give me water: the elder asks politely.",
+        "explainFr": "« May ma ndox » = donne-moi de l'eau : l'ancien demande poliment.",
+        "act": {
+          "scene": "obi",
+          "line": "Su la neexee, may ma ndox, sama doom.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k2a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Maa ngi lay ñaan\" mean?",
+        "questionFr": "Que veut dire « Maa ngi lay ñaan » ?",
+        "correctAnswer": "Please, I ask you",
+        "options": [
+          "Take (this)",
+          "Please, I ask you",
+          "Cassava",
+          "Thank you very much"
+        ],
+        "correctAnswerFr": "Je te prie",
+        "optionsFr": [
+          "Prends",
+          "Je te prie",
+          "Manioc",
+          "Merci beaucoup"
+        ],
+        "explain": "\"Maa ngi lay ñaan\" = I am asking you: a very polite please.",
+        "explainFr": "« Maa ngi lay ñaan » = je te demande : un s'il te plaît très poli."
+      },
+      {
+        "id": "wo-k2a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Jërëjëf lool\" mean?",
+        "questionFr": "Que veut dire « Jërëjëf lool » ?",
+        "correctAnswer": "Thank you very much",
+        "options": [
+          "Bring me",
+          "Please, I ask you",
+          "Cassava",
+          "Thank you very much"
+        ],
+        "correctAnswerFr": "Merci beaucoup",
+        "optionsFr": [
+          "Apporte-moi",
+          "Je te prie",
+          "Manioc",
+          "Merci beaucoup"
+        ],
+        "explain": "\"Jërëjëf lool\" = Thank you very much.",
+        "explainFr": "« Jërëjëf lool » = Merci beaucoup."
+      },
+      {
+        "id": "wo-k2a2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Amul solo\" mean?",
+        "questionFr": "Que veut dire « Amul solo » ?",
+        "correctAnswer": "It's nothing, no problem",
+        "options": [
+          "Thank you very much",
+          "Please, I ask you",
+          "It's nothing, no problem",
+          "Take (this)"
+        ],
+        "correctAnswerFr": "Ce n'est rien, pas de problème",
+        "optionsFr": [
+          "Merci beaucoup",
+          "Je te prie",
+          "Ce n'est rien, pas de problème",
+          "Prends"
+        ],
+        "explain": "\"Amul solo\" = It's nothing, no problem.",
+        "explainFr": "« Amul solo » = Ce n'est rien, pas de problème."
+      },
+      {
+        "id": "wo-k2a2-q5",
+        "type": "multiple-choice",
+        "question": "Maam says \"Jërëjëf lool!\" What do you answer?",
+        "questionFr": "Maam dit « Jërëjëf lool ! » Que réponds-tu ?",
+        "correctAnswer": "Ñoo ko bokk",
+        "options": [
+          "Ñoo ko bokk",
+          "Dalal ak jàmm",
+          "Toogal fii",
+          "Baal ma"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Jërëjëf lool!",
+          "wave": true,
+          "reply": "Ñoo ko bokk, Maam!"
+        }
+      },
+      {
+        "id": "wo-k2a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ñambi\" mean?",
+        "questionFr": "Que veut dire « Ñambi » ?",
+        "correctAnswer": "Cassava",
+        "options": [
+          "Cassava",
+          "Take (this)",
+          "Please, I ask you",
+          "Thank you very much"
+        ],
+        "correctAnswerFr": "Manioc",
+        "optionsFr": [
+          "Manioc",
+          "Prends",
+          "Je te prie",
+          "Merci beaucoup"
+        ],
+        "explain": "\"Ñambi\" = Cassava.",
+        "explainFr": "« Ñambi » = Manioc."
+      },
+      {
+        "id": "wo-k2a2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Indil ma\" mean?",
+        "questionFr": "Que veut dire « Indil ma » ?",
+        "correctAnswer": "Bring me",
+        "options": [
+          "Take (this)",
+          "Cassava",
+          "Bring me",
+          "Please, I ask you"
+        ],
+        "correctAnswerFr": "Apporte-moi",
+        "optionsFr": [
+          "Prends",
+          "Manioc",
+          "Apporte-moi",
+          "Je te prie"
+        ],
+        "explain": "\"Indil ma\" = Bring me.",
+        "explainFr": "« Indil ma » = Apporte-moi."
+      },
+      {
+        "id": "wo-k2a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Jëlal\" mean?",
+        "questionFr": "Que veut dire « Jëlal » ?",
+        "correctAnswer": "Take (this)",
+        "options": [
+          "Take (this)",
+          "Cassava",
+          "Thank you very much",
+          "Please, I ask you"
+        ],
+        "correctAnswerFr": "Prends",
+        "optionsFr": [
+          "Prends",
+          "Manioc",
+          "Merci beaucoup",
+          "Je te prie"
+        ],
+        "explain": "\"Jëlal\" = Take (this).",
+        "explainFr": "« Jëlal » = Prends."
+      },
+      {
+        "id": "wo-k2a2-q9",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Su la neexee, indil ma ñambi bi.\"",
+        "questionFr": "Fais ce que dit Awa : « Su la neexee, indil ma ñambi bi. »",
+        "correctAnswer": "Bring the yam",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the yam"
+        ],
+        "correctAnswerFr": "Apporte l'igname",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte l'igname"
+        ],
+        "explain": "\"Indil ma ñambi bi\" = bring me the cassava.",
+        "explainFr": "« Indil ma ñambi bi » = apporte-moi le manioc.",
+        "act": {
+          "scene": "obi",
+          "line": "Su la neexee, indil ma ñambi bi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k2a2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Please, I ask you\" in Wolof?",
+        "questionFr": "Comment dit-on « Je te prie » en wolof ?",
+        "correctAnswer": "Maa ngi lay ñaan",
+        "options": [
+          "Jëlal",
+          "Maa ngi lay ñaan",
+          "Jërëjëf lool",
+          "Ñambi"
+        ],
+        "explain": "\"Maa ngi lay ñaan\" = I am asking you: a very polite please.",
+        "explainFr": "« Maa ngi lay ñaan » = je te demande : un s'il te plaît très poli."
+      },
+      {
+        "id": "wo-k2a2-q11",
+        "type": "type-answer",
+        "question": "Type \"Cassava\" in Wolof",
+        "questionFr": "Écris « Manioc » en wolof",
+        "correctAnswer": "Ñambi",
+        "explain": "\"Ñambi\" = Cassava.",
+        "explainFr": "« Ñambi » = Manioc."
+      },
+      {
+        "id": "wo-k2a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cassava\" in Wolof?",
+        "questionFr": "Comment dit-on « Manioc » en wolof ?",
+        "correctAnswer": "Ñambi",
+        "options": [
+          "Jëlal",
+          "Maa ngi lay ñaan",
+          "Ñambi",
+          "Indil ma"
+        ],
+        "explain": "\"Ñambi\" = Cassava.",
+        "explainFr": "« Ñambi » = Manioc."
+      },
+      {
+        "id": "wo-k2a2-q13",
+        "type": "multiple-choice",
+        "question": "Moodu hands you a cassava root: \"Jëlal!\" What does he mean?",
+        "questionFr": "Moodu te tend un manioc : « Jëlal ! » Que veut-il dire ?",
+        "correctAnswer": "Take it",
+        "options": [
+          "Take it",
+          "Throw it",
+          "Cook it",
+          "Sell it"
+        ],
+        "correctAnswerFr": "Prends-le",
+        "optionsFr": [
+          "Prends-le",
+          "Lance-le",
+          "Cuis-le",
+          "Vends-le"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Jëlal!",
+          "reply": "Jërëjëf!"
+        }
+      },
+      {
+        "id": "wo-k2a2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bring me\" in Wolof?",
+        "questionFr": "Comment dit-on « Apporte-moi » en wolof ?",
+        "correctAnswer": "Indil ma",
+        "options": [
+          "Ñambi",
+          "Indil ma",
+          "Jëlal",
+          "Maa ngi lay ñaan"
+        ],
+        "explain": "\"Indil ma\" = Bring me.",
+        "explainFr": "« Indil ma » = Apporte-moi."
+      },
+      {
+        "id": "wo-k2a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Take (this)\" in Wolof?",
+        "questionFr": "Comment dit-on « Prends » en wolof ?",
+        "correctAnswer": "Jëlal",
+        "options": [
+          "Jëlal",
+          "Ñambi",
+          "Indil ma",
+          "Jërëjëf lool"
+        ],
+        "explain": "\"Jëlal\" = Take (this).",
+        "explainFr": "« Jëlal » = Prends."
+      },
+      {
+        "id": "wo-k2a2-q16",
+        "type": "type-answer",
+        "question": "Type \"It's nothing, no problem\" in Wolof",
+        "questionFr": "Écris « Ce n'est rien, pas de problème » en wolof",
+        "correctAnswer": "Amul solo",
+        "explain": "\"Amul solo\" = It's nothing, no problem.",
+        "explainFr": "« Amul solo » = Ce n'est rien, pas de problème."
+      },
+      {
+        "id": "wo-k2a2-q17",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Maa ngi lay ñaan, jëlal sama pañe.\"",
+        "questionFr": "Fais ce que dit Awa : « Maa ngi lay ñaan, jëlal sama pañe. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Take the yam",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Prends l'igname",
+          "Ramasse le panier"
+        ],
+        "explain": "Help her: take her basket.",
+        "explainFr": "Aide-la : prends son panier.",
+        "act": {
+          "scene": "obi",
+          "line": "Maa ngi lay ñaan, jëlal sama pañe.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k2a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thank you very much\" in Wolof?",
+        "questionFr": "Comment dit-on « Merci beaucoup » en wolof ?",
+        "correctAnswer": "Jërëjëf lool",
+        "options": [
+          "Amul solo",
+          "Jëlal",
+          "Indil ma",
+          "Jërëjëf lool"
+        ],
+        "explain": "\"Jërëjëf lool\" = Thank you very much.",
+        "explainFr": "« Jërëjëf lool » = Merci beaucoup."
+      },
+      {
+        "id": "wo-k2a2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"It's nothing, no problem\" in Wolof?",
+        "questionFr": "Comment dit-on « Ce n'est rien, pas de problème » en wolof ?",
+        "correctAnswer": "Amul solo",
+        "options": [
+          "Indil ma",
+          "Maa ngi lay ñaan",
+          "Ñambi",
+          "Amul solo"
+        ],
+        "explain": "\"Amul solo\" = It's nothing, no problem.",
+        "explainFr": "« Amul solo » = Ce n'est rien, pas de problème."
+      },
+      {
+        "id": "wo-k2a2-q20",
+        "type": "type-answer",
+        "question": "Type \"Thank you very much\" in Wolof",
+        "questionFr": "Écris « Merci beaucoup » en wolof",
+        "correctAnswer": "Jërëjëf lool",
+        "explain": "\"Jërëjëf lool\" = Thank you very much.",
+        "explainFr": "« Jërëjëf lool » = Merci beaucoup."
+      }
+    ]
+  },
+  {
+    "id": "wo-k2a-3",
+    "stageId": "wolof-stage-2",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Baal ma! Saying sorry",
+    "titleFr": "Baal ma ! Demander pardon",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k2a3-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Baal ma\" mean?",
+        "questionFr": "Que veut dire « Baal ma » ?",
+        "correctAnswer": "Sorry, forgive me",
+        "options": [
+          "Sorry, forgive me",
+          "It fell",
+          "I am hurt",
+          "Poor you, what a pity"
+        ],
+        "correctAnswerFr": "Pardon",
+        "optionsFr": [
+          "Pardon",
+          "Ça est tombé",
+          "Je me suis blessé",
+          "Le pauvre, quel dommage"
+        ],
+        "explain": "\"Baal ma\" = Sorry, forgive me.",
+        "explainFr": "« Baal ma » = Pardon."
+      },
+      {
+        "id": "wo-k2a3-q2",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Pañe bi daanu na! Su la neexee, for ko.\"",
+        "questionFr": "Fais ce que dit Awa : « Pañe bi daanu na! Su la neexee, for ko. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Daanu na\" = it fell; \"for ko\" = pick it up.",
+        "explainFr": "« Daanu na » = c'est tombé ; « for ko » = ramasse-le.",
+        "act": {
+          "scene": "obi",
+          "line": "Pañe bi daanu na! Su la neexee, for ko.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k2a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Juum naa\" mean?",
+        "questionFr": "Que veut dire « Juum naa » ?",
+        "correctAnswer": "I made a mistake",
+        "options": [
+          "Poor you, what a pity",
+          "I made a mistake",
+          "It fell",
+          "I am hurt"
+        ],
+        "correctAnswerFr": "Je me suis trompé",
+        "optionsFr": [
+          "Le pauvre, quel dommage",
+          "Je me suis trompé",
+          "Ça est tombé",
+          "Je me suis blessé"
+        ],
+        "explain": "\"Juum naa\" = I made a mistake.",
+        "explainFr": "« Juum naa » = Je me suis trompé."
+      },
+      {
+        "id": "wo-k2a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Daanu na\" mean?",
+        "questionFr": "Que veut dire « Daanu na » ?",
+        "correctAnswer": "It fell",
+        "options": [
+          "Do not worry",
+          "Poor you, what a pity",
+          "Sorry, forgive me",
+          "It fell"
+        ],
+        "correctAnswerFr": "Ça est tombé",
+        "optionsFr": [
+          "Ne t'inquiète pas",
+          "Le pauvre, quel dommage",
+          "Pardon",
+          "Ça est tombé"
+        ],
+        "explain": "\"Daanu na\" = It fell.",
+        "explainFr": "« Daanu na » = Ça est tombé."
+      },
+      {
+        "id": "wo-k2a3-q5",
+        "type": "multiple-choice",
+        "question": "You knock over Maam's glass of tea. What do you say?",
+        "questionFr": "Tu renverses le verre de thé de Maam. Que dis-tu ?",
+        "correctAnswer": "Baal ma, Maam",
+        "options": [
+          "Baal ma, Maam",
+          "Dalal ak jàmm, Maam",
+          "Duggal, Maam",
+          "Nanu dem, Maam"
+        ],
+        "explain": "\"Baal ma\" = forgive me, I am sorry.",
+        "explainFr": "« Baal ma » = pardonne-moi."
+      },
+      {
+        "id": "wo-k2a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Gaañu naa\" mean?",
+        "questionFr": "Que veut dire « Gaañu naa » ?",
+        "correctAnswer": "I am hurt",
+        "options": [
+          "Poor you, what a pity",
+          "It fell",
+          "I made a mistake",
+          "I am hurt"
+        ],
+        "correctAnswerFr": "Je me suis blessé",
+        "optionsFr": [
+          "Le pauvre, quel dommage",
+          "Ça est tombé",
+          "Je me suis trompé",
+          "Je me suis blessé"
+        ],
+        "explain": "\"Gaañu naa\" = I am hurt.",
+        "explainFr": "« Gaañu naa » = Je me suis blessé."
+      },
+      {
+        "id": "wo-k2a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Bul jaaxle\" mean?",
+        "questionFr": "Que veut dire « Bul jaaxle » ?",
+        "correctAnswer": "Do not worry",
+        "options": [
+          "Poor you, what a pity",
+          "Sorry, forgive me",
+          "Do not worry",
+          "I made a mistake"
+        ],
+        "correctAnswerFr": "Ne t'inquiète pas",
+        "optionsFr": [
+          "Le pauvre, quel dommage",
+          "Pardon",
+          "Ne t'inquiète pas",
+          "Je me suis trompé"
+        ],
+        "explain": "\"Bul\" = do not, \"jaaxle\" = worry.",
+        "explainFr": "« Bul » = ne ... pas, « jaaxle » = s'inquiéter."
+      },
+      {
+        "id": "wo-k2a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ndeysaan\" mean?",
+        "questionFr": "Que veut dire « Ndeysaan » ?",
+        "correctAnswer": "Poor you, what a pity",
+        "options": [
+          "I am hurt",
+          "Poor you, what a pity",
+          "I made a mistake",
+          "Do not worry"
+        ],
+        "correctAnswerFr": "Le pauvre, quel dommage",
+        "optionsFr": [
+          "Je me suis blessé",
+          "Le pauvre, quel dommage",
+          "Je me suis trompé",
+          "Ne t'inquiète pas"
+        ],
+        "explain": "\"Ndeysaan\" = Poor you, what a pity.",
+        "explainFr": "« Ndeysaan » = Le pauvre, quel dommage."
+      },
+      {
+        "id": "wo-k2a3-q9",
+        "type": "multiple-choice",
+        "question": "Maam answers \"Bul jaaxle, amul solo.\" What does he mean?",
+        "questionFr": "Maam répond « Bul jaaxle, amul solo. » Que veut-il dire ?",
+        "correctAnswer": "Never mind, no problem",
+        "options": [
+          "Never mind, no problem",
+          "Go home now",
+          "Pay for the glass",
+          "Say it again"
+        ],
+        "correctAnswerFr": "Ce n'est rien, pas de problème",
+        "optionsFr": [
+          "Ce n'est rien, pas de problème",
+          "Rentre maintenant",
+          "Paie le verre",
+          "Répète"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Bul jaaxle, amul solo."
+        }
+      },
+      {
+        "id": "wo-k2a3-q10",
+        "type": "type-answer",
+        "question": "Type \"Sorry, forgive me\" in Wolof",
+        "questionFr": "Écris « Pardon » en wolof",
+        "correctAnswer": "Baal ma",
+        "explain": "\"Baal ma\" = Sorry, forgive me.",
+        "explainFr": "« Baal ma » = Pardon."
+      },
+      {
+        "id": "wo-k2a3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Poor you, what a pity\" in Wolof?",
+        "questionFr": "Comment dit-on « Le pauvre, quel dommage » en wolof ?",
+        "correctAnswer": "Ndeysaan",
+        "options": [
+          "Daanu na",
+          "Baal ma",
+          "Gaañu naa",
+          "Ndeysaan"
+        ],
+        "explain": "\"Ndeysaan\" = Poor you, what a pity.",
+        "explainFr": "« Ndeysaan » = Le pauvre, quel dommage."
+      },
+      {
+        "id": "wo-k2a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sorry, forgive me\" in Wolof?",
+        "questionFr": "Comment dit-on « Pardon » en wolof ?",
+        "correctAnswer": "Baal ma",
+        "options": [
+          "Bul jaaxle",
+          "Juum naa",
+          "Gaañu naa",
+          "Baal ma"
+        ],
+        "explain": "\"Baal ma\" = Sorry, forgive me.",
+        "explainFr": "« Baal ma » = Pardon."
+      },
+      {
+        "id": "wo-k2a3-q13",
+        "type": "multiple-choice",
+        "question": "You gave the wrong answer. What do you say?",
+        "questionFr": "Tu as donné la mauvaise réponse. Que dis-tu ?",
+        "correctAnswer": "Juum naa",
+        "options": [
+          "Juum naa",
+          "Daanu na",
+          "Duggal",
+          "Jëlal"
+        ]
+      },
+      {
+        "id": "wo-k2a3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am hurt\" in Wolof?",
+        "questionFr": "Comment dit-on « Je me suis blessé » en wolof ?",
+        "correctAnswer": "Gaañu naa",
+        "options": [
+          "Ndeysaan",
+          "Juum naa",
+          "Gaañu naa",
+          "Bul jaaxle"
+        ],
+        "explain": "\"Gaañu naa\" = I am hurt.",
+        "explainFr": "« Gaañu naa » = Je me suis blessé."
+      },
+      {
+        "id": "wo-k2a3-q15",
+        "type": "type-answer",
+        "question": "Type \"It fell\" in Wolof",
+        "questionFr": "Écris « Ça est tombé » en wolof",
+        "correctAnswer": "Daanu na",
+        "explain": "\"Daanu na\" = It fell.",
+        "explainFr": "« Daanu na » = Ça est tombé."
+      },
+      {
+        "id": "wo-k2a3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"It fell\" in Wolof?",
+        "questionFr": "Comment dit-on « Ça est tombé » en wolof ?",
+        "correctAnswer": "Daanu na",
+        "options": [
+          "Ndeysaan",
+          "Daanu na",
+          "Juum naa",
+          "Baal ma"
+        ],
+        "explain": "\"Daanu na\" = It fell.",
+        "explainFr": "« Daanu na » = Ça est tombé."
+      },
+      {
+        "id": "wo-k2a3-q17",
+        "type": "multiple-choice",
+        "question": "Awa cut her finger in the kitchen. What do you say?",
+        "questionFr": "Awa s'est coupé le doigt à la cuisine. Que dis-tu ?",
+        "correctAnswer": "Ndeysaan",
+        "options": [
+          "Ndeysaan",
+          "Juum naa",
+          "Amul solo",
+          "Duggal"
+        ],
+        "explain": "\"Ndeysaan\" = poor you: for someone else who is hurt. \"Baal ma\" is for your own mistake.",
+        "explainFr": "« Ndeysaan » = le pauvre : pour quelqu'un d'autre qui a mal. « Baal ma » est pour ta propre erreur.",
+        "talk": {
+          "who": "ada",
+          "line": "Gaañu naa!",
+          "reply": "Ndeysaan!"
+        }
+      },
+      {
+        "id": "wo-k2a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"I made a mistake\" in Wolof?",
+        "questionFr": "Comment dit-on « Je me suis trompé » en wolof ?",
+        "correctAnswer": "Juum naa",
+        "options": [
+          "Gaañu naa",
+          "Daanu na",
+          "Juum naa",
+          "Bul jaaxle"
+        ],
+        "explain": "\"Juum naa\" = I made a mistake.",
+        "explainFr": "« Juum naa » = Je me suis trompé."
+      },
+      {
+        "id": "wo-k2a3-q19",
+        "type": "type-answer",
+        "question": "Type \"I made a mistake\" in Wolof",
+        "questionFr": "Écris « Je me suis trompé » en wolof",
+        "correctAnswer": "Juum naa",
+        "explain": "\"Juum naa\" = I made a mistake.",
+        "explainFr": "« Juum naa » = Je me suis trompé."
+      },
+      {
+        "id": "wo-k2a3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Do not worry\" in Wolof?",
+        "questionFr": "Comment dit-on « Ne t'inquiète pas » en wolof ?",
+        "correctAnswer": "Bul jaaxle",
+        "options": [
+          "Ndeysaan",
+          "Baal ma",
+          "Bul jaaxle",
+          "Gaañu naa"
+        ],
+        "explain": "\"Bul\" = do not, \"jaaxle\" = worry.",
+        "explainFr": "« Bul » = ne ... pas, « jaaxle » = s'inquiéter."
+      }
+    ]
+  },
+  {
+    "id": "wo-k2a-4",
+    "stageId": "wolof-stage-2",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Kaay! Demal! Mbaye's sabar and the dance",
+    "titleFr": "Kaay ! Demal ! Le sabar de Mbaye et la danse",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k2a4-q1",
+        "type": "multiple-choice",
+        "question": "Mbaye beats the sabar and calls \"Nanu fecc!\" What does he want?",
+        "questionFr": "Mbaye frappe le sabar et crie « Nanu fecc ! » Que veut-il ?",
+        "correctAnswer": "To dance together",
+        "options": [
+          "To dance together",
+          "To eat together",
+          "To go to sleep",
+          "To be quiet"
+        ],
+        "correctAnswerFr": "Danser ensemble",
+        "optionsFr": [
+          "Danser ensemble",
+          "Manger ensemble",
+          "Aller dormir",
+          "Se taire"
+        ],
+        "explain": "\"Nanu fecc\" = let us dance. Sabar drummers often come from griot (géwël) families who keep the music and the history.",
+        "explainFr": "« Nanu fecc » = dansons. Les batteurs de sabar viennent souvent de familles de griots (géwël) qui gardent la musique et l'histoire."
+      },
+      {
+        "id": "wo-k2a4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Sabar\" mean?",
+        "questionFr": "Que veut dire « Sabar » ?",
+        "correctAnswer": "Sabar drum, drum dance",
+        "options": [
+          "Sabar drum, drum dance",
+          "Dance!",
+          "Song",
+          "Go"
+        ],
+        "correctAnswerFr": "Tambour sabar, danse",
+        "optionsFr": [
+          "Tambour sabar, danse",
+          "Danse !",
+          "Chanson",
+          "Va"
+        ],
+        "explain": "\"Sabar\" = the tall Wolof drum played with a hand and a stick, and the dance party it plays for.",
+        "explainFr": "« Sabar » = le grand tambour wolof joué avec une main et une baguette, et la fête dansée qu'il anime."
+      },
+      {
+        "id": "wo-k2a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Feccal\" mean?",
+        "questionFr": "Que veut dire « Feccal » ?",
+        "correctAnswer": "Dance!",
+        "options": [
+          "Dance!",
+          "Go",
+          "Stand up",
+          "Song"
+        ],
+        "correctAnswerFr": "Danse !",
+        "optionsFr": [
+          "Danse !",
+          "Va",
+          "Lève-toi",
+          "Chanson"
+        ],
+        "explain": "\"Fecc\" = dance; \"feccal!\" = dance! \"Nanu fecc\" = let us dance.",
+        "explainFr": "« Fecc » = danser ; « feccal ! » = danse ! « Nanu fecc » = dansons."
+      },
+      {
+        "id": "wo-k2a4-q4",
+        "type": "multiple-choice",
+        "question": "Do what Mbaye says: \"Jógal!\"",
+        "questionFr": "Fais ce que dit Mbaye : « Jógal! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Bring water",
+          "Go left"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Apporte de l'eau",
+          "Va à gauche"
+        ],
+        "explain": "\"Jógal\" = stand up.",
+        "explainFr": "« Jógal » = lève-toi.",
+        "act": {
+          "scene": "obi",
+          "line": "Jógal!",
+          "npc": "obinna",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "wo-k2a4-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Woy\" mean?",
+        "questionFr": "Que veut dire « Woy » ?",
+        "correctAnswer": "Song",
+        "options": [
+          "Stand up",
+          "Now",
+          "Song",
+          "Dance!"
+        ],
+        "correctAnswerFr": "Chanson",
+        "optionsFr": [
+          "Lève-toi",
+          "Maintenant",
+          "Chanson",
+          "Danse !"
+        ],
+        "explain": "\"Woy\" = Song.",
+        "explainFr": "« Woy » = Chanson."
+      },
+      {
+        "id": "wo-k2a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Jógal\" mean?",
+        "questionFr": "Que veut dire « Jógal » ?",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Stand up",
+          "Dance!",
+          "Now",
+          "Song"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Lève-toi",
+          "Danse !",
+          "Maintenant",
+          "Chanson"
+        ],
+        "explain": "\"Jógal\" = Stand up.",
+        "explainFr": "« Jógal » = Lève-toi."
+      },
+      {
+        "id": "wo-k2a4-q7",
+        "type": "multiple-choice",
+        "question": "Do what Mbaye says: \"Kaay fii!\"",
+        "questionFr": "Fais ce que dit Mbaye : « Kaay fii! »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Pick up the basket",
+          "Go right"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Ramasse le panier",
+          "Va à droite"
+        ],
+        "explain": "\"Kaay fii\" = come here.",
+        "explainFr": "« Kaay fii » = viens ici.",
+        "act": {
+          "scene": "obi",
+          "line": "Kaay fii!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "wo-k2a4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kaay\" mean?",
+        "questionFr": "Que veut dire « Kaay » ?",
+        "correctAnswer": "Come",
+        "options": [
+          "Go",
+          "Come",
+          "Stand up",
+          "Song"
+        ],
+        "correctAnswerFr": "Viens",
+        "optionsFr": [
+          "Va",
+          "Viens",
+          "Lève-toi",
+          "Chanson"
+        ],
+        "explain": "\"Kaay\" = Come.",
+        "explainFr": "« Kaay » = Viens."
+      },
+      {
+        "id": "wo-k2a4-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Demal\" mean?",
+        "questionFr": "Que veut dire « Demal » ?",
+        "correctAnswer": "Go",
+        "options": [
+          "Dance!",
+          "Come",
+          "Go",
+          "Sabar drum, drum dance"
+        ],
+        "correctAnswerFr": "Va",
+        "optionsFr": [
+          "Danse !",
+          "Viens",
+          "Va",
+          "Tambour sabar, danse"
+        ],
+        "explain": "\"Demal\" = Go.",
+        "explainFr": "« Demal » = Va."
+      },
+      {
+        "id": "wo-k2a4-q10",
+        "type": "multiple-choice",
+        "question": "Do what Mbaye says: \"Demal ci ndeyjoor!\"",
+        "questionFr": "Fais ce que dit Mbaye : « Demal ci ndeyjoor! »",
+        "correctAnswer": "Go right",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "\"Ci ndeyjoor\" = to the right.",
+        "explainFr": "« Ci ndeyjoor » = à droite.",
+        "act": {
+          "scene": "obi",
+          "line": "Demal ci ndeyjoor!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "wo-k2a4-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Léegi\" mean?",
+        "questionFr": "Que veut dire « Léegi » ?",
+        "correctAnswer": "Now",
+        "options": [
+          "Now",
+          "Go",
+          "Sabar drum, drum dance",
+          "Come"
+        ],
+        "correctAnswerFr": "Maintenant",
+        "optionsFr": [
+          "Maintenant",
+          "Va",
+          "Tambour sabar, danse",
+          "Viens"
+        ],
+        "explain": "\"Léegi\" = Now.",
+        "explainFr": "« Léegi » = Maintenant."
+      },
+      {
+        "id": "wo-k2a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Song\" in Wolof?",
+        "questionFr": "Comment dit-on « Chanson » en wolof ?",
+        "correctAnswer": "Woy",
+        "options": [
+          "Woy",
+          "Jógal",
+          "Sabar",
+          "Léegi"
+        ],
+        "explain": "\"Woy\" = Song.",
+        "explainFr": "« Woy » = Chanson."
+      },
+      {
+        "id": "wo-k2a4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Mbaye says: \"Demal ci càmmooñ!\"",
+        "questionFr": "Fais ce que dit Mbaye : « Demal ci càmmooñ! »",
+        "correctAnswer": "Go left",
+        "options": [
+          "Sit down",
+          "Pick up the basket",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Assieds-toi",
+          "Ramasse le panier",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "\"Ci càmmooñ\" = to the left.",
+        "explainFr": "« Ci càmmooñ » = à gauche.",
+        "act": {
+          "scene": "obi",
+          "line": "Demal ci càmmooñ!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "wo-k2a4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come\" in Wolof?",
+        "questionFr": "Comment dit-on « Viens » en wolof ?",
+        "correctAnswer": "Kaay",
+        "options": [
+          "Sabar",
+          "Woy",
+          "Demal",
+          "Kaay"
+        ],
+        "explain": "\"Kaay\" = Come.",
+        "explainFr": "« Kaay » = Viens."
+      },
+      {
+        "id": "wo-k2a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stand up\" in Wolof?",
+        "questionFr": "Comment dit-on « Lève-toi » en wolof ?",
+        "correctAnswer": "Jógal",
+        "options": [
+          "Kaay",
+          "Jógal",
+          "Demal",
+          "Woy"
+        ],
+        "explain": "\"Jógal\" = Stand up.",
+        "explainFr": "« Jógal » = Lève-toi."
+      },
+      {
+        "id": "wo-k2a4-q16",
+        "type": "multiple-choice",
+        "question": "Do what Mbaye says: \"Nanu fecc! Feccal!\"",
+        "questionFr": "Fais ce que dit Mbaye : « Nanu fecc! Feccal! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "\"Feccal!\" = dance!",
+        "explainFr": "« Feccal ! » = danse !",
+        "act": {
+          "scene": "obi",
+          "line": "Nanu fecc! Feccal!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "wo-k2a4-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Go\" in Wolof?",
+        "questionFr": "Comment dit-on « Va » en wolof ?",
+        "correctAnswer": "Demal",
+        "options": [
+          "Feccal",
+          "Kaay",
+          "Jógal",
+          "Demal"
+        ],
+        "explain": "\"Demal\" = Go.",
+        "explainFr": "« Demal » = Va."
+      },
+      {
+        "id": "wo-k2a4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sabar drum, drum dance\" in Wolof?",
+        "questionFr": "Comment dit-on « Tambour sabar, danse » en wolof ?",
+        "correctAnswer": "Sabar",
+        "options": [
+          "Demal",
+          "Sabar",
+          "Kaay",
+          "Feccal"
+        ],
+        "explain": "\"Sabar\" = the tall Wolof drum played with a hand and a stick, and the dance party it plays for.",
+        "explainFr": "« Sabar » = le grand tambour wolof joué avec une main et une baguette, et la fête dansée qu'il anime."
+      },
+      {
+        "id": "wo-k2a4-q19",
+        "type": "multiple-choice",
+        "question": "Do what Mbaye says: \"Baax na! Léegi toogal.\"",
+        "questionFr": "Fais ce que dit Mbaye : « Baax na! Léegi toogal. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Bring water",
+          "Dance"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Apporte de l'eau",
+          "Danse"
+        ],
+        "explain": "\"Léegi\" = now; \"toogal\" = sit down.",
+        "explainFr": "« Léegi » = maintenant ; « toogal » = assieds-toi.",
+        "act": {
+          "scene": "obi",
+          "line": "Baax na! Léegi toogal.",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "wo-k2a4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dance!\" in Wolof?",
+        "questionFr": "Comment dit-on « Danse ! » en wolof ?",
+        "correctAnswer": "Feccal",
+        "options": [
+          "Demal",
+          "Woy",
+          "Léegi",
+          "Feccal"
+        ],
+        "explain": "\"Fecc\" = dance; \"feccal!\" = dance! \"Nanu fecc\" = let us dance.",
+        "explainFr": "« Fecc » = danser ; « feccal ! » = danse ! « Nanu fecc » = dansons."
+      }
+    ]
+  },
+  {
+    "id": "wo-k2a-5",
+    "stageId": "wolof-stage-2",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the elder's chest",
+    "titleFr": "Révision : le coffre de l'ancien",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k2a5-q1",
+        "type": "type-answer",
+        "question": "Type \"Meeting place of the neighbourhood\" in Wolof",
+        "questionFr": "Écris « Place de réunion du quartier » en wolof",
+        "correctAnswer": "Pénc",
+        "explain": "\"Pénc\" = the open place where the elders meet and talk.",
+        "explainFr": "« Pénc » = la place où les anciens se réunissent et parlent."
+      },
+      {
+        "id": "wo-k2a5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Demal\" mean?",
+        "questionFr": "Que veut dire « Demal » ?",
+        "correctAnswer": "Go",
+        "options": [
+          "Dance!",
+          "Come",
+          "Go",
+          "Sabar drum, drum dance"
+        ],
+        "correctAnswerFr": "Va",
+        "optionsFr": [
+          "Danse !",
+          "Viens",
+          "Va",
+          "Tambour sabar, danse"
+        ],
+        "explain": "\"Demal\" = Go.",
+        "explainFr": "« Demal » = Va."
+      },
+      {
+        "id": "wo-k2a5-q3",
+        "type": "type-answer",
+        "question": "Type \"Cassava\" in Wolof",
+        "questionFr": "Écris « Manioc » en wolof",
+        "correctAnswer": "Ñambi",
+        "explain": "\"Ñambi\" = Cassava.",
+        "explainFr": "« Ñambi » = Manioc."
+      },
+      {
+        "id": "wo-k2a5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ñambi\" mean?",
+        "questionFr": "Que veut dire « Ñambi » ?",
+        "correctAnswer": "Cassava",
+        "options": [
+          "Cassava",
+          "Take (this)",
+          "Please, I ask you",
+          "Thank you very much"
+        ],
+        "correctAnswerFr": "Manioc",
+        "optionsFr": [
+          "Manioc",
+          "Prends",
+          "Je te prie",
+          "Merci beaucoup"
+        ],
+        "explain": "\"Ñambi\" = Cassava.",
+        "explainFr": "« Ñambi » = Manioc."
+      },
+      {
+        "id": "wo-k2a5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Gan\" mean?",
+        "questionFr": "Que veut dire « Gan » ?",
+        "correctAnswer": "Guest, visitor",
+        "options": [
+          "Hospitality",
+          "Sit here",
+          "Guest, visitor",
+          "Come in"
+        ],
+        "correctAnswerFr": "Invité, visiteur",
+        "optionsFr": [
+          "Hospitalité",
+          "Assieds-toi ici",
+          "Invité, visiteur",
+          "Entre"
+        ],
+        "explain": "\"Gan\" = Guest, visitor.",
+        "explainFr": "« Gan » = Invité, visiteur."
+      },
+      {
+        "id": "wo-k2a5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Daanu na\" mean?",
+        "questionFr": "Que veut dire « Daanu na » ?",
+        "correctAnswer": "It fell",
+        "options": [
+          "Do not worry",
+          "Poor you, what a pity",
+          "Sorry, forgive me",
+          "It fell"
+        ],
+        "correctAnswerFr": "Ça est tombé",
+        "optionsFr": [
+          "Ne t'inquiète pas",
+          "Le pauvre, quel dommage",
+          "Pardon",
+          "Ça est tombé"
+        ],
+        "explain": "\"Daanu na\" = It fell.",
+        "explainFr": "« Daanu na » = Ça est tombé."
+      },
+      {
+        "id": "wo-k2a5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come\" in Wolof?",
+        "questionFr": "Comment dit-on « Viens » en wolof ?",
+        "correctAnswer": "Kaay",
+        "options": [
+          "Sabar",
+          "Woy",
+          "Demal",
+          "Kaay"
+        ],
+        "explain": "\"Kaay\" = Come.",
+        "explainFr": "« Kaay » = Viens."
+      },
+      {
+        "id": "wo-k2a5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ndeysaan\" mean?",
+        "questionFr": "Que veut dire « Ndeysaan » ?",
+        "correctAnswer": "Poor you, what a pity",
+        "options": [
+          "I am hurt",
+          "Poor you, what a pity",
+          "I made a mistake",
+          "Do not worry"
+        ],
+        "correctAnswerFr": "Le pauvre, quel dommage",
+        "optionsFr": [
+          "Je me suis blessé",
+          "Le pauvre, quel dommage",
+          "Je me suis trompé",
+          "Ne t'inquiète pas"
+        ],
+        "explain": "\"Ndeysaan\" = Poor you, what a pity.",
+        "explainFr": "« Ndeysaan » = Le pauvre, quel dommage."
+      },
+      {
+        "id": "wo-k2a5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sorry, forgive me\" in Wolof?",
+        "questionFr": "Comment dit-on « Pardon » en wolof ?",
+        "correctAnswer": "Baal ma",
+        "options": [
+          "Bul jaaxle",
+          "Juum naa",
+          "Gaañu naa",
+          "Baal ma"
+        ],
+        "explain": "\"Baal ma\" = Sorry, forgive me.",
+        "explainFr": "« Baal ma » = Pardon."
+      },
+      {
+        "id": "wo-k2a5-q10",
+        "type": "multiple-choice",
+        "question": "A guest sits down in a Senegalese home. What comes first?",
+        "questionFr": "Un invité s'assoit dans une maison sénégalaise. Que vient-il en premier ?",
+        "correctAnswer": "Water to drink",
+        "options": [
+          "Water to drink",
+          "A bill to pay",
+          "A song",
+          "A test"
+        ],
+        "correctAnswerFr": "De l'eau à boire",
+        "optionsFr": [
+          "De l'eau à boire",
+          "Une note à payer",
+          "Une chanson",
+          "Un examen"
+        ],
+        "explain": "Teraanga: the host offers water and a seat first, then the long greetings; later comes attaaya, green tea in three rounds.",
+        "explainFr": "La teraanga : l'hôte offre d'abord de l'eau et un siège, puis les longues salutations ; ensuite vient l'attaaya, le thé vert en trois tours."
+      },
+      {
+        "id": "wo-k2a5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Jëlal\" mean?",
+        "questionFr": "Que veut dire « Jëlal » ?",
+        "correctAnswer": "Take (this)",
+        "options": [
+          "Take (this)",
+          "Cassava",
+          "Thank you very much",
+          "Please, I ask you"
+        ],
+        "correctAnswerFr": "Prends",
+        "optionsFr": [
+          "Prends",
+          "Manioc",
+          "Merci beaucoup",
+          "Je te prie"
+        ],
+        "explain": "\"Jëlal\" = Take (this).",
+        "explainFr": "« Jëlal » = Prends."
+      },
+      {
+        "id": "wo-k2a5-q12",
+        "type": "type-answer",
+        "question": "Type \"Thank you very much\" in Wolof",
+        "questionFr": "Écris « Merci beaucoup » en wolof",
+        "correctAnswer": "Jërëjëf lool",
+        "explain": "\"Jërëjëf lool\" = Thank you very much.",
+        "explainFr": "« Jërëjëf lool » = Merci beaucoup."
+      },
+      {
+        "id": "wo-k2a5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Sabar\" mean?",
+        "questionFr": "Que veut dire « Sabar » ?",
+        "correctAnswer": "Sabar drum, drum dance",
+        "options": [
+          "Sabar drum, drum dance",
+          "Dance!",
+          "Song",
+          "Go"
+        ],
+        "correctAnswerFr": "Tambour sabar, danse",
+        "optionsFr": [
+          "Tambour sabar, danse",
+          "Danse !",
+          "Chanson",
+          "Va"
+        ],
+        "explain": "\"Sabar\" = the tall Wolof drum played with a hand and a stick, and the dance party it plays for.",
+        "explainFr": "« Sabar » = le grand tambour wolof joué avec une main et une baguette, et la fête dansée qu'il anime."
+      },
+      {
+        "id": "wo-k2a5-q14",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Kaay fii, gan gi.\"",
+        "questionFr": "Fais ce que dit Awa : « Kaay fii, gan gi. »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Ramasse le panier"
+        ],
+        "explain": "Awa calls the guest over: you!",
+        "explainFr": "Awa appelle l'invité : toi !",
+        "act": {
+          "scene": "obi",
+          "line": "Kaay fii, gan gi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k2a5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sit here\" in Wolof?",
+        "questionFr": "Comment dit-on « Assieds-toi ici » en wolof ?",
+        "correctAnswer": "Toogal fii",
+        "options": [
+          "Teraanga",
+          "Duggal",
+          "Toogal fii",
+          "Gan"
+        ],
+        "explain": "\"Toogal\" = sit down, \"fii\" = here.",
+        "explainFr": "« Toogal » = assieds-toi, « fii » = ici."
+      },
+      {
+        "id": "wo-k2a5-q16",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Maa ngi lay ñaan, jëlal sama pañe.\"",
+        "questionFr": "Fais ce que dit Awa : « Maa ngi lay ñaan, jëlal sama pañe. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Take the yam",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Prends l'igname",
+          "Ramasse le panier"
+        ],
+        "explain": "Help her: take her basket.",
+        "explainFr": "Aide-la : prends son panier.",
+        "act": {
+          "scene": "obi",
+          "line": "Maa ngi lay ñaan, jëlal sama pañe.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k2a5-q17",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Pañe bi daanu na! Su la neexee, for ko.\"",
+        "questionFr": "Fais ce que dit Awa : « Pañe bi daanu na! Su la neexee, for ko. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Daanu na\" = it fell; \"for ko\" = pick it up.",
+        "explainFr": "« Daanu na » = c'est tombé ; « for ko » = ramasse-le.",
+        "act": {
+          "scene": "obi",
+          "line": "Pañe bi daanu na! Su la neexee, for ko.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k2a5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"I made a mistake\" in Wolof?",
+        "questionFr": "Comment dit-on « Je me suis trompé » en wolof ?",
+        "correctAnswer": "Juum naa",
+        "options": [
+          "Gaañu naa",
+          "Daanu na",
+          "Juum naa",
+          "Bul jaaxle"
+        ],
+        "explain": "\"Juum naa\" = I made a mistake.",
+        "explainFr": "« Juum naa » = Je me suis trompé."
+      },
+      {
+        "id": "wo-k2a5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Feccal\" mean?",
+        "questionFr": "Que veut dire « Feccal » ?",
+        "correctAnswer": "Dance!",
+        "options": [
+          "Dance!",
+          "Go",
+          "Stand up",
+          "Song"
+        ],
+        "correctAnswerFr": "Danse !",
+        "optionsFr": [
+          "Danse !",
+          "Va",
+          "Lève-toi",
+          "Chanson"
+        ],
+        "explain": "\"Fecc\" = dance; \"feccal!\" = dance! \"Nanu fecc\" = let us dance.",
+        "explainFr": "« Fecc » = danser ; « feccal ! » = danse ! « Nanu fecc » = dansons."
+      },
+      {
+        "id": "wo-k2a5-q20",
+        "type": "multiple-choice",
+        "question": "Do what Mbaye says: \"Nanu fecc! Feccal!\"",
+        "questionFr": "Fais ce que dit Mbaye : « Nanu fecc! Feccal! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "\"Feccal!\" = dance!",
+        "explainFr": "« Feccal ! » = danse !",
+        "act": {
+          "scene": "obi",
+          "line": "Nanu fecc! Feccal!",
+          "npc": "obinna"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wo-k2a-6",
+    "stageId": "wolof-stage-2",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Ngoon ci kër Maam: an evening at Maam's",
+    "titleFr": "Ngoon ci kër Maam : une soirée chez Maam",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k2a6-q1",
+        "type": "multiple-choice",
+        "question": "Evening at Maam's house. He asks \"Naka ngoon si?\" What do you answer?",
+        "questionFr": "Le soir chez Maam. Il demande « Naka ngoon si ? » Que réponds-tu ?",
+        "correctAnswer": "Jàmm rekk, Maam",
+        "options": [
+          "Jàmm rekk, Maam",
+          "Jàmm rekk, sama xarit",
+          "Fanaanal jàmm",
+          "Jëlal"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Naka ngoon si, sama doom?",
+          "wave": true,
+          "reply": "Jàmm rekk, Maam!"
+        }
+      },
+      {
+        "id": "wo-k2a6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Gaañu naa\" mean?",
+        "questionFr": "Que veut dire « Gaañu naa » ?",
+        "correctAnswer": "I am hurt",
+        "options": [
+          "Poor you, what a pity",
+          "It fell",
+          "I made a mistake",
+          "I am hurt"
+        ],
+        "correctAnswerFr": "Je me suis blessé",
+        "optionsFr": [
+          "Le pauvre, quel dommage",
+          "Ça est tombé",
+          "Je me suis trompé",
+          "Je me suis blessé"
+        ],
+        "explain": "\"Gaañu naa\" = I am hurt.",
+        "explainFr": "« Gaañu naa » = Je me suis blessé."
+      },
+      {
+        "id": "wo-k2a6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come in, help yourself\" in Wolof?",
+        "questionFr": "Comment dit-on « Entre, sers-toi » en wolof ?",
+        "correctAnswer": "Bismillaay",
+        "options": [
+          "Toogal fii",
+          "Bismillaay",
+          "Pénc",
+          "Duggal"
+        ],
+        "explain": "\"Bismillaay\" = in the name of God: said to invite someone in, or to eat.",
+        "explainFr": "« Bismillaay » = au nom de Dieu : pour inviter quelqu'un à entrer, ou à manger."
+      },
+      {
+        "id": "wo-k2a6-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Song\" in Wolof?",
+        "questionFr": "Comment dit-on « Chanson » en wolof ?",
+        "correctAnswer": "Woy",
+        "options": [
+          "Woy",
+          "Jógal",
+          "Sabar",
+          "Léegi"
+        ],
+        "explain": "\"Woy\" = Song.",
+        "explainFr": "« Woy » = Chanson."
+      },
+      {
+        "id": "wo-k2a6-q5",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye says: \"Toogal fii.\"",
+        "questionFr": "Fais ce que dit Maam Ndiaye : « Toogal fii. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit when you are told.",
+        "explainFr": "Assieds-toi quand on te le dit.",
+        "act": {
+          "scene": "obi",
+          "line": "Toogal fii.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k2a6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cassava\" in Wolof?",
+        "questionFr": "Comment dit-on « Manioc » en wolof ?",
+        "correctAnswer": "Ñambi",
+        "options": [
+          "Jëlal",
+          "Maa ngi lay ñaan",
+          "Ñambi",
+          "Indil ma"
+        ],
+        "explain": "\"Ñambi\" = Cassava.",
+        "explainFr": "« Ñambi » = Manioc."
+      },
+      {
+        "id": "wo-k2a6-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stand up\" in Wolof?",
+        "questionFr": "Comment dit-on « Lève-toi » en wolof ?",
+        "correctAnswer": "Jógal",
+        "options": [
+          "Kaay",
+          "Jógal",
+          "Demal",
+          "Woy"
+        ],
+        "explain": "\"Jógal\" = Stand up.",
+        "explainFr": "« Jógal » = Lève-toi."
+      },
+      {
+        "id": "wo-k2a6-q8",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Indil ndox ngir gan yi.\"",
+        "questionFr": "Fais ce que dit Awa : « Indil ndox ngir gan yi. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Gan yi\" = the guests (many).",
+        "explainFr": "« Gan yi » = les invités.",
+        "act": {
+          "scene": "obi",
+          "line": "Indil ndox ngir gan yi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k2a6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Please, I ask you\" in Wolof?",
+        "questionFr": "Comment dit-on « Je te prie » en wolof ?",
+        "correctAnswer": "Maa ngi lay ñaan",
+        "options": [
+          "Jëlal",
+          "Maa ngi lay ñaan",
+          "Jërëjëf lool",
+          "Ñambi"
+        ],
+        "explain": "\"Maa ngi lay ñaan\" = I am asking you: a very polite please.",
+        "explainFr": "« Maa ngi lay ñaan » = je te demande : un s'il te plaît très poli."
+      },
+      {
+        "id": "wo-k2a6-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Indil ma\" mean?",
+        "questionFr": "Que veut dire « Indil ma » ?",
+        "correctAnswer": "Bring me",
+        "options": [
+          "Take (this)",
+          "Cassava",
+          "Bring me",
+          "Please, I ask you"
+        ],
+        "correctAnswerFr": "Apporte-moi",
+        "optionsFr": [
+          "Prends",
+          "Manioc",
+          "Apporte-moi",
+          "Je te prie"
+        ],
+        "explain": "\"Indil ma\" = Bring me.",
+        "explainFr": "« Indil ma » = Apporte-moi."
+      },
+      {
+        "id": "wo-k2a6-q11",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye says: \"Su la neexee, indil ma ñambi bi.\"",
+        "questionFr": "Fais ce que dit Maam Ndiaye : « Su la neexee, indil ma ñambi bi. »",
+        "correctAnswer": "Bring the yam",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the yam"
+        ],
+        "correctAnswerFr": "Apporte l'igname",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte l'igname"
+        ],
+        "explain": "The elder asks for the cassava.",
+        "explainFr": "L'ancien demande le manioc.",
+        "act": {
+          "scene": "obi",
+          "line": "Su la neexee, indil ma ñambi bi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k2a6-q12",
+        "type": "multiple-choice",
+        "question": "You gave the wrong answer. What do you say?",
+        "questionFr": "Tu as donné la mauvaise réponse. Que dis-tu ?",
+        "correctAnswer": "Juum naa",
+        "options": [
+          "Juum naa",
+          "Daanu na",
+          "Duggal",
+          "Jëlal"
+        ]
+      },
+      {
+        "id": "wo-k2a6-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come in\" in Wolof?",
+        "questionFr": "Comment dit-on « Entre » en wolof ?",
+        "correctAnswer": "Duggal",
+        "options": [
+          "Bismillaay",
+          "Toogal fii",
+          "Duggal",
+          "Gan"
+        ],
+        "explain": "\"Duggal\" = Come in.",
+        "explainFr": "« Duggal » = Entre."
+      },
+      {
+        "id": "wo-k2a6-q14",
+        "type": "multiple-choice",
+        "question": "Do what Mbaye says: \"Jógal! Feccal!\"",
+        "questionFr": "Fais ce que dit Mbaye : « Jógal! Feccal! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Mbaye plays: dance!",
+        "explainFr": "Mbaye joue : danse !",
+        "act": {
+          "scene": "obi",
+          "line": "Jógal! Feccal!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "wo-k2a6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Sabar\" mean?",
+        "questionFr": "Que veut dire « Sabar » ?",
+        "correctAnswer": "Sabar drum, drum dance",
+        "options": [
+          "Sabar drum, drum dance",
+          "Dance!",
+          "Song",
+          "Go"
+        ],
+        "correctAnswerFr": "Tambour sabar, danse",
+        "optionsFr": [
+          "Tambour sabar, danse",
+          "Danse !",
+          "Chanson",
+          "Va"
+        ],
+        "explain": "\"Sabar\" = the tall Wolof drum played with a hand and a stick, and the dance party it plays for.",
+        "explainFr": "« Sabar » = le grand tambour wolof joué avec une main et une baguette, et la fête dansée qu'il anime."
+      },
+      {
+        "id": "wo-k2a6-q16",
+        "type": "multiple-choice",
+        "question": "Mbaye beats the sabar and calls \"Nanu fecc!\" What does he want?",
+        "questionFr": "Mbaye frappe le sabar et crie « Nanu fecc ! » Que veut-il ?",
+        "correctAnswer": "To dance together",
+        "options": [
+          "To dance together",
+          "To eat together",
+          "To go to sleep",
+          "To be quiet"
+        ],
+        "correctAnswerFr": "Danser ensemble",
+        "optionsFr": [
+          "Danser ensemble",
+          "Manger ensemble",
+          "Aller dormir",
+          "Se taire"
+        ],
+        "explain": "\"Nanu fecc\" = let us dance. Sabar drummers often come from griot (géwël) families who keep the music and the history.",
+        "explainFr": "« Nanu fecc » = dansons. Les batteurs de sabar viennent souvent de familles de griots (géwël) qui gardent la musique et l'histoire."
+      },
+      {
+        "id": "wo-k2a6-q17",
+        "type": "multiple-choice",
+        "question": "You step on Moodu's foot while dancing. What do you say?",
+        "questionFr": "Tu marches sur le pied de Moodu en dansant. Que dis-tu ?",
+        "correctAnswer": "Baal ma",
+        "options": [
+          "Baal ma",
+          "Dalal ak jàmm",
+          "Duggal",
+          "Feccal"
+        ]
+      },
+      {
+        "id": "wo-k2a6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Duggal\" mean?",
+        "questionFr": "Que veut dire « Duggal » ?",
+        "correctAnswer": "Come in",
+        "options": [
+          "Guest, visitor",
+          "Hospitality",
+          "Come in, help yourself",
+          "Come in"
+        ],
+        "correctAnswerFr": "Entre",
+        "optionsFr": [
+          "Invité, visiteur",
+          "Hospitalité",
+          "Entre, sers-toi",
+          "Entre"
+        ],
+        "explain": "\"Duggal\" = Come in.",
+        "explainFr": "« Duggal » = Entre."
+      },
+      {
+        "id": "wo-k2a6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sit here\" in Wolof?",
+        "questionFr": "Comment dit-on « Assieds-toi ici » en wolof ?",
+        "correctAnswer": "Toogal fii",
+        "options": [
+          "Teraanga",
+          "Duggal",
+          "Toogal fii",
+          "Gan"
+        ],
+        "explain": "\"Toogal\" = sit down, \"fii\" = here.",
+        "explainFr": "« Toogal » = assieds-toi, « fii » = ici."
+      },
+      {
+        "id": "wo-k2a6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Jëlal\" mean?",
+        "questionFr": "Que veut dire « Jëlal » ?",
+        "correctAnswer": "Take (this)",
+        "options": [
+          "Take (this)",
+          "Cassava",
+          "Thank you very much",
+          "Please, I ask you"
+        ],
+        "correctAnswerFr": "Prends",
+        "optionsFr": [
+          "Prends",
+          "Manioc",
+          "Merci beaucoup",
+          "Je te prie"
+        ],
+        "explain": "\"Jëlal\" = Take (this).",
+        "explainFr": "« Jëlal » = Prends."
+      }
+    ]
+  },
+  {
+    "id": "wo-k2a-7",
+    "stageId": "wolof-stage-2",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Maam Ndiaye's test",
+    "titleFr": "L'épreuve de Maam Ndiaye",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k2a7-q1",
+        "type": "multiple-choice",
+        "question": "Maam's test. You arrive while Maam and two old men sit at the pénc. What do you do?",
+        "questionFr": "L'épreuve de Maam. Tu arrives quand Maam et deux vieillards sont assis au pénc. Que fais-tu ?",
+        "correctAnswer": "Greet them all, the oldest first",
+        "options": [
+          "Greet them all, the oldest first",
+          "Greet only the youngest",
+          "Say nothing and sit",
+          "Shout from the street"
+        ],
+        "correctAnswerFr": "Les saluer tous, le plus âgé en premier",
+        "optionsFr": [
+          "Les saluer tous, le plus âgé en premier",
+          "Saluer seulement le plus jeune",
+          "Ne rien dire et s'asseoir",
+          "Crier depuis la rue"
+        ],
+        "explain": "Walk up, greet them all with \"Salaam aleekum\" and shake hands with each one, the oldest first.",
+        "explainFr": "Approche, salue-les tous avec « Salaam aleekum » et serre la main de chacun, le plus âgé en premier.",
+        "talk": {
+          "who": "elder",
+          "line": "Dalal ak jàmm, sama doom!",
+          "wave": true,
+          "reply": "Jërëjëf!"
+        }
+      },
+      {
+        "id": "wo-k2a7-m1",
+        "type": "multiple-choice",
+        "question": "You gave the wrong answer. What do you say?",
+        "questionFr": "Tu as donné la mauvaise réponse. Que dis-tu ?",
+        "correctAnswer": "Juum naa",
+        "options": [
+          "Juum naa",
+          "Daanu na",
+          "Duggal",
+          "Jëlal"
+        ]
+      },
+      {
+        "id": "wo-k2a7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stand up\" in Wolof?",
+        "questionFr": "Comment dit-on « Lève-toi » en wolof ?",
+        "correctAnswer": "Jógal",
+        "options": [
+          "Kaay",
+          "Jógal",
+          "Demal",
+          "Woy"
+        ],
+        "explain": "\"Jógal\" = Stand up.",
+        "explainFr": "« Jógal » = Lève-toi."
+      },
+      {
+        "id": "wo-k2a7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Baal ma\" mean?",
+        "questionFr": "Que veut dire « Baal ma » ?",
+        "correctAnswer": "Sorry, forgive me",
+        "options": [
+          "Sorry, forgive me",
+          "It fell",
+          "I am hurt",
+          "Poor you, what a pity"
+        ],
+        "correctAnswerFr": "Pardon",
+        "optionsFr": [
+          "Pardon",
+          "Ça est tombé",
+          "Je me suis blessé",
+          "Le pauvre, quel dommage"
+        ],
+        "explain": "\"Baal ma\" = Sorry, forgive me.",
+        "explainFr": "« Baal ma » = Pardon."
+      },
+      {
+        "id": "wo-k2a7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Gan\" mean?",
+        "questionFr": "Que veut dire « Gan » ?",
+        "correctAnswer": "Guest, visitor",
+        "options": [
+          "Hospitality",
+          "Sit here",
+          "Guest, visitor",
+          "Come in"
+        ],
+        "correctAnswerFr": "Invité, visiteur",
+        "optionsFr": [
+          "Hospitalité",
+          "Assieds-toi ici",
+          "Invité, visiteur",
+          "Entre"
+        ],
+        "explain": "\"Gan\" = Guest, visitor.",
+        "explainFr": "« Gan » = Invité, visiteur."
+      },
+      {
+        "id": "wo-k2a7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Guest, visitor\" in Wolof?",
+        "questionFr": "Comment dit-on « Invité, visiteur » en wolof ?",
+        "correctAnswer": "Gan",
+        "options": [
+          "Toogal fii",
+          "Bismillaay",
+          "Gan",
+          "Duggal"
+        ],
+        "explain": "\"Gan\" = Guest, visitor.",
+        "explainFr": "« Gan » = Invité, visiteur."
+      },
+      {
+        "id": "wo-k2a7-m6",
+        "type": "type-answer",
+        "question": "Type \"I made a mistake\" in Wolof",
+        "questionFr": "Écris « Je me suis trompé » en wolof",
+        "correctAnswer": "Juum naa",
+        "explain": "\"Juum naa\" = I made a mistake.",
+        "explainFr": "« Juum naa » = Je me suis trompé."
+      },
+      {
+        "id": "wo-k2a7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Léegi\" mean?",
+        "questionFr": "Que veut dire « Léegi » ?",
+        "correctAnswer": "Now",
+        "options": [
+          "Now",
+          "Go",
+          "Sabar drum, drum dance",
+          "Come"
+        ],
+        "correctAnswerFr": "Maintenant",
+        "optionsFr": [
+          "Maintenant",
+          "Va",
+          "Tambour sabar, danse",
+          "Viens"
+        ],
+        "explain": "\"Léegi\" = Now.",
+        "explainFr": "« Léegi » = Maintenant."
+      },
+      {
+        "id": "wo-k2a7-m8",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Indil ndox ngir gan yi.\"",
+        "questionFr": "Fais ce que dit Awa : « Indil ndox ngir gan yi. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Gan yi\" = the guests (many).",
+        "explainFr": "« Gan yi » = les invités.",
+        "act": {
+          "scene": "obi",
+          "line": "Indil ndox ngir gan yi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k2a7-m9",
+        "type": "multiple-choice",
+        "question": "Do what Mbaye says: \"Jógal! Feccal!\"",
+        "questionFr": "Fais ce que dit Mbaye : « Jógal! Feccal! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Mbaye plays: dance!",
+        "explainFr": "Mbaye joue : danse !",
+        "act": {
+          "scene": "obi",
+          "line": "Jógal! Feccal!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "wo-k2a7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cassava\" in Wolof?",
+        "questionFr": "Comment dit-on « Manioc » en wolof ?",
+        "correctAnswer": "Ñambi",
+        "options": [
+          "Jëlal",
+          "Maa ngi lay ñaan",
+          "Ñambi",
+          "Indil ma"
+        ],
+        "explain": "\"Ñambi\" = Cassava.",
+        "explainFr": "« Ñambi » = Manioc."
+      },
+      {
+        "id": "wo-k2a7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am hurt\" in Wolof?",
+        "questionFr": "Comment dit-on « Je me suis blessé » en wolof ?",
+        "correctAnswer": "Gaañu naa",
+        "options": [
+          "Ndeysaan",
+          "Juum naa",
+          "Gaañu naa",
+          "Bul jaaxle"
+        ],
+        "explain": "\"Gaañu naa\" = I am hurt.",
+        "explainFr": "« Gaañu naa » = Je me suis blessé."
+      },
+      {
+        "id": "wo-k2a7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Toogal fii\" mean?",
+        "questionFr": "Que veut dire « Toogal fii » ?",
+        "correctAnswer": "Sit here",
+        "options": [
+          "Come in, help yourself",
+          "Come in",
+          "Sit here",
+          "Hospitality"
+        ],
+        "correctAnswerFr": "Assieds-toi ici",
+        "optionsFr": [
+          "Entre, sers-toi",
+          "Entre",
+          "Assieds-toi ici",
+          "Hospitalité"
+        ],
+        "explain": "\"Toogal\" = sit down, \"fii\" = here.",
+        "explainFr": "« Toogal » = assieds-toi, « fii » = ici."
+      },
+      {
+        "id": "wo-k2a7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Take (this)\" in Wolof?",
+        "questionFr": "Comment dit-on « Prends » en wolof ?",
+        "correctAnswer": "Jëlal",
+        "options": [
+          "Jëlal",
+          "Ñambi",
+          "Indil ma",
+          "Jërëjëf lool"
+        ],
+        "explain": "\"Jëlal\" = Take (this).",
+        "explainFr": "« Jëlal » = Prends."
+      },
+      {
+        "id": "wo-k2a7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"Jërëjëf lool\" mean?",
+        "questionFr": "Que veut dire « Jërëjëf lool » ?",
+        "correctAnswer": "Thank you very much",
+        "options": [
+          "Bring me",
+          "Please, I ask you",
+          "Cassava",
+          "Thank you very much"
+        ],
+        "correctAnswerFr": "Merci beaucoup",
+        "optionsFr": [
+          "Apporte-moi",
+          "Je te prie",
+          "Manioc",
+          "Merci beaucoup"
+        ],
+        "explain": "\"Jërëjëf lool\" = Thank you very much.",
+        "explainFr": "« Jërëjëf lool » = Merci beaucoup."
+      },
+      {
+        "id": "wo-k2a7-m15",
+        "type": "multiple-choice",
+        "question": "Mbaye beats the sabar and calls \"Nanu fecc!\" What does he want?",
+        "questionFr": "Mbaye frappe le sabar et crie « Nanu fecc ! » Que veut-il ?",
+        "correctAnswer": "To dance together",
+        "options": [
+          "To dance together",
+          "To eat together",
+          "To go to sleep",
+          "To be quiet"
+        ],
+        "correctAnswerFr": "Danser ensemble",
+        "optionsFr": [
+          "Danser ensemble",
+          "Manger ensemble",
+          "Aller dormir",
+          "Se taire"
+        ],
+        "explain": "\"Nanu fecc\" = let us dance. Sabar drummers often come from griot (géwël) families who keep the music and the history.",
+        "explainFr": "« Nanu fecc » = dansons. Les batteurs de sabar viennent souvent de familles de griots (géwël) qui gardent la musique et l'histoire."
+      },
+      {
+        "id": "wo-k2a7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Duggal\" mean?",
+        "questionFr": "Que veut dire « Duggal » ?",
+        "correctAnswer": "Come in",
+        "options": [
+          "Guest, visitor",
+          "Hospitality",
+          "Come in, help yourself",
+          "Come in"
+        ],
+        "correctAnswerFr": "Entre",
+        "optionsFr": [
+          "Invité, visiteur",
+          "Hospitalité",
+          "Entre, sers-toi",
+          "Entre"
+        ],
+        "explain": "\"Duggal\" = Come in.",
+        "explainFr": "« Duggal » = Entre."
+      },
+      {
+        "id": "wo-k2a7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"It's nothing, no problem\" in Wolof?",
+        "questionFr": "Comment dit-on « Ce n'est rien, pas de problème » en wolof ?",
+        "correctAnswer": "Amul solo",
+        "options": [
+          "Indil ma",
+          "Maa ngi lay ñaan",
+          "Ñambi",
+          "Amul solo"
+        ],
+        "explain": "\"Amul solo\" = It's nothing, no problem.",
+        "explainFr": "« Amul solo » = Ce n'est rien, pas de problème."
+      },
+      {
+        "id": "wo-k2a7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Feccal\" mean?",
+        "questionFr": "Que veut dire « Feccal » ?",
+        "correctAnswer": "Dance!",
+        "options": [
+          "Dance!",
+          "Go",
+          "Stand up",
+          "Song"
+        ],
+        "correctAnswerFr": "Danse !",
+        "optionsFr": [
+          "Danse !",
+          "Va",
+          "Lève-toi",
+          "Chanson"
+        ],
+        "explain": "\"Fecc\" = dance; \"feccal!\" = dance! \"Nanu fecc\" = let us dance.",
+        "explainFr": "« Fecc » = danser ; « feccal ! » = danse ! « Nanu fecc » = dansons."
+      },
+      {
+        "id": "wo-k2a7-q20",
+        "type": "multiple-choice",
+        "question": "Maam Ndiaye: \"Doom ju baax nga!\" What are you?",
+        "questionFr": "Maam Ndiaye : « Doom ju baax nga ! » Que es-tu ?",
+        "correctAnswer": "A good child",
+        "options": [
+          "A good child",
+          "A hungry child",
+          "A late child",
+          "A lost child"
+        ],
+        "correctAnswerFr": "Un bon enfant",
+        "optionsFr": [
+          "Un bon enfant",
+          "Un enfant affamé",
+          "Un enfant en retard",
+          "Un enfant perdu"
+        ],
+        "explain": "\"Doom ju baax\" = a good child: your title for this stage!",
+        "explainFr": "« Doom ju baax » = un bon enfant : ton titre !",
+        "talk": {
+          "who": "elder",
+          "line": "Baax na! Doom ju baax nga!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "wo-k2b-1",
+    "stageId": "wolof-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Kan? Lan? Who and what",
+    "titleFr": "Kan ? Lan ? Qui et quoi",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k2b1-q1",
+        "type": "multiple-choice",
+        "question": "Someone calls at the door. Awa asks \"Kan la?\" What does she want to know?",
+        "questionFr": "Quelqu'un appelle à la porte. Awa demande « Kan la ? » Que veut-elle savoir ?",
+        "correctAnswer": "Who it is",
+        "options": [
+          "Who it is",
+          "What time it is",
+          "Where it is",
+          "How much it is"
+        ],
+        "correctAnswerFr": "Qui c'est",
+        "optionsFr": [
+          "Qui c'est",
+          "Quelle heure il est",
+          "Où c'est",
+          "Combien ça coûte"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Kan la?",
+          "reply": "Man la!"
+        }
+      },
+      {
+        "id": "wo-k2b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kan?\" mean?",
+        "questionFr": "Que veut dire « Kan? » ?",
+        "correctAnswer": "Who?",
+        "options": [
+          "What?",
+          "Who is it?",
+          "Who?",
+          "This"
+        ],
+        "correctAnswerFr": "Qui ?",
+        "optionsFr": [
+          "Quoi ?",
+          "Qui est-ce ?",
+          "Qui ?",
+          "Ceci"
+        ],
+        "explain": "\"Kan?\" = Who?",
+        "explainFr": "« Kan? » = Qui ?"
+      },
+      {
+        "id": "wo-k2b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Lan?\" mean?",
+        "questionFr": "Que veut dire « Lan? » ?",
+        "correctAnswer": "What?",
+        "options": [
+          "Who?",
+          "What?",
+          "Who is it?",
+          "What is this?"
+        ],
+        "correctAnswerFr": "Quoi ?",
+        "optionsFr": [
+          "Qui ?",
+          "Quoi ?",
+          "Qui est-ce ?",
+          "Qu'est-ce que c'est ?"
+        ],
+        "explain": "\"Lan?\" = What?",
+        "explainFr": "« Lan? » = Quoi ?"
+      },
+      {
+        "id": "wo-k2b1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Lii lan la?\" mean?",
+        "questionFr": "Que veut dire « Lii lan la? » ?",
+        "correctAnswer": "What is this?",
+        "options": [
+          "What is this?",
+          "Who?",
+          "What?",
+          "This"
+        ],
+        "correctAnswerFr": "Qu'est-ce que c'est ?",
+        "optionsFr": [
+          "Qu'est-ce que c'est ?",
+          "Qui ?",
+          "Quoi ?",
+          "Ceci"
+        ],
+        "explain": "\"Lii\" = this (thing), \"lan la\" = is what.",
+        "explainFr": "« Lii » = ceci, « lan la » = c'est quoi."
+      },
+      {
+        "id": "wo-k2b1-q5",
+        "type": "multiple-choice",
+        "question": "Moodu holds up a strange fruit: \"Lii lan la?\" What does he ask?",
+        "questionFr": "Moodu montre un fruit étrange : « Lii lan la ? » Que demande-t-il ?",
+        "correctAnswer": "What is this?",
+        "options": [
+          "What is this?",
+          "Who is this?",
+          "Where is it?",
+          "Why?"
+        ],
+        "correctAnswerFr": "Qu'est-ce que c'est ?",
+        "optionsFr": [
+          "Qu'est-ce que c'est ?",
+          "Qui est-ce ?",
+          "Où est-ce ?",
+          "Pourquoi ?"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Lii lan la?"
+        }
+      },
+      {
+        "id": "wo-k2b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kan la?\" mean?",
+        "questionFr": "Que veut dire « Kan la? » ?",
+        "correctAnswer": "Who is it?",
+        "options": [
+          "Who?",
+          "It is true, that is right",
+          "Who is it?",
+          "What?"
+        ],
+        "correctAnswerFr": "Qui est-ce ?",
+        "optionsFr": [
+          "Qui ?",
+          "C'est vrai",
+          "Qui est-ce ?",
+          "Quoi ?"
+        ],
+        "explain": "\"Kan la?\" = Who is it?",
+        "explainFr": "« Kan la? » = Qui est-ce ?"
+      },
+      {
+        "id": "wo-k2b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Lii\" mean?",
+        "questionFr": "Que veut dire « Lii » ?",
+        "correctAnswer": "This",
+        "options": [
+          "What is this?",
+          "What?",
+          "This",
+          "It is true, that is right"
+        ],
+        "correctAnswerFr": "Ceci",
+        "optionsFr": [
+          "Qu'est-ce que c'est ?",
+          "Quoi ?",
+          "Ceci",
+          "C'est vrai"
+        ],
+        "explain": "\"Lii\" = This.",
+        "explainFr": "« Lii » = Ceci."
+      },
+      {
+        "id": "wo-k2b1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Dëgg la\" mean?",
+        "questionFr": "Que veut dire « Dëgg la » ?",
+        "correctAnswer": "It is true, that is right",
+        "options": [
+          "What is this?",
+          "It is true, that is right",
+          "Who is it?",
+          "This"
+        ],
+        "correctAnswerFr": "C'est vrai",
+        "optionsFr": [
+          "Qu'est-ce que c'est ?",
+          "C'est vrai",
+          "Qui est-ce ?",
+          "Ceci"
+        ],
+        "explain": "\"Dëgg la\" = It is true, that is right.",
+        "explainFr": "« Dëgg la » = C'est vrai."
+      },
+      {
+        "id": "wo-k2b1-q9",
+        "type": "multiple-choice",
+        "question": "Awa: \"Kii Maam Ndiaye la?\" You agree. What do you say?",
+        "questionFr": "Awa : « Kii Maam Ndiaye la ? » Tu es d'accord. Que dis-tu ?",
+        "correctAnswer": "Waaw, dëgg la",
+        "options": [
+          "Waaw, dëgg la",
+          "Déedéet",
+          "Baal ma",
+          "Jëlal"
+        ],
+        "explain": "\"Kii\" = this (person); \"dëgg la\" = it is true.",
+        "explainFr": "« Kii » = celui-ci ; « dëgg la » = c'est vrai."
+      },
+      {
+        "id": "wo-k2b1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Who?\" in Wolof?",
+        "questionFr": "Comment dit-on « Qui ? » en wolof ?",
+        "correctAnswer": "Kan?",
+        "options": [
+          "Lii lan la?",
+          "Kan la?",
+          "Kan?",
+          "Lan?"
+        ],
+        "explain": "\"Kan?\" = Who?",
+        "explainFr": "« Kan? » = Qui ?"
+      },
+      {
+        "id": "wo-k2b1-q11",
+        "type": "type-answer",
+        "question": "Type \"Who?\" in Wolof",
+        "questionFr": "Écris « Qui ? » en wolof",
+        "correctAnswer": "Kan",
+        "explain": "\"Kan?\" = Who?",
+        "explainFr": "« Kan? » = Qui ?"
+      },
+      {
+        "id": "wo-k2b1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Who is it?\" in Wolof?",
+        "questionFr": "Comment dit-on « Qui est-ce ? » en wolof ?",
+        "correctAnswer": "Kan la?",
+        "options": [
+          "Lan?",
+          "Kan la?",
+          "Dëgg la",
+          "Kan?"
+        ],
+        "explain": "\"Kan la?\" = Who is it?",
+        "explainFr": "« Kan la? » = Qui est-ce ?"
+      },
+      {
+        "id": "wo-k2b1-q13",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye says: \"Su la neexee, may ma kaas bii.\"",
+        "questionFr": "Fais ce que dit Maam Ndiaye : « Su la neexee, may ma kaas bii. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Kaas bii\" = this glass.",
+        "explainFr": "« Kaas bii » = ce verre.",
+        "act": {
+          "scene": "obi",
+          "line": "Su la neexee, may ma kaas bii.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k2b1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"What is this?\" in Wolof?",
+        "questionFr": "Comment dit-on « Qu'est-ce que c'est ? » en wolof ?",
+        "correctAnswer": "Lii lan la?",
+        "options": [
+          "Lii",
+          "Kan?",
+          "Lii lan la?",
+          "Dëgg la"
+        ],
+        "explain": "\"Lii\" = this (thing), \"lan la\" = is what.",
+        "explainFr": "« Lii » = ceci, « lan la » = c'est quoi."
+      },
+      {
+        "id": "wo-k2b1-q15",
+        "type": "type-answer",
+        "question": "Type \"What?\" in Wolof",
+        "questionFr": "Écris « Quoi ? » en wolof",
+        "correctAnswer": "Lan",
+        "explain": "\"Lan?\" = What?",
+        "explainFr": "« Lan? » = Quoi ?"
+      },
+      {
+        "id": "wo-k2b1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"This\" in Wolof?",
+        "questionFr": "Comment dit-on « Ceci » en wolof ?",
+        "correctAnswer": "Lii",
+        "options": [
+          "Kan la?",
+          "Kan?",
+          "Lan?",
+          "Lii"
+        ],
+        "explain": "\"Lii\" = This.",
+        "explainFr": "« Lii » = Ceci."
+      },
+      {
+        "id": "wo-k2b1-q17",
+        "type": "multiple-choice",
+        "question": "Which word asks \"who?\"",
+        "questionFr": "Quel mot demande « qui ? »",
+        "correctAnswer": "Kan",
+        "options": [
+          "Kan",
+          "Lan",
+          "Fan",
+          "Ñaata"
+        ]
+      },
+      {
+        "id": "wo-k2b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is true, that is right\" in Wolof?",
+        "questionFr": "Comment dit-on « C'est vrai » en wolof ?",
+        "correctAnswer": "Dëgg la",
+        "options": [
+          "Kan?",
+          "Lii lan la?",
+          "Dëgg la",
+          "Lan?"
+        ],
+        "explain": "\"Dëgg la\" = It is true, that is right.",
+        "explainFr": "« Dëgg la » = C'est vrai."
+      },
+      {
+        "id": "wo-k2b1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"What?\" in Wolof?",
+        "questionFr": "Comment dit-on « Quoi ? » en wolof ?",
+        "correctAnswer": "Lan?",
+        "options": [
+          "Lii",
+          "Kan?",
+          "Dëgg la",
+          "Lan?"
+        ],
+        "explain": "\"Lan?\" = What?",
+        "explainFr": "« Lan? » = Quoi ?"
+      },
+      {
+        "id": "wo-k2b1-q20",
+        "type": "type-answer",
+        "question": "Type \"What is this?\" in Wolof",
+        "questionFr": "Écris « Qu'est-ce que c'est ? » en wolof",
+        "correctAnswer": "Lii lan la",
+        "explain": "\"Lii\" = this (thing), \"lan la\" = is what.",
+        "explainFr": "« Lii » = ceci, « lan la » = c'est quoi."
+      }
+    ]
+  },
+  {
+    "id": "wo-k2b-2",
+    "stageId": "wolof-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Fan? Where, near and far",
+    "titleFr": "Fan ? Où, près et loin",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k2b2-q1",
+        "type": "multiple-choice",
+        "question": "Moodu meets you in the street: \"Fan nga jëm?\" What does he ask?",
+        "questionFr": "Moodu te croise dans la rue : « Fan nga jëm ? » Que demande-t-il ?",
+        "correctAnswer": "Where are you going?",
+        "options": [
+          "Where are you going?",
+          "Where is the market?",
+          "Who are you?",
+          "How are you?"
+        ],
+        "correctAnswerFr": "Où vas-tu ?",
+        "optionsFr": [
+          "Où vas-tu ?",
+          "Où est le marché ?",
+          "Qui es-tu ?",
+          "Comment vas-tu ?"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Fan nga jëm?",
+          "reply": "Maa ngi dem kër!"
+        }
+      },
+      {
+        "id": "wo-k2b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Fan?\" mean?",
+        "questionFr": "Que veut dire « Fan? » ?",
+        "correctAnswer": "Where?",
+        "options": [
+          "Near, close by",
+          "Where?",
+          "Far",
+          "Where are you going?"
+        ],
+        "correctAnswerFr": "Où ?",
+        "optionsFr": [
+          "Tout près",
+          "Où ?",
+          "Loin",
+          "Où vas-tu ?"
+        ],
+        "explain": "\"Fan?\" = Where?",
+        "explainFr": "« Fan? » = Où ?"
+      },
+      {
+        "id": "wo-k2b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Fan la nekk?\" mean?",
+        "questionFr": "Que veut dire « Fan la nekk? » ?",
+        "correctAnswer": "Where is it?",
+        "options": [
+          "Far",
+          "Where is it?",
+          "Where?",
+          "Where are you going?"
+        ],
+        "correctAnswerFr": "Où est-ce ?",
+        "optionsFr": [
+          "Loin",
+          "Où est-ce ?",
+          "Où ?",
+          "Où vas-tu ?"
+        ],
+        "explain": "\"Nekk\" = be (somewhere).",
+        "explainFr": "« Nekk » = être (quelque part)."
+      },
+      {
+        "id": "wo-k2b2-q4",
+        "type": "multiple-choice",
+        "question": "Show Moodu the way. Tap the road.",
+        "questionFr": "Montre le chemin à Moodu. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Lekkool bi ngi ci ndeyjoor\" = the school is on the right. \"Fa\" = there.",
+        "explainFr": "« Lekkool bi ngi ci ndeyjoor » = l'école est à droite. « Fa » = là-bas.",
+        "place": {
+          "kind": "road",
+          "line": "Lekkool bi ngi ci ndeyjoor. Demal fa!"
+        }
+      },
+      {
+        "id": "wo-k2b2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Fan nga jëm?\" mean?",
+        "questionFr": "Que veut dire « Fan nga jëm? » ?",
+        "correctAnswer": "Where are you going?",
+        "options": [
+          "Near, close by",
+          "Where?",
+          "Where are you going?",
+          "Where is it?"
+        ],
+        "correctAnswerFr": "Où vas-tu ?",
+        "optionsFr": [
+          "Tout près",
+          "Où ?",
+          "Où vas-tu ?",
+          "Où est-ce ?"
+        ],
+        "explain": "\"Jëm\" = be heading to.",
+        "explainFr": "« Jëm » = se diriger vers."
+      },
+      {
+        "id": "wo-k2b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Maa ngi dem kër\" mean?",
+        "questionFr": "Que veut dire « Maa ngi dem kër » ?",
+        "correctAnswer": "I am going home",
+        "options": [
+          "Where is it?",
+          "Where?",
+          "Where are you going?",
+          "I am going home"
+        ],
+        "correctAnswerFr": "Je rentre à la maison",
+        "optionsFr": [
+          "Où est-ce ?",
+          "Où ?",
+          "Où vas-tu ?",
+          "Je rentre à la maison"
+        ],
+        "explain": "\"Maa ngi dem kër\" = I am going home.",
+        "explainFr": "« Maa ngi dem kër » = Je rentre à la maison."
+      },
+      {
+        "id": "wo-k2b2-q7",
+        "type": "multiple-choice",
+        "question": "Show Moodu the way. Tap the road.",
+        "questionFr": "Montre le chemin à Moodu. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "The market: go straight on.",
+        "explainFr": "Le marché : va tout droit.",
+        "place": {
+          "kind": "road",
+          "line": "Marse bi? Jubal!"
+        }
+      },
+      {
+        "id": "wo-k2b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Jege\" mean?",
+        "questionFr": "Que veut dire « Jege » ?",
+        "correctAnswer": "Near, close by",
+        "options": [
+          "Where is it?",
+          "Where?",
+          "Near, close by",
+          "Far"
+        ],
+        "correctAnswerFr": "Tout près",
+        "optionsFr": [
+          "Où est-ce ?",
+          "Où ?",
+          "Tout près",
+          "Loin"
+        ],
+        "explain": "\"Jege\" = Near, close by.",
+        "explainFr": "« Jege » = Tout près."
+      },
+      {
+        "id": "wo-k2b2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Sore\" mean?",
+        "questionFr": "Que veut dire « Sore » ?",
+        "correctAnswer": "Far",
+        "options": [
+          "Near, close by",
+          "Where are you going?",
+          "Where?",
+          "Far"
+        ],
+        "correctAnswerFr": "Loin",
+        "optionsFr": [
+          "Tout près",
+          "Où vas-tu ?",
+          "Où ?",
+          "Loin"
+        ],
+        "explain": "\"Sore\" = Far.",
+        "explainFr": "« Sore » = Loin."
+      },
+      {
+        "id": "wo-k2b2-q10",
+        "type": "multiple-choice",
+        "question": "Show Moodu the way. Tap the road.",
+        "questionFr": "Montre le chemin à Moodu. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Sa kër\" = your home: on the left.",
+        "explainFr": "« Sa kër » = ta maison : à gauche.",
+        "place": {
+          "kind": "road",
+          "line": "Sa kër ngi ci càmmooñ."
+        }
+      },
+      {
+        "id": "wo-k2b2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where are you going?\" in Wolof?",
+        "questionFr": "Comment dit-on « Où vas-tu ? » en wolof ?",
+        "correctAnswer": "Fan nga jëm?",
+        "options": [
+          "Maa ngi dem kër",
+          "Fan?",
+          "Sore",
+          "Fan nga jëm?"
+        ],
+        "explain": "\"Jëm\" = be heading to.",
+        "explainFr": "« Jëm » = se diriger vers."
+      },
+      {
+        "id": "wo-k2b2-q12",
+        "type": "type-answer",
+        "question": "Type \"Where is it?\" in Wolof",
+        "questionFr": "Écris « Où est-ce ? » en wolof",
+        "correctAnswer": "Fan la nekk",
+        "explain": "\"Nekk\" = be (somewhere).",
+        "explainFr": "« Nekk » = être (quelque part)."
+      },
+      {
+        "id": "wo-k2b2-q13",
+        "type": "multiple-choice",
+        "question": "Is the market near? Awa: \"Déedéet, sore na.\" What does she mean?",
+        "questionFr": "Le marché est-il près ? Awa : « Déedéet, sore na. » Que veut-elle dire ?",
+        "correctAnswer": "No, it is far",
+        "options": [
+          "No, it is far",
+          "Yes, it is near",
+          "It is closed",
+          "It is new"
+        ],
+        "correctAnswerFr": "Non, c'est loin",
+        "optionsFr": [
+          "Non, c'est loin",
+          "Oui, c'est près",
+          "C'est fermé",
+          "C'est nouveau"
+        ]
+      },
+      {
+        "id": "wo-k2b2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Far\" in Wolof?",
+        "questionFr": "Comment dit-on « Loin » en wolof ?",
+        "correctAnswer": "Sore",
+        "options": [
+          "Fan la nekk?",
+          "Jege",
+          "Sore",
+          "Fan?"
+        ],
+        "explain": "\"Sore\" = Far.",
+        "explainFr": "« Sore » = Loin."
+      },
+      {
+        "id": "wo-k2b2-q15",
+        "type": "type-answer",
+        "question": "Type \"Where?\" in Wolof",
+        "questionFr": "Écris « Où ? » en wolof",
+        "correctAnswer": "Fan",
+        "explain": "\"Fan?\" = Where?",
+        "explainFr": "« Fan? » = Où ?"
+      },
+      {
+        "id": "wo-k2b2-q16",
+        "type": "multiple-choice",
+        "question": "Show Moodu the way. Tap the road.",
+        "questionFr": "Montre le chemin à Moodu. Touche la route.",
+        "correctAnswer": "Turn back",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Fais demi-tour",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Danga réer\" = you are lost: go back.",
+        "explainFr": "« Danga réer » = tu es perdu : fais demi-tour.",
+        "place": {
+          "kind": "road",
+          "line": "Danga réer! Dellul!"
+        }
+      },
+      {
+        "id": "wo-k2b2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where?\" in Wolof?",
+        "questionFr": "Comment dit-on « Où ? » en wolof ?",
+        "correctAnswer": "Fan?",
+        "options": [
+          "Fan nga jëm?",
+          "Sore",
+          "Fan la nekk?",
+          "Fan?"
+        ],
+        "explain": "\"Fan?\" = Where?",
+        "explainFr": "« Fan? » = Où ?"
+      },
+      {
+        "id": "wo-k2b2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am going home\" in Wolof?",
+        "questionFr": "Comment dit-on « Je rentre à la maison » en wolof ?",
+        "correctAnswer": "Maa ngi dem kër",
+        "options": [
+          "Sore",
+          "Fan la nekk?",
+          "Jege",
+          "Maa ngi dem kër"
+        ],
+        "explain": "\"Maa ngi dem kër\" = I am going home.",
+        "explainFr": "« Maa ngi dem kër » = Je rentre à la maison."
+      },
+      {
+        "id": "wo-k2b2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where is it?\" in Wolof?",
+        "questionFr": "Comment dit-on « Où est-ce ? » en wolof ?",
+        "correctAnswer": "Fan la nekk?",
+        "options": [
+          "Fan la nekk?",
+          "Jege",
+          "Sore",
+          "Fan nga jëm?"
+        ],
+        "explain": "\"Nekk\" = be (somewhere).",
+        "explainFr": "« Nekk » = être (quelque part)."
+      },
+      {
+        "id": "wo-k2b2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Near, close by\" in Wolof?",
+        "questionFr": "Comment dit-on « Tout près » en wolof ?",
+        "correctAnswer": "Jege",
+        "options": [
+          "Fan la nekk?",
+          "Jege",
+          "Fan nga jëm?",
+          "Maa ngi dem kër"
+        ],
+        "explain": "\"Jege\" = Near, close by.",
+        "explainFr": "« Jege » = Tout près."
+      }
+    ]
+  },
+  {
+    "id": "wo-k2b-3",
+    "stageId": "wolof-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Ñaata? Counting cassava at Maam's",
+    "titleFr": "Ñaata ? Compter le manioc chez Maam",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k2b3-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Ñaata?\" mean?",
+        "questionFr": "Que veut dire « Ñaata? » ?",
+        "correctAnswer": "How many?",
+        "options": [
+          "Two",
+          "How many?",
+          "Three",
+          "Five"
+        ],
+        "correctAnswerFr": "Combien ?",
+        "optionsFr": [
+          "Deux",
+          "Combien ?",
+          "Trois",
+          "Cinq"
+        ],
+        "explain": "\"Ñaata?\" = How many?",
+        "explainFr": "« Ñaata? » = Combien ?"
+      },
+      {
+        "id": "wo-k2b3-q2",
+        "type": "multiple-choice",
+        "question": "Maam Ndiaye asks: \"May ma benn ñambi.\" Give the right number.",
+        "questionFr": "Maam Ndiaye demande : « May ma benn ñambi. » Donne le bon nombre.",
+        "correctAnswer": "1",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "\"Benn\" = one: benn ñambi = one cassava. The number comes BEFORE the thing.",
+        "explainFr": "« Benn » = un : benn ñambi = un manioc. Le nombre vient AVANT la chose.",
+        "act": {
+          "scene": "obi",
+          "line": "May ma benn ñambi.",
+          "npc": "elder",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "wo-k2b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Benn\" mean?",
+        "questionFr": "Que veut dire « Benn » ?",
+        "correctAnswer": "One",
+        "options": [
+          "Five",
+          "How many?",
+          "One",
+          "Three"
+        ],
+        "correctAnswerFr": "Un",
+        "optionsFr": [
+          "Cinq",
+          "Combien ?",
+          "Un",
+          "Trois"
+        ],
+        "explain": "\"Benn ñambi\" = one cassava. In Wolof the number comes BEFORE the thing.",
+        "explainFr": "« Benn ñambi » = un manioc. En wolof, le nombre vient AVANT la chose."
+      },
+      {
+        "id": "wo-k2b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ñaar\" mean?",
+        "questionFr": "Que veut dire « Ñaar » ?",
+        "correctAnswer": "Two",
+        "options": [
+          "One",
+          "Five",
+          "How many?",
+          "Two"
+        ],
+        "correctAnswerFr": "Deux",
+        "optionsFr": [
+          "Un",
+          "Cinq",
+          "Combien ?",
+          "Deux"
+        ],
+        "explain": "\"Ñaari ñambi\" = two cassavas: from two up, the number takes -i before the thing.",
+        "explainFr": "« Ñaari ñambi » = deux maniocs : à partir de deux, le nombre prend -i devant la chose."
+      },
+      {
+        "id": "wo-k2b3-q5",
+        "type": "multiple-choice",
+        "question": "Awa asks: \"Indil ma ñaari ñambi.\" Give the right number.",
+        "questionFr": "Awa demande : « Indil ma ñaari ñambi. » Donne le bon nombre.",
+        "correctAnswer": "2",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "Ñaari ñambi = two cassavas (ñaar + -i).",
+        "explainFr": "Ñaari ñambi = deux maniocs (ñaar + -i).",
+        "act": {
+          "scene": "obi",
+          "line": "Indil ma ñaari ñambi.",
+          "npc": "woman",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "wo-k2b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ñett\" mean?",
+        "questionFr": "Que veut dire « Ñett » ?",
+        "correctAnswer": "Three",
+        "options": [
+          "How many?",
+          "Five",
+          "Three",
+          "Two"
+        ],
+        "correctAnswerFr": "Trois",
+        "optionsFr": [
+          "Combien ?",
+          "Cinq",
+          "Trois",
+          "Deux"
+        ],
+        "explain": "\"Ñett\" = Three.",
+        "explainFr": "« Ñett » = Trois."
+      },
+      {
+        "id": "wo-k2b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ñeent\" mean?",
+        "questionFr": "Que veut dire « Ñeent » ?",
+        "correctAnswer": "Four",
+        "options": [
+          "Five",
+          "Four",
+          "How many?",
+          "Two"
+        ],
+        "correctAnswerFr": "Quatre",
+        "optionsFr": [
+          "Cinq",
+          "Quatre",
+          "Combien ?",
+          "Deux"
+        ],
+        "explain": "\"Ñeent\" = Four.",
+        "explainFr": "« Ñeent » = Quatre."
+      },
+      {
+        "id": "wo-k2b3-q8",
+        "type": "multiple-choice",
+        "question": "Moodu asks: \"Ñetti ñambi, su la neexee.\" Give the right number.",
+        "questionFr": "Moodu demande : « Ñetti ñambi, su la neexee. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Ñetti ñambi = three cassavas.",
+        "explainFr": "Ñetti ñambi = trois maniocs.",
+        "act": {
+          "scene": "obi",
+          "line": "Ñetti ñambi, su la neexee.",
+          "npc": "ugo",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "wo-k2b3-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Juróom\" mean?",
+        "questionFr": "Que veut dire « Juróom » ?",
+        "correctAnswer": "Five",
+        "options": [
+          "Four",
+          "Five",
+          "One",
+          "Three"
+        ],
+        "correctAnswerFr": "Cinq",
+        "optionsFr": [
+          "Quatre",
+          "Cinq",
+          "Un",
+          "Trois"
+        ],
+        "explain": "\"Juróom\" = Five.",
+        "explainFr": "« Juróom » = Cinq."
+      },
+      {
+        "id": "wo-k2b3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"How many?\" in Wolof?",
+        "questionFr": "Comment dit-on « Combien ? » en wolof ?",
+        "correctAnswer": "Ñaata?",
+        "options": [
+          "Benn",
+          "Ñeent",
+          "Ñaar",
+          "Ñaata?"
+        ],
+        "explain": "\"Ñaata?\" = How many?",
+        "explainFr": "« Ñaata? » = Combien ?"
+      },
+      {
+        "id": "wo-k2b3-q11",
+        "type": "multiple-choice",
+        "question": "Maam asks \"Ñaata ñambi nga am?\" What does he want to know?",
+        "questionFr": "Maam demande « Ñaata ñambi nga am ? » Que veut-il savoir ?",
+        "correctAnswer": "How many cassavas you have",
+        "options": [
+          "How many cassavas you have",
+          "Where the cassavas are",
+          "Who cooked the cassavas",
+          "If the cassavas are good"
+        ],
+        "correctAnswerFr": "Combien de maniocs tu as",
+        "optionsFr": [
+          "Combien de maniocs tu as",
+          "Où sont les maniocs",
+          "Qui a cuit les maniocs",
+          "Si les maniocs sont bons"
+        ],
+        "explain": "\"Ñaata\" = how many, \"nga am\" = you have.",
+        "explainFr": "« Ñaata » = combien, « nga am » = tu as."
+      },
+      {
+        "id": "wo-k2b3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Three\" in Wolof?",
+        "questionFr": "Comment dit-on « Trois » en wolof ?",
+        "correctAnswer": "Ñett",
+        "options": [
+          "Ñett",
+          "Juróom",
+          "Ñaata?",
+          "Ñeent"
+        ],
+        "explain": "\"Ñett\" = Three.",
+        "explainFr": "« Ñett » = Trois."
+      },
+      {
+        "id": "wo-k2b3-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Five\" in Wolof?",
+        "questionFr": "Comment dit-on « Cinq » en wolof ?",
+        "correctAnswer": "Juróom",
+        "options": [
+          "Juróom",
+          "Ñaata?",
+          "Ñett",
+          "Ñeent"
+        ],
+        "explain": "\"Juróom\" = Five.",
+        "explainFr": "« Juróom » = Cinq."
+      },
+      {
+        "id": "wo-k2b3-q14",
+        "type": "multiple-choice",
+        "question": "Maam Ndiaye asks: \"Bëgg naa ñeenti ñambi.\" Give the right number.",
+        "questionFr": "Maam Ndiaye demande : « Bëgg naa ñeenti ñambi. » Donne le bon nombre.",
+        "correctAnswer": "4",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "explain": "\"Bëgg naa\" = I want. Ñeenti ñambi = four cassavas.",
+        "explainFr": "« Bëgg naa » = je veux. Ñeenti ñambi = quatre maniocs.",
+        "act": {
+          "scene": "obi",
+          "line": "Bëgg naa ñeenti ñambi.",
+          "npc": "elder",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "wo-k2b3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Two\" in Wolof?",
+        "questionFr": "Comment dit-on « Deux » en wolof ?",
+        "correctAnswer": "Ñaar",
+        "options": [
+          "Ñaata?",
+          "Ñett",
+          "Ñaar",
+          "Benn"
+        ],
+        "explain": "\"Ñaari ñambi\" = two cassavas: from two up, the number takes -i before the thing.",
+        "explainFr": "« Ñaari ñambi » = deux maniocs : à partir de deux, le nombre prend -i devant la chose."
+      },
+      {
+        "id": "wo-k2b3-q16",
+        "type": "type-answer",
+        "question": "Type \"How many?\" in Wolof",
+        "questionFr": "Écris « Combien ? » en wolof",
+        "correctAnswer": "Ñaata",
+        "explain": "\"Ñaata?\" = How many?",
+        "explainFr": "« Ñaata? » = Combien ?"
+      },
+      {
+        "id": "wo-k2b3-q17",
+        "type": "type-answer",
+        "question": "Type \"One\" in Wolof",
+        "questionFr": "Écris « Un » en wolof",
+        "correctAnswer": "Benn",
+        "explain": "\"Benn ñambi\" = one cassava. In Wolof the number comes BEFORE the thing.",
+        "explainFr": "« Benn ñambi » = un manioc. En wolof, le nombre vient AVANT la chose."
+      },
+      {
+        "id": "wo-k2b3-q18",
+        "type": "multiple-choice",
+        "question": "Awa asks: \"Indil ma juróomi ñambi.\" Give the right number.",
+        "questionFr": "Awa demande : « Indil ma juróomi ñambi. » Donne le bon nombre.",
+        "correctAnswer": "5",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "explain": "Juróomi ñambi = five cassavas.",
+        "explainFr": "Juróomi ñambi = cinq maniocs.",
+        "act": {
+          "scene": "obi",
+          "line": "Indil ma juróomi ñambi.",
+          "npc": "woman",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "wo-k2b3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"One\" in Wolof?",
+        "questionFr": "Comment dit-on « Un » en wolof ?",
+        "correctAnswer": "Benn",
+        "options": [
+          "Juróom",
+          "Benn",
+          "Ñett",
+          "Ñaata?"
+        ],
+        "explain": "\"Benn ñambi\" = one cassava. In Wolof the number comes BEFORE the thing.",
+        "explainFr": "« Benn ñambi » = un manioc. En wolof, le nombre vient AVANT la chose."
+      },
+      {
+        "id": "wo-k2b3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Four\" in Wolof?",
+        "questionFr": "Comment dit-on « Quatre » en wolof ?",
+        "correctAnswer": "Ñeent",
+        "options": [
+          "Benn",
+          "Ñaar",
+          "Ñeent",
+          "Ñett"
+        ],
+        "explain": "\"Ñeent\" = Four.",
+        "explainFr": "« Ñeent » = Quatre."
+      }
+    ]
+  },
+  {
+    "id": "wo-k2b-4",
+    "stageId": "wolof-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Kañ? Lu tax? When and why",
+    "titleFr": "Kañ ? Lu tax ? Quand et pourquoi",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k2b4-q1",
+        "type": "multiple-choice",
+        "question": "Awa: \"Kañ nga ñëwaat?\" What does she ask?",
+        "questionFr": "Awa : « Kañ nga ñëwaat ? » Que demande-t-elle ?",
+        "correctAnswer": "When will you come back?",
+        "options": [
+          "When will you come back?",
+          "Why did you come?",
+          "Who came?",
+          "Where are you?"
+        ],
+        "correctAnswerFr": "Quand reviendras-tu ?",
+        "optionsFr": [
+          "Quand reviendras-tu ?",
+          "Pourquoi es-tu venu ?",
+          "Qui est venu ?",
+          "Où es-tu ?"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Kañ nga ñëwaat?",
+          "reply": "Ëllëg!"
+        }
+      },
+      {
+        "id": "wo-k2b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kañ?\" mean?",
+        "questionFr": "Que veut dire « Kañ? » ?",
+        "correctAnswer": "When?",
+        "options": [
+          "Because",
+          "Rain is coming",
+          "When?",
+          "Why?"
+        ],
+        "correctAnswerFr": "Quand ?",
+        "optionsFr": [
+          "Parce que",
+          "La pluie arrive",
+          "Quand ?",
+          "Pourquoi ?"
+        ],
+        "explain": "\"Kañ?\" = When?",
+        "explainFr": "« Kañ? » = Quand ?"
+      },
+      {
+        "id": "wo-k2b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Lu tax?\" mean?",
+        "questionFr": "Que veut dire « Lu tax? » ?",
+        "correctAnswer": "Why?",
+        "options": [
+          "Why?",
+          "When?",
+          "Rain is coming",
+          "Because"
+        ],
+        "correctAnswerFr": "Pourquoi ?",
+        "optionsFr": [
+          "Pourquoi ?",
+          "Quand ?",
+          "La pluie arrive",
+          "Parce que"
+        ],
+        "explain": "\"Lu tax\" = what caused it: why?",
+        "explainFr": "« Lu tax » = qu'est-ce qui a causé : pourquoi ?"
+      },
+      {
+        "id": "wo-k2b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ndaxte\" mean?",
+        "questionFr": "Que veut dire « Ndaxte » ?",
+        "correctAnswer": "Because",
+        "options": [
+          "Rain is coming",
+          "I am hungry",
+          "I am thirsty",
+          "Because"
+        ],
+        "correctAnswerFr": "Parce que",
+        "optionsFr": [
+          "La pluie arrive",
+          "J'ai faim",
+          "J'ai soif",
+          "Parce que"
+        ],
+        "explain": "\"Ndaxte\" = Because.",
+        "explainFr": "« Ndaxte » = Parce que."
+      },
+      {
+        "id": "wo-k2b4-q5",
+        "type": "multiple-choice",
+        "question": "Moodu: \"Lu tax ngay jooy?\" What does he ask?",
+        "questionFr": "Moodu : « Lu tax ngay jooy ? » Que demande-t-il ?",
+        "correctAnswer": "Why are you crying?",
+        "options": [
+          "Why are you crying?",
+          "When are you crying?",
+          "Who is crying?",
+          "Are you eating?"
+        ],
+        "correctAnswerFr": "Pourquoi pleures-tu ?",
+        "optionsFr": [
+          "Pourquoi pleures-tu ?",
+          "Quand pleures-tu ?",
+          "Qui pleure ?",
+          "Tu manges ?"
+        ]
+      },
+      {
+        "id": "wo-k2b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Taw bi ngi ñëw\" mean?",
+        "questionFr": "Que veut dire « Taw bi ngi ñëw » ?",
+        "correctAnswer": "Rain is coming",
+        "options": [
+          "Why?",
+          "I am hungry",
+          "Because",
+          "Rain is coming"
+        ],
+        "correctAnswerFr": "La pluie arrive",
+        "optionsFr": [
+          "Pourquoi ?",
+          "J'ai faim",
+          "Parce que",
+          "La pluie arrive"
+        ],
+        "explain": "\"Taw bi ngi ñëw\" = Rain is coming.",
+        "explainFr": "« Taw bi ngi ñëw » = La pluie arrive."
+      },
+      {
+        "id": "wo-k2b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Dama xiif\" mean?",
+        "questionFr": "Que veut dire « Dama xiif » ?",
+        "correctAnswer": "I am hungry",
+        "options": [
+          "Because",
+          "Why?",
+          "I am hungry",
+          "Rain is coming"
+        ],
+        "correctAnswerFr": "J'ai faim",
+        "optionsFr": [
+          "Parce que",
+          "Pourquoi ?",
+          "J'ai faim",
+          "La pluie arrive"
+        ],
+        "explain": "\"Dama xiif\" = I am hungry.",
+        "explainFr": "« Dama xiif » = J'ai faim."
+      },
+      {
+        "id": "wo-k2b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Dama mar\" mean?",
+        "questionFr": "Que veut dire « Dama mar » ?",
+        "correctAnswer": "I am thirsty",
+        "options": [
+          "Why?",
+          "I am thirsty",
+          "Because",
+          "Rain is coming"
+        ],
+        "correctAnswerFr": "J'ai soif",
+        "optionsFr": [
+          "Pourquoi ?",
+          "J'ai soif",
+          "Parce que",
+          "La pluie arrive"
+        ],
+        "explain": "\"Dama mar\" = I am thirsty.",
+        "explainFr": "« Dama mar » = J'ai soif."
+      },
+      {
+        "id": "wo-k2b4-q9",
+        "type": "multiple-choice",
+        "question": "\"Maa ngi dem kër ndaxte dama xiif.\" Why is he going home?",
+        "questionFr": "« Maa ngi dem kër ndaxte dama xiif. » Pourquoi rentre-t-il ?",
+        "correctAnswer": "He is hungry",
+        "options": [
+          "He is hungry",
+          "He is tired",
+          "It is raining",
+          "He is late"
+        ],
+        "correctAnswerFr": "Il a faim",
+        "optionsFr": [
+          "Il a faim",
+          "Il est fatigué",
+          "Il pleut",
+          "Il est en retard"
+        ],
+        "explain": "\"Ndaxte\" = because; \"dama xiif\" = I am hungry.",
+        "explainFr": "« Ndaxte » = parce que ; « dama xiif » = j'ai faim."
+      },
+      {
+        "id": "wo-k2b4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Why?\" in Wolof?",
+        "questionFr": "Comment dit-on « Pourquoi ? » en wolof ?",
+        "correctAnswer": "Lu tax?",
+        "options": [
+          "Lu tax?",
+          "Ndaxte",
+          "Dama xiif",
+          "Kañ?"
+        ],
+        "explain": "\"Lu tax\" = what caused it: why?",
+        "explainFr": "« Lu tax » = qu'est-ce qui a causé : pourquoi ?"
+      },
+      {
+        "id": "wo-k2b4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rain is coming\" in Wolof?",
+        "questionFr": "Comment dit-on « La pluie arrive » en wolof ?",
+        "correctAnswer": "Taw bi ngi ñëw",
+        "options": [
+          "Lu tax?",
+          "Kañ?",
+          "Dama xiif",
+          "Taw bi ngi ñëw"
+        ],
+        "explain": "\"Taw bi ngi ñëw\" = Rain is coming.",
+        "explainFr": "« Taw bi ngi ñëw » = La pluie arrive."
+      },
+      {
+        "id": "wo-k2b4-q12",
+        "type": "type-answer",
+        "question": "Type \"Why?\" in Wolof",
+        "questionFr": "Écris « Pourquoi ? » en wolof",
+        "correctAnswer": "Lu tax",
+        "explain": "\"Lu tax\" = what caused it: why?",
+        "explainFr": "« Lu tax » = qu'est-ce qui a causé : pourquoi ?"
+      },
+      {
+        "id": "wo-k2b4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Taw bi ngi ñëw! Jëlal pañe bi.\"",
+        "questionFr": "Fais ce que dit Awa : « Taw bi ngi ñëw! Jëlal pañe bi. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Take the yam",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Prends l'igname",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Taw bi ngi ñëw\" = the rain is coming: take the basket in.",
+        "explainFr": "« Taw bi ngi ñëw » = la pluie arrive : rentre le panier.",
+        "act": {
+          "scene": "obi",
+          "line": "Taw bi ngi ñëw! Jëlal pañe bi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k2b4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am thirsty\" in Wolof?",
+        "questionFr": "Comment dit-on « J'ai soif » en wolof ?",
+        "correctAnswer": "Dama mar",
+        "options": [
+          "Dama mar",
+          "Taw bi ngi ñëw",
+          "Dama xiif",
+          "Lu tax?"
+        ],
+        "explain": "\"Dama mar\" = I am thirsty.",
+        "explainFr": "« Dama mar » = J'ai soif."
+      },
+      {
+        "id": "wo-k2b4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am hungry\" in Wolof?",
+        "questionFr": "Comment dit-on « J'ai faim » en wolof ?",
+        "correctAnswer": "Dama xiif",
+        "options": [
+          "Lu tax?",
+          "Kañ?",
+          "Dama xiif",
+          "Ndaxte"
+        ],
+        "explain": "\"Dama xiif\" = I am hungry.",
+        "explainFr": "« Dama xiif » = J'ai faim."
+      },
+      {
+        "id": "wo-k2b4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"When?\" in Wolof?",
+        "questionFr": "Comment dit-on « Quand ? » en wolof ?",
+        "correctAnswer": "Kañ?",
+        "options": [
+          "Taw bi ngi ñëw",
+          "Lu tax?",
+          "Kañ?",
+          "Ndaxte"
+        ],
+        "explain": "\"Kañ?\" = When?",
+        "explainFr": "« Kañ? » = Quand ?"
+      },
+      {
+        "id": "wo-k2b4-q17",
+        "type": "multiple-choice",
+        "question": "Which word means \"because\"?",
+        "questionFr": "Quel mot veut dire « parce que » ?",
+        "correctAnswer": "Ndaxte",
+        "options": [
+          "Ndaxte",
+          "Fan",
+          "Léegi",
+          "Kan"
+        ]
+      },
+      {
+        "id": "wo-k2b4-q18",
+        "type": "type-answer",
+        "question": "Type \"Because\" in Wolof",
+        "questionFr": "Écris « Parce que » en wolof",
+        "correctAnswer": "Ndaxte",
+        "explain": "\"Ndaxte\" = Because.",
+        "explainFr": "« Ndaxte » = Parce que."
+      },
+      {
+        "id": "wo-k2b4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Because\" in Wolof?",
+        "questionFr": "Comment dit-on « Parce que » en wolof ?",
+        "correctAnswer": "Ndaxte",
+        "options": [
+          "Kañ?",
+          "Ndaxte",
+          "Dama mar",
+          "Lu tax?"
+        ],
+        "explain": "\"Ndaxte\" = Because.",
+        "explainFr": "« Ndaxte » = Parce que."
+      },
+      {
+        "id": "wo-k2b4-q20",
+        "type": "type-answer",
+        "question": "Type \"When?\" in Wolof",
+        "questionFr": "Écris « Quand ? » en wolof",
+        "correctAnswer": "Kañ",
+        "explain": "\"Kañ?\" = When?",
+        "explainFr": "« Kañ? » = Quand ?"
+      }
+    ]
+  },
+  {
+    "id": "wo-k2b-5",
+    "stageId": "wolof-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the questions chest",
+    "titleFr": "Révision : le coffre des questions",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k2b5-q1",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye says: \"Su la neexee, may ma kaas bii.\"",
+        "questionFr": "Fais ce que dit Maam Ndiaye : « Su la neexee, may ma kaas bii. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Kaas bii\" = this glass.",
+        "explainFr": "« Kaas bii » = ce verre.",
+        "act": {
+          "scene": "obi",
+          "line": "Su la neexee, may ma kaas bii.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k2b5-q2",
+        "type": "type-answer",
+        "question": "Type \"Who?\" in Wolof",
+        "questionFr": "Écris « Qui ? » en wolof",
+        "correctAnswer": "Kan",
+        "explain": "\"Kan?\" = Who?",
+        "explainFr": "« Kan? » = Qui ?"
+      },
+      {
+        "id": "wo-k2b5-q3",
+        "type": "multiple-choice",
+        "question": "Maam Ndiaye asks: \"Bëgg naa ñeenti ñambi.\" Give the right number.",
+        "questionFr": "Maam Ndiaye demande : « Bëgg naa ñeenti ñambi. » Donne le bon nombre.",
+        "correctAnswer": "4",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "explain": "\"Bëgg naa\" = I want. Ñeenti ñambi = four cassavas.",
+        "explainFr": "« Bëgg naa » = je veux. Ñeenti ñambi = quatre maniocs.",
+        "act": {
+          "scene": "obi",
+          "line": "Bëgg naa ñeenti ñambi.",
+          "npc": "elder",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "wo-k2b5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Why?\" in Wolof?",
+        "questionFr": "Comment dit-on « Pourquoi ? » en wolof ?",
+        "correctAnswer": "Lu tax?",
+        "options": [
+          "Lu tax?",
+          "Ndaxte",
+          "Dama xiif",
+          "Kañ?"
+        ],
+        "explain": "\"Lu tax\" = what caused it: why?",
+        "explainFr": "« Lu tax » = qu'est-ce qui a causé : pourquoi ?"
+      },
+      {
+        "id": "wo-k2b5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Lan?\" mean?",
+        "questionFr": "Que veut dire « Lan? » ?",
+        "correctAnswer": "What?",
+        "options": [
+          "Who?",
+          "What?",
+          "Who is it?",
+          "What is this?"
+        ],
+        "correctAnswerFr": "Quoi ?",
+        "optionsFr": [
+          "Qui ?",
+          "Quoi ?",
+          "Qui est-ce ?",
+          "Qu'est-ce que c'est ?"
+        ],
+        "explain": "\"Lan?\" = What?",
+        "explainFr": "« Lan? » = Quoi ?"
+      },
+      {
+        "id": "wo-k2b5-q6",
+        "type": "multiple-choice",
+        "question": "Show Moodu the way. Tap the road.",
+        "questionFr": "Montre le chemin à Moodu. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "The market: go straight on.",
+        "explainFr": "Le marché : va tout droit.",
+        "place": {
+          "kind": "road",
+          "line": "Marse bi? Jubal!"
+        }
+      },
+      {
+        "id": "wo-k2b5-q7",
+        "type": "type-answer",
+        "question": "Type \"How many?\" in Wolof",
+        "questionFr": "Écris « Combien ? » en wolof",
+        "correctAnswer": "Ñaata",
+        "explain": "\"Ñaata?\" = How many?",
+        "explainFr": "« Ñaata? » = Combien ?"
+      },
+      {
+        "id": "wo-k2b5-q8",
+        "type": "type-answer",
+        "question": "Type \"Where is it?\" in Wolof",
+        "questionFr": "Écris « Où est-ce ? » en wolof",
+        "correctAnswer": "Fan la nekk",
+        "explain": "\"Nekk\" = be (somewhere).",
+        "explainFr": "« Nekk » = être (quelque part)."
+      },
+      {
+        "id": "wo-k2b5-q9",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Taw bi ngi ñëw! Jëlal pañe bi.\"",
+        "questionFr": "Fais ce que dit Awa : « Taw bi ngi ñëw! Jëlal pañe bi. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Take the yam",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Prends l'igname",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Taw bi ngi ñëw\" = the rain is coming: take the basket in.",
+        "explainFr": "« Taw bi ngi ñëw » = la pluie arrive : rentre le panier.",
+        "act": {
+          "scene": "obi",
+          "line": "Taw bi ngi ñëw! Jëlal pañe bi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k2b5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am thirsty\" in Wolof?",
+        "questionFr": "Comment dit-on « J'ai soif » en wolof ?",
+        "correctAnswer": "Dama mar",
+        "options": [
+          "Dama mar",
+          "Taw bi ngi ñëw",
+          "Dama xiif",
+          "Lu tax?"
+        ],
+        "explain": "\"Dama mar\" = I am thirsty.",
+        "explainFr": "« Dama mar » = J'ai soif."
+      },
+      {
+        "id": "wo-k2b5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"What is this?\" in Wolof?",
+        "questionFr": "Comment dit-on « Qu'est-ce que c'est ? » en wolof ?",
+        "correctAnswer": "Lii lan la?",
+        "options": [
+          "Lii",
+          "Kan?",
+          "Lii lan la?",
+          "Dëgg la"
+        ],
+        "explain": "\"Lii\" = this (thing), \"lan la\" = is what.",
+        "explainFr": "« Lii » = ceci, « lan la » = c'est quoi."
+      },
+      {
+        "id": "wo-k2b5-q12",
+        "type": "type-answer",
+        "question": "Type \"Why?\" in Wolof",
+        "questionFr": "Écris « Pourquoi ? » en wolof",
+        "correctAnswer": "Lu tax",
+        "explain": "\"Lu tax\" = what caused it: why?",
+        "explainFr": "« Lu tax » = qu'est-ce qui a causé : pourquoi ?"
+      },
+      {
+        "id": "wo-k2b5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Five\" in Wolof?",
+        "questionFr": "Comment dit-on « Cinq » en wolof ?",
+        "correctAnswer": "Juróom",
+        "options": [
+          "Juróom",
+          "Ñaata?",
+          "Ñett",
+          "Ñeent"
+        ],
+        "explain": "\"Juróom\" = Five.",
+        "explainFr": "« Juróom » = Cinq."
+      },
+      {
+        "id": "wo-k2b5-q14",
+        "type": "type-answer",
+        "question": "Type \"Where?\" in Wolof",
+        "questionFr": "Écris « Où ? » en wolof",
+        "correctAnswer": "Fan",
+        "explain": "\"Fan?\" = Where?",
+        "explainFr": "« Fan? » = Où ?"
+      },
+      {
+        "id": "wo-k2b5-q15",
+        "type": "multiple-choice",
+        "question": "Is the market near? Awa: \"Déedéet, sore na.\" What does she mean?",
+        "questionFr": "Le marché est-il près ? Awa : « Déedéet, sore na. » Que veut-elle dire ?",
+        "correctAnswer": "No, it is far",
+        "options": [
+          "No, it is far",
+          "Yes, it is near",
+          "It is closed",
+          "It is new"
+        ],
+        "correctAnswerFr": "Non, c'est loin",
+        "optionsFr": [
+          "Non, c'est loin",
+          "Oui, c'est près",
+          "C'est fermé",
+          "C'est nouveau"
+        ]
+      },
+      {
+        "id": "wo-k2b5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Ñeent\" mean?",
+        "questionFr": "Que veut dire « Ñeent » ?",
+        "correctAnswer": "Four",
+        "options": [
+          "Five",
+          "Four",
+          "How many?",
+          "Two"
+        ],
+        "correctAnswerFr": "Quatre",
+        "optionsFr": [
+          "Cinq",
+          "Quatre",
+          "Combien ?",
+          "Deux"
+        ],
+        "explain": "\"Ñeent\" = Four.",
+        "explainFr": "« Ñeent » = Quatre."
+      },
+      {
+        "id": "wo-k2b5-q17",
+        "type": "type-answer",
+        "question": "Type \"What?\" in Wolof",
+        "questionFr": "Écris « Quoi ? » en wolof",
+        "correctAnswer": "Lan",
+        "explain": "\"Lan?\" = What?",
+        "explainFr": "« Lan? » = Quoi ?"
+      },
+      {
+        "id": "wo-k2b5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Benn\" mean?",
+        "questionFr": "Que veut dire « Benn » ?",
+        "correctAnswer": "One",
+        "options": [
+          "Five",
+          "How many?",
+          "One",
+          "Three"
+        ],
+        "correctAnswerFr": "Un",
+        "optionsFr": [
+          "Cinq",
+          "Combien ?",
+          "Un",
+          "Trois"
+        ],
+        "explain": "\"Benn ñambi\" = one cassava. In Wolof the number comes BEFORE the thing.",
+        "explainFr": "« Benn ñambi » = un manioc. En wolof, le nombre vient AVANT la chose."
+      },
+      {
+        "id": "wo-k2b5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"When?\" in Wolof?",
+        "questionFr": "Comment dit-on « Quand ? » en wolof ?",
+        "correctAnswer": "Kañ?",
+        "options": [
+          "Taw bi ngi ñëw",
+          "Lu tax?",
+          "Kañ?",
+          "Ndaxte"
+        ],
+        "explain": "\"Kañ?\" = When?",
+        "explainFr": "« Kañ? » = Quand ?"
+      },
+      {
+        "id": "wo-k2b5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Maa ngi dem kër\" mean?",
+        "questionFr": "Que veut dire « Maa ngi dem kër » ?",
+        "correctAnswer": "I am going home",
+        "options": [
+          "Where is it?",
+          "Where?",
+          "Where are you going?",
+          "I am going home"
+        ],
+        "correctAnswerFr": "Je rentre à la maison",
+        "optionsFr": [
+          "Où est-ce ?",
+          "Où ?",
+          "Où vas-tu ?",
+          "Je rentre à la maison"
+        ],
+        "explain": "\"Maa ngi dem kër\" = I am going home.",
+        "explainFr": "« Maa ngi dem kër » = Je rentre à la maison."
+      }
+    ]
+  },
+  {
+    "id": "wo-k2b-6",
+    "stageId": "wolof-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Laaj ci kër Maam: questions at Maam's",
+    "titleFr": "Laaj ci kër Maam : des questions chez Maam",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k2b6-q1",
+        "type": "multiple-choice",
+        "question": "Moodu: \"Fan nga jëm?\" You are going to the market. What do you say?",
+        "questionFr": "Moodu : « Fan nga jëm ? » Tu vas au marché. Que dis-tu ?",
+        "correctAnswer": "Maa ngi dem marse",
+        "options": [
+          "Maa ngi dem marse",
+          "Maa ngi dem kër",
+          "Maa ngi dem lekkool",
+          "Kan la"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Fan nga jëm?"
+        }
+      },
+      {
+        "id": "wo-k2b6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kan la?\" mean?",
+        "questionFr": "Que veut dire « Kan la? » ?",
+        "correctAnswer": "Who is it?",
+        "options": [
+          "Who?",
+          "It is true, that is right",
+          "Who is it?",
+          "What?"
+        ],
+        "correctAnswerFr": "Qui est-ce ?",
+        "optionsFr": [
+          "Qui ?",
+          "C'est vrai",
+          "Qui est-ce ?",
+          "Quoi ?"
+        ],
+        "explain": "\"Kan la?\" = Who is it?",
+        "explainFr": "« Kan la? » = Qui est-ce ?"
+      },
+      {
+        "id": "wo-k2b6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where are you going?\" in Wolof?",
+        "questionFr": "Comment dit-on « Où vas-tu ? » en wolof ?",
+        "correctAnswer": "Fan nga jëm?",
+        "options": [
+          "Maa ngi dem kër",
+          "Fan?",
+          "Sore",
+          "Fan nga jëm?"
+        ],
+        "explain": "\"Jëm\" = be heading to.",
+        "explainFr": "« Jëm » = se diriger vers."
+      },
+      {
+        "id": "wo-k2b6-q4",
+        "type": "multiple-choice",
+        "question": "Show Moodu the way. Tap the road.",
+        "questionFr": "Montre le chemin à Moodu. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Straight on to the market.",
+        "explainFr": "Tout droit vers le marché.",
+        "place": {
+          "kind": "road",
+          "line": "Jubal!"
+        }
+      },
+      {
+        "id": "wo-k2b6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"This\" in Wolof?",
+        "questionFr": "Comment dit-on « Ceci » en wolof ?",
+        "correctAnswer": "Lii",
+        "options": [
+          "Kan la?",
+          "Kan?",
+          "Lan?",
+          "Lii"
+        ],
+        "explain": "\"Lii\" = This.",
+        "explainFr": "« Lii » = Ceci."
+      },
+      {
+        "id": "wo-k2b6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Lii lan la?\" mean?",
+        "questionFr": "Que veut dire « Lii lan la? » ?",
+        "correctAnswer": "What is this?",
+        "options": [
+          "What is this?",
+          "Who?",
+          "What?",
+          "This"
+        ],
+        "correctAnswerFr": "Qu'est-ce que c'est ?",
+        "optionsFr": [
+          "Qu'est-ce que c'est ?",
+          "Qui ?",
+          "Quoi ?",
+          "Ceci"
+        ],
+        "explain": "\"Lii\" = this (thing), \"lan la\" = is what.",
+        "explainFr": "« Lii » = ceci, « lan la » = c'est quoi."
+      },
+      {
+        "id": "wo-k2b6-q7",
+        "type": "multiple-choice",
+        "question": "Awa asks: \"May ma ñaari ñambi.\" Give the right number.",
+        "questionFr": "Awa demande : « May ma ñaari ñambi. » Donne le bon nombre.",
+        "correctAnswer": "2",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "Two cassavas.",
+        "explainFr": "Deux maniocs.",
+        "act": {
+          "scene": "obi",
+          "line": "May ma ñaari ñambi.",
+          "npc": "woman",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "wo-k2b6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"One\" in Wolof?",
+        "questionFr": "Comment dit-on « Un » en wolof ?",
+        "correctAnswer": "Benn",
+        "options": [
+          "Juróom",
+          "Benn",
+          "Ñett",
+          "Ñaata?"
+        ],
+        "explain": "\"Benn ñambi\" = one cassava. In Wolof the number comes BEFORE the thing.",
+        "explainFr": "« Benn ñambi » = un manioc. En wolof, le nombre vient AVANT la chose."
+      },
+      {
+        "id": "wo-k2b6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Fan la nekk?\" mean?",
+        "questionFr": "Que veut dire « Fan la nekk? » ?",
+        "correctAnswer": "Where is it?",
+        "options": [
+          "Far",
+          "Where is it?",
+          "Where?",
+          "Where are you going?"
+        ],
+        "correctAnswerFr": "Où est-ce ?",
+        "optionsFr": [
+          "Loin",
+          "Où est-ce ?",
+          "Où ?",
+          "Où vas-tu ?"
+        ],
+        "explain": "\"Nekk\" = be (somewhere).",
+        "explainFr": "« Nekk » = être (quelque part)."
+      },
+      {
+        "id": "wo-k2b6-q10",
+        "type": "multiple-choice",
+        "question": "Maam holds up his stick: \"Lii lan la?\" What is he asking?",
+        "questionFr": "Maam lève sa canne : « Lii lan la ? » Que demande-t-il ?",
+        "correctAnswer": "What is this?",
+        "options": [
+          "What is this?",
+          "Who is this?",
+          "How many?",
+          "When?"
+        ],
+        "correctAnswerFr": "Qu'est-ce que c'est ?",
+        "optionsFr": [
+          "Qu'est-ce que c'est ?",
+          "Qui est-ce ?",
+          "Combien ?",
+          "Quand ?"
+        ]
+      },
+      {
+        "id": "wo-k2b6-q11",
+        "type": "type-answer",
+        "question": "Type \"Where?\" in Wolof",
+        "questionFr": "Écris « Où ? » en wolof",
+        "correctAnswer": "Fan",
+        "explain": "\"Fan?\" = Where?",
+        "explainFr": "« Fan? » = Où ?"
+      },
+      {
+        "id": "wo-k2b6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Dëgg la\" mean?",
+        "questionFr": "Que veut dire « Dëgg la » ?",
+        "correctAnswer": "It is true, that is right",
+        "options": [
+          "What is this?",
+          "It is true, that is right",
+          "Who is it?",
+          "This"
+        ],
+        "correctAnswerFr": "C'est vrai",
+        "optionsFr": [
+          "Qu'est-ce que c'est ?",
+          "C'est vrai",
+          "Qui est-ce ?",
+          "Ceci"
+        ],
+        "explain": "\"Dëgg la\" = It is true, that is right.",
+        "explainFr": "« Dëgg la » = C'est vrai."
+      },
+      {
+        "id": "wo-k2b6-q13",
+        "type": "multiple-choice",
+        "question": "Show Moodu the way. Tap the road.",
+        "questionFr": "Montre le chemin à Moodu. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Left to go home (\"dellul\" = go back).",
+        "explainFr": "À gauche pour rentrer (« dellul » = retourne).",
+        "place": {
+          "kind": "road",
+          "line": "Demal ci càmmooñ, dellul kër."
+        }
+      },
+      {
+        "id": "wo-k2b6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Kan?\" mean?",
+        "questionFr": "Que veut dire « Kan? » ?",
+        "correctAnswer": "Who?",
+        "options": [
+          "What?",
+          "Who is it?",
+          "Who?",
+          "This"
+        ],
+        "correctAnswerFr": "Qui ?",
+        "optionsFr": [
+          "Quoi ?",
+          "Qui est-ce ?",
+          "Qui ?",
+          "Ceci"
+        ],
+        "explain": "\"Kan?\" = Who?",
+        "explainFr": "« Kan? » = Qui ?"
+      },
+      {
+        "id": "wo-k2b6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Who?\" in Wolof?",
+        "questionFr": "Comment dit-on « Qui ? » en wolof ?",
+        "correctAnswer": "Kan?",
+        "options": [
+          "Lii lan la?",
+          "Kan la?",
+          "Kan?",
+          "Lan?"
+        ],
+        "explain": "\"Kan?\" = Who?",
+        "explainFr": "« Kan? » = Qui ?"
+      },
+      {
+        "id": "wo-k2b6-q16",
+        "type": "multiple-choice",
+        "question": "Maam Ndiaye asks: \"Bëgg naa ñetti ñambi.\" Give the right number.",
+        "questionFr": "Maam Ndiaye demande : « Bëgg naa ñetti ñambi. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three cassavas for Maam.",
+        "explainFr": "Trois maniocs pour Maam.",
+        "act": {
+          "scene": "obi",
+          "line": "Bëgg naa ñetti ñambi.",
+          "npc": "elder",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "wo-k2b6-q17",
+        "type": "type-answer",
+        "question": "Type \"One\" in Wolof",
+        "questionFr": "Écris « Un » en wolof",
+        "correctAnswer": "Benn",
+        "explain": "\"Benn ñambi\" = one cassava. In Wolof the number comes BEFORE the thing.",
+        "explainFr": "« Benn ñambi » = un manioc. En wolof, le nombre vient AVANT la chose."
+      },
+      {
+        "id": "wo-k2b6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Why?\" in Wolof?",
+        "questionFr": "Comment dit-on « Pourquoi ? » en wolof ?",
+        "correctAnswer": "Lu tax?",
+        "options": [
+          "Lu tax?",
+          "Ndaxte",
+          "Dama xiif",
+          "Kañ?"
+        ],
+        "explain": "\"Lu tax\" = what caused it: why?",
+        "explainFr": "« Lu tax » = qu'est-ce qui a causé : pourquoi ?"
+      },
+      {
+        "id": "wo-k2b6-q19",
+        "type": "multiple-choice",
+        "question": "\"Lu tax nga ñëw?\" The best answer:",
+        "questionFr": "« Lu tax nga ñëw ? » La meilleure réponse :",
+        "correctAnswer": "Ndaxte bëgg naa la gis",
+        "options": [
+          "Ndaxte bëgg naa la gis",
+          "Ñaata",
+          "Kan",
+          "Lii lan la"
+        ],
+        "explain": "\"Lu tax nga ñëw?\" = why did you come? \"Because I want to see you.\"",
+        "explainFr": "« Lu tax nga ñëw ? » = pourquoi es-tu venu ? « Parce que je veux te voir. »"
+      },
+      {
+        "id": "wo-k2b6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"What is this?\" in Wolof?",
+        "questionFr": "Comment dit-on « Qu'est-ce que c'est ? » en wolof ?",
+        "correctAnswer": "Lii lan la?",
+        "options": [
+          "Lii",
+          "Kan?",
+          "Lii lan la?",
+          "Dëgg la"
+        ],
+        "explain": "\"Lii\" = this (thing), \"lan la\" = is what.",
+        "explainFr": "« Lii » = ceci, « lan la » = c'est quoi."
+      }
+    ]
+  },
+  {
+    "id": "wo-k2b-7",
+    "stageId": "wolof-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The questions test",
+    "titleFr": "L'épreuve des questions",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k2b7-q1",
+        "type": "multiple-choice",
+        "question": "The questions test. Maam points at the market road: \"Ana marse bi?\" Where is it?",
+        "questionFr": "L'épreuve des questions. Maam montre la route du marché : « Ana marse bi ? » Où est-il ?",
+        "correctAnswer": "Straight ahead",
+        "options": [
+          "Straight ahead",
+          "On the left",
+          "On the right",
+          "Behind you"
+        ],
+        "correctAnswerFr": "Tout droit",
+        "optionsFr": [
+          "Tout droit",
+          "À gauche",
+          "À droite",
+          "Derrière toi"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Ana marse bi?"
+        }
+      },
+      {
+        "id": "wo-k2b7-m1",
+        "type": "type-answer",
+        "question": "Type \"Why?\" in Wolof",
+        "questionFr": "Écris « Pourquoi ? » en wolof",
+        "correctAnswer": "Lu tax",
+        "explain": "\"Lu tax\" = what caused it: why?",
+        "explainFr": "« Lu tax » = qu'est-ce qui a causé : pourquoi ?"
+      },
+      {
+        "id": "wo-k2b7-m2",
+        "type": "type-answer",
+        "question": "Type \"When?\" in Wolof",
+        "questionFr": "Écris « Quand ? » en wolof",
+        "correctAnswer": "Kañ",
+        "explain": "\"Kañ?\" = When?",
+        "explainFr": "« Kañ? » = Quand ?"
+      },
+      {
+        "id": "wo-k2b7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"What is this?\" in Wolof?",
+        "questionFr": "Comment dit-on « Qu'est-ce que c'est ? » en wolof ?",
+        "correctAnswer": "Lii lan la?",
+        "options": [
+          "Lii",
+          "Kan?",
+          "Lii lan la?",
+          "Dëgg la"
+        ],
+        "explain": "\"Lii\" = this (thing), \"lan la\" = is what.",
+        "explainFr": "« Lii » = ceci, « lan la » = c'est quoi."
+      },
+      {
+        "id": "wo-k2b7-m4",
+        "type": "multiple-choice",
+        "question": "Show Moodu the way. Tap the road.",
+        "questionFr": "Montre le chemin à Moodu. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Straight on to the market.",
+        "explainFr": "Tout droit vers le marché.",
+        "place": {
+          "kind": "road",
+          "line": "Jubal!"
+        }
+      },
+      {
+        "id": "wo-k2b7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Who is it?\" in Wolof?",
+        "questionFr": "Comment dit-on « Qui est-ce ? » en wolof ?",
+        "correctAnswer": "Kan la?",
+        "options": [
+          "Lan?",
+          "Kan la?",
+          "Dëgg la",
+          "Kan?"
+        ],
+        "explain": "\"Kan la?\" = Who is it?",
+        "explainFr": "« Kan la? » = Qui est-ce ?"
+      },
+      {
+        "id": "wo-k2b7-m6",
+        "type": "type-answer",
+        "question": "Type \"Where is it?\" in Wolof",
+        "questionFr": "Écris « Où est-ce ? » en wolof",
+        "correctAnswer": "Fan la nekk",
+        "explain": "\"Nekk\" = be (somewhere).",
+        "explainFr": "« Nekk » = être (quelque part)."
+      },
+      {
+        "id": "wo-k2b7-m7",
+        "type": "multiple-choice",
+        "question": "Show Moodu the way. Tap the road.",
+        "questionFr": "Montre le chemin à Moodu. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Left to go home (\"dellul\" = go back).",
+        "explainFr": "À gauche pour rentrer (« dellul » = retourne).",
+        "place": {
+          "kind": "road",
+          "line": "Demal ci càmmooñ, dellul kër."
+        }
+      },
+      {
+        "id": "wo-k2b7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Juróom\" mean?",
+        "questionFr": "Que veut dire « Juróom » ?",
+        "correctAnswer": "Five",
+        "options": [
+          "Four",
+          "Five",
+          "One",
+          "Three"
+        ],
+        "correctAnswerFr": "Cinq",
+        "optionsFr": [
+          "Quatre",
+          "Cinq",
+          "Un",
+          "Trois"
+        ],
+        "explain": "\"Juróom\" = Five.",
+        "explainFr": "« Juróom » = Cinq."
+      },
+      {
+        "id": "wo-k2b7-m9",
+        "type": "multiple-choice",
+        "question": "Is the market near? Awa: \"Déedéet, sore na.\" What does she mean?",
+        "questionFr": "Le marché est-il près ? Awa : « Déedéet, sore na. » Que veut-elle dire ?",
+        "correctAnswer": "No, it is far",
+        "options": [
+          "No, it is far",
+          "Yes, it is near",
+          "It is closed",
+          "It is new"
+        ],
+        "correctAnswerFr": "Non, c'est loin",
+        "optionsFr": [
+          "Non, c'est loin",
+          "Oui, c'est près",
+          "C'est fermé",
+          "C'est nouveau"
+        ]
+      },
+      {
+        "id": "wo-k2b7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Maa ngi dem kër\" mean?",
+        "questionFr": "Que veut dire « Maa ngi dem kër » ?",
+        "correctAnswer": "I am going home",
+        "options": [
+          "Where is it?",
+          "Where?",
+          "Where are you going?",
+          "I am going home"
+        ],
+        "correctAnswerFr": "Je rentre à la maison",
+        "optionsFr": [
+          "Où est-ce ?",
+          "Où ?",
+          "Où vas-tu ?",
+          "Je rentre à la maison"
+        ],
+        "explain": "\"Maa ngi dem kër\" = I am going home.",
+        "explainFr": "« Maa ngi dem kër » = Je rentre à la maison."
+      },
+      {
+        "id": "wo-k2b7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Lan?\" mean?",
+        "questionFr": "Que veut dire « Lan? » ?",
+        "correctAnswer": "What?",
+        "options": [
+          "Who?",
+          "What?",
+          "Who is it?",
+          "What is this?"
+        ],
+        "correctAnswerFr": "Quoi ?",
+        "optionsFr": [
+          "Qui ?",
+          "Quoi ?",
+          "Qui est-ce ?",
+          "Qu'est-ce que c'est ?"
+        ],
+        "explain": "\"Lan?\" = What?",
+        "explainFr": "« Lan? » = Quoi ?"
+      },
+      {
+        "id": "wo-k2b7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Lii\" mean?",
+        "questionFr": "Que veut dire « Lii » ?",
+        "correctAnswer": "This",
+        "options": [
+          "What is this?",
+          "What?",
+          "This",
+          "It is true, that is right"
+        ],
+        "correctAnswerFr": "Ceci",
+        "optionsFr": [
+          "Qu'est-ce que c'est ?",
+          "Quoi ?",
+          "Ceci",
+          "C'est vrai"
+        ],
+        "explain": "\"Lii\" = This.",
+        "explainFr": "« Lii » = Ceci."
+      },
+      {
+        "id": "wo-k2b7-m13",
+        "type": "multiple-choice",
+        "question": "\"Maa ngi dem kër ndaxte dama xiif.\" Why is he going home?",
+        "questionFr": "« Maa ngi dem kër ndaxte dama xiif. » Pourquoi rentre-t-il ?",
+        "correctAnswer": "He is hungry",
+        "options": [
+          "He is hungry",
+          "He is tired",
+          "It is raining",
+          "He is late"
+        ],
+        "correctAnswerFr": "Il a faim",
+        "optionsFr": [
+          "Il a faim",
+          "Il est fatigué",
+          "Il pleut",
+          "Il est en retard"
+        ],
+        "explain": "\"Ndaxte\" = because; \"dama xiif\" = I am hungry.",
+        "explainFr": "« Ndaxte » = parce que ; « dama xiif » = j'ai faim."
+      },
+      {
+        "id": "wo-k2b7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Two\" in Wolof?",
+        "questionFr": "Comment dit-on « Deux » en wolof ?",
+        "correctAnswer": "Ñaar",
+        "options": [
+          "Ñaata?",
+          "Ñett",
+          "Ñaar",
+          "Benn"
+        ],
+        "explain": "\"Ñaari ñambi\" = two cassavas: from two up, the number takes -i before the thing.",
+        "explainFr": "« Ñaari ñambi » = deux maniocs : à partir de deux, le nombre prend -i devant la chose."
+      },
+      {
+        "id": "wo-k2b7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Sore\" mean?",
+        "questionFr": "Que veut dire « Sore » ?",
+        "correctAnswer": "Far",
+        "options": [
+          "Near, close by",
+          "Where are you going?",
+          "Where?",
+          "Far"
+        ],
+        "correctAnswerFr": "Loin",
+        "optionsFr": [
+          "Tout près",
+          "Où vas-tu ?",
+          "Où ?",
+          "Loin"
+        ],
+        "explain": "\"Sore\" = Far.",
+        "explainFr": "« Sore » = Loin."
+      },
+      {
+        "id": "wo-k2b7-m16",
+        "type": "multiple-choice",
+        "question": "Moodu: \"Lu tax ngay jooy?\" What does he ask?",
+        "questionFr": "Moodu : « Lu tax ngay jooy ? » Que demande-t-il ?",
+        "correctAnswer": "Why are you crying?",
+        "options": [
+          "Why are you crying?",
+          "When are you crying?",
+          "Who is crying?",
+          "Are you eating?"
+        ],
+        "correctAnswerFr": "Pourquoi pleures-tu ?",
+        "optionsFr": [
+          "Pourquoi pleures-tu ?",
+          "Quand pleures-tu ?",
+          "Qui pleure ?",
+          "Tu manges ?"
+        ]
+      },
+      {
+        "id": "wo-k2b7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"How many?\" in Wolof?",
+        "questionFr": "Comment dit-on « Combien ? » en wolof ?",
+        "correctAnswer": "Ñaata?",
+        "options": [
+          "Benn",
+          "Ñeent",
+          "Ñaar",
+          "Ñaata?"
+        ],
+        "explain": "\"Ñaata?\" = How many?",
+        "explainFr": "« Ñaata? » = Combien ?"
+      },
+      {
+        "id": "wo-k2b7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Three\" in Wolof?",
+        "questionFr": "Comment dit-on « Trois » en wolof ?",
+        "correctAnswer": "Ñett",
+        "options": [
+          "Ñett",
+          "Juróom",
+          "Ñaata?",
+          "Ñeent"
+        ],
+        "explain": "\"Ñett\" = Three.",
+        "explainFr": "« Ñett » = Trois."
+      },
+      {
+        "id": "wo-k2b7-q20",
+        "type": "multiple-choice",
+        "question": "Maam nods: \"Xam nga laaj!\" What does he say?",
+        "questionFr": "Maam hoche la tête : « Xam nga laaj ! » Que dit-il ?",
+        "correctAnswer": "You know how to ask!",
+        "options": [
+          "You know how to ask!",
+          "You are lost!",
+          "Go home!",
+          "Bring the cassava!"
+        ],
+        "correctAnswerFr": "Tu sais poser des questions !",
+        "optionsFr": [
+          "Tu sais poser des questions !",
+          "Tu es perdu !",
+          "Rentre !",
+          "Apporte le manioc !"
+        ],
+        "explain": "\"Xam nga\" = you know, \"laaj\" = to ask.",
+        "explainFr": "« Xam nga » = tu sais, « laaj » = demander.",
+        "talk": {
+          "who": "elder",
+          "line": "Xam nga laaj!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "wo-k2c-1",
+    "stageId": "wolof-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Léebu: what proverbs are",
+    "titleFr": "Léebu : ce que sont les proverbes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k2c1-q1",
+        "type": "multiple-choice",
+        "question": "Maam says \"Déglul léebu bii.\" What is he going to do?",
+        "questionFr": "Maam dit « Déglul léebu bii. » Que va-t-il faire ?",
+        "correctAnswer": "Tell a proverb",
+        "options": [
+          "Tell a proverb",
+          "Go to sleep",
+          "Cook",
+          "Leave"
+        ],
+        "correctAnswerFr": "Dire un proverbe",
+        "optionsFr": [
+          "Dire un proverbe",
+          "Aller dormir",
+          "Cuisiner",
+          "Partir"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Déglul léebu bii, sama doom."
+        }
+      },
+      {
+        "id": "wo-k2c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Léebu\" mean?",
+        "questionFr": "Que veut dire « Léebu » ?",
+        "correctAnswer": "A proverb, saying",
+        "options": [
+          "The words of the elders",
+          "The ancestors",
+          "A proverb, saying",
+          "The elders"
+        ],
+        "correctAnswerFr": "Un proverbe",
+        "optionsFr": [
+          "La parole des anciens",
+          "Les ancêtres",
+          "Un proverbe",
+          "Les anciens"
+        ],
+        "explain": "\"Léebu\" = a proverb; \"léeb\" = a folk tale.",
+        "explainFr": "« Léebu » = un proverbe ; « léeb » = un conte."
+      },
+      {
+        "id": "wo-k2c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Xel\" mean?",
+        "questionFr": "Que veut dire « Xel » ?",
+        "correctAnswer": "Mind, wisdom",
+        "options": [
+          "Listen",
+          "The ancestors",
+          "Mind, wisdom",
+          "The words of the elders"
+        ],
+        "correctAnswerFr": "Esprit, sagesse",
+        "optionsFr": [
+          "Écoute",
+          "Les ancêtres",
+          "Esprit, sagesse",
+          "La parole des anciens"
+        ],
+        "explain": "\"Xel\" = Mind, wisdom.",
+        "explainFr": "« Xel » = Esprit, sagesse."
+      },
+      {
+        "id": "wo-k2c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Maam yi\" mean?",
+        "questionFr": "Que veut dire « Maam yi » ?",
+        "correctAnswer": "The ancestors",
+        "options": [
+          "The ancestors",
+          "Mind, wisdom",
+          "The words of the elders",
+          "A proverb, saying"
+        ],
+        "correctAnswerFr": "Les ancêtres",
+        "optionsFr": [
+          "Les ancêtres",
+          "Esprit, sagesse",
+          "La parole des anciens",
+          "Un proverbe"
+        ],
+        "explain": "\"Maam\" = grandparent; \"maam yi\" = the grandparents, the ancestors.",
+        "explainFr": "« Maam » = grand-parent ; « maam yi » = les grands-parents, les ancêtres."
+      },
+      {
+        "id": "wo-k2c1-q5",
+        "type": "multiple-choice",
+        "question": "Maam: \"Léebu yi, waxi maam yi lañu.\" What does he mean?",
+        "questionFr": "Maam : « Léebu yi, waxi maam yi lañu. » Que veut-il dire ?",
+        "correctAnswer": "Proverbs come from the ancestors",
+        "options": [
+          "Proverbs come from the ancestors",
+          "Proverbs are for children only",
+          "Proverbs are songs",
+          "Proverbs are new"
+        ],
+        "correctAnswerFr": "Les proverbes viennent des ancêtres",
+        "optionsFr": [
+          "Les proverbes viennent des ancêtres",
+          "Les proverbes sont pour les enfants",
+          "Les proverbes sont des chansons",
+          "Les proverbes sont nouveaux"
+        ],
+        "explain": "\"Waxi maam yi lañu\" = they are the words of the ancestors.",
+        "explainFr": "« Waxi maam yi lañu » = ce sont les paroles des ancêtres."
+      },
+      {
+        "id": "wo-k2c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Déglul\" mean?",
+        "questionFr": "Que veut dire « Déglul » ?",
+        "correctAnswer": "Listen",
+        "options": [
+          "The ancestors",
+          "The elders",
+          "A proverb, saying",
+          "Listen"
+        ],
+        "correctAnswerFr": "Écoute",
+        "optionsFr": [
+          "Les ancêtres",
+          "Les anciens",
+          "Un proverbe",
+          "Écoute"
+        ],
+        "explain": "\"Déglul\" = Listen.",
+        "explainFr": "« Déglul » = Écoute."
+      },
+      {
+        "id": "wo-k2c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Mag ñi\" mean?",
+        "questionFr": "Que veut dire « Mag ñi » ?",
+        "correctAnswer": "The elders",
+        "options": [
+          "The ancestors",
+          "A proverb, saying",
+          "The elders",
+          "The words of the elders"
+        ],
+        "correctAnswerFr": "Les anciens",
+        "optionsFr": [
+          "Les ancêtres",
+          "Un proverbe",
+          "Les anciens",
+          "La parole des anciens"
+        ],
+        "explain": "\"Mag ñi\" = The elders.",
+        "explainFr": "« Mag ñi » = Les anciens."
+      },
+      {
+        "id": "wo-k2c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Waxi mag\" mean?",
+        "questionFr": "Que veut dire « Waxi mag » ?",
+        "correctAnswer": "The words of the elders",
+        "options": [
+          "The elders",
+          "A proverb, saying",
+          "The words of the elders",
+          "The ancestors"
+        ],
+        "correctAnswerFr": "La parole des anciens",
+        "optionsFr": [
+          "Les anciens",
+          "Un proverbe",
+          "La parole des anciens",
+          "Les ancêtres"
+        ],
+        "explain": "\"Waxi mag\" = The words of the elders.",
+        "explainFr": "« Waxi mag » = La parole des anciens."
+      },
+      {
+        "id": "wo-k2c1-q9",
+        "type": "multiple-choice",
+        "question": "Who usually speaks in proverbs at the pénc?",
+        "questionFr": "Qui parle souvent en proverbes au pénc ?",
+        "correctAnswer": "The elders",
+        "options": [
+          "The elders",
+          "The babies",
+          "Nobody",
+          "Only strangers"
+        ],
+        "correctAnswerFr": "Les anciens",
+        "optionsFr": [
+          "Les anciens",
+          "Les bébés",
+          "Personne",
+          "Seulement les étrangers"
+        ],
+        "explain": "At the pénc the mag ñi (elders) use léebu to give advice without pointing at anyone: listen for the meaning.",
+        "explainFr": "Au pénc, les mag ñi (anciens) utilisent les léebu pour conseiller sans viser personne : écoute le sens."
+      },
+      {
+        "id": "wo-k2c1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"The words of the elders\" in Wolof?",
+        "questionFr": "Comment dit-on « La parole des anciens » en wolof ?",
+        "correctAnswer": "Waxi mag",
+        "options": [
+          "Waxi mag",
+          "Léebu",
+          "Mag ñi",
+          "Déglul"
+        ],
+        "explain": "\"Waxi mag\" = The words of the elders.",
+        "explainFr": "« Waxi mag » = La parole des anciens."
+      },
+      {
+        "id": "wo-k2c1-q11",
+        "type": "type-answer",
+        "question": "Type \"The ancestors\" in Wolof",
+        "questionFr": "Écris « Les ancêtres » en wolof",
+        "correctAnswer": "Maam yi",
+        "explain": "\"Maam\" = grandparent; \"maam yi\" = the grandparents, the ancestors.",
+        "explainFr": "« Maam » = grand-parent ; « maam yi » = les grands-parents, les ancêtres."
+      },
+      {
+        "id": "wo-k2c1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"The elders\" in Wolof?",
+        "questionFr": "Comment dit-on « Les anciens » en wolof ?",
+        "correctAnswer": "Mag ñi",
+        "options": [
+          "Maam yi",
+          "Xel",
+          "Déglul",
+          "Mag ñi"
+        ],
+        "explain": "\"Mag ñi\" = The elders.",
+        "explainFr": "« Mag ñi » = Les anciens."
+      },
+      {
+        "id": "wo-k2c1-q13",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye says: \"Toogal, déglul léebu bi.\"",
+        "questionFr": "Fais ce que dit Maam Ndiaye : « Toogal, déglul léebu bi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "\"Toogal, déglul\" = sit and listen.",
+        "explainFr": "« Toogal, déglul » = assieds-toi et écoute.",
+        "act": {
+          "scene": "obi",
+          "line": "Toogal, déglul léebu bi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k2c1-q14",
+        "type": "type-answer",
+        "question": "Type \"Mind, wisdom\" in Wolof",
+        "questionFr": "Écris « Esprit, sagesse » en wolof",
+        "correctAnswer": "Xel",
+        "explain": "\"Xel\" = Mind, wisdom.",
+        "explainFr": "« Xel » = Esprit, sagesse."
+      },
+      {
+        "id": "wo-k2c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mind, wisdom\" in Wolof?",
+        "questionFr": "Comment dit-on « Esprit, sagesse » en wolof ?",
+        "correctAnswer": "Xel",
+        "options": [
+          "Xel",
+          "Mag ñi",
+          "Léebu",
+          "Waxi mag"
+        ],
+        "explain": "\"Xel\" = Mind, wisdom.",
+        "explainFr": "« Xel » = Esprit, sagesse."
+      },
+      {
+        "id": "wo-k2c1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"A proverb, saying\" in Wolof?",
+        "questionFr": "Comment dit-on « Un proverbe » en wolof ?",
+        "correctAnswer": "Léebu",
+        "options": [
+          "Waxi mag",
+          "Léebu",
+          "Déglul",
+          "Xel"
+        ],
+        "explain": "\"Léebu\" = a proverb; \"léeb\" = a folk tale.",
+        "explainFr": "« Léebu » = un proverbe ; « léeb » = un conte."
+      },
+      {
+        "id": "wo-k2c1-q17",
+        "type": "multiple-choice",
+        "question": "Which word means \"wisdom\"?",
+        "questionFr": "Quel mot veut dire « sagesse » ?",
+        "correctAnswer": "Xel",
+        "options": [
+          "Xel",
+          "Ndox",
+          "Sabar",
+          "Pénc"
+        ]
+      },
+      {
+        "id": "wo-k2c1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Listen\" in Wolof?",
+        "questionFr": "Comment dit-on « Écoute » en wolof ?",
+        "correctAnswer": "Déglul",
+        "options": [
+          "Mag ñi",
+          "Déglul",
+          "Xel",
+          "Waxi mag"
+        ],
+        "explain": "\"Déglul\" = Listen.",
+        "explainFr": "« Déglul » = Écoute."
+      },
+      {
+        "id": "wo-k2c1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"The ancestors\" in Wolof?",
+        "questionFr": "Comment dit-on « Les ancêtres » en wolof ?",
+        "correctAnswer": "Maam yi",
+        "options": [
+          "Mag ñi",
+          "Maam yi",
+          "Déglul",
+          "Waxi mag"
+        ],
+        "explain": "\"Maam\" = grandparent; \"maam yi\" = the grandparents, the ancestors.",
+        "explainFr": "« Maam » = grand-parent ; « maam yi » = les grands-parents, les ancêtres."
+      },
+      {
+        "id": "wo-k2c1-q20",
+        "type": "type-answer",
+        "question": "Type \"A proverb, saying\" in Wolof",
+        "questionFr": "Écris « Un proverbe » en wolof",
+        "correctAnswer": "Léebu",
+        "explain": "\"Léebu\" = a proverb; \"léeb\" = a folk tale.",
+        "explainFr": "« Léebu » = un proverbe ; « léeb » = un conte."
+      }
+    ]
+  },
+  {
+    "id": "wo-k2c-2",
+    "stageId": "wolof-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Benn loxo du tàccu: together we are strong",
+    "titleFr": "Benn loxo du tàccu : ensemble nous sommes forts",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k2c2-q1",
+        "type": "multiple-choice",
+        "question": "Maam: \"Benn loxo du tàccu.\" What does it say?",
+        "questionFr": "Maam : « Benn loxo du tàccu. » Que dit-il ?",
+        "correctAnswer": "One hand cannot clap",
+        "options": [
+          "One hand cannot clap",
+          "Wash your hands",
+          "Hands are strong",
+          "Clap loudly"
+        ],
+        "correctAnswerFr": "Une seule main ne peut pas applaudir",
+        "optionsFr": [
+          "Une seule main ne peut pas applaudir",
+          "Lave-toi les mains",
+          "Les mains sont fortes",
+          "Applaudis fort"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Benn loxo du tàccu."
+        }
+      },
+      {
+        "id": "wo-k2c2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Tàccu\" mean?",
+        "questionFr": "Que veut dire « Tàccu » ?",
+        "correctAnswer": "To clap",
+        "options": [
+          "To clap",
+          "Work",
+          "Strength",
+          "One hand cannot clap"
+        ],
+        "correctAnswerFr": "Applaudir",
+        "optionsFr": [
+          "Applaudir",
+          "Travail",
+          "Force",
+          "Une seule main ne peut pas applaudir"
+        ],
+        "explain": "\"Tàccu\" = To clap.",
+        "explainFr": "« Tàccu » = Applaudir."
+      },
+      {
+        "id": "wo-k2c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Benn loxo du tàccu\" mean?",
+        "questionFr": "Que veut dire « Benn loxo du tàccu » ?",
+        "correctAnswer": "One hand cannot clap",
+        "options": [
+          "One hand cannot clap",
+          "Help",
+          "Strength",
+          "Work"
+        ],
+        "correctAnswerFr": "Une seule main ne peut pas applaudir",
+        "optionsFr": [
+          "Une seule main ne peut pas applaudir",
+          "Aide",
+          "Force",
+          "Travail"
+        ],
+        "explain": "\"Du\" = does not, cannot.",
+        "explainFr": "« Du » = ne ... pas, ne peut pas."
+      },
+      {
+        "id": "wo-k2c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ànd\" mean?",
+        "questionFr": "Que veut dire « Ànd » ?",
+        "correctAnswer": "Together, go along with",
+        "options": [
+          "Strength",
+          "Together, go along with",
+          "To clap",
+          "One hand cannot clap"
+        ],
+        "correctAnswerFr": "Ensemble, accompagner",
+        "optionsFr": [
+          "Force",
+          "Ensemble, accompagner",
+          "Applaudir",
+          "Une seule main ne peut pas applaudir"
+        ],
+        "explain": "\"Ànd\" = Together, go along with.",
+        "explainFr": "« Ànd » = Ensemble, accompagner."
+      },
+      {
+        "id": "wo-k2c2-q5",
+        "type": "multiple-choice",
+        "question": "What does the proverb teach?",
+        "questionFr": "Que nous apprend ce proverbe ?",
+        "correctAnswer": "Together we are strong",
+        "options": [
+          "Together we are strong",
+          "Stay alone",
+          "Hands are strong",
+          "Never help others"
+        ],
+        "correctAnswerFr": "Ensemble nous sommes forts",
+        "optionsFr": [
+          "Ensemble nous sommes forts",
+          "Reste seul",
+          "Les mains sont fortes",
+          "N'aide jamais les autres"
+        ],
+        "explain": "One hand alone makes no sound: we need each other. \"Ànd\" = together.",
+        "explainFr": "Une main seule ne fait pas de bruit : nous avons besoin les uns des autres. « Ànd » = ensemble."
+      },
+      {
+        "id": "wo-k2c2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Doole\" mean?",
+        "questionFr": "Que veut dire « Doole » ?",
+        "correctAnswer": "Strength",
+        "options": [
+          "Together, go along with",
+          "Work",
+          "Strength",
+          "One hand cannot clap"
+        ],
+        "correctAnswerFr": "Force",
+        "optionsFr": [
+          "Ensemble, accompagner",
+          "Travail",
+          "Force",
+          "Une seule main ne peut pas applaudir"
+        ],
+        "explain": "\"Doole\" = Strength.",
+        "explainFr": "« Doole » = Force."
+      },
+      {
+        "id": "wo-k2c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Liggéey\" mean?",
+        "questionFr": "Que veut dire « Liggéey » ?",
+        "correctAnswer": "Work",
+        "options": [
+          "Help",
+          "To clap",
+          "One hand cannot clap",
+          "Work"
+        ],
+        "correctAnswerFr": "Travail",
+        "optionsFr": [
+          "Aide",
+          "Applaudir",
+          "Une seule main ne peut pas applaudir",
+          "Travail"
+        ],
+        "explain": "\"Liggéey\" = Work.",
+        "explainFr": "« Liggéey » = Travail."
+      },
+      {
+        "id": "wo-k2c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Dimbali\" mean?",
+        "questionFr": "Que veut dire « Dimbali » ?",
+        "correctAnswer": "Help",
+        "options": [
+          "Help",
+          "Strength",
+          "Work",
+          "Together, go along with"
+        ],
+        "correctAnswerFr": "Aide",
+        "optionsFr": [
+          "Aide",
+          "Force",
+          "Travail",
+          "Ensemble, accompagner"
+        ],
+        "explain": "\"Dimbali\" = Help.",
+        "explainFr": "« Dimbali » = Aide."
+      },
+      {
+        "id": "wo-k2c2-q9",
+        "type": "multiple-choice",
+        "question": "The whole street helps to fix Maam's roof. Which proverb fits?",
+        "questionFr": "Toute la rue aide à réparer le toit de Maam. Quel proverbe convient ?",
+        "correctAnswer": "Benn loxo du tàccu",
+        "options": [
+          "Benn loxo du tàccu",
+          "Taw bi ngi ñëw",
+          "Dama xiif",
+          "Amul solo"
+        ]
+      },
+      {
+        "id": "wo-k2c2-q10",
+        "type": "type-answer",
+        "question": "Type \"Strength\" in Wolof",
+        "questionFr": "Écris « Force » en wolof",
+        "correctAnswer": "Doole",
+        "explain": "\"Doole\" = Strength.",
+        "explainFr": "« Doole » = Force."
+      },
+      {
+        "id": "wo-k2c2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Together, go along with\" in Wolof?",
+        "questionFr": "Comment dit-on « Ensemble, accompagner » en wolof ?",
+        "correctAnswer": "Ànd",
+        "options": [
+          "Ànd",
+          "Liggéey",
+          "Tàccu",
+          "Doole"
+        ],
+        "explain": "\"Ànd\" = Together, go along with.",
+        "explainFr": "« Ànd » = Ensemble, accompagner."
+      },
+      {
+        "id": "wo-k2c2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Strength\" in Wolof?",
+        "questionFr": "Comment dit-on « Force » en wolof ?",
+        "correctAnswer": "Doole",
+        "options": [
+          "Tàccu",
+          "Doole",
+          "Benn loxo du tàccu",
+          "Dimbali"
+        ],
+        "explain": "\"Doole\" = Strength.",
+        "explainFr": "« Doole » = Force."
+      },
+      {
+        "id": "wo-k2c2-q13",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Kaay, nanu ànd liggéey.\"",
+        "questionFr": "Fais ce que dit Awa : « Kaay, nanu ànd liggéey. »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Nanu ànd liggéey\" = let us work together.",
+        "explainFr": "« Nanu ànd liggéey » = travaillons ensemble.",
+        "act": {
+          "scene": "obi",
+          "line": "Kaay, nanu ànd liggéey.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k2c2-q14",
+        "type": "type-answer",
+        "question": "Type \"Together, go along with\" in Wolof",
+        "questionFr": "Écris « Ensemble, accompagner » en wolof",
+        "correctAnswer": "Ànd",
+        "explain": "\"Ànd\" = Together, go along with.",
+        "explainFr": "« Ànd » = Ensemble, accompagner."
+      },
+      {
+        "id": "wo-k2c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"One hand cannot clap\" in Wolof?",
+        "questionFr": "Comment dit-on « Une seule main ne peut pas applaudir » en wolof ?",
+        "correctAnswer": "Benn loxo du tàccu",
+        "options": [
+          "Liggéey",
+          "Benn loxo du tàccu",
+          "Ànd",
+          "Tàccu"
+        ],
+        "explain": "\"Du\" = does not, cannot.",
+        "explainFr": "« Du » = ne ... pas, ne peut pas."
+      },
+      {
+        "id": "wo-k2c2-q16",
+        "type": "type-answer",
+        "question": "Type \"To clap\" in Wolof",
+        "questionFr": "Écris « Applaudir » en wolof",
+        "correctAnswer": "Tàccu",
+        "explain": "\"Tàccu\" = To clap.",
+        "explainFr": "« Tàccu » = Applaudir."
+      },
+      {
+        "id": "wo-k2c2-q17",
+        "type": "multiple-choice",
+        "question": "Which word means \"together\"?",
+        "questionFr": "Quel mot veut dire « ensemble » ?",
+        "correctAnswer": "Ànd",
+        "options": [
+          "Ànd",
+          "Loxo",
+          "Doole",
+          "Sore"
+        ]
+      },
+      {
+        "id": "wo-k2c2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"To clap\" in Wolof?",
+        "questionFr": "Comment dit-on « Applaudir » en wolof ?",
+        "correctAnswer": "Tàccu",
+        "options": [
+          "Tàccu",
+          "Ànd",
+          "Dimbali",
+          "Doole"
+        ],
+        "explain": "\"Tàccu\" = To clap.",
+        "explainFr": "« Tàccu » = Applaudir."
+      },
+      {
+        "id": "wo-k2c2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Help\" in Wolof?",
+        "questionFr": "Comment dit-on « Aide » en wolof ?",
+        "correctAnswer": "Dimbali",
+        "options": [
+          "Benn loxo du tàccu",
+          "Doole",
+          "Ànd",
+          "Dimbali"
+        ],
+        "explain": "\"Dimbali\" = Help.",
+        "explainFr": "« Dimbali » = Aide."
+      },
+      {
+        "id": "wo-k2c2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Work\" in Wolof?",
+        "questionFr": "Comment dit-on « Travail » en wolof ?",
+        "correctAnswer": "Liggéey",
+        "options": [
+          "Liggéey",
+          "Tàccu",
+          "Benn loxo du tàccu",
+          "Ànd"
+        ],
+        "explain": "\"Liggéey\" = Work.",
+        "explainFr": "« Liggéey » = Travail."
+      }
+    ]
+  },
+  {
+    "id": "wo-k2c-3",
+    "stageId": "wolof-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Ku laaj du réer: ask the way",
+    "titleFr": "Ku laaj du réer : demande le chemin",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k2c3-q1",
+        "type": "multiple-choice",
+        "question": "Maam: \"Ku laaj du réer.\" What does it say?",
+        "questionFr": "Maam : « Ku laaj du réer. » Que dit-il ?",
+        "correctAnswer": "Whoever asks does not get lost",
+        "options": [
+          "Whoever asks does not get lost",
+          "Roads are long",
+          "Never ask anything",
+          "Stay at home"
+        ],
+        "correctAnswerFr": "Qui demande ne se perd pas",
+        "optionsFr": [
+          "Qui demande ne se perd pas",
+          "Les routes sont longues",
+          "Ne demande jamais rien",
+          "Reste à la maison"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Ku laaj du réer."
+        }
+      },
+      {
+        "id": "wo-k2c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Yoon\" mean?",
+        "questionFr": "Que veut dire « Yoon » ?",
+        "correctAnswer": "Road, way",
+        "options": [
+          "Person",
+          "Whoever, one who",
+          "Does not get lost",
+          "Road, way"
+        ],
+        "correctAnswerFr": "Route, chemin",
+        "optionsFr": [
+          "Personne",
+          "Celui qui",
+          "Ne se perd pas",
+          "Route, chemin"
+        ],
+        "explain": "\"Yoon\" = Road, way.",
+        "explainFr": "« Yoon » = Route, chemin."
+      },
+      {
+        "id": "wo-k2c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Laaj\" mean?",
+        "questionFr": "Que veut dire « Laaj » ?",
+        "correctAnswer": "To ask",
+        "options": [
+          "Road, way",
+          "Whoever, one who",
+          "Person",
+          "To ask"
+        ],
+        "correctAnswerFr": "Demander",
+        "optionsFr": [
+          "Route, chemin",
+          "Celui qui",
+          "Personne",
+          "Demander"
+        ],
+        "explain": "\"Laaj\" = To ask.",
+        "explainFr": "« Laaj » = Demander."
+      },
+      {
+        "id": "wo-k2c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ku\" mean?",
+        "questionFr": "Que veut dire « Ku » ?",
+        "correctAnswer": "Whoever, one who",
+        "options": [
+          "Whoever, one who",
+          "Road, way",
+          "Whoever asks does not get lost",
+          "Person"
+        ],
+        "correctAnswerFr": "Celui qui",
+        "optionsFr": [
+          "Celui qui",
+          "Route, chemin",
+          "Qui demande ne se perd pas",
+          "Personne"
+        ],
+        "explain": "\"Ku\" = Whoever, one who.",
+        "explainFr": "« Ku » = Celui qui."
+      },
+      {
+        "id": "wo-k2c3-q5",
+        "type": "multiple-choice",
+        "question": "What does the proverb teach?",
+        "questionFr": "Que nous apprend ce proverbe ?",
+        "correctAnswer": "Asking questions is wise",
+        "options": [
+          "Asking questions is wise",
+          "Questions are rude",
+          "Walk fast",
+          "Only elders can ask"
+        ],
+        "correctAnswerFr": "Poser des questions est sage",
+        "optionsFr": [
+          "Poser des questions est sage",
+          "Les questions sont impolies",
+          "Marche vite",
+          "Seuls les anciens peuvent demander"
+        ]
+      },
+      {
+        "id": "wo-k2c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Du réer\" mean?",
+        "questionFr": "Que veut dire « Du réer » ?",
+        "correctAnswer": "Does not get lost",
+        "options": [
+          "Person",
+          "Whoever, one who",
+          "Does not get lost",
+          "Whoever asks does not get lost"
+        ],
+        "correctAnswerFr": "Ne se perd pas",
+        "optionsFr": [
+          "Personne",
+          "Celui qui",
+          "Ne se perd pas",
+          "Qui demande ne se perd pas"
+        ],
+        "explain": "\"Du réer\" = Does not get lost.",
+        "explainFr": "« Du réer » = Ne se perd pas."
+      },
+      {
+        "id": "wo-k2c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Nit\" mean?",
+        "questionFr": "Que veut dire « Nit » ?",
+        "correctAnswer": "Person",
+        "options": [
+          "To ask",
+          "Person",
+          "Road, way",
+          "Does not get lost"
+        ],
+        "correctAnswerFr": "Personne",
+        "optionsFr": [
+          "Demander",
+          "Personne",
+          "Route, chemin",
+          "Ne se perd pas"
+        ],
+        "explain": "\"Nit\" = Person.",
+        "explainFr": "« Nit » = Personne."
+      },
+      {
+        "id": "wo-k2c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ku laaj du réer\" mean?",
+        "questionFr": "Que veut dire « Ku laaj du réer » ?",
+        "correctAnswer": "Whoever asks does not get lost",
+        "options": [
+          "Whoever asks does not get lost",
+          "Road, way",
+          "To ask",
+          "Does not get lost"
+        ],
+        "correctAnswerFr": "Qui demande ne se perd pas",
+        "optionsFr": [
+          "Qui demande ne se perd pas",
+          "Route, chemin",
+          "Demander",
+          "Ne se perd pas"
+        ],
+        "explain": "\"Ku laaj du réer\" = Whoever asks does not get lost.",
+        "explainFr": "« Ku laaj du réer » = Qui demande ne se perd pas."
+      },
+      {
+        "id": "wo-k2c3-q9",
+        "type": "multiple-choice",
+        "question": "Show Moodu the way. Tap the road.",
+        "questionFr": "Montre le chemin à Moodu. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Laaj nga yoon wi\" = you asked the way: good! Go straight.",
+        "explainFr": "« Laaj nga yoon wi » = tu as demandé le chemin : bien ! Va tout droit.",
+        "place": {
+          "kind": "road",
+          "line": "Laaj nga yoon wi? Baax na! Jubal."
+        }
+      },
+      {
+        "id": "wo-k2c3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Does not get lost\" in Wolof?",
+        "questionFr": "Comment dit-on « Ne se perd pas » en wolof ?",
+        "correctAnswer": "Du réer",
+        "options": [
+          "Du réer",
+          "Ku",
+          "Laaj",
+          "Yoon"
+        ],
+        "explain": "\"Du réer\" = Does not get lost.",
+        "explainFr": "« Du réer » = Ne se perd pas."
+      },
+      {
+        "id": "wo-k2c3-q11",
+        "type": "type-answer",
+        "question": "Type \"Road, way\" in Wolof",
+        "questionFr": "Écris « Route, chemin » en wolof",
+        "correctAnswer": "Yoon",
+        "explain": "\"Yoon\" = Road, way.",
+        "explainFr": "« Yoon » = Route, chemin."
+      },
+      {
+        "id": "wo-k2c3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Person\" in Wolof?",
+        "questionFr": "Comment dit-on « Personne » en wolof ?",
+        "correctAnswer": "Nit",
+        "options": [
+          "Du réer",
+          "Nit",
+          "Yoon",
+          "Ku"
+        ],
+        "explain": "\"Nit\" = Person.",
+        "explainFr": "« Nit » = Personne."
+      },
+      {
+        "id": "wo-k2c3-q13",
+        "type": "multiple-choice",
+        "question": "You don't understand the teacher. Which proverb tells you to ask?",
+        "questionFr": "Tu ne comprends pas le maître. Quel proverbe te dit de demander ?",
+        "correctAnswer": "Ku laaj du réer",
+        "options": [
+          "Ku laaj du réer",
+          "Benn loxo du tàccu",
+          "Taw bi ngi ñëw",
+          "Amul solo"
+        ]
+      },
+      {
+        "id": "wo-k2c3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Whoever asks does not get lost\" in Wolof?",
+        "questionFr": "Comment dit-on « Qui demande ne se perd pas » en wolof ?",
+        "correctAnswer": "Ku laaj du réer",
+        "options": [
+          "Ku laaj du réer",
+          "Yoon",
+          "Ku",
+          "Du réer"
+        ],
+        "explain": "\"Ku laaj du réer\" = Whoever asks does not get lost.",
+        "explainFr": "« Ku laaj du réer » = Qui demande ne se perd pas."
+      },
+      {
+        "id": "wo-k2c3-q15",
+        "type": "type-answer",
+        "question": "Type \"Whoever, one who\" in Wolof",
+        "questionFr": "Écris « Celui qui » en wolof",
+        "correctAnswer": "Ku",
+        "explain": "\"Ku\" = Whoever, one who.",
+        "explainFr": "« Ku » = Celui qui."
+      },
+      {
+        "id": "wo-k2c3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Whoever, one who\" in Wolof?",
+        "questionFr": "Comment dit-on « Celui qui » en wolof ?",
+        "correctAnswer": "Ku",
+        "options": [
+          "Ku laaj du réer",
+          "Du réer",
+          "Ku",
+          "Laaj"
+        ],
+        "explain": "\"Ku\" = Whoever, one who.",
+        "explainFr": "« Ku » = Celui qui."
+      },
+      {
+        "id": "wo-k2c3-q17",
+        "type": "multiple-choice",
+        "question": "Which word means \"road, way\"?",
+        "questionFr": "Quel mot veut dire « route, chemin » ?",
+        "correctAnswer": "Yoon",
+        "options": [
+          "Yoon",
+          "Loxo",
+          "Kër",
+          "Pénc"
+        ]
+      },
+      {
+        "id": "wo-k2c3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Road, way\" in Wolof?",
+        "questionFr": "Comment dit-on « Route, chemin » en wolof ?",
+        "correctAnswer": "Yoon",
+        "options": [
+          "Laaj",
+          "Yoon",
+          "Ku laaj du réer",
+          "Ku"
+        ],
+        "explain": "\"Yoon\" = Road, way.",
+        "explainFr": "« Yoon » = Route, chemin."
+      },
+      {
+        "id": "wo-k2c3-q19",
+        "type": "type-answer",
+        "question": "Type \"To ask\" in Wolof",
+        "questionFr": "Écris « Demander » en wolof",
+        "correctAnswer": "Laaj",
+        "explain": "\"Laaj\" = To ask.",
+        "explainFr": "« Laaj » = Demander."
+      },
+      {
+        "id": "wo-k2c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"To ask\" in Wolof?",
+        "questionFr": "Comment dit-on « Demander » en wolof ?",
+        "correctAnswer": "Laaj",
+        "options": [
+          "Nit",
+          "Laaj",
+          "Du réer",
+          "Ku laaj du réer"
+        ],
+        "explain": "\"Laaj\" = To ask.",
+        "explainFr": "« Laaj » = Demander."
+      }
+    ]
+  },
+  {
+    "id": "wo-k2c-4",
+    "stageId": "wolof-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Ndànk ndànk: patience, and each other",
+    "titleFr": "Ndànk ndànk : la patience, et les autres",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k2c4-q1",
+        "type": "multiple-choice",
+        "question": "Maam: \"Ndànk ndànk mooy japp golo ci naay.\" What does it mean?",
+        "questionFr": "Maam : « Ndànk ndànk mooy japp golo ci naay. » Que veut-il dire ?",
+        "correctAnswer": "Patience gets things done",
+        "options": [
+          "Patience gets things done",
+          "Monkeys are fast",
+          "Walk in the bush",
+          "Never catch animals"
+        ],
+        "correctAnswerFr": "La patience vient à bout de tout",
+        "optionsFr": [
+          "La patience vient à bout de tout",
+          "Les singes sont rapides",
+          "Marche dans la brousse",
+          "N'attrape jamais d'animaux"
+        ],
+        "explain": "Slowly and quietly you catch even the clever monkey in the bush: be patient (muñal).",
+        "explainFr": "Doucement et en silence, on attrape même le singe malin dans la brousse : sois patient (muñal).",
+        "talk": {
+          "who": "elder",
+          "line": "Ndànk ndànk mooy japp golo ci naay."
+        }
+      },
+      {
+        "id": "wo-k2c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Golo\" mean?",
+        "questionFr": "Que veut dire « Golo » ?",
+        "correctAnswer": "Monkey",
+        "options": [
+          "Monkey",
+          "Be patient",
+          "The bush",
+          "Tree, medicine"
+        ],
+        "correctAnswerFr": "Singe",
+        "optionsFr": [
+          "Singe",
+          "Sois patient",
+          "La brousse",
+          "Arbre, remède"
+        ],
+        "explain": "\"Golo\" = Monkey.",
+        "explainFr": "« Golo » = Singe."
+      },
+      {
+        "id": "wo-k2c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ndànk ndànk mooy japp golo ci naay\" mean?",
+        "questionFr": "Que veut dire « Ndànk ndànk mooy japp golo ci naay » ?",
+        "correctAnswer": "Slowly, slowly catches the monkey in the bush",
+        "options": [
+          "Be patient",
+          "The bush",
+          "Slowly, slowly catches the monkey in the bush",
+          "A person is the remedy of a person"
+        ],
+        "correctAnswerFr": "Doucement, doucement, on attrape le singe dans la brousse",
+        "optionsFr": [
+          "Sois patient",
+          "La brousse",
+          "Doucement, doucement, on attrape le singe dans la brousse",
+          "L'homme est le remède de l'homme"
+        ],
+        "explain": "\"Japp\" = catch, \"naay\" = the bush. Go quietly and patiently and you catch even the clever monkey.",
+        "explainFr": "« Japp » = attraper, « naay » = la brousse. Va doucement et patiemment, et tu attrapes même le singe malin."
+      },
+      {
+        "id": "wo-k2c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Garab\" mean?",
+        "questionFr": "Que veut dire « Garab » ?",
+        "correctAnswer": "Tree, medicine",
+        "options": [
+          "The bush",
+          "Be patient",
+          "Tree, medicine",
+          "A person is the remedy of a person"
+        ],
+        "correctAnswerFr": "Arbre, remède",
+        "optionsFr": [
+          "La brousse",
+          "Sois patient",
+          "Arbre, remède",
+          "L'homme est le remède de l'homme"
+        ],
+        "explain": "\"Garab\" = Tree, medicine.",
+        "explainFr": "« Garab » = Arbre, remède."
+      },
+      {
+        "id": "wo-k2c4-q5",
+        "type": "multiple-choice",
+        "question": "Maam: \"Nit nittay garabam.\" What does it say?",
+        "questionFr": "Maam : « Nit nittay garabam. » Que dit-il ?",
+        "correctAnswer": "People need each other",
+        "options": [
+          "People need each other",
+          "Trees are medicine",
+          "Stay away from people",
+          "Plant a tree"
+        ],
+        "correctAnswerFr": "Les gens ont besoin les uns des autres",
+        "optionsFr": [
+          "Les gens ont besoin les uns des autres",
+          "Les arbres sont des remèdes",
+          "Reste loin des gens",
+          "Plante un arbre"
+        ],
+        "explain": "A person is the medicine of another person: we heal and help one another.",
+        "explainFr": "L'homme est le remède de l'homme : on se soigne et on s'aide les uns les autres."
+      },
+      {
+        "id": "wo-k2c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Nit nittay garabam\" mean?",
+        "questionFr": "Que veut dire « Nit nittay garabam » ?",
+        "correctAnswer": "A person is the remedy of a person",
+        "options": [
+          "Monkey",
+          "Be patient",
+          "A person is the remedy of a person",
+          "The bush"
+        ],
+        "correctAnswerFr": "L'homme est le remède de l'homme",
+        "optionsFr": [
+          "Singe",
+          "Sois patient",
+          "L'homme est le remède de l'homme",
+          "La brousse"
+        ],
+        "explain": "\"Nit nittay garabam\" = A person is the remedy of a person.",
+        "explainFr": "« Nit nittay garabam » = L'homme est le remède de l'homme."
+      },
+      {
+        "id": "wo-k2c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Muñal\" mean?",
+        "questionFr": "Que veut dire « Muñal » ?",
+        "correctAnswer": "Be patient",
+        "options": [
+          "The bush",
+          "Be patient",
+          "Monkey",
+          "Slowly, slowly catches the monkey in the bush"
+        ],
+        "correctAnswerFr": "Sois patient",
+        "optionsFr": [
+          "La brousse",
+          "Sois patient",
+          "Singe",
+          "Doucement, doucement, on attrape le singe dans la brousse"
+        ],
+        "explain": "\"Muñal\" = Be patient.",
+        "explainFr": "« Muñal » = Sois patient."
+      },
+      {
+        "id": "wo-k2c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Naay\" mean?",
+        "questionFr": "Que veut dire « Naay » ?",
+        "correctAnswer": "The bush",
+        "options": [
+          "The bush",
+          "Slowly, slowly catches the monkey in the bush",
+          "Monkey",
+          "A person is the remedy of a person"
+        ],
+        "correctAnswerFr": "La brousse",
+        "optionsFr": [
+          "La brousse",
+          "Doucement, doucement, on attrape le singe dans la brousse",
+          "Singe",
+          "L'homme est le remède de l'homme"
+        ],
+        "explain": "\"Naay\" = The bush.",
+        "explainFr": "« Naay » = La brousse."
+      },
+      {
+        "id": "wo-k2c4-q9",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Taw bi ngi ñëw! Jëlal pañe bi.\"",
+        "questionFr": "Fais ce que dit Awa : « Taw bi ngi ñëw! Jëlal pañe bi. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "The rain is coming: help Awa with her basket.",
+        "explainFr": "La pluie arrive : aide Awa avec son panier.",
+        "act": {
+          "scene": "obi",
+          "line": "Taw bi ngi ñëw! Jëlal pañe bi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k2c4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"A person is the remedy of a person\" in Wolof?",
+        "questionFr": "Comment dit-on « L'homme est le remède de l'homme » en wolof ?",
+        "correctAnswer": "Nit nittay garabam",
+        "options": [
+          "Nit nittay garabam",
+          "Garab",
+          "Golo",
+          "Naay"
+        ],
+        "explain": "\"Nit nittay garabam\" = A person is the remedy of a person.",
+        "explainFr": "« Nit nittay garabam » = L'homme est le remède de l'homme."
+      },
+      {
+        "id": "wo-k2c4-q11",
+        "type": "type-answer",
+        "question": "Type \"Monkey\" in Wolof",
+        "questionFr": "Écris « Singe » en wolof",
+        "correctAnswer": "Golo",
+        "explain": "\"Golo\" = Monkey.",
+        "explainFr": "« Golo » = Singe."
+      },
+      {
+        "id": "wo-k2c4-q12",
+        "type": "type-answer",
+        "question": "Type \"A person is the remedy of a person\" in Wolof",
+        "questionFr": "Écris « L'homme est le remède de l'homme » en wolof",
+        "correctAnswer": "Nit nittay garabam",
+        "explain": "\"Nit nittay garabam\" = A person is the remedy of a person.",
+        "explainFr": "« Nit nittay garabam » = L'homme est le remède de l'homme."
+      },
+      {
+        "id": "wo-k2c4-q13",
+        "type": "multiple-choice",
+        "question": "Moodu saves one coin a day and at last buys a football. Which proverb fits?",
+        "questionFr": "Moodu met une pièce de côté chaque jour et achète enfin un ballon. Quel proverbe convient ?",
+        "correctAnswer": "Ndànk ndànk mooy japp golo ci naay",
+        "options": [
+          "Ndànk ndànk mooy japp golo ci naay",
+          "Ku laaj du réer",
+          "Benn loxo du tàccu",
+          "Taw bi ngi ñëw"
+        ]
+      },
+      {
+        "id": "wo-k2c4-q14",
+        "type": "type-answer",
+        "question": "Type \"Tree, medicine\" in Wolof",
+        "questionFr": "Écris « Arbre, remède » en wolof",
+        "correctAnswer": "Garab",
+        "explain": "\"Garab\" = Tree, medicine.",
+        "explainFr": "« Garab » = Arbre, remède."
+      },
+      {
+        "id": "wo-k2c4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tree, medicine\" in Wolof?",
+        "questionFr": "Comment dit-on « Arbre, remède » en wolof ?",
+        "correctAnswer": "Garab",
+        "options": [
+          "Naay",
+          "Muñal",
+          "Garab",
+          "Golo"
+        ],
+        "explain": "\"Garab\" = Tree, medicine.",
+        "explainFr": "« Garab » = Arbre, remède."
+      },
+      {
+        "id": "wo-k2c4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Monkey\" in Wolof?",
+        "questionFr": "Comment dit-on « Singe » en wolof ?",
+        "correctAnswer": "Golo",
+        "options": [
+          "Naay",
+          "Nit nittay garabam",
+          "Golo",
+          "Garab"
+        ],
+        "explain": "\"Golo\" = Monkey.",
+        "explainFr": "« Golo » = Singe."
+      },
+      {
+        "id": "wo-k2c4-q17",
+        "type": "multiple-choice",
+        "question": "Which word means \"monkey\"?",
+        "questionFr": "Quel mot veut dire « singe » ?",
+        "correctAnswer": "Golo",
+        "options": [
+          "Golo",
+          "Garab",
+          "Yoon",
+          "Xel"
+        ]
+      },
+      {
+        "id": "wo-k2c4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Be patient\" in Wolof?",
+        "questionFr": "Comment dit-on « Sois patient » en wolof ?",
+        "correctAnswer": "Muñal",
+        "options": [
+          "Golo",
+          "Muñal",
+          "Ndànk ndànk mooy japp golo ci naay",
+          "Nit nittay garabam"
+        ],
+        "explain": "\"Muñal\" = Be patient.",
+        "explainFr": "« Muñal » = Sois patient."
+      },
+      {
+        "id": "wo-k2c4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"The bush\" in Wolof?",
+        "questionFr": "Comment dit-on « La brousse » en wolof ?",
+        "correctAnswer": "Naay",
+        "options": [
+          "Ndànk ndànk mooy japp golo ci naay",
+          "Muñal",
+          "Naay",
+          "Golo"
+        ],
+        "explain": "\"Naay\" = The bush.",
+        "explainFr": "« Naay » = La brousse."
+      },
+      {
+        "id": "wo-k2c4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Slowly, slowly catches the monkey in the bush\" in Wolof?",
+        "questionFr": "Comment dit-on « Doucement, doucement, on attrape le singe dans la brousse » en wolof ?",
+        "correctAnswer": "Ndànk ndànk mooy japp golo ci naay",
+        "options": [
+          "Nit nittay garabam",
+          "Ndànk ndànk mooy japp golo ci naay",
+          "Muñal",
+          "Golo"
+        ],
+        "explain": "\"Japp\" = catch, \"naay\" = the bush. Go quietly and patiently and you catch even the clever monkey.",
+        "explainFr": "« Japp » = attraper, « naay » = la brousse. Va doucement et patiemment, et tu attrapes même le singe malin."
+      }
+    ]
+  },
+  {
+    "id": "wo-k2c-5",
+    "stageId": "wolof-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the proverbs chest",
+    "titleFr": "Révision : le coffre des proverbes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k2c5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Help\" in Wolof?",
+        "questionFr": "Comment dit-on « Aide » en wolof ?",
+        "correctAnswer": "Dimbali",
+        "options": [
+          "Benn loxo du tàccu",
+          "Doole",
+          "Ànd",
+          "Dimbali"
+        ],
+        "explain": "\"Dimbali\" = Help.",
+        "explainFr": "« Dimbali » = Aide."
+      },
+      {
+        "id": "wo-k2c5-q2",
+        "type": "multiple-choice",
+        "question": "What does the proverb teach?",
+        "questionFr": "Que nous apprend ce proverbe ?",
+        "correctAnswer": "Together we are strong",
+        "options": [
+          "Together we are strong",
+          "Stay alone",
+          "Hands are strong",
+          "Never help others"
+        ],
+        "correctAnswerFr": "Ensemble nous sommes forts",
+        "optionsFr": [
+          "Ensemble nous sommes forts",
+          "Reste seul",
+          "Les mains sont fortes",
+          "N'aide jamais les autres"
+        ],
+        "explain": "One hand alone makes no sound: we need each other. \"Ànd\" = together.",
+        "explainFr": "Une main seule ne fait pas de bruit : nous avons besoin les uns des autres. « Ànd » = ensemble."
+      },
+      {
+        "id": "wo-k2c5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Nit nittay garabam\" mean?",
+        "questionFr": "Que veut dire « Nit nittay garabam » ?",
+        "correctAnswer": "A person is the remedy of a person",
+        "options": [
+          "Monkey",
+          "Be patient",
+          "A person is the remedy of a person",
+          "The bush"
+        ],
+        "correctAnswerFr": "L'homme est le remède de l'homme",
+        "optionsFr": [
+          "Singe",
+          "Sois patient",
+          "L'homme est le remède de l'homme",
+          "La brousse"
+        ],
+        "explain": "\"Nit nittay garabam\" = A person is the remedy of a person.",
+        "explainFr": "« Nit nittay garabam » = L'homme est le remède de l'homme."
+      },
+      {
+        "id": "wo-k2c5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ndànk ndànk mooy japp golo ci naay\" mean?",
+        "questionFr": "Que veut dire « Ndànk ndànk mooy japp golo ci naay » ?",
+        "correctAnswer": "Slowly, slowly catches the monkey in the bush",
+        "options": [
+          "Be patient",
+          "The bush",
+          "Slowly, slowly catches the monkey in the bush",
+          "A person is the remedy of a person"
+        ],
+        "correctAnswerFr": "Doucement, doucement, on attrape le singe dans la brousse",
+        "optionsFr": [
+          "Sois patient",
+          "La brousse",
+          "Doucement, doucement, on attrape le singe dans la brousse",
+          "L'homme est le remède de l'homme"
+        ],
+        "explain": "\"Japp\" = catch, \"naay\" = the bush. Go quietly and patiently and you catch even the clever monkey.",
+        "explainFr": "« Japp » = attraper, « naay » = la brousse. Va doucement et patiemment, et tu attrapes même le singe malin."
+      },
+      {
+        "id": "wo-k2c5-q5",
+        "type": "type-answer",
+        "question": "Type \"A proverb, saying\" in Wolof",
+        "questionFr": "Écris « Un proverbe » en wolof",
+        "correctAnswer": "Léebu",
+        "explain": "\"Léebu\" = a proverb; \"léeb\" = a folk tale.",
+        "explainFr": "« Léebu » = un proverbe ; « léeb » = un conte."
+      },
+      {
+        "id": "wo-k2c5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"To clap\" in Wolof?",
+        "questionFr": "Comment dit-on « Applaudir » en wolof ?",
+        "correctAnswer": "Tàccu",
+        "options": [
+          "Tàccu",
+          "Ànd",
+          "Dimbali",
+          "Doole"
+        ],
+        "explain": "\"Tàccu\" = To clap.",
+        "explainFr": "« Tàccu » = Applaudir."
+      },
+      {
+        "id": "wo-k2c5-q7",
+        "type": "type-answer",
+        "question": "Type \"Tree, medicine\" in Wolof",
+        "questionFr": "Écris « Arbre, remède » en wolof",
+        "correctAnswer": "Garab",
+        "explain": "\"Garab\" = Tree, medicine.",
+        "explainFr": "« Garab » = Arbre, remède."
+      },
+      {
+        "id": "wo-k2c5-q8",
+        "type": "type-answer",
+        "question": "Type \"Road, way\" in Wolof",
+        "questionFr": "Écris « Route, chemin » en wolof",
+        "correctAnswer": "Yoon",
+        "explain": "\"Yoon\" = Road, way.",
+        "explainFr": "« Yoon » = Route, chemin."
+      },
+      {
+        "id": "wo-k2c5-q9",
+        "type": "type-answer",
+        "question": "Type \"Monkey\" in Wolof",
+        "questionFr": "Écris « Singe » en wolof",
+        "correctAnswer": "Golo",
+        "explain": "\"Golo\" = Monkey.",
+        "explainFr": "« Golo » = Singe."
+      },
+      {
+        "id": "wo-k2c5-q10",
+        "type": "multiple-choice",
+        "question": "Show Moodu the way. Tap the road.",
+        "questionFr": "Montre le chemin à Moodu. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Laaj nga yoon wi\" = you asked the way: good! Go straight.",
+        "explainFr": "« Laaj nga yoon wi » = tu as demandé le chemin : bien ! Va tout droit.",
+        "place": {
+          "kind": "road",
+          "line": "Laaj nga yoon wi? Baax na! Jubal."
+        }
+      },
+      {
+        "id": "wo-k2c5-q11",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Kaay, nanu ànd liggéey.\"",
+        "questionFr": "Fais ce que dit Awa : « Kaay, nanu ànd liggéey. »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Nanu ànd liggéey\" = let us work together.",
+        "explainFr": "« Nanu ànd liggéey » = travaillons ensemble.",
+        "act": {
+          "scene": "obi",
+          "line": "Kaay, nanu ànd liggéey.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k2c5-q12",
+        "type": "type-answer",
+        "question": "Type \"Strength\" in Wolof",
+        "questionFr": "Écris « Force » en wolof",
+        "correctAnswer": "Doole",
+        "explain": "\"Doole\" = Strength.",
+        "explainFr": "« Doole » = Force."
+      },
+      {
+        "id": "wo-k2c5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Maam yi\" mean?",
+        "questionFr": "Que veut dire « Maam yi » ?",
+        "correctAnswer": "The ancestors",
+        "options": [
+          "The ancestors",
+          "Mind, wisdom",
+          "The words of the elders",
+          "A proverb, saying"
+        ],
+        "correctAnswerFr": "Les ancêtres",
+        "optionsFr": [
+          "Les ancêtres",
+          "Esprit, sagesse",
+          "La parole des anciens",
+          "Un proverbe"
+        ],
+        "explain": "\"Maam\" = grandparent; \"maam yi\" = the grandparents, the ancestors.",
+        "explainFr": "« Maam » = grand-parent ; « maam yi » = les grands-parents, les ancêtres."
+      },
+      {
+        "id": "wo-k2c5-q14",
+        "type": "multiple-choice",
+        "question": "Maam: \"Léebu yi, waxi maam yi lañu.\" What does he mean?",
+        "questionFr": "Maam : « Léebu yi, waxi maam yi lañu. » Que veut-il dire ?",
+        "correctAnswer": "Proverbs come from the ancestors",
+        "options": [
+          "Proverbs come from the ancestors",
+          "Proverbs are for children only",
+          "Proverbs are songs",
+          "Proverbs are new"
+        ],
+        "correctAnswerFr": "Les proverbes viennent des ancêtres",
+        "optionsFr": [
+          "Les proverbes viennent des ancêtres",
+          "Les proverbes sont pour les enfants",
+          "Les proverbes sont des chansons",
+          "Les proverbes sont nouveaux"
+        ],
+        "explain": "\"Waxi maam yi lañu\" = they are the words of the ancestors.",
+        "explainFr": "« Waxi maam yi lañu » = ce sont les paroles des ancêtres."
+      },
+      {
+        "id": "wo-k2c5-q15",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye says: \"Toogal, déglul léebu bi.\"",
+        "questionFr": "Fais ce que dit Maam Ndiaye : « Toogal, déglul léebu bi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "\"Toogal, déglul\" = sit and listen.",
+        "explainFr": "« Toogal, déglul » = assieds-toi et écoute.",
+        "act": {
+          "scene": "obi",
+          "line": "Toogal, déglul léebu bi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k2c5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Does not get lost\" in Wolof?",
+        "questionFr": "Comment dit-on « Ne se perd pas » en wolof ?",
+        "correctAnswer": "Du réer",
+        "options": [
+          "Du réer",
+          "Ku",
+          "Laaj",
+          "Yoon"
+        ],
+        "explain": "\"Du réer\" = Does not get lost.",
+        "explainFr": "« Du réer » = Ne se perd pas."
+      },
+      {
+        "id": "wo-k2c5-q17",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Taw bi ngi ñëw! Jëlal pañe bi.\"",
+        "questionFr": "Fais ce que dit Awa : « Taw bi ngi ñëw! Jëlal pañe bi. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "The rain is coming: help Awa with her basket.",
+        "explainFr": "La pluie arrive : aide Awa avec son panier.",
+        "act": {
+          "scene": "obi",
+          "line": "Taw bi ngi ñëw! Jëlal pañe bi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k2c5-q18",
+        "type": "multiple-choice",
+        "question": "Which word means \"wisdom\"?",
+        "questionFr": "Quel mot veut dire « sagesse » ?",
+        "correctAnswer": "Xel",
+        "options": [
+          "Xel",
+          "Ndox",
+          "Sabar",
+          "Pénc"
+        ]
+      },
+      {
+        "id": "wo-k2c5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Nit\" mean?",
+        "questionFr": "Que veut dire « Nit » ?",
+        "correctAnswer": "Person",
+        "options": [
+          "To ask",
+          "Person",
+          "Road, way",
+          "Does not get lost"
+        ],
+        "correctAnswerFr": "Personne",
+        "optionsFr": [
+          "Demander",
+          "Personne",
+          "Route, chemin",
+          "Ne se perd pas"
+        ],
+        "explain": "\"Nit\" = Person.",
+        "explainFr": "« Nit » = Personne."
+      },
+      {
+        "id": "wo-k2c5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"To ask\" in Wolof?",
+        "questionFr": "Comment dit-on « Demander » en wolof ?",
+        "correctAnswer": "Laaj",
+        "options": [
+          "Nit",
+          "Laaj",
+          "Du réer",
+          "Ku laaj du réer"
+        ],
+        "explain": "\"Laaj\" = To ask.",
+        "explainFr": "« Laaj » = Demander."
+      }
+    ]
+  },
+  {
+    "id": "wo-k2c-6",
+    "stageId": "wolof-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Léebu ci guddi: proverbs at night",
+    "titleFr": "Léebu ci guddi : des proverbes la nuit",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k2c6-q1",
+        "type": "multiple-choice",
+        "question": "Night at Maam's. He says \"Déglul léebu yi.\" What will he do?",
+        "questionFr": "La nuit chez Maam. Il dit « Déglul léebu yi. » Que va-t-il faire ?",
+        "correctAnswer": "Tell proverbs",
+        "options": [
+          "Tell proverbs",
+          "Sleep",
+          "Cook",
+          "Leave"
+        ],
+        "correctAnswerFr": "Dire des proverbes",
+        "optionsFr": [
+          "Dire des proverbes",
+          "Dormir",
+          "Cuisiner",
+          "Partir"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Déglul léebu yi, sama doom."
+        }
+      },
+      {
+        "id": "wo-k2c6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Nit nittay garabam\" mean?",
+        "questionFr": "Que veut dire « Nit nittay garabam » ?",
+        "correctAnswer": "A person is the remedy of a person",
+        "options": [
+          "Monkey",
+          "Be patient",
+          "A person is the remedy of a person",
+          "The bush"
+        ],
+        "correctAnswerFr": "L'homme est le remède de l'homme",
+        "optionsFr": [
+          "Singe",
+          "Sois patient",
+          "L'homme est le remède de l'homme",
+          "La brousse"
+        ],
+        "explain": "\"Nit nittay garabam\" = A person is the remedy of a person.",
+        "explainFr": "« Nit nittay garabam » = L'homme est le remède de l'homme."
+      },
+      {
+        "id": "wo-k2c6-q3",
+        "type": "multiple-choice",
+        "question": "The whole street helps to fix Maam's roof. Which proverb fits?",
+        "questionFr": "Toute la rue aide à réparer le toit de Maam. Quel proverbe convient ?",
+        "correctAnswer": "Benn loxo du tàccu",
+        "options": [
+          "Benn loxo du tàccu",
+          "Taw bi ngi ñëw",
+          "Dama xiif",
+          "Amul solo"
+        ]
+      },
+      {
+        "id": "wo-k2c6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye says: \"Toogal, déglul.\"",
+        "questionFr": "Fais ce que dit Maam Ndiaye : « Toogal, déglul. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit and listen.",
+        "explainFr": "Assieds-toi et écoute.",
+        "act": {
+          "scene": "obi",
+          "line": "Toogal, déglul.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k2c6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tree, medicine\" in Wolof?",
+        "questionFr": "Comment dit-on « Arbre, remède » en wolof ?",
+        "correctAnswer": "Garab",
+        "options": [
+          "Naay",
+          "Muñal",
+          "Garab",
+          "Golo"
+        ],
+        "explain": "\"Garab\" = Tree, medicine.",
+        "explainFr": "« Garab » = Arbre, remède."
+      },
+      {
+        "id": "wo-k2c6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Nit\" mean?",
+        "questionFr": "Que veut dire « Nit » ?",
+        "correctAnswer": "Person",
+        "options": [
+          "To ask",
+          "Person",
+          "Road, way",
+          "Does not get lost"
+        ],
+        "correctAnswerFr": "Personne",
+        "optionsFr": [
+          "Demander",
+          "Personne",
+          "Route, chemin",
+          "Ne se perd pas"
+        ],
+        "explain": "\"Nit\" = Person.",
+        "explainFr": "« Nit » = Personne."
+      },
+      {
+        "id": "wo-k2c6-q7",
+        "type": "multiple-choice",
+        "question": "Three friends build a stall together. Which proverb fits?",
+        "questionFr": "Trois amis construisent un étal ensemble. Quel proverbe convient ?",
+        "correctAnswer": "Benn loxo du tàccu",
+        "options": [
+          "Benn loxo du tàccu",
+          "Ku laaj du réer",
+          "Ndànk ndànk mooy japp golo ci naay",
+          "Taw bi ngi ñëw"
+        ]
+      },
+      {
+        "id": "wo-k2c6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"The ancestors\" in Wolof?",
+        "questionFr": "Comment dit-on « Les ancêtres » en wolof ?",
+        "correctAnswer": "Maam yi",
+        "options": [
+          "Mag ñi",
+          "Maam yi",
+          "Déglul",
+          "Waxi mag"
+        ],
+        "explain": "\"Maam\" = grandparent; \"maam yi\" = the grandparents, the ancestors.",
+        "explainFr": "« Maam » = grand-parent ; « maam yi » = les grands-parents, les ancêtres."
+      },
+      {
+        "id": "wo-k2c6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Yoon\" mean?",
+        "questionFr": "Que veut dire « Yoon » ?",
+        "correctAnswer": "Road, way",
+        "options": [
+          "Person",
+          "Whoever, one who",
+          "Does not get lost",
+          "Road, way"
+        ],
+        "correctAnswerFr": "Route, chemin",
+        "optionsFr": [
+          "Personne",
+          "Celui qui",
+          "Ne se perd pas",
+          "Route, chemin"
+        ],
+        "explain": "\"Yoon\" = Road, way.",
+        "explainFr": "« Yoon » = Route, chemin."
+      },
+      {
+        "id": "wo-k2c6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye says: \"Indil ndox.\"",
+        "questionFr": "Fais ce que dit Maam Ndiaye : « Indil ndox. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Talking makes the elder thirsty.",
+        "explainFr": "Parler donne soif à l'ancien.",
+        "act": {
+          "scene": "obi",
+          "line": "Indil ndox.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k2c6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Work\" in Wolof?",
+        "questionFr": "Comment dit-on « Travail » en wolof ?",
+        "correctAnswer": "Liggéey",
+        "options": [
+          "Liggéey",
+          "Tàccu",
+          "Benn loxo du tàccu",
+          "Ànd"
+        ],
+        "explain": "\"Liggéey\" = Work.",
+        "explainFr": "« Liggéey » = Travail."
+      },
+      {
+        "id": "wo-k2c6-q12",
+        "type": "type-answer",
+        "question": "Type \"To clap\" in Wolof",
+        "questionFr": "Écris « Applaudir » en wolof",
+        "correctAnswer": "Tàccu",
+        "explain": "\"Tàccu\" = To clap.",
+        "explainFr": "« Tàccu » = Applaudir."
+      },
+      {
+        "id": "wo-k2c6-q13",
+        "type": "multiple-choice",
+        "question": "You are new in Thiès and ask people the way. Which proverb fits?",
+        "questionFr": "Tu es nouveau à Thiès et tu demandes le chemin. Quel proverbe convient ?",
+        "correctAnswer": "Ku laaj du réer",
+        "options": [
+          "Ku laaj du réer",
+          "Benn loxo du tàccu",
+          "Ndànk ndànk mooy japp golo ci naay",
+          "Amul solo"
+        ]
+      },
+      {
+        "id": "wo-k2c6-q14",
+        "type": "type-answer",
+        "question": "Type \"The ancestors\" in Wolof",
+        "questionFr": "Écris « Les ancêtres » en wolof",
+        "correctAnswer": "Maam yi",
+        "explain": "\"Maam\" = grandparent; \"maam yi\" = the grandparents, the ancestors.",
+        "explainFr": "« Maam » = grand-parent ; « maam yi » = les grands-parents, les ancêtres."
+      },
+      {
+        "id": "wo-k2c6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Mag ñi\" mean?",
+        "questionFr": "Que veut dire « Mag ñi » ?",
+        "correctAnswer": "The elders",
+        "options": [
+          "The ancestors",
+          "A proverb, saying",
+          "The elders",
+          "The words of the elders"
+        ],
+        "correctAnswerFr": "Les anciens",
+        "optionsFr": [
+          "Les ancêtres",
+          "Un proverbe",
+          "Les anciens",
+          "La parole des anciens"
+        ],
+        "explain": "\"Mag ñi\" = The elders.",
+        "explainFr": "« Mag ñi » = Les anciens."
+      },
+      {
+        "id": "wo-k2c6-q16",
+        "type": "multiple-choice",
+        "question": "Awa learns a few new words every day, and now she reads whole books. Which proverb fits?",
+        "questionFr": "Awa apprend quelques mots chaque jour, et maintenant elle lit des livres entiers. Quel proverbe convient ?",
+        "correctAnswer": "Ndànk ndànk mooy japp golo ci naay",
+        "options": [
+          "Ndànk ndànk mooy japp golo ci naay",
+          "Ku laaj du réer",
+          "Dama xiif",
+          "Fan nga jëm"
+        ]
+      },
+      {
+        "id": "wo-k2c6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Du réer\" mean?",
+        "questionFr": "Que veut dire « Du réer » ?",
+        "correctAnswer": "Does not get lost",
+        "options": [
+          "Person",
+          "Whoever, one who",
+          "Does not get lost",
+          "Whoever asks does not get lost"
+        ],
+        "correctAnswerFr": "Ne se perd pas",
+        "optionsFr": [
+          "Personne",
+          "Celui qui",
+          "Ne se perd pas",
+          "Qui demande ne se perd pas"
+        ],
+        "explain": "\"Du réer\" = Does not get lost.",
+        "explainFr": "« Du réer » = Ne se perd pas."
+      },
+      {
+        "id": "wo-k2c6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Benn loxo du tàccu\" mean?",
+        "questionFr": "Que veut dire « Benn loxo du tàccu » ?",
+        "correctAnswer": "One hand cannot clap",
+        "options": [
+          "One hand cannot clap",
+          "Help",
+          "Strength",
+          "Work"
+        ],
+        "correctAnswerFr": "Une seule main ne peut pas applaudir",
+        "optionsFr": [
+          "Une seule main ne peut pas applaudir",
+          "Aide",
+          "Force",
+          "Travail"
+        ],
+        "explain": "\"Du\" = does not, cannot.",
+        "explainFr": "« Du » = ne ... pas, ne peut pas."
+      },
+      {
+        "id": "wo-k2c6-q19",
+        "type": "multiple-choice",
+        "question": "What does the proverb teach?",
+        "questionFr": "Que nous apprend ce proverbe ?",
+        "correctAnswer": "Asking questions is wise",
+        "options": [
+          "Asking questions is wise",
+          "Questions are rude",
+          "Walk fast",
+          "Only elders can ask"
+        ],
+        "correctAnswerFr": "Poser des questions est sage",
+        "optionsFr": [
+          "Poser des questions est sage",
+          "Les questions sont impolies",
+          "Marche vite",
+          "Seuls les anciens peuvent demander"
+        ]
+      },
+      {
+        "id": "wo-k2c6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Whoever asks does not get lost\" in Wolof?",
+        "questionFr": "Comment dit-on « Qui demande ne se perd pas » en wolof ?",
+        "correctAnswer": "Ku laaj du réer",
+        "options": [
+          "Ku laaj du réer",
+          "Yoon",
+          "Ku",
+          "Du réer"
+        ],
+        "explain": "\"Ku laaj du réer\" = Whoever asks does not get lost.",
+        "explainFr": "« Ku laaj du réer » = Qui demande ne se perd pas."
+      }
+    ]
+  },
+  {
+    "id": "wo-k2c-7",
+    "stageId": "wolof-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The proverbs test",
+    "titleFr": "L'épreuve des proverbes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k2c7-q1",
+        "type": "multiple-choice",
+        "question": "The proverbs test. Maam: \"Benn loxo...\" Finish it.",
+        "questionFr": "L'épreuve des proverbes. Maam : « Benn loxo... » Termine-le.",
+        "correctAnswer": "Benn loxo du tàccu",
+        "options": [
+          "Benn loxo du tàccu",
+          "Benn loxo du réer",
+          "Benn loxo mooy japp golo",
+          "Benn loxo ci naay"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Benn loxo..."
+        }
+      },
+      {
+        "id": "wo-k2c7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Garab\" mean?",
+        "questionFr": "Que veut dire « Garab » ?",
+        "correctAnswer": "Tree, medicine",
+        "options": [
+          "The bush",
+          "Be patient",
+          "Tree, medicine",
+          "A person is the remedy of a person"
+        ],
+        "correctAnswerFr": "Arbre, remède",
+        "optionsFr": [
+          "La brousse",
+          "Sois patient",
+          "Arbre, remède",
+          "L'homme est le remède de l'homme"
+        ],
+        "explain": "\"Garab\" = Tree, medicine.",
+        "explainFr": "« Garab » = Arbre, remède."
+      },
+      {
+        "id": "wo-k2c7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Ku laaj du réer\" mean?",
+        "questionFr": "Que veut dire « Ku laaj du réer » ?",
+        "correctAnswer": "Whoever asks does not get lost",
+        "options": [
+          "Whoever asks does not get lost",
+          "Road, way",
+          "To ask",
+          "Does not get lost"
+        ],
+        "correctAnswerFr": "Qui demande ne se perd pas",
+        "optionsFr": [
+          "Qui demande ne se perd pas",
+          "Route, chemin",
+          "Demander",
+          "Ne se perd pas"
+        ],
+        "explain": "\"Ku laaj du réer\" = Whoever asks does not get lost.",
+        "explainFr": "« Ku laaj du réer » = Qui demande ne se perd pas."
+      },
+      {
+        "id": "wo-k2c7-m3",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye says: \"Toogal, déglul.\"",
+        "questionFr": "Fais ce que dit Maam Ndiaye : « Toogal, déglul. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit and listen.",
+        "explainFr": "Assieds-toi et écoute.",
+        "act": {
+          "scene": "obi",
+          "line": "Toogal, déglul.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k2c7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Whoever, one who\" in Wolof?",
+        "questionFr": "Comment dit-on « Celui qui » en wolof ?",
+        "correctAnswer": "Ku",
+        "options": [
+          "Ku laaj du réer",
+          "Du réer",
+          "Ku",
+          "Laaj"
+        ],
+        "explain": "\"Ku\" = Whoever, one who.",
+        "explainFr": "« Ku » = Celui qui."
+      },
+      {
+        "id": "wo-k2c7-m5",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye says: \"Indil ndox.\"",
+        "questionFr": "Fais ce que dit Maam Ndiaye : « Indil ndox. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Talking makes the elder thirsty.",
+        "explainFr": "Parler donne soif à l'ancien.",
+        "act": {
+          "scene": "obi",
+          "line": "Indil ndox.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k2c7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Together, go along with\" in Wolof?",
+        "questionFr": "Comment dit-on « Ensemble, accompagner » en wolof ?",
+        "correctAnswer": "Ànd",
+        "options": [
+          "Ànd",
+          "Liggéey",
+          "Tàccu",
+          "Doole"
+        ],
+        "explain": "\"Ànd\" = Together, go along with.",
+        "explainFr": "« Ànd » = Ensemble, accompagner."
+      },
+      {
+        "id": "wo-k2c7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Naay\" mean?",
+        "questionFr": "Que veut dire « Naay » ?",
+        "correctAnswer": "The bush",
+        "options": [
+          "The bush",
+          "Slowly, slowly catches the monkey in the bush",
+          "Monkey",
+          "A person is the remedy of a person"
+        ],
+        "correctAnswerFr": "La brousse",
+        "optionsFr": [
+          "La brousse",
+          "Doucement, doucement, on attrape le singe dans la brousse",
+          "Singe",
+          "L'homme est le remède de l'homme"
+        ],
+        "explain": "\"Naay\" = The bush.",
+        "explainFr": "« Naay » = La brousse."
+      },
+      {
+        "id": "wo-k2c7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Muñal\" mean?",
+        "questionFr": "Que veut dire « Muñal » ?",
+        "correctAnswer": "Be patient",
+        "options": [
+          "The bush",
+          "Be patient",
+          "Monkey",
+          "Slowly, slowly catches the monkey in the bush"
+        ],
+        "correctAnswerFr": "Sois patient",
+        "optionsFr": [
+          "La brousse",
+          "Sois patient",
+          "Singe",
+          "Doucement, doucement, on attrape le singe dans la brousse"
+        ],
+        "explain": "\"Muñal\" = Be patient.",
+        "explainFr": "« Muñal » = Sois patient."
+      },
+      {
+        "id": "wo-k2c7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Slowly, slowly catches the monkey in the bush\" in Wolof?",
+        "questionFr": "Comment dit-on « Doucement, doucement, on attrape le singe dans la brousse » en wolof ?",
+        "correctAnswer": "Ndànk ndànk mooy japp golo ci naay",
+        "options": [
+          "Nit nittay garabam",
+          "Ndànk ndànk mooy japp golo ci naay",
+          "Muñal",
+          "Golo"
+        ],
+        "explain": "\"Japp\" = catch, \"naay\" = the bush. Go quietly and patiently and you catch even the clever monkey.",
+        "explainFr": "« Japp » = attraper, « naay » = la brousse. Va doucement et patiemment, et tu attrapes même le singe malin."
+      },
+      {
+        "id": "wo-k2c7-m10",
+        "type": "type-answer",
+        "question": "Type \"To ask\" in Wolof",
+        "questionFr": "Écris « Demander » en wolof",
+        "correctAnswer": "Laaj",
+        "explain": "\"Laaj\" = To ask.",
+        "explainFr": "« Laaj » = Demander."
+      },
+      {
+        "id": "wo-k2c7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Xel\" mean?",
+        "questionFr": "Que veut dire « Xel » ?",
+        "correctAnswer": "Mind, wisdom",
+        "options": [
+          "Listen",
+          "The ancestors",
+          "Mind, wisdom",
+          "The words of the elders"
+        ],
+        "correctAnswerFr": "Esprit, sagesse",
+        "optionsFr": [
+          "Écoute",
+          "Les ancêtres",
+          "Esprit, sagesse",
+          "La parole des anciens"
+        ],
+        "explain": "\"Xel\" = Mind, wisdom.",
+        "explainFr": "« Xel » = Esprit, sagesse."
+      },
+      {
+        "id": "wo-k2c7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Ànd\" mean?",
+        "questionFr": "Que veut dire « Ànd » ?",
+        "correctAnswer": "Together, go along with",
+        "options": [
+          "Strength",
+          "Together, go along with",
+          "To clap",
+          "One hand cannot clap"
+        ],
+        "correctAnswerFr": "Ensemble, accompagner",
+        "optionsFr": [
+          "Force",
+          "Ensemble, accompagner",
+          "Applaudir",
+          "Une seule main ne peut pas applaudir"
+        ],
+        "explain": "\"Ànd\" = Together, go along with.",
+        "explainFr": "« Ànd » = Ensemble, accompagner."
+      },
+      {
+        "id": "wo-k2c7-m13",
+        "type": "type-answer",
+        "question": "Type \"Together, go along with\" in Wolof",
+        "questionFr": "Écris « Ensemble, accompagner » en wolof",
+        "correctAnswer": "Ànd",
+        "explain": "\"Ànd\" = Together, go along with.",
+        "explainFr": "« Ànd » = Ensemble, accompagner."
+      },
+      {
+        "id": "wo-k2c7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"The ancestors\" in Wolof?",
+        "questionFr": "Comment dit-on « Les ancêtres » en wolof ?",
+        "correctAnswer": "Maam yi",
+        "options": [
+          "Mag ñi",
+          "Maam yi",
+          "Déglul",
+          "Waxi mag"
+        ],
+        "explain": "\"Maam\" = grandparent; \"maam yi\" = the grandparents, the ancestors.",
+        "explainFr": "« Maam » = grand-parent ; « maam yi » = les grands-parents, les ancêtres."
+      },
+      {
+        "id": "wo-k2c7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Waxi mag\" mean?",
+        "questionFr": "Que veut dire « Waxi mag » ?",
+        "correctAnswer": "The words of the elders",
+        "options": [
+          "The elders",
+          "A proverb, saying",
+          "The words of the elders",
+          "The ancestors"
+        ],
+        "correctAnswerFr": "La parole des anciens",
+        "optionsFr": [
+          "Les anciens",
+          "Un proverbe",
+          "La parole des anciens",
+          "Les ancêtres"
+        ],
+        "explain": "\"Waxi mag\" = The words of the elders.",
+        "explainFr": "« Waxi mag » = La parole des anciens."
+      },
+      {
+        "id": "wo-k2c7-m16",
+        "type": "type-answer",
+        "question": "Type \"To clap\" in Wolof",
+        "questionFr": "Écris « Applaudir » en wolof",
+        "correctAnswer": "Tàccu",
+        "explain": "\"Tàccu\" = To clap.",
+        "explainFr": "« Tàccu » = Applaudir."
+      },
+      {
+        "id": "wo-k2c7-m17",
+        "type": "type-answer",
+        "question": "Type \"Road, way\" in Wolof",
+        "questionFr": "Écris « Route, chemin » en wolof",
+        "correctAnswer": "Yoon",
+        "explain": "\"Yoon\" = Road, way.",
+        "explainFr": "« Yoon » = Route, chemin."
+      },
+      {
+        "id": "wo-k2c7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Déglul\" mean?",
+        "questionFr": "Que veut dire « Déglul » ?",
+        "correctAnswer": "Listen",
+        "options": [
+          "The ancestors",
+          "The elders",
+          "A proverb, saying",
+          "Listen"
+        ],
+        "correctAnswerFr": "Écoute",
+        "optionsFr": [
+          "Les ancêtres",
+          "Les anciens",
+          "Un proverbe",
+          "Écoute"
+        ],
+        "explain": "\"Déglul\" = Listen.",
+        "explainFr": "« Déglul » = Écoute."
+      },
+      {
+        "id": "wo-k2c7-q20",
+        "type": "multiple-choice",
+        "question": "Maam: \"Am nga xel!\" What does he say?",
+        "questionFr": "Maam : « Am nga xel ! » Que dit-il ?",
+        "correctAnswer": "You have wisdom!",
+        "options": [
+          "You have wisdom!",
+          "You are late!",
+          "You are a monkey!",
+          "You forgot!"
+        ],
+        "correctAnswerFr": "Tu as de la sagesse !",
+        "optionsFr": [
+          "Tu as de la sagesse !",
+          "Tu es en retard !",
+          "Tu es un singe !",
+          "Tu as oublié !"
+        ],
+        "explain": "\"Am nga\" = you have, \"xel\" = mind, wisdom.",
+        "explainFr": "« Am nga » = tu as, « xel » = esprit, sagesse.",
+        "talk": {
+          "who": "elder",
+          "line": "Am nga xel, sama doom!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-2
   // <<< new course end
   // Stage 1, Mission 1: Basic Greetings
   {

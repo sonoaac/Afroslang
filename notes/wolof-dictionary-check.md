@@ -8,3 +8,8 @@ scratchpad wodict.py (the spec JSON of each stage). Words not found go to native
 | Stage | Found | Not found (and why) |
 |---|---|---|
 | 1 Sunu gox | 119 of 126 | jëlal, tëjal, jógal, suufu, fanaanuma, noppalul = command / negative / possessive endings on roots that ARE in the texts (jël, tëj, jóg, suuf, fanaan, noppalu); alxamdulilaa = the Arabic "praise God", in everyday use, native review |
+
+## Stage 2 (12/15): 80 of 88 found
+Not found as written, all endings on found roots: ñëwaat (ñëw + -aat again), jëlal / feccal / jógal (imperative -al on jël, fecc, jóg),
+waxi (wax + -i "words of"), nittay (nit + -u + -ay), garabam (garab + -am "his"). Arabic loan bismillaay: native review.
+Proverbs (Benn loxo du tàccu, Ku laaj du réer, Ndànk ndànk mooy japp golo ci naay, Nit nittay garabam): every word found; the wording needs a native speaker.
