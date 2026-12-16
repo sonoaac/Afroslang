@@ -39,6 +39,11 @@ export function LandingPage({ hasStarted, onContinue, onSelectLanguage, userProg
     </div>
     {/* 12/16: the page scrolls on past the map into the logo scroll (no text over the map) */}
     <LogoScroll />
+    {/* under the animation, plain text (12/16 user) */}
+    <div className="lp-tagline">
+      <h1>Explore · Learn · <span className="lp-nowrap">Speak <b>Africa!</b></span></h1>
+      <p>One continent. Many voices.</p>
+    </div>
     </>
   );
 }

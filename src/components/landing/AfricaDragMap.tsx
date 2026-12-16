@@ -415,10 +415,7 @@ export function AfricaDragMap({ onSelectLanguage, userProgressMap = {} }: Props)
         </div>
       </div>
 
-      <div className={`adm-title${hint ? '' : ' adm-title--away'}`}>
-        <h1>Explore · Learn · Speak <b>Africa!</b></h1>
-        <p>One continent. Many voices.</p>
-      </div>
+      {/* 12/16 user: the tagline moved under the logo animation (LandingPage), as plain text */}
 
       {!far && (
         <button className="adm-back" onClick={showAll}>← All of Africa</button>
