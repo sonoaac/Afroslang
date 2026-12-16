@@ -20,8 +20,9 @@ export function LandingPage({ hasStarted, onContinue, onSelectLanguage, userProg
       <header className="lp-header">
         <div className="lp-header-left">
           <img src="/logo_glass.webp" className="lp-logo" alt="" />
-          <span className="lp-brand">
-            54<em>LING</em>
+          <span className="lp-brand" aria-label="54ling">
+            <span className="lp-brand-54" aria-hidden="true">54</span>
+            <em className="lp-brand-ling" aria-hidden="true">LING</em>
           </span>
         </div>
         <div className="lp-header-right">
