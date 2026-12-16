@@ -23,3 +23,23 @@ Larajasse's "dhawow", "bidih" and "korrah" count as hits. It also reports which 
 - Found in old spelling only (the modern sources are short): salaam, dhawoow, shid, dami, leexo, agtiisa, tagay, taqaannaa,
   eedo, tagayaa, hodan.
 - Every line still needs native review (especially the focus words baa / ayaa / waa and the verb endings).
+
+## Stage 2 (so2.json: 129 words, 48 phrases)
+- Found: 103 of 129 (91 also in the modern texts).
+- **Proverbs:** the downloaded sources hold none, and Kapchits' proverb dictionaries on archive.org are lending-only. So the four proverbs
+  were taken from the Somali Wikipedia page **Maahmaah** (so.wikipedia.org/wiki/Maahmaah), a list written by Somali speakers:
+  - Far keliya fool ma dhaqdo
+  - Nimaan dhul marin dhaayo la'
+  - Qunyar socde qodaxi ma mudo
+  - Aqoon la'aan waa iftiin la'aan
+  - Kor waayeel waa wada indho (used in a tip)
+
+  The English meanings are word-by-word from Larajasse: far, fool, dhaq, dhul, dhaayo, qunyar, mud, aqoon, iftiin, and "hodah" = thorn.
+  The Times of Israel essays by Mohamed Osman give the same reading of "Far keliya…" (one finger cannot wash a face).
+- Not found as written. All of these are inflected forms whose roots are found:
+  - qaldamay (qalad), dhaawacmay (dhaawac), welwelin (welwel), gaajaysanahay (gaajo), harraadsanahay (harraad),
+    lumtay (lum), ooynaysaa (ooy), dhaqdo (dhaq)
+  - maahmaahda / -dan / -yada (maahmaah = "mahmah" in Larajasse), koobkan (koob), murtidii (murti), weydiisay (weydii),
+    shaqayno (shaqo; the modern texts have shaqaysto, shaqeeyaan)
+  - wadajir (wada + jir)
+- Martisoor (hospitality) and Bismillaah are not in the old dictionaries. Martisoor = marti (guest) + soor (food); native check needed.
