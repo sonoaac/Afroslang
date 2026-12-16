@@ -508,6 +508,16 @@ export const WOLOF_WORDS: Record<string, WolofWord> = {
   'nu':         { mean: 'us', meanFr: 'nous', say: 'noo' },
   'nettali':    { mean: 'tell, recount', meanFr: 'raconter', say: 'net-TA-lee' },
   'waatal':     { mean: 'repeat, again', meanFr: 'répète, encore', say: 'WAA-tal' },
+  // ── wolof dishes 12/16. NEEDS native review. ──
+  'tamaate':    { mean: 'tomato', meanFr: 'tomate', say: 'ta-MAA-teh' },
+  'gerte':      { mean: 'groundnut', meanFr: 'arachide', say: 'GER-teh' },
+  'limon':      { mean: 'lime, lemon', meanFr: 'citron', say: 'lee-MON' },
+  'dugub':      { mean: 'millet', meanFr: 'mil', say: 'DOO-goob' },
+  'muural':     { mean: 'cover', meanFr: 'couvre', say: 'MOO-ral' },
+  'pombiteer':  { mean: 'potato', meanFr: 'pomme de terre', say: 'pom-bee-TEHR' },
+  'soow':       { mean: 'curdled milk', meanFr: 'lait caillé', say: 'sohw' },
+  'laax':       { mean: 'millet porridge', meanFr: 'bouillie de mil', say: 'laakh' },
+  'jox':        { mean: 'give', meanFr: 'donner', say: 'jokh' },
 }
 
 export interface WolofPhrase { mean: string; meanFr: string; lit?: string; litFr?: string }
@@ -725,6 +735,14 @@ export const WOLOF_PHRASES: Record<string, WolofPhrase> = {
   'Ba noppi':          { mean: 'Then, after that', meanFr: 'Ensuite', lit: 'until finished', litFr: "jusqu'à fini" },
   'Xam nga léeb':      { mean: 'You know how to tell tales', meanFr: 'Tu sais raconter', lit: 'you know tale', litFr: 'tu sais le conte' },
   'Xarañ ci wolof':    { mean: 'Expert in Wolof', meanFr: 'Expert du wolof', lit: 'skilled in Wolof', litFr: 'habile en wolof' },
+  // wolof dishes 12/16, NEEDS native review
+  'Muural cin li':     { mean: 'Cover the pot', meanFr: 'Couvre la marmite', lit: 'cover pot the', litFr: 'couvre marmite la' },
+  'Xaar tuuti':        { mean: 'Wait a little', meanFr: 'Attends un peu', lit: 'wait little', litFr: 'attends peu' },
+  'Ñor na':            { mean: 'It is cooked', meanFr: "C'est cuit", lit: 'cooked it-is', litFr: "cuit c'est" },
+  'Jëlal ndab':        { mean: 'Take a plate', meanFr: 'Prends une assiette', lit: 'take plate', litFr: 'prends assiette' },
+  'Jox ma ndab li':    { mean: 'Give me the plate', meanFr: "Donne-moi l'assiette", lit: 'give me plate the', litFr: 'donne-moi assiette la' },
+  'Yëngal ko':         { mean: 'Stir it', meanFr: 'Remue-le', lit: 'stir it', litFr: 'remue le' },
+  'Yàssa ginaar':      { mean: 'Chicken yassa', meanFr: 'Yassa au poulet', lit: 'yassa of chicken', litFr: 'yassa de poulet' },
 }
 
 /** Words with more than one meaning: the other meaning must never be offered as a WRONG option. */
