@@ -57,3 +57,28 @@ Larajasse's "dhawow", "bidih" and "korrah" count as hits. It also reports which 
   - boorsadaada, sabuuradda, buugaagtiinna, saxamada, qalinkaaga, nasashada, dhalashadayda, tirinta / tirodan (tiri),
     dhammaanteen (dhammaan), bislaatay (Larajasse "bisishahai" = ripe)
 - macallimad (woman teacher) = macallin + -ad, the usual feminine ending; native check needed.
+
+## Stage 4 (so4.json: 113 words, 30 phrases)
+- Found: 93 of 113 (82 also in the modern texts). Every word not found is an inflected form of a root that was found:
+  - rootiga, ukunta, koobka, shaatiga, boorsadayda, maraqu and similar
+  - caawisay (caawi), iibsanayaa / iibisaa (iibso / iibi), sharxi (sharax, in the novel)
+- Changed after the check:
+  - seller "iibiye" (not found) -> **baayacmushtar**. Larajasse has "Merchant, n., baya mushtari".
+- Colours: cas, cad, madow, jaalle, cagaar, buluug.
+- Cloth stall: maro, shaati, koofiyad, kabo, masar. All found.
+- Change (money back) = haraa: Larajasse "hara", old spelling.
+
+## Stage 5 (so5.json: 123 words, 32 phrases)
+- Found: 109 of 123 (86 also in the modern texts).
+- Not found as written. These are inflected forms of found roots, or place names:
+  - shaatigan, ishaada, sankaaga, dhegtaada, gacantaada, lugtaada
+  - xanuunaya / xanuunayaa (xanuun); dawadan (dawo); boosteejada (boosteejo); lumtay (lun)
+  - isbitaal: the texts have **isbitaalka** (the hospital)
+  - Baydhabo (a town)
+- Changed before writing, because these words were not found:
+  - customer "macmiil" -> **mushtari** (Larajasse "baya mushtari")
+  - "Allaha ku caafiyo" -> **Ilaahay caafimaad ha ku siiyo** (caafimaad = health, in Larajasse as "afimad")
+  - "dhaqso" -> **degdeg**
+  - "booqo" -> **i soo arag**
+- Days: Isniin, Talaado, Arbaca (Larajasse "arbaha"), Khamiis, Jimce, Sabti, Axad.
+- Sick = buka (Larajasse "ill, a., ... (sick) buka").
