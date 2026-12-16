@@ -2,7 +2,10 @@
 # drawn bird sticker (art/ui_renders/logo_sticker.png) on the front under "54", animated: the bissap level drops as it
 # runs up the bendy straw, pours into "ling", and "ling" fills bissap red from the bottom up. "54" and "ling" keep the
 # look of logo_carton.py (the last frame = the still logo). For the APK / site loading screen.
-#   blender -b -P art/blender/logo_carton_anim.py -- <frames_dir> [width=640] [frames=72]
+#   blender -b -P art/blender/logo_carton_anim.py -- <frames_dir> [width=640] [frames=72] [pour|spin] [spin_frames=28] [label.json]
+# pour = the pour (frames f_0001..), spin = after the pour, the empty carton turns round to its back, where the
+# INGREDIENTS label is (art/blender/carton_label.py; one-sided, so from the front it can't be seen through the glass);
+# spin frames are f_<NF+1>.. and label.json gets the label's box in the last frame (shares of the picture) for the zoom.
 # Frames are transparent PNGs; art/blender/frames_to_webp.py packs them into one looping animated WebP.
 import bpy, os, sys, math
 from mathutils import Vector
@@ -12,6 +15,9 @@ args = sys.argv[sys.argv.index('--') + 1:]
 OUTD = os.path.abspath(args[0])
 WIDTH = int(args[1]) if len(args) > 1 else 640
 NF = int(args[2]) if len(args) > 2 else 72
+MODE = args[3] if len(args) > 3 else 'pour'
+NS = int(args[4]) if len(args) > 4 else 28
+LABEL_JSON = args[5] if len(args) > 5 else ''
 os.makedirs(OUTD, exist_ok=True)
 
 # logo_carton.py's builders without its main(): carton, text, tube, smooth, lean, colours
@@ -102,11 +108,11 @@ def flow(points, r, m, name):
     return o                      # not in ui.PARTS: frame() only handles meshes
 
 
-def sticker(c, w, rot=0.0):
-    """The drawn bird logo as a die-cut sticker on the carton front (facing -y)."""
-    img = bpy.data.images.load(os.path.join(HERE, '..', 'ui_renders', 'logo_sticker.png'))
+def sticker(c, w, rot=0.0, file='logo_sticker.png', back=False):
+    """A picture stuck on the carton: the bird sticker on the front (facing -y), or the label on the back (+y)."""
+    img = bpy.data.images.load(os.path.join(HERE, '..', 'ui_renders', file))
     h = w * img.size[1] / img.size[0]
-    bpy.ops.mesh.primitive_plane_add(size=1, location=c, rotation=(math.pi / 2, rot, 0))
+    bpy.ops.mesh.primitive_plane_add(size=1, location=c, rotation=(math.pi / 2, rot, math.pi if back else 0))
     o = bpy.context.object
     o.scale = (w, h, 1)
     bpy.ops.object.transform_apply(scale=True)
@@ -122,6 +128,7 @@ def sticker(c, w, rot=0.0):
         m.surface_render_method = 'BLENDED'
     except AttributeError:
         m.blend_method = 'BLEND'
+    m.use_backface_culling = True
     o.data.materials.append(m)
     ui.PARTS.append(o)
     return o
@@ -163,6 +170,7 @@ def main():
     # "54" higher on the front, the bird sticker under it (texts keep their look)
     text('54', 0.78, (base.x - 0.37, base.y - 0.33, 1.02), mat(INK54, 0.45), extrude=0.03, outline=0.018, name='Print_54')
     sticker(Vector((base.x, base.y - d / 2 - 0.02, 0.55)), 0.7)
+    label = sticker(Vector((base.x, base.y + d / 2 + 0.02, 0.95)), 0.74, file='carton_label.png', back=True)
     carton_parts = ui.PARTS[n0:]
     lean(carton_parts, Vector((base.x, 0, 0)), TILT)
     bpy.context.view_layer.update()
@@ -193,11 +201,13 @@ def main():
     tip = Vector((ltop.x, 0, up.z + 0.05))
     over = Vector(((elbow.x + tip.x) / 2, 0, up.z + 0.32))
     path = [hole - lean_dir * 0.12, up, elbow, over, tip]
+    n1 = len(ui.PARTS)
     G['tube'](path, 0.045, glass_mat('Straw', STRAW, 0.45, 0.15), 'Straw', outline=0.02)
     for k in range(4):                                                              # the ribs of the bendy elbow
         p = up.lerp(elbow, 0.1 + k * 0.27)
         rib = add('torus', loc=tuple(p), rot=(0, math.radians(-25), 0), major_radius=0.052, minor_radius=0.012, major_segments=16, minor_segments=6)
         finish(rib, glass_mat('Rib', STRAW, 0.55, 0.15), outline=0.01)
+    straw_parts = ui.PARTS[n1:]
     red = mat(BISSAP, 0.4)
     inside = flow(path, 0.03, red, 'StrawBissap')
     pour = flow([tip + Vector((0, 0, -0.02)), tip.lerp(ltop, 0.5), ltop + Vector((0, 0, 0.02))], 0.036, red, 'Pour')
@@ -226,9 +236,39 @@ def main():
     cam.data.ortho_scale = span
     cam.data.shift_x = (max(xs) + min(xs)) / 2 / span
     cam.data.shift_y = (max(ys) + min(ys)) / 2 / span
+    if MODE == 'spin':
+        # the empty carton (straw and all) turns half round on its own spot; "ling" stays
+        bpy.context.view_layer.update()
+        c = sum((o.matrix_world.translation for o in carton_parts if o.name.startswith('Juice_Carton')), Vector())
+        piv = bpy.data.objects.new('SpinPivot', None)
+        sc.collection.objects.link(piv)
+        piv.location = (c.x, c.y, 0)
+        bpy.context.view_layer.update()
+        sc.frame_set(NF)                        # freeze everything at the end of the pour, then hang it on the pivot
+        for o in carton_parts + straw_parts + [inside]:
+            mw = o.matrix_world.copy()
+            if o.animation_data:
+                o.animation_data_clear()
+            o.parent = piv
+            o.matrix_world = mw
+        for f, a in ((NF, 0.0), (NF + NS, math.pi)):
+            piv.rotation_euler = (0, 0, a); piv.keyframe_insert('rotation_euler', frame=f, index=2)
+        for fc in (piv.animation_data.action.fcurves if hasattr(piv.animation_data.action, 'fcurves') else []):
+            for kp in fc.keyframe_points:
+                kp.interpolation = 'SINE'; kp.easing = 'EASE_IN_OUT'
+        sc.frame_start, sc.frame_end = NF + 1, NF + NS
+        if LABEL_JSON:
+            import json
+            from bpy_extras.object_utils import world_to_camera_view
+            sc.frame_set(NF + NS)
+            pts = [world_to_camera_view(sc, cam, label.matrix_world @ v.co) for v in label.data.vertices]
+            xs, ys = [p.x for p in pts], [1 - p.y for p in pts]
+            json.dump({'pour': NF, 'spin': NS, 'label': {'x': min(xs), 'y': min(ys), 'w': max(xs) - min(xs), 'h': max(ys) - min(ys)}},
+                      open(LABEL_JSON, 'w'), indent=1)
+            print('label', LABEL_JSON)
     sc.render.filepath = os.path.join(OUTD, 'f_')
     bpy.ops.render.render(animation=True)
-    print('frames', OUTD, NF)
+    print('frames', OUTD, MODE, sc.frame_start, sc.frame_end)
 
 
 main()
