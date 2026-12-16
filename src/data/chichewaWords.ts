@@ -604,6 +604,16 @@ export const CHICHEWA_WORDS: Record<string, ChichewaWord> = {
   'kachiwiri':  { mean: 'again', meanFr: 'encore', say: 'ka-chi-WEE-ri' },
   'anachita':   { mean: 'he, she did', meanFr: 'il a fait', say: 'a-na-CHEE-ta' },
   'kunena':     { mean: 'to tell, to say', meanFr: 'dire, raconter', say: 'ku-NE-na' },
+  // ── Cooking with Amayi (dishes_ny.ts, 12/15). NEEDS native review. ──
+  'ufa':        { mean: 'maize flour', meanFr: 'farine de maïs', say: 'OO-fa' },
+  'mpiru':      { mean: 'mustard greens', meanFr: 'feuilles de moutarde', say: 'm-PEE-ru' },
+  'anyezi':     { mean: 'onion', meanFr: 'oignon', say: 'a-NYE-zi' },
+  'phwetekere': { mean: 'tomato', meanFr: 'tomate', say: 'phwe-te-KE-re' },
+  'phimba':     { mean: 'cover', meanFr: 'couvre', say: 'PHEE-mba' },
+  'dikira':     { mean: 'wait', meanFr: 'attends', say: 'di-KEE-ra' },
+  'chikupsa':   { mean: 'it is cooking', meanFr: 'ça cuit', say: 'chi-KOO-psa' },
+  'wotendera':  { mean: 'cooked with groundnut flour', meanFr: "à la farine d'arachide", say: 'wo-te-NDE-ra' },
+  'nkhwani':    { mean: 'pumpkin leaves', meanFr: 'feuilles de courge', say: 'n-KHWA-ni' },
 }
 
 export interface ChichewaPhrase { mean: string; meanFr: string; lit?: string; litFr?: string }
@@ -712,6 +722,9 @@ export const CHICHEWA_PHRASES: Record<string, ChichewaPhrase> = {
   'Tsiku lina':        { mean: 'One day', meanFr: 'Un jour', lit: 'day another', litFr: 'jour autre' },
   'Nthano yatha':      { mean: 'The tale is finished', meanFr: 'Le conte est fini', lit: 'tale is-finished', litFr: 'conte est-fini' },
   'Ndi yabwino':       { mean: 'It is good', meanFr: "C'est bien", lit: 'it-is good', litFr: "c'est bien" },
+  // Cooking with Amayi (dishes_ny.ts, 12/15), NEEDS native review
+  'Phimba mphika':     { mean: 'Cover the pot', meanFr: 'Couvre la marmite', lit: 'cover pot', litFr: 'couvre marmite' },
+  'Mpiru wotendera':   { mean: 'Mustard greens in groundnut flour', meanFr: "Feuilles de moutarde à l'arachide", lit: 'mustard-greens cooked-with-nsinjiro', litFr: "moutarde à-l'arachide" },
 }
 
 /** Words with more than one meaning: the other meaning must never be offered as a WRONG option. */
