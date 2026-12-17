@@ -46,7 +46,7 @@ interface LessonScreenProps {
   languageName: string;
   languageId: string;
   userName?: string;
-  onComplete: (xpEarned: number, mistakes: number, extra?: { bestCombo: number; newWords: string[] }) => void;
+  onComplete: (xpEarned: number, mistakes: number, extra?: { bestCombo: number; newWords: string[]; accuracy?: number }) => void;
   onExit: () => void;
   onBackToLanguageSelect: () => void;
 }
@@ -318,7 +318,8 @@ export function LessonScreen({
       const xpPerCorrect = Math.floor(lesson.xpReward / Math.max(totalQuestions, 1));
       const baseXp       = Math.max(correctAnswers * xpPerCorrect, 5);
       const perfectBonus = mistakes === 0 ? 5 : 0;
-      onComplete(baseXp + perfectBonus + comboXp + liveXp.current, mistakes, { bestCombo, newWords: newWordsRef.current });
+      const accuracy = Math.max(0, Math.min(1, (totalQuestions - mistakes) / Math.max(totalQuestions, 1)));   // right the first time
+      onComplete(baseXp + perfectBonus + comboXp + liveXp.current, mistakes, { bestCombo, newWords: newWordsRef.current, accuracy });
     }
   };
 
