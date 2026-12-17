@@ -56,9 +56,6 @@ function minWidth(vw: number, vh: number) {
   return Math.min(vw, vh / ASPECT);
 }
 
-/** A phone or tablet: one finger scrolls the page, two fingers move the map. */
-const COARSE = typeof window !== 'undefined' && window.matchMedia('(pointer: coarse)').matches;
-
 export function AfricaDragMap({ onSelectLanguage, userProgressMap = {} }: Props) {
   const viewRef = useRef<HTMLDivElement>(null);
   const layerRef = useRef<HTMLDivElement>(null);
@@ -66,7 +63,6 @@ export function AfricaDragMap({ onSelectLanguage, userProgressMap = {} }: Props)
   const wRef = useRef(mapW);                // live width for handlers (state lags a render)
   const [picked, setPicked] = useState<string | null>(null);
   const [country, setCountry] = useState<string | null>(null);
-  const [hint, setHint] = useState(true);
   // Names / Flags switch (12/15): the countries view shows each country's flag instead of its name
   const [flags, setFlags] = useState(() => localStorage.getItem('afroslang_map_flags') !== '0');   // flags by default (user 12/15)
   // "Click a flag to learn" typed out above the map until the first country tap (12/15, user)
@@ -120,7 +116,6 @@ export function AfricaDragMap({ onSelectLanguage, userProgressMap = {} }: Props)
     if (l) { l.style.width = `${nw}px`; l.style.height = `${nw * ASPECT}px`; }
     apply();
     setMapW(nw);
-    setHint(false);
   };
   /** Animate to width w with the map point (sx, sy) (shares of the picture) at view spot (ax, ay). */
   const flyTo = (w: number, sx: number, sy: number, ax = 0.5, ay = 0.5, ms = 650) => {
@@ -150,7 +145,7 @@ export function AfricaDragMap({ onSelectLanguage, userProgressMap = {} }: Props)
   const pickCountry = (iso: string) => {
     const c = LAYOUT.countries[iso];
     if (!c) return;
-    setCountry(iso); setPicked(null); setHint(false); setTapped(true);
+    setCountry(iso); setPicked(null); setTapped(true);
     const { vw, vh } = viewSize();
     const [x0, y0, x1, y1] = c.box;
     const fit = Math.min((vw * 0.7) / Math.max(0.01, x1 - x0), (vh * 0.6) / (Math.max(0.01, y1 - y0) * ASPECT));
@@ -255,7 +250,6 @@ export function AfricaDragMap({ onSelectLanguage, userProgressMap = {} }: Props)
       d.moved = true;
       if (e.pointerType === 'mouse') viewRef.current?.setPointerCapture(e.pointerId);
       if (e.pointerType !== 'mouse') return;     // a finger: the page scrolls (touch-action pan-y), the map stays
-      setHint(false);
     }
     if (!d.moved || e.pointerType !== 'mouse') return;
     const now = performance.now(), dt = Math.max(1, now - d.t);
@@ -314,7 +308,7 @@ export function AfricaDragMap({ onSelectLanguage, userProgressMap = {} }: Props)
   };
 
   const pickVillage = (id: string) => {
-    setPicked(id); setCountry(null); setHint(false);
+    setPicked(id); setCountry(null);
     const v = viewRef.current, s = LAYOUT.villages[id];
     if (!v || !s) return;
     // Glide the village into view, a little above centre so the card fits below.
@@ -431,7 +425,6 @@ export function AfricaDragMap({ onSelectLanguage, userProgressMap = {} }: Props)
         <button onClick={() => zoomBy(1 / 1.5)} disabled={atMin} aria-label="Zoom out">−</button>
       </div>
 
-      {hint && <div className="adm-hint">{COARSE ? (far ? 'Tap a country · two fingers move the map' : 'Two fingers move the map · tap a village') : (far ? 'Tap a country · drag the map' : 'Drag the map · tap a village')}</div>}
 
       {country && !lang && (
         <div className="adm-card" role="dialog" aria-label={countryName(country)}>

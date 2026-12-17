@@ -85,22 +85,6 @@
 
 /* Title over the sea, top left */
 
-.adm-hint {
-  position: absolute;
-  left: 50%;
-  bottom: 18px;
-  transform: translateX(-50%);
-  padding: 8px 16px;
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.92);
-  color: #9c105c;
-  font-weight: 700;
-  font-size: 14px;
-  white-space: nowrap;
-  pointer-events: none;
-  animation: adm-bob 1.6s ease-in-out infinite;
-  z-index: 2;
-}
 @keyframes adm-bob { 50% { transform: translate(-50%, -5px); } }
 
 /* Language card */
