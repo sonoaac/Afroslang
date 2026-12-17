@@ -358,8 +358,9 @@ function withTalkDress(queue: EnrichedExercise[], seed: number, languageId: stri
 }
 const SAY_RE = /^How do you say ["“](.+?)["”]/;
 export const talkLangs = TALK_LANGS;
-/** 12/17 user: Igbo first, then every language (add each one here once it is checked) */
-export const VISUAL_LANGS = new Set(['igbo']);
+/** 12/17 user: Igbo first, then "same scenes for all languages": every language with a world + pack (talk dressing,
+ *  recap taps, find / time / who scenes, lesson 1's own scenes). Mooré, Amharic, Arabic, Berber have no world yet. */
+export const VISUAL_LANGS = TALK_LANGS;
 
 // ── Step modes (12/17 user: "grouping questions so they know I'm replying or I'm translating") ────────────────
 // reply   = someone talks to you and you answer them in the language

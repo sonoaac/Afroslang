@@ -161,7 +161,7 @@ export function LessonScreen({
     const story = q.some(ex => (ex.talk && !ex.dressed) || ex.scene || ex.place || ex.act);
     // 12/17: bring back earlier tap steps until the lesson is 30 %+ tap-it-in-the-scene (lessonRecap.ts)
     const course = getStagesForLanguage(languageId as Parameters<typeof getStagesForLanguage>[0]).flatMap(st => st.lessons);
-    if (VISUAL_LANGS.has(languageId)) placeOwnScenes(q, lesson.id);
+    if (VISUAL_LANGS.has(languageId)) placeOwnScenes(q, lesson.id, (packOf(languageId) ?? IGBO_PACK).cast);
     placeRecaps(q, recapTaps(languageId, lesson.id, course, q, liveSteps.length, lessonSeed), lessonSeed);
     // insert from the back so earlier positions stay right; each goes somewhere after its word (dev: after = -1 = first)
     [...liveSteps].sort((a, b) => b.after - a.after).forEach(({ ex, after }) => {

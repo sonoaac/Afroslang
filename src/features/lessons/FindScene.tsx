@@ -4,7 +4,7 @@
 import { useEffect, useState } from 'react';
 import type { EnrichedExercise } from './lessonUtils';
 import { useLangPack } from '../langpack/langPack';
-import { TIMES, findLabel } from './sceneFind';
+import { findLabel } from './sceneFind';
 import './FindScene.css';
 
 interface Props { exercise: EnrichedExercise; english: boolean; answered: boolean; correct: boolean; onPick: (label: string) => void }
@@ -66,7 +66,7 @@ export function FindScene({ exercise, english, answered, correct, onPick }: Prop
             <button key={k} type="button" className={`fs-time${state(k)}`} onClick={() => tap(k)} disabled={answered}
               aria-label={answered ? findLabel('time', k, english) : (english ? 'a time of day' : 'un moment de la journée')}>
               <img src={`${pack.art}/time/${k}.webp`} alt="" draggable={false} />
-              {answered && <span className="fs-tag">{findLabel('time', k, english)} · {TIMES[k].word}</span>}
+              {answered && <span className="fs-tag">{findLabel('time', k, english)}{f.words?.[k] ? ` · ${f.words[k]}` : ''}</span>}
             </button>
           ))}
         </div>
