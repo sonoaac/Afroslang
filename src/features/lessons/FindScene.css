@@ -44,3 +44,19 @@
 @media (max-height: 700px) { .fs-who-head { height: 70px; } .fs-say span { font-size: 1rem; } }
 .fs-ask { margin: 0; text-align: center; font-weight: 800; color: #4a1233; font-size: 0.95rem; }
 @media (max-height: 700px) { .fs-ask { font-size: 0.85rem; } }
+
+/* who: three people standing in a place; the heard line floats at the top */
+.fs-stage--room { background-position: center 55%; }
+.fs-heard {
+  position: absolute; left: 50%; top: 5%; translate: -50% 0; max-width: 90%; display: flex; gap: 6px; align-items: center;
+  padding: 6px 12px; border-radius: 14px; background: #fff; border: 2px solid #4a1233; box-shadow: 0 2px 0 #4a1233;
+  color: #4a1233; font-weight: 800; font-size: 1.05rem; white-space: nowrap;
+}
+.fs-people { position: absolute; left: 4%; right: 4%; bottom: 3%; height: 74%; display: grid; grid-template-columns: repeat(3, 1fr); gap: 3%; }
+.fs-person {
+  position: relative; padding: 0 0 2px; border: 0; border-radius: 14px; cursor: pointer; background: rgba(255, 247, 235, 0.35);
+  display: flex; align-items: flex-end; justify-content: center; transition: transform 0.12s ease;
+}
+.fs-person:not(:disabled):active { transform: scale(0.96); }
+.fs-person img { height: 100%; width: auto; max-width: 100%; object-fit: contain; object-position: bottom; filter: drop-shadow(0 3px 2px rgba(0, 0, 0, 0.3)); user-select: none; }
+@media (max-height: 700px) { .fs-heard { font-size: 0.92rem; } }

@@ -26,8 +26,9 @@ import { LiveCook } from '../live/LiveCook';
 import { getStagesForLanguage } from '../../data/lessons';
 import { TalkCard, nameFrom } from './TalkCard';
 import { recapTaps, placeRecaps } from './lessonRecap';
+import { placeOwnScenes } from './lessonOwnScenes';
 import { FindScene } from './FindScene';
-import { stepMode } from './lessonUtils';
+import { stepMode, VISUAL_LANGS } from './lessonUtils';
 import './LessonPremium.css';
 import { recordAnswer, setLearnerName } from '../game/gameState';
 import { sfxCombo, sfxRight, sfxWrong } from '../game/sfx';
@@ -160,6 +161,7 @@ export function LessonScreen({
     const story = q.some(ex => (ex.talk && !ex.dressed) || ex.scene || ex.place || ex.act);
     // 12/17: bring back earlier tap steps until the lesson is 30 %+ tap-it-in-the-scene (lessonRecap.ts)
     const course = getStagesForLanguage(languageId as Parameters<typeof getStagesForLanguage>[0]).flatMap(st => st.lessons);
+    if (VISUAL_LANGS.has(languageId)) placeOwnScenes(q, lesson.id);
     placeRecaps(q, recapTaps(languageId, lesson.id, course, q, liveSteps.length, lessonSeed), lessonSeed);
     // insert from the back so earlier positions stay right; each goes somewhere after its word (dev: after = -1 = first)
     [...liveSteps].sort((a, b) => b.after - a.after).forEach(({ ex, after }) => {

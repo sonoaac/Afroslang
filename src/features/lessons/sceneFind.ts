@@ -6,8 +6,13 @@
 // "Clear pictures only"), /world/igbo/time/<time>.webp (art/blender/igbo_times.py). Labels show after the answer.
 // Igbo only for now (VISUAL_LANGS); another language needs its words here + its own renders.
 
-export type FindKind = 'find' | 'time';
-export interface FindStep { kind: FindKind; line: string; who: 'woman' | 'ugo' | 'elder'; choices: string[]; bg?: 'yard' | 'stall' }
+export type FindKind = 'find' | 'time' | 'who';
+export interface FindStep {
+  kind: FindKind; line: string; who: 'woman' | 'ugo' | 'elder'; choices: string[];
+  bg?: 'yard' | 'stall' | 'room' | 'class';
+  /** who: 'said' = tap the person who says the line, 'to' = tap the person it is said to (choices = cast roles) */
+  mode?: 'said' | 'to';
+}
 
 interface Thing { word: string; en: string; fr: string; group: 'yard' | 'stall' }
 export const FIND_THINGS: Record<string, Thing> = {
@@ -33,7 +38,8 @@ export const TIMES: Record<string, { word: string; en: string; fr: string }> = {
   night: { word: 'Ka chi foo', en: 'Night', fr: 'Nuit' },
 };
 
-export const findLabel = (kind: FindKind, key: string, en: boolean) => {
+export const findLabel = (kind: FindKind, key: string, en: boolean, cast?: Record<string, string>) => {
+  if (kind === 'who') return cast?.[key] ?? key;
   const t = kind === 'time' ? TIMES[key] : FIND_THINGS[key];
   return t ? (en ? t.en : t.fr) : key;
 };
