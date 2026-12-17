@@ -16146,6 +16146,8007 @@ export const mooreLessons: Lesson[] = [
     ]
   },
   // <<< stage-2
+  // >>> stage-3 (art/lessons/moore_stage3.py)
+  {
+    "id": "mo-k3a-1",
+    "stageId": "moore-stage-3",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Lekolle: at school",
+    "titleFr": "Lekolle : à l'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k3a1-q1",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Yik-y!\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Yik-y! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Class starts: \"Yik-y!\" = stand up (all of you). Tap yourself.",
+        "explainFr": "La classe commence : « Yik-y ! » = levez-vous. Touche-toi.",
+        "act": {
+          "scene": "school",
+          "line": "Yik-y!"
+        }
+      },
+      {
+        "id": "mo-k3a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Karen-saamba\" mean?",
+        "questionFr": "Que veut dire « Karen-saamba » ?",
+        "correctAnswer": "Teacher",
+        "options": [
+          "Bag",
+          "Teacher",
+          "Pupil, student",
+          "Writing board, slate"
+        ],
+        "correctAnswerFr": "Enseignant(e)",
+        "optionsFr": [
+          "Sac",
+          "Enseignant(e)",
+          "Élève",
+          "Ardoise, tableau"
+        ],
+        "explain": "\"Karen-saamba\" = the one who teaches reading: a teacher.",
+        "explainFr": "« Karen-saamba » = celui qui enseigne la lecture : un enseignant."
+      },
+      {
+        "id": "mo-k3a1-q3",
+        "type": "multiple-choice",
+        "question": "The class greets the teacher in the morning. What do they say?",
+        "questionFr": "La classe salue l'enseignant le matin. Que dit-elle ?",
+        "correctAnswer": "Ne y yibeoogo, karen-saamba",
+        "options": [
+          "Ne y yibeoogo, karen-saamba",
+          "Wẽnd na kõ-d bilfu",
+          "Ne y yʋngo",
+          "Ayo"
+        ],
+        "explain": "The class stands and greets together; the teacher answers \"Naaba\" (a man) or \"Ẽyyn\" (a woman).",
+        "explainFr": "La classe se lève et salue ensemble ; l'enseignant répond « Naaba » (un homme) ou « Ẽyyn » (une femme)."
+      },
+      {
+        "id": "mo-k3a1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Karen-biiga\" mean?",
+        "questionFr": "Que veut dire « Karen-biiga » ?",
+        "correctAnswer": "Pupil, student",
+        "options": [
+          "Chalk",
+          "Bag",
+          "School",
+          "Pupil, student"
+        ],
+        "correctAnswerFr": "Élève",
+        "optionsFr": [
+          "Craie",
+          "Sac",
+          "École",
+          "Élève"
+        ],
+        "explain": "\"Karen\" = reading, \"biiga\" = child: a school child.",
+        "explainFr": "« Karen » = lecture, « biiga » = enfant : un écolier."
+      },
+      {
+        "id": "mo-k3a1-q5",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Zĩnd-y.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Zĩnd-y. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Efface le tableau"
+        ],
+        "explain": "\"Zĩnd-y\" = sit down (all of you). Tap your bench.",
+        "explainFr": "« Zĩnd-y » = asseyez-vous. Touche ton banc.",
+        "act": {
+          "scene": "school",
+          "line": "Zĩnd-y.",
+          "start": {
+            "seated": false
+          }
+        }
+      },
+      {
+        "id": "mo-k3a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Korgo\" mean?",
+        "questionFr": "Que veut dire « Korgo » ?",
+        "correctAnswer": "Bag",
+        "options": [
+          "Bag",
+          "School",
+          "Teacher",
+          "Writing board, slate"
+        ],
+        "correctAnswerFr": "Sac",
+        "optionsFr": [
+          "Sac",
+          "École",
+          "Enseignant(e)",
+          "Ardoise, tableau"
+        ],
+        "explain": "\"Korgo\" = Bag.",
+        "explainFr": "« Korgo » = Sac."
+      },
+      {
+        "id": "mo-k3a1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Walga\" mean?",
+        "questionFr": "Que veut dire « Walga » ?",
+        "correctAnswer": "Writing board, slate",
+        "options": [
+          "School",
+          "Writing board, slate",
+          "Book",
+          "Pupil, student"
+        ],
+        "correctAnswerFr": "Ardoise, tableau",
+        "optionsFr": [
+          "École",
+          "Ardoise, tableau",
+          "Livre",
+          "Élève"
+        ],
+        "explain": "\"Walga\" = Writing board, slate.",
+        "explainFr": "« Walga » = Ardoise, tableau."
+      },
+      {
+        "id": "mo-k3a1-q8",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Rɩk f korgo.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Rɩk f korgo. »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "\"Rɩk\" = take, \"f korgo\" = your bag.",
+        "explainFr": "« Rɩk » = prends, « f korgo » = ton sac.",
+        "act": {
+          "scene": "school",
+          "line": "Rɩk f korgo."
+        }
+      },
+      {
+        "id": "mo-k3a1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Sebre\" mean?",
+        "questionFr": "Que veut dire « Sebre » ?",
+        "correctAnswer": "Book",
+        "options": [
+          "Bag",
+          "Teacher",
+          "Pupil, student",
+          "Book"
+        ],
+        "correctAnswerFr": "Livre",
+        "optionsFr": [
+          "Sac",
+          "Enseignant(e)",
+          "Élève",
+          "Livre"
+        ],
+        "explain": "\"Sebre\" = Book.",
+        "explainFr": "« Sebre » = Livre."
+      },
+      {
+        "id": "mo-k3a1-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Lekolle\" mean?",
+        "questionFr": "Que veut dire « Lekolle » ?",
+        "correctAnswer": "School",
+        "options": [
+          "School",
+          "Book",
+          "Writing board, slate",
+          "Teacher"
+        ],
+        "correctAnswerFr": "École",
+        "optionsFr": [
+          "École",
+          "Livre",
+          "Ardoise, tableau",
+          "Enseignant(e)"
+        ],
+        "explain": "\"Lekolle\" comes from French \"l'école\".",
+        "explainFr": "« Lekolle » vient du français « l'école »."
+      },
+      {
+        "id": "mo-k3a1-q11",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Wilg walgã.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Wilg walgã. »",
+        "correctAnswer": "Point at the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Montre le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Efface le tableau"
+        ],
+        "explain": "\"Wilg\" = show, point out; \"walgã\" = the board.",
+        "explainFr": "« Wilg » = montre ; « walgã » = le tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Wilg walgã."
+        }
+      },
+      {
+        "id": "mo-k3a1-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Lakrɛ\" mean?",
+        "questionFr": "Que veut dire « Lakrɛ » ?",
+        "correctAnswer": "Chalk",
+        "options": [
+          "School",
+          "Chalk",
+          "Bag",
+          "Teacher"
+        ],
+        "correctAnswerFr": "Craie",
+        "optionsFr": [
+          "École",
+          "Craie",
+          "Sac",
+          "Enseignant(e)"
+        ],
+        "explain": "\"Lakrɛ\" = Chalk.",
+        "explainFr": "« Lakrɛ » = Craie."
+      },
+      {
+        "id": "mo-k3a1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Teacher\" in Mooré?",
+        "questionFr": "Comment dit-on « Enseignant(e) » en mooré ?",
+        "correctAnswer": "Karen-saamba",
+        "options": [
+          "Sebre",
+          "Karen-saamba",
+          "Walga",
+          "Karen-biiga"
+        ],
+        "explain": "\"Karen-saamba\" = the one who teaches reading: a teacher.",
+        "explainFr": "« Karen-saamba » = celui qui enseigne la lecture : un enseignant."
+      },
+      {
+        "id": "mo-k3a1-q14",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Yẽes walgã.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Yẽes walgã. »",
+        "correctAnswer": "Wipe the board",
+        "options": [
+          "Sit down",
+          "Take your bag",
+          "Wipe the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Efface le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Prends ton sac",
+          "Efface le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Yẽes\" = wipe off, erase. Fetch the duster from the table.",
+        "explainFr": "« Yẽes » = efface. Va chercher la brosse.",
+        "act": {
+          "scene": "school",
+          "line": "Yẽes walgã."
+        }
+      },
+      {
+        "id": "mo-k3a1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pupil, student\" in Mooré?",
+        "questionFr": "Comment dit-on « Élève » en mooré ?",
+        "correctAnswer": "Karen-biiga",
+        "options": [
+          "Walga",
+          "Karen-biiga",
+          "Sebre",
+          "Korgo"
+        ],
+        "explain": "\"Karen\" = reading, \"biiga\" = child: a school child.",
+        "explainFr": "« Karen » = lecture, « biiga » = enfant : un écolier."
+      },
+      {
+        "id": "mo-k3a1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Book\" in Mooré?",
+        "questionFr": "Comment dit-on « Livre » en mooré ?",
+        "correctAnswer": "Sebre",
+        "options": [
+          "Karen-biiga",
+          "Walga",
+          "Sebre",
+          "Korgo"
+        ],
+        "explain": "\"Sebre\" = Book.",
+        "explainFr": "« Sebre » = Livre."
+      },
+      {
+        "id": "mo-k3a1-q17",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Gʋls f yʋʋr walgã zugu.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Gʋls f yʋʋr walgã zugu. »",
+        "correctAnswer": "Write your name on the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Wipe the board",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Écris ton nom au tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Efface le tableau",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "\"Gʋls\" = write, \"f yʋʋr\" = your name, \"walgã zugu\" = on the board.",
+        "explainFr": "« Gʋls » = écris, « f yʋʋr » = ton nom, « walgã zugu » = sur le tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Gʋls f yʋʋr walgã zugu.",
+          "start": {
+            "board": "clean"
+          }
+        }
+      },
+      {
+        "id": "mo-k3a1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bag\" in Mooré?",
+        "questionFr": "Comment dit-on « Sac » en mooré ?",
+        "correctAnswer": "Korgo",
+        "options": [
+          "Lakrɛ",
+          "Korgo",
+          "Walga",
+          "Lekolle"
+        ],
+        "explain": "\"Korgo\" = Bag.",
+        "explainFr": "« Korgo » = Sac."
+      },
+      {
+        "id": "mo-k3a1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Writing board, slate\" in Mooré?",
+        "questionFr": "Comment dit-on « Ardoise, tableau » en mooré ?",
+        "correctAnswer": "Walga",
+        "options": [
+          "Walga",
+          "Lekolle",
+          "Karen-biiga",
+          "Sebre"
+        ],
+        "explain": "\"Walga\" = Writing board, slate.",
+        "explainFr": "« Walga » = Ardoise, tableau."
+      },
+      {
+        "id": "mo-k3a1-q20",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Lak f sebrã.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Lak f sebrã. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Lak f sebrã\" = open your book: the dictionary's own example.",
+        "explainFr": "« Lak f sebrã » = ouvre ton livre : l'exemple du dictionnaire.",
+        "act": {
+          "scene": "school",
+          "line": "Lak f sebrã."
+        }
+      }
+    ]
+  },
+  {
+    "id": "mo-k3a-2",
+    "stageId": "moore-stage-3",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Rasmata's food stall",
+    "titleFr": "L'étal de Rasmata",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k3a2-q1",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Kõ-m kamaana.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Kõ-m kamaana. »",
+        "correctAnswer": "Give the corn",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam"
+        ],
+        "correctAnswerFr": "Donne le maïs",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname"
+        ],
+        "explain": "\"Kõ-m kamaana\" = give me maize.",
+        "explainFr": "« Kõ-m kamaana » = donne-moi du maïs.",
+        "act": {
+          "scene": "food",
+          "line": "Kõ-m kamaana.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k3a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kamaana\" mean?",
+        "questionFr": "Que veut dire « Kamaana » ?",
+        "correctAnswer": "Corn, maize",
+        "options": [
+          "Money",
+          "How much is it?",
+          "Corn, maize",
+          "Plantain"
+        ],
+        "correctAnswerFr": "Maïs",
+        "optionsFr": [
+          "Argent",
+          "Combien ça coûte ?",
+          "Maïs",
+          "Banane plantain"
+        ],
+        "explain": "\"Kamaana\" = maize; \"kamaande\" = one cob, roasted on coals by the road.",
+        "explainFr": "« Kamaana » = maïs ; « kamaande » = un épi, grillé sur la braise au bord de la route."
+      },
+      {
+        "id": "mo-k3a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kipare\" mean?",
+        "questionFr": "Que veut dire « Kipare » ?",
+        "correctAnswer": "Hot pepper",
+        "options": [
+          "Money",
+          "Corn, maize",
+          "Hot pepper",
+          "Plantain"
+        ],
+        "correctAnswerFr": "Piment",
+        "optionsFr": [
+          "Argent",
+          "Maïs",
+          "Piment",
+          "Banane plantain"
+        ],
+        "explain": "\"Kipare\" = Hot pepper.",
+        "explainFr": "« Kipare » = Piment."
+      },
+      {
+        "id": "mo-k3a2-q4",
+        "type": "multiple-choice",
+        "question": "Do what Noaga asks: \"Kõ-m kipare.\"",
+        "questionFr": "Fais ce que demande Noaga : « Kõ-m kipare. »",
+        "correctAnswer": "Give the pepper",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Donne le piment",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "\"Kipare\" = hot pepper.",
+        "explainFr": "« Kipare » = piment.",
+        "act": {
+          "scene": "food",
+          "line": "Kõ-m kipare.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "mo-k3a2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Bordɩ\" mean?",
+        "questionFr": "Que veut dire « Bordɩ » ?",
+        "correctAnswer": "Plantain",
+        "options": [
+          "Plantain",
+          "How much is it?",
+          "Food",
+          "Corn, maize"
+        ],
+        "correctAnswerFr": "Banane plantain",
+        "optionsFr": [
+          "Banane plantain",
+          "Combien ça coûte ?",
+          "Nourriture",
+          "Maïs"
+        ],
+        "explain": "\"Bordɩ\" = Plantain.",
+        "explainFr": "« Bordɩ » = Banane plantain."
+      },
+      {
+        "id": "mo-k3a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ligdi\" mean?",
+        "questionFr": "Que veut dire « Ligdi » ?",
+        "correctAnswer": "Money",
+        "options": [
+          "Food",
+          "How much is it?",
+          "Money",
+          "Hot pepper"
+        ],
+        "correctAnswerFr": "Argent",
+        "optionsFr": [
+          "Nourriture",
+          "Combien ça coûte ?",
+          "Argent",
+          "Piment"
+        ],
+        "explain": "\"Ligdi\" = Money.",
+        "explainFr": "« Ligdi » = Argent."
+      },
+      {
+        "id": "mo-k3a2-q7",
+        "type": "multiple-choice",
+        "question": "Do what Yaaba Kulga asks: \"Mam data bordɩ.\"",
+        "questionFr": "Fais ce que demande Yaaba Kulga : « Mam data bordɩ. »",
+        "correctAnswer": "Give the plantain",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam"
+        ],
+        "correctAnswerFr": "Donne la banane plantain",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname"
+        ],
+        "explain": "\"Mam data\" = I want, \"bordɩ\" = plantain.",
+        "explainFr": "« Mam data » = je veux, « bordɩ » = banane plantain.",
+        "act": {
+          "scene": "food",
+          "line": "Mam data bordɩ.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "mo-k3a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Rɩɩbo\" mean?",
+        "questionFr": "Que veut dire « Rɩɩbo » ?",
+        "correctAnswer": "Food",
+        "options": [
+          "Money",
+          "Food",
+          "Corn, maize",
+          "How much is it?"
+        ],
+        "correctAnswerFr": "Nourriture",
+        "optionsFr": [
+          "Argent",
+          "Nourriture",
+          "Maïs",
+          "Combien ça coûte ?"
+        ],
+        "explain": "\"Rɩɩbo\" = Food.",
+        "explainFr": "« Rɩɩbo » = Nourriture."
+      },
+      {
+        "id": "mo-k3a2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Yaa wãna?\" mean?",
+        "questionFr": "Que veut dire « Yaa wãna? » ?",
+        "correctAnswer": "How much is it?",
+        "options": [
+          "Plantain",
+          "Corn, maize",
+          "How much is it?",
+          "Hot pepper"
+        ],
+        "correctAnswerFr": "Combien ça coûte ?",
+        "optionsFr": [
+          "Banane plantain",
+          "Maïs",
+          "Combien ça coûte ?",
+          "Piment"
+        ],
+        "explain": "\"Yaa\" = it is, \"wãna\" = how much.",
+        "explainFr": "« Yaa » = c'est, « wãna » = combien."
+      },
+      {
+        "id": "mo-k3a2-q10",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Rɩk ligdã.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Rɩk ligdã. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the corn",
+          "Give the plantain",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne la banane plantain",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "\"Rɩk ligdã\" = take the money.",
+        "explainFr": "« Rɩk ligdã » = prends l'argent.",
+        "act": {
+          "scene": "food",
+          "line": "Rɩk ligdã.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "mo-k3a2-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Koose\" mean?",
+        "questionFr": "Que veut dire « Koose » ?",
+        "correctAnswer": "Sell",
+        "options": [
+          "Sell",
+          "Plantain",
+          "Food",
+          "Hot pepper"
+        ],
+        "correctAnswerFr": "Vendre",
+        "optionsFr": [
+          "Vendre",
+          "Banane plantain",
+          "Nourriture",
+          "Piment"
+        ],
+        "explain": "\"Koose\" = Sell.",
+        "explainFr": "« Koose » = Vendre."
+      },
+      {
+        "id": "mo-k3a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Food\" in Mooré?",
+        "questionFr": "Comment dit-on « Nourriture » en mooré ?",
+        "correctAnswer": "Rɩɩbo",
+        "options": [
+          "Kipare",
+          "Ligdi",
+          "Rɩɩbo",
+          "Bordɩ"
+        ],
+        "explain": "\"Rɩɩbo\" = Food.",
+        "explainFr": "« Rɩɩbo » = Nourriture."
+      },
+      {
+        "id": "mo-k3a2-q13",
+        "type": "multiple-choice",
+        "question": "Do what Yaaba Kulga asks: \"Kõ-m ku, m biiga.\"",
+        "questionFr": "Fais ce que demande Yaaba Kulga : « Kõ-m ku, m biiga. »",
+        "correctAnswer": "Give the yam",
+        "options": [
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Donne l'igname",
+        "optionsFr": [
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "\"Ku\" = yam. \"M biiga\" = my child.",
+        "explainFr": "« Ku » = igname. « M biiga » = mon enfant.",
+        "act": {
+          "scene": "food",
+          "line": "Kõ-m ku, m biiga.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "mo-k3a2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hot pepper\" in Mooré?",
+        "questionFr": "Comment dit-on « Piment » en mooré ?",
+        "correctAnswer": "Kipare",
+        "options": [
+          "Rɩɩbo",
+          "Yaa wãna?",
+          "Kipare",
+          "Koose"
+        ],
+        "explain": "\"Kipare\" = Hot pepper.",
+        "explainFr": "« Kipare » = Piment."
+      },
+      {
+        "id": "mo-k3a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Plantain\" in Mooré?",
+        "questionFr": "Comment dit-on « Banane plantain » en mooré ?",
+        "correctAnswer": "Bordɩ",
+        "options": [
+          "Kipare",
+          "Bordɩ",
+          "Yaa wãna?",
+          "Kamaana"
+        ],
+        "explain": "\"Bordɩ\" = Plantain.",
+        "explainFr": "« Bordɩ » = Banane plantain."
+      },
+      {
+        "id": "mo-k3a2-q16",
+        "type": "multiple-choice",
+        "question": "A customer asks \"Yaa wãna?\" What does she want to know?",
+        "questionFr": "Une cliente demande « Yaa wãna ? » Que veut-elle savoir ?",
+        "correctAnswer": "The price",
+        "options": [
+          "The price",
+          "Your name",
+          "The time",
+          "The way home"
+        ],
+        "correctAnswerFr": "Le prix",
+        "optionsFr": [
+          "Le prix",
+          "Ton nom",
+          "L'heure",
+          "Le chemin de la maison"
+        ],
+        "explain": "\"Yaa wãna?\" = how much is it? Mossi count money in 5-franc pieces: \"pisi\" = twenty = 100 francs CFA.",
+        "explainFr": "« Yaa wãna ? » = combien ? Les Mossi comptent l'argent en pièces de 5 francs : « pisi » = vingt = 100 francs CFA.",
+        "talk": {
+          "who": "ada",
+          "line": "Yaa wãna?",
+          "reply": "Pisi!"
+        }
+      },
+      {
+        "id": "mo-k3a2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Money\" in Mooré?",
+        "questionFr": "Comment dit-on « Argent » en mooré ?",
+        "correctAnswer": "Ligdi",
+        "options": [
+          "Bordɩ",
+          "Rɩɩbo",
+          "Ligdi",
+          "Kipare"
+        ],
+        "explain": "\"Ligdi\" = Money.",
+        "explainFr": "« Ligdi » = Argent."
+      },
+      {
+        "id": "mo-k3a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Corn, maize\" in Mooré?",
+        "questionFr": "Comment dit-on « Maïs » en mooré ?",
+        "correctAnswer": "Kamaana",
+        "options": [
+          "Koose",
+          "Yaa wãna?",
+          "Kamaana",
+          "Bordɩ"
+        ],
+        "explain": "\"Kamaana\" = maize; \"kamaande\" = one cob, roasted on coals by the road.",
+        "explainFr": "« Kamaana » = maïs ; « kamaande » = un épi, grillé sur la braise au bord de la route."
+      },
+      {
+        "id": "mo-k3a2-q19",
+        "type": "multiple-choice",
+        "question": "Do what Noaga asks: \"Barka! Rɩk ligdã.\"",
+        "questionFr": "Fais ce que demande Noaga : « Barka! Rɩk ligdã. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "Last customer: take the money. Well done at the stall!",
+        "explainFr": "Dernier client : prends l'argent. Bravo à l'étal !",
+        "act": {
+          "scene": "food",
+          "line": "Barka! Rɩk ligdã.",
+          "npc": "ugo",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "mo-k3a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"How much is it?\" in Mooré?",
+        "questionFr": "Comment dit-on « Combien ça coûte ? » en mooré ?",
+        "correctAnswer": "Yaa wãna?",
+        "options": [
+          "Kamaana",
+          "Kipare",
+          "Yaa wãna?",
+          "Koose"
+        ],
+        "explain": "\"Yaa\" = it is, \"wãna\" = how much.",
+        "explainFr": "« Yaa » = c'est, « wãna » = combien."
+      }
+    ]
+  },
+  {
+    "id": "mo-k3a-3",
+    "stageId": "moore-stage-3",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Sɛgl roogo: in the kitchen",
+    "titleFr": "Sɛgl roogo : dans la cuisine",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k3a3-q1",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Wa ne raado.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Wa ne raado. »",
+        "correctAnswer": "Bring the firewood",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte le bois",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "\"Wa ne raado\" = bring firewood, for the fire.",
+        "explainFr": "« Wa ne raado » = apporte du bois, pour le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Wa ne raado.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k3a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Raado\" mean?",
+        "questionFr": "Que veut dire « Raado » ?",
+        "correctAnswer": "Firewood",
+        "options": [
+          "Firewood",
+          "Kitchen",
+          "Salt",
+          "The food is cooked"
+        ],
+        "correctAnswerFr": "Bois de chauffe",
+        "optionsFr": [
+          "Bois de chauffe",
+          "Cuisine",
+          "Sel",
+          "Le repas est cuit"
+        ],
+        "explain": "\"Raado\" = Firewood.",
+        "explainFr": "« Raado » = Bois de chauffe."
+      },
+      {
+        "id": "mo-k3a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Yamsem\" mean?",
+        "questionFr": "Que veut dire « Yamsem » ?",
+        "correctAnswer": "Salt",
+        "options": [
+          "Fire",
+          "The food is cooked",
+          "Salt",
+          "Come and eat"
+        ],
+        "correctAnswerFr": "Sel",
+        "optionsFr": [
+          "Feu",
+          "Le repas est cuit",
+          "Sel",
+          "Viens manger"
+        ],
+        "explain": "\"Yamsem\" = Salt.",
+        "explainFr": "« Yamsem » = Sel."
+      },
+      {
+        "id": "mo-k3a3-q4",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Wa ne yamsem.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Wa ne yamsem. »",
+        "correctAnswer": "Bring the salt",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring the pepper",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte le sel",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte le piment",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Yamsem\" = salt.",
+        "explainFr": "« Yamsem » = sel.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Wa ne yamsem.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k3a3-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Laaga\" mean?",
+        "questionFr": "Que veut dire « Laaga » ?",
+        "correctAnswer": "Plate, dish",
+        "options": [
+          "Fire",
+          "Plate, dish",
+          "Come and eat",
+          "Salt"
+        ],
+        "correctAnswerFr": "Assiette, plat",
+        "optionsFr": [
+          "Feu",
+          "Assiette, plat",
+          "Viens manger",
+          "Sel"
+        ],
+        "explain": "\"Laaga\" = a plate; plural \"laase\".",
+        "explainFr": "« Laaga » = une assiette ; pluriel « laase »."
+      },
+      {
+        "id": "mo-k3a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Sɛgl roogo\" mean?",
+        "questionFr": "Que veut dire « Sɛgl roogo » ?",
+        "correctAnswer": "Kitchen",
+        "options": [
+          "Kitchen",
+          "The food is cooked",
+          "Fire",
+          "Come and eat"
+        ],
+        "correctAnswerFr": "Cuisine",
+        "optionsFr": [
+          "Cuisine",
+          "Le repas est cuit",
+          "Feu",
+          "Viens manger"
+        ],
+        "explain": "\"Sɛgle\" = cook, \"roogo\" = room, house.",
+        "explainFr": "« Sɛgle » = cuisiner, « roogo » = pièce, case."
+      },
+      {
+        "id": "mo-k3a3-q7",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Wa ne kipare.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Wa ne kipare. »",
+        "correctAnswer": "Bring the pepper",
+        "options": [
+          "Bring the salt",
+          "Bring the pepper",
+          "Bring water",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Apporte le piment",
+        "optionsFr": [
+          "Apporte le sel",
+          "Apporte le piment",
+          "Apporte de l'eau",
+          "Lève-toi"
+        ],
+        "explain": "\"Kipare\" = pepper: for the sauce (zẽedo).",
+        "explainFr": "« Kipare » = piment : pour la sauce (zẽedo).",
+        "act": {
+          "scene": "kitchen",
+          "line": "Wa ne kipare.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k3a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Bugum\" mean?",
+        "questionFr": "Que veut dire « Bugum » ?",
+        "correctAnswer": "Fire",
+        "options": [
+          "The food is cooked",
+          "Fire",
+          "Firewood",
+          "Kitchen"
+        ],
+        "correctAnswerFr": "Feu",
+        "optionsFr": [
+          "Le repas est cuit",
+          "Feu",
+          "Bois de chauffe",
+          "Cuisine"
+        ],
+        "explain": "\"Bugum\" = Fire.",
+        "explainFr": "« Bugum » = Feu."
+      },
+      {
+        "id": "mo-k3a3-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Rɩɩbã bɩɩme\" mean?",
+        "questionFr": "Que veut dire « Rɩɩbã bɩɩme » ?",
+        "correctAnswer": "The food is cooked",
+        "options": [
+          "Fire",
+          "Kitchen",
+          "Come and eat",
+          "The food is cooked"
+        ],
+        "correctAnswerFr": "Le repas est cuit",
+        "optionsFr": [
+          "Feu",
+          "Cuisine",
+          "Viens manger",
+          "Le repas est cuit"
+        ],
+        "explain": "\"Bɩ\" = be cooked, be ripe.",
+        "explainFr": "« Bɩ » = être cuit, être mûr."
+      },
+      {
+        "id": "mo-k3a3-q10",
+        "type": "multiple-choice",
+        "question": "Do what Noaga asks: \"Wa ne koom.\"",
+        "questionFr": "Fais ce que demande Noaga : « Wa ne koom. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "\"Koom\" = water.",
+        "explainFr": "« Koom » = eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Wa ne koom.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "mo-k3a3-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Wa n rɩ\" mean?",
+        "questionFr": "Que veut dire « Wa n rɩ » ?",
+        "correctAnswer": "Come and eat",
+        "options": [
+          "Come and eat",
+          "Kitchen",
+          "Plate, dish",
+          "Fire"
+        ],
+        "correctAnswerFr": "Viens manger",
+        "optionsFr": [
+          "Viens manger",
+          "Cuisine",
+          "Assiette, plat",
+          "Feu"
+        ],
+        "explain": "\"Wa\" = come, \"rɩ\" = eat.",
+        "explainFr": "« Wa » = viens, « rɩ » = manger."
+      },
+      {
+        "id": "mo-k3a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fire\" in Mooré?",
+        "questionFr": "Comment dit-on « Feu » en mooré ?",
+        "correctAnswer": "Bugum",
+        "options": [
+          "Laaga",
+          "Yamsem",
+          "Bugum",
+          "Wa n rɩ"
+        ],
+        "explain": "\"Bugum\" = Fire.",
+        "explainFr": "« Bugum » = Feu."
+      },
+      {
+        "id": "mo-k3a3-q13",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Wa ne laasã.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Wa ne laasã. »",
+        "correctAnswer": "Bring the plates",
+        "options": [
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte les assiettes",
+        "optionsFr": [
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Laasã\" = the plates.",
+        "explainFr": "« Laasã » = les assiettes.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Wa ne laasã.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k3a3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Salt\" in Mooré?",
+        "questionFr": "Comment dit-on « Sel » en mooré ?",
+        "correctAnswer": "Yamsem",
+        "options": [
+          "Wa n rɩ",
+          "Yamsem",
+          "Sɛgl roogo",
+          "Bugum"
+        ],
+        "explain": "\"Yamsem\" = Salt.",
+        "explainFr": "« Yamsem » = Sel."
+      },
+      {
+        "id": "mo-k3a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Kitchen\" in Mooré?",
+        "questionFr": "Comment dit-on « Cuisine » en mooré ?",
+        "correctAnswer": "Sɛgl roogo",
+        "options": [
+          "Laaga",
+          "Wa n rɩ",
+          "Sɛgl roogo",
+          "Bugum"
+        ],
+        "explain": "\"Sɛgle\" = cook, \"roogo\" = room, house.",
+        "explainFr": "« Sɛgle » = cuisiner, « roogo » = pièce, case."
+      },
+      {
+        "id": "mo-k3a3-q16",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Rɩɩbã bɩɩme. Wa ne.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Rɩɩbã bɩɩme. Wa ne. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Rɩɩbã bɩɩme\" = the food is cooked; \"wa ne\" = bring it.",
+        "explainFr": "« Rɩɩbã bɩɩme » = le repas est cuit ; « wa ne » = apporte-le.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Rɩɩbã bɩɩme. Wa ne.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k3a3-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Firewood\" in Mooré?",
+        "questionFr": "Comment dit-on « Bois de chauffe » en mooré ?",
+        "correctAnswer": "Raado",
+        "options": [
+          "Bugum",
+          "Rɩɩbã bɩɩme",
+          "Sɛgl roogo",
+          "Raado"
+        ],
+        "explain": "\"Raado\" = Firewood.",
+        "explainFr": "« Raado » = Bois de chauffe."
+      },
+      {
+        "id": "mo-k3a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Plate, dish\" in Mooré?",
+        "questionFr": "Comment dit-on « Assiette, plat » en mooré ?",
+        "correctAnswer": "Laaga",
+        "options": [
+          "Bugum",
+          "Laaga",
+          "Raado",
+          "Sɛgl roogo"
+        ],
+        "explain": "\"Laaga\" = a plate; plural \"laase\".",
+        "explainFr": "« Laaga » = une assiette ; pluriel « laase »."
+      },
+      {
+        "id": "mo-k3a3-q19",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Wa n rɩ! Rɩk n zĩnd.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Wa n rɩ! Rɩk n zĩnd. »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "\"Wa n rɩ\" = come and eat; \"rɩk n zĩnd\" = take it and sit.",
+        "explainFr": "« Wa n rɩ » = viens manger ; « rɩk n zĩnd » = prends-le et assieds-toi.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Wa n rɩ! Rɩk n zĩnd.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k3a3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"The food is cooked\" in Mooré?",
+        "questionFr": "Comment dit-on « Le repas est cuit » en mooré ?",
+        "correctAnswer": "Rɩɩbã bɩɩme",
+        "options": [
+          "Rɩɩbã bɩɩme",
+          "Wa n rɩ",
+          "Raado",
+          "Laaga"
+        ],
+        "explain": "\"Bɩ\" = be cooked, be ripe.",
+        "explainFr": "« Bɩ » = être cuit, être mûr."
+      }
+    ]
+  },
+  {
+    "id": "mo-k3a-4",
+    "stageId": "moore-stage-3",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Sõde: counting to ten",
+    "titleFr": "Sõde : compter jusqu'à dix",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k3a4-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Yoobe\" mean?",
+        "questionFr": "Que veut dire « Yoobe » ?",
+        "correctAnswer": "Six",
+        "options": [
+          "Count",
+          "Six",
+          "Eight",
+          "Seven"
+        ],
+        "correctAnswerFr": "Six",
+        "optionsFr": [
+          "Compter",
+          "Six",
+          "Huit",
+          "Sept"
+        ],
+        "explain": "\"Yoobe\" = Six.",
+        "explainFr": "« Yoobe » = Six."
+      },
+      {
+        "id": "mo-k3a4-q2",
+        "type": "multiple-choice",
+        "question": "Rasmata asks: \"Kõ-m bordɩ a yiibu.\" Give the right number.",
+        "questionFr": "Rasmata demande : « Kõ-m bordɩ a yiibu. » Donne le bon nombre.",
+        "correctAnswer": "2",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "Bordɩ a yiibu = two plantains. The number comes AFTER the thing.",
+        "explainFr": "Bordɩ a yiibu = deux bananes plantains. Le nombre vient APRÈS la chose.",
+        "act": {
+          "scene": "food",
+          "line": "Kõ-m bordɩ a yiibu.",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "mo-k3a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Yopoe\" mean?",
+        "questionFr": "Que veut dire « Yopoe » ?",
+        "correctAnswer": "Seven",
+        "options": [
+          "Six",
+          "Nine",
+          "Seven",
+          "Ten"
+        ],
+        "correctAnswerFr": "Sept",
+        "optionsFr": [
+          "Six",
+          "Neuf",
+          "Sept",
+          "Dix"
+        ],
+        "explain": "\"Yopoe\" = Seven.",
+        "explainFr": "« Yopoe » = Sept."
+      },
+      {
+        "id": "mo-k3a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Nii\" mean?",
+        "questionFr": "Que veut dire « Nii » ?",
+        "correctAnswer": "Eight",
+        "options": [
+          "Nine",
+          "Eight",
+          "Seven",
+          "Six"
+        ],
+        "correctAnswerFr": "Huit",
+        "optionsFr": [
+          "Neuf",
+          "Huit",
+          "Sept",
+          "Six"
+        ],
+        "explain": "\"Nii\" = Eight.",
+        "explainFr": "« Nii » = Huit."
+      },
+      {
+        "id": "mo-k3a4-q5",
+        "type": "multiple-choice",
+        "question": "Yaaba Kulga asks: \"Bordɩ a tãabo.\" Give the right number.",
+        "questionFr": "Yaaba Kulga demande : « Bordɩ a tãabo. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three plantains.",
+        "explainFr": "Trois bananes plantains.",
+        "act": {
+          "scene": "food",
+          "line": "Bordɩ a tãabo.",
+          "npc": "elder",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "mo-k3a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Wɛ\" mean?",
+        "questionFr": "Que veut dire « Wɛ » ?",
+        "correctAnswer": "Nine",
+        "options": [
+          "Nine",
+          "Count",
+          "Six",
+          "Eight"
+        ],
+        "correctAnswerFr": "Neuf",
+        "optionsFr": [
+          "Neuf",
+          "Compter",
+          "Six",
+          "Huit"
+        ],
+        "explain": "\"Wɛ\" = Nine.",
+        "explainFr": "« Wɛ » = Neuf."
+      },
+      {
+        "id": "mo-k3a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Piiga\" mean?",
+        "questionFr": "Que veut dire « Piiga » ?",
+        "correctAnswer": "Ten",
+        "options": [
+          "Nine",
+          "Eight",
+          "Six",
+          "Ten"
+        ],
+        "correctAnswerFr": "Dix",
+        "optionsFr": [
+          "Neuf",
+          "Huit",
+          "Six",
+          "Dix"
+        ],
+        "explain": "\"Piiga\" = Ten.",
+        "explainFr": "« Piiga » = Dix."
+      },
+      {
+        "id": "mo-k3a4-q8",
+        "type": "multiple-choice",
+        "question": "Noaga asks: \"Mam data bordɩ a naase.\" Give the right number.",
+        "questionFr": "Noaga demande : « Mam data bordɩ a naase. » Donne le bon nombre.",
+        "correctAnswer": "4",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "explain": "\"Naase\" = four.",
+        "explainFr": "« Naase » = quatre.",
+        "act": {
+          "scene": "food",
+          "line": "Mam data bordɩ a naase.",
+          "npc": "ugo",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "mo-k3a4-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Sõde\" mean?",
+        "questionFr": "Que veut dire « Sõde » ?",
+        "correctAnswer": "Count",
+        "options": [
+          "Eight",
+          "Count",
+          "Six",
+          "Nine"
+        ],
+        "correctAnswerFr": "Compter",
+        "optionsFr": [
+          "Huit",
+          "Compter",
+          "Six",
+          "Neuf"
+        ],
+        "explain": "\"Sõde\" = Count.",
+        "explainFr": "« Sõde » = Compter."
+      },
+      {
+        "id": "mo-k3a4-q10",
+        "type": "type-answer",
+        "question": "Type \"Six\" in Mooré",
+        "questionFr": "Écris « Six » en mooré",
+        "correctAnswer": "Yoobe",
+        "explain": "\"Yoobe\" = Six.",
+        "explainFr": "« Yoobe » = Six."
+      },
+      {
+        "id": "mo-k3a4-q11",
+        "type": "multiple-choice",
+        "question": "Rasmata asks: \"Wa ne laas a nu.\" Give the right number.",
+        "questionFr": "Rasmata demande : « Wa ne laas a nu. » Donne le bon nombre.",
+        "correctAnswer": "5",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "explain": "Five plates for the family dinner: laas a nu.",
+        "explainFr": "Cinq assiettes pour le dîner : laas a nu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Wa ne laas a nu.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "mo-k3a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Six\" in Mooré?",
+        "questionFr": "Comment dit-on « Six » en mooré ?",
+        "correctAnswer": "Yoobe",
+        "options": [
+          "Yoobe",
+          "Yopoe",
+          "Piiga",
+          "Wɛ"
+        ],
+        "explain": "\"Yoobe\" = Six.",
+        "explainFr": "« Yoobe » = Six."
+      },
+      {
+        "id": "mo-k3a4-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nine\" in Mooré?",
+        "questionFr": "Comment dit-on « Neuf » en mooré ?",
+        "correctAnswer": "Wɛ",
+        "options": [
+          "Yopoe",
+          "Sõde",
+          "Wɛ",
+          "Piiga"
+        ],
+        "explain": "\"Wɛ\" = Nine.",
+        "explainFr": "« Wɛ » = Neuf."
+      },
+      {
+        "id": "mo-k3a4-q14",
+        "type": "multiple-choice",
+        "question": "Yaaba Kulga asks: \"Kõ-m bordɩ a yoobe.\" Give the right number.",
+        "questionFr": "Yaaba Kulga demande : « Kõ-m bordɩ a yoobe. » Donne le bon nombre.",
+        "correctAnswer": "6",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "explain": "\"Yoobe\" = six.",
+        "explainFr": "« Yoobe » = six.",
+        "act": {
+          "scene": "food",
+          "line": "Kõ-m bordɩ a yoobe.",
+          "npc": "elder",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "mo-k3a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Count\" in Mooré?",
+        "questionFr": "Comment dit-on « Compter » en mooré ?",
+        "correctAnswer": "Sõde",
+        "options": [
+          "Yoobe",
+          "Yopoe",
+          "Sõde",
+          "Wɛ"
+        ],
+        "explain": "\"Sõde\" = Count.",
+        "explainFr": "« Sõde » = Compter."
+      },
+      {
+        "id": "mo-k3a4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ten\" in Mooré?",
+        "questionFr": "Comment dit-on « Dix » en mooré ?",
+        "correctAnswer": "Piiga",
+        "options": [
+          "Nii",
+          "Yopoe",
+          "Wɛ",
+          "Piiga"
+        ],
+        "explain": "\"Piiga\" = Ten.",
+        "explainFr": "« Piiga » = Dix."
+      },
+      {
+        "id": "mo-k3a4-q17",
+        "type": "multiple-choice",
+        "question": "Noaga asks: \"Bordɩ a yopoe, m biiga!\" Give the right number.",
+        "questionFr": "Noaga demande : « Bordɩ a yopoe, m biiga! » Donne le bon nombre.",
+        "correctAnswer": "7",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "explain": "\"Yopoe\" = seven.",
+        "explainFr": "« Yopoe » = sept.",
+        "act": {
+          "scene": "food",
+          "line": "Bordɩ a yopoe, m biiga!",
+          "npc": "ugo",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "mo-k3a4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Seven\" in Mooré?",
+        "questionFr": "Comment dit-on « Sept » en mooré ?",
+        "correctAnswer": "Yopoe",
+        "options": [
+          "Piiga",
+          "Yopoe",
+          "Nii",
+          "Yoobe"
+        ],
+        "explain": "\"Yopoe\" = Seven.",
+        "explainFr": "« Yopoe » = Sept."
+      },
+      {
+        "id": "mo-k3a4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eight\" in Mooré?",
+        "questionFr": "Comment dit-on « Huit » en mooré ?",
+        "correctAnswer": "Nii",
+        "options": [
+          "Yopoe",
+          "Wɛ",
+          "Sõde",
+          "Nii"
+        ],
+        "explain": "\"Nii\" = Eight.",
+        "explainFr": "« Nii » = Huit."
+      },
+      {
+        "id": "mo-k3a4-q20",
+        "type": "multiple-choice",
+        "question": "Rasmata asks: \"Kõ-m bordɩ a piiga.\" Give the right number.",
+        "questionFr": "Rasmata demande : « Kõ-m bordɩ a piiga. » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "\"Piiga\" = ten. You can count to ten!",
+        "explainFr": "« Piiga » = dix. Tu sais compter jusqu'à dix !",
+        "act": {
+          "scene": "food",
+          "line": "Kõ-m bordɩ a piiga.",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mo-k3a-5",
+    "stageId": "moore-stage-3",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the school chest",
+    "titleFr": "Révision : le coffre de l'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k3a5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Yaa wãna?\" mean?",
+        "questionFr": "Que veut dire « Yaa wãna? » ?",
+        "correctAnswer": "How much is it?",
+        "options": [
+          "Plantain",
+          "Corn, maize",
+          "How much is it?",
+          "Hot pepper"
+        ],
+        "correctAnswerFr": "Combien ça coûte ?",
+        "optionsFr": [
+          "Banane plantain",
+          "Maïs",
+          "Combien ça coûte ?",
+          "Piment"
+        ],
+        "explain": "\"Yaa\" = it is, \"wãna\" = how much.",
+        "explainFr": "« Yaa » = c'est, « wãna » = combien."
+      },
+      {
+        "id": "mo-k3a5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kipare\" mean?",
+        "questionFr": "Que veut dire « Kipare » ?",
+        "correctAnswer": "Hot pepper",
+        "options": [
+          "Money",
+          "Corn, maize",
+          "Hot pepper",
+          "Plantain"
+        ],
+        "correctAnswerFr": "Piment",
+        "optionsFr": [
+          "Argent",
+          "Maïs",
+          "Piment",
+          "Banane plantain"
+        ],
+        "explain": "\"Kipare\" = Hot pepper.",
+        "explainFr": "« Kipare » = Piment."
+      },
+      {
+        "id": "mo-k3a5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"The food is cooked\" in Mooré?",
+        "questionFr": "Comment dit-on « Le repas est cuit » en mooré ?",
+        "correctAnswer": "Rɩɩbã bɩɩme",
+        "options": [
+          "Rɩɩbã bɩɩme",
+          "Wa n rɩ",
+          "Raado",
+          "Laaga"
+        ],
+        "explain": "\"Bɩ\" = be cooked, be ripe.",
+        "explainFr": "« Bɩ » = être cuit, être mûr."
+      },
+      {
+        "id": "mo-k3a5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ten\" in Mooré?",
+        "questionFr": "Comment dit-on « Dix » en mooré ?",
+        "correctAnswer": "Piiga",
+        "options": [
+          "Nii",
+          "Yopoe",
+          "Wɛ",
+          "Piiga"
+        ],
+        "explain": "\"Piiga\" = Ten.",
+        "explainFr": "« Piiga » = Dix."
+      },
+      {
+        "id": "mo-k3a5-q5",
+        "type": "multiple-choice",
+        "question": "Do what Noaga asks: \"Kõ-m kipare.\"",
+        "questionFr": "Fais ce que demande Noaga : « Kõ-m kipare. »",
+        "correctAnswer": "Give the pepper",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Donne le piment",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "\"Kipare\" = hot pepper.",
+        "explainFr": "« Kipare » = piment.",
+        "act": {
+          "scene": "food",
+          "line": "Kõ-m kipare.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "mo-k3a5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Raado\" mean?",
+        "questionFr": "Que veut dire « Raado » ?",
+        "correctAnswer": "Firewood",
+        "options": [
+          "Firewood",
+          "Kitchen",
+          "Salt",
+          "The food is cooked"
+        ],
+        "correctAnswerFr": "Bois de chauffe",
+        "optionsFr": [
+          "Bois de chauffe",
+          "Cuisine",
+          "Sel",
+          "Le repas est cuit"
+        ],
+        "explain": "\"Raado\" = Firewood.",
+        "explainFr": "« Raado » = Bois de chauffe."
+      },
+      {
+        "id": "mo-k3a5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Lakrɛ\" mean?",
+        "questionFr": "Que veut dire « Lakrɛ » ?",
+        "correctAnswer": "Chalk",
+        "options": [
+          "School",
+          "Chalk",
+          "Bag",
+          "Teacher"
+        ],
+        "correctAnswerFr": "Craie",
+        "optionsFr": [
+          "École",
+          "Craie",
+          "Sac",
+          "Enseignant(e)"
+        ],
+        "explain": "\"Lakrɛ\" = Chalk.",
+        "explainFr": "« Lakrɛ » = Craie."
+      },
+      {
+        "id": "mo-k3a5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Rɩɩbã bɩɩme\" mean?",
+        "questionFr": "Que veut dire « Rɩɩbã bɩɩme » ?",
+        "correctAnswer": "The food is cooked",
+        "options": [
+          "Fire",
+          "Kitchen",
+          "Come and eat",
+          "The food is cooked"
+        ],
+        "correctAnswerFr": "Le repas est cuit",
+        "optionsFr": [
+          "Feu",
+          "Cuisine",
+          "Viens manger",
+          "Le repas est cuit"
+        ],
+        "explain": "\"Bɩ\" = be cooked, be ripe.",
+        "explainFr": "« Bɩ » = être cuit, être mûr."
+      },
+      {
+        "id": "mo-k3a5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eight\" in Mooré?",
+        "questionFr": "Comment dit-on « Huit » en mooré ?",
+        "correctAnswer": "Nii",
+        "options": [
+          "Yopoe",
+          "Wɛ",
+          "Sõde",
+          "Nii"
+        ],
+        "explain": "\"Nii\" = Eight.",
+        "explainFr": "« Nii » = Huit."
+      },
+      {
+        "id": "mo-k3a5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Sõde\" mean?",
+        "questionFr": "Que veut dire « Sõde » ?",
+        "correctAnswer": "Count",
+        "options": [
+          "Eight",
+          "Count",
+          "Six",
+          "Nine"
+        ],
+        "correctAnswerFr": "Compter",
+        "optionsFr": [
+          "Huit",
+          "Compter",
+          "Six",
+          "Neuf"
+        ],
+        "explain": "\"Sõde\" = Count.",
+        "explainFr": "« Sõde » = Compter."
+      },
+      {
+        "id": "mo-k3a5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fire\" in Mooré?",
+        "questionFr": "Comment dit-on « Feu » en mooré ?",
+        "correctAnswer": "Bugum",
+        "options": [
+          "Laaga",
+          "Yamsem",
+          "Bugum",
+          "Wa n rɩ"
+        ],
+        "explain": "\"Bugum\" = Fire.",
+        "explainFr": "« Bugum » = Feu."
+      },
+      {
+        "id": "mo-k3a5-q12",
+        "type": "multiple-choice",
+        "question": "Rasmata asks: \"Kõ-m bordɩ a yiibu.\" Give the right number.",
+        "questionFr": "Rasmata demande : « Kõ-m bordɩ a yiibu. » Donne le bon nombre.",
+        "correctAnswer": "2",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "Bordɩ a yiibu = two plantains. The number comes AFTER the thing.",
+        "explainFr": "Bordɩ a yiibu = deux bananes plantains. Le nombre vient APRÈS la chose.",
+        "act": {
+          "scene": "food",
+          "line": "Kõ-m bordɩ a yiibu.",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "mo-k3a5-q13",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Wa ne kipare.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Wa ne kipare. »",
+        "correctAnswer": "Bring the pepper",
+        "options": [
+          "Bring the salt",
+          "Bring the pepper",
+          "Bring water",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Apporte le piment",
+        "optionsFr": [
+          "Apporte le sel",
+          "Apporte le piment",
+          "Apporte de l'eau",
+          "Lève-toi"
+        ],
+        "explain": "\"Kipare\" = pepper: for the sauce (zẽedo).",
+        "explainFr": "« Kipare » = piment : pour la sauce (zẽedo).",
+        "act": {
+          "scene": "kitchen",
+          "line": "Wa ne kipare.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k3a5-q14",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Wilg walgã.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Wilg walgã. »",
+        "correctAnswer": "Point at the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Montre le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Efface le tableau"
+        ],
+        "explain": "\"Wilg\" = show, point out; \"walgã\" = the board.",
+        "explainFr": "« Wilg » = montre ; « walgã » = le tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Wilg walgã."
+        }
+      },
+      {
+        "id": "mo-k3a5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Teacher\" in Mooré?",
+        "questionFr": "Comment dit-on « Enseignant(e) » en mooré ?",
+        "correctAnswer": "Karen-saamba",
+        "options": [
+          "Sebre",
+          "Karen-saamba",
+          "Walga",
+          "Karen-biiga"
+        ],
+        "explain": "\"Karen-saamba\" = the one who teaches reading: a teacher.",
+        "explainFr": "« Karen-saamba » = celui qui enseigne la lecture : un enseignant."
+      },
+      {
+        "id": "mo-k3a5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Count\" in Mooré?",
+        "questionFr": "Comment dit-on « Compter » en mooré ?",
+        "correctAnswer": "Sõde",
+        "options": [
+          "Yoobe",
+          "Yopoe",
+          "Sõde",
+          "Wɛ"
+        ],
+        "explain": "\"Sõde\" = Count.",
+        "explainFr": "« Sõde » = Compter."
+      },
+      {
+        "id": "mo-k3a5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Karen-biiga\" mean?",
+        "questionFr": "Que veut dire « Karen-biiga » ?",
+        "correctAnswer": "Pupil, student",
+        "options": [
+          "Chalk",
+          "Bag",
+          "School",
+          "Pupil, student"
+        ],
+        "correctAnswerFr": "Élève",
+        "optionsFr": [
+          "Craie",
+          "Sac",
+          "École",
+          "Élève"
+        ],
+        "explain": "\"Karen\" = reading, \"biiga\" = child: a school child.",
+        "explainFr": "« Karen » = lecture, « biiga » = enfant : un écolier."
+      },
+      {
+        "id": "mo-k3a5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Plantain\" in Mooré?",
+        "questionFr": "Comment dit-on « Banane plantain » en mooré ?",
+        "correctAnswer": "Bordɩ",
+        "options": [
+          "Kipare",
+          "Bordɩ",
+          "Yaa wãna?",
+          "Kamaana"
+        ],
+        "explain": "\"Bordɩ\" = Plantain.",
+        "explainFr": "« Bordɩ » = Banane plantain."
+      },
+      {
+        "id": "mo-k3a5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pupil, student\" in Mooré?",
+        "questionFr": "Comment dit-on « Élève » en mooré ?",
+        "correctAnswer": "Karen-biiga",
+        "options": [
+          "Walga",
+          "Karen-biiga",
+          "Sebre",
+          "Korgo"
+        ],
+        "explain": "\"Karen\" = reading, \"biiga\" = child: a school child.",
+        "explainFr": "« Karen » = lecture, « biiga » = enfant : un écolier."
+      },
+      {
+        "id": "mo-k3a5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Bordɩ\" mean?",
+        "questionFr": "Que veut dire « Bordɩ » ?",
+        "correctAnswer": "Plantain",
+        "options": [
+          "Plantain",
+          "How much is it?",
+          "Food",
+          "Corn, maize"
+        ],
+        "correctAnswerFr": "Banane plantain",
+        "optionsFr": [
+          "Banane plantain",
+          "Combien ça coûte ?",
+          "Nourriture",
+          "Maïs"
+        ],
+        "explain": "\"Bordɩ\" = Plantain.",
+        "explainFr": "« Bordɩ » = Banane plantain."
+      }
+    ]
+  },
+  {
+    "id": "mo-k3a-6",
+    "stageId": "moore-stage-3",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "School, stall and home: a full day",
+    "titleFr": "L'école, l'étal et la maison : une journée",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k3a6-q1",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Yik-y! Ne y yibeoogo!\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Yik-y! Ne y yibeoogo! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Morning at school: stand up for the teacher.",
+        "explainFr": "Le matin à l'école : lève-toi pour l'enseignant.",
+        "act": {
+          "scene": "school",
+          "line": "Yik-y! Ne y yibeoogo!"
+        }
+      },
+      {
+        "id": "mo-k3a6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kamaana\" mean?",
+        "questionFr": "Que veut dire « Kamaana » ?",
+        "correctAnswer": "Corn, maize",
+        "options": [
+          "Money",
+          "How much is it?",
+          "Corn, maize",
+          "Plantain"
+        ],
+        "correctAnswerFr": "Maïs",
+        "optionsFr": [
+          "Argent",
+          "Combien ça coûte ?",
+          "Maïs",
+          "Banane plantain"
+        ],
+        "explain": "\"Kamaana\" = maize; \"kamaande\" = one cob, roasted on coals by the road.",
+        "explainFr": "« Kamaana » = maïs ; « kamaande » = un épi, grillé sur la braise au bord de la route."
+      },
+      {
+        "id": "mo-k3a6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Wa n rɩ\" mean?",
+        "questionFr": "Que veut dire « Wa n rɩ » ?",
+        "correctAnswer": "Come and eat",
+        "options": [
+          "Come and eat",
+          "Kitchen",
+          "Plate, dish",
+          "Fire"
+        ],
+        "correctAnswerFr": "Viens manger",
+        "optionsFr": [
+          "Viens manger",
+          "Cuisine",
+          "Assiette, plat",
+          "Feu"
+        ],
+        "explain": "\"Wa\" = come, \"rɩ\" = eat.",
+        "explainFr": "« Wa » = viens, « rɩ » = manger."
+      },
+      {
+        "id": "mo-k3a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Lak f sebrã.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Lak f sebrã. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Open your book.",
+        "explainFr": "Ouvre ton livre.",
+        "act": {
+          "scene": "school",
+          "line": "Lak f sebrã."
+        }
+      },
+      {
+        "id": "mo-k3a6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Corn, maize\" in Mooré?",
+        "questionFr": "Comment dit-on « Maïs » en mooré ?",
+        "correctAnswer": "Kamaana",
+        "options": [
+          "Koose",
+          "Yaa wãna?",
+          "Kamaana",
+          "Bordɩ"
+        ],
+        "explain": "\"Kamaana\" = maize; \"kamaande\" = one cob, roasted on coals by the road.",
+        "explainFr": "« Kamaana » = maïs ; « kamaande » = un épi, grillé sur la braise au bord de la route."
+      },
+      {
+        "id": "mo-k3a6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Laaga\" mean?",
+        "questionFr": "Que veut dire « Laaga » ?",
+        "correctAnswer": "Plate, dish",
+        "options": [
+          "Fire",
+          "Plate, dish",
+          "Come and eat",
+          "Salt"
+        ],
+        "correctAnswerFr": "Assiette, plat",
+        "optionsFr": [
+          "Feu",
+          "Assiette, plat",
+          "Viens manger",
+          "Sel"
+        ],
+        "explain": "\"Laaga\" = a plate; plural \"laase\".",
+        "explainFr": "« Laaga » = une assiette ; pluriel « laase »."
+      },
+      {
+        "id": "mo-k3a6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Noaga asks: \"Kõ-m kamaana.\"",
+        "questionFr": "Fais ce que demande Noaga : « Kõ-m kamaana. »",
+        "correctAnswer": "Give the corn",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam"
+        ],
+        "correctAnswerFr": "Donne le maïs",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname"
+        ],
+        "explain": "After school, at Rasmata's stall.",
+        "explainFr": "Après l'école, à l'étal de Rasmata.",
+        "act": {
+          "scene": "food",
+          "line": "Kõ-m kamaana.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "mo-k3a6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eight\" in Mooré?",
+        "questionFr": "Comment dit-on « Huit » en mooré ?",
+        "correctAnswer": "Nii",
+        "options": [
+          "Yopoe",
+          "Wɛ",
+          "Sõde",
+          "Nii"
+        ],
+        "explain": "\"Nii\" = Eight.",
+        "explainFr": "« Nii » = Huit."
+      },
+      {
+        "id": "mo-k3a6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Lakrɛ\" mean?",
+        "questionFr": "Que veut dire « Lakrɛ » ?",
+        "correctAnswer": "Chalk",
+        "options": [
+          "School",
+          "Chalk",
+          "Bag",
+          "Teacher"
+        ],
+        "correctAnswerFr": "Craie",
+        "optionsFr": [
+          "École",
+          "Craie",
+          "Sac",
+          "Enseignant(e)"
+        ],
+        "explain": "\"Lakrɛ\" = Chalk.",
+        "explainFr": "« Lakrɛ » = Craie."
+      },
+      {
+        "id": "mo-k3a6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Noaga asks: \"Rɩk ligdã.\"",
+        "questionFr": "Fais ce que demande Noaga : « Rɩk ligdã. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "Take the money.",
+        "explainFr": "Prends l'argent.",
+        "act": {
+          "scene": "food",
+          "line": "Rɩk ligdã.",
+          "npc": "ugo",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "mo-k3a6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Bordɩ\" mean?",
+        "questionFr": "Que veut dire « Bordɩ » ?",
+        "correctAnswer": "Plantain",
+        "options": [
+          "Plantain",
+          "How much is it?",
+          "Food",
+          "Corn, maize"
+        ],
+        "correctAnswerFr": "Banane plantain",
+        "optionsFr": [
+          "Banane plantain",
+          "Combien ça coûte ?",
+          "Nourriture",
+          "Maïs"
+        ],
+        "explain": "\"Bordɩ\" = Plantain.",
+        "explainFr": "« Bordɩ » = Banane plantain."
+      },
+      {
+        "id": "mo-k3a6-q12",
+        "type": "multiple-choice",
+        "question": "Yaaba Kulga asks: \"Kõ-m bordɩ a tãabo.\" Give the right number.",
+        "questionFr": "Yaaba Kulga demande : « Kõ-m bordɩ a tãabo. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three plantains.",
+        "explainFr": "Trois bananes plantains.",
+        "act": {
+          "scene": "food",
+          "line": "Kõ-m bordɩ a tãabo.",
+          "npc": "elder",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "mo-k3a6-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Wɛ\" mean?",
+        "questionFr": "Que veut dire « Wɛ » ?",
+        "correctAnswer": "Nine",
+        "options": [
+          "Nine",
+          "Count",
+          "Six",
+          "Eight"
+        ],
+        "correctAnswerFr": "Neuf",
+        "optionsFr": [
+          "Neuf",
+          "Compter",
+          "Six",
+          "Huit"
+        ],
+        "explain": "\"Wɛ\" = Nine.",
+        "explainFr": "« Wɛ » = Neuf."
+      },
+      {
+        "id": "mo-k3a6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Korgo\" mean?",
+        "questionFr": "Que veut dire « Korgo » ?",
+        "correctAnswer": "Bag",
+        "options": [
+          "Bag",
+          "School",
+          "Teacher",
+          "Writing board, slate"
+        ],
+        "correctAnswerFr": "Sac",
+        "optionsFr": [
+          "Sac",
+          "École",
+          "Enseignant(e)",
+          "Ardoise, tableau"
+        ],
+        "explain": "\"Korgo\" = Bag.",
+        "explainFr": "« Korgo » = Sac."
+      },
+      {
+        "id": "mo-k3a6-q15",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Wa ne raado.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Wa ne raado. »",
+        "correctAnswer": "Bring the firewood",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte le bois",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "Home: the fire needs firewood.",
+        "explainFr": "À la maison : le feu a besoin de bois.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Wa ne raado.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k3a6-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Rɩɩbo\" mean?",
+        "questionFr": "Que veut dire « Rɩɩbo » ?",
+        "correctAnswer": "Food",
+        "options": [
+          "Money",
+          "Food",
+          "Corn, maize",
+          "How much is it?"
+        ],
+        "correctAnswerFr": "Nourriture",
+        "optionsFr": [
+          "Argent",
+          "Nourriture",
+          "Maïs",
+          "Combien ça coûte ?"
+        ],
+        "explain": "\"Rɩɩbo\" = Food.",
+        "explainFr": "« Rɩɩbo » = Nourriture."
+      },
+      {
+        "id": "mo-k3a6-q17",
+        "type": "multiple-choice",
+        "question": "Rasmata asks: \"Tõnd yaa a naase. Wa ne laas a naase.\" Give the right number.",
+        "questionFr": "Rasmata demande : « Tõnd yaa a naase. Wa ne laas a naase. » Donne le bon nombre.",
+        "correctAnswer": "4",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "explain": "\"Tõnd yaa a naase\" = we are four.",
+        "explainFr": "« Tõnd yaa a naase » = nous sommes quatre.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Tõnd yaa a naase. Wa ne laas a naase.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "mo-k3a6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Nii\" mean?",
+        "questionFr": "Que veut dire « Nii » ?",
+        "correctAnswer": "Eight",
+        "options": [
+          "Nine",
+          "Eight",
+          "Seven",
+          "Six"
+        ],
+        "correctAnswerFr": "Huit",
+        "optionsFr": [
+          "Neuf",
+          "Huit",
+          "Sept",
+          "Six"
+        ],
+        "explain": "\"Nii\" = Eight.",
+        "explainFr": "« Nii » = Huit."
+      },
+      {
+        "id": "mo-k3a6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Food\" in Mooré?",
+        "questionFr": "Comment dit-on « Nourriture » en mooré ?",
+        "correctAnswer": "Rɩɩbo",
+        "options": [
+          "Kipare",
+          "Ligdi",
+          "Rɩɩbo",
+          "Bordɩ"
+        ],
+        "explain": "\"Rɩɩbo\" = Food.",
+        "explainFr": "« Rɩɩbo » = Nourriture."
+      },
+      {
+        "id": "mo-k3a6-q20",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Wa n rɩ! Rɩk n zĩnd.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Wa n rɩ! Rɩk n zĩnd. »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Dinner: come and eat!",
+        "explainFr": "Le dîner : viens manger !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Wa n rɩ! Rɩk n zĩnd.",
+          "npc": "woman"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mo-k3a-7",
+    "stageId": "moore-stage-3",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The school test",
+    "titleFr": "L'épreuve de l'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k3a7-q1",
+        "type": "multiple-choice",
+        "question": "The school test. The teacher: \"Sõd yembre n tʋg piiga.\" What must you do?",
+        "questionFr": "L'épreuve de l'école. L'enseignant : « Sõd yembre n tʋg piiga. » Que dois-tu faire ?",
+        "correctAnswer": "Count from one to ten",
+        "options": [
+          "Count from one to ten",
+          "Write your name",
+          "Go home",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Compter de un à dix",
+        "optionsFr": [
+          "Compter de un à dix",
+          "Écrire ton nom",
+          "Rentrer",
+          "T'asseoir"
+        ],
+        "explain": "\"Sõd\" = count, \"yembre n tʋg piiga\" = one up to ten.",
+        "explainFr": "« Sõd » = compte, « yembre n tʋg piiga » = de un jusqu'à dix.",
+        "talk": {
+          "who": "elder",
+          "line": "Sõd yembre n tʋg piiga.",
+          "reply": "Yaa sõama!"
+        }
+      },
+      {
+        "id": "mo-k3a7-m1",
+        "type": "multiple-choice",
+        "question": "Yaaba Kulga asks: \"Kõ-m bordɩ a tãabo.\" Give the right number.",
+        "questionFr": "Yaaba Kulga demande : « Kõ-m bordɩ a tãabo. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three plantains.",
+        "explainFr": "Trois bananes plantains.",
+        "act": {
+          "scene": "food",
+          "line": "Kõ-m bordɩ a tãabo.",
+          "npc": "elder",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "mo-k3a7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Rɩɩbã bɩɩme\" mean?",
+        "questionFr": "Que veut dire « Rɩɩbã bɩɩme » ?",
+        "correctAnswer": "The food is cooked",
+        "options": [
+          "Fire",
+          "Kitchen",
+          "Come and eat",
+          "The food is cooked"
+        ],
+        "correctAnswerFr": "Le repas est cuit",
+        "optionsFr": [
+          "Feu",
+          "Cuisine",
+          "Viens manger",
+          "Le repas est cuit"
+        ],
+        "explain": "\"Bɩ\" = be cooked, be ripe.",
+        "explainFr": "« Bɩ » = être cuit, être mûr."
+      },
+      {
+        "id": "mo-k3a7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"How much is it?\" in Mooré?",
+        "questionFr": "Comment dit-on « Combien ça coûte ? » en mooré ?",
+        "correctAnswer": "Yaa wãna?",
+        "options": [
+          "Kamaana",
+          "Kipare",
+          "Yaa wãna?",
+          "Koose"
+        ],
+        "explain": "\"Yaa\" = it is, \"wãna\" = how much.",
+        "explainFr": "« Yaa » = c'est, « wãna » = combien."
+      },
+      {
+        "id": "mo-k3a7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Teacher\" in Mooré?",
+        "questionFr": "Comment dit-on « Enseignant(e) » en mooré ?",
+        "correctAnswer": "Karen-saamba",
+        "options": [
+          "Sebre",
+          "Karen-saamba",
+          "Walga",
+          "Karen-biiga"
+        ],
+        "explain": "\"Karen-saamba\" = the one who teaches reading: a teacher.",
+        "explainFr": "« Karen-saamba » = celui qui enseigne la lecture : un enseignant."
+      },
+      {
+        "id": "mo-k3a7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Writing board, slate\" in Mooré?",
+        "questionFr": "Comment dit-on « Ardoise, tableau » en mooré ?",
+        "correctAnswer": "Walga",
+        "options": [
+          "Walga",
+          "Lekolle",
+          "Karen-biiga",
+          "Sebre"
+        ],
+        "explain": "\"Walga\" = Writing board, slate.",
+        "explainFr": "« Walga » = Ardoise, tableau."
+      },
+      {
+        "id": "mo-k3a7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Food\" in Mooré?",
+        "questionFr": "Comment dit-on « Nourriture » en mooré ?",
+        "correctAnswer": "Rɩɩbo",
+        "options": [
+          "Kipare",
+          "Ligdi",
+          "Rɩɩbo",
+          "Bordɩ"
+        ],
+        "explain": "\"Rɩɩbo\" = Food.",
+        "explainFr": "« Rɩɩbo » = Nourriture."
+      },
+      {
+        "id": "mo-k3a7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Count\" in Mooré?",
+        "questionFr": "Comment dit-on « Compter » en mooré ?",
+        "correctAnswer": "Sõde",
+        "options": [
+          "Yoobe",
+          "Yopoe",
+          "Sõde",
+          "Wɛ"
+        ],
+        "explain": "\"Sõde\" = Count.",
+        "explainFr": "« Sõde » = Compter."
+      },
+      {
+        "id": "mo-k3a7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Lakrɛ\" mean?",
+        "questionFr": "Que veut dire « Lakrɛ » ?",
+        "correctAnswer": "Chalk",
+        "options": [
+          "School",
+          "Chalk",
+          "Bag",
+          "Teacher"
+        ],
+        "correctAnswerFr": "Craie",
+        "optionsFr": [
+          "École",
+          "Craie",
+          "Sac",
+          "Enseignant(e)"
+        ],
+        "explain": "\"Lakrɛ\" = Chalk.",
+        "explainFr": "« Lakrɛ » = Craie."
+      },
+      {
+        "id": "mo-k3a7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Book\" in Mooré?",
+        "questionFr": "Comment dit-on « Livre » en mooré ?",
+        "correctAnswer": "Sebre",
+        "options": [
+          "Karen-biiga",
+          "Walga",
+          "Sebre",
+          "Korgo"
+        ],
+        "explain": "\"Sebre\" = Book.",
+        "explainFr": "« Sebre » = Livre."
+      },
+      {
+        "id": "mo-k3a7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Six\" in Mooré?",
+        "questionFr": "Comment dit-on « Six » en mooré ?",
+        "correctAnswer": "Yoobe",
+        "options": [
+          "Yoobe",
+          "Yopoe",
+          "Piiga",
+          "Wɛ"
+        ],
+        "explain": "\"Yoobe\" = Six.",
+        "explainFr": "« Yoobe » = Six."
+      },
+      {
+        "id": "mo-k3a7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Yoobe\" mean?",
+        "questionFr": "Que veut dire « Yoobe » ?",
+        "correctAnswer": "Six",
+        "options": [
+          "Count",
+          "Six",
+          "Eight",
+          "Seven"
+        ],
+        "correctAnswerFr": "Six",
+        "optionsFr": [
+          "Compter",
+          "Six",
+          "Huit",
+          "Sept"
+        ],
+        "explain": "\"Yoobe\" = Six.",
+        "explainFr": "« Yoobe » = Six."
+      },
+      {
+        "id": "mo-k3a7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Firewood\" in Mooré?",
+        "questionFr": "Comment dit-on « Bois de chauffe » en mooré ?",
+        "correctAnswer": "Raado",
+        "options": [
+          "Bugum",
+          "Rɩɩbã bɩɩme",
+          "Sɛgl roogo",
+          "Raado"
+        ],
+        "explain": "\"Raado\" = Firewood.",
+        "explainFr": "« Raado » = Bois de chauffe."
+      },
+      {
+        "id": "mo-k3a7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fire\" in Mooré?",
+        "questionFr": "Comment dit-on « Feu » en mooré ?",
+        "correctAnswer": "Bugum",
+        "options": [
+          "Laaga",
+          "Yamsem",
+          "Bugum",
+          "Wa n rɩ"
+        ],
+        "explain": "\"Bugum\" = Fire.",
+        "explainFr": "« Bugum » = Feu."
+      },
+      {
+        "id": "mo-k3a7-m14",
+        "type": "multiple-choice",
+        "question": "Do what Noaga asks: \"Kõ-m kamaana.\"",
+        "questionFr": "Fais ce que demande Noaga : « Kõ-m kamaana. »",
+        "correctAnswer": "Give the corn",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam"
+        ],
+        "correctAnswerFr": "Donne le maïs",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname"
+        ],
+        "explain": "After school, at Rasmata's stall.",
+        "explainFr": "Après l'école, à l'étal de Rasmata.",
+        "act": {
+          "scene": "food",
+          "line": "Kõ-m kamaana.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "mo-k3a7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Bordɩ\" mean?",
+        "questionFr": "Que veut dire « Bordɩ » ?",
+        "correctAnswer": "Plantain",
+        "options": [
+          "Plantain",
+          "How much is it?",
+          "Food",
+          "Corn, maize"
+        ],
+        "correctAnswerFr": "Banane plantain",
+        "optionsFr": [
+          "Banane plantain",
+          "Combien ça coûte ?",
+          "Nourriture",
+          "Maïs"
+        ],
+        "explain": "\"Bordɩ\" = Plantain.",
+        "explainFr": "« Bordɩ » = Banane plantain."
+      },
+      {
+        "id": "mo-k3a7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Wa n rɩ\" mean?",
+        "questionFr": "Que veut dire « Wa n rɩ » ?",
+        "correctAnswer": "Come and eat",
+        "options": [
+          "Come and eat",
+          "Kitchen",
+          "Plate, dish",
+          "Fire"
+        ],
+        "correctAnswerFr": "Viens manger",
+        "optionsFr": [
+          "Viens manger",
+          "Cuisine",
+          "Assiette, plat",
+          "Feu"
+        ],
+        "explain": "\"Wa\" = come, \"rɩ\" = eat.",
+        "explainFr": "« Wa » = viens, « rɩ » = manger."
+      },
+      {
+        "id": "mo-k3a7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Kipare\" mean?",
+        "questionFr": "Que veut dire « Kipare » ?",
+        "correctAnswer": "Hot pepper",
+        "options": [
+          "Money",
+          "Corn, maize",
+          "Hot pepper",
+          "Plantain"
+        ],
+        "correctAnswerFr": "Piment",
+        "optionsFr": [
+          "Argent",
+          "Maïs",
+          "Piment",
+          "Banane plantain"
+        ],
+        "explain": "\"Kipare\" = Hot pepper.",
+        "explainFr": "« Kipare » = Piment."
+      },
+      {
+        "id": "mo-k3a7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Piiga\" mean?",
+        "questionFr": "Que veut dire « Piiga » ?",
+        "correctAnswer": "Ten",
+        "options": [
+          "Nine",
+          "Eight",
+          "Six",
+          "Ten"
+        ],
+        "correctAnswerFr": "Dix",
+        "optionsFr": [
+          "Neuf",
+          "Huit",
+          "Six",
+          "Dix"
+        ],
+        "explain": "\"Piiga\" = Ten.",
+        "explainFr": "« Piiga » = Dix."
+      },
+      {
+        "id": "mo-k3a7-q20",
+        "type": "multiple-choice",
+        "question": "The teacher: \"Fo yaa karen-bi-sõngo!\" What are you?",
+        "questionFr": "L'enseignant : « Fo yaa karen-bi-sõngo ! » Que es-tu ?",
+        "correctAnswer": "A good student",
+        "options": [
+          "A good student",
+          "A late student",
+          "A teacher",
+          "A trader"
+        ],
+        "correctAnswerFr": "Un bon élève",
+        "optionsFr": [
+          "Un bon élève",
+          "Un élève en retard",
+          "Un enseignant",
+          "Un commerçant"
+        ],
+        "explain": "\"Karen-biiga\" = a pupil, \"sõngo\" = good: your title for this stage!",
+        "explainFr": "« Karen-biiga » = un élève, « sõngo » = bon : ton titre !",
+        "talk": {
+          "who": "elder",
+          "line": "Yaa sõama! Fo yaa karen-bi-sõngo!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "mo-k3b-1",
+    "stageId": "moore-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Karme, gʋlse: read and write",
+    "titleFr": "Karme, gʋlse : lire et écrire",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k3b1-q1",
+        "type": "multiple-choice",
+        "question": "The teacher says \"Karm sebrã.\" What must you do?",
+        "questionFr": "L'enseignant dit « Karm sebrã. » Que dois-tu faire ?",
+        "correctAnswer": "Read the book",
+        "options": [
+          "Read the book",
+          "Close the book",
+          "Write a letter",
+          "Go home"
+        ],
+        "correctAnswerFr": "Lire le livre",
+        "optionsFr": [
+          "Lire le livre",
+          "Fermer le livre",
+          "Écrire une lettre",
+          "Rentrer"
+        ],
+        "explain": "\"Karm\" = read; \"sebrã\" = the book.",
+        "explainFr": "« Karm » = lis ; « sebrã » = le livre."
+      },
+      {
+        "id": "mo-k3b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Karme\" mean?",
+        "questionFr": "Que veut dire « Karme » ?",
+        "correctAnswer": "Read, study",
+        "options": [
+          "Reading, lesson",
+          "Read, study",
+          "Learn",
+          "Pen, pencil"
+        ],
+        "correctAnswerFr": "Lire, étudier",
+        "optionsFr": [
+          "Lecture, leçon",
+          "Lire, étudier",
+          "Apprendre",
+          "Stylo, crayon"
+        ],
+        "explain": "\"Karme\" = Read, study.",
+        "explainFr": "« Karme » = Lire, étudier."
+      },
+      {
+        "id": "mo-k3b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Gʋlse\" mean?",
+        "questionFr": "Que veut dire « Gʋlse » ?",
+        "correctAnswer": "Write",
+        "options": [
+          "Learn",
+          "Letter (of the alphabet)",
+          "Reading, lesson",
+          "Write"
+        ],
+        "correctAnswerFr": "Écrire",
+        "optionsFr": [
+          "Apprendre",
+          "Lettre (de l'alphabet)",
+          "Lecture, leçon",
+          "Écrire"
+        ],
+        "explain": "\"Gʋlse\" = Write.",
+        "explainFr": "« Gʋlse » = Écrire."
+      },
+      {
+        "id": "mo-k3b1-q4",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Lak f sebrã n karme.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Lak f sebrã n karme. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Open your book and read.",
+        "explainFr": "Ouvre ton livre et lis.",
+        "act": {
+          "scene": "school",
+          "line": "Lak f sebrã n karme."
+        }
+      },
+      {
+        "id": "mo-k3b1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Zãmse\" mean?",
+        "questionFr": "Que veut dire « Zãmse » ?",
+        "correctAnswer": "Learn",
+        "options": [
+          "Read, study",
+          "Learn",
+          "Pen, pencil",
+          "Letter (of the alphabet)"
+        ],
+        "correctAnswerFr": "Apprendre",
+        "optionsFr": [
+          "Lire, étudier",
+          "Apprendre",
+          "Stylo, crayon",
+          "Lettre (de l'alphabet)"
+        ],
+        "explain": "\"Zãmse\" = Learn.",
+        "explainFr": "« Zãmse » = Apprendre."
+      },
+      {
+        "id": "mo-k3b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Gʋls-bila\" mean?",
+        "questionFr": "Que veut dire « Gʋls-bila » ?",
+        "correctAnswer": "Letter (of the alphabet)",
+        "options": [
+          "Letter (of the alphabet)",
+          "Pen, pencil",
+          "Write",
+          "Read, study"
+        ],
+        "correctAnswerFr": "Lettre (de l'alphabet)",
+        "optionsFr": [
+          "Lettre (de l'alphabet)",
+          "Stylo, crayon",
+          "Écrire",
+          "Lire, étudier"
+        ],
+        "explain": "\"Gʋls-bila\" = Letter (of the alphabet).",
+        "explainFr": "« Gʋls-bila » = Lettre (de l'alphabet)."
+      },
+      {
+        "id": "mo-k3b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Gʋls-moogo\" mean?",
+        "questionFr": "Que veut dire « Gʋls-moogo » ?",
+        "correctAnswer": "Pen, pencil",
+        "options": [
+          "Pen, pencil",
+          "Read, study",
+          "Reading, lesson",
+          "Learn"
+        ],
+        "correctAnswerFr": "Stylo, crayon",
+        "optionsFr": [
+          "Stylo, crayon",
+          "Lire, étudier",
+          "Lecture, leçon",
+          "Apprendre"
+        ],
+        "explain": "\"Gʋls-moogo\" = Pen, pencil.",
+        "explainFr": "« Gʋls-moogo » = Stylo, crayon."
+      },
+      {
+        "id": "mo-k3b1-q8",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Gʋls f yʋʋre.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Gʋls f yʋʋre. »",
+        "correctAnswer": "Write your name on the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Wipe the board",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Écris ton nom au tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Efface le tableau",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "\"Gʋls f yʋʋre\" = write your name.",
+        "explainFr": "« Gʋls f yʋʋre » = écris ton nom.",
+        "act": {
+          "scene": "school",
+          "line": "Gʋls f yʋʋre.",
+          "start": {
+            "board": "clean"
+          }
+        }
+      },
+      {
+        "id": "mo-k3b1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Kaorengo\" mean?",
+        "questionFr": "Que veut dire « Kaorengo » ?",
+        "correctAnswer": "Reading, lesson",
+        "options": [
+          "Write",
+          "Pen, pencil",
+          "Reading, lesson",
+          "Letter (of the alphabet)"
+        ],
+        "correctAnswerFr": "Lecture, leçon",
+        "optionsFr": [
+          "Écrire",
+          "Stylo, crayon",
+          "Lecture, leçon",
+          "Lettre (de l'alphabet)"
+        ],
+        "explain": "\"Kaorengo\" = Reading, lesson.",
+        "explainFr": "« Kaorengo » = Lecture, leçon."
+      },
+      {
+        "id": "mo-k3b1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Write\" in Mooré?",
+        "questionFr": "Comment dit-on « Écrire » en mooré ?",
+        "correctAnswer": "Gʋlse",
+        "options": [
+          "Gʋlse",
+          "Gʋls-moogo",
+          "Karme",
+          "Kaorengo"
+        ],
+        "explain": "\"Gʋlse\" = Write.",
+        "explainFr": "« Gʋlse » = Écrire."
+      },
+      {
+        "id": "mo-k3b1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Letter (of the alphabet)\" in Mooré?",
+        "questionFr": "Comment dit-on « Lettre (de l'alphabet) » en mooré ?",
+        "correctAnswer": "Gʋls-bila",
+        "options": [
+          "Kaorengo",
+          "Gʋls-moogo",
+          "Karme",
+          "Gʋls-bila"
+        ],
+        "explain": "\"Gʋls-bila\" = Letter (of the alphabet).",
+        "explainFr": "« Gʋls-bila » = Lettre (de l'alphabet)."
+      },
+      {
+        "id": "mo-k3b1-q12",
+        "type": "multiple-choice",
+        "question": "Rasmata: \"Mam zãmsda moore.\" What is she doing?",
+        "questionFr": "Rasmata : « Mam zãmsda moore. » Que fait-elle ?",
+        "correctAnswer": "Learning Mooré",
+        "options": [
+          "Learning Mooré",
+          "Cooking",
+          "Selling maize",
+          "Sleeping"
+        ],
+        "correctAnswerFr": "Elle apprend le mooré",
+        "optionsFr": [
+          "Elle apprend le mooré",
+          "Elle cuisine",
+          "Elle vend du maïs",
+          "Elle dort"
+        ],
+        "explain": "\"Zãmse\" = learn; \"zãmsda\" = am learning. The dictionary: \"A zãmsa moor kaoreng n bãnge\" = he learned to read Mooré.",
+        "explainFr": "« Zãmse » = apprendre ; « zãmsda » = j'apprends. Le dictionnaire : « A zãmsa moor kaoreng n bãnge » = il a appris à lire le mooré.",
+        "talk": {
+          "who": "ada",
+          "line": "Mam zãmsda moore!",
+          "wave": true
+        }
+      },
+      {
+        "id": "mo-k3b1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Learn\" in Mooré?",
+        "questionFr": "Comment dit-on « Apprendre » en mooré ?",
+        "correctAnswer": "Zãmse",
+        "options": [
+          "Gʋls-moogo",
+          "Gʋlse",
+          "Zãmse",
+          "Kaorengo"
+        ],
+        "explain": "\"Zãmse\" = Learn.",
+        "explainFr": "« Zãmse » = Apprendre."
+      },
+      {
+        "id": "mo-k3b1-q14",
+        "type": "type-answer",
+        "question": "Type \"Read, study\" in Mooré",
+        "questionFr": "Écris « Lire, étudier » en mooré",
+        "correctAnswer": "Karme",
+        "explain": "\"Karme\" = Read, study.",
+        "explainFr": "« Karme » = Lire, étudier."
+      },
+      {
+        "id": "mo-k3b1-q15",
+        "type": "type-answer",
+        "question": "Type \"Learn\" in Mooré",
+        "questionFr": "Écris « Apprendre » en mooré",
+        "correctAnswer": "Zãmse",
+        "explain": "\"Zãmse\" = Learn.",
+        "explainFr": "« Zãmse » = Apprendre."
+      },
+      {
+        "id": "mo-k3b1-q16",
+        "type": "multiple-choice",
+        "question": "You need something to write with. What do you ask for?",
+        "questionFr": "Il te faut de quoi écrire. Que demandes-tu ?",
+        "correctAnswer": "Gʋls-moogo",
+        "options": [
+          "Gʋls-moogo",
+          "Ballã",
+          "Bordɩ",
+          "Raado"
+        ]
+      },
+      {
+        "id": "mo-k3b1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pen, pencil\" in Mooré?",
+        "questionFr": "Comment dit-on « Stylo, crayon » en mooré ?",
+        "correctAnswer": "Gʋls-moogo",
+        "options": [
+          "Karme",
+          "Kaorengo",
+          "Gʋls-moogo",
+          "Zãmse"
+        ],
+        "explain": "\"Gʋls-moogo\" = Pen, pencil.",
+        "explainFr": "« Gʋls-moogo » = Stylo, crayon."
+      },
+      {
+        "id": "mo-k3b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Read, study\" in Mooré?",
+        "questionFr": "Comment dit-on « Lire, étudier » en mooré ?",
+        "correctAnswer": "Karme",
+        "options": [
+          "Gʋls-bila",
+          "Karme",
+          "Kaorengo",
+          "Zãmse"
+        ],
+        "explain": "\"Karme\" = Read, study.",
+        "explainFr": "« Karme » = Lire, étudier."
+      },
+      {
+        "id": "mo-k3b1-q19",
+        "type": "type-answer",
+        "question": "Type \"Write\" in Mooré",
+        "questionFr": "Écris « Écrire » en mooré",
+        "correctAnswer": "Gʋlse",
+        "explain": "\"Gʋlse\" = Write.",
+        "explainFr": "« Gʋlse » = Écrire."
+      },
+      {
+        "id": "mo-k3b1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Reading, lesson\" in Mooré?",
+        "questionFr": "Comment dit-on « Lecture, leçon » en mooré ?",
+        "correctAnswer": "Kaorengo",
+        "options": [
+          "Gʋls-bila",
+          "Karme",
+          "Kaorengo",
+          "Zãmse"
+        ],
+        "explain": "\"Kaorengo\" = Reading, lesson.",
+        "explainFr": "« Kaorengo » = Lecture, leçon."
+      }
+    ]
+  },
+  {
+    "id": "mo-k3b-2",
+    "stageId": "moore-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Kelg-y! Sĩnd-y! Class commands",
+    "titleFr": "Kelg-y ! Sĩnd-y ! Les ordres de la classe",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k3b2-q1",
+        "type": "multiple-choice",
+        "question": "The class is noisy. The teacher says \"Sĩnd-y!\" What does he want?",
+        "questionFr": "La classe est bruyante. L'enseignant dit « Sĩnd-y ! » Que veut-il ?",
+        "correctAnswer": "Silence",
+        "options": [
+          "Silence",
+          "Food",
+          "Music",
+          "A story"
+        ],
+        "correctAnswerFr": "Le silence",
+        "optionsFr": [
+          "Le silence",
+          "À manger",
+          "De la musique",
+          "Une histoire"
+        ]
+      },
+      {
+        "id": "mo-k3b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kelg-y\" mean?",
+        "questionFr": "Que veut dire « Kelg-y » ?",
+        "correctAnswer": "Listen (all of you)",
+        "options": [
+          "Slowly, little by little",
+          "Well done, it is good",
+          "Be quiet (all of you)",
+          "Listen (all of you)"
+        ],
+        "correctAnswerFr": "Écoutez",
+        "optionsFr": [
+          "Doucement, petit à petit",
+          "C'est bien, bravo",
+          "Taisez-vous",
+          "Écoutez"
+        ],
+        "explain": "\"-y\" at the end = all of you: kelg = listen, kelg-y = listen, everyone.",
+        "explainFr": "« -y » à la fin = vous tous : kelg = écoute, kelg-y = écoutez."
+      },
+      {
+        "id": "mo-k3b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Sĩnd-y\" mean?",
+        "questionFr": "Que veut dire « Sĩnd-y » ?",
+        "correctAnswer": "Be quiet (all of you)",
+        "options": [
+          "Be quiet (all of you)",
+          "Well done, it is good",
+          "Stand up (all of you)",
+          "Slowly, little by little"
+        ],
+        "correctAnswerFr": "Taisez-vous",
+        "optionsFr": [
+          "Taisez-vous",
+          "C'est bien, bravo",
+          "Levez-vous",
+          "Doucement, petit à petit"
+        ],
+        "explain": "\"Sĩndi\" = be quiet; \"sĩnd-y\" = be quiet, all of you.",
+        "explainFr": "« Sĩndi » = se taire ; « sĩnd-y » = taisez-vous."
+      },
+      {
+        "id": "mo-k3b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Yik-y\" mean?",
+        "questionFr": "Que veut dire « Yik-y » ?",
+        "correctAnswer": "Stand up (all of you)",
+        "options": [
+          "Well done, it is good",
+          "Stand up (all of you)",
+          "Listen (all of you)",
+          "Slowly, little by little"
+        ],
+        "correctAnswerFr": "Levez-vous",
+        "optionsFr": [
+          "C'est bien, bravo",
+          "Levez-vous",
+          "Écoutez",
+          "Doucement, petit à petit"
+        ],
+        "explain": "\"Yik-y\" = Stand up (all of you).",
+        "explainFr": "« Yik-y » = Levez-vous."
+      },
+      {
+        "id": "mo-k3b2-q5",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Yik-y!\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Yik-y! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Stand up, everyone.",
+        "explainFr": "Levez-vous, tout le monde.",
+        "act": {
+          "scene": "school",
+          "line": "Yik-y!"
+        }
+      },
+      {
+        "id": "mo-k3b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Zĩnd-y\" mean?",
+        "questionFr": "Que veut dire « Zĩnd-y » ?",
+        "correctAnswer": "Sit down (all of you)",
+        "options": [
+          "Well done, it is good",
+          "Listen (all of you)",
+          "Sit down (all of you)",
+          "Slowly, little by little"
+        ],
+        "correctAnswerFr": "Asseyez-vous",
+        "optionsFr": [
+          "C'est bien, bravo",
+          "Écoutez",
+          "Asseyez-vous",
+          "Doucement, petit à petit"
+        ],
+        "explain": "\"Zĩnd-y\" = Sit down (all of you).",
+        "explainFr": "« Zĩnd-y » = Asseyez-vous."
+      },
+      {
+        "id": "mo-k3b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Yaa sõama\" mean?",
+        "questionFr": "Que veut dire « Yaa sõama » ?",
+        "correctAnswer": "Well done, it is good",
+        "options": [
+          "Be quiet (all of you)",
+          "Listen (all of you)",
+          "Stand up (all of you)",
+          "Well done, it is good"
+        ],
+        "correctAnswerFr": "C'est bien, bravo",
+        "optionsFr": [
+          "Taisez-vous",
+          "Écoutez",
+          "Levez-vous",
+          "C'est bien, bravo"
+        ],
+        "explain": "\"Yaa sõama\" = Well done, it is good.",
+        "explainFr": "« Yaa sõama » = C'est bien, bravo."
+      },
+      {
+        "id": "mo-k3b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Bilf-bilfu\" mean?",
+        "questionFr": "Que veut dire « Bilf-bilfu » ?",
+        "correctAnswer": "Slowly, little by little",
+        "options": [
+          "Well done, it is good",
+          "Be quiet (all of you)",
+          "Slowly, little by little",
+          "Listen (all of you)"
+        ],
+        "correctAnswerFr": "Doucement, petit à petit",
+        "optionsFr": [
+          "C'est bien, bravo",
+          "Taisez-vous",
+          "Doucement, petit à petit",
+          "Écoutez"
+        ],
+        "explain": "\"Bilf-bilfu\" = Slowly, little by little.",
+        "explainFr": "« Bilf-bilfu » = Doucement, petit à petit."
+      },
+      {
+        "id": "mo-k3b2-q9",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Zĩnd-y.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Zĩnd-y. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Efface le tableau"
+        ],
+        "explain": "Sit down, everyone.",
+        "explainFr": "Asseyez-vous, tout le monde.",
+        "act": {
+          "scene": "school",
+          "line": "Zĩnd-y.",
+          "start": {
+            "seated": false
+          }
+        }
+      },
+      {
+        "id": "mo-k3b2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Well done, it is good\" in Mooré?",
+        "questionFr": "Comment dit-on « C'est bien, bravo » en mooré ?",
+        "correctAnswer": "Yaa sõama",
+        "options": [
+          "Kelg-y",
+          "Sĩnd-y",
+          "Yaa sõama",
+          "Bilf-bilfu"
+        ],
+        "explain": "\"Yaa sõama\" = Well done, it is good.",
+        "explainFr": "« Yaa sõama » = C'est bien, bravo."
+      },
+      {
+        "id": "mo-k3b2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sit down (all of you)\" in Mooré?",
+        "questionFr": "Comment dit-on « Asseyez-vous » en mooré ?",
+        "correctAnswer": "Zĩnd-y",
+        "options": [
+          "Bilf-bilfu",
+          "Zĩnd-y",
+          "Kelg-y",
+          "Yik-y"
+        ],
+        "explain": "\"Zĩnd-y\" = Sit down (all of you).",
+        "explainFr": "« Zĩnd-y » = Asseyez-vous."
+      },
+      {
+        "id": "mo-k3b2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Listen (all of you)\" in Mooré?",
+        "questionFr": "Comment dit-on « Écoutez » en mooré ?",
+        "correctAnswer": "Kelg-y",
+        "options": [
+          "Sĩnd-y",
+          "Bilf-bilfu",
+          "Zĩnd-y",
+          "Kelg-y"
+        ],
+        "explain": "\"-y\" at the end = all of you: kelg = listen, kelg-y = listen, everyone.",
+        "explainFr": "« -y » à la fin = vous tous : kelg = écoute, kelg-y = écoutez."
+      },
+      {
+        "id": "mo-k3b2-q13",
+        "type": "multiple-choice",
+        "question": "You answer well. The teacher says \"Yaa sõama!\" What do you answer?",
+        "questionFr": "Tu réponds bien. L'enseignant dit « Yaa sõama ! » Que réponds-tu ?",
+        "correctAnswer": "Barka, karen-saamba",
+        "options": [
+          "Barka, karen-saamba",
+          "Yaa sõama",
+          "Ayo",
+          "Maan-m sugri"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Yaa sõama!",
+          "wave": true,
+          "reply": "Barka, karen-saamba!"
+        }
+      },
+      {
+        "id": "mo-k3b2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Be quiet (all of you)\" in Mooré?",
+        "questionFr": "Comment dit-on « Taisez-vous » en mooré ?",
+        "correctAnswer": "Sĩnd-y",
+        "options": [
+          "Bilf-bilfu",
+          "Kelg-y",
+          "Yik-y",
+          "Sĩnd-y"
+        ],
+        "explain": "\"Sĩndi\" = be quiet; \"sĩnd-y\" = be quiet, all of you.",
+        "explainFr": "« Sĩndi » = se taire ; « sĩnd-y » = taisez-vous."
+      },
+      {
+        "id": "mo-k3b2-q15",
+        "type": "type-answer",
+        "question": "Type \"Listen (all of you)\" in Mooré",
+        "questionFr": "Écris « Écoutez » en mooré",
+        "correctAnswer": "Kelg-y",
+        "explain": "\"-y\" at the end = all of you: kelg = listen, kelg-y = listen, everyone.",
+        "explainFr": "« -y » à la fin = vous tous : kelg = écoute, kelg-y = écoutez."
+      },
+      {
+        "id": "mo-k3b2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Slowly, little by little\" in Mooré?",
+        "questionFr": "Comment dit-on « Doucement, petit à petit » en mooré ?",
+        "correctAnswer": "Bilf-bilfu",
+        "options": [
+          "Zĩnd-y",
+          "Yaa sõama",
+          "Yik-y",
+          "Bilf-bilfu"
+        ],
+        "explain": "\"Bilf-bilfu\" = Slowly, little by little.",
+        "explainFr": "« Bilf-bilfu » = Doucement, petit à petit."
+      },
+      {
+        "id": "mo-k3b2-q17",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Kelg-y! Wilg walgã.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Kelg-y! Wilg walgã. »",
+        "correctAnswer": "Point at the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Montre le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Efface le tableau"
+        ],
+        "explain": "Listen, and point at the board.",
+        "explainFr": "Écoutez, et montre le tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Kelg-y! Wilg walgã."
+        }
+      },
+      {
+        "id": "mo-k3b2-q18",
+        "type": "type-answer",
+        "question": "Type \"Stand up (all of you)\" in Mooré",
+        "questionFr": "Écris « Levez-vous » en mooré",
+        "correctAnswer": "Yik-y",
+        "explain": "\"Yik-y\" = Stand up (all of you).",
+        "explainFr": "« Yik-y » = Levez-vous."
+      },
+      {
+        "id": "mo-k3b2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stand up (all of you)\" in Mooré?",
+        "questionFr": "Comment dit-on « Levez-vous » en mooré ?",
+        "correctAnswer": "Yik-y",
+        "options": [
+          "Yik-y",
+          "Yaa sõama",
+          "Bilf-bilfu",
+          "Sĩnd-y"
+        ],
+        "explain": "\"Yik-y\" = Stand up (all of you).",
+        "explainFr": "« Yik-y » = Levez-vous."
+      },
+      {
+        "id": "mo-k3b2-q20",
+        "type": "type-answer",
+        "question": "Type \"Be quiet (all of you)\" in Mooré",
+        "questionFr": "Écris « Taisez-vous » en mooré",
+        "correctAnswer": "Sĩnd-y",
+        "explain": "\"Sĩndi\" = be quiet; \"sĩnd-y\" = be quiet, all of you.",
+        "explainFr": "« Sĩndi » = se taire ; « sĩnd-y » = taisez-vous."
+      }
+    ]
+  },
+  {
+    "id": "mo-k3b-3",
+    "stageId": "moore-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "M ka mi ye: when you do not know",
+    "titleFr": "M ka mi ye : quand tu ne sais pas",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k3b3-q1",
+        "type": "multiple-choice",
+        "question": "What does \"M ka mi ye\" mean?",
+        "questionFr": "Que veut dire « M ka mi ye » ?",
+        "correctAnswer": "I don't know",
+        "options": [
+          "I don't know",
+          "I don't understand",
+          "I know (it)",
+          "I see, I understand"
+        ],
+        "correctAnswerFr": "Je ne sais pas",
+        "optionsFr": [
+          "Je ne sais pas",
+          "Je ne comprends pas",
+          "Je sais",
+          "Je vois, j'ai compris"
+        ],
+        "explain": "\"Mi\" = know; \"ka … ye\" = not. The dictionary: \"M ka mi …ye\" = I don't know ….",
+        "explainFr": "« Mi » = savoir ; « ka … ye » = ne … pas."
+      },
+      {
+        "id": "mo-k3b3-q2",
+        "type": "multiple-choice",
+        "question": "The teacher asks a hard question. You have no idea. What do you say?",
+        "questionFr": "L'enseignant pose une question difficile. Tu n'en sais rien. Que dis-tu ?",
+        "correctAnswer": "M ka mi ye",
+        "options": [
+          "M ka mi ye",
+          "M bãngame",
+          "Yaa sõama",
+          "Barka"
+        ]
+      },
+      {
+        "id": "mo-k3b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"M bãngame\" mean?",
+        "questionFr": "Que veut dire « M bãngame » ?",
+        "correctAnswer": "I know (it)",
+        "options": [
+          "I see, I understand",
+          "Word, speech",
+          "I don't understand",
+          "I know (it)"
+        ],
+        "correctAnswerFr": "Je sais",
+        "optionsFr": [
+          "Je vois, j'ai compris",
+          "Parole, mot",
+          "Je ne comprends pas",
+          "Je sais"
+        ],
+        "explain": "\"M bãngame\" = I know (it).",
+        "explainFr": "« M bãngame » = Je sais."
+      },
+      {
+        "id": "mo-k3b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"M ka wʋm ye\" mean?",
+        "questionFr": "Que veut dire « M ka wʋm ye » ?",
+        "correctAnswer": "I don't understand",
+        "options": [
+          "I don't know",
+          "I know (it)",
+          "I don't understand",
+          "Word, speech"
+        ],
+        "correctAnswerFr": "Je ne comprends pas",
+        "optionsFr": [
+          "Je ne sais pas",
+          "Je sais",
+          "Je ne comprends pas",
+          "Parole, mot"
+        ],
+        "explain": "\"Wʋm\" = hear, understand.",
+        "explainFr": "« Wʋm » = entendre, comprendre."
+      },
+      {
+        "id": "mo-k3b3-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Õhõo\" mean?",
+        "questionFr": "Que veut dire « Õhõo » ?",
+        "correctAnswer": "I see, I understand",
+        "options": [
+          "Say it again",
+          "I see, I understand",
+          "I know (it)",
+          "I don't understand"
+        ],
+        "correctAnswerFr": "Je vois, j'ai compris",
+        "optionsFr": [
+          "Redis-le",
+          "Je vois, j'ai compris",
+          "Je sais",
+          "Je ne comprends pas"
+        ],
+        "explain": "\"Õhõo\" = I see, I understand.",
+        "explainFr": "« Õhõo » = Je vois, j'ai compris."
+      },
+      {
+        "id": "mo-k3b3-q6",
+        "type": "multiple-choice",
+        "question": "The teacher explains. Now you get it. What do you say?",
+        "questionFr": "L'enseignant explique. Maintenant tu comprends. Que dis-tu ?",
+        "correctAnswer": "Õhõo!",
+        "options": [
+          "Õhõo!",
+          "M ka wʋm ye",
+          "Sĩnd-y",
+          "Yel ka be"
+        ]
+      },
+      {
+        "id": "mo-k3b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Maneg n togs\" mean?",
+        "questionFr": "Que veut dire « Maneg n togs » ?",
+        "correctAnswer": "Say it again",
+        "options": [
+          "Say it again",
+          "I know (it)",
+          "I don't understand",
+          "Word, speech"
+        ],
+        "correctAnswerFr": "Redis-le",
+        "optionsFr": [
+          "Redis-le",
+          "Je sais",
+          "Je ne comprends pas",
+          "Parole, mot"
+        ],
+        "explain": "The dictionary's own example: \"Maneg n togs\" = say it once more.",
+        "explainFr": "L'exemple du dictionnaire : « Maneg n togs » = dis-le encore une fois."
+      },
+      {
+        "id": "mo-k3b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Gomde\" mean?",
+        "questionFr": "Que veut dire « Gomde » ?",
+        "correctAnswer": "Word, speech",
+        "options": [
+          "I don't understand",
+          "I see, I understand",
+          "Say it again",
+          "Word, speech"
+        ],
+        "correctAnswerFr": "Parole, mot",
+        "optionsFr": [
+          "Je ne comprends pas",
+          "Je vois, j'ai compris",
+          "Redis-le",
+          "Parole, mot"
+        ],
+        "explain": "\"Gomde\" = Word, speech.",
+        "explainFr": "« Gomde » = Parole, mot."
+      },
+      {
+        "id": "mo-k3b3-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"I see, I understand\" in Mooré?",
+        "questionFr": "Comment dit-on « Je vois, j'ai compris » en mooré ?",
+        "correctAnswer": "Õhõo",
+        "options": [
+          "Õhõo",
+          "M ka mi ye",
+          "M ka wʋm ye",
+          "M bãngame"
+        ],
+        "explain": "\"Õhõo\" = I see, I understand.",
+        "explainFr": "« Õhõo » = Je vois, j'ai compris."
+      },
+      {
+        "id": "mo-k3b3-q10",
+        "type": "multiple-choice",
+        "question": "The teacher speaks too fast. What do you say?",
+        "questionFr": "L'enseignant parle trop vite. Que dis-tu ?",
+        "correctAnswer": "Bilf-bilfu, maneg n togs",
+        "options": [
+          "Bilf-bilfu, maneg n togs",
+          "M ka mi ye",
+          "Yaa sõama",
+          "Sĩnd-y"
+        ]
+      },
+      {
+        "id": "mo-k3b3-q11",
+        "type": "type-answer",
+        "question": "Type \"Say it again\" in Mooré",
+        "questionFr": "Écris « Redis-le » en mooré",
+        "correctAnswer": "Maneg n togs",
+        "explain": "The dictionary's own example: \"Maneg n togs\" = say it once more.",
+        "explainFr": "L'exemple du dictionnaire : « Maneg n togs » = dis-le encore une fois."
+      },
+      {
+        "id": "mo-k3b3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't know\" in Mooré?",
+        "questionFr": "Comment dit-on « Je ne sais pas » en mooré ?",
+        "correctAnswer": "M ka mi ye",
+        "options": [
+          "Maneg n togs",
+          "M bãngame",
+          "M ka mi ye",
+          "Õhõo"
+        ],
+        "explain": "\"Mi\" = know; \"ka … ye\" = not. The dictionary: \"M ka mi …ye\" = I don't know ….",
+        "explainFr": "« Mi » = savoir ; « ka … ye » = ne … pas."
+      },
+      {
+        "id": "mo-k3b3-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Say it again\" in Mooré?",
+        "questionFr": "Comment dit-on « Redis-le » en mooré ?",
+        "correctAnswer": "Maneg n togs",
+        "options": [
+          "Maneg n togs",
+          "M bãngame",
+          "Gomde",
+          "M ka mi ye"
+        ],
+        "explain": "The dictionary's own example: \"Maneg n togs\" = say it once more.",
+        "explainFr": "L'exemple du dictionnaire : « Maneg n togs » = dis-le encore une fois."
+      },
+      {
+        "id": "mo-k3b3-q14",
+        "type": "type-answer",
+        "question": "Tell the teacher you do not understand.",
+        "questionFr": "Dis à l'enseignant que tu ne comprends pas.",
+        "correctAnswer": "M ka wʋm ye"
+      },
+      {
+        "id": "mo-k3b3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't understand\" in Mooré?",
+        "questionFr": "Comment dit-on « Je ne comprends pas » en mooré ?",
+        "correctAnswer": "M ka wʋm ye",
+        "options": [
+          "Õhõo",
+          "M ka mi ye",
+          "Maneg n togs",
+          "M ka wʋm ye"
+        ],
+        "explain": "\"Wʋm\" = hear, understand.",
+        "explainFr": "« Wʋm » = entendre, comprendre."
+      },
+      {
+        "id": "mo-k3b3-q16",
+        "type": "type-answer",
+        "question": "Type \"I see, I understand\" in Mooré",
+        "questionFr": "Écris « Je vois, j'ai compris » en mooré",
+        "correctAnswer": "Õhõo",
+        "explain": "\"Õhõo\" = I see, I understand.",
+        "explainFr": "« Õhõo » = Je vois, j'ai compris."
+      },
+      {
+        "id": "mo-k3b3-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"I know (it)\" in Mooré?",
+        "questionFr": "Comment dit-on « Je sais » en mooré ?",
+        "correctAnswer": "M bãngame",
+        "options": [
+          "M ka mi ye",
+          "Õhõo",
+          "M bãngame",
+          "M ka wʋm ye"
+        ],
+        "explain": "\"M bãngame\" = I know (it).",
+        "explainFr": "« M bãngame » = Je sais."
+      },
+      {
+        "id": "mo-k3b3-q18",
+        "type": "multiple-choice",
+        "question": "Now you know the answer. What do you say?",
+        "questionFr": "Maintenant tu connais la réponse. Que dis-tu ?",
+        "correctAnswer": "M bãngame",
+        "options": [
+          "M bãngame",
+          "M ka mi ye",
+          "M ka wʋm ye",
+          "Maneg n togs"
+        ]
+      },
+      {
+        "id": "mo-k3b3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Word, speech\" in Mooré?",
+        "questionFr": "Comment dit-on « Parole, mot » en mooré ?",
+        "correctAnswer": "Gomde",
+        "options": [
+          "M ka mi ye",
+          "Gomde",
+          "Maneg n togs",
+          "M bãngame"
+        ],
+        "explain": "\"Gomde\" = Word, speech.",
+        "explainFr": "« Gomde » = Parole, mot."
+      },
+      {
+        "id": "mo-k3b3-q20",
+        "type": "type-answer",
+        "question": "Type \"I know (it)\" in Mooré",
+        "questionFr": "Écris « Je sais » en mooré",
+        "correctAnswer": "M bãngame",
+        "explain": "\"M bãngame\" = I know (it).",
+        "explainFr": "« M bãngame » = Je sais."
+      }
+    ]
+  },
+  {
+    "id": "mo-k3b-4",
+    "stageId": "moore-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Fo tara gʋls-moogo? School things",
+    "titleFr": "Fo tara gʋls-moogo ? Les affaires d'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k3b4-q1",
+        "type": "multiple-choice",
+        "question": "Noaga: \"Fo tara gʋls-moogo?\" What does he ask?",
+        "questionFr": "Noaga : « Fo tara gʋls-moogo ? » Que demande-t-il ?",
+        "correctAnswer": "Do you have a pen?",
+        "options": [
+          "Do you have a pen?",
+          "Is this your book?",
+          "Where is the school?",
+          "Are you hungry?"
+        ],
+        "correctAnswerFr": "As-tu un stylo ?",
+        "optionsFr": [
+          "As-tu un stylo ?",
+          "C'est ton livre ?",
+          "Où est l'école ?",
+          "As-tu faim ?"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Fo tara gʋls-moogo?",
+          "reply": "N-ye, m tara!"
+        }
+      },
+      {
+        "id": "mo-k3b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Fo tara gʋls-moogo?\" mean?",
+        "questionFr": "Que veut dire « Fo tara gʋls-moogo? » ?",
+        "correctAnswer": "Do you have a pen?",
+        "options": [
+          "No, I don't have (one)",
+          "Do you have a pen?",
+          "Yes, I have (one)",
+          "Table, desk"
+        ],
+        "correctAnswerFr": "As-tu un stylo ?",
+        "optionsFr": [
+          "Non, je n'en ai pas",
+          "As-tu un stylo ?",
+          "Oui, j'en ai",
+          "Table, bureau"
+        ],
+        "explain": "\"Fo tara\" = you have.",
+        "explainFr": "« Fo tara » = tu as."
+      },
+      {
+        "id": "mo-k3b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"N-ye, m tara\" mean?",
+        "questionFr": "Que veut dire « N-ye, m tara » ?",
+        "correctAnswer": "Yes, I have (one)",
+        "options": [
+          "Yes, I have (one)",
+          "No, I don't have (one)",
+          "Rest, break",
+          "Do you have a pen?"
+        ],
+        "correctAnswerFr": "Oui, j'en ai",
+        "optionsFr": [
+          "Oui, j'en ai",
+          "Non, je n'en ai pas",
+          "Repos, récréation",
+          "As-tu un stylo ?"
+        ],
+        "explain": "\"N-ye\" = yes.",
+        "explainFr": "« N-ye » = oui."
+      },
+      {
+        "id": "mo-k3b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ayo, m ka tar ye\" mean?",
+        "questionFr": "Que veut dire « Ayo, m ka tar ye » ?",
+        "correctAnswer": "No, I don't have (one)",
+        "options": [
+          "No, I don't have (one)",
+          "Rest, break",
+          "Yes, I have (one)",
+          "Lend me"
+        ],
+        "correctAnswerFr": "Non, je n'en ai pas",
+        "optionsFr": [
+          "Non, je n'en ai pas",
+          "Repos, récréation",
+          "Oui, j'en ai",
+          "Prête-moi"
+        ],
+        "explain": "\"Ayo, m ka tar ye\" = No, I don't have (one).",
+        "explainFr": "« Ayo, m ka tar ye » = Non, je n'en ai pas."
+      },
+      {
+        "id": "mo-k3b4-q5",
+        "type": "multiple-choice",
+        "question": "You have no pen. What do you answer?",
+        "questionFr": "Tu n'as pas de stylo. Que réponds-tu ?",
+        "correctAnswer": "Ayo, m ka tar ye",
+        "options": [
+          "Ayo, m ka tar ye",
+          "N-ye, m tara",
+          "M bãngame",
+          "Yaa sõama"
+        ]
+      },
+      {
+        "id": "mo-k3b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Pẽng-m\" mean?",
+        "questionFr": "Que veut dire « Pẽng-m » ?",
+        "correctAnswer": "Lend me",
+        "options": [
+          "Lend me",
+          "Rest, break",
+          "No, I don't have (one)",
+          "Table, desk"
+        ],
+        "correctAnswerFr": "Prête-moi",
+        "optionsFr": [
+          "Prête-moi",
+          "Repos, récréation",
+          "Non, je n'en ai pas",
+          "Table, bureau"
+        ],
+        "explain": "\"Penge\" = lend, borrow.",
+        "explainFr": "« Penge » = prêter, emprunter."
+      },
+      {
+        "id": "mo-k3b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Taable\" mean?",
+        "questionFr": "Que veut dire « Taable » ?",
+        "correctAnswer": "Table, desk",
+        "options": [
+          "No, I don't have (one)",
+          "Rest, break",
+          "Table, desk",
+          "Lend me"
+        ],
+        "correctAnswerFr": "Table, bureau",
+        "optionsFr": [
+          "Non, je n'en ai pas",
+          "Repos, récréation",
+          "Table, bureau",
+          "Prête-moi"
+        ],
+        "explain": "\"Taable\" = Table, desk.",
+        "explainFr": "« Taable » = Table, bureau."
+      },
+      {
+        "id": "mo-k3b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Vʋʋsg\" mean?",
+        "questionFr": "Que veut dire « Vʋʋsg » ?",
+        "correctAnswer": "Rest, break",
+        "options": [
+          "No, I don't have (one)",
+          "Rest, break",
+          "Do you have a pen?",
+          "Yes, I have (one)"
+        ],
+        "correctAnswerFr": "Repos, récréation",
+        "optionsFr": [
+          "Non, je n'en ai pas",
+          "Repos, récréation",
+          "As-tu un stylo ?",
+          "Oui, j'en ai"
+        ],
+        "explain": "\"Vʋʋsg\" = Rest, break.",
+        "explainFr": "« Vʋʋsg » = Repos, récréation."
+      },
+      {
+        "id": "mo-k3b4-q9",
+        "type": "multiple-choice",
+        "question": "Rasmata: \"Pẽng-m f gʋls-moogã.\" What does she want?",
+        "questionFr": "Rasmata : « Pẽng-m f gʋls-moogã. » Que veut-elle ?",
+        "correctAnswer": "To borrow your pen",
+        "options": [
+          "To borrow your pen",
+          "To buy your book",
+          "To sit at your desk",
+          "To go home"
+        ],
+        "correctAnswerFr": "Emprunter ton stylo",
+        "optionsFr": [
+          "Emprunter ton stylo",
+          "Acheter ton livre",
+          "S'asseoir à ton bureau",
+          "Rentrer"
+        ]
+      },
+      {
+        "id": "mo-k3b4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"No, I don't have (one)\" in Mooré?",
+        "questionFr": "Comment dit-on « Non, je n'en ai pas » en mooré ?",
+        "correctAnswer": "Ayo, m ka tar ye",
+        "options": [
+          "N-ye, m tara",
+          "Pẽng-m",
+          "Ayo, m ka tar ye",
+          "Taable"
+        ],
+        "explain": "\"Ayo, m ka tar ye\" = No, I don't have (one).",
+        "explainFr": "« Ayo, m ka tar ye » = Non, je n'en ai pas."
+      },
+      {
+        "id": "mo-k3b4-q11",
+        "type": "type-answer",
+        "question": "Type \"Lend me\" in Mooré",
+        "questionFr": "Écris « Prête-moi » en mooré",
+        "correctAnswer": "Pẽng-m",
+        "explain": "\"Penge\" = lend, borrow.",
+        "explainFr": "« Penge » = prêter, emprunter."
+      },
+      {
+        "id": "mo-k3b4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yes, I have (one)\" in Mooré?",
+        "questionFr": "Comment dit-on « Oui, j'en ai » en mooré ?",
+        "correctAnswer": "N-ye, m tara",
+        "options": [
+          "Fo tara gʋls-moogo?",
+          "Taable",
+          "N-ye, m tara",
+          "Vʋʋsg"
+        ],
+        "explain": "\"N-ye\" = yes.",
+        "explainFr": "« N-ye » = oui."
+      },
+      {
+        "id": "mo-k3b4-q13",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Vʋʋsg wakat ta! Rɩk f korgo.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Vʋʋsg wakat ta! Rɩk f korgo. »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Break time has come: take your bag.",
+        "explainFr": "C'est la récréation : prends ton sac.",
+        "act": {
+          "scene": "school",
+          "line": "Vʋʋsg wakat ta! Rɩk f korgo."
+        }
+      },
+      {
+        "id": "mo-k3b4-q14",
+        "type": "type-answer",
+        "question": "Type \"Yes, I have (one)\" in Mooré",
+        "questionFr": "Écris « Oui, j'en ai » en mooré",
+        "correctAnswer": "N-ye, m tara",
+        "explain": "\"N-ye\" = yes.",
+        "explainFr": "« N-ye » = oui."
+      },
+      {
+        "id": "mo-k3b4-q15",
+        "type": "type-answer",
+        "question": "Type \"Do you have a pen?\" in Mooré",
+        "questionFr": "Écris « As-tu un stylo ? » en mooré",
+        "correctAnswer": "Fo tara gʋls-moogo",
+        "explain": "\"Fo tara\" = you have.",
+        "explainFr": "« Fo tara » = tu as."
+      },
+      {
+        "id": "mo-k3b4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rest, break\" in Mooré?",
+        "questionFr": "Comment dit-on « Repos, récréation » en mooré ?",
+        "correctAnswer": "Vʋʋsg",
+        "options": [
+          "Vʋʋsg",
+          "Pẽng-m",
+          "Ayo, m ka tar ye",
+          "Fo tara gʋls-moogo?"
+        ],
+        "explain": "\"Vʋʋsg\" = Rest, break.",
+        "explainFr": "« Vʋʋsg » = Repos, récréation."
+      },
+      {
+        "id": "mo-k3b4-q17",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Yẽes walgã, m biiga.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Yẽes walgã, m biiga. »",
+        "correctAnswer": "Wipe the board",
+        "options": [
+          "Sit down",
+          "Take your bag",
+          "Wipe the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Efface le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Prends ton sac",
+          "Efface le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Wipe the board, my child.",
+        "explainFr": "Efface le tableau, mon enfant.",
+        "act": {
+          "scene": "school",
+          "line": "Yẽes walgã, m biiga."
+        }
+      },
+      {
+        "id": "mo-k3b4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Do you have a pen?\" in Mooré?",
+        "questionFr": "Comment dit-on « As-tu un stylo ? » en mooré ?",
+        "correctAnswer": "Fo tara gʋls-moogo?",
+        "options": [
+          "Ayo, m ka tar ye",
+          "N-ye, m tara",
+          "Fo tara gʋls-moogo?",
+          "Pẽng-m"
+        ],
+        "explain": "\"Fo tara\" = you have.",
+        "explainFr": "« Fo tara » = tu as."
+      },
+      {
+        "id": "mo-k3b4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table, desk\" in Mooré?",
+        "questionFr": "Comment dit-on « Table, bureau » en mooré ?",
+        "correctAnswer": "Taable",
+        "options": [
+          "Pẽng-m",
+          "Taable",
+          "N-ye, m tara",
+          "Vʋʋsg"
+        ],
+        "explain": "\"Taable\" = Table, desk.",
+        "explainFr": "« Taable » = Table, bureau."
+      },
+      {
+        "id": "mo-k3b4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lend me\" in Mooré?",
+        "questionFr": "Comment dit-on « Prête-moi » en mooré ?",
+        "correctAnswer": "Pẽng-m",
+        "options": [
+          "Ayo, m ka tar ye",
+          "Pẽng-m",
+          "Taable",
+          "Vʋʋsg"
+        ],
+        "explain": "\"Penge\" = lend, borrow.",
+        "explainFr": "« Penge » = prêter, emprunter."
+      }
+    ]
+  },
+  {
+    "id": "mo-k3b-5",
+    "stageId": "moore-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the classroom chest",
+    "titleFr": "Révision : le coffre de la classe",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k3b5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't understand\" in Mooré?",
+        "questionFr": "Comment dit-on « Je ne comprends pas » en mooré ?",
+        "correctAnswer": "M ka wʋm ye",
+        "options": [
+          "Õhõo",
+          "M ka mi ye",
+          "Maneg n togs",
+          "M ka wʋm ye"
+        ],
+        "explain": "\"Wʋm\" = hear, understand.",
+        "explainFr": "« Wʋm » = entendre, comprendre."
+      },
+      {
+        "id": "mo-k3b5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Write\" in Mooré?",
+        "questionFr": "Comment dit-on « Écrire » en mooré ?",
+        "correctAnswer": "Gʋlse",
+        "options": [
+          "Gʋlse",
+          "Gʋls-moogo",
+          "Karme",
+          "Kaorengo"
+        ],
+        "explain": "\"Gʋlse\" = Write.",
+        "explainFr": "« Gʋlse » = Écrire."
+      },
+      {
+        "id": "mo-k3b5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Be quiet (all of you)\" in Mooré?",
+        "questionFr": "Comment dit-on « Taisez-vous » en mooré ?",
+        "correctAnswer": "Sĩnd-y",
+        "options": [
+          "Bilf-bilfu",
+          "Kelg-y",
+          "Yik-y",
+          "Sĩnd-y"
+        ],
+        "explain": "\"Sĩndi\" = be quiet; \"sĩnd-y\" = be quiet, all of you.",
+        "explainFr": "« Sĩndi » = se taire ; « sĩnd-y » = taisez-vous."
+      },
+      {
+        "id": "mo-k3b5-q4",
+        "type": "multiple-choice",
+        "question": "Now you know the answer. What do you say?",
+        "questionFr": "Maintenant tu connais la réponse. Que dis-tu ?",
+        "correctAnswer": "M bãngame",
+        "options": [
+          "M bãngame",
+          "M ka mi ye",
+          "M ka wʋm ye",
+          "Maneg n togs"
+        ]
+      },
+      {
+        "id": "mo-k3b5-q5",
+        "type": "type-answer",
+        "question": "Type \"Do you have a pen?\" in Mooré",
+        "questionFr": "Écris « As-tu un stylo ? » en mooré",
+        "correctAnswer": "Fo tara gʋls-moogo",
+        "explain": "\"Fo tara\" = you have.",
+        "explainFr": "« Fo tara » = tu as."
+      },
+      {
+        "id": "mo-k3b5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"M bãngame\" mean?",
+        "questionFr": "Que veut dire « M bãngame » ?",
+        "correctAnswer": "I know (it)",
+        "options": [
+          "I see, I understand",
+          "Word, speech",
+          "I don't understand",
+          "I know (it)"
+        ],
+        "correctAnswerFr": "Je sais",
+        "optionsFr": [
+          "Je vois, j'ai compris",
+          "Parole, mot",
+          "Je ne comprends pas",
+          "Je sais"
+        ],
+        "explain": "\"M bãngame\" = I know (it).",
+        "explainFr": "« M bãngame » = Je sais."
+      },
+      {
+        "id": "mo-k3b5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Yik-y\" mean?",
+        "questionFr": "Que veut dire « Yik-y » ?",
+        "correctAnswer": "Stand up (all of you)",
+        "options": [
+          "Well done, it is good",
+          "Stand up (all of you)",
+          "Listen (all of you)",
+          "Slowly, little by little"
+        ],
+        "correctAnswerFr": "Levez-vous",
+        "optionsFr": [
+          "C'est bien, bravo",
+          "Levez-vous",
+          "Écoutez",
+          "Doucement, petit à petit"
+        ],
+        "explain": "\"Yik-y\" = Stand up (all of you).",
+        "explainFr": "« Yik-y » = Levez-vous."
+      },
+      {
+        "id": "mo-k3b5-q8",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Vʋʋsg wakat ta! Rɩk f korgo.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Vʋʋsg wakat ta! Rɩk f korgo. »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Break time has come: take your bag.",
+        "explainFr": "C'est la récréation : prends ton sac.",
+        "act": {
+          "scene": "school",
+          "line": "Vʋʋsg wakat ta! Rɩk f korgo."
+        }
+      },
+      {
+        "id": "mo-k3b5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Zĩnd-y\" mean?",
+        "questionFr": "Que veut dire « Zĩnd-y » ?",
+        "correctAnswer": "Sit down (all of you)",
+        "options": [
+          "Well done, it is good",
+          "Listen (all of you)",
+          "Sit down (all of you)",
+          "Slowly, little by little"
+        ],
+        "correctAnswerFr": "Asseyez-vous",
+        "optionsFr": [
+          "C'est bien, bravo",
+          "Écoutez",
+          "Asseyez-vous",
+          "Doucement, petit à petit"
+        ],
+        "explain": "\"Zĩnd-y\" = Sit down (all of you).",
+        "explainFr": "« Zĩnd-y » = Asseyez-vous."
+      },
+      {
+        "id": "mo-k3b5-q10",
+        "type": "type-answer",
+        "question": "Type \"Learn\" in Mooré",
+        "questionFr": "Écris « Apprendre » en mooré",
+        "correctAnswer": "Zãmse",
+        "explain": "\"Zãmse\" = Learn.",
+        "explainFr": "« Zãmse » = Apprendre."
+      },
+      {
+        "id": "mo-k3b5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pen, pencil\" in Mooré?",
+        "questionFr": "Comment dit-on « Stylo, crayon » en mooré ?",
+        "correctAnswer": "Gʋls-moogo",
+        "options": [
+          "Karme",
+          "Kaorengo",
+          "Gʋls-moogo",
+          "Zãmse"
+        ],
+        "explain": "\"Gʋls-moogo\" = Pen, pencil.",
+        "explainFr": "« Gʋls-moogo » = Stylo, crayon."
+      },
+      {
+        "id": "mo-k3b5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"N-ye, m tara\" mean?",
+        "questionFr": "Que veut dire « N-ye, m tara » ?",
+        "correctAnswer": "Yes, I have (one)",
+        "options": [
+          "Yes, I have (one)",
+          "No, I don't have (one)",
+          "Rest, break",
+          "Do you have a pen?"
+        ],
+        "correctAnswerFr": "Oui, j'en ai",
+        "optionsFr": [
+          "Oui, j'en ai",
+          "Non, je n'en ai pas",
+          "Repos, récréation",
+          "As-tu un stylo ?"
+        ],
+        "explain": "\"N-ye\" = yes.",
+        "explainFr": "« N-ye » = oui."
+      },
+      {
+        "id": "mo-k3b5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Read, study\" in Mooré?",
+        "questionFr": "Comment dit-on « Lire, étudier » en mooré ?",
+        "correctAnswer": "Karme",
+        "options": [
+          "Gʋls-bila",
+          "Karme",
+          "Kaorengo",
+          "Zãmse"
+        ],
+        "explain": "\"Karme\" = Read, study.",
+        "explainFr": "« Karme » = Lire, étudier."
+      },
+      {
+        "id": "mo-k3b5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Ayo, m ka tar ye\" mean?",
+        "questionFr": "Que veut dire « Ayo, m ka tar ye » ?",
+        "correctAnswer": "No, I don't have (one)",
+        "options": [
+          "No, I don't have (one)",
+          "Rest, break",
+          "Yes, I have (one)",
+          "Lend me"
+        ],
+        "correctAnswerFr": "Non, je n'en ai pas",
+        "optionsFr": [
+          "Non, je n'en ai pas",
+          "Repos, récréation",
+          "Oui, j'en ai",
+          "Prête-moi"
+        ],
+        "explain": "\"Ayo, m ka tar ye\" = No, I don't have (one).",
+        "explainFr": "« Ayo, m ka tar ye » = Non, je n'en ai pas."
+      },
+      {
+        "id": "mo-k3b5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Listen (all of you)\" in Mooré?",
+        "questionFr": "Comment dit-on « Écoutez » en mooré ?",
+        "correctAnswer": "Kelg-y",
+        "options": [
+          "Sĩnd-y",
+          "Bilf-bilfu",
+          "Zĩnd-y",
+          "Kelg-y"
+        ],
+        "explain": "\"-y\" at the end = all of you: kelg = listen, kelg-y = listen, everyone.",
+        "explainFr": "« -y » à la fin = vous tous : kelg = écoute, kelg-y = écoutez."
+      },
+      {
+        "id": "mo-k3b5-q16",
+        "type": "multiple-choice",
+        "question": "Rasmata: \"Pẽng-m f gʋls-moogã.\" What does she want?",
+        "questionFr": "Rasmata : « Pẽng-m f gʋls-moogã. » Que veut-elle ?",
+        "correctAnswer": "To borrow your pen",
+        "options": [
+          "To borrow your pen",
+          "To buy your book",
+          "To sit at your desk",
+          "To go home"
+        ],
+        "correctAnswerFr": "Emprunter ton stylo",
+        "optionsFr": [
+          "Emprunter ton stylo",
+          "Acheter ton livre",
+          "S'asseoir à ton bureau",
+          "Rentrer"
+        ]
+      },
+      {
+        "id": "mo-k3b5-q17",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Kelg-y! Wilg walgã.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Kelg-y! Wilg walgã. »",
+        "correctAnswer": "Point at the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Montre le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Efface le tableau"
+        ],
+        "explain": "Listen, and point at the board.",
+        "explainFr": "Écoutez, et montre le tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Kelg-y! Wilg walgã."
+        }
+      },
+      {
+        "id": "mo-k3b5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"M ka wʋm ye\" mean?",
+        "questionFr": "Que veut dire « M ka wʋm ye » ?",
+        "correctAnswer": "I don't understand",
+        "options": [
+          "I don't know",
+          "I know (it)",
+          "I don't understand",
+          "Word, speech"
+        ],
+        "correctAnswerFr": "Je ne comprends pas",
+        "optionsFr": [
+          "Je ne sais pas",
+          "Je sais",
+          "Je ne comprends pas",
+          "Parole, mot"
+        ],
+        "explain": "\"Wʋm\" = hear, understand.",
+        "explainFr": "« Wʋm » = entendre, comprendre."
+      },
+      {
+        "id": "mo-k3b5-q19",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Lak f sebrã n karme.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Lak f sebrã n karme. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Open your book and read.",
+        "explainFr": "Ouvre ton livre et lis.",
+        "act": {
+          "scene": "school",
+          "line": "Lak f sebrã n karme."
+        }
+      },
+      {
+        "id": "mo-k3b5-q20",
+        "type": "type-answer",
+        "question": "Type \"Say it again\" in Mooré",
+        "questionFr": "Écris « Redis-le » en mooré",
+        "correctAnswer": "Maneg n togs",
+        "explain": "The dictionary's own example: \"Maneg n togs\" = say it once more.",
+        "explainFr": "L'exemple du dictionnaire : « Maneg n togs » = dis-le encore une fois."
+      }
+    ]
+  },
+  {
+    "id": "mo-k3b-6",
+    "stageId": "moore-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A school day",
+    "titleFr": "Une journée d'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k3b6-q1",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Kelg-y! Yik-y!\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Kelg-y! Yik-y! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Listen: stand up!",
+        "explainFr": "Écoutez : levez-vous !",
+        "act": {
+          "scene": "school",
+          "line": "Kelg-y! Yik-y!"
+        }
+      },
+      {
+        "id": "mo-k3b6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"M ka wʋm ye\" mean?",
+        "questionFr": "Que veut dire « M ka wʋm ye » ?",
+        "correctAnswer": "I don't understand",
+        "options": [
+          "I don't know",
+          "I know (it)",
+          "I don't understand",
+          "Word, speech"
+        ],
+        "correctAnswerFr": "Je ne comprends pas",
+        "optionsFr": [
+          "Je ne sais pas",
+          "Je sais",
+          "Je ne comprends pas",
+          "Parole, mot"
+        ],
+        "explain": "\"Wʋm\" = hear, understand.",
+        "explainFr": "« Wʋm » = entendre, comprendre."
+      },
+      {
+        "id": "mo-k3b6-q3",
+        "type": "type-answer",
+        "question": "Type \"Read, study\" in Mooré",
+        "questionFr": "Écris « Lire, étudier » en mooré",
+        "correctAnswer": "Karme",
+        "explain": "\"Karme\" = Read, study.",
+        "explainFr": "« Karme » = Lire, étudier."
+      },
+      {
+        "id": "mo-k3b6-q4",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Zĩnd-y. Lak f sebrã.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Zĩnd-y. Lak f sebrã. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Sit and open your book.",
+        "explainFr": "Asseyez-vous et ouvre ton livre.",
+        "act": {
+          "scene": "school",
+          "line": "Zĩnd-y. Lak f sebrã."
+        }
+      },
+      {
+        "id": "mo-k3b6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Read, study\" in Mooré?",
+        "questionFr": "Comment dit-on « Lire, étudier » en mooré ?",
+        "correctAnswer": "Karme",
+        "options": [
+          "Gʋls-bila",
+          "Karme",
+          "Kaorengo",
+          "Zãmse"
+        ],
+        "explain": "\"Karme\" = Read, study.",
+        "explainFr": "« Karme » = Lire, étudier."
+      },
+      {
+        "id": "mo-k3b6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lend me\" in Mooré?",
+        "questionFr": "Comment dit-on « Prête-moi » en mooré ?",
+        "correctAnswer": "Pẽng-m",
+        "options": [
+          "Ayo, m ka tar ye",
+          "Pẽng-m",
+          "Taable",
+          "Vʋʋsg"
+        ],
+        "explain": "\"Penge\" = lend, borrow.",
+        "explainFr": "« Penge » = prêter, emprunter."
+      },
+      {
+        "id": "mo-k3b6-q7",
+        "type": "multiple-choice",
+        "question": "Rasmata has no pen. What does she ask you?",
+        "questionFr": "Rasmata n'a pas de stylo. Que te demande-t-elle ?",
+        "correctAnswer": "Pẽng-m gʋls-moogo",
+        "options": [
+          "Pẽng-m gʋls-moogo",
+          "Sĩnd-y",
+          "Yaa sõama",
+          "M ka mi ye"
+        ]
+      },
+      {
+        "id": "mo-k3b6-q8",
+        "type": "type-answer",
+        "question": "Type \"Yes, I have (one)\" in Mooré",
+        "questionFr": "Écris « Oui, j'en ai » en mooré",
+        "correctAnswer": "N-ye, m tara",
+        "explain": "\"N-ye\" = yes.",
+        "explainFr": "« N-ye » = oui."
+      },
+      {
+        "id": "mo-k3b6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"I see, I understand\" in Mooré?",
+        "questionFr": "Comment dit-on « Je vois, j'ai compris » en mooré ?",
+        "correctAnswer": "Õhõo",
+        "options": [
+          "Õhõo",
+          "M ka mi ye",
+          "M ka wʋm ye",
+          "M bãngame"
+        ],
+        "explain": "\"Õhõo\" = I see, I understand.",
+        "explainFr": "« Õhõo » = Je vois, j'ai compris."
+      },
+      {
+        "id": "mo-k3b6-q10",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Gʋls f yʋʋr walgã zugu.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Gʋls f yʋʋr walgã zugu. »",
+        "correctAnswer": "Write your name on the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Wipe the board",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Écris ton nom au tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Efface le tableau",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Write your name on the board.",
+        "explainFr": "Écris ton nom au tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Gʋls f yʋʋr walgã zugu.",
+          "start": {
+            "board": "clean"
+          }
+        }
+      },
+      {
+        "id": "mo-k3b6-q11",
+        "type": "type-answer",
+        "question": "Type \"Listen (all of you)\" in Mooré",
+        "questionFr": "Écris « Écoutez » en mooré",
+        "correctAnswer": "Kelg-y",
+        "explain": "\"-y\" at the end = all of you: kelg = listen, kelg-y = listen, everyone.",
+        "explainFr": "« -y » à la fin = vous tous : kelg = écoute, kelg-y = écoutez."
+      },
+      {
+        "id": "mo-k3b6-q12",
+        "type": "type-answer",
+        "question": "Type \"Be quiet (all of you)\" in Mooré",
+        "questionFr": "Écris « Taisez-vous » en mooré",
+        "correctAnswer": "Sĩnd-y",
+        "explain": "\"Sĩndi\" = be quiet; \"sĩnd-y\" = be quiet, all of you.",
+        "explainFr": "« Sĩndi » = se taire ; « sĩnd-y » = taisez-vous."
+      },
+      {
+        "id": "mo-k3b6-q13",
+        "type": "multiple-choice",
+        "question": "The teacher: \"Yaa sõama!\" You answer:",
+        "questionFr": "L'enseignant : « Yaa sõama ! » Tu réponds :",
+        "correctAnswer": "Barka",
+        "options": [
+          "Barka",
+          "Yaa sõama",
+          "Maan-m sugri",
+          "Ayo"
+        ]
+      },
+      {
+        "id": "mo-k3b6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Zãmse\" mean?",
+        "questionFr": "Que veut dire « Zãmse » ?",
+        "correctAnswer": "Learn",
+        "options": [
+          "Read, study",
+          "Learn",
+          "Pen, pencil",
+          "Letter (of the alphabet)"
+        ],
+        "correctAnswerFr": "Apprendre",
+        "optionsFr": [
+          "Lire, étudier",
+          "Apprendre",
+          "Stylo, crayon",
+          "Lettre (de l'alphabet)"
+        ],
+        "explain": "\"Zãmse\" = Learn.",
+        "explainFr": "« Zãmse » = Apprendre."
+      },
+      {
+        "id": "mo-k3b6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Karme\" mean?",
+        "questionFr": "Que veut dire « Karme » ?",
+        "correctAnswer": "Read, study",
+        "options": [
+          "Reading, lesson",
+          "Read, study",
+          "Learn",
+          "Pen, pencil"
+        ],
+        "correctAnswerFr": "Lire, étudier",
+        "optionsFr": [
+          "Lecture, leçon",
+          "Lire, étudier",
+          "Apprendre",
+          "Stylo, crayon"
+        ],
+        "explain": "\"Karme\" = Read, study.",
+        "explainFr": "« Karme » = Lire, étudier."
+      },
+      {
+        "id": "mo-k3b6-q16",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Vʋʋsg wakat ta! Rɩk f korgo.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Vʋʋsg wakat ta! Rɩk f korgo. »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Break time: take your bag.",
+        "explainFr": "La récré : prends ton sac.",
+        "act": {
+          "scene": "school",
+          "line": "Vʋʋsg wakat ta! Rɩk f korgo."
+        }
+      },
+      {
+        "id": "mo-k3b6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Letter (of the alphabet)\" in Mooré?",
+        "questionFr": "Comment dit-on « Lettre (de l'alphabet) » en mooré ?",
+        "correctAnswer": "Gʋls-bila",
+        "options": [
+          "Kaorengo",
+          "Gʋls-moogo",
+          "Karme",
+          "Gʋls-bila"
+        ],
+        "explain": "\"Gʋls-bila\" = Letter (of the alphabet).",
+        "explainFr": "« Gʋls-bila » = Lettre (de l'alphabet)."
+      },
+      {
+        "id": "mo-k3b6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stand up (all of you)\" in Mooré?",
+        "questionFr": "Comment dit-on « Levez-vous » en mooré ?",
+        "correctAnswer": "Yik-y",
+        "options": [
+          "Yik-y",
+          "Yaa sõama",
+          "Bilf-bilfu",
+          "Sĩnd-y"
+        ],
+        "explain": "\"Yik-y\" = Stand up (all of you).",
+        "explainFr": "« Yik-y » = Levez-vous."
+      },
+      {
+        "id": "mo-k3b6-q19",
+        "type": "multiple-choice",
+        "question": "The teacher explains. Now you get it. What do you say?",
+        "questionFr": "L'enseignant explique. Maintenant tu comprends. Que dis-tu ?",
+        "correctAnswer": "Õhõo!",
+        "options": [
+          "Õhõo!",
+          "M ka wʋm ye",
+          "Sĩnd-y",
+          "Yel ka be"
+        ]
+      },
+      {
+        "id": "mo-k3b6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Write\" in Mooré?",
+        "questionFr": "Comment dit-on « Écrire » en mooré ?",
+        "correctAnswer": "Gʋlse",
+        "options": [
+          "Gʋlse",
+          "Gʋls-moogo",
+          "Karme",
+          "Kaorengo"
+        ],
+        "explain": "\"Gʋlse\" = Write.",
+        "explainFr": "« Gʋlse » = Écrire."
+      }
+    ]
+  },
+  {
+    "id": "mo-k3b-7",
+    "stageId": "moore-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The classroom test",
+    "titleFr": "L'épreuve de la classe",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k3b7-q1",
+        "type": "multiple-choice",
+        "question": "The classroom test. The teacher asks a word you do not know. Best answer?",
+        "questionFr": "L'épreuve de la classe. L'enseignant demande un mot que tu ne connais pas. Meilleure réponse ?",
+        "correctAnswer": "M ka mi ye, maneg n togs",
+        "options": [
+          "M ka mi ye, maneg n togs",
+          "Yaa sõama",
+          "Sĩnd-y",
+          "Ne y zaabre"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Gomd-kãngã võor yaa bõe?"
+        }
+      },
+      {
+        "id": "mo-k3b7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Write\" in Mooré?",
+        "questionFr": "Comment dit-on « Écrire » en mooré ?",
+        "correctAnswer": "Gʋlse",
+        "options": [
+          "Gʋlse",
+          "Gʋls-moogo",
+          "Karme",
+          "Kaorengo"
+        ],
+        "explain": "\"Gʋlse\" = Write.",
+        "explainFr": "« Gʋlse » = Écrire."
+      },
+      {
+        "id": "mo-k3b7-m2",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Vʋʋsg wakat ta! Rɩk f korgo.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Vʋʋsg wakat ta! Rɩk f korgo. »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Break time: take your bag.",
+        "explainFr": "La récré : prends ton sac.",
+        "act": {
+          "scene": "school",
+          "line": "Vʋʋsg wakat ta! Rɩk f korgo."
+        }
+      },
+      {
+        "id": "mo-k3b7-m3",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Kelg-y! Yik-y!\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Kelg-y! Yik-y! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Listen: stand up!",
+        "explainFr": "Écoutez : levez-vous !",
+        "act": {
+          "scene": "school",
+          "line": "Kelg-y! Yik-y!"
+        }
+      },
+      {
+        "id": "mo-k3b7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"N-ye, m tara\" mean?",
+        "questionFr": "Que veut dire « N-ye, m tara » ?",
+        "correctAnswer": "Yes, I have (one)",
+        "options": [
+          "Yes, I have (one)",
+          "No, I don't have (one)",
+          "Rest, break",
+          "Do you have a pen?"
+        ],
+        "correctAnswerFr": "Oui, j'en ai",
+        "optionsFr": [
+          "Oui, j'en ai",
+          "Non, je n'en ai pas",
+          "Repos, récréation",
+          "As-tu un stylo ?"
+        ],
+        "explain": "\"N-ye\" = yes.",
+        "explainFr": "« N-ye » = oui."
+      },
+      {
+        "id": "mo-k3b7-m5",
+        "type": "type-answer",
+        "question": "Type \"Yes, I have (one)\" in Mooré",
+        "questionFr": "Écris « Oui, j'en ai » en mooré",
+        "correctAnswer": "N-ye, m tara",
+        "explain": "\"N-ye\" = yes.",
+        "explainFr": "« N-ye » = oui."
+      },
+      {
+        "id": "mo-k3b7-m6",
+        "type": "type-answer",
+        "question": "Type \"I know (it)\" in Mooré",
+        "questionFr": "Écris « Je sais » en mooré",
+        "correctAnswer": "M bãngame",
+        "explain": "\"M bãngame\" = I know (it).",
+        "explainFr": "« M bãngame » = Je sais."
+      },
+      {
+        "id": "mo-k3b7-m7",
+        "type": "type-answer",
+        "question": "Type \"Listen (all of you)\" in Mooré",
+        "questionFr": "Écris « Écoutez » en mooré",
+        "correctAnswer": "Kelg-y",
+        "explain": "\"-y\" at the end = all of you: kelg = listen, kelg-y = listen, everyone.",
+        "explainFr": "« -y » à la fin = vous tous : kelg = écoute, kelg-y = écoutez."
+      },
+      {
+        "id": "mo-k3b7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Say it again\" in Mooré?",
+        "questionFr": "Comment dit-on « Redis-le » en mooré ?",
+        "correctAnswer": "Maneg n togs",
+        "options": [
+          "Maneg n togs",
+          "M bãngame",
+          "Gomde",
+          "M ka mi ye"
+        ],
+        "explain": "The dictionary's own example: \"Maneg n togs\" = say it once more.",
+        "explainFr": "L'exemple du dictionnaire : « Maneg n togs » = dis-le encore une fois."
+      },
+      {
+        "id": "mo-k3b7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stand up (all of you)\" in Mooré?",
+        "questionFr": "Comment dit-on « Levez-vous » en mooré ?",
+        "correctAnswer": "Yik-y",
+        "options": [
+          "Yik-y",
+          "Yaa sõama",
+          "Bilf-bilfu",
+          "Sĩnd-y"
+        ],
+        "explain": "\"Yik-y\" = Stand up (all of you).",
+        "explainFr": "« Yik-y » = Levez-vous."
+      },
+      {
+        "id": "mo-k3b7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Gʋlse\" mean?",
+        "questionFr": "Que veut dire « Gʋlse » ?",
+        "correctAnswer": "Write",
+        "options": [
+          "Learn",
+          "Letter (of the alphabet)",
+          "Reading, lesson",
+          "Write"
+        ],
+        "correctAnswerFr": "Écrire",
+        "optionsFr": [
+          "Apprendre",
+          "Lettre (de l'alphabet)",
+          "Lecture, leçon",
+          "Écrire"
+        ],
+        "explain": "\"Gʋlse\" = Write.",
+        "explainFr": "« Gʋlse » = Écrire."
+      },
+      {
+        "id": "mo-k3b7-m11",
+        "type": "multiple-choice",
+        "question": "You have no pen. What do you answer?",
+        "questionFr": "Tu n'as pas de stylo. Que réponds-tu ?",
+        "correctAnswer": "Ayo, m ka tar ye",
+        "options": [
+          "Ayo, m ka tar ye",
+          "N-ye, m tara",
+          "M bãngame",
+          "Yaa sõama"
+        ]
+      },
+      {
+        "id": "mo-k3b7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Zĩnd-y\" mean?",
+        "questionFr": "Que veut dire « Zĩnd-y » ?",
+        "correctAnswer": "Sit down (all of you)",
+        "options": [
+          "Well done, it is good",
+          "Listen (all of you)",
+          "Sit down (all of you)",
+          "Slowly, little by little"
+        ],
+        "correctAnswerFr": "Asseyez-vous",
+        "optionsFr": [
+          "C'est bien, bravo",
+          "Écoutez",
+          "Asseyez-vous",
+          "Doucement, petit à petit"
+        ],
+        "explain": "\"Zĩnd-y\" = Sit down (all of you).",
+        "explainFr": "« Zĩnd-y » = Asseyez-vous."
+      },
+      {
+        "id": "mo-k3b7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Kelg-y\" mean?",
+        "questionFr": "Que veut dire « Kelg-y » ?",
+        "correctAnswer": "Listen (all of you)",
+        "options": [
+          "Slowly, little by little",
+          "Well done, it is good",
+          "Be quiet (all of you)",
+          "Listen (all of you)"
+        ],
+        "correctAnswerFr": "Écoutez",
+        "optionsFr": [
+          "Doucement, petit à petit",
+          "C'est bien, bravo",
+          "Taisez-vous",
+          "Écoutez"
+        ],
+        "explain": "\"-y\" at the end = all of you: kelg = listen, kelg-y = listen, everyone.",
+        "explainFr": "« -y » à la fin = vous tous : kelg = écoute, kelg-y = écoutez."
+      },
+      {
+        "id": "mo-k3b7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"Maneg n togs\" mean?",
+        "questionFr": "Que veut dire « Maneg n togs » ?",
+        "correctAnswer": "Say it again",
+        "options": [
+          "Say it again",
+          "I know (it)",
+          "I don't understand",
+          "Word, speech"
+        ],
+        "correctAnswerFr": "Redis-le",
+        "optionsFr": [
+          "Redis-le",
+          "Je sais",
+          "Je ne comprends pas",
+          "Parole, mot"
+        ],
+        "explain": "The dictionary's own example: \"Maneg n togs\" = say it once more.",
+        "explainFr": "L'exemple du dictionnaire : « Maneg n togs » = dis-le encore une fois."
+      },
+      {
+        "id": "mo-k3b7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Word, speech\" in Mooré?",
+        "questionFr": "Comment dit-on « Parole, mot » en mooré ?",
+        "correctAnswer": "Gomde",
+        "options": [
+          "M ka mi ye",
+          "Gomde",
+          "Maneg n togs",
+          "M bãngame"
+        ],
+        "explain": "\"Gomde\" = Word, speech.",
+        "explainFr": "« Gomde » = Parole, mot."
+      },
+      {
+        "id": "mo-k3b7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Learn\" in Mooré?",
+        "questionFr": "Comment dit-on « Apprendre » en mooré ?",
+        "correctAnswer": "Zãmse",
+        "options": [
+          "Gʋls-moogo",
+          "Gʋlse",
+          "Zãmse",
+          "Kaorengo"
+        ],
+        "explain": "\"Zãmse\" = Learn.",
+        "explainFr": "« Zãmse » = Apprendre."
+      },
+      {
+        "id": "mo-k3b7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Read, study\" in Mooré?",
+        "questionFr": "Comment dit-on « Lire, étudier » en mooré ?",
+        "correctAnswer": "Karme",
+        "options": [
+          "Gʋls-bila",
+          "Karme",
+          "Kaorengo",
+          "Zãmse"
+        ],
+        "explain": "\"Karme\" = Read, study.",
+        "explainFr": "« Karme » = Lire, étudier."
+      },
+      {
+        "id": "mo-k3b7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lend me\" in Mooré?",
+        "questionFr": "Comment dit-on « Prête-moi » en mooré ?",
+        "correctAnswer": "Pẽng-m",
+        "options": [
+          "Ayo, m ka tar ye",
+          "Pẽng-m",
+          "Taable",
+          "Vʋʋsg"
+        ],
+        "explain": "\"Penge\" = lend, borrow.",
+        "explainFr": "« Penge » = prêter, emprunter."
+      },
+      {
+        "id": "mo-k3b7-q20",
+        "type": "multiple-choice",
+        "question": "The teacher smiles: \"Fo zãmsa sõama!\" What does he say?",
+        "questionFr": "L'enseignant sourit : « Fo zãmsa sõama ! » Que dit-il ?",
+        "correctAnswer": "You learned well!",
+        "options": [
+          "You learned well!",
+          "You are late!",
+          "Go home!",
+          "Be quiet!"
+        ],
+        "correctAnswerFr": "Tu as bien appris !",
+        "optionsFr": [
+          "Tu as bien appris !",
+          "Tu es en retard !",
+          "Rentre !",
+          "Tais-toi !"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Fo zãmsa sõama!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "mo-k3c-1",
+    "stageId": "moore-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Piig la a ye: numbers 8-15",
+    "titleFr": "Piig la a ye : les nombres 8-15",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k3c1-q1",
+        "type": "multiple-choice",
+        "question": "How is \"eleven\" made in Mooré?",
+        "questionFr": "Comment se forme « onze » en mooré ?",
+        "correctAnswer": "Ten and one: piig la a ye",
+        "options": [
+          "Ten and one: piig la a ye",
+          "Two fives",
+          "A new word",
+          "Twenty minus nine"
+        ],
+        "correctAnswerFr": "Dix et un : piig la a ye",
+        "optionsFr": [
+          "Dix et un : piig la a ye",
+          "Deux cinq",
+          "Un mot nouveau",
+          "Vingt moins neuf"
+        ]
+      },
+      {
+        "id": "mo-k3c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Piig la a ye\" mean?",
+        "questionFr": "Que veut dire « Piig la a ye » ?",
+        "correctAnswer": "Eleven",
+        "options": [
+          "Eleven",
+          "Fifteen",
+          "Thirteen",
+          "Fourteen"
+        ],
+        "correctAnswerFr": "Onze",
+        "optionsFr": [
+          "Onze",
+          "Quinze",
+          "Treize",
+          "Quatorze"
+        ],
+        "explain": "\"Piig la a ye\" = ten and one: eleven.",
+        "explainFr": "« Piig la a ye » = dix et un : onze."
+      },
+      {
+        "id": "mo-k3c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Piig la a yiibu\" mean?",
+        "questionFr": "Que veut dire « Piig la a yiibu » ?",
+        "correctAnswer": "Twelve",
+        "options": [
+          "Twelve",
+          "Thirteen",
+          "Nine",
+          "Fifteen"
+        ],
+        "correctAnswerFr": "Douze",
+        "optionsFr": [
+          "Douze",
+          "Treize",
+          "Neuf",
+          "Quinze"
+        ],
+        "explain": "\"Piig la a yiibu\" = Twelve.",
+        "explainFr": "« Piig la a yiibu » = Douze."
+      },
+      {
+        "id": "mo-k3c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Piig la a tãabo\" mean?",
+        "questionFr": "Que veut dire « Piig la a tãabo » ?",
+        "correctAnswer": "Thirteen",
+        "options": [
+          "Eleven",
+          "Fourteen",
+          "Thirteen",
+          "Twelve"
+        ],
+        "correctAnswerFr": "Treize",
+        "optionsFr": [
+          "Onze",
+          "Quatorze",
+          "Treize",
+          "Douze"
+        ],
+        "explain": "\"Piig la a tãabo\" = Thirteen.",
+        "explainFr": "« Piig la a tãabo » = Treize."
+      },
+      {
+        "id": "mo-k3c1-q5",
+        "type": "multiple-choice",
+        "question": "Rasmata asks: \"Kõ-m bordɩ a nii.\" Give the right number.",
+        "questionFr": "Rasmata demande : « Kõ-m bordɩ a nii. » Donne le bon nombre.",
+        "correctAnswer": "8",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "\"Nii\" = eight.",
+        "explainFr": "« Nii » = huit.",
+        "act": {
+          "scene": "food",
+          "line": "Kõ-m bordɩ a nii.",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "mo-k3c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Piig la a naase\" mean?",
+        "questionFr": "Que veut dire « Piig la a naase » ?",
+        "correctAnswer": "Fourteen",
+        "options": [
+          "Nine",
+          "Fourteen",
+          "Twelve",
+          "Thirteen"
+        ],
+        "correctAnswerFr": "Quatorze",
+        "optionsFr": [
+          "Neuf",
+          "Quatorze",
+          "Douze",
+          "Treize"
+        ],
+        "explain": "\"Piig la a naase\" = Fourteen.",
+        "explainFr": "« Piig la a naase » = Quatorze."
+      },
+      {
+        "id": "mo-k3c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Piig la a nu\" mean?",
+        "questionFr": "Que veut dire « Piig la a nu » ?",
+        "correctAnswer": "Fifteen",
+        "options": [
+          "Eleven",
+          "Fifteen",
+          "Fourteen",
+          "Thirteen"
+        ],
+        "correctAnswerFr": "Quinze",
+        "optionsFr": [
+          "Onze",
+          "Quinze",
+          "Quatorze",
+          "Treize"
+        ],
+        "explain": "\"Piig la a nu\" = Fifteen.",
+        "explainFr": "« Piig la a nu » = Quinze."
+      },
+      {
+        "id": "mo-k3c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Nii\" mean?",
+        "questionFr": "Que veut dire « Nii » ?",
+        "correctAnswer": "Eight",
+        "options": [
+          "Eight",
+          "Twelve",
+          "Thirteen",
+          "Eleven"
+        ],
+        "correctAnswerFr": "Huit",
+        "optionsFr": [
+          "Huit",
+          "Douze",
+          "Treize",
+          "Onze"
+        ],
+        "explain": "\"Nii\" = Eight.",
+        "explainFr": "« Nii » = Huit."
+      },
+      {
+        "id": "mo-k3c1-q9",
+        "type": "multiple-choice",
+        "question": "Yaaba Kulga asks: \"Bordɩ a wɛ.\" Give the right number.",
+        "questionFr": "Yaaba Kulga demande : « Bordɩ a wɛ. » Donne le bon nombre.",
+        "correctAnswer": "9",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "\"Wɛ\" = nine.",
+        "explainFr": "« Wɛ » = neuf.",
+        "act": {
+          "scene": "food",
+          "line": "Bordɩ a wɛ.",
+          "npc": "elder",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "mo-k3c1-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Wɛ\" mean?",
+        "questionFr": "Que veut dire « Wɛ » ?",
+        "correctAnswer": "Nine",
+        "options": [
+          "Fourteen",
+          "Nine",
+          "Fifteen",
+          "Eight"
+        ],
+        "correctAnswerFr": "Neuf",
+        "optionsFr": [
+          "Quatorze",
+          "Neuf",
+          "Quinze",
+          "Huit"
+        ],
+        "explain": "\"Wɛ\" = Nine.",
+        "explainFr": "« Wɛ » = Neuf."
+      },
+      {
+        "id": "mo-k3c1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thirteen\" in Mooré?",
+        "questionFr": "Comment dit-on « Treize » en mooré ?",
+        "correctAnswer": "Piig la a tãabo",
+        "options": [
+          "Piig la a nu",
+          "Piig la a tãabo",
+          "Piig la a naase",
+          "Wɛ"
+        ],
+        "explain": "\"Piig la a tãabo\" = Thirteen.",
+        "explainFr": "« Piig la a tãabo » = Treize."
+      },
+      {
+        "id": "mo-k3c1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fifteen\" in Mooré?",
+        "questionFr": "Comment dit-on « Quinze » en mooré ?",
+        "correctAnswer": "Piig la a nu",
+        "options": [
+          "Piig la a ye",
+          "Wɛ",
+          "Piig la a nu",
+          "Nii"
+        ],
+        "explain": "\"Piig la a nu\" = Fifteen.",
+        "explainFr": "« Piig la a nu » = Quinze."
+      },
+      {
+        "id": "mo-k3c1-q13",
+        "type": "multiple-choice",
+        "question": "What is \"piig la a yiibu\"?",
+        "questionFr": "Que vaut « piig la a yiibu » ?",
+        "correctAnswer": "12",
+        "options": [
+          "12",
+          "2",
+          "20",
+          "11"
+        ]
+      },
+      {
+        "id": "mo-k3c1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eight\" in Mooré?",
+        "questionFr": "Comment dit-on « Huit » en mooré ?",
+        "correctAnswer": "Nii",
+        "options": [
+          "Wɛ",
+          "Piig la a tãabo",
+          "Piig la a naase",
+          "Nii"
+        ],
+        "explain": "\"Nii\" = Eight.",
+        "explainFr": "« Nii » = Huit."
+      },
+      {
+        "id": "mo-k3c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fourteen\" in Mooré?",
+        "questionFr": "Comment dit-on « Quatorze » en mooré ?",
+        "correctAnswer": "Piig la a naase",
+        "options": [
+          "Piig la a naase",
+          "Piig la a ye",
+          "Piig la a yiibu",
+          "Wɛ"
+        ],
+        "explain": "\"Piig la a naase\" = Fourteen.",
+        "explainFr": "« Piig la a naase » = Quatorze."
+      },
+      {
+        "id": "mo-k3c1-q16",
+        "type": "type-answer",
+        "question": "Type \"Eight\" in Mooré",
+        "questionFr": "Écris « Huit » en mooré",
+        "correctAnswer": "Nii",
+        "explain": "\"Nii\" = Eight.",
+        "explainFr": "« Nii » = Huit."
+      },
+      {
+        "id": "mo-k3c1-q17",
+        "type": "multiple-choice",
+        "question": "Rasmata asks: \"Wa ne laas a piiga.\" Give the right number.",
+        "questionFr": "Rasmata demande : « Wa ne laas a piiga. » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Ten plates: a big family!",
+        "explainFr": "Dix assiettes : une grande famille !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Wa ne laas a piiga.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "mo-k3c1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nine\" in Mooré?",
+        "questionFr": "Comment dit-on « Neuf » en mooré ?",
+        "correctAnswer": "Wɛ",
+        "options": [
+          "Wɛ",
+          "Piig la a ye",
+          "Piig la a naase",
+          "Piig la a nu"
+        ],
+        "explain": "\"Wɛ\" = Nine.",
+        "explainFr": "« Wɛ » = Neuf."
+      },
+      {
+        "id": "mo-k3c1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eleven\" in Mooré?",
+        "questionFr": "Comment dit-on « Onze » en mooré ?",
+        "correctAnswer": "Piig la a ye",
+        "options": [
+          "Nii",
+          "Piig la a ye",
+          "Piig la a naase",
+          "Piig la a nu"
+        ],
+        "explain": "\"Piig la a ye\" = ten and one: eleven.",
+        "explainFr": "« Piig la a ye » = dix et un : onze."
+      },
+      {
+        "id": "mo-k3c1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twelve\" in Mooré?",
+        "questionFr": "Comment dit-on « Douze » en mooré ?",
+        "correctAnswer": "Piig la a yiibu",
+        "options": [
+          "Piig la a yiibu",
+          "Piig la a tãabo",
+          "Wɛ",
+          "Nii"
+        ],
+        "explain": "\"Piig la a yiibu\" = Twelve.",
+        "explainFr": "« Piig la a yiibu » = Douze."
+      }
+    ]
+  },
+  {
+    "id": "mo-k3c-2",
+    "stageId": "moore-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Pisi: numbers to twenty",
+    "titleFr": "Pisi : les nombres jusqu'à vingt",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k3c2-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Piig la a yoobe\" mean?",
+        "questionFr": "Que veut dire « Piig la a yoobe » ?",
+        "correctAnswer": "Sixteen",
+        "options": [
+          "Twenty",
+          "Sixteen",
+          "Seventeen",
+          "All of us"
+        ],
+        "correctAnswerFr": "Seize",
+        "optionsFr": [
+          "Vingt",
+          "Seize",
+          "Dix-sept",
+          "Nous tous"
+        ],
+        "explain": "\"Piig la a yoobe\" = Sixteen.",
+        "explainFr": "« Piig la a yoobe » = Seize."
+      },
+      {
+        "id": "mo-k3c2-q2",
+        "type": "multiple-choice",
+        "question": "Which number is \"pisi\"?",
+        "questionFr": "Quel nombre est « pisi » ?",
+        "correctAnswer": "20",
+        "options": [
+          "20",
+          "12",
+          "2",
+          "10"
+        ]
+      },
+      {
+        "id": "mo-k3c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Piig la a yopoe\" mean?",
+        "questionFr": "Que veut dire « Piig la a yopoe » ?",
+        "correctAnswer": "Seventeen",
+        "options": [
+          "Nineteen",
+          "Sixteen",
+          "All of us",
+          "Seventeen"
+        ],
+        "correctAnswerFr": "Dix-sept",
+        "optionsFr": [
+          "Dix-neuf",
+          "Seize",
+          "Nous tous",
+          "Dix-sept"
+        ],
+        "explain": "\"Piig la a yopoe\" = Seventeen.",
+        "explainFr": "« Piig la a yopoe » = Dix-sept."
+      },
+      {
+        "id": "mo-k3c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Piig la a nii\" mean?",
+        "questionFr": "Que veut dire « Piig la a nii » ?",
+        "correctAnswer": "Eighteen",
+        "options": [
+          "Eighteen",
+          "All of us",
+          "Nineteen",
+          "Sixteen"
+        ],
+        "correctAnswerFr": "Dix-huit",
+        "optionsFr": [
+          "Dix-huit",
+          "Nous tous",
+          "Dix-neuf",
+          "Seize"
+        ],
+        "explain": "\"Piig la a nii\" = Eighteen.",
+        "explainFr": "« Piig la a nii » = Dix-huit."
+      },
+      {
+        "id": "mo-k3c2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Piig la a wɛ\" mean?",
+        "questionFr": "Que veut dire « Piig la a wɛ » ?",
+        "correctAnswer": "Nineteen",
+        "options": [
+          "All of us",
+          "Eighteen",
+          "Seventeen",
+          "Nineteen"
+        ],
+        "correctAnswerFr": "Dix-neuf",
+        "optionsFr": [
+          "Nous tous",
+          "Dix-huit",
+          "Dix-sept",
+          "Dix-neuf"
+        ],
+        "explain": "\"Piig la a wɛ\" = Nineteen.",
+        "explainFr": "« Piig la a wɛ » = Dix-neuf."
+      },
+      {
+        "id": "mo-k3c2-q6",
+        "type": "multiple-choice",
+        "question": "Count on: piig la a nu, piig la a yoobe, ...?",
+        "questionFr": "Continue : piig la a nu, piig la a yoobe, ... ?",
+        "correctAnswer": "Piig la a yopoe",
+        "options": [
+          "Piig la a yopoe",
+          "Piig la a naase",
+          "Pisi",
+          "Piig la a ye"
+        ]
+      },
+      {
+        "id": "mo-k3c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Pisi\" mean?",
+        "questionFr": "Que veut dire « Pisi » ?",
+        "correctAnswer": "Twenty",
+        "options": [
+          "Eighteen",
+          "Seventeen",
+          "Twenty",
+          "Number, digit"
+        ],
+        "correctAnswerFr": "Vingt",
+        "optionsFr": [
+          "Dix-huit",
+          "Dix-sept",
+          "Vingt",
+          "Chiffre"
+        ],
+        "explain": "\"Pisi\" = twenty. In money it also means 100 francs CFA.",
+        "explainFr": "« Pisi » = vingt. En argent, cela veut aussi dire 100 francs CFA."
+      },
+      {
+        "id": "mo-k3c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Tõnd fãa\" mean?",
+        "questionFr": "Que veut dire « Tõnd fãa » ?",
+        "correctAnswer": "All of us",
+        "options": [
+          "Twenty",
+          "Number, digit",
+          "Nineteen",
+          "All of us"
+        ],
+        "correctAnswerFr": "Nous tous",
+        "optionsFr": [
+          "Vingt",
+          "Chiffre",
+          "Dix-neuf",
+          "Nous tous"
+        ],
+        "explain": "\"Tõnd fãa\" = All of us.",
+        "explainFr": "« Tõnd fãa » = Nous tous."
+      },
+      {
+        "id": "mo-k3c2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Sõd-bila\" mean?",
+        "questionFr": "Que veut dire « Sõd-bila » ?",
+        "correctAnswer": "Number, digit",
+        "options": [
+          "Number, digit",
+          "Eighteen",
+          "Twenty",
+          "Sixteen"
+        ],
+        "correctAnswerFr": "Chiffre",
+        "optionsFr": [
+          "Chiffre",
+          "Dix-huit",
+          "Vingt",
+          "Seize"
+        ],
+        "explain": "\"Sõd-bila\" = Number, digit.",
+        "explainFr": "« Sõd-bila » = Chiffre."
+      },
+      {
+        "id": "mo-k3c2-q10",
+        "type": "multiple-choice",
+        "question": "Rasmata has 19 mangoes. How does she say 19?",
+        "questionFr": "Rasmata a 19 mangues. Comment dit-elle 19 ?",
+        "correctAnswer": "Piig la a wɛ",
+        "options": [
+          "Piig la a wɛ",
+          "Piig la a nii",
+          "Wɛ",
+          "Pisi"
+        ]
+      },
+      {
+        "id": "mo-k3c2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"All of us\" in Mooré?",
+        "questionFr": "Comment dit-on « Nous tous » en mooré ?",
+        "correctAnswer": "Tõnd fãa",
+        "options": [
+          "Piig la a yoobe",
+          "Piig la a wɛ",
+          "Pisi",
+          "Tõnd fãa"
+        ],
+        "explain": "\"Tõnd fãa\" = All of us.",
+        "explainFr": "« Tõnd fãa » = Nous tous."
+      },
+      {
+        "id": "mo-k3c2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twenty\" in Mooré?",
+        "questionFr": "Comment dit-on « Vingt » en mooré ?",
+        "correctAnswer": "Pisi",
+        "options": [
+          "Piig la a wɛ",
+          "Pisi",
+          "Piig la a yopoe",
+          "Piig la a yoobe"
+        ],
+        "explain": "\"Pisi\" = twenty. In money it also means 100 francs CFA.",
+        "explainFr": "« Pisi » = vingt. En argent, cela veut aussi dire 100 francs CFA."
+      },
+      {
+        "id": "mo-k3c2-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Number, digit\" in Mooré?",
+        "questionFr": "Comment dit-on « Chiffre » en mooré ?",
+        "correctAnswer": "Sõd-bila",
+        "options": [
+          "Piig la a yoobe",
+          "Sõd-bila",
+          "Piig la a nii",
+          "Piig la a wɛ"
+        ],
+        "explain": "\"Sõd-bila\" = Number, digit.",
+        "explainFr": "« Sõd-bila » = Chiffre."
+      },
+      {
+        "id": "mo-k3c2-q14",
+        "type": "multiple-choice",
+        "question": "At the market, Noaga pays \"pisi\". How much is that in francs CFA?",
+        "questionFr": "Au marché, Noaga paie « pisi ». Combien de francs CFA ?",
+        "correctAnswer": "100 francs",
+        "options": [
+          "100 francs",
+          "20 francs",
+          "2 francs",
+          "1000 francs"
+        ],
+        "explain": "Mossi count money in 5-franc pieces: pisi (20) = 100 F, piiga (10) = 50 F. The dictionary gives both meanings.",
+        "explainFr": "Les Mossi comptent l'argent en pièces de 5 F : pisi (20) = 100 F, piiga (10) = 50 F. Le dictionnaire donne les deux sens."
+      },
+      {
+        "id": "mo-k3c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nineteen\" in Mooré?",
+        "questionFr": "Comment dit-on « Dix-neuf » en mooré ?",
+        "correctAnswer": "Piig la a wɛ",
+        "options": [
+          "Piig la a yoobe",
+          "Piig la a nii",
+          "Tõnd fãa",
+          "Piig la a wɛ"
+        ],
+        "explain": "\"Piig la a wɛ\" = Nineteen.",
+        "explainFr": "« Piig la a wɛ » = Dix-neuf."
+      },
+      {
+        "id": "mo-k3c2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sixteen\" in Mooré?",
+        "questionFr": "Comment dit-on « Seize » en mooré ?",
+        "correctAnswer": "Piig la a yoobe",
+        "options": [
+          "Pisi",
+          "Piig la a yoobe",
+          "Piig la a wɛ",
+          "Piig la a yopoe"
+        ],
+        "explain": "\"Piig la a yoobe\" = Sixteen.",
+        "explainFr": "« Piig la a yoobe » = Seize."
+      },
+      {
+        "id": "mo-k3c2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Seventeen\" in Mooré?",
+        "questionFr": "Comment dit-on « Dix-sept » en mooré ?",
+        "correctAnswer": "Piig la a yopoe",
+        "options": [
+          "Piig la a nii",
+          "Tõnd fãa",
+          "Piig la a yopoe",
+          "Pisi"
+        ],
+        "explain": "\"Piig la a yopoe\" = Seventeen.",
+        "explainFr": "« Piig la a yopoe » = Dix-sept."
+      },
+      {
+        "id": "mo-k3c2-q18",
+        "type": "multiple-choice",
+        "question": "\"Tõnd fãa, tõnd yaa a pisi.\" How many are you?",
+        "questionFr": "« Tõnd fãa, tõnd yaa a pisi. » Combien êtes-vous ?",
+        "correctAnswer": "20",
+        "options": [
+          "20",
+          "12",
+          "10",
+          "2"
+        ],
+        "explain": "\"Tõnd fãa\" = all of us, \"tõnd yaa a …\" = we are ….",
+        "explainFr": "« Tõnd fãa » = nous tous, « tõnd yaa a … » = nous sommes …."
+      },
+      {
+        "id": "mo-k3c2-q19",
+        "type": "type-answer",
+        "question": "Type \"Twenty\" in Mooré",
+        "questionFr": "Écris « Vingt » en mooré",
+        "correctAnswer": "Pisi",
+        "explain": "\"Pisi\" = twenty. In money it also means 100 francs CFA.",
+        "explainFr": "« Pisi » = vingt. En argent, cela veut aussi dire 100 francs CFA."
+      },
+      {
+        "id": "mo-k3c2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eighteen\" in Mooré?",
+        "questionFr": "Comment dit-on « Dix-huit » en mooré ?",
+        "correctAnswer": "Piig la a nii",
+        "options": [
+          "Piig la a yoobe",
+          "Piig la a nii",
+          "Tõnd fãa",
+          "Sõd-bila"
+        ],
+        "explain": "\"Piig la a nii\" = Eighteen.",
+        "explainFr": "« Piig la a nii » = Dix-huit."
+      }
+    ]
+  },
+  {
+    "id": "mo-k3c-3",
+    "stageId": "moore-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Fo tara yʋʋm a wãna? How old are you?",
+    "titleFr": "Fo tara yʋʋm a wãna ? Quel âge as-tu ?",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k3c3-q1",
+        "type": "multiple-choice",
+        "question": "Noaga: \"Fo tara yʋʋm a wãna?\" What does he ask?",
+        "questionFr": "Noaga : « Fo tara yʋʋm a wãna ? » Que demande-t-il ?",
+        "correctAnswer": "How old are you?",
+        "options": [
+          "How old are you?",
+          "What is your name?",
+          "Where do you live?",
+          "How much is it?"
+        ],
+        "correctAnswerFr": "Quel âge as-tu ?",
+        "optionsFr": [
+          "Quel âge as-tu ?",
+          "Comment tu t'appelles ?",
+          "Où habites-tu ?",
+          "Combien ça coûte ?"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Fo tara yʋʋm a wãna?",
+          "reply": "M tara yʋʋm a piig la a yiibu!"
+        }
+      },
+      {
+        "id": "mo-k3c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Fo tara yʋʋm a wãna?\" mean?",
+        "questionFr": "Que veut dire « Fo tara yʋʋm a wãna? » ?",
+        "correctAnswer": "How old are you?",
+        "options": [
+          "Younger brother or sister",
+          "How old are you?",
+          "Year",
+          "Older brother or sister"
+        ],
+        "correctAnswerFr": "Quel âge as-tu ?",
+        "optionsFr": [
+          "Cadet(te)",
+          "Quel âge as-tu ?",
+          "Année",
+          "Aîné(e)"
+        ],
+        "explain": "The dictionary's own example: \"you have years how many?\"",
+        "explainFr": "L'exemple du dictionnaire : « tu as combien d'années ? »"
+      },
+      {
+        "id": "mo-k3c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"M tara yʋʋm a …\" mean?",
+        "questionFr": "Que veut dire « M tara yʋʋm a … » ?",
+        "correctAnswer": "I am … years old",
+        "options": [
+          "Younger brother or sister",
+          "I am … years old",
+          "Small, young",
+          "Older brother or sister"
+        ],
+        "correctAnswerFr": "J'ai … ans",
+        "optionsFr": [
+          "Cadet(te)",
+          "J'ai … ans",
+          "Petit, jeune",
+          "Aîné(e)"
+        ],
+        "explain": "\"M tara yʋʋm a piiga\" = I am ten (I have ten years).",
+        "explainFr": "« M tara yʋʋm a piiga » = j'ai dix ans."
+      },
+      {
+        "id": "mo-k3c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Yʋʋmde\" mean?",
+        "questionFr": "Que veut dire « Yʋʋmde » ?",
+        "correctAnswer": "Year",
+        "options": [
+          "Older brother or sister",
+          "I am … years old",
+          "Small, young",
+          "Year"
+        ],
+        "correctAnswerFr": "Année",
+        "optionsFr": [
+          "Aîné(e)",
+          "J'ai … ans",
+          "Petit, jeune",
+          "Année"
+        ],
+        "explain": "\"Yʋʋmde\" = a year; plural \"yʋʋma\".",
+        "explainFr": "« Yʋʋmde » = une année ; pluriel « yʋʋma »."
+      },
+      {
+        "id": "mo-k3c3-q5",
+        "type": "multiple-choice",
+        "question": "Noaga: \"M tara yʋʋm a piig la a yiibu.\" How old is he?",
+        "questionFr": "Noaga : « M tara yʋʋm a piig la a yiibu. » Quel âge a-t-il ?",
+        "correctAnswer": "12",
+        "options": [
+          "12",
+          "2",
+          "20",
+          "11"
+        ]
+      },
+      {
+        "id": "mo-k3c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kẽema\" mean?",
+        "questionFr": "Que veut dire « Kẽema » ?",
+        "correctAnswer": "Older brother or sister",
+        "options": [
+          "Small, young",
+          "Older brother or sister",
+          "Younger brother or sister",
+          "I am … years old"
+        ],
+        "correctAnswerFr": "Aîné(e)",
+        "optionsFr": [
+          "Petit, jeune",
+          "Aîné(e)",
+          "Cadet(te)",
+          "J'ai … ans"
+        ],
+        "explain": "\"Kẽema\" = Older brother or sister.",
+        "explainFr": "« Kẽema » = Aîné(e)."
+      },
+      {
+        "id": "mo-k3c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Yao\" mean?",
+        "questionFr": "Que veut dire « Yao » ?",
+        "correctAnswer": "Younger brother or sister",
+        "options": [
+          "How old are you?",
+          "Younger brother or sister",
+          "Older brother or sister",
+          "Small, young"
+        ],
+        "correctAnswerFr": "Cadet(te)",
+        "optionsFr": [
+          "Quel âge as-tu ?",
+          "Cadet(te)",
+          "Aîné(e)",
+          "Petit, jeune"
+        ],
+        "explain": "\"Yao\" = Younger brother or sister.",
+        "explainFr": "« Yao » = Cadet(te)."
+      },
+      {
+        "id": "mo-k3c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Bila\" mean?",
+        "questionFr": "Que veut dire « Bila » ?",
+        "correctAnswer": "Small, young",
+        "options": [
+          "Small, young",
+          "Year",
+          "Older brother or sister",
+          "Younger brother or sister"
+        ],
+        "correctAnswerFr": "Petit, jeune",
+        "optionsFr": [
+          "Petit, jeune",
+          "Année",
+          "Aîné(e)",
+          "Cadet(te)"
+        ],
+        "explain": "\"Bila\" = Small, young.",
+        "explainFr": "« Bila » = Petit, jeune."
+      },
+      {
+        "id": "mo-k3c3-q9",
+        "type": "type-answer",
+        "question": "Say you are ten years old.",
+        "questionFr": "Dis que tu as dix ans.",
+        "correctAnswer": "M tara yʋʋm a piiga"
+      },
+      {
+        "id": "mo-k3c3-q10",
+        "type": "type-answer",
+        "question": "Type \"Younger brother or sister\" in Mooré",
+        "questionFr": "Écris « Cadet(te) » en mooré",
+        "correctAnswer": "Yao",
+        "explain": "\"Yao\" = Younger brother or sister.",
+        "explainFr": "« Yao » = Cadet(te)."
+      },
+      {
+        "id": "mo-k3c3-q11",
+        "type": "type-answer",
+        "question": "Type \"Year\" in Mooré",
+        "questionFr": "Écris « Année » en mooré",
+        "correctAnswer": "Yʋʋmde",
+        "explain": "\"Yʋʋmde\" = a year; plural \"yʋʋma\".",
+        "explainFr": "« Yʋʋmde » = une année ; pluriel « yʋʋma »."
+      },
+      {
+        "id": "mo-k3c3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Small, young\" in Mooré?",
+        "questionFr": "Comment dit-on « Petit, jeune » en mooré ?",
+        "correctAnswer": "Bila",
+        "options": [
+          "M tara yʋʋm a …",
+          "Bila",
+          "Yʋʋmde",
+          "Kẽema"
+        ],
+        "explain": "\"Bila\" = Small, young.",
+        "explainFr": "« Bila » = Petit, jeune."
+      },
+      {
+        "id": "mo-k3c3-q13",
+        "type": "multiple-choice",
+        "question": "Rasmata is 14, Noaga 12. What is Rasmata to Noaga?",
+        "questionFr": "Rasmata a 14 ans, Noaga 12. Que représente Rasmata pour Noaga ?",
+        "correctAnswer": "Kẽema",
+        "options": [
+          "Kẽema",
+          "Yao",
+          "Naaba",
+          "Sãana"
+        ],
+        "explain": "\"Kẽema\" = the older brother or sister; Noaga is her \"yao\", the younger one.",
+        "explainFr": "« Kẽema » = l'aîné(e) ; Noaga est son « yao », le cadet."
+      },
+      {
+        "id": "mo-k3c3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"How old are you?\" in Mooré?",
+        "questionFr": "Comment dit-on « Quel âge as-tu ? » en mooré ?",
+        "correctAnswer": "Fo tara yʋʋm a wãna?",
+        "options": [
+          "Fo tara yʋʋm a wãna?",
+          "M tara yʋʋm a …",
+          "Kẽema",
+          "Bila"
+        ],
+        "explain": "The dictionary's own example: \"you have years how many?\"",
+        "explainFr": "L'exemple du dictionnaire : « tu as combien d'années ? »"
+      },
+      {
+        "id": "mo-k3c3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Older brother or sister\" in Mooré?",
+        "questionFr": "Comment dit-on « Aîné(e) » en mooré ?",
+        "correctAnswer": "Kẽema",
+        "options": [
+          "Yʋʋmde",
+          "Bila",
+          "Fo tara yʋʋm a wãna?",
+          "Kẽema"
+        ],
+        "explain": "\"Kẽema\" = Older brother or sister.",
+        "explainFr": "« Kẽema » = Aîné(e)."
+      },
+      {
+        "id": "mo-k3c3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am … years old\" in Mooré?",
+        "questionFr": "Comment dit-on « J'ai … ans » en mooré ?",
+        "correctAnswer": "M tara yʋʋm a …",
+        "options": [
+          "Yʋʋmde",
+          "Yao",
+          "M tara yʋʋm a …",
+          "Fo tara yʋʋm a wãna?"
+        ],
+        "explain": "\"M tara yʋʋm a piiga\" = I am ten (I have ten years).",
+        "explainFr": "« M tara yʋʋm a piiga » = j'ai dix ans."
+      },
+      {
+        "id": "mo-k3c3-q17",
+        "type": "multiple-choice",
+        "question": "Yaaba Kulga: \"M tara yʋʋm pis-yoobe.\" Is she young?",
+        "questionFr": "Yaaba Kulga : « M tara yʋʋm pis-yoobe. » Est-elle jeune ?",
+        "correctAnswer": "No, she is 60",
+        "options": [
+          "No, she is 60",
+          "Yes, she is 6",
+          "Yes, she is 16",
+          "No, she is 20"
+        ],
+        "correctAnswerFr": "Non, elle a 60 ans",
+        "optionsFr": [
+          "Non, elle a 60 ans",
+          "Oui, elle a 6 ans",
+          "Oui, elle a 16 ans",
+          "Non, elle a 20 ans"
+        ],
+        "explain": "\"Pis-yoobe\" = sixty: \"pis-\" = tens, \"yoobe\" = six.",
+        "explainFr": "« Pis-yoobe » = soixante : « pis- » = dizaines, « yoobe » = six."
+      },
+      {
+        "id": "mo-k3c3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Younger brother or sister\" in Mooré?",
+        "questionFr": "Comment dit-on « Cadet(te) » en mooré ?",
+        "correctAnswer": "Yao",
+        "options": [
+          "M tara yʋʋm a …",
+          "Kẽema",
+          "Bila",
+          "Yao"
+        ],
+        "explain": "\"Yao\" = Younger brother or sister.",
+        "explainFr": "« Yao » = Cadet(te)."
+      },
+      {
+        "id": "mo-k3c3-q19",
+        "type": "type-answer",
+        "question": "Type \"Older brother or sister\" in Mooré",
+        "questionFr": "Écris « Aîné(e) » en mooré",
+        "correctAnswer": "Kẽema",
+        "explain": "\"Kẽema\" = Older brother or sister.",
+        "explainFr": "« Kẽema » = Aîné(e)."
+      },
+      {
+        "id": "mo-k3c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Year\" in Mooré?",
+        "questionFr": "Comment dit-on « Année » en mooré ?",
+        "correctAnswer": "Yʋʋmde",
+        "options": [
+          "Fo tara yʋʋm a wãna?",
+          "Yao",
+          "M tara yʋʋm a …",
+          "Yʋʋmde"
+        ],
+        "explain": "\"Yʋʋmde\" = a year; plural \"yʋʋma\".",
+        "explainFr": "« Yʋʋmde » = une année ; pluriel « yʋʋma »."
+      }
+    ]
+  },
+  {
+    "id": "mo-k3c-4",
+    "stageId": "moore-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Daar tẽegre: birthdays",
+    "titleFr": "Daar tẽegre : les anniversaires",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k3c4-q1",
+        "type": "multiple-choice",
+        "question": "Rasmata: \"Rũndã yaa m daar tẽegre!\" What do you say?",
+        "questionFr": "Rasmata : « Rũndã yaa m daar tẽegre ! » Que dis-tu ?",
+        "correctAnswer": "Wẽnd na kõ-f yõ-woko!",
+        "options": [
+          "Wẽnd na kõ-f yõ-woko!",
+          "Wẽnd na kõ-d bilfu!",
+          "Maan-m sugri!",
+          "Sĩnd-y!"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Rũndã yaa m daar tẽegre!",
+          "wave": true,
+          "reply": "Barka!"
+        }
+      },
+      {
+        "id": "mo-k3c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Daar tẽegre\" mean?",
+        "questionFr": "Que veut dire « Daar tẽegre » ?",
+        "correctAnswer": "Birthday, anniversary",
+        "options": [
+          "Birthday, anniversary",
+          "Joy, happiness",
+          "Today is my birthday",
+          "Today"
+        ],
+        "correctAnswerFr": "Anniversaire",
+        "optionsFr": [
+          "Anniversaire",
+          "Joie, bonheur",
+          "Aujourd'hui c'est mon anniversaire",
+          "Aujourd'hui"
+        ],
+        "explain": "\"Daare\" = day, \"tẽegre\" = remembering: the day you remember.",
+        "explainFr": "« Daare » = jour, « tẽegre » = souvenir : le jour dont on se souvient."
+      },
+      {
+        "id": "mo-k3c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Wẽnd na kõ-f yõ-woko\" mean?",
+        "questionFr": "Que veut dire « Wẽnd na kõ-f yõ-woko » ?",
+        "correctAnswer": "May God give you a long life",
+        "options": [
+          "Joy, happiness",
+          "Today",
+          "May God give you a long life",
+          "Today is my birthday"
+        ],
+        "correctAnswerFr": "Que Dieu te donne longue vie",
+        "optionsFr": [
+          "Joie, bonheur",
+          "Aujourd'hui",
+          "Que Dieu te donne longue vie",
+          "Aujourd'hui c'est mon anniversaire"
+        ],
+        "explain": "From the dictionary: the blessing for a long life (\"a long nose\" = a long breath of life).",
+        "explainFr": "Du dictionnaire : la bénédiction pour une longue vie."
+      },
+      {
+        "id": "mo-k3c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kũuni\" mean?",
+        "questionFr": "Que veut dire « Kũuni » ?",
+        "correctAnswer": "Gift",
+        "options": [
+          "Today",
+          "Gift",
+          "Birthday, anniversary",
+          "Today is my birthday"
+        ],
+        "correctAnswerFr": "Cadeau",
+        "optionsFr": [
+          "Aujourd'hui",
+          "Cadeau",
+          "Anniversaire",
+          "Aujourd'hui c'est mon anniversaire"
+        ],
+        "explain": "\"Kũuni\" = Gift.",
+        "explainFr": "« Kũuni » = Cadeau."
+      },
+      {
+        "id": "mo-k3c4-q5",
+        "type": "multiple-choice",
+        "question": "You give Rasmata a present. What is it called?",
+        "questionFr": "Tu offres un cadeau à Rasmata. Comment ça se dit ?",
+        "correctAnswer": "Kũuni",
+        "options": [
+          "Kũuni",
+          "Sũ-noogo",
+          "Yʋʋmde",
+          "Sõd-bila"
+        ]
+      },
+      {
+        "id": "mo-k3c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Sũ-noogo\" mean?",
+        "questionFr": "Que veut dire « Sũ-noogo » ?",
+        "correctAnswer": "Joy, happiness",
+        "options": [
+          "Joy, happiness",
+          "Birthday, anniversary",
+          "Gift",
+          "Today"
+        ],
+        "correctAnswerFr": "Joie, bonheur",
+        "optionsFr": [
+          "Joie, bonheur",
+          "Anniversaire",
+          "Cadeau",
+          "Aujourd'hui"
+        ],
+        "explain": "\"Sũuri\" = heart, \"noogo\" = sweet: a sweet heart.",
+        "explainFr": "« Sũuri » = cœur, « noogo » = doux : un cœur doux."
+      },
+      {
+        "id": "mo-k3c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Rũnda\" mean?",
+        "questionFr": "Que veut dire « Rũnda » ?",
+        "correctAnswer": "Today",
+        "options": [
+          "Gift",
+          "May God give you a long life",
+          "Today",
+          "Today is my birthday"
+        ],
+        "correctAnswerFr": "Aujourd'hui",
+        "optionsFr": [
+          "Cadeau",
+          "Que Dieu te donne longue vie",
+          "Aujourd'hui",
+          "Aujourd'hui c'est mon anniversaire"
+        ],
+        "explain": "\"Rũnda\" = Today.",
+        "explainFr": "« Rũnda » = Aujourd'hui."
+      },
+      {
+        "id": "mo-k3c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Rũndã yaa m daar tẽegre\" mean?",
+        "questionFr": "Que veut dire « Rũndã yaa m daar tẽegre » ?",
+        "correctAnswer": "Today is my birthday",
+        "options": [
+          "Gift",
+          "Birthday, anniversary",
+          "May God give you a long life",
+          "Today is my birthday"
+        ],
+        "correctAnswerFr": "Aujourd'hui c'est mon anniversaire",
+        "optionsFr": [
+          "Cadeau",
+          "Anniversaire",
+          "Que Dieu te donne longue vie",
+          "Aujourd'hui c'est mon anniversaire"
+        ],
+        "explain": "\"Rũndã yaa m daar tẽegre\" = Today is my birthday.",
+        "explainFr": "« Rũndã yaa m daar tẽegre » = Aujourd'hui c'est mon anniversaire."
+      },
+      {
+        "id": "mo-k3c4-q9",
+        "type": "multiple-choice",
+        "question": "Rasmata is 13 today. How does she say it?",
+        "questionFr": "Rasmata a 13 ans aujourd'hui. Comment le dit-elle ?",
+        "correctAnswer": "M tara yʋʋm a piig la a tãabo",
+        "options": [
+          "M tara yʋʋm a piig la a tãabo",
+          "M tara yʋʋm a tãabo",
+          "M tara yʋʋm a pisi",
+          "M tara yʋʋm a piiga"
+        ]
+      },
+      {
+        "id": "mo-k3c4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Gift\" in Mooré?",
+        "questionFr": "Comment dit-on « Cadeau » en mooré ?",
+        "correctAnswer": "Kũuni",
+        "options": [
+          "Daar tẽegre",
+          "Kũuni",
+          "Rũndã yaa m daar tẽegre",
+          "Rũnda"
+        ],
+        "explain": "\"Kũuni\" = Gift.",
+        "explainFr": "« Kũuni » = Cadeau."
+      },
+      {
+        "id": "mo-k3c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Today\" in Mooré?",
+        "questionFr": "Comment dit-on « Aujourd'hui » en mooré ?",
+        "correctAnswer": "Rũnda",
+        "options": [
+          "Kũuni",
+          "Wẽnd na kõ-f yõ-woko",
+          "Daar tẽegre",
+          "Rũnda"
+        ],
+        "explain": "\"Rũnda\" = Today.",
+        "explainFr": "« Rũnda » = Aujourd'hui."
+      },
+      {
+        "id": "mo-k3c4-q12",
+        "type": "type-answer",
+        "question": "Type \"Birthday, anniversary\" in Mooré",
+        "questionFr": "Écris « Anniversaire » en mooré",
+        "correctAnswer": "Daar tẽegre",
+        "explain": "\"Daare\" = day, \"tẽegre\" = remembering: the day you remember.",
+        "explainFr": "« Daare » = jour, « tẽegre » = souvenir : le jour dont on se souvient."
+      },
+      {
+        "id": "mo-k3c4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Wa ne rɩɩbã, yaa sũ-noogo!\"",
+        "questionFr": "Fais ce que demande Rasmata : « Wa ne rɩɩbã, yaa sũ-noogo! »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "A birthday meal: bring the food (\"yaa sũ-noogo\" = it is a joy).",
+        "explainFr": "Un repas d'anniversaire : apporte le repas (« yaa sũ-noogo » = c'est la joie).",
+        "act": {
+          "scene": "kitchen",
+          "line": "Wa ne rɩɩbã, yaa sũ-noogo!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k3c4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Today is my birthday\" in Mooré?",
+        "questionFr": "Comment dit-on « Aujourd'hui c'est mon anniversaire » en mooré ?",
+        "correctAnswer": "Rũndã yaa m daar tẽegre",
+        "options": [
+          "Kũuni",
+          "Wẽnd na kõ-f yõ-woko",
+          "Rũndã yaa m daar tẽegre",
+          "Daar tẽegre"
+        ],
+        "explain": "\"Rũndã yaa m daar tẽegre\" = Today is my birthday.",
+        "explainFr": "« Rũndã yaa m daar tẽegre » = Aujourd'hui c'est mon anniversaire."
+      },
+      {
+        "id": "mo-k3c4-q15",
+        "type": "type-answer",
+        "question": "Type \"Joy, happiness\" in Mooré",
+        "questionFr": "Écris « Joie, bonheur » en mooré",
+        "correctAnswer": "Sũ-noogo",
+        "explain": "\"Sũuri\" = heart, \"noogo\" = sweet: a sweet heart.",
+        "explainFr": "« Sũuri » = cœur, « noogo » = doux : un cœur doux."
+      },
+      {
+        "id": "mo-k3c4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"May God give you a long life\" in Mooré?",
+        "questionFr": "Comment dit-on « Que Dieu te donne longue vie » en mooré ?",
+        "correctAnswer": "Wẽnd na kõ-f yõ-woko",
+        "options": [
+          "Sũ-noogo",
+          "Kũuni",
+          "Rũndã yaa m daar tẽegre",
+          "Wẽnd na kõ-f yõ-woko"
+        ],
+        "explain": "From the dictionary: the blessing for a long life (\"a long nose\" = a long breath of life).",
+        "explainFr": "Du dictionnaire : la bénédiction pour une longue vie."
+      },
+      {
+        "id": "mo-k3c4-q17",
+        "type": "type-answer",
+        "question": "Wish Rasmata a long life for her birthday.",
+        "questionFr": "Souhaite longue vie à Rasmata pour son anniversaire.",
+        "correctAnswer": "Wẽnd na kõ-f yõ-woko"
+      },
+      {
+        "id": "mo-k3c4-q18",
+        "type": "type-answer",
+        "question": "Type \"Gift\" in Mooré",
+        "questionFr": "Écris « Cadeau » en mooré",
+        "correctAnswer": "Kũuni",
+        "explain": "\"Kũuni\" = Gift.",
+        "explainFr": "« Kũuni » = Cadeau."
+      },
+      {
+        "id": "mo-k3c4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Joy, happiness\" in Mooré?",
+        "questionFr": "Comment dit-on « Joie, bonheur » en mooré ?",
+        "correctAnswer": "Sũ-noogo",
+        "options": [
+          "Sũ-noogo",
+          "Kũuni",
+          "Daar tẽegre",
+          "Rũnda"
+        ],
+        "explain": "\"Sũuri\" = heart, \"noogo\" = sweet: a sweet heart.",
+        "explainFr": "« Sũuri » = cœur, « noogo » = doux : un cœur doux."
+      },
+      {
+        "id": "mo-k3c4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Birthday, anniversary\" in Mooré?",
+        "questionFr": "Comment dit-on « Anniversaire » en mooré ?",
+        "correctAnswer": "Daar tẽegre",
+        "options": [
+          "Wẽnd na kõ-f yõ-woko",
+          "Sũ-noogo",
+          "Daar tẽegre",
+          "Rũnda"
+        ],
+        "explain": "\"Daare\" = day, \"tẽegre\" = remembering: the day you remember.",
+        "explainFr": "« Daare » = jour, « tẽegre » = souvenir : le jour dont on se souvient."
+      }
+    ]
+  },
+  {
+    "id": "mo-k3c-5",
+    "stageId": "moore-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the numbers chest",
+    "titleFr": "Révision : le coffre des nombres",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k3c5-q1",
+        "type": "multiple-choice",
+        "question": "Yaaba Kulga: \"M tara yʋʋm pis-yoobe.\" Is she young?",
+        "questionFr": "Yaaba Kulga : « M tara yʋʋm pis-yoobe. » Est-elle jeune ?",
+        "correctAnswer": "No, she is 60",
+        "options": [
+          "No, she is 60",
+          "Yes, she is 6",
+          "Yes, she is 16",
+          "No, she is 20"
+        ],
+        "correctAnswerFr": "Non, elle a 60 ans",
+        "optionsFr": [
+          "Non, elle a 60 ans",
+          "Oui, elle a 6 ans",
+          "Oui, elle a 16 ans",
+          "Non, elle a 20 ans"
+        ],
+        "explain": "\"Pis-yoobe\" = sixty: \"pis-\" = tens, \"yoobe\" = six.",
+        "explainFr": "« Pis-yoobe » = soixante : « pis- » = dizaines, « yoobe » = six."
+      },
+      {
+        "id": "mo-k3c5-q2",
+        "type": "multiple-choice",
+        "question": "Count on: piig la a nu, piig la a yoobe, ...?",
+        "questionFr": "Continue : piig la a nu, piig la a yoobe, ... ?",
+        "correctAnswer": "Piig la a yopoe",
+        "options": [
+          "Piig la a yopoe",
+          "Piig la a naase",
+          "Pisi",
+          "Piig la a ye"
+        ]
+      },
+      {
+        "id": "mo-k3c5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Birthday, anniversary\" in Mooré?",
+        "questionFr": "Comment dit-on « Anniversaire » en mooré ?",
+        "correctAnswer": "Daar tẽegre",
+        "options": [
+          "Wẽnd na kõ-f yõ-woko",
+          "Sũ-noogo",
+          "Daar tẽegre",
+          "Rũnda"
+        ],
+        "explain": "\"Daare\" = day, \"tẽegre\" = remembering: the day you remember.",
+        "explainFr": "« Daare » = jour, « tẽegre » = souvenir : le jour dont on se souvient."
+      },
+      {
+        "id": "mo-k3c5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eighteen\" in Mooré?",
+        "questionFr": "Comment dit-on « Dix-huit » en mooré ?",
+        "correctAnswer": "Piig la a nii",
+        "options": [
+          "Piig la a yoobe",
+          "Piig la a nii",
+          "Tõnd fãa",
+          "Sõd-bila"
+        ],
+        "explain": "\"Piig la a nii\" = Eighteen.",
+        "explainFr": "« Piig la a nii » = Dix-huit."
+      },
+      {
+        "id": "mo-k3c5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am … years old\" in Mooré?",
+        "questionFr": "Comment dit-on « J'ai … ans » en mooré ?",
+        "correctAnswer": "M tara yʋʋm a …",
+        "options": [
+          "Yʋʋmde",
+          "Yao",
+          "M tara yʋʋm a …",
+          "Fo tara yʋʋm a wãna?"
+        ],
+        "explain": "\"M tara yʋʋm a piiga\" = I am ten (I have ten years).",
+        "explainFr": "« M tara yʋʋm a piiga » = j'ai dix ans."
+      },
+      {
+        "id": "mo-k3c5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kũuni\" mean?",
+        "questionFr": "Que veut dire « Kũuni » ?",
+        "correctAnswer": "Gift",
+        "options": [
+          "Today",
+          "Gift",
+          "Birthday, anniversary",
+          "Today is my birthday"
+        ],
+        "correctAnswerFr": "Cadeau",
+        "optionsFr": [
+          "Aujourd'hui",
+          "Cadeau",
+          "Anniversaire",
+          "Aujourd'hui c'est mon anniversaire"
+        ],
+        "explain": "\"Kũuni\" = Gift.",
+        "explainFr": "« Kũuni » = Cadeau."
+      },
+      {
+        "id": "mo-k3c5-q7",
+        "type": "multiple-choice",
+        "question": "You give Rasmata a present. What is it called?",
+        "questionFr": "Tu offres un cadeau à Rasmata. Comment ça se dit ?",
+        "correctAnswer": "Kũuni",
+        "options": [
+          "Kũuni",
+          "Sũ-noogo",
+          "Yʋʋmde",
+          "Sõd-bila"
+        ]
+      },
+      {
+        "id": "mo-k3c5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fourteen\" in Mooré?",
+        "questionFr": "Comment dit-on « Quatorze » en mooré ?",
+        "correctAnswer": "Piig la a naase",
+        "options": [
+          "Piig la a naase",
+          "Piig la a ye",
+          "Piig la a yiibu",
+          "Wɛ"
+        ],
+        "explain": "\"Piig la a naase\" = Fourteen.",
+        "explainFr": "« Piig la a naase » = Quatorze."
+      },
+      {
+        "id": "mo-k3c5-q9",
+        "type": "multiple-choice",
+        "question": "Yaaba Kulga asks: \"Bordɩ a wɛ.\" Give the right number.",
+        "questionFr": "Yaaba Kulga demande : « Bordɩ a wɛ. » Donne le bon nombre.",
+        "correctAnswer": "9",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "\"Wɛ\" = nine.",
+        "explainFr": "« Wɛ » = neuf.",
+        "act": {
+          "scene": "food",
+          "line": "Bordɩ a wɛ.",
+          "npc": "elder",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "mo-k3c5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"How old are you?\" in Mooré?",
+        "questionFr": "Comment dit-on « Quel âge as-tu ? » en mooré ?",
+        "correctAnswer": "Fo tara yʋʋm a wãna?",
+        "options": [
+          "Fo tara yʋʋm a wãna?",
+          "M tara yʋʋm a …",
+          "Kẽema",
+          "Bila"
+        ],
+        "explain": "The dictionary's own example: \"you have years how many?\"",
+        "explainFr": "L'exemple du dictionnaire : « tu as combien d'années ? »"
+      },
+      {
+        "id": "mo-k3c5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fifteen\" in Mooré?",
+        "questionFr": "Comment dit-on « Quinze » en mooré ?",
+        "correctAnswer": "Piig la a nu",
+        "options": [
+          "Piig la a ye",
+          "Wɛ",
+          "Piig la a nu",
+          "Nii"
+        ],
+        "explain": "\"Piig la a nu\" = Fifteen.",
+        "explainFr": "« Piig la a nu » = Quinze."
+      },
+      {
+        "id": "mo-k3c5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Piig la a ye\" mean?",
+        "questionFr": "Que veut dire « Piig la a ye » ?",
+        "correctAnswer": "Eleven",
+        "options": [
+          "Eleven",
+          "Fifteen",
+          "Thirteen",
+          "Fourteen"
+        ],
+        "correctAnswerFr": "Onze",
+        "optionsFr": [
+          "Onze",
+          "Quinze",
+          "Treize",
+          "Quatorze"
+        ],
+        "explain": "\"Piig la a ye\" = ten and one: eleven.",
+        "explainFr": "« Piig la a ye » = dix et un : onze."
+      },
+      {
+        "id": "mo-k3c5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Tõnd fãa\" mean?",
+        "questionFr": "Que veut dire « Tõnd fãa » ?",
+        "correctAnswer": "All of us",
+        "options": [
+          "Twenty",
+          "Number, digit",
+          "Nineteen",
+          "All of us"
+        ],
+        "correctAnswerFr": "Nous tous",
+        "optionsFr": [
+          "Vingt",
+          "Chiffre",
+          "Dix-neuf",
+          "Nous tous"
+        ],
+        "explain": "\"Tõnd fãa\" = All of us.",
+        "explainFr": "« Tõnd fãa » = Nous tous."
+      },
+      {
+        "id": "mo-k3c5-q14",
+        "type": "type-answer",
+        "question": "Type \"Year\" in Mooré",
+        "questionFr": "Écris « Année » en mooré",
+        "correctAnswer": "Yʋʋmde",
+        "explain": "\"Yʋʋmde\" = a year; plural \"yʋʋma\".",
+        "explainFr": "« Yʋʋmde » = une année ; pluriel « yʋʋma »."
+      },
+      {
+        "id": "mo-k3c5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eight\" in Mooré?",
+        "questionFr": "Comment dit-on « Huit » en mooré ?",
+        "correctAnswer": "Nii",
+        "options": [
+          "Wɛ",
+          "Piig la a tãabo",
+          "Piig la a naase",
+          "Nii"
+        ],
+        "explain": "\"Nii\" = Eight.",
+        "explainFr": "« Nii » = Huit."
+      },
+      {
+        "id": "mo-k3c5-q16",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Wa ne rɩɩbã, yaa sũ-noogo!\"",
+        "questionFr": "Fais ce que demande Rasmata : « Wa ne rɩɩbã, yaa sũ-noogo! »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "A birthday meal: bring the food (\"yaa sũ-noogo\" = it is a joy).",
+        "explainFr": "Un repas d'anniversaire : apporte le repas (« yaa sũ-noogo » = c'est la joie).",
+        "act": {
+          "scene": "kitchen",
+          "line": "Wa ne rɩɩbã, yaa sũ-noogo!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k3c5-q17",
+        "type": "type-answer",
+        "question": "Type \"Birthday, anniversary\" in Mooré",
+        "questionFr": "Écris « Anniversaire » en mooré",
+        "correctAnswer": "Daar tẽegre",
+        "explain": "\"Daare\" = day, \"tẽegre\" = remembering: the day you remember.",
+        "explainFr": "« Daare » = jour, « tẽegre » = souvenir : le jour dont on se souvient."
+      },
+      {
+        "id": "mo-k3c5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Piig la a wɛ\" mean?",
+        "questionFr": "Que veut dire « Piig la a wɛ » ?",
+        "correctAnswer": "Nineteen",
+        "options": [
+          "All of us",
+          "Eighteen",
+          "Seventeen",
+          "Nineteen"
+        ],
+        "correctAnswerFr": "Dix-neuf",
+        "optionsFr": [
+          "Nous tous",
+          "Dix-huit",
+          "Dix-sept",
+          "Dix-neuf"
+        ],
+        "explain": "\"Piig la a wɛ\" = Nineteen.",
+        "explainFr": "« Piig la a wɛ » = Dix-neuf."
+      },
+      {
+        "id": "mo-k3c5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nineteen\" in Mooré?",
+        "questionFr": "Comment dit-on « Dix-neuf » en mooré ?",
+        "correctAnswer": "Piig la a wɛ",
+        "options": [
+          "Piig la a yoobe",
+          "Piig la a nii",
+          "Tõnd fãa",
+          "Piig la a wɛ"
+        ],
+        "explain": "\"Piig la a wɛ\" = Nineteen.",
+        "explainFr": "« Piig la a wɛ » = Dix-neuf."
+      },
+      {
+        "id": "mo-k3c5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"M tara yʋʋm a …\" mean?",
+        "questionFr": "Que veut dire « M tara yʋʋm a … » ?",
+        "correctAnswer": "I am … years old",
+        "options": [
+          "Younger brother or sister",
+          "I am … years old",
+          "Small, young",
+          "Older brother or sister"
+        ],
+        "correctAnswerFr": "J'ai … ans",
+        "optionsFr": [
+          "Cadet(te)",
+          "J'ai … ans",
+          "Petit, jeune",
+          "Aîné(e)"
+        ],
+        "explain": "\"M tara yʋʋm a piiga\" = I am ten (I have ten years).",
+        "explainFr": "« M tara yʋʋm a piiga » = j'ai dix ans."
+      }
+    ]
+  },
+  {
+    "id": "mo-k3c-6",
+    "stageId": "moore-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Rasmata's birthday",
+    "titleFr": "L'anniversaire de Rasmata",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k3c6-q1",
+        "type": "multiple-choice",
+        "question": "Rasmata's birthday party. Noaga asks her \"Fo tara yʋʋm a wãna?\" She is 13. What does she say?",
+        "questionFr": "La fête de Rasmata. Noaga lui demande « Fo tara yʋʋm a wãna ? » Elle a 13 ans. Que dit-elle ?",
+        "correctAnswer": "M tara yʋʋm a piig la a tãabo",
+        "options": [
+          "M tara yʋʋm a piig la a tãabo",
+          "M tara yʋʋm a piig la a yoobe",
+          "M tara yʋʋm a pisi",
+          "M ka mi ye"
+        ]
+      },
+      {
+        "id": "mo-k3c6-q2",
+        "type": "type-answer",
+        "question": "Type \"Twenty\" in Mooré",
+        "questionFr": "Écris « Vingt » en mooré",
+        "correctAnswer": "Pisi",
+        "explain": "\"Pisi\" = twenty. In money it also means 100 francs CFA.",
+        "explainFr": "« Pisi » = vingt. En argent, cela veut aussi dire 100 francs CFA."
+      },
+      {
+        "id": "mo-k3c6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Daar tẽegre\" mean?",
+        "questionFr": "Que veut dire « Daar tẽegre » ?",
+        "correctAnswer": "Birthday, anniversary",
+        "options": [
+          "Birthday, anniversary",
+          "Joy, happiness",
+          "Today is my birthday",
+          "Today"
+        ],
+        "correctAnswerFr": "Anniversaire",
+        "optionsFr": [
+          "Anniversaire",
+          "Joie, bonheur",
+          "Aujourd'hui c'est mon anniversaire",
+          "Aujourd'hui"
+        ],
+        "explain": "\"Daare\" = day, \"tẽegre\" = remembering: the day you remember.",
+        "explainFr": "« Daare » = jour, « tẽegre » = souvenir : le jour dont on se souvient."
+      },
+      {
+        "id": "mo-k3c6-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Gift\" in Mooré?",
+        "questionFr": "Comment dit-on « Cadeau » en mooré ?",
+        "correctAnswer": "Kũuni",
+        "options": [
+          "Daar tẽegre",
+          "Kũuni",
+          "Rũndã yaa m daar tẽegre",
+          "Rũnda"
+        ],
+        "explain": "\"Kũuni\" = Gift.",
+        "explainFr": "« Kũuni » = Cadeau."
+      },
+      {
+        "id": "mo-k3c6-q5",
+        "type": "multiple-choice",
+        "question": "Rasmata asks: \"Wa ne laas a piiga.\" Give the right number.",
+        "questionFr": "Rasmata demande : « Wa ne laas a piiga. » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Ten plates for the party.",
+        "explainFr": "Dix assiettes pour la fête.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Wa ne laas a piiga.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "mo-k3c6-q6",
+        "type": "multiple-choice",
+        "question": "At the market, Noaga pays \"pisi\". How much is that in francs CFA?",
+        "questionFr": "Au marché, Noaga paie « pisi ». Combien de francs CFA ?",
+        "correctAnswer": "100 francs",
+        "options": [
+          "100 francs",
+          "20 francs",
+          "2 francs",
+          "1000 francs"
+        ],
+        "explain": "Mossi count money in 5-franc pieces: pisi (20) = 100 F, piiga (10) = 50 F. The dictionary gives both meanings.",
+        "explainFr": "Les Mossi comptent l'argent en pièces de 5 F : pisi (20) = 100 F, piiga (10) = 50 F. Le dictionnaire donne les deux sens."
+      },
+      {
+        "id": "mo-k3c6-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Kũuni\" mean?",
+        "questionFr": "Que veut dire « Kũuni » ?",
+        "correctAnswer": "Gift",
+        "options": [
+          "Today",
+          "Gift",
+          "Birthday, anniversary",
+          "Today is my birthday"
+        ],
+        "correctAnswerFr": "Cadeau",
+        "optionsFr": [
+          "Aujourd'hui",
+          "Cadeau",
+          "Anniversaire",
+          "Aujourd'hui c'est mon anniversaire"
+        ],
+        "explain": "\"Kũuni\" = Gift.",
+        "explainFr": "« Kũuni » = Cadeau."
+      },
+      {
+        "id": "mo-k3c6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eighteen\" in Mooré?",
+        "questionFr": "Comment dit-on « Dix-huit » en mooré ?",
+        "correctAnswer": "Piig la a nii",
+        "options": [
+          "Piig la a yoobe",
+          "Piig la a nii",
+          "Tõnd fãa",
+          "Sõd-bila"
+        ],
+        "explain": "\"Piig la a nii\" = Eighteen.",
+        "explainFr": "« Piig la a nii » = Dix-huit."
+      },
+      {
+        "id": "mo-k3c6-q9",
+        "type": "multiple-choice",
+        "question": "Rasmata asks: \"Kõ-m bordɩ a nii.\" Give the right number.",
+        "questionFr": "Rasmata demande : « Kõ-m bordɩ a nii. » Donne le bon nombre.",
+        "correctAnswer": "8",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Eight plantains for the party.",
+        "explainFr": "Huit bananes plantains pour la fête.",
+        "act": {
+          "scene": "food",
+          "line": "Kõ-m bordɩ a nii.",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "mo-k3c6-q10",
+        "type": "type-answer",
+        "question": "Type \"Year\" in Mooré",
+        "questionFr": "Écris « Année » en mooré",
+        "correctAnswer": "Yʋʋmde",
+        "explain": "\"Yʋʋmde\" = a year; plural \"yʋʋma\".",
+        "explainFr": "« Yʋʋmde » = une année ; pluriel « yʋʋma »."
+      },
+      {
+        "id": "mo-k3c6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fifteen\" in Mooré?",
+        "questionFr": "Comment dit-on « Quinze » en mooré ?",
+        "correctAnswer": "Piig la a nu",
+        "options": [
+          "Piig la a ye",
+          "Wɛ",
+          "Piig la a nu",
+          "Nii"
+        ],
+        "explain": "\"Piig la a nu\" = Fifteen.",
+        "explainFr": "« Piig la a nu » = Quinze."
+      },
+      {
+        "id": "mo-k3c6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Nii\" mean?",
+        "questionFr": "Que veut dire « Nii » ?",
+        "correctAnswer": "Eight",
+        "options": [
+          "Eight",
+          "Twelve",
+          "Thirteen",
+          "Eleven"
+        ],
+        "correctAnswerFr": "Huit",
+        "optionsFr": [
+          "Huit",
+          "Douze",
+          "Treize",
+          "Onze"
+        ],
+        "explain": "\"Nii\" = Eight.",
+        "explainFr": "« Nii » = Huit."
+      },
+      {
+        "id": "mo-k3c6-q13",
+        "type": "multiple-choice",
+        "question": "Everyone blesses Rasmata. What do they say?",
+        "questionFr": "Tout le monde bénit Rasmata. Que disent-ils ?",
+        "correctAnswer": "Wẽnd na kõ-f yõ-woko",
+        "options": [
+          "Wẽnd na kõ-f yõ-woko",
+          "Ne y yʋngo",
+          "Maan-m sugri",
+          "Sĩnd-y"
+        ]
+      },
+      {
+        "id": "mo-k3c6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eight\" in Mooré?",
+        "questionFr": "Comment dit-on « Huit » en mooré ?",
+        "correctAnswer": "Nii",
+        "options": [
+          "Wɛ",
+          "Piig la a tãabo",
+          "Piig la a naase",
+          "Nii"
+        ],
+        "explain": "\"Nii\" = Eight.",
+        "explainFr": "« Nii » = Huit."
+      },
+      {
+        "id": "mo-k3c6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"How old are you?\" in Mooré?",
+        "questionFr": "Comment dit-on « Quel âge as-tu ? » en mooré ?",
+        "correctAnswer": "Fo tara yʋʋm a wãna?",
+        "options": [
+          "Fo tara yʋʋm a wãna?",
+          "M tara yʋʋm a …",
+          "Kẽema",
+          "Bila"
+        ],
+        "explain": "The dictionary's own example: \"you have years how many?\"",
+        "explainFr": "L'exemple du dictionnaire : « tu as combien d'années ? »"
+      },
+      {
+        "id": "mo-k3c6-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Year\" in Mooré?",
+        "questionFr": "Comment dit-on « Année » en mooré ?",
+        "correctAnswer": "Yʋʋmde",
+        "options": [
+          "Fo tara yʋʋm a wãna?",
+          "Yao",
+          "M tara yʋʋm a …",
+          "Yʋʋmde"
+        ],
+        "explain": "\"Yʋʋmde\" = a year; plural \"yʋʋma\".",
+        "explainFr": "« Yʋʋmde » = une année ; pluriel « yʋʋma »."
+      },
+      {
+        "id": "mo-k3c6-q17",
+        "type": "multiple-choice",
+        "question": "20 friends come. How many?",
+        "questionFr": "20 amis viennent. Combien ?",
+        "correctAnswer": "Pisi",
+        "options": [
+          "Pisi",
+          "Piig la a yiibu",
+          "Piiga",
+          "Piig la a nu"
+        ]
+      },
+      {
+        "id": "mo-k3c6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nine\" in Mooré?",
+        "questionFr": "Comment dit-on « Neuf » en mooré ?",
+        "correctAnswer": "Wɛ",
+        "options": [
+          "Wɛ",
+          "Piig la a ye",
+          "Piig la a naase",
+          "Piig la a nu"
+        ],
+        "explain": "\"Wɛ\" = Nine.",
+        "explainFr": "« Wɛ » = Neuf."
+      },
+      {
+        "id": "mo-k3c6-q19",
+        "type": "type-answer",
+        "question": "Type \"Older brother or sister\" in Mooré",
+        "questionFr": "Écris « Aîné(e) » en mooré",
+        "correctAnswer": "Kẽema",
+        "explain": "\"Kẽema\" = Older brother or sister.",
+        "explainFr": "« Kẽema » = Aîné(e)."
+      },
+      {
+        "id": "mo-k3c6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Rũnda\" mean?",
+        "questionFr": "Que veut dire « Rũnda » ?",
+        "correctAnswer": "Today",
+        "options": [
+          "Gift",
+          "May God give you a long life",
+          "Today",
+          "Today is my birthday"
+        ],
+        "correctAnswerFr": "Aujourd'hui",
+        "optionsFr": [
+          "Cadeau",
+          "Que Dieu te donne longue vie",
+          "Aujourd'hui",
+          "Aujourd'hui c'est mon anniversaire"
+        ],
+        "explain": "\"Rũnda\" = Today.",
+        "explainFr": "« Rũnda » = Aujourd'hui."
+      }
+    ]
+  },
+  {
+    "id": "mo-k3c-7",
+    "stageId": "moore-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The numbers test",
+    "titleFr": "L'épreuve des nombres",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k3c7-q1",
+        "type": "multiple-choice",
+        "question": "The numbers test. The teacher writes 15. What is it?",
+        "questionFr": "L'épreuve des nombres. L'enseignant écrit 15. Qu'est-ce que c'est ?",
+        "correctAnswer": "Piig la a nu",
+        "options": [
+          "Piig la a nu",
+          "Piig la a naase",
+          "Nu",
+          "Pisi"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Sõd-bil-kãngã yaa wãna?"
+        }
+      },
+      {
+        "id": "mo-k3c7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eight\" in Mooré?",
+        "questionFr": "Comment dit-on « Huit » en mooré ?",
+        "correctAnswer": "Nii",
+        "options": [
+          "Wɛ",
+          "Piig la a tãabo",
+          "Piig la a naase",
+          "Nii"
+        ],
+        "explain": "\"Nii\" = Eight.",
+        "explainFr": "« Nii » = Huit."
+      },
+      {
+        "id": "mo-k3c7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Rũndã yaa m daar tẽegre\" mean?",
+        "questionFr": "Que veut dire « Rũndã yaa m daar tẽegre » ?",
+        "correctAnswer": "Today is my birthday",
+        "options": [
+          "Gift",
+          "Birthday, anniversary",
+          "May God give you a long life",
+          "Today is my birthday"
+        ],
+        "correctAnswerFr": "Aujourd'hui c'est mon anniversaire",
+        "optionsFr": [
+          "Cadeau",
+          "Anniversaire",
+          "Que Dieu te donne longue vie",
+          "Aujourd'hui c'est mon anniversaire"
+        ],
+        "explain": "\"Rũndã yaa m daar tẽegre\" = Today is my birthday.",
+        "explainFr": "« Rũndã yaa m daar tẽegre » = Aujourd'hui c'est mon anniversaire."
+      },
+      {
+        "id": "mo-k3c7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Piig la a tãabo\" mean?",
+        "questionFr": "Que veut dire « Piig la a tãabo » ?",
+        "correctAnswer": "Thirteen",
+        "options": [
+          "Eleven",
+          "Fourteen",
+          "Thirteen",
+          "Twelve"
+        ],
+        "correctAnswerFr": "Treize",
+        "optionsFr": [
+          "Onze",
+          "Quatorze",
+          "Treize",
+          "Douze"
+        ],
+        "explain": "\"Piig la a tãabo\" = Thirteen.",
+        "explainFr": "« Piig la a tãabo » = Treize."
+      },
+      {
+        "id": "mo-k3c7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twenty\" in Mooré?",
+        "questionFr": "Comment dit-on « Vingt » en mooré ?",
+        "correctAnswer": "Pisi",
+        "options": [
+          "Piig la a wɛ",
+          "Pisi",
+          "Piig la a yopoe",
+          "Piig la a yoobe"
+        ],
+        "explain": "\"Pisi\" = twenty. In money it also means 100 francs CFA.",
+        "explainFr": "« Pisi » = vingt. En argent, cela veut aussi dire 100 francs CFA."
+      },
+      {
+        "id": "mo-k3c7-m5",
+        "type": "multiple-choice",
+        "question": "Rasmata asks: \"Kõ-m bordɩ a nii.\" Give the right number.",
+        "questionFr": "Rasmata demande : « Kõ-m bordɩ a nii. » Donne le bon nombre.",
+        "correctAnswer": "8",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Eight plantains for the party.",
+        "explainFr": "Huit bananes plantains pour la fête.",
+        "act": {
+          "scene": "food",
+          "line": "Kõ-m bordɩ a nii.",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "mo-k3c7-m6",
+        "type": "type-answer",
+        "question": "Type \"Joy, happiness\" in Mooré",
+        "questionFr": "Écris « Joie, bonheur » en mooré",
+        "correctAnswer": "Sũ-noogo",
+        "explain": "\"Sũuri\" = heart, \"noogo\" = sweet: a sweet heart.",
+        "explainFr": "« Sũuri » = cœur, « noogo » = doux : un cœur doux."
+      },
+      {
+        "id": "mo-k3c7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Sũ-noogo\" mean?",
+        "questionFr": "Que veut dire « Sũ-noogo » ?",
+        "correctAnswer": "Joy, happiness",
+        "options": [
+          "Joy, happiness",
+          "Birthday, anniversary",
+          "Gift",
+          "Today"
+        ],
+        "correctAnswerFr": "Joie, bonheur",
+        "optionsFr": [
+          "Joie, bonheur",
+          "Anniversaire",
+          "Cadeau",
+          "Aujourd'hui"
+        ],
+        "explain": "\"Sũuri\" = heart, \"noogo\" = sweet: a sweet heart.",
+        "explainFr": "« Sũuri » = cœur, « noogo » = doux : un cœur doux."
+      },
+      {
+        "id": "mo-k3c7-m8",
+        "type": "type-answer",
+        "question": "Wish Rasmata a long life for her birthday.",
+        "questionFr": "Souhaite longue vie à Rasmata pour son anniversaire.",
+        "correctAnswer": "Wẽnd na kõ-f yõ-woko"
+      },
+      {
+        "id": "mo-k3c7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Nii\" mean?",
+        "questionFr": "Que veut dire « Nii » ?",
+        "correctAnswer": "Eight",
+        "options": [
+          "Eight",
+          "Twelve",
+          "Thirteen",
+          "Eleven"
+        ],
+        "correctAnswerFr": "Huit",
+        "optionsFr": [
+          "Huit",
+          "Douze",
+          "Treize",
+          "Onze"
+        ],
+        "explain": "\"Nii\" = Eight.",
+        "explainFr": "« Nii » = Huit."
+      },
+      {
+        "id": "mo-k3c7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nineteen\" in Mooré?",
+        "questionFr": "Comment dit-on « Dix-neuf » en mooré ?",
+        "correctAnswer": "Piig la a wɛ",
+        "options": [
+          "Piig la a yoobe",
+          "Piig la a nii",
+          "Tõnd fãa",
+          "Piig la a wɛ"
+        ],
+        "explain": "\"Piig la a wɛ\" = Nineteen.",
+        "explainFr": "« Piig la a wɛ » = Dix-neuf."
+      },
+      {
+        "id": "mo-k3c7-m11",
+        "type": "multiple-choice",
+        "question": "Rasmata asks: \"Wa ne laas a piiga.\" Give the right number.",
+        "questionFr": "Rasmata demande : « Wa ne laas a piiga. » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Ten plates for the party.",
+        "explainFr": "Dix assiettes pour la fête.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Wa ne laas a piiga.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "mo-k3c7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Seventeen\" in Mooré?",
+        "questionFr": "Comment dit-on « Dix-sept » en mooré ?",
+        "correctAnswer": "Piig la a yopoe",
+        "options": [
+          "Piig la a nii",
+          "Tõnd fãa",
+          "Piig la a yopoe",
+          "Pisi"
+        ],
+        "explain": "\"Piig la a yopoe\" = Seventeen.",
+        "explainFr": "« Piig la a yopoe » = Dix-sept."
+      },
+      {
+        "id": "mo-k3c7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"How old are you?\" in Mooré?",
+        "questionFr": "Comment dit-on « Quel âge as-tu ? » en mooré ?",
+        "correctAnswer": "Fo tara yʋʋm a wãna?",
+        "options": [
+          "Fo tara yʋʋm a wãna?",
+          "M tara yʋʋm a …",
+          "Kẽema",
+          "Bila"
+        ],
+        "explain": "The dictionary's own example: \"you have years how many?\"",
+        "explainFr": "L'exemple du dictionnaire : « tu as combien d'années ? »"
+      },
+      {
+        "id": "mo-k3c7-m14",
+        "type": "type-answer",
+        "question": "Say you are ten years old.",
+        "questionFr": "Dis que tu as dix ans.",
+        "correctAnswer": "M tara yʋʋm a piiga"
+      },
+      {
+        "id": "mo-k3c7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Piig la a naase\" mean?",
+        "questionFr": "Que veut dire « Piig la a naase » ?",
+        "correctAnswer": "Fourteen",
+        "options": [
+          "Nine",
+          "Fourteen",
+          "Twelve",
+          "Thirteen"
+        ],
+        "correctAnswerFr": "Quatorze",
+        "optionsFr": [
+          "Neuf",
+          "Quatorze",
+          "Douze",
+          "Treize"
+        ],
+        "explain": "\"Piig la a naase\" = Fourteen.",
+        "explainFr": "« Piig la a naase » = Quatorze."
+      },
+      {
+        "id": "mo-k3c7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Tõnd fãa\" mean?",
+        "questionFr": "Que veut dire « Tõnd fãa » ?",
+        "correctAnswer": "All of us",
+        "options": [
+          "Twenty",
+          "Number, digit",
+          "Nineteen",
+          "All of us"
+        ],
+        "correctAnswerFr": "Nous tous",
+        "optionsFr": [
+          "Vingt",
+          "Chiffre",
+          "Dix-neuf",
+          "Nous tous"
+        ],
+        "explain": "\"Tõnd fãa\" = All of us.",
+        "explainFr": "« Tõnd fãa » = Nous tous."
+      },
+      {
+        "id": "mo-k3c7-m17",
+        "type": "multiple-choice",
+        "question": "Yaaba Kulga: \"M tara yʋʋm pis-yoobe.\" Is she young?",
+        "questionFr": "Yaaba Kulga : « M tara yʋʋm pis-yoobe. » Est-elle jeune ?",
+        "correctAnswer": "No, she is 60",
+        "options": [
+          "No, she is 60",
+          "Yes, she is 6",
+          "Yes, she is 16",
+          "No, she is 20"
+        ],
+        "correctAnswerFr": "Non, elle a 60 ans",
+        "optionsFr": [
+          "Non, elle a 60 ans",
+          "Oui, elle a 6 ans",
+          "Oui, elle a 16 ans",
+          "Non, elle a 20 ans"
+        ],
+        "explain": "\"Pis-yoobe\" = sixty: \"pis-\" = tens, \"yoobe\" = six.",
+        "explainFr": "« Pis-yoobe » = soixante : « pis- » = dizaines, « yoobe » = six."
+      },
+      {
+        "id": "mo-k3c7-m18",
+        "type": "type-answer",
+        "question": "Type \"Younger brother or sister\" in Mooré",
+        "questionFr": "Écris « Cadet(te) » en mooré",
+        "correctAnswer": "Yao",
+        "explain": "\"Yao\" = Younger brother or sister.",
+        "explainFr": "« Yao » = Cadet(te)."
+      },
+      {
+        "id": "mo-k3c7-q20",
+        "type": "multiple-choice",
+        "question": "The teacher: \"Fo bãngame n sõdẽ!\" What does he say?",
+        "questionFr": "L'enseignant : « Fo bãngame n sõdẽ ! » Que dit-il ?",
+        "correctAnswer": "You know how to count!",
+        "options": [
+          "You know how to count!",
+          "You are hungry!",
+          "Go home!",
+          "Close the book!"
+        ],
+        "correctAnswerFr": "Tu sais compter !",
+        "optionsFr": [
+          "Tu sais compter !",
+          "Tu as faim !",
+          "Rentre !",
+          "Ferme le livre !"
+        ],
+        "explain": "\"Fo bãngame\" = you know, \"n sõdẽ\" = how to count.",
+        "explainFr": "« Fo bãngame » = tu sais, « n sõdẽ » = compter.",
+        "talk": {
+          "who": "elder",
+          "line": "Fo bãngame n sõdẽ!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-3
   // <<< new course end
   // Stage 1, Mission 1: Basic Greetings
   // Stage 1, Mission 2: Common Phrases

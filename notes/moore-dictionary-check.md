@@ -34,3 +34,16 @@ Every Mooré word in the new course is checked with `Downloads/Afroslang_tests/m
   Wa lɩɩs-m · Da maan-y yɩɩr … (shortened to "Da maan yɩɩre": needs native review).
 - Kola nut = gʋʋre (plural gʋya). Numbers yembre, yiibu, tãabo, naase, nu are headwords; "ku a yiibu" follows the dictionary's
   "naoor a tãabo" (three times).
+
+## Stage 3 (mo3.json: 95 words, 49 phrases)
+- Found: 87 of 95 (77 headwords, 10 in examples).
+- Not found as written (all built from found parts): gomd-kãngã / sõd-bil-kãngã ("this word / number": gomde, sõd-bila +
+  kãngã "this"), gʋls-moogã / walgã (gʋls-moogo, walga + the definite -ã), karen-bi-sõngo (karen-biiga + sõngo "good",
+  made like the stage 1 "biig sõngo"), pẽng-m (penge "lend" + -m), sõdẽ (sõde + -ẽ), sĩnd-y (sĩndi + the plural command -y,
+  as in the dictionary's "Yik-y-yã").
+- From the dictionary as they stand: "Lak f sebrã" (open your book) · "Maneg n togs" (say it again) · "Fo tara yʋʋm a wãna?"
+  (how old are you) · "Wẽn na kõ-f yõ-woko" (may God give you a long life) · "Zĩnd-y …" · "Yik-y-yã" · õhõo · bilf-bilfu.
+- Numbers: piig la a ye / tãabo / naase / nu / yoobe are listed; 12 and 17-19 follow the same pattern. pisi = 20 and also
+  100 francs CFA (both in the dictionary); pis-yoobe = 60 (pis- = tens).
+- Pattern-built, needs native review: "Wa n rɩ" (come and eat), "Rɩɩbã bɩɩme" (food is cooked), "M ka wʋm ye", "M ka tar ye",
+  "Vʋʋsg wakat ta" (break time), "Rũndã yaa m daar tẽegre", "Mam zãmsda moore".
