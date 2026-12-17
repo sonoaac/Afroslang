@@ -271,7 +271,7 @@ export function LearningPath({
   }
 
   return (
-    <div className="lp-shell">
+    <div className={`lp-shell${showWorld ? ' lp-shell--world' : ''}`}>
 
       {/* ═══════════════════════════════════
           LEFT SIDEBAR

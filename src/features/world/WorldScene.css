@@ -218,6 +218,9 @@
   /* 12/17 user: no pink: the language's own village ground behind the stage's path (set in WorldScene) */
   background-color: #c97a46; background-size: cover; background-position: center; background-attachment: fixed;
 }
+/* beside the side menu on tablets / PCs (it never covers the menu) */
+@media (min-width: 600px) and (max-width: 1023px) { .ws-stage-view { left: 72px; } }
+@media (min-width: 1024px) { .ws-stage-view { left: var(--sidebar-w, 240px); } }
 .ws-stage-head { display: flex; align-items: center; justify-content: space-between; max-width: 560px; margin: 0 auto 10px; color: #4a1233; }
 .ws-stage-head b { font-size: 1.2rem; }
 .ws-stage-back {
