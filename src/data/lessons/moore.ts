@@ -8198,6 +8198,7954 @@ export const mooreLessons: Lesson[] = [
     ]
   },
   // <<< stage-1
+  // >>> stage-2 (art/lessons/moore_stage2.py)
+  {
+    "id": "mo-k2a-1",
+    "stageId": "moore-stage-2",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Ne y waoongo! Arriving at the chief's courtyard",
+    "titleFr": "Ne y waoongo ! Arriver à la cour du chef",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k2a1-q1",
+        "type": "multiple-choice",
+        "question": "You arrive at the chief's courtyard. Rasmata says \"Ne y waoongo! Kẽ!\" What does she mean?",
+        "questionFr": "Tu arrives à la cour du chef. Rasmata dit « Ne y waoongo ! Kẽ ! » Que veut-elle dire ?",
+        "correctAnswer": "Welcome! Come in!",
+        "options": [
+          "Welcome! Come in!",
+          "Goodbye! Go home!",
+          "Sit down! Eat!",
+          "Good night! Sleep!"
+        ],
+        "correctAnswerFr": "Bienvenue ! Entre !",
+        "optionsFr": [
+          "Bienvenue ! Entre !",
+          "Au revoir ! Rentre !",
+          "Assieds-toi ! Mange !",
+          "Bonne nuit ! Dors !"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ne y waoongo! Kẽ!",
+          "wave": true,
+          "reply": "Barka!"
+        }
+      },
+      {
+        "id": "mo-k2a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Na-yiri\" mean?",
+        "questionFr": "Que veut dire « Na-yiri » ?",
+        "correctAnswer": "The chief's house, the palace",
+        "options": [
+          "Hospitality",
+          "Guest, stranger",
+          "Sit here",
+          "The chief's house, the palace"
+        ],
+        "correctAnswerFr": "La cour du chef, le palais",
+        "optionsFr": [
+          "Hospitalité",
+          "Invité, étranger",
+          "Assieds-toi ici",
+          "La cour du chef, le palais"
+        ],
+        "explain": "\"Naaba\" = chief, \"yiri\" = house: na-yiri = the chief's house.",
+        "explainFr": "« Naaba » = chef, « yiri » = maison : na-yiri = la maison du chef."
+      },
+      {
+        "id": "mo-k2a1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Sãana\" mean?",
+        "questionFr": "Que veut dire « Sãana » ?",
+        "correctAnswer": "Guest, stranger",
+        "options": [
+          "Come in, enter",
+          "Hospitality",
+          "The chief's house, the palace",
+          "Guest, stranger"
+        ],
+        "correctAnswerFr": "Invité, étranger",
+        "optionsFr": [
+          "Entre",
+          "Hospitalité",
+          "La cour du chef, le palais",
+          "Invité, étranger"
+        ],
+        "explain": "\"Sãana\" = Guest, stranger.",
+        "explainFr": "« Sãana » = Invité, étranger."
+      },
+      {
+        "id": "mo-k2a1-q4",
+        "type": "multiple-choice",
+        "question": "Do what Yaaba Kulga says: \"Ne y waoongo. Zĩnd ka.\"",
+        "questionFr": "Fais ce que dit Yaaba Kulga : « Ne y waoongo. Zĩnd ka. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "The chief welcomes you and asks you to sit here.",
+        "explainFr": "Le chef t'accueille et te demande de t'asseoir ici.",
+        "act": {
+          "scene": "obi",
+          "line": "Ne y waoongo. Zĩnd ka.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "mo-k2a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Sãan-deegre\" mean?",
+        "questionFr": "Que veut dire « Sãan-deegre » ?",
+        "correctAnswer": "Hospitality",
+        "options": [
+          "Guest, stranger",
+          "Hospitality",
+          "Chief",
+          "The chief's house, the palace"
+        ],
+        "correctAnswerFr": "Hospitalité",
+        "optionsFr": [
+          "Invité, étranger",
+          "Hospitalité",
+          "Chef",
+          "La cour du chef, le palais"
+        ],
+        "explain": "\"Sãana\" = guest, \"deegre\" = welcome: taking care of the guest.",
+        "explainFr": "« Sãana » = invité, « deegre » = accueil : bien recevoir l'invité."
+      },
+      {
+        "id": "mo-k2a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kẽ\" mean?",
+        "questionFr": "Que veut dire « Kẽ » ?",
+        "correctAnswer": "Come in, enter",
+        "options": [
+          "Chief",
+          "Hospitality",
+          "Come in, enter",
+          "Sit here"
+        ],
+        "correctAnswerFr": "Entre",
+        "optionsFr": [
+          "Chef",
+          "Hospitalité",
+          "Entre",
+          "Assieds-toi ici"
+        ],
+        "explain": "\"Kẽ\" = Come in, enter.",
+        "explainFr": "« Kẽ » = Entre."
+      },
+      {
+        "id": "mo-k2a1-q7",
+        "type": "multiple-choice",
+        "question": "A guest arrives. What do the Mossi give first?",
+        "questionFr": "Un invité arrive. Que donnent les Mossi en premier ?",
+        "correctAnswer": "Water to drink",
+        "options": [
+          "Water to drink",
+          "A gift of money",
+          "Nothing until he asks",
+          "A song"
+        ],
+        "correctAnswerFr": "De l'eau à boire",
+        "optionsFr": [
+          "De l'eau à boire",
+          "Un cadeau d'argent",
+          "Rien jusqu'à ce qu'il demande",
+          "Une chanson"
+        ],
+        "explain": "Sãan-deegre: the guest is first given fresh water (koom) to drink, with both hands, and only then asked for news.",
+        "explainFr": "Sãan-deegre : on donne d'abord à l'invité de l'eau fraîche (koom) à boire, des deux mains, et ensuite seulement on demande les nouvelles."
+      },
+      {
+        "id": "mo-k2a1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Zĩnd ka\" mean?",
+        "questionFr": "Que veut dire « Zĩnd ka » ?",
+        "correctAnswer": "Sit here",
+        "options": [
+          "Chief",
+          "Come in, enter",
+          "The chief's house, the palace",
+          "Sit here"
+        ],
+        "correctAnswerFr": "Assieds-toi ici",
+        "optionsFr": [
+          "Chef",
+          "Entre",
+          "La cour du chef, le palais",
+          "Assieds-toi ici"
+        ],
+        "explain": "\"Zĩnd\" = sit, \"ka\" = here.",
+        "explainFr": "« Zĩnd » = assieds-toi, « ka » = ici."
+      },
+      {
+        "id": "mo-k2a1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Naaba\" mean?",
+        "questionFr": "Que veut dire « Naaba » ?",
+        "correctAnswer": "Chief",
+        "options": [
+          "Guest, stranger",
+          "Sit here",
+          "Hospitality",
+          "Chief"
+        ],
+        "correctAnswerFr": "Chef",
+        "optionsFr": [
+          "Invité, étranger",
+          "Assieds-toi ici",
+          "Hospitalité",
+          "Chef"
+        ],
+        "explain": "\"Naaba\" = chief; the Mogho Naaba is the king of the Mossi in Ouagadougou.",
+        "explainFr": "« Naaba » = chef ; le Mogho Naaba est le roi des Mossi à Ouagadougou."
+      },
+      {
+        "id": "mo-k2a1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chief\" in Mooré?",
+        "questionFr": "Comment dit-on « Chef » en mooré ?",
+        "correctAnswer": "Naaba",
+        "options": [
+          "Zĩnd ka",
+          "Sãan-deegre",
+          "Naaba",
+          "Sãana"
+        ],
+        "explain": "\"Naaba\" = chief; the Mogho Naaba is the king of the Mossi in Ouagadougou.",
+        "explainFr": "« Naaba » = chef ; le Mogho Naaba est le roi des Mossi à Ouagadougou."
+      },
+      {
+        "id": "mo-k2a1-q11",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Wa ne koom n kõ sãana.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Wa ne koom n kõ sãana. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Wa ne koom n kõ sãana\" = bring water and give it to the guest.",
+        "explainFr": "« Wa ne koom n kõ sãana » = apporte de l'eau et donne-la à l'invité.",
+        "act": {
+          "scene": "obi",
+          "line": "Wa ne koom n kõ sãana.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k2a1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come in, enter\" in Mooré?",
+        "questionFr": "Comment dit-on « Entre » en mooré ?",
+        "correctAnswer": "Kẽ",
+        "options": [
+          "Sãan-deegre",
+          "Kẽ",
+          "Sãana",
+          "Na-yiri"
+        ],
+        "explain": "\"Kẽ\" = Come in, enter.",
+        "explainFr": "« Kẽ » = Entre."
+      },
+      {
+        "id": "mo-k2a1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hospitality\" in Mooré?",
+        "questionFr": "Comment dit-on « Hospitalité » en mooré ?",
+        "correctAnswer": "Sãan-deegre",
+        "options": [
+          "Naaba",
+          "Kẽ",
+          "Na-yiri",
+          "Sãan-deegre"
+        ],
+        "explain": "\"Sãana\" = guest, \"deegre\" = welcome: taking care of the guest.",
+        "explainFr": "« Sãana » = invité, « deegre » = accueil : bien recevoir l'invité."
+      },
+      {
+        "id": "mo-k2a1-q14",
+        "type": "multiple-choice",
+        "question": "Which word means \"guest\"?",
+        "questionFr": "Quel mot veut dire « invité » ?",
+        "correctAnswer": "Sãana",
+        "options": [
+          "Sãana",
+          "Naaba",
+          "Zoa",
+          "Biiga"
+        ]
+      },
+      {
+        "id": "mo-k2a1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sit here\" in Mooré?",
+        "questionFr": "Comment dit-on « Assieds-toi ici » en mooré ?",
+        "correctAnswer": "Zĩnd ka",
+        "options": [
+          "Naaba",
+          "Sãana",
+          "Zĩnd ka",
+          "Kẽ"
+        ],
+        "explain": "\"Zĩnd\" = sit, \"ka\" = here.",
+        "explainFr": "« Zĩnd » = assieds-toi, « ka » = ici."
+      },
+      {
+        "id": "mo-k2a1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"The chief's house, the palace\" in Mooré?",
+        "questionFr": "Comment dit-on « La cour du chef, le palais » en mooré ?",
+        "correctAnswer": "Na-yiri",
+        "options": [
+          "Sãan-deegre",
+          "Kẽ",
+          "Na-yiri",
+          "Zĩnd ka"
+        ],
+        "explain": "\"Naaba\" = chief, \"yiri\" = house: na-yiri = the chief's house.",
+        "explainFr": "« Naaba » = chef, « yiri » = maison : na-yiri = la maison du chef."
+      },
+      {
+        "id": "mo-k2a1-q17",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Sãana, wa ka.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Sãana, wa ka. »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Ramasse le panier"
+        ],
+        "explain": "Rasmata calls the guest over: you!",
+        "explainFr": "Rasmata appelle l'invité : toi !",
+        "act": {
+          "scene": "obi",
+          "line": "Sãana, wa ka.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k2a1-q18",
+        "type": "type-answer",
+        "question": "Type \"Guest, stranger\" in Mooré",
+        "questionFr": "Écris « Invité, étranger » en mooré",
+        "correctAnswer": "Sãana",
+        "explain": "\"Sãana\" = Guest, stranger.",
+        "explainFr": "« Sãana » = Invité, étranger."
+      },
+      {
+        "id": "mo-k2a1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Guest, stranger\" in Mooré?",
+        "questionFr": "Comment dit-on « Invité, étranger » en mooré ?",
+        "correctAnswer": "Sãana",
+        "options": [
+          "Na-yiri",
+          "Zĩnd ka",
+          "Naaba",
+          "Sãana"
+        ],
+        "explain": "\"Sãana\" = Guest, stranger.",
+        "explainFr": "« Sãana » = Invité, étranger."
+      },
+      {
+        "id": "mo-k2a1-q20",
+        "type": "type-answer",
+        "question": "Type \"The chief's house, the palace\" in Mooré",
+        "questionFr": "Écris « La cour du chef, le palais » en mooré",
+        "correctAnswer": "Na-yiri",
+        "explain": "\"Naaba\" = chief, \"yiri\" = house: na-yiri = the chief's house.",
+        "explainFr": "« Naaba » = chef, « yiri » = maison : na-yiri = la maison du chef."
+      }
+    ]
+  },
+  {
+    "id": "mo-k2a-2",
+    "stageId": "moore-stage-2",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Barka wʋsgo, yel ka be: thank you and no problem",
+    "titleFr": "Barka wʋsgo, yel ka be : merci et pas de problème",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k2a2-q1",
+        "type": "multiple-choice",
+        "question": "Do what Yaaba Kulga says: \"Kõ-m koom tɩ m yũ.\"",
+        "questionFr": "Fais ce que dit Yaaba Kulga : « Kõ-m koom tɩ m yũ. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Kõ-m koom tɩ m yũ\" = give me water to drink: the chief asks.",
+        "explainFr": "« Kõ-m koom tɩ m yũ » = donne-moi de l'eau à boire : le chef demande.",
+        "act": {
+          "scene": "obi",
+          "line": "Kõ-m koom tɩ m yũ.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "mo-k2a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Barka wʋsgo\" mean?",
+        "questionFr": "Que veut dire « Barka wʋsgo » ?",
+        "correctAnswer": "Thank you very much",
+        "options": [
+          "Give me",
+          "Thank you very much",
+          "Yam",
+          "Take"
+        ],
+        "correctAnswerFr": "Merci beaucoup",
+        "optionsFr": [
+          "Donne-moi",
+          "Merci beaucoup",
+          "Igname",
+          "Prends"
+        ],
+        "explain": "\"Wʋsgo\" = a lot: thank you very much.",
+        "explainFr": "« Wʋsgo » = beaucoup : merci beaucoup."
+      },
+      {
+        "id": "mo-k2a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Yel ka be\" mean?",
+        "questionFr": "Que veut dire « Yel ka be » ?",
+        "correctAnswer": "No problem",
+        "options": [
+          "No problem",
+          "Peanuts, groundnuts",
+          "Yam",
+          "Take"
+        ],
+        "correctAnswerFr": "Pas de problème",
+        "optionsFr": [
+          "Pas de problème",
+          "Arachides",
+          "Igname",
+          "Prends"
+        ],
+        "explain": "\"Yelle\" = a problem, \"ka be\" = is not there: there is no problem.",
+        "explainFr": "« Yelle » = un problème, « ka be » = n'est pas là : pas de problème."
+      },
+      {
+        "id": "mo-k2a2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ku\" mean?",
+        "questionFr": "Que veut dire « Ku » ?",
+        "correctAnswer": "Yam",
+        "options": [
+          "Take",
+          "Peanuts, groundnuts",
+          "Thank you very much",
+          "Yam"
+        ],
+        "correctAnswerFr": "Igname",
+        "optionsFr": [
+          "Prends",
+          "Arachides",
+          "Merci beaucoup",
+          "Igname"
+        ],
+        "explain": "\"Ku\" = Yam.",
+        "explainFr": "« Ku » = Igname."
+      },
+      {
+        "id": "mo-k2a2-q5",
+        "type": "multiple-choice",
+        "question": "The chief thanks you: \"Barka wʋsgo!\" What do you answer?",
+        "questionFr": "Le chef te remercie : « Barka wʋsgo ! » Que réponds-tu ?",
+        "correctAnswer": "Yel ka be",
+        "options": [
+          "Yel ka be",
+          "Barka wʋsgo",
+          "Ne y yibeoogo",
+          "Kẽ"
+        ],
+        "explain": "\"Yel ka be\" = no problem, it is nothing.",
+        "explainFr": "« Yel ka be » = pas de problème, ce n'est rien.",
+        "talk": {
+          "who": "elder",
+          "line": "Barka wʋsgo!",
+          "wave": true,
+          "reply": "Yel ka be!"
+        }
+      },
+      {
+        "id": "mo-k2a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kõ-m\" mean?",
+        "questionFr": "Que veut dire « Kõ-m » ?",
+        "correctAnswer": "Give me",
+        "options": [
+          "No problem",
+          "Give me",
+          "Yam",
+          "Take"
+        ],
+        "correctAnswerFr": "Donne-moi",
+        "optionsFr": [
+          "Pas de problème",
+          "Donne-moi",
+          "Igname",
+          "Prends"
+        ],
+        "explain": "\"Kõ\" = give, \"-m\" = me.",
+        "explainFr": "« Kõ » = donne, « -m » = moi."
+      },
+      {
+        "id": "mo-k2a2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Rɩk\" mean?",
+        "questionFr": "Que veut dire « Rɩk » ?",
+        "correctAnswer": "Take",
+        "options": [
+          "Give me",
+          "Peanuts, groundnuts",
+          "Thank you very much",
+          "Take"
+        ],
+        "correctAnswerFr": "Prends",
+        "optionsFr": [
+          "Donne-moi",
+          "Arachides",
+          "Merci beaucoup",
+          "Prends"
+        ],
+        "explain": "\"Rɩk\" = Take.",
+        "explainFr": "« Rɩk » = Prends."
+      },
+      {
+        "id": "mo-k2a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Nanguri\" mean?",
+        "questionFr": "Que veut dire « Nanguri » ?",
+        "correctAnswer": "Peanuts, groundnuts",
+        "options": [
+          "Peanuts, groundnuts",
+          "Take",
+          "Give me",
+          "No problem"
+        ],
+        "correctAnswerFr": "Arachides",
+        "optionsFr": [
+          "Arachides",
+          "Prends",
+          "Donne-moi",
+          "Pas de problème"
+        ],
+        "explain": "\"Nanguri\" = Peanuts, groundnuts.",
+        "explainFr": "« Nanguri » = Arachides."
+      },
+      {
+        "id": "mo-k2a2-q9",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Wa ne ku n kõ-m.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Wa ne ku n kõ-m. »",
+        "correctAnswer": "Bring the yam",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the yam"
+        ],
+        "correctAnswerFr": "Apporte l'igname",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte l'igname"
+        ],
+        "explain": "\"Wa ne ku n kõ-m\" = bring the yam and give it to me.",
+        "explainFr": "« Wa ne ku n kõ-m » = apporte l'igname et donne-la-moi.",
+        "act": {
+          "scene": "obi",
+          "line": "Wa ne ku n kõ-m.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k2a2-q10",
+        "type": "type-answer",
+        "question": "Type \"Yam\" in Mooré",
+        "questionFr": "Écris « Igname » en mooré",
+        "correctAnswer": "Ku",
+        "explain": "\"Ku\" = Yam.",
+        "explainFr": "« Ku » = Igname."
+      },
+      {
+        "id": "mo-k2a2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Peanuts, groundnuts\" in Mooré?",
+        "questionFr": "Comment dit-on « Arachides » en mooré ?",
+        "correctAnswer": "Nanguri",
+        "options": [
+          "Rɩk",
+          "Nanguri",
+          "Kõ-m",
+          "Ku"
+        ],
+        "explain": "\"Nanguri\" = Peanuts, groundnuts.",
+        "explainFr": "« Nanguri » = Arachides."
+      },
+      {
+        "id": "mo-k2a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Take\" in Mooré?",
+        "questionFr": "Comment dit-on « Prends » en mooré ?",
+        "correctAnswer": "Rɩk",
+        "options": [
+          "Barka wʋsgo",
+          "Rɩk",
+          "Kõ-m",
+          "Nanguri"
+        ],
+        "explain": "\"Rɩk\" = Take.",
+        "explainFr": "« Rɩk » = Prends."
+      },
+      {
+        "id": "mo-k2a2-q13",
+        "type": "multiple-choice",
+        "question": "Noaga holds out peanuts: \"Rɩk!\" What does he say?",
+        "questionFr": "Noaga tend des arachides : « Rɩk ! » Que dit-il ?",
+        "correctAnswer": "Take!",
+        "options": [
+          "Take!",
+          "Give!",
+          "Eat!",
+          "Go!"
+        ],
+        "correctAnswerFr": "Prends !",
+        "optionsFr": [
+          "Prends !",
+          "Donne !",
+          "Mange !",
+          "Va !"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Rɩk nanguri!",
+          "reply": "Barka!"
+        }
+      },
+      {
+        "id": "mo-k2a2-q14",
+        "type": "type-answer",
+        "question": "Type \"No problem\" in Mooré",
+        "questionFr": "Écris « Pas de problème » en mooré",
+        "correctAnswer": "Yel ka be",
+        "explain": "\"Yelle\" = a problem, \"ka be\" = is not there: there is no problem.",
+        "explainFr": "« Yelle » = un problème, « ka be » = n'est pas là : pas de problème."
+      },
+      {
+        "id": "mo-k2a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"No problem\" in Mooré?",
+        "questionFr": "Comment dit-on « Pas de problème » en mooré ?",
+        "correctAnswer": "Yel ka be",
+        "options": [
+          "Kõ-m",
+          "Yel ka be",
+          "Barka wʋsgo",
+          "Ku"
+        ],
+        "explain": "\"Yelle\" = a problem, \"ka be\" = is not there: there is no problem.",
+        "explainFr": "« Yelle » = un problème, « ka be » = n'est pas là : pas de problème."
+      },
+      {
+        "id": "mo-k2a2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yam\" in Mooré?",
+        "questionFr": "Comment dit-on « Igname » en mooré ?",
+        "correctAnswer": "Ku",
+        "options": [
+          "Nanguri",
+          "Ku",
+          "Yel ka be",
+          "Kõ-m"
+        ],
+        "explain": "\"Ku\" = Yam.",
+        "explainFr": "« Ku » = Igname."
+      },
+      {
+        "id": "mo-k2a2-q17",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Rɩk gũndgu.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Rɩk gũndgu. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Take the yam",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Prends l'igname",
+          "Ramasse le panier"
+        ],
+        "explain": "Help her: take the basket.",
+        "explainFr": "Aide-la : prends le panier.",
+        "act": {
+          "scene": "obi",
+          "line": "Rɩk gũndgu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k2a2-q18",
+        "type": "type-answer",
+        "question": "Type \"Thank you very much\" in Mooré",
+        "questionFr": "Écris « Merci beaucoup » en mooré",
+        "correctAnswer": "Barka wʋsgo",
+        "explain": "\"Wʋsgo\" = a lot: thank you very much.",
+        "explainFr": "« Wʋsgo » = beaucoup : merci beaucoup."
+      },
+      {
+        "id": "mo-k2a2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thank you very much\" in Mooré?",
+        "questionFr": "Comment dit-on « Merci beaucoup » en mooré ?",
+        "correctAnswer": "Barka wʋsgo",
+        "options": [
+          "Barka wʋsgo",
+          "Kõ-m",
+          "Nanguri",
+          "Yel ka be"
+        ],
+        "explain": "\"Wʋsgo\" = a lot: thank you very much.",
+        "explainFr": "« Wʋsgo » = beaucoup : merci beaucoup."
+      },
+      {
+        "id": "mo-k2a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Give me\" in Mooré?",
+        "questionFr": "Comment dit-on « Donne-moi » en mooré ?",
+        "correctAnswer": "Kõ-m",
+        "options": [
+          "Yel ka be",
+          "Kõ-m",
+          "Barka wʋsgo",
+          "Nanguri"
+        ],
+        "explain": "\"Kõ\" = give, \"-m\" = me.",
+        "explainFr": "« Kõ » = donne, « -m » = moi."
+      }
+    ]
+  },
+  {
+    "id": "mo-k2a-3",
+    "stageId": "moore-stage-2",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Maan-m sugri! Saying sorry",
+    "titleFr": "Maan-m sugri ! Demander pardon",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k2a3-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Mam tudgame\" mean?",
+        "questionFr": "Que veut dire « Mam tudgame » ?",
+        "correctAnswer": "I made a mistake",
+        "options": [
+          "It fell",
+          "Sorry",
+          "Forgive me",
+          "I made a mistake"
+        ],
+        "correctAnswerFr": "Je me suis trompé",
+        "optionsFr": [
+          "Ça est tombé",
+          "Désolé",
+          "Pardonne-moi",
+          "Je me suis trompé"
+        ],
+        "explain": "\"Tudgi\" = make a mistake.",
+        "explainFr": "« Tudgi » = se tromper."
+      },
+      {
+        "id": "mo-k2a3-q2",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Gũndgã lʋɩɩme! Rɩk-a.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Gũndgã lʋɩɩme! Rɩk-a. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Lʋɩɩme\" = it fell; \"rɩk-a\" = pick it up.",
+        "explainFr": "« Lʋɩɩme » = c'est tombé ; « rɩk-a » = ramasse-le.",
+        "act": {
+          "scene": "obi",
+          "line": "Gũndgã lʋɩɩme! Rɩk-a.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k2a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"A lʋɩɩme\" mean?",
+        "questionFr": "Que veut dire « A lʋɩɩme » ?",
+        "correctAnswer": "It fell",
+        "options": [
+          "It fell",
+          "Do not worry",
+          "Sorry",
+          "Be careful"
+        ],
+        "correctAnswerFr": "Ça est tombé",
+        "optionsFr": [
+          "Ça est tombé",
+          "Ne t'inquiète pas",
+          "Désolé",
+          "Fais attention à toi"
+        ],
+        "explain": "\"Lʋɩ\" = fall.",
+        "explainFr": "« Lʋɩ » = tomber."
+      },
+      {
+        "id": "mo-k2a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Maan-m sugri\" mean?",
+        "questionFr": "Que veut dire « Maan-m sugri » ?",
+        "correctAnswer": "Forgive me",
+        "options": [
+          "It fell",
+          "Forgive me",
+          "I made a mistake",
+          "Do not worry"
+        ],
+        "correctAnswerFr": "Pardonne-moi",
+        "optionsFr": [
+          "Ça est tombé",
+          "Pardonne-moi",
+          "Je me suis trompé",
+          "Ne t'inquiète pas"
+        ],
+        "explain": "\"Maan-m sugri\" = Forgive me.",
+        "explainFr": "« Maan-m sugri » = Pardonne-moi."
+      },
+      {
+        "id": "mo-k2a3-q5",
+        "type": "multiple-choice",
+        "question": "You give the chief salt instead of water. What do you say?",
+        "questionFr": "Tu donnes du sel au chef au lieu de l'eau. Que dis-tu ?",
+        "correctAnswer": "Mam tudgame, maan-m sugri",
+        "options": [
+          "Mam tudgame, maan-m sugri",
+          "Yel ka be",
+          "Barka wʋsgo",
+          "Ne y waoongo"
+        ],
+        "explain": "\"Mam tudgame\" = I made a mistake; \"maan-m sugri\" = forgive me.",
+        "explainFr": "« Mam tudgame » = je me suis trompé ; « maan-m sugri » = pardonne-moi."
+      },
+      {
+        "id": "mo-k2a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Da maan yɩɩre\" mean?",
+        "questionFr": "Que veut dire « Da maan yɩɩre » ?",
+        "correctAnswer": "Do not worry",
+        "options": [
+          "I made a mistake",
+          "Do not worry",
+          "Sorry",
+          "Be careful"
+        ],
+        "correctAnswerFr": "Ne t'inquiète pas",
+        "optionsFr": [
+          "Je me suis trompé",
+          "Ne t'inquiète pas",
+          "Désolé",
+          "Fais attention à toi"
+        ],
+        "explain": "\"Yɩɩre\" = worry; \"da … \" = do not.",
+        "explainFr": "« Yɩɩre » = souci ; « da … » = ne … pas."
+      },
+      {
+        "id": "mo-k2a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Gũus f menga\" mean?",
+        "questionFr": "Que veut dire « Gũus f menga » ?",
+        "correctAnswer": "Be careful",
+        "options": [
+          "It fell",
+          "Forgive me",
+          "Do not worry",
+          "Be careful"
+        ],
+        "correctAnswerFr": "Fais attention à toi",
+        "optionsFr": [
+          "Ça est tombé",
+          "Pardonne-moi",
+          "Ne t'inquiète pas",
+          "Fais attention à toi"
+        ],
+        "explain": "\"Gũus\" = watch, \"f menga\" = yourself.",
+        "explainFr": "« Gũus » = surveille, « f menga » = toi-même."
+      },
+      {
+        "id": "mo-k2a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Yaafa\" mean?",
+        "questionFr": "Que veut dire « Yaafa » ?",
+        "correctAnswer": "Sorry",
+        "options": [
+          "It fell",
+          "I made a mistake",
+          "Be careful",
+          "Sorry"
+        ],
+        "correctAnswerFr": "Désolé",
+        "optionsFr": [
+          "Ça est tombé",
+          "Je me suis trompé",
+          "Fais attention à toi",
+          "Désolé"
+        ],
+        "explain": "\"Yaafa\" = Sorry.",
+        "explainFr": "« Yaafa » = Désolé."
+      },
+      {
+        "id": "mo-k2a3-q9",
+        "type": "multiple-choice",
+        "question": "The chief answers \"Da maan yɩɩre.\" What does he mean?",
+        "questionFr": "Le chef répond « Da maan yɩɩre. » Que veut-il dire ?",
+        "correctAnswer": "Do not worry",
+        "options": [
+          "Do not worry",
+          "Go away",
+          "Bring more",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Ne t'inquiète pas",
+        "optionsFr": [
+          "Ne t'inquiète pas",
+          "Va-t-en",
+          "Apporte encore",
+          "Assieds-toi"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Da maan yɩɩre."
+        }
+      },
+      {
+        "id": "mo-k2a3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Do not worry\" in Mooré?",
+        "questionFr": "Comment dit-on « Ne t'inquiète pas » en mooré ?",
+        "correctAnswer": "Da maan yɩɩre",
+        "options": [
+          "Da maan yɩɩre",
+          "Gũus f menga",
+          "Yaafa",
+          "A lʋɩɩme"
+        ],
+        "explain": "\"Yɩɩre\" = worry; \"da … \" = do not.",
+        "explainFr": "« Yɩɩre » = souci ; « da … » = ne … pas."
+      },
+      {
+        "id": "mo-k2a3-q11",
+        "type": "type-answer",
+        "question": "Type \"Forgive me\" in Mooré",
+        "questionFr": "Écris « Pardonne-moi » en mooré",
+        "correctAnswer": "Maan-m sugri",
+        "explain": "\"Maan-m sugri\" = Forgive me.",
+        "explainFr": "« Maan-m sugri » = Pardonne-moi."
+      },
+      {
+        "id": "mo-k2a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Be careful\" in Mooré?",
+        "questionFr": "Comment dit-on « Fais attention à toi » en mooré ?",
+        "correctAnswer": "Gũus f menga",
+        "options": [
+          "A lʋɩɩme",
+          "Gũus f menga",
+          "Da maan yɩɩre",
+          "Mam tudgame"
+        ],
+        "explain": "\"Gũus\" = watch, \"f menga\" = yourself.",
+        "explainFr": "« Gũus » = surveille, « f menga » = toi-même."
+      },
+      {
+        "id": "mo-k2a3-q13",
+        "type": "multiple-choice",
+        "question": "Rasmata cuts her hand. What do you say?",
+        "questionFr": "Rasmata se coupe la main. Que dis-tu ?",
+        "correctAnswer": "Yaafa",
+        "options": [
+          "Yaafa",
+          "Mam tudgame",
+          "Ne y waoongo",
+          "Rɩk"
+        ],
+        "explain": "\"Yaafa\" = sorry, when someone is hurt. \"Maan-m sugri\" = forgive me, for your own mistake.",
+        "explainFr": "« Yaafa » = désolé, quand quelqu'un a mal. « Maan-m sugri » = pardonne-moi, pour ta propre erreur."
+      },
+      {
+        "id": "mo-k2a3-q14",
+        "type": "type-answer",
+        "question": "Type \"It fell\" in Mooré",
+        "questionFr": "Écris « Ça est tombé » en mooré",
+        "correctAnswer": "A lʋɩɩme",
+        "explain": "\"Lʋɩ\" = fall.",
+        "explainFr": "« Lʋɩ » = tomber."
+      },
+      {
+        "id": "mo-k2a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sorry\" in Mooré?",
+        "questionFr": "Comment dit-on « Désolé » en mooré ?",
+        "correctAnswer": "Yaafa",
+        "options": [
+          "Yaafa",
+          "Da maan yɩɩre",
+          "A lʋɩɩme",
+          "Mam tudgame"
+        ],
+        "explain": "\"Yaafa\" = Sorry.",
+        "explainFr": "« Yaafa » = Désolé."
+      },
+      {
+        "id": "mo-k2a3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I made a mistake\" in Mooré?",
+        "questionFr": "Comment dit-on « Je me suis trompé » en mooré ?",
+        "correctAnswer": "Mam tudgame",
+        "options": [
+          "Maan-m sugri",
+          "Yaafa",
+          "Mam tudgame",
+          "Gũus f menga"
+        ],
+        "explain": "\"Tudgi\" = make a mistake.",
+        "explainFr": "« Tudgi » = se tromper."
+      },
+      {
+        "id": "mo-k2a3-q17",
+        "type": "multiple-choice",
+        "question": "The ground is slippery. Noaga says \"Gũus f menga!\" What does he mean?",
+        "questionFr": "Le sol est glissant. Noaga dit « Gũus f menga ! » Que veut-il dire ?",
+        "correctAnswer": "Be careful!",
+        "options": [
+          "Be careful!",
+          "Run!",
+          "Sit down!",
+          "Thank you!"
+        ],
+        "correctAnswerFr": "Fais attention !",
+        "optionsFr": [
+          "Fais attention !",
+          "Cours !",
+          "Assieds-toi !",
+          "Merci !"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Gũus f menga!"
+        }
+      },
+      {
+        "id": "mo-k2a3-q18",
+        "type": "type-answer",
+        "question": "Type \"I made a mistake\" in Mooré",
+        "questionFr": "Écris « Je me suis trompé » en mooré",
+        "correctAnswer": "Mam tudgame",
+        "explain": "\"Tudgi\" = make a mistake.",
+        "explainFr": "« Tudgi » = se tromper."
+      },
+      {
+        "id": "mo-k2a3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Forgive me\" in Mooré?",
+        "questionFr": "Comment dit-on « Pardonne-moi » en mooré ?",
+        "correctAnswer": "Maan-m sugri",
+        "options": [
+          "Maan-m sugri",
+          "Da maan yɩɩre",
+          "Gũus f menga",
+          "A lʋɩɩme"
+        ],
+        "explain": "\"Maan-m sugri\" = Forgive me.",
+        "explainFr": "« Maan-m sugri » = Pardonne-moi."
+      },
+      {
+        "id": "mo-k2a3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"It fell\" in Mooré?",
+        "questionFr": "Comment dit-on « Ça est tombé » en mooré ?",
+        "correctAnswer": "A lʋɩɩme",
+        "options": [
+          "A lʋɩɩme",
+          "Mam tudgame",
+          "Yaafa",
+          "Maan-m sugri"
+        ],
+        "explain": "\"Lʋɩ\" = fall.",
+        "explainFr": "« Lʋɩ » = tomber."
+      }
+    ]
+  },
+  {
+    "id": "mo-k2a-4",
+    "stageId": "moore-stage-2",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Wa! Kẽng! Tibo's bendre and the warba",
+    "titleFr": "Wa ! Kẽng ! Le bendre de Tibo et la warba",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k2a4-q1",
+        "type": "multiple-choice",
+        "question": "Tibo beats his bendre. What is a bendre?",
+        "questionFr": "Tibo frappe son bendre. Qu'est-ce qu'un bendre ?",
+        "correctAnswer": "A calabash drum",
+        "options": [
+          "A calabash drum",
+          "A flute",
+          "A cooking pot",
+          "A chair"
+        ],
+        "correctAnswerFr": "Un tambour-calebasse",
+        "optionsFr": [
+          "Un tambour-calebasse",
+          "Une flûte",
+          "Une marmite",
+          "Une chaise"
+        ]
+      },
+      {
+        "id": "mo-k2a4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Bendre\" mean?",
+        "questionFr": "Que veut dire « Bendre » ?",
+        "correctAnswer": "Calabash drum",
+        "options": [
+          "Come",
+          "Song",
+          "Calabash drum",
+          "Dance"
+        ],
+        "correctAnswerFr": "Tambour-calebasse",
+        "optionsFr": [
+          "Viens",
+          "Chanson",
+          "Tambour-calebasse",
+          "Danse"
+        ],
+        "explain": "\"Bendre\" = a big calabash with a skin on top: the talking drum of the Mossi court.",
+        "explainFr": "« Bendre » = une grande calebasse couverte d'une peau : le tambour parleur de la cour mossi."
+      },
+      {
+        "id": "mo-k2a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Warba\" mean?",
+        "questionFr": "Que veut dire « Warba » ?",
+        "correctAnswer": "Warba (a Mossi dance)",
+        "options": [
+          "Calabash drum",
+          "Now",
+          "Warba (a Mossi dance)",
+          "Go"
+        ],
+        "correctAnswerFr": "Warba (une danse mossi)",
+        "optionsFr": [
+          "Tambour-calebasse",
+          "Maintenant",
+          "Warba (une danse mossi)",
+          "Va"
+        ],
+        "explain": "\"Warba\" = a Mossi dance with quick steps and shaking shoulders, to drums.",
+        "explainFr": "« Warba » = une danse mossi aux pas rapides, les épaules qui vibrent, au son des tambours."
+      },
+      {
+        "id": "mo-k2a4-q4",
+        "type": "multiple-choice",
+        "question": "Do what Tibo says: \"Yik!\"",
+        "questionFr": "Fais ce que dit Tibo : « Yik! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Bring water",
+          "Go left"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Apporte de l'eau",
+          "Va à gauche"
+        ],
+        "explain": "\"Yik\" = stand up.",
+        "explainFr": "« Yik » = lève-toi.",
+        "act": {
+          "scene": "obi",
+          "line": "Yik!",
+          "npc": "obinna",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "mo-k2a4-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Sao\" mean?",
+        "questionFr": "Que veut dire « Sao » ?",
+        "correctAnswer": "Dance",
+        "options": [
+          "Dance",
+          "Calabash drum",
+          "Song",
+          "Come"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Danse",
+          "Tambour-calebasse",
+          "Chanson",
+          "Viens"
+        ],
+        "explain": "\"Sao\" = Dance.",
+        "explainFr": "« Sao » = Danse."
+      },
+      {
+        "id": "mo-k2a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Yɩɩlle\" mean?",
+        "questionFr": "Que veut dire « Yɩɩlle » ?",
+        "correctAnswer": "Song",
+        "options": [
+          "Calabash drum",
+          "Now",
+          "Song",
+          "Warba (a Mossi dance)"
+        ],
+        "correctAnswerFr": "Chanson",
+        "optionsFr": [
+          "Tambour-calebasse",
+          "Maintenant",
+          "Chanson",
+          "Warba (une danse mossi)"
+        ],
+        "explain": "\"Yɩɩlle\" = Song.",
+        "explainFr": "« Yɩɩlle » = Chanson."
+      },
+      {
+        "id": "mo-k2a4-q7",
+        "type": "multiple-choice",
+        "question": "Do what Tibo says: \"Wa ka!\"",
+        "questionFr": "Fais ce que dit Tibo : « Wa ka! »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Pick up the basket",
+          "Go right"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Ramasse le panier",
+          "Va à droite"
+        ],
+        "explain": "\"Wa ka\" = come here.",
+        "explainFr": "« Wa ka » = viens ici.",
+        "act": {
+          "scene": "obi",
+          "line": "Wa ka!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "mo-k2a4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Wa\" mean?",
+        "questionFr": "Que veut dire « Wa » ?",
+        "correctAnswer": "Come",
+        "options": [
+          "Calabash drum",
+          "Come",
+          "Now",
+          "Dance"
+        ],
+        "correctAnswerFr": "Viens",
+        "optionsFr": [
+          "Tambour-calebasse",
+          "Viens",
+          "Maintenant",
+          "Danse"
+        ],
+        "explain": "\"Wa\" = Come.",
+        "explainFr": "« Wa » = Viens."
+      },
+      {
+        "id": "mo-k2a4-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Kẽng\" mean?",
+        "questionFr": "Que veut dire « Kẽng » ?",
+        "correctAnswer": "Go",
+        "options": [
+          "Go",
+          "Warba (a Mossi dance)",
+          "Dance",
+          "Come"
+        ],
+        "correctAnswerFr": "Va",
+        "optionsFr": [
+          "Va",
+          "Warba (une danse mossi)",
+          "Danse",
+          "Viens"
+        ],
+        "explain": "\"Kẽng\" = Go.",
+        "explainFr": "« Kẽng » = Va."
+      },
+      {
+        "id": "mo-k2a4-q10",
+        "type": "multiple-choice",
+        "question": "Do what Tibo says: \"Kẽng rɩtgo!\"",
+        "questionFr": "Fais ce que dit Tibo : « Kẽng rɩtgo! »",
+        "correctAnswer": "Go right",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "\"Kẽng rɩtgo\" = go to the right.",
+        "explainFr": "« Kẽng rɩtgo » = va à droite.",
+        "act": {
+          "scene": "obi",
+          "line": "Kẽng rɩtgo!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "mo-k2a4-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Masã\" mean?",
+        "questionFr": "Que veut dire « Masã » ?",
+        "correctAnswer": "Now",
+        "options": [
+          "Dance",
+          "Go",
+          "Warba (a Mossi dance)",
+          "Now"
+        ],
+        "correctAnswerFr": "Maintenant",
+        "optionsFr": [
+          "Danse",
+          "Va",
+          "Warba (une danse mossi)",
+          "Maintenant"
+        ],
+        "explain": "\"Masã\" = Now.",
+        "explainFr": "« Masã » = Maintenant."
+      },
+      {
+        "id": "mo-k2a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Go\" in Mooré?",
+        "questionFr": "Comment dit-on « Va » en mooré ?",
+        "correctAnswer": "Kẽng",
+        "options": [
+          "Yɩɩlle",
+          "Masã",
+          "Kẽng",
+          "Wa"
+        ],
+        "explain": "\"Kẽng\" = Go.",
+        "explainFr": "« Kẽng » = Va."
+      },
+      {
+        "id": "mo-k2a4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Tibo says: \"Kẽng goabga!\"",
+        "questionFr": "Fais ce que dit Tibo : « Kẽng goabga! »",
+        "correctAnswer": "Go left",
+        "options": [
+          "Sit down",
+          "Pick up the basket",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Assieds-toi",
+          "Ramasse le panier",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "\"Kẽng goabga\" = go to the left.",
+        "explainFr": "« Kẽng goabga » = va à gauche.",
+        "act": {
+          "scene": "obi",
+          "line": "Kẽng goabga!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "mo-k2a4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come\" in Mooré?",
+        "questionFr": "Comment dit-on « Viens » en mooré ?",
+        "correctAnswer": "Wa",
+        "options": [
+          "Sao",
+          "Yɩɩlle",
+          "Wa",
+          "Masã"
+        ],
+        "explain": "\"Wa\" = Come.",
+        "explainFr": "« Wa » = Viens."
+      },
+      {
+        "id": "mo-k2a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dance\" in Mooré?",
+        "questionFr": "Comment dit-on « Danse » en mooré ?",
+        "correctAnswer": "Sao",
+        "options": [
+          "Yɩɩlle",
+          "Masã",
+          "Sao",
+          "Bendre"
+        ],
+        "explain": "\"Sao\" = Dance.",
+        "explainFr": "« Sao » = Danse."
+      },
+      {
+        "id": "mo-k2a4-q16",
+        "type": "multiple-choice",
+        "question": "Do what Tibo says: \"Sao warba!\"",
+        "questionFr": "Fais ce que dit Tibo : « Sao warba! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "\"Sao!\" = dance!",
+        "explainFr": "« Sao ! » = danse !",
+        "act": {
+          "scene": "obi",
+          "line": "Sao warba!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "mo-k2a4-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Song\" in Mooré?",
+        "questionFr": "Comment dit-on « Chanson » en mooré ?",
+        "correctAnswer": "Yɩɩlle",
+        "options": [
+          "Yɩɩlle",
+          "Kẽng",
+          "Warba",
+          "Wa"
+        ],
+        "explain": "\"Yɩɩlle\" = Song.",
+        "explainFr": "« Yɩɩlle » = Chanson."
+      },
+      {
+        "id": "mo-k2a4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Calabash drum\" in Mooré?",
+        "questionFr": "Comment dit-on « Tambour-calebasse » en mooré ?",
+        "correctAnswer": "Bendre",
+        "options": [
+          "Sao",
+          "Bendre",
+          "Wa",
+          "Kẽng"
+        ],
+        "explain": "\"Bendre\" = a big calabash with a skin on top: the talking drum of the Mossi court.",
+        "explainFr": "« Bendre » = une grande calebasse couverte d'une peau : le tambour parleur de la cour mossi."
+      },
+      {
+        "id": "mo-k2a4-q19",
+        "type": "multiple-choice",
+        "question": "Do what Tibo says: \"Yaa sõama! Masã, zĩnd.\"",
+        "questionFr": "Fais ce que dit Tibo : « Yaa sõama! Masã, zĩnd. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Bring water",
+          "Dance"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Apporte de l'eau",
+          "Danse"
+        ],
+        "explain": "\"Masã\" = now; \"zĩnd\" = sit down.",
+        "explainFr": "« Masã » = maintenant ; « zĩnd » = assieds-toi.",
+        "act": {
+          "scene": "obi",
+          "line": "Yaa sõama! Masã, zĩnd.",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "mo-k2a4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Warba (a Mossi dance)\" in Mooré?",
+        "questionFr": "Comment dit-on « Warba (une danse mossi) » en mooré ?",
+        "correctAnswer": "Warba",
+        "options": [
+          "Yɩɩlle",
+          "Masã",
+          "Kẽng",
+          "Warba"
+        ],
+        "explain": "\"Warba\" = a Mossi dance with quick steps and shaking shoulders, to drums.",
+        "explainFr": "« Warba » = une danse mossi aux pas rapides, les épaules qui vibrent, au son des tambours."
+      }
+    ]
+  },
+  {
+    "id": "mo-k2a-5",
+    "stageId": "moore-stage-2",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the chief's chest",
+    "titleFr": "Révision : le coffre du chef",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k2a5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Take\" in Mooré?",
+        "questionFr": "Comment dit-on « Prends » en mooré ?",
+        "correctAnswer": "Rɩk",
+        "options": [
+          "Barka wʋsgo",
+          "Rɩk",
+          "Kõ-m",
+          "Nanguri"
+        ],
+        "explain": "\"Rɩk\" = Take.",
+        "explainFr": "« Rɩk » = Prends."
+      },
+      {
+        "id": "mo-k2a5-q2",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Gũndgã lʋɩɩme! Rɩk-a.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Gũndgã lʋɩɩme! Rɩk-a. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Lʋɩɩme\" = it fell; \"rɩk-a\" = pick it up.",
+        "explainFr": "« Lʋɩɩme » = c'est tombé ; « rɩk-a » = ramasse-le.",
+        "act": {
+          "scene": "obi",
+          "line": "Gũndgã lʋɩɩme! Rɩk-a.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k2a5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Give me\" in Mooré?",
+        "questionFr": "Comment dit-on « Donne-moi » en mooré ?",
+        "correctAnswer": "Kõ-m",
+        "options": [
+          "Yel ka be",
+          "Kõ-m",
+          "Barka wʋsgo",
+          "Nanguri"
+        ],
+        "explain": "\"Kõ\" = give, \"-m\" = me.",
+        "explainFr": "« Kõ » = donne, « -m » = moi."
+      },
+      {
+        "id": "mo-k2a5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Calabash drum\" in Mooré?",
+        "questionFr": "Comment dit-on « Tambour-calebasse » en mooré ?",
+        "correctAnswer": "Bendre",
+        "options": [
+          "Sao",
+          "Bendre",
+          "Wa",
+          "Kẽng"
+        ],
+        "explain": "\"Bendre\" = a big calabash with a skin on top: the talking drum of the Mossi court.",
+        "explainFr": "« Bendre » = une grande calebasse couverte d'une peau : le tambour parleur de la cour mossi."
+      },
+      {
+        "id": "mo-k2a5-q5",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Rɩk gũndgu.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Rɩk gũndgu. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Take the yam",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Prends l'igname",
+          "Ramasse le panier"
+        ],
+        "explain": "Help her: take the basket.",
+        "explainFr": "Aide-la : prends le panier.",
+        "act": {
+          "scene": "obi",
+          "line": "Rɩk gũndgu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k2a5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Zĩnd ka\" mean?",
+        "questionFr": "Que veut dire « Zĩnd ka » ?",
+        "correctAnswer": "Sit here",
+        "options": [
+          "Chief",
+          "Come in, enter",
+          "The chief's house, the palace",
+          "Sit here"
+        ],
+        "correctAnswerFr": "Assieds-toi ici",
+        "optionsFr": [
+          "Chef",
+          "Entre",
+          "La cour du chef, le palais",
+          "Assieds-toi ici"
+        ],
+        "explain": "\"Zĩnd\" = sit, \"ka\" = here.",
+        "explainFr": "« Zĩnd » = assieds-toi, « ka » = ici."
+      },
+      {
+        "id": "mo-k2a5-q7",
+        "type": "multiple-choice",
+        "question": "Do what Tibo says: \"Sao warba!\"",
+        "questionFr": "Fais ce que dit Tibo : « Sao warba! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "\"Sao!\" = dance!",
+        "explainFr": "« Sao ! » = danse !",
+        "act": {
+          "scene": "obi",
+          "line": "Sao warba!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "mo-k2a5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Masã\" mean?",
+        "questionFr": "Que veut dire « Masã » ?",
+        "correctAnswer": "Now",
+        "options": [
+          "Dance",
+          "Go",
+          "Warba (a Mossi dance)",
+          "Now"
+        ],
+        "correctAnswerFr": "Maintenant",
+        "optionsFr": [
+          "Danse",
+          "Va",
+          "Warba (une danse mossi)",
+          "Maintenant"
+        ],
+        "explain": "\"Masã\" = Now.",
+        "explainFr": "« Masã » = Maintenant."
+      },
+      {
+        "id": "mo-k2a5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come in, enter\" in Mooré?",
+        "questionFr": "Comment dit-on « Entre » en mooré ?",
+        "correctAnswer": "Kẽ",
+        "options": [
+          "Sãan-deegre",
+          "Kẽ",
+          "Sãana",
+          "Na-yiri"
+        ],
+        "explain": "\"Kẽ\" = Come in, enter.",
+        "explainFr": "« Kẽ » = Entre."
+      },
+      {
+        "id": "mo-k2a5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sorry\" in Mooré?",
+        "questionFr": "Comment dit-on « Désolé » en mooré ?",
+        "correctAnswer": "Yaafa",
+        "options": [
+          "Yaafa",
+          "Da maan yɩɩre",
+          "A lʋɩɩme",
+          "Mam tudgame"
+        ],
+        "explain": "\"Yaafa\" = Sorry.",
+        "explainFr": "« Yaafa » = Désolé."
+      },
+      {
+        "id": "mo-k2a5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sit here\" in Mooré?",
+        "questionFr": "Comment dit-on « Assieds-toi ici » en mooré ?",
+        "correctAnswer": "Zĩnd ka",
+        "options": [
+          "Naaba",
+          "Sãana",
+          "Zĩnd ka",
+          "Kẽ"
+        ],
+        "explain": "\"Zĩnd\" = sit, \"ka\" = here.",
+        "explainFr": "« Zĩnd » = assieds-toi, « ka » = ici."
+      },
+      {
+        "id": "mo-k2a5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Sãan-deegre\" mean?",
+        "questionFr": "Que veut dire « Sãan-deegre » ?",
+        "correctAnswer": "Hospitality",
+        "options": [
+          "Guest, stranger",
+          "Hospitality",
+          "Chief",
+          "The chief's house, the palace"
+        ],
+        "correctAnswerFr": "Hospitalité",
+        "optionsFr": [
+          "Invité, étranger",
+          "Hospitalité",
+          "Chef",
+          "La cour du chef, le palais"
+        ],
+        "explain": "\"Sãana\" = guest, \"deegre\" = welcome: taking care of the guest.",
+        "explainFr": "« Sãana » = invité, « deegre » = accueil : bien recevoir l'invité."
+      },
+      {
+        "id": "mo-k2a5-q13",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Sãana, wa ka.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Sãana, wa ka. »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Ramasse le panier"
+        ],
+        "explain": "Rasmata calls the guest over: you!",
+        "explainFr": "Rasmata appelle l'invité : toi !",
+        "act": {
+          "scene": "obi",
+          "line": "Sãana, wa ka.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k2a5-q14",
+        "type": "type-answer",
+        "question": "Type \"No problem\" in Mooré",
+        "questionFr": "Écris « Pas de problème » en mooré",
+        "correctAnswer": "Yel ka be",
+        "explain": "\"Yelle\" = a problem, \"ka be\" = is not there: there is no problem.",
+        "explainFr": "« Yelle » = un problème, « ka be » = n'est pas là : pas de problème."
+      },
+      {
+        "id": "mo-k2a5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Kẽng\" mean?",
+        "questionFr": "Que veut dire « Kẽng » ?",
+        "correctAnswer": "Go",
+        "options": [
+          "Go",
+          "Warba (a Mossi dance)",
+          "Dance",
+          "Come"
+        ],
+        "correctAnswerFr": "Va",
+        "optionsFr": [
+          "Va",
+          "Warba (une danse mossi)",
+          "Danse",
+          "Viens"
+        ],
+        "explain": "\"Kẽng\" = Go.",
+        "explainFr": "« Kẽng » = Va."
+      },
+      {
+        "id": "mo-k2a5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Forgive me\" in Mooré?",
+        "questionFr": "Comment dit-on « Pardonne-moi » en mooré ?",
+        "correctAnswer": "Maan-m sugri",
+        "options": [
+          "Maan-m sugri",
+          "Da maan yɩɩre",
+          "Gũus f menga",
+          "A lʋɩɩme"
+        ],
+        "explain": "\"Maan-m sugri\" = Forgive me.",
+        "explainFr": "« Maan-m sugri » = Pardonne-moi."
+      },
+      {
+        "id": "mo-k2a5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Do not worry\" in Mooré?",
+        "questionFr": "Comment dit-on « Ne t'inquiète pas » en mooré ?",
+        "correctAnswer": "Da maan yɩɩre",
+        "options": [
+          "Da maan yɩɩre",
+          "Gũus f menga",
+          "Yaafa",
+          "A lʋɩɩme"
+        ],
+        "explain": "\"Yɩɩre\" = worry; \"da … \" = do not.",
+        "explainFr": "« Yɩɩre » = souci ; « da … » = ne … pas."
+      },
+      {
+        "id": "mo-k2a5-q18",
+        "type": "multiple-choice",
+        "question": "You give the chief salt instead of water. What do you say?",
+        "questionFr": "Tu donnes du sel au chef au lieu de l'eau. Que dis-tu ?",
+        "correctAnswer": "Mam tudgame, maan-m sugri",
+        "options": [
+          "Mam tudgame, maan-m sugri",
+          "Yel ka be",
+          "Barka wʋsgo",
+          "Ne y waoongo"
+        ],
+        "explain": "\"Mam tudgame\" = I made a mistake; \"maan-m sugri\" = forgive me.",
+        "explainFr": "« Mam tudgame » = je me suis trompé ; « maan-m sugri » = pardonne-moi."
+      },
+      {
+        "id": "mo-k2a5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Go\" in Mooré?",
+        "questionFr": "Comment dit-on « Va » en mooré ?",
+        "correctAnswer": "Kẽng",
+        "options": [
+          "Yɩɩlle",
+          "Masã",
+          "Kẽng",
+          "Wa"
+        ],
+        "explain": "\"Kẽng\" = Go.",
+        "explainFr": "« Kẽng » = Va."
+      },
+      {
+        "id": "mo-k2a5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Ku\" mean?",
+        "questionFr": "Que veut dire « Ku » ?",
+        "correctAnswer": "Yam",
+        "options": [
+          "Take",
+          "Peanuts, groundnuts",
+          "Thank you very much",
+          "Yam"
+        ],
+        "correctAnswerFr": "Igname",
+        "optionsFr": [
+          "Prends",
+          "Arachides",
+          "Merci beaucoup",
+          "Igname"
+        ],
+        "explain": "\"Ku\" = Yam.",
+        "explainFr": "« Ku » = Igname."
+      }
+    ]
+  },
+  {
+    "id": "mo-k2a-6",
+    "stageId": "moore-stage-2",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Gʋya: an evening at the chief's courtyard",
+    "titleFr": "Gʋya : une soirée à la cour du chef",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k2a6-q1",
+        "type": "multiple-choice",
+        "question": "Evening at the chief's courtyard. He asks \"Ne y zaabre! Laafɩ bee?\" What do you answer?",
+        "questionFr": "Le soir à la cour du chef. Il demande « Ne y zaabre ! Laafɩ bee ? » Que réponds-tu ?",
+        "correctAnswer": "Laafɩ bala, Naaba",
+        "options": [
+          "Laafɩ bala, Naaba",
+          "Laafɩ bala, zoa",
+          "Wẽnd na gãneg-y bãane",
+          "Rɩk"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Ne y zaabre! Laafɩ bee?",
+          "wave": true,
+          "reply": "Laafɩ bala, Naaba!"
+        }
+      },
+      {
+        "id": "mo-k2a6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Warba (a Mossi dance)\" in Mooré?",
+        "questionFr": "Comment dit-on « Warba (une danse mossi) » en mooré ?",
+        "correctAnswer": "Warba",
+        "options": [
+          "Yɩɩlle",
+          "Masã",
+          "Kẽng",
+          "Warba"
+        ],
+        "explain": "\"Warba\" = a Mossi dance with quick steps and shaking shoulders, to drums.",
+        "explainFr": "« Warba » = une danse mossi aux pas rapides, les épaules qui vibrent, au son des tambours."
+      },
+      {
+        "id": "mo-k2a6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"A lʋɩɩme\" mean?",
+        "questionFr": "Que veut dire « A lʋɩɩme » ?",
+        "correctAnswer": "It fell",
+        "options": [
+          "It fell",
+          "Do not worry",
+          "Sorry",
+          "Be careful"
+        ],
+        "correctAnswerFr": "Ça est tombé",
+        "optionsFr": [
+          "Ça est tombé",
+          "Ne t'inquiète pas",
+          "Désolé",
+          "Fais attention à toi"
+        ],
+        "explain": "\"Lʋɩ\" = fall.",
+        "explainFr": "« Lʋɩ » = tomber."
+      },
+      {
+        "id": "mo-k2a6-q4",
+        "type": "multiple-choice",
+        "question": "The chief offers the guest kola nuts (gʋya). What do they mean?",
+        "questionFr": "Le chef offre des noix de cola (gʋya) à l'invité. Que veulent-elles dire ?",
+        "correctAnswer": "Welcome and friendship",
+        "options": [
+          "Welcome and friendship",
+          "Go away",
+          "You must pay",
+          "Nothing"
+        ],
+        "correctAnswerFr": "Bienvenue et amitié",
+        "optionsFr": [
+          "Bienvenue et amitié",
+          "Va-t-en",
+          "Tu dois payer",
+          "Rien"
+        ],
+        "explain": "Gʋʋre (the kola nut, plural gʋya) is shared with guests and at weddings and namings: a sign of welcome and good will.",
+        "explainFr": "La gʋʋre (noix de cola, pluriel gʋya) se partage avec les invités, aux mariages et aux baptêmes : un signe d'accueil et d'amitié."
+      },
+      {
+        "id": "mo-k2a6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Kẽng\" mean?",
+        "questionFr": "Que veut dire « Kẽng » ?",
+        "correctAnswer": "Go",
+        "options": [
+          "Go",
+          "Warba (a Mossi dance)",
+          "Dance",
+          "Come"
+        ],
+        "correctAnswerFr": "Va",
+        "optionsFr": [
+          "Va",
+          "Warba (une danse mossi)",
+          "Danse",
+          "Viens"
+        ],
+        "explain": "\"Kẽng\" = Go.",
+        "explainFr": "« Kẽng » = Va."
+      },
+      {
+        "id": "mo-k2a6-q6",
+        "type": "multiple-choice",
+        "question": "Do what Yaaba Kulga says: \"Zĩnd ka.\"",
+        "questionFr": "Fais ce que dit Yaaba Kulga : « Zĩnd ka. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit when you are told.",
+        "explainFr": "Assieds-toi quand on te le dit.",
+        "act": {
+          "scene": "obi",
+          "line": "Zĩnd ka.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "mo-k2a6-q7",
+        "type": "multiple-choice",
+        "question": "Rasmata cuts her hand. What do you say?",
+        "questionFr": "Rasmata se coupe la main. Que dis-tu ?",
+        "correctAnswer": "Yaafa",
+        "options": [
+          "Yaafa",
+          "Mam tudgame",
+          "Ne y waoongo",
+          "Rɩk"
+        ],
+        "explain": "\"Yaafa\" = sorry, when someone is hurt. \"Maan-m sugri\" = forgive me, for your own mistake.",
+        "explainFr": "« Yaafa » = désolé, quand quelqu'un a mal. « Maan-m sugri » = pardonne-moi, pour ta propre erreur."
+      },
+      {
+        "id": "mo-k2a6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Warba\" mean?",
+        "questionFr": "Que veut dire « Warba » ?",
+        "correctAnswer": "Warba (a Mossi dance)",
+        "options": [
+          "Calabash drum",
+          "Now",
+          "Warba (a Mossi dance)",
+          "Go"
+        ],
+        "correctAnswerFr": "Warba (une danse mossi)",
+        "optionsFr": [
+          "Tambour-calebasse",
+          "Maintenant",
+          "Warba (une danse mossi)",
+          "Va"
+        ],
+        "explain": "\"Warba\" = a Mossi dance with quick steps and shaking shoulders, to drums.",
+        "explainFr": "« Warba » = une danse mossi aux pas rapides, les épaules qui vibrent, au son des tambours."
+      },
+      {
+        "id": "mo-k2a6-q9",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Wa ne koom n kõ sãana.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Wa ne koom n kõ sãana. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Water for the guest first.",
+        "explainFr": "D'abord l'eau pour l'invité.",
+        "act": {
+          "scene": "obi",
+          "line": "Wa ne koom n kõ sãana.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k2a6-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yam\" in Mooré?",
+        "questionFr": "Comment dit-on « Igname » en mooré ?",
+        "correctAnswer": "Ku",
+        "options": [
+          "Nanguri",
+          "Ku",
+          "Yel ka be",
+          "Kõ-m"
+        ],
+        "explain": "\"Ku\" = Yam.",
+        "explainFr": "« Ku » = Igname."
+      },
+      {
+        "id": "mo-k2a6-q11",
+        "type": "multiple-choice",
+        "question": "Tibo beats his bendre. What is a bendre?",
+        "questionFr": "Tibo frappe son bendre. Qu'est-ce qu'un bendre ?",
+        "correctAnswer": "A calabash drum",
+        "options": [
+          "A calabash drum",
+          "A flute",
+          "A cooking pot",
+          "A chair"
+        ],
+        "correctAnswerFr": "Un tambour-calebasse",
+        "optionsFr": [
+          "Un tambour-calebasse",
+          "Une flûte",
+          "Une marmite",
+          "Une chaise"
+        ]
+      },
+      {
+        "id": "mo-k2a6-q12",
+        "type": "multiple-choice",
+        "question": "Do what Yaaba Kulga says: \"Wa ne ku n kõ-m.\"",
+        "questionFr": "Fais ce que dit Yaaba Kulga : « Wa ne ku n kõ-m. »",
+        "correctAnswer": "Bring the yam",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the yam"
+        ],
+        "correctAnswerFr": "Apporte l'igname",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte l'igname"
+        ],
+        "explain": "The chief asks for the yam.",
+        "explainFr": "Le chef demande l'igname.",
+        "act": {
+          "scene": "obi",
+          "line": "Wa ne ku n kõ-m.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "mo-k2a6-q13",
+        "type": "type-answer",
+        "question": "Type \"Thank you very much\" in Mooré",
+        "questionFr": "Écris « Merci beaucoup » en mooré",
+        "correctAnswer": "Barka wʋsgo",
+        "explain": "\"Wʋsgo\" = a lot: thank you very much.",
+        "explainFr": "« Wʋsgo » = beaucoup : merci beaucoup."
+      },
+      {
+        "id": "mo-k2a6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"The chief's house, the palace\" in Mooré?",
+        "questionFr": "Comment dit-on « La cour du chef, le palais » en mooré ?",
+        "correctAnswer": "Na-yiri",
+        "options": [
+          "Sãan-deegre",
+          "Kẽ",
+          "Na-yiri",
+          "Zĩnd ka"
+        ],
+        "explain": "\"Naaba\" = chief, \"yiri\" = house: na-yiri = the chief's house.",
+        "explainFr": "« Naaba » = chef, « yiri » = maison : na-yiri = la maison du chef."
+      },
+      {
+        "id": "mo-k2a6-q15",
+        "type": "multiple-choice",
+        "question": "Do what Tibo says: \"Yik! Sao!\"",
+        "questionFr": "Fais ce que dit Tibo : « Yik! Sao! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Tibo plays the bendre: dance!",
+        "explainFr": "Tibo joue du bendre : danse !",
+        "act": {
+          "scene": "obi",
+          "line": "Yik! Sao!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "mo-k2a6-q16",
+        "type": "type-answer",
+        "question": "Type \"I made a mistake\" in Mooré",
+        "questionFr": "Écris « Je me suis trompé » en mooré",
+        "correctAnswer": "Mam tudgame",
+        "explain": "\"Tudgi\" = make a mistake.",
+        "explainFr": "« Tudgi » = se tromper."
+      },
+      {
+        "id": "mo-k2a6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chief\" in Mooré?",
+        "questionFr": "Comment dit-on « Chef » en mooré ?",
+        "correctAnswer": "Naaba",
+        "options": [
+          "Zĩnd ka",
+          "Sãan-deegre",
+          "Naaba",
+          "Sãana"
+        ],
+        "explain": "\"Naaba\" = chief; the Mogho Naaba is the king of the Mossi in Ouagadougou.",
+        "explainFr": "« Naaba » = chef ; le Mogho Naaba est le roi des Mossi à Ouagadougou."
+      },
+      {
+        "id": "mo-k2a6-q18",
+        "type": "multiple-choice",
+        "question": "You step on Noaga's foot while dancing. What do you say?",
+        "questionFr": "Tu marches sur le pied de Noaga en dansant. Que dis-tu ?",
+        "correctAnswer": "Maan-m sugri",
+        "options": [
+          "Maan-m sugri",
+          "Ne y waoongo",
+          "Kẽ",
+          "Sao"
+        ]
+      },
+      {
+        "id": "mo-k2a6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come in, enter\" in Mooré?",
+        "questionFr": "Comment dit-on « Entre » en mooré ?",
+        "correctAnswer": "Kẽ",
+        "options": [
+          "Sãan-deegre",
+          "Kẽ",
+          "Sãana",
+          "Na-yiri"
+        ],
+        "explain": "\"Kẽ\" = Come in, enter.",
+        "explainFr": "« Kẽ » = Entre."
+      },
+      {
+        "id": "mo-k2a6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Sao\" mean?",
+        "questionFr": "Que veut dire « Sao » ?",
+        "correctAnswer": "Dance",
+        "options": [
+          "Dance",
+          "Calabash drum",
+          "Song",
+          "Come"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Danse",
+          "Tambour-calebasse",
+          "Chanson",
+          "Viens"
+        ],
+        "explain": "\"Sao\" = Dance.",
+        "explainFr": "« Sao » = Danse."
+      }
+    ]
+  },
+  {
+    "id": "mo-k2a-7",
+    "stageId": "moore-stage-2",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The chief's test",
+    "titleFr": "L'épreuve du chef",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k2a7-q1",
+        "type": "multiple-choice",
+        "question": "The chief's test. You arrive while the chief and two old men sit in the shade. What do you do?",
+        "questionFr": "L'épreuve du chef. Tu arrives quand le chef et deux vieillards sont assis à l'ombre. Que fais-tu ?",
+        "correctAnswer": "Crouch a little and greet them all, the chief first",
+        "options": [
+          "Crouch a little and greet them all, the chief first",
+          "Greet only the youngest",
+          "Say nothing and sit",
+          "Shout from the street"
+        ],
+        "correctAnswerFr": "T'accroupir un peu et les saluer tous, le chef en premier",
+        "optionsFr": [
+          "T'accroupir un peu et les saluer tous, le chef en premier",
+          "Saluer seulement le plus jeune",
+          "Ne rien dire et s'asseoir",
+          "Crier depuis la rue"
+        ],
+        "explain": "Come close, crouch a little (rõbende) and greet them all, the chief first: \"Ne y yibeoogo, Naaba\".",
+        "explainFr": "Approche, accroupis-toi un peu (rõbende) et salue-les tous, le chef en premier : « Ne y yibeoogo, Naaba ».",
+        "talk": {
+          "who": "elder",
+          "line": "Ne y waoongo!",
+          "wave": true,
+          "reply": "Barka, Naaba!"
+        }
+      },
+      {
+        "id": "mo-k2a7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come in, enter\" in Mooré?",
+        "questionFr": "Comment dit-on « Entre » en mooré ?",
+        "correctAnswer": "Kẽ",
+        "options": [
+          "Sãan-deegre",
+          "Kẽ",
+          "Sãana",
+          "Na-yiri"
+        ],
+        "explain": "\"Kẽ\" = Come in, enter.",
+        "explainFr": "« Kẽ » = Entre."
+      },
+      {
+        "id": "mo-k2a7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chief\" in Mooré?",
+        "questionFr": "Comment dit-on « Chef » en mooré ?",
+        "correctAnswer": "Naaba",
+        "options": [
+          "Zĩnd ka",
+          "Sãan-deegre",
+          "Naaba",
+          "Sãana"
+        ],
+        "explain": "\"Naaba\" = chief; the Mogho Naaba is the king of the Mossi in Ouagadougou.",
+        "explainFr": "« Naaba » = chef ; le Mogho Naaba est le roi des Mossi à Ouagadougou."
+      },
+      {
+        "id": "mo-k2a7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Zĩnd ka\" mean?",
+        "questionFr": "Que veut dire « Zĩnd ka » ?",
+        "correctAnswer": "Sit here",
+        "options": [
+          "Chief",
+          "Come in, enter",
+          "The chief's house, the palace",
+          "Sit here"
+        ],
+        "correctAnswerFr": "Assieds-toi ici",
+        "optionsFr": [
+          "Chef",
+          "Entre",
+          "La cour du chef, le palais",
+          "Assieds-toi ici"
+        ],
+        "explain": "\"Zĩnd\" = sit, \"ka\" = here.",
+        "explainFr": "« Zĩnd » = assieds-toi, « ka » = ici."
+      },
+      {
+        "id": "mo-k2a7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Da maan yɩɩre\" mean?",
+        "questionFr": "Que veut dire « Da maan yɩɩre » ?",
+        "correctAnswer": "Do not worry",
+        "options": [
+          "I made a mistake",
+          "Do not worry",
+          "Sorry",
+          "Be careful"
+        ],
+        "correctAnswerFr": "Ne t'inquiète pas",
+        "optionsFr": [
+          "Je me suis trompé",
+          "Ne t'inquiète pas",
+          "Désolé",
+          "Fais attention à toi"
+        ],
+        "explain": "\"Yɩɩre\" = worry; \"da … \" = do not.",
+        "explainFr": "« Yɩɩre » = souci ; « da … » = ne … pas."
+      },
+      {
+        "id": "mo-k2a7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Calabash drum\" in Mooré?",
+        "questionFr": "Comment dit-on « Tambour-calebasse » en mooré ?",
+        "correctAnswer": "Bendre",
+        "options": [
+          "Sao",
+          "Bendre",
+          "Wa",
+          "Kẽng"
+        ],
+        "explain": "\"Bendre\" = a big calabash with a skin on top: the talking drum of the Mossi court.",
+        "explainFr": "« Bendre » = une grande calebasse couverte d'une peau : le tambour parleur de la cour mossi."
+      },
+      {
+        "id": "mo-k2a7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Sao\" mean?",
+        "questionFr": "Que veut dire « Sao » ?",
+        "correctAnswer": "Dance",
+        "options": [
+          "Dance",
+          "Calabash drum",
+          "Song",
+          "Come"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Danse",
+          "Tambour-calebasse",
+          "Chanson",
+          "Viens"
+        ],
+        "explain": "\"Sao\" = Dance.",
+        "explainFr": "« Sao » = Danse."
+      },
+      {
+        "id": "mo-k2a7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thank you very much\" in Mooré?",
+        "questionFr": "Comment dit-on « Merci beaucoup » en mooré ?",
+        "correctAnswer": "Barka wʋsgo",
+        "options": [
+          "Barka wʋsgo",
+          "Kõ-m",
+          "Nanguri",
+          "Yel ka be"
+        ],
+        "explain": "\"Wʋsgo\" = a lot: thank you very much.",
+        "explainFr": "« Wʋsgo » = beaucoup : merci beaucoup."
+      },
+      {
+        "id": "mo-k2a7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Do not worry\" in Mooré?",
+        "questionFr": "Comment dit-on « Ne t'inquiète pas » en mooré ?",
+        "correctAnswer": "Da maan yɩɩre",
+        "options": [
+          "Da maan yɩɩre",
+          "Gũus f menga",
+          "Yaafa",
+          "A lʋɩɩme"
+        ],
+        "explain": "\"Yɩɩre\" = worry; \"da … \" = do not.",
+        "explainFr": "« Yɩɩre » = souci ; « da … » = ne … pas."
+      },
+      {
+        "id": "mo-k2a7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yam\" in Mooré?",
+        "questionFr": "Comment dit-on « Igname » en mooré ?",
+        "correctAnswer": "Ku",
+        "options": [
+          "Nanguri",
+          "Ku",
+          "Yel ka be",
+          "Kõ-m"
+        ],
+        "explain": "\"Ku\" = Yam.",
+        "explainFr": "« Ku » = Igname."
+      },
+      {
+        "id": "mo-k2a7-m10",
+        "type": "multiple-choice",
+        "question": "A guest arrives. What do the Mossi give first?",
+        "questionFr": "Un invité arrive. Que donnent les Mossi en premier ?",
+        "correctAnswer": "Water to drink",
+        "options": [
+          "Water to drink",
+          "A gift of money",
+          "Nothing until he asks",
+          "A song"
+        ],
+        "correctAnswerFr": "De l'eau à boire",
+        "optionsFr": [
+          "De l'eau à boire",
+          "Un cadeau d'argent",
+          "Rien jusqu'à ce qu'il demande",
+          "Une chanson"
+        ],
+        "explain": "Sãan-deegre: the guest is first given fresh water (koom) to drink, with both hands, and only then asked for news.",
+        "explainFr": "Sãan-deegre : on donne d'abord à l'invité de l'eau fraîche (koom) à boire, des deux mains, et ensuite seulement on demande les nouvelles."
+      },
+      {
+        "id": "mo-k2a7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"It fell\" in Mooré?",
+        "questionFr": "Comment dit-on « Ça est tombé » en mooré ?",
+        "correctAnswer": "A lʋɩɩme",
+        "options": [
+          "A lʋɩɩme",
+          "Mam tudgame",
+          "Yaafa",
+          "Maan-m sugri"
+        ],
+        "explain": "\"Lʋɩ\" = fall.",
+        "explainFr": "« Lʋɩ » = tomber."
+      },
+      {
+        "id": "mo-k2a7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Yɩɩlle\" mean?",
+        "questionFr": "Que veut dire « Yɩɩlle » ?",
+        "correctAnswer": "Song",
+        "options": [
+          "Calabash drum",
+          "Now",
+          "Song",
+          "Warba (a Mossi dance)"
+        ],
+        "correctAnswerFr": "Chanson",
+        "optionsFr": [
+          "Tambour-calebasse",
+          "Maintenant",
+          "Chanson",
+          "Warba (une danse mossi)"
+        ],
+        "explain": "\"Yɩɩlle\" = Song.",
+        "explainFr": "« Yɩɩlle » = Chanson."
+      },
+      {
+        "id": "mo-k2a7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Peanuts, groundnuts\" in Mooré?",
+        "questionFr": "Comment dit-on « Arachides » en mooré ?",
+        "correctAnswer": "Nanguri",
+        "options": [
+          "Rɩk",
+          "Nanguri",
+          "Kõ-m",
+          "Ku"
+        ],
+        "explain": "\"Nanguri\" = Peanuts, groundnuts.",
+        "explainFr": "« Nanguri » = Arachides."
+      },
+      {
+        "id": "mo-k2a7-m14",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Wa ne koom n kõ sãana.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Wa ne koom n kõ sãana. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Water for the guest first.",
+        "explainFr": "D'abord l'eau pour l'invité.",
+        "act": {
+          "scene": "obi",
+          "line": "Wa ne koom n kõ sãana.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k2a7-m15",
+        "type": "type-answer",
+        "question": "Type \"Thank you very much\" in Mooré",
+        "questionFr": "Écris « Merci beaucoup » en mooré",
+        "correctAnswer": "Barka wʋsgo",
+        "explain": "\"Wʋsgo\" = a lot: thank you very much.",
+        "explainFr": "« Wʋsgo » = beaucoup : merci beaucoup."
+      },
+      {
+        "id": "mo-k2a7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Forgive me\" in Mooré?",
+        "questionFr": "Comment dit-on « Pardonne-moi » en mooré ?",
+        "correctAnswer": "Maan-m sugri",
+        "options": [
+          "Maan-m sugri",
+          "Da maan yɩɩre",
+          "Gũus f menga",
+          "A lʋɩɩme"
+        ],
+        "explain": "\"Maan-m sugri\" = Forgive me.",
+        "explainFr": "« Maan-m sugri » = Pardonne-moi."
+      },
+      {
+        "id": "mo-k2a7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come\" in Mooré?",
+        "questionFr": "Comment dit-on « Viens » en mooré ?",
+        "correctAnswer": "Wa",
+        "options": [
+          "Sao",
+          "Yɩɩlle",
+          "Wa",
+          "Masã"
+        ],
+        "explain": "\"Wa\" = Come.",
+        "explainFr": "« Wa » = Viens."
+      },
+      {
+        "id": "mo-k2a7-m18",
+        "type": "multiple-choice",
+        "question": "Do what Yaaba Kulga says: \"Wa ne ku n kõ-m.\"",
+        "questionFr": "Fais ce que dit Yaaba Kulga : « Wa ne ku n kõ-m. »",
+        "correctAnswer": "Bring the yam",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the yam"
+        ],
+        "correctAnswerFr": "Apporte l'igname",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte l'igname"
+        ],
+        "explain": "The chief asks for the yam.",
+        "explainFr": "Le chef demande l'igname.",
+        "act": {
+          "scene": "obi",
+          "line": "Wa ne ku n kõ-m.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "mo-k2a7-q20",
+        "type": "multiple-choice",
+        "question": "The chief: \"Fo yaa biig sõngo!\" What are you?",
+        "questionFr": "Le chef : « Fo yaa biig sõngo ! » Que es-tu ?",
+        "correctAnswer": "A good child",
+        "options": [
+          "A good child",
+          "A hungry child",
+          "A late child",
+          "A lost child"
+        ],
+        "correctAnswerFr": "Un bon enfant",
+        "optionsFr": [
+          "Un bon enfant",
+          "Un enfant affamé",
+          "Un enfant en retard",
+          "Un enfant perdu"
+        ],
+        "explain": "\"Biig sõngo\" = a good, well-behaved child. Your title for this stage!",
+        "explainFr": "« Biig sõngo » = un bon enfant, bien élevé. Ton titre !",
+        "talk": {
+          "who": "elder",
+          "line": "Yaa sõama! Fo yaa biig sõngo!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "mo-k2b-1",
+    "stageId": "moore-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Ãnda? Bõe? Who and what",
+    "titleFr": "Ãnda ? Bõe ? Qui et quoi",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k2b1-q1",
+        "type": "multiple-choice",
+        "question": "Someone knocks. The chief asks \"Ãnd n wa?\" What does he want to know?",
+        "questionFr": "On frappe. Le chef demande « Ãnd n wa ? » Que veut-il savoir ?",
+        "correctAnswer": "Who came",
+        "options": [
+          "Who came",
+          "What time it is",
+          "Where you live",
+          "How you are"
+        ],
+        "correctAnswerFr": "Qui est venu",
+        "optionsFr": [
+          "Qui est venu",
+          "Quelle heure il est",
+          "Où tu habites",
+          "Comment tu vas"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Ãnd n wa?",
+          "reply": "Mam la!"
+        }
+      },
+      {
+        "id": "mo-k2b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ãnda?\" mean?",
+        "questionFr": "Que veut dire « Ãnda? » ?",
+        "correctAnswer": "Who?",
+        "options": [
+          "Who came?",
+          "What?",
+          "What is it?",
+          "Who?"
+        ],
+        "correctAnswerFr": "Qui ?",
+        "optionsFr": [
+          "Qui est venu ?",
+          "Quoi ?",
+          "Qu'est-ce que c'est ?",
+          "Qui ?"
+        ],
+        "explain": "\"Ãnda?\" = Who?",
+        "explainFr": "« Ãnda? » = Qui ?"
+      },
+      {
+        "id": "mo-k2b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Bõe?\" mean?",
+        "questionFr": "Que veut dire « Bõe? » ?",
+        "correctAnswer": "What?",
+        "options": [
+          "What?",
+          "Like this, so",
+          "What is it?",
+          "Who came?"
+        ],
+        "correctAnswerFr": "Quoi ?",
+        "optionsFr": [
+          "Quoi ?",
+          "Comme ça",
+          "Qu'est-ce que c'est ?",
+          "Qui est venu ?"
+        ],
+        "explain": "\"Bõe?\" = What?",
+        "explainFr": "« Bõe? » = Quoi ?"
+      },
+      {
+        "id": "mo-k2b1-q4",
+        "type": "multiple-choice",
+        "question": "Noaga holds up a calabash drum. \"Yaa bõe?\" What is the answer?",
+        "questionFr": "Noaga montre un tambour-calebasse. « Yaa bõe ? » Quelle est la réponse ?",
+        "correctAnswer": "Yaa bendre",
+        "options": [
+          "Yaa bendre",
+          "Yaa ku",
+          "Yaa koom",
+          "Yaa goeele"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Yaa bõe?"
+        }
+      },
+      {
+        "id": "mo-k2b1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Yaa bõe?\" mean?",
+        "questionFr": "Que veut dire « Yaa bõe? » ?",
+        "correctAnswer": "What is it?",
+        "options": [
+          "Who?",
+          "What is it?",
+          "It is true",
+          "What?"
+        ],
+        "correctAnswerFr": "Qu'est-ce que c'est ?",
+        "optionsFr": [
+          "Qui ?",
+          "Qu'est-ce que c'est ?",
+          "C'est vrai",
+          "Quoi ?"
+        ],
+        "explain": "\"Yaa\" = it is, \"bõe\" = what.",
+        "explainFr": "« Yaa » = c'est, « bõe » = quoi."
+      },
+      {
+        "id": "mo-k2b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ãnd n wa?\" mean?",
+        "questionFr": "Que veut dire « Ãnd n wa? » ?",
+        "correctAnswer": "Who came?",
+        "options": [
+          "What?",
+          "Who?",
+          "Who came?",
+          "What is it?"
+        ],
+        "correctAnswerFr": "Qui est venu ?",
+        "optionsFr": [
+          "Quoi ?",
+          "Qui ?",
+          "Qui est venu ?",
+          "Qu'est-ce que c'est ?"
+        ],
+        "explain": "\"Ãnd n wa?\" = Who came?",
+        "explainFr": "« Ãnd n wa? » = Qui est venu ?"
+      },
+      {
+        "id": "mo-k2b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Woto\" mean?",
+        "questionFr": "Que veut dire « Woto » ?",
+        "correctAnswer": "Like this, so",
+        "options": [
+          "Like this, so",
+          "What is it?",
+          "Who came?",
+          "Who?"
+        ],
+        "correctAnswerFr": "Comme ça",
+        "optionsFr": [
+          "Comme ça",
+          "Qu'est-ce que c'est ?",
+          "Qui est venu ?",
+          "Qui ?"
+        ],
+        "explain": "\"Woto\" = Like this, so.",
+        "explainFr": "« Woto » = Comme ça."
+      },
+      {
+        "id": "mo-k2b1-q8",
+        "type": "multiple-choice",
+        "question": "Which word asks \"who?\"",
+        "questionFr": "Quel mot demande « qui ? »",
+        "correctAnswer": "Ãnda",
+        "options": [
+          "Ãnda",
+          "Bõe",
+          "Bɛɛ",
+          "Wãna"
+        ]
+      },
+      {
+        "id": "mo-k2b1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Yaa sɩda\" mean?",
+        "questionFr": "Que veut dire « Yaa sɩda » ?",
+        "correctAnswer": "It is true",
+        "options": [
+          "What?",
+          "Who?",
+          "Who came?",
+          "It is true"
+        ],
+        "correctAnswerFr": "C'est vrai",
+        "optionsFr": [
+          "Quoi ?",
+          "Qui ?",
+          "Qui est venu ?",
+          "C'est vrai"
+        ],
+        "explain": "\"Sɩda\" = the truth.",
+        "explainFr": "« Sɩda » = la vérité."
+      },
+      {
+        "id": "mo-k2b1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"What is it?\" in Mooré?",
+        "questionFr": "Comment dit-on « Qu'est-ce que c'est ? » en mooré ?",
+        "correctAnswer": "Yaa bõe?",
+        "options": [
+          "Ãnda?",
+          "Yaa bõe?",
+          "Yaa sɩda",
+          "Bõe?"
+        ],
+        "explain": "\"Yaa\" = it is, \"bõe\" = what.",
+        "explainFr": "« Yaa » = c'est, « bõe » = quoi."
+      },
+      {
+        "id": "mo-k2b1-q11",
+        "type": "multiple-choice",
+        "question": "Rasmata: \"Tibo yaa bendre maanda.\" Noaga answers \"Yaa sɩda!\" What does he say?",
+        "questionFr": "Rasmata : « Tibo yaa bendre maanda. » Noaga répond « Yaa sɩda ! » Que dit-il ?",
+        "correctAnswer": "It is true!",
+        "options": [
+          "It is true!",
+          "It is a lie!",
+          "I do not know!",
+          "Who?"
+        ],
+        "correctAnswerFr": "C'est vrai !",
+        "optionsFr": [
+          "C'est vrai !",
+          "C'est faux !",
+          "Je ne sais pas !",
+          "Qui ?"
+        ]
+      },
+      {
+        "id": "mo-k2b1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"What?\" in Mooré?",
+        "questionFr": "Comment dit-on « Quoi ? » en mooré ?",
+        "correctAnswer": "Bõe?",
+        "options": [
+          "Bõe?",
+          "Ãnd n wa?",
+          "Woto",
+          "Yaa sɩda"
+        ],
+        "explain": "\"Bõe?\" = What?",
+        "explainFr": "« Bõe? » = Quoi ?"
+      },
+      {
+        "id": "mo-k2b1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Who came?\" in Mooré?",
+        "questionFr": "Comment dit-on « Qui est venu ? » en mooré ?",
+        "correctAnswer": "Ãnd n wa?",
+        "options": [
+          "Bõe?",
+          "Ãnd n wa?",
+          "Woto",
+          "Yaa sɩda"
+        ],
+        "explain": "\"Ãnd n wa?\" = Who came?",
+        "explainFr": "« Ãnd n wa? » = Qui est venu ?"
+      },
+      {
+        "id": "mo-k2b1-q14",
+        "type": "multiple-choice",
+        "question": "Do what Yaaba Kulga says: \"Kõ-m koom tɩ m yũ.\"",
+        "questionFr": "Fais ce que dit Yaaba Kulga : « Kõ-m koom tɩ m yũ. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "The chief is thirsty.",
+        "explainFr": "Le chef a soif.",
+        "act": {
+          "scene": "obi",
+          "line": "Kõ-m koom tɩ m yũ.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "mo-k2b1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is true\" in Mooré?",
+        "questionFr": "Comment dit-on « C'est vrai » en mooré ?",
+        "correctAnswer": "Yaa sɩda",
+        "options": [
+          "Yaa sɩda",
+          "Ãnd n wa?",
+          "Yaa bõe?",
+          "Bõe?"
+        ],
+        "explain": "\"Sɩda\" = the truth.",
+        "explainFr": "« Sɩda » = la vérité."
+      },
+      {
+        "id": "mo-k2b1-q16",
+        "type": "type-answer",
+        "question": "Type \"Who?\" in Mooré",
+        "questionFr": "Écris « Qui ? » en mooré",
+        "correctAnswer": "Ãnda",
+        "explain": "\"Ãnda?\" = Who?",
+        "explainFr": "« Ãnda? » = Qui ?"
+      },
+      {
+        "id": "mo-k2b1-q17",
+        "type": "type-answer",
+        "question": "Ask \"What is it?\"",
+        "questionFr": "Demande « Qu'est-ce que c'est ? »",
+        "correctAnswer": "Yaa bõe"
+      },
+      {
+        "id": "mo-k2b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Like this, so\" in Mooré?",
+        "questionFr": "Comment dit-on « Comme ça » en mooré ?",
+        "correctAnswer": "Woto",
+        "options": [
+          "Ãnd n wa?",
+          "Yaa bõe?",
+          "Woto",
+          "Yaa sɩda"
+        ],
+        "explain": "\"Woto\" = Like this, so.",
+        "explainFr": "« Woto » = Comme ça."
+      },
+      {
+        "id": "mo-k2b1-q19",
+        "type": "type-answer",
+        "question": "Type \"What?\" in Mooré",
+        "questionFr": "Écris « Quoi ? » en mooré",
+        "correctAnswer": "Bõe",
+        "explain": "\"Bõe?\" = What?",
+        "explainFr": "« Bõe? » = Quoi ?"
+      },
+      {
+        "id": "mo-k2b1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Who?\" in Mooré?",
+        "questionFr": "Comment dit-on « Qui ? » en mooré ?",
+        "correctAnswer": "Ãnda?",
+        "options": [
+          "Ãnda?",
+          "Woto",
+          "Yaa sɩda",
+          "Yaa bõe?"
+        ],
+        "explain": "\"Ãnda?\" = Who?",
+        "explainFr": "« Ãnda? » = Qui ?"
+      }
+    ]
+  },
+  {
+    "id": "mo-k2b-2",
+    "stageId": "moore-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Bɛɛ? Fo kẽnda yɛ? Where",
+    "titleFr": "Bɛɛ ? Fo kẽnda yɛ ? Où",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k2b2-q1",
+        "type": "multiple-choice",
+        "question": "Noaga meets you on the road. What does he ask?",
+        "questionFr": "Noaga te croise sur la route. Que demande-t-il ?",
+        "correctAnswer": "Where are you going?",
+        "options": [
+          "Where are you going?",
+          "What is your name?",
+          "How are you?",
+          "Who came?"
+        ],
+        "correctAnswerFr": "Où vas-tu ?",
+        "optionsFr": [
+          "Où vas-tu ?",
+          "Comment tu t'appelles ?",
+          "Ça va ?",
+          "Qui est venu ?"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Fo kẽnda yɛ?",
+          "reply": "Mam kẽnda zakẽ!"
+        }
+      },
+      {
+        "id": "mo-k2b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Bɛɛ?\" mean?",
+        "questionFr": "Que veut dire « Bɛɛ? » ?",
+        "correctAnswer": "Where is?",
+        "options": [
+          "Where?",
+          "Where are you going?",
+          "Near",
+          "Where is?"
+        ],
+        "correctAnswerFr": "Où est ?",
+        "optionsFr": [
+          "Où ?",
+          "Où vas-tu ?",
+          "Près",
+          "Où est ?"
+        ],
+        "explain": "\"Raagã bɛɛ?\" = where is the market?",
+        "explainFr": "« Raagã bɛɛ ? » = où est le marché ?"
+      },
+      {
+        "id": "mo-k2b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Yɛ?\" mean?",
+        "questionFr": "Que veut dire « Yɛ? » ?",
+        "correctAnswer": "Where?",
+        "options": [
+          "Far",
+          "Where?",
+          "Where are you going?",
+          "Near"
+        ],
+        "correctAnswerFr": "Où ?",
+        "optionsFr": [
+          "Loin",
+          "Où ?",
+          "Où vas-tu ?",
+          "Près"
+        ],
+        "explain": "\"Yɛ?\" = Where?",
+        "explainFr": "« Yɛ? » = Où ?"
+      },
+      {
+        "id": "mo-k2b2-q4",
+        "type": "multiple-choice",
+        "question": "Show Noaga the way. Tap the road.",
+        "questionFr": "Montre le chemin à Noaga. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Where is the market? Go straight.",
+        "explainFr": "Où est le marché ? Va tout droit.",
+        "place": {
+          "kind": "road",
+          "line": "Raagã bɛɛ? Kẽng susi!"
+        }
+      },
+      {
+        "id": "mo-k2b2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Fo kẽnda yɛ?\" mean?",
+        "questionFr": "Que veut dire « Fo kẽnda yɛ? » ?",
+        "correctAnswer": "Where are you going?",
+        "options": [
+          "Near",
+          "Where are you going?",
+          "Where?",
+          "Far"
+        ],
+        "correctAnswerFr": "Où vas-tu ?",
+        "optionsFr": [
+          "Près",
+          "Où vas-tu ?",
+          "Où ?",
+          "Loin"
+        ],
+        "explain": "\"Kẽnda\" = are going.",
+        "explainFr": "« Kẽnda » = vas."
+      },
+      {
+        "id": "mo-k2b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mam kẽnda zakẽ\" mean?",
+        "questionFr": "Que veut dire « Mam kẽnda zakẽ » ?",
+        "correctAnswer": "I am going home",
+        "options": [
+          "I am going home",
+          "Where?",
+          "Where are you going?",
+          "Where is?"
+        ],
+        "correctAnswerFr": "Je rentre à la maison",
+        "optionsFr": [
+          "Je rentre à la maison",
+          "Où ?",
+          "Où vas-tu ?",
+          "Où est ?"
+        ],
+        "explain": "\"Zakẽ\" = at home, to the house.",
+        "explainFr": "« Zakẽ » = à la maison."
+      },
+      {
+        "id": "mo-k2b2-q7",
+        "type": "multiple-choice",
+        "question": "Show Noaga the way. Tap the road.",
+        "questionFr": "Montre le chemin à Noaga. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Where is the school? Turn right.",
+        "explainFr": "Où est l'école ? Tourne à droite.",
+        "place": {
+          "kind": "road",
+          "line": "Lekollã bɛɛ? Gõdg rɩtgo!"
+        }
+      },
+      {
+        "id": "mo-k2b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Pẽ\" mean?",
+        "questionFr": "Que veut dire « Pẽ » ?",
+        "correctAnswer": "Near",
+        "options": [
+          "Where?",
+          "Where are you going?",
+          "Near",
+          "Far"
+        ],
+        "correctAnswerFr": "Près",
+        "optionsFr": [
+          "Où ?",
+          "Où vas-tu ?",
+          "Près",
+          "Loin"
+        ],
+        "explain": "\"Pẽ\" = Near.",
+        "explainFr": "« Pẽ » = Près."
+      },
+      {
+        "id": "mo-k2b2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Zãrga\" mean?",
+        "questionFr": "Que veut dire « Zãrga » ?",
+        "correctAnswer": "Far",
+        "options": [
+          "Where are you going?",
+          "Far",
+          "I am going home",
+          "Near"
+        ],
+        "correctAnswerFr": "Loin",
+        "optionsFr": [
+          "Où vas-tu ?",
+          "Loin",
+          "Je rentre à la maison",
+          "Près"
+        ],
+        "explain": "\"Zãrga\" = Far.",
+        "explainFr": "« Zãrga » = Loin."
+      },
+      {
+        "id": "mo-k2b2-q10",
+        "type": "multiple-choice",
+        "question": "\"Lekollã pẽ.\" Is the school near or far?",
+        "questionFr": "« Lekollã pẽ. » L'école est près ou loin ?",
+        "correctAnswer": "Near",
+        "options": [
+          "Near",
+          "Far",
+          "Closed",
+          "New"
+        ],
+        "correctAnswerFr": "Près",
+        "optionsFr": [
+          "Près",
+          "Loin",
+          "Fermée",
+          "Nouvelle"
+        ]
+      },
+      {
+        "id": "mo-k2b2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Near\" in Mooré?",
+        "questionFr": "Comment dit-on « Près » en mooré ?",
+        "correctAnswer": "Pẽ",
+        "options": [
+          "Yɛ?",
+          "Zãrga",
+          "Pẽ",
+          "Mam kẽnda zakẽ"
+        ],
+        "explain": "\"Pẽ\" = Near.",
+        "explainFr": "« Pẽ » = Près."
+      },
+      {
+        "id": "mo-k2b2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Far\" in Mooré?",
+        "questionFr": "Comment dit-on « Loin » en mooré ?",
+        "correctAnswer": "Zãrga",
+        "options": [
+          "Yɛ?",
+          "Zãrga",
+          "Pẽ",
+          "Bɛɛ?"
+        ],
+        "explain": "\"Zãrga\" = Far.",
+        "explainFr": "« Zãrga » = Loin."
+      },
+      {
+        "id": "mo-k2b2-q13",
+        "type": "multiple-choice",
+        "question": "Show Noaga the way. Tap the road.",
+        "questionFr": "Montre le chemin à Noaga. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Where is home? Turn left.",
+        "explainFr": "Où est la maison ? Tourne à gauche.",
+        "place": {
+          "kind": "road",
+          "line": "Zakã bɛɛ? Gõdg goabga!"
+        }
+      },
+      {
+        "id": "mo-k2b2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am going home\" in Mooré?",
+        "questionFr": "Comment dit-on « Je rentre à la maison » en mooré ?",
+        "correctAnswer": "Mam kẽnda zakẽ",
+        "options": [
+          "Fo kẽnda yɛ?",
+          "Yɛ?",
+          "Mam kẽnda zakẽ",
+          "Pẽ"
+        ],
+        "explain": "\"Zakẽ\" = at home, to the house.",
+        "explainFr": "« Zakẽ » = à la maison."
+      },
+      {
+        "id": "mo-k2b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where?\" in Mooré?",
+        "questionFr": "Comment dit-on « Où ? » en mooré ?",
+        "correctAnswer": "Yɛ?",
+        "options": [
+          "Fo kẽnda yɛ?",
+          "Bɛɛ?",
+          "Yɛ?",
+          "Mam kẽnda zakẽ"
+        ],
+        "explain": "\"Yɛ?\" = Where?",
+        "explainFr": "« Yɛ? » = Où ?"
+      },
+      {
+        "id": "mo-k2b2-q16",
+        "type": "multiple-choice",
+        "question": "Ouagadougou is a day away on foot. Is it near or far?",
+        "questionFr": "Ouagadougou est à un jour de marche. Près ou loin ?",
+        "correctAnswer": "Zãrga",
+        "options": [
+          "Zãrga",
+          "Pẽ",
+          "Ka",
+          "Zakẽ"
+        ]
+      },
+      {
+        "id": "mo-k2b2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where is?\" in Mooré?",
+        "questionFr": "Comment dit-on « Où est ? » en mooré ?",
+        "correctAnswer": "Bɛɛ?",
+        "options": [
+          "Zãrga",
+          "Bɛɛ?",
+          "Fo kẽnda yɛ?",
+          "Pẽ"
+        ],
+        "explain": "\"Raagã bɛɛ?\" = where is the market?",
+        "explainFr": "« Raagã bɛɛ ? » = où est le marché ?"
+      },
+      {
+        "id": "mo-k2b2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where are you going?\" in Mooré?",
+        "questionFr": "Comment dit-on « Où vas-tu ? » en mooré ?",
+        "correctAnswer": "Fo kẽnda yɛ?",
+        "options": [
+          "Mam kẽnda zakẽ",
+          "Pẽ",
+          "Fo kẽnda yɛ?",
+          "Bɛɛ?"
+        ],
+        "explain": "\"Kẽnda\" = are going.",
+        "explainFr": "« Kẽnda » = vas."
+      },
+      {
+        "id": "mo-k2b2-q19",
+        "type": "multiple-choice",
+        "question": "Show Noaga the way. Tap the road.",
+        "questionFr": "Montre le chemin à Noaga. Touche la route.",
+        "correctAnswer": "Turn back",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Fais demi-tour",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Go back home.",
+        "explainFr": "Retourne à la maison.",
+        "place": {
+          "kind": "road",
+          "line": "Lebg n kuili!"
+        }
+      },
+      {
+        "id": "mo-k2b2-q20",
+        "type": "type-answer",
+        "question": "Type \"Where is?\" in Mooré",
+        "questionFr": "Écris « Où est ? » en mooré",
+        "correctAnswer": "Bɛɛ",
+        "explain": "\"Raagã bɛɛ?\" = where is the market?",
+        "explainFr": "« Raagã bɛɛ ? » = où est le marché ?"
+      }
+    ]
+  },
+  {
+    "id": "mo-k2b-3",
+    "stageId": "moore-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Wãna? Counting yams",
+    "titleFr": "Wãna ? Compter les ignames",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k2b3-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Wãna?\" mean?",
+        "questionFr": "Que veut dire « Wãna? » ?",
+        "correctAnswer": "How many? How much?",
+        "options": [
+          "Two",
+          "Three",
+          "How many? How much?",
+          "Five"
+        ],
+        "correctAnswerFr": "Combien ?",
+        "optionsFr": [
+          "Deux",
+          "Trois",
+          "Combien ?",
+          "Cinq"
+        ],
+        "explain": "\"Wãna?\" = How many? How much?",
+        "explainFr": "« Wãna? » = Combien ?"
+      },
+      {
+        "id": "mo-k2b3-q2",
+        "type": "multiple-choice",
+        "question": "Yaaba Kulga asks: \"Kõ-m ku a ye.\" Give the right number.",
+        "questionFr": "Yaaba Kulga demande : « Kõ-m ku a ye. » Donne le bon nombre.",
+        "correctAnswer": "1",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "\"Ku a ye\" = one yam. The number comes AFTER the thing.",
+        "explainFr": "« Ku a ye » = une igname. Le nombre vient APRÈS la chose.",
+        "act": {
+          "scene": "obi",
+          "line": "Kõ-m ku a ye.",
+          "npc": "elder",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "mo-k2b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Yembre\" mean?",
+        "questionFr": "Que veut dire « Yembre » ?",
+        "correctAnswer": "One",
+        "options": [
+          "One",
+          "Five",
+          "How many? How much?",
+          "Four"
+        ],
+        "correctAnswerFr": "Un",
+        "optionsFr": [
+          "Un",
+          "Cinq",
+          "Combien ?",
+          "Quatre"
+        ],
+        "explain": "\"Yembre\" = one when you count; with things \"a ye\": ku a ye = one yam.",
+        "explainFr": "« Yembre » = un quand on compte ; avec les choses « a ye » : ku a ye = une igname."
+      },
+      {
+        "id": "mo-k2b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Yiibu\" mean?",
+        "questionFr": "Que veut dire « Yiibu » ?",
+        "correctAnswer": "Two",
+        "options": [
+          "How many? How much?",
+          "Three",
+          "Two",
+          "Five"
+        ],
+        "correctAnswerFr": "Deux",
+        "optionsFr": [
+          "Combien ?",
+          "Trois",
+          "Deux",
+          "Cinq"
+        ],
+        "explain": "\"Ku a yiibu\" = two yams: the number comes AFTER the thing, with \"a\".",
+        "explainFr": "« Ku a yiibu » = deux ignames : le nombre vient APRÈS la chose, avec « a »."
+      },
+      {
+        "id": "mo-k2b3-q5",
+        "type": "multiple-choice",
+        "question": "Rasmata asks: \"Wa ne ku a yiibu.\" Give the right number.",
+        "questionFr": "Rasmata demande : « Wa ne ku a yiibu. » Donne le bon nombre.",
+        "correctAnswer": "2",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "Ku a yiibu = two yams.",
+        "explainFr": "Ku a yiibu = deux ignames.",
+        "act": {
+          "scene": "obi",
+          "line": "Wa ne ku a yiibu.",
+          "npc": "woman",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "mo-k2b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Tãabo\" mean?",
+        "questionFr": "Que veut dire « Tãabo » ?",
+        "correctAnswer": "Three",
+        "options": [
+          "Three",
+          "Five",
+          "One",
+          "How many? How much?"
+        ],
+        "correctAnswerFr": "Trois",
+        "optionsFr": [
+          "Trois",
+          "Cinq",
+          "Un",
+          "Combien ?"
+        ],
+        "explain": "\"Tãabo\" = Three.",
+        "explainFr": "« Tãabo » = Trois."
+      },
+      {
+        "id": "mo-k2b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Naase\" mean?",
+        "questionFr": "Que veut dire « Naase » ?",
+        "correctAnswer": "Four",
+        "options": [
+          "How many? How much?",
+          "Four",
+          "Five",
+          "One"
+        ],
+        "correctAnswerFr": "Quatre",
+        "optionsFr": [
+          "Combien ?",
+          "Quatre",
+          "Cinq",
+          "Un"
+        ],
+        "explain": "\"Naase\" = Four.",
+        "explainFr": "« Naase » = Quatre."
+      },
+      {
+        "id": "mo-k2b3-q8",
+        "type": "multiple-choice",
+        "question": "Noaga asks: \"Kõ-m ku a tãabo.\" Give the right number.",
+        "questionFr": "Noaga demande : « Kõ-m ku a tãabo. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Ku a tãabo = three yams.",
+        "explainFr": "Ku a tãabo = trois ignames.",
+        "act": {
+          "scene": "obi",
+          "line": "Kõ-m ku a tãabo.",
+          "npc": "ugo",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "mo-k2b3-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Nu\" mean?",
+        "questionFr": "Que veut dire « Nu » ?",
+        "correctAnswer": "Five",
+        "options": [
+          "Five",
+          "Four",
+          "Three",
+          "How many? How much?"
+        ],
+        "correctAnswerFr": "Cinq",
+        "optionsFr": [
+          "Cinq",
+          "Quatre",
+          "Trois",
+          "Combien ?"
+        ],
+        "explain": "\"Nu\" = Five.",
+        "explainFr": "« Nu » = Cinq."
+      },
+      {
+        "id": "mo-k2b3-q10",
+        "type": "type-answer",
+        "question": "Type \"How many? How much?\" in Mooré",
+        "questionFr": "Écris « Combien ? » en mooré",
+        "correctAnswer": "Wãna",
+        "explain": "\"Wãna?\" = How many? How much?",
+        "explainFr": "« Wãna? » = Combien ?"
+      },
+      {
+        "id": "mo-k2b3-q11",
+        "type": "multiple-choice",
+        "question": "Count in Mooré: yembre, yiibu, … What comes next?",
+        "questionFr": "Compte en mooré : yembre, yiibu, … Qu'est-ce qui vient ensuite ?",
+        "correctAnswer": "Tãabo",
+        "options": [
+          "Tãabo",
+          "Naase",
+          "Nu",
+          "Yembre"
+        ]
+      },
+      {
+        "id": "mo-k2b3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Four\" in Mooré?",
+        "questionFr": "Comment dit-on « Quatre » en mooré ?",
+        "correctAnswer": "Naase",
+        "options": [
+          "Naase",
+          "Tãabo",
+          "Nu",
+          "Yiibu"
+        ],
+        "explain": "\"Naase\" = Four.",
+        "explainFr": "« Naase » = Quatre."
+      },
+      {
+        "id": "mo-k2b3-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Three\" in Mooré?",
+        "questionFr": "Comment dit-on « Trois » en mooré ?",
+        "correctAnswer": "Tãabo",
+        "options": [
+          "Yiibu",
+          "Tãabo",
+          "Naase",
+          "Yembre"
+        ],
+        "explain": "\"Tãabo\" = Three.",
+        "explainFr": "« Tãabo » = Trois."
+      },
+      {
+        "id": "mo-k2b3-q14",
+        "type": "multiple-choice",
+        "question": "Yaaba Kulga asks: \"Mam data ku a naase.\" Give the right number.",
+        "questionFr": "Yaaba Kulga demande : « Mam data ku a naase. » Donne le bon nombre.",
+        "correctAnswer": "4",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "explain": "\"Mam data\" = I want. Ku a naase = four yams.",
+        "explainFr": "« Mam data » = je veux. Ku a naase = quatre ignames.",
+        "act": {
+          "scene": "obi",
+          "line": "Mam data ku a naase.",
+          "npc": "elder",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "mo-k2b3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"How many? How much?\" in Mooré?",
+        "questionFr": "Comment dit-on « Combien ? » en mooré ?",
+        "correctAnswer": "Wãna?",
+        "options": [
+          "Wãna?",
+          "Naase",
+          "Yiibu",
+          "Tãabo"
+        ],
+        "explain": "\"Wãna?\" = How many? How much?",
+        "explainFr": "« Wãna? » = Combien ?"
+      },
+      {
+        "id": "mo-k2b3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"One\" in Mooré?",
+        "questionFr": "Comment dit-on « Un » en mooré ?",
+        "correctAnswer": "Yembre",
+        "options": [
+          "Naase",
+          "Yembre",
+          "Nu",
+          "Yiibu"
+        ],
+        "explain": "\"Yembre\" = one when you count; with things \"a ye\": ku a ye = one yam.",
+        "explainFr": "« Yembre » = un quand on compte ; avec les choses « a ye » : ku a ye = une igname."
+      },
+      {
+        "id": "mo-k2b3-q17",
+        "type": "type-answer",
+        "question": "Type \"One\" in Mooré",
+        "questionFr": "Écris « Un » en mooré",
+        "correctAnswer": "Yembre",
+        "explain": "\"Yembre\" = one when you count; with things \"a ye\": ku a ye = one yam.",
+        "explainFr": "« Yembre » = un quand on compte ; avec les choses « a ye » : ku a ye = une igname."
+      },
+      {
+        "id": "mo-k2b3-q18",
+        "type": "multiple-choice",
+        "question": "Rasmata asks: \"Wa ne ku a nu.\" Give the right number.",
+        "questionFr": "Rasmata demande : « Wa ne ku a nu. » Donne le bon nombre.",
+        "correctAnswer": "5",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "explain": "Ku a nu = five yams.",
+        "explainFr": "Ku a nu = cinq ignames.",
+        "act": {
+          "scene": "obi",
+          "line": "Wa ne ku a nu.",
+          "npc": "woman",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "mo-k2b3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Five\" in Mooré?",
+        "questionFr": "Comment dit-on « Cinq » en mooré ?",
+        "correctAnswer": "Nu",
+        "options": [
+          "Yembre",
+          "Wãna?",
+          "Nu",
+          "Naase"
+        ],
+        "explain": "\"Nu\" = Five.",
+        "explainFr": "« Nu » = Cinq."
+      },
+      {
+        "id": "mo-k2b3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Two\" in Mooré?",
+        "questionFr": "Comment dit-on « Deux » en mooré ?",
+        "correctAnswer": "Yiibu",
+        "options": [
+          "Wãna?",
+          "Yiibu",
+          "Tãabo",
+          "Yembre"
+        ],
+        "explain": "\"Ku a yiibu\" = two yams: the number comes AFTER the thing, with \"a\".",
+        "explainFr": "« Ku a yiibu » = deux ignames : le nombre vient APRÈS la chose, avec « a »."
+      }
+    ]
+  },
+  {
+    "id": "mo-k2b-4",
+    "stageId": "moore-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Wakat bõe? Bõe yĩnga? When and why",
+    "titleFr": "Wakat bõe ? Bõe yĩnga ? Quand et pourquoi",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k2b4-q1",
+        "type": "multiple-choice",
+        "question": "Noaga asks \"Bõe yĩnga?\" What does he want to know?",
+        "questionFr": "Noaga demande « Bõe yĩnga ? » Que veut-il savoir ?",
+        "correctAnswer": "Why",
+        "options": [
+          "Why",
+          "When",
+          "Who",
+          "Where"
+        ],
+        "correctAnswerFr": "Pourquoi",
+        "optionsFr": [
+          "Pourquoi",
+          "Quand",
+          "Qui",
+          "Où"
+        ]
+      },
+      {
+        "id": "mo-k2b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Wakat bõe?\" mean?",
+        "questionFr": "Que veut dire « Wakat bõe? » ?",
+        "correctAnswer": "When? What time?",
+        "options": [
+          "The rain is coming",
+          "Thirst",
+          "Because",
+          "When? What time?"
+        ],
+        "correctAnswerFr": "Quand ? Quelle heure ?",
+        "optionsFr": [
+          "La pluie arrive",
+          "Soif",
+          "Parce que",
+          "Quand ? Quelle heure ?"
+        ],
+        "explain": "\"Wakat\" = time.",
+        "explainFr": "« Wakat » = le temps, l'heure."
+      },
+      {
+        "id": "mo-k2b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Bõe yĩnga?\" mean?",
+        "questionFr": "Que veut dire « Bõe yĩnga? » ?",
+        "correctAnswer": "Why?",
+        "options": [
+          "Thirst",
+          "The rain is coming",
+          "Why?",
+          "Because"
+        ],
+        "correctAnswerFr": "Pourquoi ?",
+        "optionsFr": [
+          "Soif",
+          "La pluie arrive",
+          "Pourquoi ?",
+          "Parce que"
+        ],
+        "explain": "\"Bõe yĩnga\" = for what.",
+        "explainFr": "« Bõe yĩnga » = pour quoi."
+      },
+      {
+        "id": "mo-k2b4-q4",
+        "type": "multiple-choice",
+        "question": "\"Mam ka kẽng raagã ye, bala saagã watame.\" Why does Rasmata stay home?",
+        "questionFr": "« Mam ka kẽng raagã ye, bala saagã watame. » Pourquoi Rasmata reste-t-elle ?",
+        "correctAnswer": "Because the rain is coming",
+        "options": [
+          "Because the rain is coming",
+          "Because she is hungry",
+          "Because it is night",
+          "Because the market is far"
+        ],
+        "correctAnswerFr": "Parce que la pluie arrive",
+        "optionsFr": [
+          "Parce que la pluie arrive",
+          "Parce qu'elle a faim",
+          "Parce qu'il fait nuit",
+          "Parce que le marché est loin"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Mam ka kẽng raagã ye, bala saagã watame."
+        }
+      },
+      {
+        "id": "mo-k2b4-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Bala\" mean?",
+        "questionFr": "Que veut dire « Bala » ?",
+        "correctAnswer": "Because",
+        "options": [
+          "Thirst",
+          "I am hungry",
+          "When? What time?",
+          "Because"
+        ],
+        "correctAnswerFr": "Parce que",
+        "optionsFr": [
+          "Soif",
+          "J'ai faim",
+          "Quand ? Quelle heure ?",
+          "Parce que"
+        ],
+        "explain": "\"Bala\" = Because.",
+        "explainFr": "« Bala » = Parce que."
+      },
+      {
+        "id": "mo-k2b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Saagã watame\" mean?",
+        "questionFr": "Que veut dire « Saagã watame » ?",
+        "correctAnswer": "The rain is coming",
+        "options": [
+          "I am hungry",
+          "Because",
+          "Thirst",
+          "The rain is coming"
+        ],
+        "correctAnswerFr": "La pluie arrive",
+        "optionsFr": [
+          "J'ai faim",
+          "Parce que",
+          "Soif",
+          "La pluie arrive"
+        ],
+        "explain": "\"Saaga\" = rain, \"watame\" = is coming.",
+        "explainFr": "« Saaga » = pluie, « watame » = arrive."
+      },
+      {
+        "id": "mo-k2b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Kom n tar-m\" mean?",
+        "questionFr": "Que veut dire « Kom n tar-m » ?",
+        "correctAnswer": "I am hungry",
+        "options": [
+          "When? What time?",
+          "Thirst",
+          "I am hungry",
+          "The rain is coming"
+        ],
+        "correctAnswerFr": "J'ai faim",
+        "optionsFr": [
+          "Quand ? Quelle heure ?",
+          "Soif",
+          "J'ai faim",
+          "La pluie arrive"
+        ],
+        "explain": "\"Kom\" = hunger: hunger has me.",
+        "explainFr": "« Kom » = la faim : la faim me tient."
+      },
+      {
+        "id": "mo-k2b4-q8",
+        "type": "multiple-choice",
+        "question": "Noaga rubs his belly: \"Kom n tar-m!\" What is wrong?",
+        "questionFr": "Noaga se frotte le ventre : « Kom n tar-m ! » Qu'est-ce qui ne va pas ?",
+        "correctAnswer": "He is hungry",
+        "options": [
+          "He is hungry",
+          "He is thirsty",
+          "He is tired",
+          "He is cold"
+        ],
+        "correctAnswerFr": "Il a faim",
+        "optionsFr": [
+          "Il a faim",
+          "Il a soif",
+          "Il est fatigué",
+          "Il a froid"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Kom n tar-m!"
+        }
+      },
+      {
+        "id": "mo-k2b4-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ko-yũudu\" mean?",
+        "questionFr": "Que veut dire « Ko-yũudu » ?",
+        "correctAnswer": "Thirst",
+        "options": [
+          "Thirst",
+          "Why?",
+          "Because",
+          "I am hungry"
+        ],
+        "correctAnswerFr": "Soif",
+        "optionsFr": [
+          "Soif",
+          "Pourquoi ?",
+          "Parce que",
+          "J'ai faim"
+        ],
+        "explain": "\"Ko-yũudu\" = Thirst.",
+        "explainFr": "« Ko-yũudu » = Soif."
+      },
+      {
+        "id": "mo-k2b4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"The rain is coming\" in Mooré?",
+        "questionFr": "Comment dit-on « La pluie arrive » en mooré ?",
+        "correctAnswer": "Saagã watame",
+        "options": [
+          "Bõe yĩnga?",
+          "Bala",
+          "Saagã watame",
+          "Ko-yũudu"
+        ],
+        "explain": "\"Saaga\" = rain, \"watame\" = is coming.",
+        "explainFr": "« Saaga » = pluie, « watame » = arrive."
+      },
+      {
+        "id": "mo-k2b4-q11",
+        "type": "multiple-choice",
+        "question": "Which words ask \"when?\"",
+        "questionFr": "Quels mots demandent « quand ? »",
+        "correctAnswer": "Wakat bõe",
+        "options": [
+          "Wakat bõe",
+          "Bõe yĩnga",
+          "Ãnda",
+          "Wãna"
+        ]
+      },
+      {
+        "id": "mo-k2b4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am hungry\" in Mooré?",
+        "questionFr": "Comment dit-on « J'ai faim » en mooré ?",
+        "correctAnswer": "Kom n tar-m",
+        "options": [
+          "Bala",
+          "Wakat bõe?",
+          "Kom n tar-m",
+          "Saagã watame"
+        ],
+        "explain": "\"Kom\" = hunger: hunger has me.",
+        "explainFr": "« Kom » = la faim : la faim me tient."
+      },
+      {
+        "id": "mo-k2b4-q13",
+        "type": "type-answer",
+        "question": "Type \"When? What time?\" in Mooré",
+        "questionFr": "Écris « Quand ? Quelle heure ? » en mooré",
+        "correctAnswer": "Wakat bõe",
+        "explain": "\"Wakat\" = time.",
+        "explainFr": "« Wakat » = le temps, l'heure."
+      },
+      {
+        "id": "mo-k2b4-q14",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Saagã watame! Rɩk gũndgu.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Saagã watame! Rɩk gũndgu. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Take the yam",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Prends l'igname",
+          "Ramasse le panier"
+        ],
+        "explain": "The rain is coming: take the basket in.",
+        "explainFr": "La pluie arrive : rentre le panier.",
+        "act": {
+          "scene": "obi",
+          "line": "Saagã watame! Rɩk gũndgu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k2b4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Why?\" in Mooré?",
+        "questionFr": "Comment dit-on « Pourquoi ? » en mooré ?",
+        "correctAnswer": "Bõe yĩnga?",
+        "options": [
+          "Bõe yĩnga?",
+          "Ko-yũudu",
+          "Bala",
+          "Wakat bõe?"
+        ],
+        "explain": "\"Bõe yĩnga\" = for what.",
+        "explainFr": "« Bõe yĩnga » = pour quoi."
+      },
+      {
+        "id": "mo-k2b4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thirst\" in Mooré?",
+        "questionFr": "Comment dit-on « Soif » en mooré ?",
+        "correctAnswer": "Ko-yũudu",
+        "options": [
+          "Ko-yũudu",
+          "Bala",
+          "Bõe yĩnga?",
+          "Saagã watame"
+        ],
+        "explain": "\"Ko-yũudu\" = Thirst.",
+        "explainFr": "« Ko-yũudu » = Soif."
+      },
+      {
+        "id": "mo-k2b4-q17",
+        "type": "type-answer",
+        "question": "Type \"Why?\" in Mooré",
+        "questionFr": "Écris « Pourquoi ? » en mooré",
+        "correctAnswer": "Bõe yĩnga",
+        "explain": "\"Bõe yĩnga\" = for what.",
+        "explainFr": "« Bõe yĩnga » = pour quoi."
+      },
+      {
+        "id": "mo-k2b4-q18",
+        "type": "multiple-choice",
+        "question": "You walked far in the sun. What do you need?",
+        "questionFr": "Tu as marché loin au soleil. De quoi as-tu besoin ?",
+        "correctAnswer": "Koom",
+        "options": [
+          "Koom",
+          "Bugum",
+          "Saaga",
+          "Goeele"
+        ],
+        "explain": "Ko-yũudu = thirst: you need koom (water).",
+        "explainFr": "Ko-yũudu = la soif : il te faut du koom (eau)."
+      },
+      {
+        "id": "mo-k2b4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Because\" in Mooré?",
+        "questionFr": "Comment dit-on « Parce que » en mooré ?",
+        "correctAnswer": "Bala",
+        "options": [
+          "Saagã watame",
+          "Ko-yũudu",
+          "Bala",
+          "Bõe yĩnga?"
+        ],
+        "explain": "\"Bala\" = Because.",
+        "explainFr": "« Bala » = Parce que."
+      },
+      {
+        "id": "mo-k2b4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"When? What time?\" in Mooré?",
+        "questionFr": "Comment dit-on « Quand ? Quelle heure ? » en mooré ?",
+        "correctAnswer": "Wakat bõe?",
+        "options": [
+          "Bala",
+          "Wakat bõe?",
+          "Kom n tar-m",
+          "Ko-yũudu"
+        ],
+        "explain": "\"Wakat\" = time.",
+        "explainFr": "« Wakat » = le temps, l'heure."
+      }
+    ]
+  },
+  {
+    "id": "mo-k2b-5",
+    "stageId": "moore-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the questions chest",
+    "titleFr": "Révision : le coffre des questions",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k2b5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Mam kẽnda zakẽ\" mean?",
+        "questionFr": "Que veut dire « Mam kẽnda zakẽ » ?",
+        "correctAnswer": "I am going home",
+        "options": [
+          "I am going home",
+          "Where?",
+          "Where are you going?",
+          "Where is?"
+        ],
+        "correctAnswerFr": "Je rentre à la maison",
+        "optionsFr": [
+          "Je rentre à la maison",
+          "Où ?",
+          "Où vas-tu ?",
+          "Où est ?"
+        ],
+        "explain": "\"Zakẽ\" = at home, to the house.",
+        "explainFr": "« Zakẽ » = à la maison."
+      },
+      {
+        "id": "mo-k2b5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Zãrga\" mean?",
+        "questionFr": "Que veut dire « Zãrga » ?",
+        "correctAnswer": "Far",
+        "options": [
+          "Where are you going?",
+          "Far",
+          "I am going home",
+          "Near"
+        ],
+        "correctAnswerFr": "Loin",
+        "optionsFr": [
+          "Où vas-tu ?",
+          "Loin",
+          "Je rentre à la maison",
+          "Près"
+        ],
+        "explain": "\"Zãrga\" = Far.",
+        "explainFr": "« Zãrga » = Loin."
+      },
+      {
+        "id": "mo-k2b5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Because\" in Mooré?",
+        "questionFr": "Comment dit-on « Parce que » en mooré ?",
+        "correctAnswer": "Bala",
+        "options": [
+          "Saagã watame",
+          "Ko-yũudu",
+          "Bala",
+          "Bõe yĩnga?"
+        ],
+        "explain": "\"Bala\" = Because.",
+        "explainFr": "« Bala » = Parce que."
+      },
+      {
+        "id": "mo-k2b5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"The rain is coming\" in Mooré?",
+        "questionFr": "Comment dit-on « La pluie arrive » en mooré ?",
+        "correctAnswer": "Saagã watame",
+        "options": [
+          "Bõe yĩnga?",
+          "Bala",
+          "Saagã watame",
+          "Ko-yũudu"
+        ],
+        "explain": "\"Saaga\" = rain, \"watame\" = is coming.",
+        "explainFr": "« Saaga » = pluie, « watame » = arrive."
+      },
+      {
+        "id": "mo-k2b5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Like this, so\" in Mooré?",
+        "questionFr": "Comment dit-on « Comme ça » en mooré ?",
+        "correctAnswer": "Woto",
+        "options": [
+          "Ãnd n wa?",
+          "Yaa bõe?",
+          "Woto",
+          "Yaa sɩda"
+        ],
+        "explain": "\"Woto\" = Like this, so.",
+        "explainFr": "« Woto » = Comme ça."
+      },
+      {
+        "id": "mo-k2b5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Four\" in Mooré?",
+        "questionFr": "Comment dit-on « Quatre » en mooré ?",
+        "correctAnswer": "Naase",
+        "options": [
+          "Naase",
+          "Tãabo",
+          "Nu",
+          "Yiibu"
+        ],
+        "explain": "\"Naase\" = Four.",
+        "explainFr": "« Naase » = Quatre."
+      },
+      {
+        "id": "mo-k2b5-q7",
+        "type": "type-answer",
+        "question": "Type \"One\" in Mooré",
+        "questionFr": "Écris « Un » en mooré",
+        "correctAnswer": "Yembre",
+        "explain": "\"Yembre\" = one when you count; with things \"a ye\": ku a ye = one yam.",
+        "explainFr": "« Yembre » = un quand on compte ; avec les choses « a ye » : ku a ye = une igname."
+      },
+      {
+        "id": "mo-k2b5-q8",
+        "type": "multiple-choice",
+        "question": "Rasmata: \"Tibo yaa bendre maanda.\" Noaga answers \"Yaa sɩda!\" What does he say?",
+        "questionFr": "Rasmata : « Tibo yaa bendre maanda. » Noaga répond « Yaa sɩda ! » Que dit-il ?",
+        "correctAnswer": "It is true!",
+        "options": [
+          "It is true!",
+          "It is a lie!",
+          "I do not know!",
+          "Who?"
+        ],
+        "correctAnswerFr": "C'est vrai !",
+        "optionsFr": [
+          "C'est vrai !",
+          "C'est faux !",
+          "Je ne sais pas !",
+          "Qui ?"
+        ]
+      },
+      {
+        "id": "mo-k2b5-q9",
+        "type": "multiple-choice",
+        "question": "Rasmata asks: \"Wa ne ku a yiibu.\" Give the right number.",
+        "questionFr": "Rasmata demande : « Wa ne ku a yiibu. » Donne le bon nombre.",
+        "correctAnswer": "2",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "Ku a yiibu = two yams.",
+        "explainFr": "Ku a yiibu = deux ignames.",
+        "act": {
+          "scene": "obi",
+          "line": "Wa ne ku a yiibu.",
+          "npc": "woman",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "mo-k2b5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Pẽ\" mean?",
+        "questionFr": "Que veut dire « Pẽ » ?",
+        "correctAnswer": "Near",
+        "options": [
+          "Where?",
+          "Where are you going?",
+          "Near",
+          "Far"
+        ],
+        "correctAnswerFr": "Près",
+        "optionsFr": [
+          "Où ?",
+          "Où vas-tu ?",
+          "Près",
+          "Loin"
+        ],
+        "explain": "\"Pẽ\" = Near.",
+        "explainFr": "« Pẽ » = Près."
+      },
+      {
+        "id": "mo-k2b5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Five\" in Mooré?",
+        "questionFr": "Comment dit-on « Cinq » en mooré ?",
+        "correctAnswer": "Nu",
+        "options": [
+          "Yembre",
+          "Wãna?",
+          "Nu",
+          "Naase"
+        ],
+        "explain": "\"Nu\" = Five.",
+        "explainFr": "« Nu » = Cinq."
+      },
+      {
+        "id": "mo-k2b5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Bala\" mean?",
+        "questionFr": "Que veut dire « Bala » ?",
+        "correctAnswer": "Because",
+        "options": [
+          "Thirst",
+          "I am hungry",
+          "When? What time?",
+          "Because"
+        ],
+        "correctAnswerFr": "Parce que",
+        "optionsFr": [
+          "Soif",
+          "J'ai faim",
+          "Quand ? Quelle heure ?",
+          "Parce que"
+        ],
+        "explain": "\"Bala\" = Because.",
+        "explainFr": "« Bala » = Parce que."
+      },
+      {
+        "id": "mo-k2b5-q13",
+        "type": "multiple-choice",
+        "question": "Ouagadougou is a day away on foot. Is it near or far?",
+        "questionFr": "Ouagadougou est à un jour de marche. Près ou loin ?",
+        "correctAnswer": "Zãrga",
+        "options": [
+          "Zãrga",
+          "Pẽ",
+          "Ka",
+          "Zakẽ"
+        ]
+      },
+      {
+        "id": "mo-k2b5-q14",
+        "type": "type-answer",
+        "question": "Ask \"What is it?\"",
+        "questionFr": "Demande « Qu'est-ce que c'est ? »",
+        "correctAnswer": "Yaa bõe"
+      },
+      {
+        "id": "mo-k2b5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Saagã watame\" mean?",
+        "questionFr": "Que veut dire « Saagã watame » ?",
+        "correctAnswer": "The rain is coming",
+        "options": [
+          "I am hungry",
+          "Because",
+          "Thirst",
+          "The rain is coming"
+        ],
+        "correctAnswerFr": "La pluie arrive",
+        "optionsFr": [
+          "J'ai faim",
+          "Parce que",
+          "Soif",
+          "La pluie arrive"
+        ],
+        "explain": "\"Saaga\" = rain, \"watame\" = is coming.",
+        "explainFr": "« Saaga » = pluie, « watame » = arrive."
+      },
+      {
+        "id": "mo-k2b5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Three\" in Mooré?",
+        "questionFr": "Comment dit-on « Trois » en mooré ?",
+        "correctAnswer": "Tãabo",
+        "options": [
+          "Yiibu",
+          "Tãabo",
+          "Naase",
+          "Yembre"
+        ],
+        "explain": "\"Tãabo\" = Three.",
+        "explainFr": "« Tãabo » = Trois."
+      },
+      {
+        "id": "mo-k2b5-q17",
+        "type": "multiple-choice",
+        "question": "Do what Yaaba Kulga says: \"Kõ-m koom tɩ m yũ.\"",
+        "questionFr": "Fais ce que dit Yaaba Kulga : « Kõ-m koom tɩ m yũ. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "The chief is thirsty.",
+        "explainFr": "Le chef a soif.",
+        "act": {
+          "scene": "obi",
+          "line": "Kõ-m koom tɩ m yũ.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "mo-k2b5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"What is it?\" in Mooré?",
+        "questionFr": "Comment dit-on « Qu'est-ce que c'est ? » en mooré ?",
+        "correctAnswer": "Yaa bõe?",
+        "options": [
+          "Ãnda?",
+          "Yaa bõe?",
+          "Yaa sɩda",
+          "Bõe?"
+        ],
+        "explain": "\"Yaa\" = it is, \"bõe\" = what.",
+        "explainFr": "« Yaa » = c'est, « bõe » = quoi."
+      },
+      {
+        "id": "mo-k2b5-q19",
+        "type": "multiple-choice",
+        "question": "Show Noaga the way. Tap the road.",
+        "questionFr": "Montre le chemin à Noaga. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Where is the school? Turn right.",
+        "explainFr": "Où est l'école ? Tourne à droite.",
+        "place": {
+          "kind": "road",
+          "line": "Lekollã bɛɛ? Gõdg rɩtgo!"
+        }
+      },
+      {
+        "id": "mo-k2b5-q20",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Saagã watame! Rɩk gũndgu.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Saagã watame! Rɩk gũndgu. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Take the yam",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Prends l'igname",
+          "Ramasse le panier"
+        ],
+        "explain": "The rain is coming: take the basket in.",
+        "explainFr": "La pluie arrive : rentre le panier.",
+        "act": {
+          "scene": "obi",
+          "line": "Saagã watame! Rɩk gũndgu.",
+          "npc": "woman"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mo-k2b-6",
+    "stageId": "moore-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A day of questions",
+    "titleFr": "Une journée de questions",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k2b6-q1",
+        "type": "multiple-choice",
+        "question": "The chief asks \"Ãnd n wa?\" when you arrive. What do you say?",
+        "questionFr": "Le chef demande « Ãnd n wa ? » à ton arrivée. Que dis-tu ?",
+        "correctAnswer": "Mam la",
+        "options": [
+          "Mam la",
+          "Yaa bõe",
+          "Bõe yĩnga",
+          "Wãna"
+        ],
+        "explain": "\"Mam la\" = it is me.",
+        "explainFr": "« Mam la » = c'est moi.",
+        "talk": {
+          "who": "elder",
+          "line": "Ãnd n wa?"
+        }
+      },
+      {
+        "id": "mo-k2b6-q2",
+        "type": "type-answer",
+        "question": "Type \"Who?\" in Mooré",
+        "questionFr": "Écris « Qui ? » en mooré",
+        "correctAnswer": "Ãnda",
+        "explain": "\"Ãnda?\" = Who?",
+        "explainFr": "« Ãnda? » = Qui ?"
+      },
+      {
+        "id": "mo-k2b6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"The rain is coming\" in Mooré?",
+        "questionFr": "Comment dit-on « La pluie arrive » en mooré ?",
+        "correctAnswer": "Saagã watame",
+        "options": [
+          "Bõe yĩnga?",
+          "Bala",
+          "Saagã watame",
+          "Ko-yũudu"
+        ],
+        "explain": "\"Saaga\" = rain, \"watame\" = is coming.",
+        "explainFr": "« Saaga » = pluie, « watame » = arrive."
+      },
+      {
+        "id": "mo-k2b6-q4",
+        "type": "multiple-choice",
+        "question": "Show Noaga the way. Tap the road.",
+        "questionFr": "Montre le chemin à Noaga. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Show Noaga the way to the market.",
+        "explainFr": "Montre à Noaga le chemin du marché.",
+        "place": {
+          "kind": "road",
+          "line": "Raagã bɛɛ? Kẽng susi!"
+        }
+      },
+      {
+        "id": "mo-k2b6-q5",
+        "type": "type-answer",
+        "question": "Ask \"What is it?\"",
+        "questionFr": "Demande « Qu'est-ce que c'est ? »",
+        "correctAnswer": "Yaa bõe"
+      },
+      {
+        "id": "mo-k2b6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Yiibu\" mean?",
+        "questionFr": "Que veut dire « Yiibu » ?",
+        "correctAnswer": "Two",
+        "options": [
+          "How many? How much?",
+          "Three",
+          "Two",
+          "Five"
+        ],
+        "correctAnswerFr": "Deux",
+        "optionsFr": [
+          "Combien ?",
+          "Trois",
+          "Deux",
+          "Cinq"
+        ],
+        "explain": "\"Ku a yiibu\" = two yams: the number comes AFTER the thing, with \"a\".",
+        "explainFr": "« Ku a yiibu » = deux ignames : le nombre vient APRÈS la chose, avec « a »."
+      },
+      {
+        "id": "mo-k2b6-q7",
+        "type": "multiple-choice",
+        "question": "Rasmata asks: \"Kõ-m ku a yiibu.\" Give the right number.",
+        "questionFr": "Rasmata demande : « Kõ-m ku a yiibu. » Donne le bon nombre.",
+        "correctAnswer": "2",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "Two yams.",
+        "explainFr": "Deux ignames.",
+        "act": {
+          "scene": "obi",
+          "line": "Kõ-m ku a yiibu.",
+          "npc": "woman",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "mo-k2b6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is true\" in Mooré?",
+        "questionFr": "Comment dit-on « C'est vrai » en mooré ?",
+        "correctAnswer": "Yaa sɩda",
+        "options": [
+          "Yaa sɩda",
+          "Ãnd n wa?",
+          "Yaa bõe?",
+          "Bõe?"
+        ],
+        "explain": "\"Sɩda\" = the truth.",
+        "explainFr": "« Sɩda » = la vérité."
+      },
+      {
+        "id": "mo-k2b6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Zãrga\" mean?",
+        "questionFr": "Que veut dire « Zãrga » ?",
+        "correctAnswer": "Far",
+        "options": [
+          "Where are you going?",
+          "Far",
+          "I am going home",
+          "Near"
+        ],
+        "correctAnswerFr": "Loin",
+        "optionsFr": [
+          "Où vas-tu ?",
+          "Loin",
+          "Je rentre à la maison",
+          "Près"
+        ],
+        "explain": "\"Zãrga\" = Far.",
+        "explainFr": "« Zãrga » = Loin."
+      },
+      {
+        "id": "mo-k2b6-q10",
+        "type": "multiple-choice",
+        "question": "Rasmata asks \"Fo kẽnda yɛ?\" What do you answer?",
+        "questionFr": "Rasmata demande « Fo kẽnda yɛ ? » Que réponds-tu ?",
+        "correctAnswer": "Mam kẽnda zakẽ",
+        "options": [
+          "Mam kẽnda zakẽ",
+          "Yaa sɩda",
+          "Ku a yiibu",
+          "Bala"
+        ]
+      },
+      {
+        "id": "mo-k2b6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Yaa sɩda\" mean?",
+        "questionFr": "Que veut dire « Yaa sɩda » ?",
+        "correctAnswer": "It is true",
+        "options": [
+          "What?",
+          "Who?",
+          "Who came?",
+          "It is true"
+        ],
+        "correctAnswerFr": "C'est vrai",
+        "optionsFr": [
+          "Quoi ?",
+          "Qui ?",
+          "Qui est venu ?",
+          "C'est vrai"
+        ],
+        "explain": "\"Sɩda\" = the truth.",
+        "explainFr": "« Sɩda » = la vérité."
+      },
+      {
+        "id": "mo-k2b6-q12",
+        "type": "multiple-choice",
+        "question": "Count in Mooré: yembre, yiibu, … What comes next?",
+        "questionFr": "Compte en mooré : yembre, yiibu, … Qu'est-ce qui vient ensuite ?",
+        "correctAnswer": "Tãabo",
+        "options": [
+          "Tãabo",
+          "Naase",
+          "Nu",
+          "Yembre"
+        ]
+      },
+      {
+        "id": "mo-k2b6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Saagã watame! Rɩk gũndgu.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Saagã watame! Rɩk gũndgu. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Take the yam",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Prends l'igname",
+          "Ramasse le panier"
+        ],
+        "explain": "Help her before the rain.",
+        "explainFr": "Aide-la avant la pluie.",
+        "act": {
+          "scene": "obi",
+          "line": "Saagã watame! Rɩk gũndgu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k2b6-q14",
+        "type": "multiple-choice",
+        "question": "You walked far in the sun. What do you need?",
+        "questionFr": "Tu as marché loin au soleil. De quoi as-tu besoin ?",
+        "correctAnswer": "Koom",
+        "options": [
+          "Koom",
+          "Bugum",
+          "Saaga",
+          "Goeele"
+        ],
+        "explain": "Ko-yũudu = thirst: you need koom (water).",
+        "explainFr": "Ko-yũudu = la soif : il te faut du koom (eau)."
+      },
+      {
+        "id": "mo-k2b6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Yembre\" mean?",
+        "questionFr": "Que veut dire « Yembre » ?",
+        "correctAnswer": "One",
+        "options": [
+          "One",
+          "Five",
+          "How many? How much?",
+          "Four"
+        ],
+        "correctAnswerFr": "Un",
+        "optionsFr": [
+          "Un",
+          "Cinq",
+          "Combien ?",
+          "Quatre"
+        ],
+        "explain": "\"Yembre\" = one when you count; with things \"a ye\": ku a ye = one yam.",
+        "explainFr": "« Yembre » = un quand on compte ; avec les choses « a ye » : ku a ye = une igname."
+      },
+      {
+        "id": "mo-k2b6-q16",
+        "type": "multiple-choice",
+        "question": "Yaaba Kulga asks: \"Mam data ku a tãabo.\" Give the right number.",
+        "questionFr": "Yaaba Kulga demande : « Mam data ku a tãabo. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three yams for the chief.",
+        "explainFr": "Trois ignames pour le chef.",
+        "act": {
+          "scene": "obi",
+          "line": "Mam data ku a tãabo.",
+          "npc": "elder",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "mo-k2b6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Three\" in Mooré?",
+        "questionFr": "Comment dit-on « Trois » en mooré ?",
+        "correctAnswer": "Tãabo",
+        "options": [
+          "Yiibu",
+          "Tãabo",
+          "Naase",
+          "Yembre"
+        ],
+        "explain": "\"Tãabo\" = Three.",
+        "explainFr": "« Tãabo » = Trois."
+      },
+      {
+        "id": "mo-k2b6-q18",
+        "type": "type-answer",
+        "question": "Type \"What?\" in Mooré",
+        "questionFr": "Écris « Quoi ? » en mooré",
+        "correctAnswer": "Bõe",
+        "explain": "\"Bõe?\" = What?",
+        "explainFr": "« Bõe? » = Quoi ?"
+      },
+      {
+        "id": "mo-k2b6-q19",
+        "type": "multiple-choice",
+        "question": "The chief asks why you are late. You answer \"… bala saagã watame.\" What did you say?",
+        "questionFr": "Le chef demande pourquoi tu es en retard. Tu réponds « … bala saagã watame. » Qu'as-tu dit ?",
+        "correctAnswer": "Because the rain came",
+        "options": [
+          "Because the rain came",
+          "Because I was hungry",
+          "Because it is far",
+          "Because of the drum"
+        ],
+        "correctAnswerFr": "Parce que la pluie est venue",
+        "optionsFr": [
+          "Parce que la pluie est venue",
+          "Parce que j'avais faim",
+          "Parce que c'est loin",
+          "À cause du tambour"
+        ]
+      },
+      {
+        "id": "mo-k2b6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where is?\" in Mooré?",
+        "questionFr": "Comment dit-on « Où est ? » en mooré ?",
+        "correctAnswer": "Bɛɛ?",
+        "options": [
+          "Zãrga",
+          "Bɛɛ?",
+          "Fo kẽnda yɛ?",
+          "Pẽ"
+        ],
+        "explain": "\"Raagã bɛɛ?\" = where is the market?",
+        "explainFr": "« Raagã bɛɛ ? » = où est le marché ?"
+      }
+    ]
+  },
+  {
+    "id": "mo-k2b-7",
+    "stageId": "moore-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The chief's questions test",
+    "titleFr": "L'épreuve des questions du chef",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k2b7-q1",
+        "type": "multiple-choice",
+        "question": "The questions test. The chief holds up four kola nuts: \"Gʋya wãna?\" What is the answer?",
+        "questionFr": "L'épreuve des questions. Le chef montre quatre noix de cola : « Gʋya wãna ? » Quelle est la réponse ?",
+        "correctAnswer": "Gʋya a naase",
+        "options": [
+          "Gʋya a naase",
+          "Gʋya a tãabo",
+          "Gʋya a nu",
+          "Gʋya a yiibu"
+        ],
+        "explain": "\"Wãna?\" = how many? Four = naase: gʋya a naase.",
+        "explainFr": "« Wãna ? » = combien ? Quatre = naase : gʋya a naase.",
+        "talk": {
+          "who": "elder",
+          "line": "Gʋya wãna?"
+        }
+      },
+      {
+        "id": "mo-k2b7-m1",
+        "type": "multiple-choice",
+        "question": "Count in Mooré: yembre, yiibu, … What comes next?",
+        "questionFr": "Compte en mooré : yembre, yiibu, … Qu'est-ce qui vient ensuite ?",
+        "correctAnswer": "Tãabo",
+        "options": [
+          "Tãabo",
+          "Naase",
+          "Nu",
+          "Yembre"
+        ]
+      },
+      {
+        "id": "mo-k2b7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is true\" in Mooré?",
+        "questionFr": "Comment dit-on « C'est vrai » en mooré ?",
+        "correctAnswer": "Yaa sɩda",
+        "options": [
+          "Yaa sɩda",
+          "Ãnd n wa?",
+          "Yaa bõe?",
+          "Bõe?"
+        ],
+        "explain": "\"Sɩda\" = the truth.",
+        "explainFr": "« Sɩda » = la vérité."
+      },
+      {
+        "id": "mo-k2b7-m3",
+        "type": "type-answer",
+        "question": "Type \"When? What time?\" in Mooré",
+        "questionFr": "Écris « Quand ? Quelle heure ? » en mooré",
+        "correctAnswer": "Wakat bõe",
+        "explain": "\"Wakat\" = time.",
+        "explainFr": "« Wakat » = le temps, l'heure."
+      },
+      {
+        "id": "mo-k2b7-m4",
+        "type": "multiple-choice",
+        "question": "Yaaba Kulga asks: \"Mam data ku a tãabo.\" Give the right number.",
+        "questionFr": "Yaaba Kulga demande : « Mam data ku a tãabo. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three yams for the chief.",
+        "explainFr": "Trois ignames pour le chef.",
+        "act": {
+          "scene": "obi",
+          "line": "Mam data ku a tãabo.",
+          "npc": "elder",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "mo-k2b7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Yɛ?\" mean?",
+        "questionFr": "Que veut dire « Yɛ? » ?",
+        "correctAnswer": "Where?",
+        "options": [
+          "Far",
+          "Where?",
+          "Where are you going?",
+          "Near"
+        ],
+        "correctAnswerFr": "Où ?",
+        "optionsFr": [
+          "Loin",
+          "Où ?",
+          "Où vas-tu ?",
+          "Près"
+        ],
+        "explain": "\"Yɛ?\" = Where?",
+        "explainFr": "« Yɛ? » = Où ?"
+      },
+      {
+        "id": "mo-k2b7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"When? What time?\" in Mooré?",
+        "questionFr": "Comment dit-on « Quand ? Quelle heure ? » en mooré ?",
+        "correctAnswer": "Wakat bõe?",
+        "options": [
+          "Bala",
+          "Wakat bõe?",
+          "Kom n tar-m",
+          "Ko-yũudu"
+        ],
+        "explain": "\"Wakat\" = time.",
+        "explainFr": "« Wakat » = le temps, l'heure."
+      },
+      {
+        "id": "mo-k2b7-m7",
+        "type": "multiple-choice",
+        "question": "Rasmata asks: \"Kõ-m ku a yiibu.\" Give the right number.",
+        "questionFr": "Rasmata demande : « Kõ-m ku a yiibu. » Donne le bon nombre.",
+        "correctAnswer": "2",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "Two yams.",
+        "explainFr": "Deux ignames.",
+        "act": {
+          "scene": "obi",
+          "line": "Kõ-m ku a yiibu.",
+          "npc": "woman",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "mo-k2b7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"What?\" in Mooré?",
+        "questionFr": "Comment dit-on « Quoi ? » en mooré ?",
+        "correctAnswer": "Bõe?",
+        "options": [
+          "Bõe?",
+          "Ãnd n wa?",
+          "Woto",
+          "Yaa sɩda"
+        ],
+        "explain": "\"Bõe?\" = What?",
+        "explainFr": "« Bõe? » = Quoi ?"
+      },
+      {
+        "id": "mo-k2b7-m9",
+        "type": "multiple-choice",
+        "question": "Ouagadougou is a day away on foot. Is it near or far?",
+        "questionFr": "Ouagadougou est à un jour de marche. Près ou loin ?",
+        "correctAnswer": "Zãrga",
+        "options": [
+          "Zãrga",
+          "Pẽ",
+          "Ka",
+          "Zakẽ"
+        ]
+      },
+      {
+        "id": "mo-k2b7-m10",
+        "type": "multiple-choice",
+        "question": "Which word asks \"who?\"",
+        "questionFr": "Quel mot demande « qui ? »",
+        "correctAnswer": "Ãnda",
+        "options": [
+          "Ãnda",
+          "Bõe",
+          "Bɛɛ",
+          "Wãna"
+        ]
+      },
+      {
+        "id": "mo-k2b7-m11",
+        "type": "multiple-choice",
+        "question": "Noaga asks \"Bõe yĩnga?\" What does he want to know?",
+        "questionFr": "Noaga demande « Bõe yĩnga ? » Que veut-il savoir ?",
+        "correctAnswer": "Why",
+        "options": [
+          "Why",
+          "When",
+          "Who",
+          "Where"
+        ],
+        "correctAnswerFr": "Pourquoi",
+        "optionsFr": [
+          "Pourquoi",
+          "Quand",
+          "Qui",
+          "Où"
+        ]
+      },
+      {
+        "id": "mo-k2b7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Two\" in Mooré?",
+        "questionFr": "Comment dit-on « Deux » en mooré ?",
+        "correctAnswer": "Yiibu",
+        "options": [
+          "Wãna?",
+          "Yiibu",
+          "Tãabo",
+          "Yembre"
+        ],
+        "explain": "\"Ku a yiibu\" = two yams: the number comes AFTER the thing, with \"a\".",
+        "explainFr": "« Ku a yiibu » = deux ignames : le nombre vient APRÈS la chose, avec « a »."
+      },
+      {
+        "id": "mo-k2b7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Tãabo\" mean?",
+        "questionFr": "Que veut dire « Tãabo » ?",
+        "correctAnswer": "Three",
+        "options": [
+          "Three",
+          "Five",
+          "One",
+          "How many? How much?"
+        ],
+        "correctAnswerFr": "Trois",
+        "optionsFr": [
+          "Trois",
+          "Cinq",
+          "Un",
+          "Combien ?"
+        ],
+        "explain": "\"Tãabo\" = Three.",
+        "explainFr": "« Tãabo » = Trois."
+      },
+      {
+        "id": "mo-k2b7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"Fo kẽnda yɛ?\" mean?",
+        "questionFr": "Que veut dire « Fo kẽnda yɛ? » ?",
+        "correctAnswer": "Where are you going?",
+        "options": [
+          "Near",
+          "Where are you going?",
+          "Where?",
+          "Far"
+        ],
+        "correctAnswerFr": "Où vas-tu ?",
+        "optionsFr": [
+          "Près",
+          "Où vas-tu ?",
+          "Où ?",
+          "Loin"
+        ],
+        "explain": "\"Kẽnda\" = are going.",
+        "explainFr": "« Kẽnda » = vas."
+      },
+      {
+        "id": "mo-k2b7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Far\" in Mooré?",
+        "questionFr": "Comment dit-on « Loin » en mooré ?",
+        "correctAnswer": "Zãrga",
+        "options": [
+          "Yɛ?",
+          "Zãrga",
+          "Pẽ",
+          "Bɛɛ?"
+        ],
+        "explain": "\"Zãrga\" = Far.",
+        "explainFr": "« Zãrga » = Loin."
+      },
+      {
+        "id": "mo-k2b7-m16",
+        "type": "type-answer",
+        "question": "Ask \"What is it?\"",
+        "questionFr": "Demande « Qu'est-ce que c'est ? »",
+        "correctAnswer": "Yaa bõe"
+      },
+      {
+        "id": "mo-k2b7-m17",
+        "type": "multiple-choice",
+        "question": "Which words ask \"when?\"",
+        "questionFr": "Quels mots demandent « quand ? »",
+        "correctAnswer": "Wakat bõe",
+        "options": [
+          "Wakat bõe",
+          "Bõe yĩnga",
+          "Ãnda",
+          "Wãna"
+        ]
+      },
+      {
+        "id": "mo-k2b7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Wãna?\" mean?",
+        "questionFr": "Que veut dire « Wãna? » ?",
+        "correctAnswer": "How many? How much?",
+        "options": [
+          "Two",
+          "Three",
+          "How many? How much?",
+          "Five"
+        ],
+        "correctAnswerFr": "Combien ?",
+        "optionsFr": [
+          "Deux",
+          "Trois",
+          "Combien ?",
+          "Cinq"
+        ],
+        "explain": "\"Wãna?\" = How many? How much?",
+        "explainFr": "« Wãna? » = Combien ?"
+      },
+      {
+        "id": "mo-k2b7-q20",
+        "type": "multiple-choice",
+        "question": "The chief smiles: \"Fo bãngame!\" What does he say?",
+        "questionFr": "Le chef sourit : « Fo bãngame ! » Que dit-il ?",
+        "correctAnswer": "You know it!",
+        "options": [
+          "You know it!",
+          "You are wrong!",
+          "Go home!",
+          "Ask again!"
+        ],
+        "correctAnswerFr": "Tu le sais !",
+        "optionsFr": [
+          "Tu le sais !",
+          "Tu te trompes !",
+          "Rentre chez toi !",
+          "Redemande !"
+        ],
+        "explain": "\"Bãnge\" = know: fo bãngame = you know (it).",
+        "explainFr": "« Bãnge » = savoir : fo bãngame = tu sais.",
+        "talk": {
+          "who": "elder",
+          "line": "Fo bãngame!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "mo-k2c-1",
+    "stageId": "moore-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Yel-bũndi: what proverbs are",
+    "titleFr": "Yel-bũndi : ce que sont les proverbes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k2c1-q1",
+        "type": "multiple-choice",
+        "question": "The chief says \"Kelg yel-bũndi.\" What is he going to do?",
+        "questionFr": "Le chef dit « Kelg yel-bũndi. » Que va-t-il faire ?",
+        "correctAnswer": "Tell a proverb",
+        "options": [
+          "Tell a proverb",
+          "Go to sleep",
+          "Cook",
+          "Leave"
+        ],
+        "correctAnswerFr": "Dire un proverbe",
+        "optionsFr": [
+          "Dire un proverbe",
+          "Aller dormir",
+          "Cuisiner",
+          "Partir"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Kelg yel-bũndi."
+        }
+      },
+      {
+        "id": "mo-k2c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Yel-bũndi\" mean?",
+        "questionFr": "Que veut dire « Yel-bũndi » ?",
+        "correctAnswer": "A proverb, saying",
+        "options": [
+          "Words",
+          "Elder, senior",
+          "Listen",
+          "A proverb, saying"
+        ],
+        "correctAnswerFr": "Un proverbe",
+        "optionsFr": [
+          "Paroles",
+          "Ancien, aîné",
+          "Écoute",
+          "Un proverbe"
+        ],
+        "explain": "\"Yel-bũndi\" = a proverb (plural yel-bũna); \"sɩɩlga\" = a proverb or a riddle.",
+        "explainFr": "« Yel-bũndi » = un proverbe (pluriel yel-bũna) ; « sɩɩlga » = un proverbe ou une devinette."
+      },
+      {
+        "id": "mo-k2c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kelg\" mean?",
+        "questionFr": "Que veut dire « Kelg » ?",
+        "correctAnswer": "Listen",
+        "options": [
+          "Words",
+          "Elder, senior",
+          "Listen",
+          "A proverb, saying"
+        ],
+        "correctAnswerFr": "Écoute",
+        "optionsFr": [
+          "Paroles",
+          "Ancien, aîné",
+          "Écoute",
+          "Un proverbe"
+        ],
+        "explain": "\"Kelg\" = Listen.",
+        "explainFr": "« Kelg » = Écoute."
+      },
+      {
+        "id": "mo-k2c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kãsma\" mean?",
+        "questionFr": "Que veut dire « Kãsma » ?",
+        "correctAnswer": "Elder, senior",
+        "options": [
+          "The ancestors",
+          "Words",
+          "Wisdom, calm",
+          "Elder, senior"
+        ],
+        "correctAnswerFr": "Ancien, aîné",
+        "optionsFr": [
+          "Les ancêtres",
+          "Paroles",
+          "Sagesse, calme",
+          "Ancien, aîné"
+        ],
+        "explain": "\"Kãsma\" = Elder, senior.",
+        "explainFr": "« Kãsma » = Ancien, aîné."
+      },
+      {
+        "id": "mo-k2c1-q5",
+        "type": "multiple-choice",
+        "question": "Where do the proverbs come from?",
+        "questionFr": "D'où viennent les proverbes ?",
+        "correctAnswer": "From the ancestors",
+        "options": [
+          "From the ancestors",
+          "From the radio",
+          "From the children",
+          "From books only"
+        ],
+        "correctAnswerFr": "Des ancêtres",
+        "optionsFr": [
+          "Des ancêtres",
+          "De la radio",
+          "Des enfants",
+          "Seulement des livres"
+        ],
+        "explain": "Yel-bũna are the words of the yaab-rãmba (ancestors), passed from elder to child.",
+        "explainFr": "Les yel-bũna sont les paroles des yaab-rãmba (ancêtres), transmises des anciens aux enfants."
+      },
+      {
+        "id": "mo-k2c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Yaab-rãmba\" mean?",
+        "questionFr": "Que veut dire « Yaab-rãmba » ?",
+        "correctAnswer": "The ancestors",
+        "options": [
+          "A proverb, saying",
+          "The ancestors",
+          "Elder, senior",
+          "Words"
+        ],
+        "correctAnswerFr": "Les ancêtres",
+        "optionsFr": [
+          "Un proverbe",
+          "Les ancêtres",
+          "Ancien, aîné",
+          "Paroles"
+        ],
+        "explain": "\"Yaaba\" = grandparent; \"yaab-rãmba\" = the grandparents, the ancestors.",
+        "explainFr": "« Yaaba » = grand-parent ; « yaab-rãmba » = les ancêtres."
+      },
+      {
+        "id": "mo-k2c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Sũ-maasga\" mean?",
+        "questionFr": "Que veut dire « Sũ-maasga » ?",
+        "correctAnswer": "Wisdom, calm",
+        "options": [
+          "The ancestors",
+          "Listen",
+          "A proverb, saying",
+          "Wisdom, calm"
+        ],
+        "correctAnswerFr": "Sagesse, calme",
+        "optionsFr": [
+          "Les ancêtres",
+          "Écoute",
+          "Un proverbe",
+          "Sagesse, calme"
+        ],
+        "explain": "\"Sũ-maasga\" = a cool heart: calm and wisdom.",
+        "explainFr": "« Sũ-maasga » = un cœur frais : le calme et la sagesse."
+      },
+      {
+        "id": "mo-k2c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Goama\" mean?",
+        "questionFr": "Que veut dire « Goama » ?",
+        "correctAnswer": "Words",
+        "options": [
+          "Wisdom, calm",
+          "Words",
+          "A proverb, saying",
+          "The ancestors"
+        ],
+        "correctAnswerFr": "Paroles",
+        "optionsFr": [
+          "Sagesse, calme",
+          "Paroles",
+          "Un proverbe",
+          "Les ancêtres"
+        ],
+        "explain": "\"Goama\" = Words.",
+        "explainFr": "« Goama » = Paroles."
+      },
+      {
+        "id": "mo-k2c1-q9",
+        "type": "multiple-choice",
+        "question": "Who usually speaks in proverbs at the chief's courtyard?",
+        "questionFr": "Qui parle souvent en proverbes à la cour du chef ?",
+        "correctAnswer": "The elders",
+        "options": [
+          "The elders",
+          "The babies",
+          "Nobody",
+          "Only strangers"
+        ],
+        "correctAnswerFr": "Les anciens",
+        "optionsFr": [
+          "Les anciens",
+          "Les bébés",
+          "Personne",
+          "Seulement les étrangers"
+        ],
+        "explain": "The kãsma (elders) give advice with proverbs, without pointing at anyone.",
+        "explainFr": "Les kãsma (anciens) conseillent avec des proverbes, sans viser personne."
+      },
+      {
+        "id": "mo-k2c1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"The ancestors\" in Mooré?",
+        "questionFr": "Comment dit-on « Les ancêtres » en mooré ?",
+        "correctAnswer": "Yaab-rãmba",
+        "options": [
+          "Yaab-rãmba",
+          "Goama",
+          "Kelg",
+          "Yel-bũndi"
+        ],
+        "explain": "\"Yaaba\" = grandparent; \"yaab-rãmba\" = the grandparents, the ancestors.",
+        "explainFr": "« Yaaba » = grand-parent ; « yaab-rãmba » = les ancêtres."
+      },
+      {
+        "id": "mo-k2c1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Elder, senior\" in Mooré?",
+        "questionFr": "Comment dit-on « Ancien, aîné » en mooré ?",
+        "correctAnswer": "Kãsma",
+        "options": [
+          "Yaab-rãmba",
+          "Kãsma",
+          "Yel-bũndi",
+          "Kelg"
+        ],
+        "explain": "\"Kãsma\" = Elder, senior.",
+        "explainFr": "« Kãsma » = Ancien, aîné."
+      },
+      {
+        "id": "mo-k2c1-q12",
+        "type": "type-answer",
+        "question": "Type \"A proverb, saying\" in Mooré",
+        "questionFr": "Écris « Un proverbe » en mooré",
+        "correctAnswer": "Yel-bũndi",
+        "explain": "\"Yel-bũndi\" = a proverb (plural yel-bũna); \"sɩɩlga\" = a proverb or a riddle.",
+        "explainFr": "« Yel-bũndi » = un proverbe (pluriel yel-bũna) ; « sɩɩlga » = un proverbe ou une devinette."
+      },
+      {
+        "id": "mo-k2c1-q13",
+        "type": "multiple-choice",
+        "question": "Do what Yaaba Kulga says: \"Zĩnd, kelg yel-bũndi.\"",
+        "questionFr": "Fais ce que dit Yaaba Kulga : « Zĩnd, kelg yel-bũndi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "\"Zĩnd, kelg\" = sit and listen.",
+        "explainFr": "« Zĩnd, kelg » = assieds-toi et écoute.",
+        "act": {
+          "scene": "obi",
+          "line": "Zĩnd, kelg yel-bũndi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "mo-k2c1-q14",
+        "type": "type-answer",
+        "question": "Type \"Elder, senior\" in Mooré",
+        "questionFr": "Écris « Ancien, aîné » en mooré",
+        "correctAnswer": "Kãsma",
+        "explain": "\"Kãsma\" = Elder, senior.",
+        "explainFr": "« Kãsma » = Ancien, aîné."
+      },
+      {
+        "id": "mo-k2c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wisdom, calm\" in Mooré?",
+        "questionFr": "Comment dit-on « Sagesse, calme » en mooré ?",
+        "correctAnswer": "Sũ-maasga",
+        "options": [
+          "Sũ-maasga",
+          "Yel-bũndi",
+          "Goama",
+          "Kãsma"
+        ],
+        "explain": "\"Sũ-maasga\" = a cool heart: calm and wisdom.",
+        "explainFr": "« Sũ-maasga » = un cœur frais : le calme et la sagesse."
+      },
+      {
+        "id": "mo-k2c1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"A proverb, saying\" in Mooré?",
+        "questionFr": "Comment dit-on « Un proverbe » en mooré ?",
+        "correctAnswer": "Yel-bũndi",
+        "options": [
+          "Sũ-maasga",
+          "Kãsma",
+          "Goama",
+          "Yel-bũndi"
+        ],
+        "explain": "\"Yel-bũndi\" = a proverb (plural yel-bũna); \"sɩɩlga\" = a proverb or a riddle.",
+        "explainFr": "« Yel-bũndi » = un proverbe (pluriel yel-bũna) ; « sɩɩlga » = un proverbe ou une devinette."
+      },
+      {
+        "id": "mo-k2c1-q17",
+        "type": "multiple-choice",
+        "question": "Which word means \"listen\"?",
+        "questionFr": "Quel mot veut dire « écoute » ?",
+        "correctAnswer": "Kelg",
+        "options": [
+          "Kelg",
+          "Kẽng",
+          "Kẽ",
+          "Kiis"
+        ]
+      },
+      {
+        "id": "mo-k2c1-q18",
+        "type": "type-answer",
+        "question": "Type \"Listen\" in Mooré",
+        "questionFr": "Écris « Écoute » en mooré",
+        "correctAnswer": "Kelg",
+        "explain": "\"Kelg\" = Listen.",
+        "explainFr": "« Kelg » = Écoute."
+      },
+      {
+        "id": "mo-k2c1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Listen\" in Mooré?",
+        "questionFr": "Comment dit-on « Écoute » en mooré ?",
+        "correctAnswer": "Kelg",
+        "options": [
+          "Yel-bũndi",
+          "Sũ-maasga",
+          "Goama",
+          "Kelg"
+        ],
+        "explain": "\"Kelg\" = Listen.",
+        "explainFr": "« Kelg » = Écoute."
+      },
+      {
+        "id": "mo-k2c1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Words\" in Mooré?",
+        "questionFr": "Comment dit-on « Paroles » en mooré ?",
+        "correctAnswer": "Goama",
+        "options": [
+          "Goama",
+          "Yaab-rãmba",
+          "Yel-bũndi",
+          "Kelg"
+        ],
+        "explain": "\"Goama\" = Words.",
+        "explainFr": "« Goama » = Paroles."
+      }
+    ]
+  },
+  {
+    "id": "mo-k2c-2",
+    "stageId": "moore-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Sõng-taaba: helping each other",
+    "titleFr": "Sõng-taaba : l'entraide",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k2c2-q1",
+        "type": "multiple-choice",
+        "question": "The chief: \"Sõng-taabã yĩng yɩt tɩ vɩɩmã yaa noogo.\" What does it teach?",
+        "questionFr": "Le chef : « Sõng-taabã yĩng yɩt tɩ vɩɩmã yaa noogo. » Que veut-il apprendre ?",
+        "correctAnswer": "Helping each other makes life sweet",
+        "options": [
+          "Helping each other makes life sweet",
+          "Work alone",
+          "Life is short",
+          "Eat slowly"
+        ],
+        "correctAnswerFr": "L'entraide rend la vie douce",
+        "optionsFr": [
+          "L'entraide rend la vie douce",
+          "Travaille seul",
+          "La vie est courte",
+          "Mange lentement"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Sõng-taabã yĩng yɩt tɩ vɩɩmã yaa noogo."
+        }
+      },
+      {
+        "id": "mo-k2c2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Sõng-taaba\" mean?",
+        "questionFr": "Que veut dire « Sõng-taaba » ?",
+        "correctAnswer": "Helping each other",
+        "options": [
+          "Work",
+          "Helping each other",
+          "Sweet, pleasant",
+          "Life"
+        ],
+        "correctAnswerFr": "L'entraide",
+        "optionsFr": [
+          "Travail",
+          "L'entraide",
+          "Agréable, doux",
+          "La vie"
+        ],
+        "explain": "\"Sõng\" = help, \"taaba\" = each other.",
+        "explainFr": "« Sõng » = aider, « taaba » = les uns les autres."
+      },
+      {
+        "id": "mo-k2c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Vɩɩm\" mean?",
+        "questionFr": "Que veut dire « Vɩɩm » ?",
+        "correctAnswer": "Life",
+        "options": [
+          "Life",
+          "Work",
+          "Helping each other",
+          "Helping each other makes life pleasant"
+        ],
+        "correctAnswerFr": "La vie",
+        "optionsFr": [
+          "La vie",
+          "Travail",
+          "L'entraide",
+          "L'entraide rend la vie agréable"
+        ],
+        "explain": "\"Vɩɩm\" = Life.",
+        "explainFr": "« Vɩɩm » = La vie."
+      },
+      {
+        "id": "mo-k2c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Noogo\" mean?",
+        "questionFr": "Que veut dire « Noogo » ?",
+        "correctAnswer": "Sweet, pleasant",
+        "options": [
+          "Come and help me",
+          "Sweet, pleasant",
+          "Life",
+          "Work"
+        ],
+        "correctAnswerFr": "Agréable, doux",
+        "optionsFr": [
+          "Viens m'aider",
+          "Agréable, doux",
+          "La vie",
+          "Travail"
+        ],
+        "explain": "\"Noogo\" = Sweet, pleasant.",
+        "explainFr": "« Noogo » = Agréable, doux."
+      },
+      {
+        "id": "mo-k2c2-q5",
+        "type": "multiple-choice",
+        "question": "In the proverb, what does \"vɩɩm\" mean?",
+        "questionFr": "Dans le proverbe, que veut dire « vɩɩm » ?",
+        "correctAnswer": "Life",
+        "options": [
+          "Life",
+          "Work",
+          "Water",
+          "Help"
+        ],
+        "correctAnswerFr": "La vie",
+        "optionsFr": [
+          "La vie",
+          "Le travail",
+          "L'eau",
+          "L'aide"
+        ]
+      },
+      {
+        "id": "mo-k2c2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Sõng-taabã yĩng yɩt tɩ vɩɩmã yaa noogo\" mean?",
+        "questionFr": "Que veut dire « Sõng-taabã yĩng yɩt tɩ vɩɩmã yaa noogo » ?",
+        "correctAnswer": "Helping each other makes life pleasant",
+        "options": [
+          "Work",
+          "Helping each other makes life pleasant",
+          "Come and help me",
+          "Sweet, pleasant"
+        ],
+        "correctAnswerFr": "L'entraide rend la vie agréable",
+        "optionsFr": [
+          "Travail",
+          "L'entraide rend la vie agréable",
+          "Viens m'aider",
+          "Agréable, doux"
+        ],
+        "explain": "The dictionary's own example: helping one another is what makes life sweet.",
+        "explainFr": "L'exemple du dictionnaire : c'est l'entraide qui rend la vie douce."
+      },
+      {
+        "id": "mo-k2c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Tʋʋmde\" mean?",
+        "questionFr": "Que veut dire « Tʋʋmde » ?",
+        "correctAnswer": "Work",
+        "options": [
+          "Helping each other makes life pleasant",
+          "Life",
+          "Helping each other",
+          "Work"
+        ],
+        "correctAnswerFr": "Travail",
+        "optionsFr": [
+          "L'entraide rend la vie agréable",
+          "La vie",
+          "L'entraide",
+          "Travail"
+        ],
+        "explain": "\"Tʋʋmde\" = Work.",
+        "explainFr": "« Tʋʋmde » = Travail."
+      },
+      {
+        "id": "mo-k2c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Wa lɩɩs-m\" mean?",
+        "questionFr": "Que veut dire « Wa lɩɩs-m » ?",
+        "correctAnswer": "Come and help me",
+        "options": [
+          "Helping each other makes life pleasant",
+          "Come and help me",
+          "Work",
+          "Sweet, pleasant"
+        ],
+        "correctAnswerFr": "Viens m'aider",
+        "optionsFr": [
+          "L'entraide rend la vie agréable",
+          "Viens m'aider",
+          "Travail",
+          "Agréable, doux"
+        ],
+        "explain": "\"Lɩɩse\" = help.",
+        "explainFr": "« Lɩɩse » = aider."
+      },
+      {
+        "id": "mo-k2c2-q9",
+        "type": "multiple-choice",
+        "question": "Rasmata carries a heavy basket alone. Which proverb fits?",
+        "questionFr": "Rasmata porte seule un lourd panier. Quel proverbe convient ?",
+        "correctAnswer": "Sõng-taabã yĩng yɩt tɩ vɩɩmã yaa noogo",
+        "options": [
+          "Sõng-taabã yĩng yɩt tɩ vɩɩmã yaa noogo",
+          "Gãm rũndã são gãm beoogo",
+          "Yik pĩnd são kẽn-fãoodem",
+          "Yol-vɩʋʋg pa tilgd ye"
+        ]
+      },
+      {
+        "id": "mo-k2c2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Life\" in Mooré?",
+        "questionFr": "Comment dit-on « La vie » en mooré ?",
+        "correctAnswer": "Vɩɩm",
+        "options": [
+          "Sõng-taaba",
+          "Noogo",
+          "Vɩɩm",
+          "Sõng-taabã yĩng yɩt tɩ vɩɩmã yaa noogo"
+        ],
+        "explain": "\"Vɩɩm\" = Life.",
+        "explainFr": "« Vɩɩm » = La vie."
+      },
+      {
+        "id": "mo-k2c2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Work\" in Mooré?",
+        "questionFr": "Comment dit-on « Travail » en mooré ?",
+        "correctAnswer": "Tʋʋmde",
+        "options": [
+          "Noogo",
+          "Sõng-taaba",
+          "Tʋʋmde",
+          "Wa lɩɩs-m"
+        ],
+        "explain": "\"Tʋʋmde\" = Work.",
+        "explainFr": "« Tʋʋmde » = Travail."
+      },
+      {
+        "id": "mo-k2c2-q12",
+        "type": "type-answer",
+        "question": "Type \"Sweet, pleasant\" in Mooré",
+        "questionFr": "Écris « Agréable, doux » en mooré",
+        "correctAnswer": "Noogo",
+        "explain": "\"Noogo\" = Sweet, pleasant.",
+        "explainFr": "« Noogo » = Agréable, doux."
+      },
+      {
+        "id": "mo-k2c2-q13",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Wa lɩɩs-m. Rɩk gũndgu.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Wa lɩɩs-m. Rɩk gũndgu. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Wa lɩɩs-m\" = come and help me.",
+        "explainFr": "« Wa lɩɩs-m » = viens m'aider.",
+        "act": {
+          "scene": "obi",
+          "line": "Wa lɩɩs-m. Rɩk gũndgu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k2c2-q14",
+        "type": "type-answer",
+        "question": "Type \"Life\" in Mooré",
+        "questionFr": "Écris « La vie » en mooré",
+        "correctAnswer": "Vɩɩm",
+        "explain": "\"Vɩɩm\" = Life.",
+        "explainFr": "« Vɩɩm » = La vie."
+      },
+      {
+        "id": "mo-k2c2-q15",
+        "type": "type-answer",
+        "question": "Type \"Helping each other\" in Mooré",
+        "questionFr": "Écris « L'entraide » en mooré",
+        "correctAnswer": "Sõng-taaba",
+        "explain": "\"Sõng\" = help, \"taaba\" = each other.",
+        "explainFr": "« Sõng » = aider, « taaba » = les uns les autres."
+      },
+      {
+        "id": "mo-k2c2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sweet, pleasant\" in Mooré?",
+        "questionFr": "Comment dit-on « Agréable, doux » en mooré ?",
+        "correctAnswer": "Noogo",
+        "options": [
+          "Sõng-taabã yĩng yɩt tɩ vɩɩmã yaa noogo",
+          "Wa lɩɩs-m",
+          "Noogo",
+          "Tʋʋmde"
+        ],
+        "explain": "\"Noogo\" = Sweet, pleasant.",
+        "explainFr": "« Noogo » = Agréable, doux."
+      },
+      {
+        "id": "mo-k2c2-q17",
+        "type": "multiple-choice",
+        "question": "People greet someone at work with \"Ne y tʋʋmde!\" What does it mean?",
+        "questionFr": "On salue quelqu'un au travail par « Ne y tʋʋmde ! » Qu'est-ce que ça veut dire ?",
+        "correctAnswer": "Good work! (well done)",
+        "options": [
+          "Good work! (well done)",
+          "Stop working!",
+          "Go home!",
+          "Good night!"
+        ],
+        "correctAnswerFr": "Bon travail ! (courage)",
+        "optionsFr": [
+          "Bon travail ! (courage)",
+          "Arrête de travailler !",
+          "Rentre !",
+          "Bonne nuit !"
+        ],
+        "explain": "\"Ne y tʋʋmde\" = with you and the work: a greeting to someone working. A man answers \"Naaba\", a woman \"Ẽyyn\".",
+        "explainFr": "« Ne y tʋʋmde » = avec vous et le travail : une salutation à quelqu'un qui travaille. Un homme répond « Naaba », une femme « Ẽyyn ».",
+        "talk": {
+          "who": "ada",
+          "line": "Ne y tʋʋmde!",
+          "wave": true,
+          "reply": "Naaba!"
+        }
+      },
+      {
+        "id": "mo-k2c2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Helping each other\" in Mooré?",
+        "questionFr": "Comment dit-on « L'entraide » en mooré ?",
+        "correctAnswer": "Sõng-taaba",
+        "options": [
+          "Noogo",
+          "Sõng-taaba",
+          "Sõng-taabã yĩng yɩt tɩ vɩɩmã yaa noogo",
+          "Vɩɩm"
+        ],
+        "explain": "\"Sõng\" = help, \"taaba\" = each other.",
+        "explainFr": "« Sõng » = aider, « taaba » = les uns les autres."
+      },
+      {
+        "id": "mo-k2c2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Helping each other makes life pleasant\" in Mooré?",
+        "questionFr": "Comment dit-on « L'entraide rend la vie agréable » en mooré ?",
+        "correctAnswer": "Sõng-taabã yĩng yɩt tɩ vɩɩmã yaa noogo",
+        "options": [
+          "Wa lɩɩs-m",
+          "Sõng-taaba",
+          "Vɩɩm",
+          "Sõng-taabã yĩng yɩt tɩ vɩɩmã yaa noogo"
+        ],
+        "explain": "The dictionary's own example: helping one another is what makes life sweet.",
+        "explainFr": "L'exemple du dictionnaire : c'est l'entraide qui rend la vie douce."
+      },
+      {
+        "id": "mo-k2c2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come and help me\" in Mooré?",
+        "questionFr": "Comment dit-on « Viens m'aider » en mooré ?",
+        "correctAnswer": "Wa lɩɩs-m",
+        "options": [
+          "Wa lɩɩs-m",
+          "Noogo",
+          "Sõng-taabã yĩng yɩt tɩ vɩɩmã yaa noogo",
+          "Tʋʋmde"
+        ],
+        "explain": "\"Lɩɩse\" = help.",
+        "explainFr": "« Lɩɩse » = aider."
+      }
+    ]
+  },
+  {
+    "id": "mo-k2c-3",
+    "stageId": "moore-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Yik pĩnd: rising early beats rushing",
+    "titleFr": "Yik pĩnd : se lever tôt vaut mieux que se précipiter",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k2c3-q1",
+        "type": "multiple-choice",
+        "question": "The chief: \"Yik pĩnd são kẽn-fãoodem.\" What does it teach?",
+        "questionFr": "Le chef : « Yik pĩnd são kẽn-fãoodem. » Que veut-il apprendre ?",
+        "correctAnswer": "Start early instead of rushing",
+        "options": [
+          "Start early instead of rushing",
+          "Sleep a lot",
+          "Walk fast",
+          "Never travel"
+        ],
+        "correctAnswerFr": "Commencer tôt au lieu de se presser",
+        "optionsFr": [
+          "Commencer tôt au lieu de se presser",
+          "Dormir beaucoup",
+          "Marcher vite",
+          "Ne jamais voyager"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Yik pĩnd são kẽn-fãoodem."
+        }
+      },
+      {
+        "id": "mo-k2c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Pĩnda\" mean?",
+        "questionFr": "Que veut dire « Pĩnda » ?",
+        "correctAnswer": "Early",
+        "options": [
+          "Rising early beats rushing",
+          "Early",
+          "Rushing, haste",
+          "Is better than"
+        ],
+        "correctAnswerFr": "Tôt",
+        "optionsFr": [
+          "Se lever tôt vaut mieux que se précipiter",
+          "Tôt",
+          "La précipitation",
+          "Vaut mieux que"
+        ],
+        "explain": "\"Pĩnda\" = Early.",
+        "explainFr": "« Pĩnda » = Tôt."
+      },
+      {
+        "id": "mo-k2c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kẽn-fãoodem\" mean?",
+        "questionFr": "Que veut dire « Kẽn-fãoodem » ?",
+        "correctAnswer": "Rushing, haste",
+        "options": [
+          "Road, way",
+          "Is better than",
+          "Rising early beats rushing",
+          "Rushing, haste"
+        ],
+        "correctAnswerFr": "La précipitation",
+        "optionsFr": [
+          "Route, chemin",
+          "Vaut mieux que",
+          "Se lever tôt vaut mieux que se précipiter",
+          "La précipitation"
+        ],
+        "explain": "\"Kẽn-fãoodem\" = Rushing, haste.",
+        "explainFr": "« Kẽn-fãoodem » = La précipitation."
+      },
+      {
+        "id": "mo-k2c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Yik pĩnd são kẽn-fãoodem\" mean?",
+        "questionFr": "Que veut dire « Yik pĩnd são kẽn-fãoodem » ?",
+        "correctAnswer": "Rising early beats rushing",
+        "options": [
+          "Road, way",
+          "Early",
+          "Rising early beats rushing",
+          "Watch, pay attention"
+        ],
+        "correctAnswerFr": "Se lever tôt vaut mieux que se précipiter",
+        "optionsFr": [
+          "Route, chemin",
+          "Tôt",
+          "Se lever tôt vaut mieux que se précipiter",
+          "Fais attention"
+        ],
+        "explain": "From the dictionary: when you have a journey, leave early instead of hurrying on the road.",
+        "explainFr": "Du dictionnaire : pour un voyage, pars tôt au lieu de te presser en route."
+      },
+      {
+        "id": "mo-k2c3-q5",
+        "type": "multiple-choice",
+        "question": "In the proverb, what does \"são\" mean?",
+        "questionFr": "Dans le proverbe, que veut dire « são » ?",
+        "correctAnswer": "Is better than",
+        "options": [
+          "Is better than",
+          "Is the same as",
+          "Is not",
+          "Comes after"
+        ],
+        "correctAnswerFr": "Vaut mieux que",
+        "optionsFr": [
+          "Vaut mieux que",
+          "Est pareil que",
+          "N'est pas",
+          "Vient après"
+        ]
+      },
+      {
+        "id": "mo-k2c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"São\" mean?",
+        "questionFr": "Que veut dire « São » ?",
+        "correctAnswer": "Is better than",
+        "options": [
+          "Rising early beats rushing",
+          "Is better than",
+          "Road, way",
+          "Watch, pay attention"
+        ],
+        "correctAnswerFr": "Vaut mieux que",
+        "optionsFr": [
+          "Se lever tôt vaut mieux que se précipiter",
+          "Vaut mieux que",
+          "Route, chemin",
+          "Fais attention"
+        ],
+        "explain": "\"São\" = Is better than.",
+        "explainFr": "« São » = Vaut mieux que."
+      },
+      {
+        "id": "mo-k2c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Sore\" mean?",
+        "questionFr": "Que veut dire « Sore » ?",
+        "correctAnswer": "Road, way",
+        "options": [
+          "Rising early beats rushing",
+          "Road, way",
+          "Is better than",
+          "Watch, pay attention"
+        ],
+        "correctAnswerFr": "Route, chemin",
+        "optionsFr": [
+          "Se lever tôt vaut mieux que se précipiter",
+          "Route, chemin",
+          "Vaut mieux que",
+          "Fais attention"
+        ],
+        "explain": "\"Sore\" = Road, way.",
+        "explainFr": "« Sore » = Route, chemin."
+      },
+      {
+        "id": "mo-k2c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Gũus\" mean?",
+        "questionFr": "Que veut dire « Gũus » ?",
+        "correctAnswer": "Watch, pay attention",
+        "options": [
+          "Watch, pay attention",
+          "Rising early beats rushing",
+          "Early",
+          "Road, way"
+        ],
+        "correctAnswerFr": "Fais attention",
+        "optionsFr": [
+          "Fais attention",
+          "Se lever tôt vaut mieux que se précipiter",
+          "Tôt",
+          "Route, chemin"
+        ],
+        "explain": "\"Gũus\" = Watch, pay attention.",
+        "explainFr": "« Gũus » = Fais attention."
+      },
+      {
+        "id": "mo-k2c3-q9",
+        "type": "multiple-choice",
+        "question": "Noaga has a long trip tomorrow. Which proverb do you tell him?",
+        "questionFr": "Noaga a un long voyage demain. Quel proverbe lui dis-tu ?",
+        "correctAnswer": "Yik pĩnd são kẽn-fãoodem",
+        "options": [
+          "Yik pĩnd são kẽn-fãoodem",
+          "Sõng-taabã yĩng yɩt tɩ vɩɩmã yaa noogo",
+          "Gãm rũndã são gãm beoogo",
+          "Yol-vɩʋʋg pa tilgd ye"
+        ]
+      },
+      {
+        "id": "mo-k2c3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Road, way\" in Mooré?",
+        "questionFr": "Comment dit-on « Route, chemin » en mooré ?",
+        "correctAnswer": "Sore",
+        "options": [
+          "Sore",
+          "São",
+          "Pĩnda",
+          "Gũus"
+        ],
+        "explain": "\"Sore\" = Road, way.",
+        "explainFr": "« Sore » = Route, chemin."
+      },
+      {
+        "id": "mo-k2c3-q11",
+        "type": "type-answer",
+        "question": "Type \"Rushing, haste\" in Mooré",
+        "questionFr": "Écris « La précipitation » en mooré",
+        "correctAnswer": "Kẽn-fãoodem",
+        "explain": "\"Kẽn-fãoodem\" = Rushing, haste.",
+        "explainFr": "« Kẽn-fãoodem » = La précipitation."
+      },
+      {
+        "id": "mo-k2c3-q12",
+        "type": "multiple-choice",
+        "question": "Show Noaga the way. Tap the road.",
+        "questionFr": "Montre le chemin à Noaga. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Watch yourself and go straight.",
+        "explainFr": "Fais attention à toi et va tout droit.",
+        "place": {
+          "kind": "road",
+          "line": "Gũus f menga! Kẽng susi."
+        }
+      },
+      {
+        "id": "mo-k2c3-q13",
+        "type": "type-answer",
+        "question": "Type \"Early\" in Mooré",
+        "questionFr": "Écris « Tôt » en mooré",
+        "correctAnswer": "Pĩnda",
+        "explain": "\"Pĩnda\" = Early.",
+        "explainFr": "« Pĩnda » = Tôt."
+      },
+      {
+        "id": "mo-k2c3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rushing, haste\" in Mooré?",
+        "questionFr": "Comment dit-on « La précipitation » en mooré ?",
+        "correctAnswer": "Kẽn-fãoodem",
+        "options": [
+          "Gũus",
+          "Yik pĩnd são kẽn-fãoodem",
+          "Kẽn-fãoodem",
+          "Sore"
+        ],
+        "explain": "\"Kẽn-fãoodem\" = Rushing, haste.",
+        "explainFr": "« Kẽn-fãoodem » = La précipitation."
+      },
+      {
+        "id": "mo-k2c3-q15",
+        "type": "type-answer",
+        "question": "Type \"Is better than\" in Mooré",
+        "questionFr": "Écris « Vaut mieux que » en mooré",
+        "correctAnswer": "São",
+        "explain": "\"São\" = Is better than.",
+        "explainFr": "« São » = Vaut mieux que."
+      },
+      {
+        "id": "mo-k2c3-q16",
+        "type": "multiple-choice",
+        "question": "Which word means \"road\"?",
+        "questionFr": "Quel mot veut dire « route » ?",
+        "correctAnswer": "Sore",
+        "options": [
+          "Sore",
+          "Saaga",
+          "Sao",
+          "Sãana"
+        ]
+      },
+      {
+        "id": "mo-k2c3-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Watch, pay attention\" in Mooré?",
+        "questionFr": "Comment dit-on « Fais attention » en mooré ?",
+        "correctAnswer": "Gũus",
+        "options": [
+          "São",
+          "Gũus",
+          "Sore",
+          "Yik pĩnd são kẽn-fãoodem"
+        ],
+        "explain": "\"Gũus\" = Watch, pay attention.",
+        "explainFr": "« Gũus » = Fais attention."
+      },
+      {
+        "id": "mo-k2c3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Is better than\" in Mooré?",
+        "questionFr": "Comment dit-on « Vaut mieux que » en mooré ?",
+        "correctAnswer": "São",
+        "options": [
+          "Sore",
+          "Pĩnda",
+          "São",
+          "Gũus"
+        ],
+        "explain": "\"São\" = Is better than.",
+        "explainFr": "« São » = Vaut mieux que."
+      },
+      {
+        "id": "mo-k2c3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Early\" in Mooré?",
+        "questionFr": "Comment dit-on « Tôt » en mooré ?",
+        "correctAnswer": "Pĩnda",
+        "options": [
+          "São",
+          "Sore",
+          "Pĩnda",
+          "Gũus"
+        ],
+        "explain": "\"Pĩnda\" = Early.",
+        "explainFr": "« Pĩnda » = Tôt."
+      },
+      {
+        "id": "mo-k2c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rising early beats rushing\" in Mooré?",
+        "questionFr": "Comment dit-on « Se lever tôt vaut mieux que se précipiter » en mooré ?",
+        "correctAnswer": "Yik pĩnd são kẽn-fãoodem",
+        "options": [
+          "São",
+          "Kẽn-fãoodem",
+          "Gũus",
+          "Yik pĩnd são kẽn-fãoodem"
+        ],
+        "explain": "From the dictionary: when you have a journey, leave early instead of hurrying on the road.",
+        "explainFr": "Du dictionnaire : pour un voyage, pars tôt au lieu de te presser en route."
+      }
+    ]
+  },
+  {
+    "id": "mo-k2c-4",
+    "stageId": "moore-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Gãm rũndã, yol-vɩʋʋgo: today and the empty bag",
+    "titleFr": "Gãm rũndã, yol-vɩʋʋgo : aujourd'hui et le sac vide",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k2c4-q1",
+        "type": "multiple-choice",
+        "question": "The chief: \"Gãm rũndã são gãm beoogo.\" What does it teach?",
+        "questionFr": "Le chef : « Gãm rũndã são gãm beoogo. » Que veut-il apprendre ?",
+        "correctAnswer": "What you have today is worth more than tomorrow's promise",
+        "options": [
+          "What you have today is worth more than tomorrow's promise",
+          "Wait for tomorrow",
+          "Give everything away",
+          "Today is a holiday"
+        ],
+        "correctAnswerFr": "Ce que tu as aujourd'hui vaut plus que la promesse de demain",
+        "optionsFr": [
+          "Ce que tu as aujourd'hui vaut plus que la promesse de demain",
+          "Attends demain",
+          "Donne tout",
+          "Aujourd'hui est un jour de fête"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Gãm rũndã são gãm beoogo."
+        }
+      },
+      {
+        "id": "mo-k2c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Gãm rũndã são gãm beoogo\" mean?",
+        "questionFr": "Que veut dire « Gãm rũndã são gãm beoogo » ?",
+        "correctAnswer": "A hold today beats a hold tomorrow",
+        "options": [
+          "Know",
+          "Wisdom, calm",
+          "A hold today beats a hold tomorrow",
+          "An empty bag does not stand up"
+        ],
+        "correctAnswerFr": "Le tiens d'aujourd'hui vaut mieux que le tiens de demain",
+        "optionsFr": [
+          "Savoir",
+          "Sagesse, calme",
+          "Le tiens d'aujourd'hui vaut mieux que le tiens de demain",
+          "Un sac vide ne tient pas debout"
+        ],
+        "explain": "From the dictionary: what you hold today is worth more than a promise for tomorrow (\"a bird in the hand\").",
+        "explainFr": "Du dictionnaire : un tiens vaut mieux que deux tu l'auras."
+      },
+      {
+        "id": "mo-k2c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Gãm\" mean?",
+        "questionFr": "Que veut dire « Gãm » ?",
+        "correctAnswer": "What you hold",
+        "options": [
+          "A hold today beats a hold tomorrow",
+          "An empty bag does not stand up",
+          "Wisdom, calm",
+          "What you hold"
+        ],
+        "correctAnswerFr": "Ce que tu tiens",
+        "optionsFr": [
+          "Le tiens d'aujourd'hui vaut mieux que le tiens de demain",
+          "Un sac vide ne tient pas debout",
+          "Sagesse, calme",
+          "Ce que tu tiens"
+        ],
+        "explain": "\"Gãm\" = What you hold.",
+        "explainFr": "« Gãm » = Ce que tu tiens."
+      },
+      {
+        "id": "mo-k2c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Yol-vɩʋʋg pa tilgd ye\" mean?",
+        "questionFr": "Que veut dire « Yol-vɩʋʋg pa tilgd ye » ?",
+        "correctAnswer": "An empty bag does not stand up",
+        "options": [
+          "Know",
+          "A hold today beats a hold tomorrow",
+          "Wisdom, calm",
+          "An empty bag does not stand up"
+        ],
+        "correctAnswerFr": "Un sac vide ne tient pas debout",
+        "optionsFr": [
+          "Savoir",
+          "Le tiens d'aujourd'hui vaut mieux que le tiens de demain",
+          "Sagesse, calme",
+          "Un sac vide ne tient pas debout"
+        ],
+        "explain": "From the dictionary: get ready first; without what you need, you cannot hope to succeed.",
+        "explainFr": "Du dictionnaire : prépare-toi d'abord ; sans le nécessaire, on ne peut réussir."
+      },
+      {
+        "id": "mo-k2c4-q5",
+        "type": "multiple-choice",
+        "question": "The chief: \"Yol-vɩʋʋg pa tilgd ye.\" What does it teach?",
+        "questionFr": "Le chef : « Yol-vɩʋʋg pa tilgd ye. » Que veut-il apprendre ?",
+        "correctAnswer": "Get ready before you start",
+        "options": [
+          "Get ready before you start",
+          "Bags are heavy",
+          "Do not buy bags",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Se préparer avant de commencer",
+        "optionsFr": [
+          "Se préparer avant de commencer",
+          "Les sacs sont lourds",
+          "N'achète pas de sacs",
+          "Assieds-toi"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Yol-vɩʋʋg pa tilgd ye."
+        }
+      },
+      {
+        "id": "mo-k2c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Yol-vɩʋʋgo\" mean?",
+        "questionFr": "Que veut dire « Yol-vɩʋʋgo » ?",
+        "correctAnswer": "An empty bag",
+        "options": [
+          "What you hold",
+          "An empty bag",
+          "An empty bag does not stand up",
+          "A hold today beats a hold tomorrow"
+        ],
+        "correctAnswerFr": "Un sac vide",
+        "optionsFr": [
+          "Ce que tu tiens",
+          "Un sac vide",
+          "Un sac vide ne tient pas debout",
+          "Le tiens d'aujourd'hui vaut mieux que le tiens de demain"
+        ],
+        "explain": "\"Yol-vɩʋʋgo\" = An empty bag.",
+        "explainFr": "« Yol-vɩʋʋgo » = Un sac vide."
+      },
+      {
+        "id": "mo-k2c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Bãnge\" mean?",
+        "questionFr": "Que veut dire « Bãnge » ?",
+        "correctAnswer": "Know",
+        "options": [
+          "Wisdom, calm",
+          "An empty bag does not stand up",
+          "Know",
+          "A hold today beats a hold tomorrow"
+        ],
+        "correctAnswerFr": "Savoir",
+        "optionsFr": [
+          "Sagesse, calme",
+          "Un sac vide ne tient pas debout",
+          "Savoir",
+          "Le tiens d'aujourd'hui vaut mieux que le tiens de demain"
+        ],
+        "explain": "\"Bãnge\" = Know.",
+        "explainFr": "« Bãnge » = Savoir."
+      },
+      {
+        "id": "mo-k2c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Sũ-maasga\" mean?",
+        "questionFr": "Que veut dire « Sũ-maasga » ?",
+        "correctAnswer": "Wisdom, calm",
+        "options": [
+          "Wisdom, calm",
+          "An empty bag",
+          "Know",
+          "What you hold"
+        ],
+        "correctAnswerFr": "Sagesse, calme",
+        "optionsFr": [
+          "Sagesse, calme",
+          "Un sac vide",
+          "Savoir",
+          "Ce que tu tiens"
+        ],
+        "explain": "\"Sũ-maasga\" = Wisdom, calm.",
+        "explainFr": "« Sũ-maasga » = Sagesse, calme."
+      },
+      {
+        "id": "mo-k2c4-q9",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Saagã watame! Rɩk gũndgu.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Saagã watame! Rɩk gũndgu. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "The rain is coming: help Rasmata with her basket.",
+        "explainFr": "La pluie arrive : aide Rasmata avec son panier.",
+        "act": {
+          "scene": "obi",
+          "line": "Saagã watame! Rɩk gũndgu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k2c4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"An empty bag does not stand up\" in Mooré?",
+        "questionFr": "Comment dit-on « Un sac vide ne tient pas debout » en mooré ?",
+        "correctAnswer": "Yol-vɩʋʋg pa tilgd ye",
+        "options": [
+          "Bãnge",
+          "Gãm",
+          "Gãm rũndã são gãm beoogo",
+          "Yol-vɩʋʋg pa tilgd ye"
+        ],
+        "explain": "From the dictionary: get ready first; without what you need, you cannot hope to succeed.",
+        "explainFr": "Du dictionnaire : prépare-toi d'abord ; sans le nécessaire, on ne peut réussir."
+      },
+      {
+        "id": "mo-k2c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Know\" in Mooré?",
+        "questionFr": "Comment dit-on « Savoir » en mooré ?",
+        "correctAnswer": "Bãnge",
+        "options": [
+          "Sũ-maasga",
+          "Bãnge",
+          "Yol-vɩʋʋgo",
+          "Gãm"
+        ],
+        "explain": "\"Bãnge\" = Know.",
+        "explainFr": "« Bãnge » = Savoir."
+      },
+      {
+        "id": "mo-k2c4-q12",
+        "type": "multiple-choice",
+        "question": "Noaga wants to go to school with no pen and no book. Which proverb fits?",
+        "questionFr": "Noaga veut aller à l'école sans stylo ni cahier. Quel proverbe convient ?",
+        "correctAnswer": "Yol-vɩʋʋg pa tilgd ye",
+        "options": [
+          "Yol-vɩʋʋg pa tilgd ye",
+          "Yik pĩnd são kẽn-fãoodem",
+          "Gãm rũndã são gãm beoogo",
+          "Sõng-taabã yĩng yɩt tɩ vɩɩmã yaa noogo"
+        ]
+      },
+      {
+        "id": "mo-k2c4-q13",
+        "type": "type-answer",
+        "question": "Type \"What you hold\" in Mooré",
+        "questionFr": "Écris « Ce que tu tiens » en mooré",
+        "correctAnswer": "Gãm",
+        "explain": "\"Gãm\" = What you hold.",
+        "explainFr": "« Gãm » = Ce que tu tiens."
+      },
+      {
+        "id": "mo-k2c4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"What you hold\" in Mooré?",
+        "questionFr": "Comment dit-on « Ce que tu tiens » en mooré ?",
+        "correctAnswer": "Gãm",
+        "options": [
+          "Yol-vɩʋʋg pa tilgd ye",
+          "Yol-vɩʋʋgo",
+          "Gãm",
+          "Sũ-maasga"
+        ],
+        "explain": "\"Gãm\" = What you hold.",
+        "explainFr": "« Gãm » = Ce que tu tiens."
+      },
+      {
+        "id": "mo-k2c4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"An empty bag\" in Mooré?",
+        "questionFr": "Comment dit-on « Un sac vide » en mooré ?",
+        "correctAnswer": "Yol-vɩʋʋgo",
+        "options": [
+          "Bãnge",
+          "Yol-vɩʋʋg pa tilgd ye",
+          "Yol-vɩʋʋgo",
+          "Sũ-maasga"
+        ],
+        "explain": "\"Yol-vɩʋʋgo\" = An empty bag.",
+        "explainFr": "« Yol-vɩʋʋgo » = Un sac vide."
+      },
+      {
+        "id": "mo-k2c4-q16",
+        "type": "multiple-choice",
+        "question": "A trader offers you 100 francs now or \"maybe 200 tomorrow\". Which proverb fits?",
+        "questionFr": "Un marchand t'offre 100 francs maintenant ou « peut-être 200 demain ». Quel proverbe convient ?",
+        "correctAnswer": "Gãm rũndã são gãm beoogo",
+        "options": [
+          "Gãm rũndã são gãm beoogo",
+          "Yol-vɩʋʋg pa tilgd ye",
+          "Yik pĩnd são kẽn-fãoodem",
+          "Sõng-taabã yĩng yɩt tɩ vɩɩmã yaa noogo"
+        ]
+      },
+      {
+        "id": "mo-k2c4-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"A hold today beats a hold tomorrow\" in Mooré?",
+        "questionFr": "Comment dit-on « Le tiens d'aujourd'hui vaut mieux que le tiens de demain » en mooré ?",
+        "correctAnswer": "Gãm rũndã são gãm beoogo",
+        "options": [
+          "Gãm rũndã são gãm beoogo",
+          "Yol-vɩʋʋg pa tilgd ye",
+          "Yol-vɩʋʋgo",
+          "Sũ-maasga"
+        ],
+        "explain": "From the dictionary: what you hold today is worth more than a promise for tomorrow (\"a bird in the hand\").",
+        "explainFr": "Du dictionnaire : un tiens vaut mieux que deux tu l'auras."
+      },
+      {
+        "id": "mo-k2c4-q18",
+        "type": "type-answer",
+        "question": "Type \"An empty bag\" in Mooré",
+        "questionFr": "Écris « Un sac vide » en mooré",
+        "correctAnswer": "Yol-vɩʋʋgo",
+        "explain": "\"Yol-vɩʋʋgo\" = An empty bag.",
+        "explainFr": "« Yol-vɩʋʋgo » = Un sac vide."
+      },
+      {
+        "id": "mo-k2c4-q19",
+        "type": "type-answer",
+        "question": "Type \"Know\" in Mooré",
+        "questionFr": "Écris « Savoir » en mooré",
+        "correctAnswer": "Bãnge",
+        "explain": "\"Bãnge\" = Know.",
+        "explainFr": "« Bãnge » = Savoir."
+      },
+      {
+        "id": "mo-k2c4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wisdom, calm\" in Mooré?",
+        "questionFr": "Comment dit-on « Sagesse, calme » en mooré ?",
+        "correctAnswer": "Sũ-maasga",
+        "options": [
+          "Bãnge",
+          "Sũ-maasga",
+          "Yol-vɩʋʋgo",
+          "Gãm"
+        ],
+        "explain": "\"Sũ-maasga\" = Wisdom, calm.",
+        "explainFr": "« Sũ-maasga » = Sagesse, calme."
+      }
+    ]
+  },
+  {
+    "id": "mo-k2c-5",
+    "stageId": "moore-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the proverbs chest",
+    "titleFr": "Révision : le coffre des proverbes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k2c5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Words\" in Mooré?",
+        "questionFr": "Comment dit-on « Paroles » en mooré ?",
+        "correctAnswer": "Goama",
+        "options": [
+          "Goama",
+          "Yaab-rãmba",
+          "Yel-bũndi",
+          "Kelg"
+        ],
+        "explain": "\"Goama\" = Words.",
+        "explainFr": "« Goama » = Paroles."
+      },
+      {
+        "id": "mo-k2c5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Sore\" mean?",
+        "questionFr": "Que veut dire « Sore » ?",
+        "correctAnswer": "Road, way",
+        "options": [
+          "Rising early beats rushing",
+          "Road, way",
+          "Is better than",
+          "Watch, pay attention"
+        ],
+        "correctAnswerFr": "Route, chemin",
+        "optionsFr": [
+          "Se lever tôt vaut mieux que se précipiter",
+          "Route, chemin",
+          "Vaut mieux que",
+          "Fais attention"
+        ],
+        "explain": "\"Sore\" = Road, way.",
+        "explainFr": "« Sore » = Route, chemin."
+      },
+      {
+        "id": "mo-k2c5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sweet, pleasant\" in Mooré?",
+        "questionFr": "Comment dit-on « Agréable, doux » en mooré ?",
+        "correctAnswer": "Noogo",
+        "options": [
+          "Sõng-taabã yĩng yɩt tɩ vɩɩmã yaa noogo",
+          "Wa lɩɩs-m",
+          "Noogo",
+          "Tʋʋmde"
+        ],
+        "explain": "\"Noogo\" = Sweet, pleasant.",
+        "explainFr": "« Noogo » = Agréable, doux."
+      },
+      {
+        "id": "mo-k2c5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rushing, haste\" in Mooré?",
+        "questionFr": "Comment dit-on « La précipitation » en mooré ?",
+        "correctAnswer": "Kẽn-fãoodem",
+        "options": [
+          "Gũus",
+          "Yik pĩnd são kẽn-fãoodem",
+          "Kẽn-fãoodem",
+          "Sore"
+        ],
+        "explain": "\"Kẽn-fãoodem\" = Rushing, haste.",
+        "explainFr": "« Kẽn-fãoodem » = La précipitation."
+      },
+      {
+        "id": "mo-k2c5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"A hold today beats a hold tomorrow\" in Mooré?",
+        "questionFr": "Comment dit-on « Le tiens d'aujourd'hui vaut mieux que le tiens de demain » en mooré ?",
+        "correctAnswer": "Gãm rũndã são gãm beoogo",
+        "options": [
+          "Gãm rũndã são gãm beoogo",
+          "Yol-vɩʋʋg pa tilgd ye",
+          "Yol-vɩʋʋgo",
+          "Sũ-maasga"
+        ],
+        "explain": "From the dictionary: what you hold today is worth more than a promise for tomorrow (\"a bird in the hand\").",
+        "explainFr": "Du dictionnaire : un tiens vaut mieux que deux tu l'auras."
+      },
+      {
+        "id": "mo-k2c5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wisdom, calm\" in Mooré?",
+        "questionFr": "Comment dit-on « Sagesse, calme » en mooré ?",
+        "correctAnswer": "Sũ-maasga",
+        "options": [
+          "Sũ-maasga",
+          "Yel-bũndi",
+          "Goama",
+          "Kãsma"
+        ],
+        "explain": "\"Sũ-maasga\" = a cool heart: calm and wisdom.",
+        "explainFr": "« Sũ-maasga » = un cœur frais : le calme et la sagesse."
+      },
+      {
+        "id": "mo-k2c5-q7",
+        "type": "multiple-choice",
+        "question": "Show Noaga the way. Tap the road.",
+        "questionFr": "Montre le chemin à Noaga. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Watch yourself and go straight.",
+        "explainFr": "Fais attention à toi et va tout droit.",
+        "place": {
+          "kind": "road",
+          "line": "Gũus f menga! Kẽng susi."
+        }
+      },
+      {
+        "id": "mo-k2c5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kãsma\" mean?",
+        "questionFr": "Que veut dire « Kãsma » ?",
+        "correctAnswer": "Elder, senior",
+        "options": [
+          "The ancestors",
+          "Words",
+          "Wisdom, calm",
+          "Elder, senior"
+        ],
+        "correctAnswerFr": "Ancien, aîné",
+        "optionsFr": [
+          "Les ancêtres",
+          "Paroles",
+          "Sagesse, calme",
+          "Ancien, aîné"
+        ],
+        "explain": "\"Kãsma\" = Elder, senior.",
+        "explainFr": "« Kãsma » = Ancien, aîné."
+      },
+      {
+        "id": "mo-k2c5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Pĩnda\" mean?",
+        "questionFr": "Que veut dire « Pĩnda » ?",
+        "correctAnswer": "Early",
+        "options": [
+          "Rising early beats rushing",
+          "Early",
+          "Rushing, haste",
+          "Is better than"
+        ],
+        "correctAnswerFr": "Tôt",
+        "optionsFr": [
+          "Se lever tôt vaut mieux que se précipiter",
+          "Tôt",
+          "La précipitation",
+          "Vaut mieux que"
+        ],
+        "explain": "\"Pĩnda\" = Early.",
+        "explainFr": "« Pĩnda » = Tôt."
+      },
+      {
+        "id": "mo-k2c5-q10",
+        "type": "multiple-choice",
+        "question": "Do what Yaaba Kulga says: \"Zĩnd, kelg yel-bũndi.\"",
+        "questionFr": "Fais ce que dit Yaaba Kulga : « Zĩnd, kelg yel-bũndi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "\"Zĩnd, kelg\" = sit and listen.",
+        "explainFr": "« Zĩnd, kelg » = assieds-toi et écoute.",
+        "act": {
+          "scene": "obi",
+          "line": "Zĩnd, kelg yel-bũndi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "mo-k2c5-q11",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Wa lɩɩs-m. Rɩk gũndgu.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Wa lɩɩs-m. Rɩk gũndgu. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Wa lɩɩs-m\" = come and help me.",
+        "explainFr": "« Wa lɩɩs-m » = viens m'aider.",
+        "act": {
+          "scene": "obi",
+          "line": "Wa lɩɩs-m. Rɩk gũndgu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k2c5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Is better than\" in Mooré?",
+        "questionFr": "Comment dit-on « Vaut mieux que » en mooré ?",
+        "correctAnswer": "São",
+        "options": [
+          "Sore",
+          "Pĩnda",
+          "São",
+          "Gũus"
+        ],
+        "explain": "\"São\" = Is better than.",
+        "explainFr": "« São » = Vaut mieux que."
+      },
+      {
+        "id": "mo-k2c5-q13",
+        "type": "multiple-choice",
+        "question": "A trader offers you 100 francs now or \"maybe 200 tomorrow\". Which proverb fits?",
+        "questionFr": "Un marchand t'offre 100 francs maintenant ou « peut-être 200 demain ». Quel proverbe convient ?",
+        "correctAnswer": "Gãm rũndã são gãm beoogo",
+        "options": [
+          "Gãm rũndã são gãm beoogo",
+          "Yol-vɩʋʋg pa tilgd ye",
+          "Yik pĩnd são kẽn-fãoodem",
+          "Sõng-taabã yĩng yɩt tɩ vɩɩmã yaa noogo"
+        ]
+      },
+      {
+        "id": "mo-k2c5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Helping each other\" in Mooré?",
+        "questionFr": "Comment dit-on « L'entraide » en mooré ?",
+        "correctAnswer": "Sõng-taaba",
+        "options": [
+          "Noogo",
+          "Sõng-taaba",
+          "Sõng-taabã yĩng yɩt tɩ vɩɩmã yaa noogo",
+          "Vɩɩm"
+        ],
+        "explain": "\"Sõng\" = help, \"taaba\" = each other.",
+        "explainFr": "« Sõng » = aider, « taaba » = les uns les autres."
+      },
+      {
+        "id": "mo-k2c5-q15",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Saagã watame! Rɩk gũndgu.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Saagã watame! Rɩk gũndgu. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "The rain is coming: help Rasmata with her basket.",
+        "explainFr": "La pluie arrive : aide Rasmata avec son panier.",
+        "act": {
+          "scene": "obi",
+          "line": "Saagã watame! Rɩk gũndgu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k2c5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"An empty bag does not stand up\" in Mooré?",
+        "questionFr": "Comment dit-on « Un sac vide ne tient pas debout » en mooré ?",
+        "correctAnswer": "Yol-vɩʋʋg pa tilgd ye",
+        "options": [
+          "Bãnge",
+          "Gãm",
+          "Gãm rũndã são gãm beoogo",
+          "Yol-vɩʋʋg pa tilgd ye"
+        ],
+        "explain": "From the dictionary: get ready first; without what you need, you cannot hope to succeed.",
+        "explainFr": "Du dictionnaire : prépare-toi d'abord ; sans le nécessaire, on ne peut réussir."
+      },
+      {
+        "id": "mo-k2c5-q17",
+        "type": "multiple-choice",
+        "question": "In the proverb, what does \"vɩɩm\" mean?",
+        "questionFr": "Dans le proverbe, que veut dire « vɩɩm » ?",
+        "correctAnswer": "Life",
+        "options": [
+          "Life",
+          "Work",
+          "Water",
+          "Help"
+        ],
+        "correctAnswerFr": "La vie",
+        "optionsFr": [
+          "La vie",
+          "Le travail",
+          "L'eau",
+          "L'aide"
+        ]
+      },
+      {
+        "id": "mo-k2c5-q18",
+        "type": "multiple-choice",
+        "question": "Which word means \"listen\"?",
+        "questionFr": "Quel mot veut dire « écoute » ?",
+        "correctAnswer": "Kelg",
+        "options": [
+          "Kelg",
+          "Kẽng",
+          "Kẽ",
+          "Kiis"
+        ]
+      },
+      {
+        "id": "mo-k2c5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Gãm\" mean?",
+        "questionFr": "Que veut dire « Gãm » ?",
+        "correctAnswer": "What you hold",
+        "options": [
+          "A hold today beats a hold tomorrow",
+          "An empty bag does not stand up",
+          "Wisdom, calm",
+          "What you hold"
+        ],
+        "correctAnswerFr": "Ce que tu tiens",
+        "optionsFr": [
+          "Le tiens d'aujourd'hui vaut mieux que le tiens de demain",
+          "Un sac vide ne tient pas debout",
+          "Sagesse, calme",
+          "Ce que tu tiens"
+        ],
+        "explain": "\"Gãm\" = What you hold.",
+        "explainFr": "« Gãm » = Ce que tu tiens."
+      },
+      {
+        "id": "mo-k2c5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Sõng-taabã yĩng yɩt tɩ vɩɩmã yaa noogo\" mean?",
+        "questionFr": "Que veut dire « Sõng-taabã yĩng yɩt tɩ vɩɩmã yaa noogo » ?",
+        "correctAnswer": "Helping each other makes life pleasant",
+        "options": [
+          "Work",
+          "Helping each other makes life pleasant",
+          "Come and help me",
+          "Sweet, pleasant"
+        ],
+        "correctAnswerFr": "L'entraide rend la vie agréable",
+        "optionsFr": [
+          "Travail",
+          "L'entraide rend la vie agréable",
+          "Viens m'aider",
+          "Agréable, doux"
+        ],
+        "explain": "The dictionary's own example: helping one another is what makes life sweet.",
+        "explainFr": "L'exemple du dictionnaire : c'est l'entraide qui rend la vie douce."
+      }
+    ]
+  },
+  {
+    "id": "mo-k2c-6",
+    "stageId": "moore-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "An evening of proverbs",
+    "titleFr": "Une soirée de proverbes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k2c6-q1",
+        "type": "multiple-choice",
+        "question": "Evening under the tree. The chief says \"Kelg.\" What do you do?",
+        "questionFr": "Le soir sous l'arbre. Le chef dit « Kelg. » Que fais-tu ?",
+        "correctAnswer": "Listen",
+        "options": [
+          "Listen",
+          "Leave",
+          "Sing",
+          "Sleep"
+        ],
+        "correctAnswerFr": "Écouter",
+        "optionsFr": [
+          "Écouter",
+          "Partir",
+          "Chanter",
+          "Dormir"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Kelg."
+        }
+      },
+      {
+        "id": "mo-k2c6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"The ancestors\" in Mooré?",
+        "questionFr": "Comment dit-on « Les ancêtres » en mooré ?",
+        "correctAnswer": "Yaab-rãmba",
+        "options": [
+          "Yaab-rãmba",
+          "Goama",
+          "Kelg",
+          "Yel-bũndi"
+        ],
+        "explain": "\"Yaaba\" = grandparent; \"yaab-rãmba\" = the grandparents, the ancestors.",
+        "explainFr": "« Yaaba » = grand-parent ; « yaab-rãmba » = les ancêtres."
+      },
+      {
+        "id": "mo-k2c6-q3",
+        "type": "multiple-choice",
+        "question": "In the proverb, what does \"são\" mean?",
+        "questionFr": "Dans le proverbe, que veut dire « são » ?",
+        "correctAnswer": "Is better than",
+        "options": [
+          "Is better than",
+          "Is the same as",
+          "Is not",
+          "Comes after"
+        ],
+        "correctAnswerFr": "Vaut mieux que",
+        "optionsFr": [
+          "Vaut mieux que",
+          "Est pareil que",
+          "N'est pas",
+          "Vient après"
+        ]
+      },
+      {
+        "id": "mo-k2c6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Yaaba Kulga says: \"Zĩnd, kelg.\"",
+        "questionFr": "Fais ce que dit Yaaba Kulga : « Zĩnd, kelg. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit and listen.",
+        "explainFr": "Assieds-toi et écoute.",
+        "act": {
+          "scene": "obi",
+          "line": "Zĩnd, kelg.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "mo-k2c6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"What you hold\" in Mooré?",
+        "questionFr": "Comment dit-on « Ce que tu tiens » en mooré ?",
+        "correctAnswer": "Gãm",
+        "options": [
+          "Yol-vɩʋʋg pa tilgd ye",
+          "Yol-vɩʋʋgo",
+          "Gãm",
+          "Sũ-maasga"
+        ],
+        "explain": "\"Gãm\" = What you hold.",
+        "explainFr": "« Gãm » = Ce que tu tiens."
+      },
+      {
+        "id": "mo-k2c6-q6",
+        "type": "type-answer",
+        "question": "Type \"What you hold\" in Mooré",
+        "questionFr": "Écris « Ce que tu tiens » en mooré",
+        "correctAnswer": "Gãm",
+        "explain": "\"Gãm\" = What you hold.",
+        "explainFr": "« Gãm » = Ce que tu tiens."
+      },
+      {
+        "id": "mo-k2c6-q7",
+        "type": "multiple-choice",
+        "question": "Rasmata needs help with the millet. What does she say?",
+        "questionFr": "Rasmata a besoin d'aide avec le mil. Que dit-elle ?",
+        "correctAnswer": "Wa lɩɩs-m",
+        "options": [
+          "Wa lɩɩs-m",
+          "Kelg",
+          "Gũus",
+          "Yel ka be"
+        ]
+      },
+      {
+        "id": "mo-k2c6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Sũ-maasga\" mean?",
+        "questionFr": "Que veut dire « Sũ-maasga » ?",
+        "correctAnswer": "Wisdom, calm",
+        "options": [
+          "The ancestors",
+          "Listen",
+          "A proverb, saying",
+          "Wisdom, calm"
+        ],
+        "correctAnswerFr": "Sagesse, calme",
+        "optionsFr": [
+          "Les ancêtres",
+          "Écoute",
+          "Un proverbe",
+          "Sagesse, calme"
+        ],
+        "explain": "\"Sũ-maasga\" = a cool heart: calm and wisdom.",
+        "explainFr": "« Sũ-maasga » = un cœur frais : le calme et la sagesse."
+      },
+      {
+        "id": "mo-k2c6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Watch, pay attention\" in Mooré?",
+        "questionFr": "Comment dit-on « Fais attention » en mooré ?",
+        "correctAnswer": "Gũus",
+        "options": [
+          "São",
+          "Gũus",
+          "Sore",
+          "Yik pĩnd são kẽn-fãoodem"
+        ],
+        "explain": "\"Gũus\" = Watch, pay attention.",
+        "explainFr": "« Gũus » = Fais attention."
+      },
+      {
+        "id": "mo-k2c6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Yaaba Kulga says: \"Kõ-m koom tɩ m yũ.\"",
+        "questionFr": "Fais ce que dit Yaaba Kulga : « Kõ-m koom tɩ m yũ. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Talking makes the chief thirsty.",
+        "explainFr": "Parler donne soif au chef.",
+        "act": {
+          "scene": "obi",
+          "line": "Kõ-m koom tɩ m yũ.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "mo-k2c6-q11",
+        "type": "multiple-choice",
+        "question": "Which word means \"listen\"?",
+        "questionFr": "Quel mot veut dire « écoute » ?",
+        "correctAnswer": "Kelg",
+        "options": [
+          "Kelg",
+          "Kẽng",
+          "Kẽ",
+          "Kiis"
+        ]
+      },
+      {
+        "id": "mo-k2c6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"A proverb, saying\" in Mooré?",
+        "questionFr": "Comment dit-on « Un proverbe » en mooré ?",
+        "correctAnswer": "Yel-bũndi",
+        "options": [
+          "Sũ-maasga",
+          "Kãsma",
+          "Goama",
+          "Yel-bũndi"
+        ],
+        "explain": "\"Yel-bũndi\" = a proverb (plural yel-bũna); \"sɩɩlga\" = a proverb or a riddle.",
+        "explainFr": "« Yel-bũndi » = un proverbe (pluriel yel-bũna) ; « sɩɩlga » = un proverbe ou une devinette."
+      },
+      {
+        "id": "mo-k2c6-q13",
+        "type": "multiple-choice",
+        "question": "Noaga rushes off late. What does the chief tell him?",
+        "questionFr": "Noaga part en courant, en retard. Que lui dit le chef ?",
+        "correctAnswer": "Yik pĩnd são kẽn-fãoodem",
+        "options": [
+          "Yik pĩnd são kẽn-fãoodem",
+          "Gãm rũndã são gãm beoogo",
+          "Yel ka be",
+          "Ne y waoongo"
+        ]
+      },
+      {
+        "id": "mo-k2c6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Yik pĩnd são kẽn-fãoodem\" mean?",
+        "questionFr": "Que veut dire « Yik pĩnd são kẽn-fãoodem » ?",
+        "correctAnswer": "Rising early beats rushing",
+        "options": [
+          "Road, way",
+          "Early",
+          "Rising early beats rushing",
+          "Watch, pay attention"
+        ],
+        "correctAnswerFr": "Se lever tôt vaut mieux que se précipiter",
+        "optionsFr": [
+          "Route, chemin",
+          "Tôt",
+          "Se lever tôt vaut mieux que se précipiter",
+          "Fais attention"
+        ],
+        "explain": "From the dictionary: when you have a journey, leave early instead of hurrying on the road.",
+        "explainFr": "Du dictionnaire : pour un voyage, pars tôt au lieu de te presser en route."
+      },
+      {
+        "id": "mo-k2c6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Yol-vɩʋʋg pa tilgd ye\" mean?",
+        "questionFr": "Que veut dire « Yol-vɩʋʋg pa tilgd ye » ?",
+        "correctAnswer": "An empty bag does not stand up",
+        "options": [
+          "Know",
+          "A hold today beats a hold tomorrow",
+          "Wisdom, calm",
+          "An empty bag does not stand up"
+        ],
+        "correctAnswerFr": "Un sac vide ne tient pas debout",
+        "optionsFr": [
+          "Savoir",
+          "Le tiens d'aujourd'hui vaut mieux que le tiens de demain",
+          "Sagesse, calme",
+          "Un sac vide ne tient pas debout"
+        ],
+        "explain": "From the dictionary: get ready first; without what you need, you cannot hope to succeed.",
+        "explainFr": "Du dictionnaire : prépare-toi d'abord ; sans le nécessaire, on ne peut réussir."
+      },
+      {
+        "id": "mo-k2c6-q16",
+        "type": "multiple-choice",
+        "question": "\"Yel-bũna yaa yaab-rãmbã goama.\" What does the chief say?",
+        "questionFr": "« Yel-bũna yaa yaab-rãmbã goama. » Que dit le chef ?",
+        "correctAnswer": "Proverbs are the words of the ancestors",
+        "options": [
+          "Proverbs are the words of the ancestors",
+          "Proverbs are for children",
+          "Proverbs are songs",
+          "Proverbs are new"
+        ],
+        "correctAnswerFr": "Les proverbes sont les paroles des ancêtres",
+        "optionsFr": [
+          "Les proverbes sont les paroles des ancêtres",
+          "Les proverbes sont pour les enfants",
+          "Les proverbes sont des chansons",
+          "Les proverbes sont nouveaux"
+        ]
+      },
+      {
+        "id": "mo-k2c6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wisdom, calm\" in Mooré?",
+        "questionFr": "Comment dit-on « Sagesse, calme » en mooré ?",
+        "correctAnswer": "Sũ-maasga",
+        "options": [
+          "Bãnge",
+          "Sũ-maasga",
+          "Yol-vɩʋʋgo",
+          "Gãm"
+        ],
+        "explain": "\"Sũ-maasga\" = Wisdom, calm.",
+        "explainFr": "« Sũ-maasga » = Sagesse, calme."
+      },
+      {
+        "id": "mo-k2c6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Kãsma\" mean?",
+        "questionFr": "Que veut dire « Kãsma » ?",
+        "correctAnswer": "Elder, senior",
+        "options": [
+          "The ancestors",
+          "Words",
+          "Wisdom, calm",
+          "Elder, senior"
+        ],
+        "correctAnswerFr": "Ancien, aîné",
+        "optionsFr": [
+          "Les ancêtres",
+          "Paroles",
+          "Sagesse, calme",
+          "Ancien, aîné"
+        ],
+        "explain": "\"Kãsma\" = Elder, senior.",
+        "explainFr": "« Kãsma » = Ancien, aîné."
+      },
+      {
+        "id": "mo-k2c6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come and help me\" in Mooré?",
+        "questionFr": "Comment dit-on « Viens m'aider » en mooré ?",
+        "correctAnswer": "Wa lɩɩs-m",
+        "options": [
+          "Wa lɩɩs-m",
+          "Noogo",
+          "Sõng-taabã yĩng yɩt tɩ vɩɩmã yaa noogo",
+          "Tʋʋmde"
+        ],
+        "explain": "\"Lɩɩse\" = help.",
+        "explainFr": "« Lɩɩse » = aider."
+      },
+      {
+        "id": "mo-k2c6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Life\" in Mooré?",
+        "questionFr": "Comment dit-on « La vie » en mooré ?",
+        "correctAnswer": "Vɩɩm",
+        "options": [
+          "Sõng-taaba",
+          "Noogo",
+          "Vɩɩm",
+          "Sõng-taabã yĩng yɩt tɩ vɩɩmã yaa noogo"
+        ],
+        "explain": "\"Vɩɩm\" = Life.",
+        "explainFr": "« Vɩɩm » = La vie."
+      }
+    ]
+  },
+  {
+    "id": "mo-k2c-7",
+    "stageId": "moore-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The chief's proverbs test",
+    "titleFr": "L'épreuve des proverbes du chef",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k2c7-q1",
+        "type": "multiple-choice",
+        "question": "The proverbs test. Finish the proverb: \"Yik pĩnd são …\"",
+        "questionFr": "L'épreuve des proverbes. Termine le proverbe : « Yik pĩnd são … »",
+        "correctAnswer": "kẽn-fãoodem",
+        "options": [
+          "kẽn-fãoodem",
+          "gãm beoogo",
+          "vɩɩmã",
+          "tilgd ye"
+        ],
+        "explain": "\"Yik pĩnd são kẽn-fãoodem\" = rising early beats rushing.",
+        "explainFr": "« Yik pĩnd são kẽn-fãoodem » = se lever tôt vaut mieux que se précipiter.",
+        "talk": {
+          "who": "elder",
+          "line": "Yik pĩnd são …"
+        }
+      },
+      {
+        "id": "mo-k2c7-m1",
+        "type": "type-answer",
+        "question": "Type \"Elder, senior\" in Mooré",
+        "questionFr": "Écris « Ancien, aîné » en mooré",
+        "correctAnswer": "Kãsma",
+        "explain": "\"Kãsma\" = Elder, senior.",
+        "explainFr": "« Kãsma » = Ancien, aîné."
+      },
+      {
+        "id": "mo-k2c7-m2",
+        "type": "multiple-choice",
+        "question": "In the proverb, what does \"vɩɩm\" mean?",
+        "questionFr": "Dans le proverbe, que veut dire « vɩɩm » ?",
+        "correctAnswer": "Life",
+        "options": [
+          "Life",
+          "Work",
+          "Water",
+          "Help"
+        ],
+        "correctAnswerFr": "La vie",
+        "optionsFr": [
+          "La vie",
+          "Le travail",
+          "L'eau",
+          "L'aide"
+        ]
+      },
+      {
+        "id": "mo-k2c7-m3",
+        "type": "type-answer",
+        "question": "Type \"A proverb, saying\" in Mooré",
+        "questionFr": "Écris « Un proverbe » en mooré",
+        "correctAnswer": "Yel-bũndi",
+        "explain": "\"Yel-bũndi\" = a proverb (plural yel-bũna); \"sɩɩlga\" = a proverb or a riddle.",
+        "explainFr": "« Yel-bũndi » = un proverbe (pluriel yel-bũna) ; « sɩɩlga » = un proverbe ou une devinette."
+      },
+      {
+        "id": "mo-k2c7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Life\" in Mooré?",
+        "questionFr": "Comment dit-on « La vie » en mooré ?",
+        "correctAnswer": "Vɩɩm",
+        "options": [
+          "Sõng-taaba",
+          "Noogo",
+          "Vɩɩm",
+          "Sõng-taabã yĩng yɩt tɩ vɩɩmã yaa noogo"
+        ],
+        "explain": "\"Vɩɩm\" = Life.",
+        "explainFr": "« Vɩɩm » = La vie."
+      },
+      {
+        "id": "mo-k2c7-m5",
+        "type": "multiple-choice",
+        "question": "Noaga has a long trip tomorrow. Which proverb do you tell him?",
+        "questionFr": "Noaga a un long voyage demain. Quel proverbe lui dis-tu ?",
+        "correctAnswer": "Yik pĩnd são kẽn-fãoodem",
+        "options": [
+          "Yik pĩnd são kẽn-fãoodem",
+          "Sõng-taabã yĩng yɩt tɩ vɩɩmã yaa noogo",
+          "Gãm rũndã são gãm beoogo",
+          "Yol-vɩʋʋg pa tilgd ye"
+        ]
+      },
+      {
+        "id": "mo-k2c7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"São\" mean?",
+        "questionFr": "Que veut dire « São » ?",
+        "correctAnswer": "Is better than",
+        "options": [
+          "Rising early beats rushing",
+          "Is better than",
+          "Road, way",
+          "Watch, pay attention"
+        ],
+        "correctAnswerFr": "Vaut mieux que",
+        "optionsFr": [
+          "Se lever tôt vaut mieux que se précipiter",
+          "Vaut mieux que",
+          "Route, chemin",
+          "Fais attention"
+        ],
+        "explain": "\"São\" = Is better than.",
+        "explainFr": "« São » = Vaut mieux que."
+      },
+      {
+        "id": "mo-k2c7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Yol-vɩʋʋgo\" mean?",
+        "questionFr": "Que veut dire « Yol-vɩʋʋgo » ?",
+        "correctAnswer": "An empty bag",
+        "options": [
+          "What you hold",
+          "An empty bag",
+          "An empty bag does not stand up",
+          "A hold today beats a hold tomorrow"
+        ],
+        "correctAnswerFr": "Un sac vide",
+        "optionsFr": [
+          "Ce que tu tiens",
+          "Un sac vide",
+          "Un sac vide ne tient pas debout",
+          "Le tiens d'aujourd'hui vaut mieux que le tiens de demain"
+        ],
+        "explain": "\"Yol-vɩʋʋgo\" = An empty bag.",
+        "explainFr": "« Yol-vɩʋʋgo » = Un sac vide."
+      },
+      {
+        "id": "mo-k2c7-m8",
+        "type": "type-answer",
+        "question": "Type \"An empty bag\" in Mooré",
+        "questionFr": "Écris « Un sac vide » en mooré",
+        "correctAnswer": "Yol-vɩʋʋgo",
+        "explain": "\"Yol-vɩʋʋgo\" = An empty bag.",
+        "explainFr": "« Yol-vɩʋʋgo » = Un sac vide."
+      },
+      {
+        "id": "mo-k2c7-m9",
+        "type": "multiple-choice",
+        "question": "Do what Yaaba Kulga says: \"Kõ-m koom tɩ m yũ.\"",
+        "questionFr": "Fais ce que dit Yaaba Kulga : « Kõ-m koom tɩ m yũ. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Talking makes the chief thirsty.",
+        "explainFr": "Parler donne soif au chef.",
+        "act": {
+          "scene": "obi",
+          "line": "Kõ-m koom tɩ m yũ.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "mo-k2c7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Is better than\" in Mooré?",
+        "questionFr": "Comment dit-on « Vaut mieux que » en mooré ?",
+        "correctAnswer": "São",
+        "options": [
+          "Sore",
+          "Pĩnda",
+          "São",
+          "Gũus"
+        ],
+        "explain": "\"São\" = Is better than.",
+        "explainFr": "« São » = Vaut mieux que."
+      },
+      {
+        "id": "mo-k2c7-m11",
+        "type": "type-answer",
+        "question": "Type \"Sweet, pleasant\" in Mooré",
+        "questionFr": "Écris « Agréable, doux » en mooré",
+        "correctAnswer": "Noogo",
+        "explain": "\"Noogo\" = Sweet, pleasant.",
+        "explainFr": "« Noogo » = Agréable, doux."
+      },
+      {
+        "id": "mo-k2c7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Yol-vɩʋʋg pa tilgd ye\" mean?",
+        "questionFr": "Que veut dire « Yol-vɩʋʋg pa tilgd ye » ?",
+        "correctAnswer": "An empty bag does not stand up",
+        "options": [
+          "Know",
+          "A hold today beats a hold tomorrow",
+          "Wisdom, calm",
+          "An empty bag does not stand up"
+        ],
+        "correctAnswerFr": "Un sac vide ne tient pas debout",
+        "optionsFr": [
+          "Savoir",
+          "Le tiens d'aujourd'hui vaut mieux que le tiens de demain",
+          "Sagesse, calme",
+          "Un sac vide ne tient pas debout"
+        ],
+        "explain": "From the dictionary: get ready first; without what you need, you cannot hope to succeed.",
+        "explainFr": "Du dictionnaire : prépare-toi d'abord ; sans le nécessaire, on ne peut réussir."
+      },
+      {
+        "id": "mo-k2c7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Road, way\" in Mooré?",
+        "questionFr": "Comment dit-on « Route, chemin » en mooré ?",
+        "correctAnswer": "Sore",
+        "options": [
+          "Sore",
+          "São",
+          "Pĩnda",
+          "Gũus"
+        ],
+        "explain": "\"Sore\" = Road, way.",
+        "explainFr": "« Sore » = Route, chemin."
+      },
+      {
+        "id": "mo-k2c7-m14",
+        "type": "multiple-choice",
+        "question": "Noaga wants to go to school with no pen and no book. Which proverb fits?",
+        "questionFr": "Noaga veut aller à l'école sans stylo ni cahier. Quel proverbe convient ?",
+        "correctAnswer": "Yol-vɩʋʋg pa tilgd ye",
+        "options": [
+          "Yol-vɩʋʋg pa tilgd ye",
+          "Yik pĩnd são kẽn-fãoodem",
+          "Gãm rũndã são gãm beoogo",
+          "Sõng-taabã yĩng yɩt tɩ vɩɩmã yaa noogo"
+        ]
+      },
+      {
+        "id": "mo-k2c7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Kãsma\" mean?",
+        "questionFr": "Que veut dire « Kãsma » ?",
+        "correctAnswer": "Elder, senior",
+        "options": [
+          "The ancestors",
+          "Words",
+          "Wisdom, calm",
+          "Elder, senior"
+        ],
+        "correctAnswerFr": "Ancien, aîné",
+        "optionsFr": [
+          "Les ancêtres",
+          "Paroles",
+          "Sagesse, calme",
+          "Ancien, aîné"
+        ],
+        "explain": "\"Kãsma\" = Elder, senior.",
+        "explainFr": "« Kãsma » = Ancien, aîné."
+      },
+      {
+        "id": "mo-k2c7-m16",
+        "type": "multiple-choice",
+        "question": "Rasmata carries a heavy basket alone. Which proverb fits?",
+        "questionFr": "Rasmata porte seule un lourd panier. Quel proverbe convient ?",
+        "correctAnswer": "Sõng-taabã yĩng yɩt tɩ vɩɩmã yaa noogo",
+        "options": [
+          "Sõng-taabã yĩng yɩt tɩ vɩɩmã yaa noogo",
+          "Gãm rũndã são gãm beoogo",
+          "Yik pĩnd são kẽn-fãoodem",
+          "Yol-vɩʋʋg pa tilgd ye"
+        ]
+      },
+      {
+        "id": "mo-k2c7-m17",
+        "type": "multiple-choice",
+        "question": "Do what Yaaba Kulga says: \"Zĩnd, kelg.\"",
+        "questionFr": "Fais ce que dit Yaaba Kulga : « Zĩnd, kelg. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit and listen.",
+        "explainFr": "Assieds-toi et écoute.",
+        "act": {
+          "scene": "obi",
+          "line": "Zĩnd, kelg.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "mo-k2c7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"A proverb, saying\" in Mooré?",
+        "questionFr": "Comment dit-on « Un proverbe » en mooré ?",
+        "correctAnswer": "Yel-bũndi",
+        "options": [
+          "Sũ-maasga",
+          "Kãsma",
+          "Goama",
+          "Yel-bũndi"
+        ],
+        "explain": "\"Yel-bũndi\" = a proverb (plural yel-bũna); \"sɩɩlga\" = a proverb or a riddle.",
+        "explainFr": "« Yel-bũndi » = un proverbe (pluriel yel-bũna) ; « sɩɩlga » = un proverbe ou une devinette."
+      },
+      {
+        "id": "mo-k2c7-q20",
+        "type": "multiple-choice",
+        "question": "The chief: \"Fo tara sũ-maasga!\" What does he say?",
+        "questionFr": "Le chef : « Fo tara sũ-maasga ! » Que dit-il ?",
+        "correctAnswer": "You have wisdom!",
+        "options": [
+          "You have wisdom!",
+          "You are tired!",
+          "You talk too much!",
+          "You are late!"
+        ],
+        "correctAnswerFr": "Tu as la sagesse !",
+        "optionsFr": [
+          "Tu as la sagesse !",
+          "Tu es fatigué !",
+          "Tu parles trop !",
+          "Tu es en retard !"
+        ],
+        "explain": "\"Fo tara\" = you have, \"sũ-maasga\" = a calm heart, wisdom.",
+        "explainFr": "« Fo tara » = tu as, « sũ-maasga » = un cœur calme, la sagesse.",
+        "talk": {
+          "who": "elder",
+          "line": "Fo tara sũ-maasga!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-2
   // <<< new course end
   // Stage 1, Mission 1: Basic Greetings
   // Stage 1, Mission 2: Common Phrases

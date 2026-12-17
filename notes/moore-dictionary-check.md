@@ -23,3 +23,14 @@ Every Mooré word in the new course is checked with `Downloads/Afroslang_tests/m
     "Zak rãmbã laafɩ?", "Yibeoog yaa", "Ayo, mam ka gũs sõama ye".
 - The greeting answers Naaba (a man) and Ẽyyn (a woman) are dictionary entries ("naaba3", "ẽyyn"); the course teaches both.
 - Every line still needs native review (verb endings -me / -a / -da, tones).
+
+## Stage 2 (mo2.json: 87 words, 38 phrases)
+- Found: 83 of 87 (73 headwords, 10 in examples).
+- Not found as written: gũndgã, lekollã (gũndgu, lekolle + the definite -ã), tar-m (tar "have" + -m "me", from the dictionary's
+  "Kom n tar-a" = he is hungry), tudgame (tudgi "make a mistake", found, + -me).
+- **Proverbs:** all four are the dictionary's own entries with its meanings: Sõng-taabã yĩng yɩt tɩ vɩɩmã yaa noogo (sõng-taaba),
+  Yik pĩnd são kẽn-fãoodem (kẽn-fãoodem), Gãm rũndã são gãm beoogo (gãm), Yol-vɩʋʋg pa tilgd ye (yol-vɩʋʋgo).
+- Also from the dictionary as they stand: Yel ka be · Gũus f menga · Yaa bõe? · Yaa sɩda · Ne y tʋʋmde (answer Naaba) ·
+  Wa lɩɩs-m · Da maan-y yɩɩr … (shortened to "Da maan yɩɩre": needs native review).
+- Kola nut = gʋʋre (plural gʋya). Numbers yembre, yiibu, tãabo, naase, nu are headwords; "ku a yiibu" follows the dictionary's
+  "naoor a tãabo" (three times).
