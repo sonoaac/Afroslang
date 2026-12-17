@@ -60,3 +60,15 @@ Every Mooré word in the new course is checked with `Downloads/Afroslang_tests/m
   "Roogẽ wã yaa tʋʋlg" · "Koomã maasa wʋsgo" · "Tʋʋmdã saa" · "Pagã fida a meng ne fu-paale" · "Yaa kõod wa rõodo".
 - Pattern-built, native review: "Mam data …", "M ka tar ligd ye", "A ka be ye", "Burã saa", "Lebg n wa beoogo",
   "Fo yaa lɛɛb sõngo", "Fo bãngame n koosẽ", "Vɛɛr-miuugã, pa vɛɛr-pɛɛlgã ye".
+
+## Stage 5 (mo5.json: 82 words, 33 phrases)
+- Found: 77 of 82 (69 headwords, 8 in examples). Not found as written: kaarã, neerã (definite -ã of kaare, neere),
+  raag-kãsenga (raaga + kãsenga "big", as in the plan's place name), sõng-f / wilg-a (verb + object pronoun).
+- Days tẽne, talaato, arba, lamusa, arzũma, sibri, hato are headwords. Body: zugu (head), nifu, yõore, noore, tʋbre, nugu,
+  naoore, pʋga are headwords; commands use "Wilg …" (show …).
+- From the dictionary as they stand: "A bẽedame" (he is sick) · "yĩns zabdame" (body aches) · "Wẽnd na kõt laafɩ!" ·
+  "Wẽnd na kõ-d nindaare" (goodbye) · "Yaas n gũ-ma" (stop and wait for me) · "Yaas bilfu" · "Luk karg tɩ d paam n ta
+  tao-tao" · "Ne y waoongo!" · "naoor a tãabo" (three times) · "M baaba yiime" (went out) · "Bobo … hal yɩɩga" (very far) ·
+  "loay yalsgo zĩiga" (bus station) · "logtor yiri" (hospital) · Waogdgo, Kʋdgo (Koudougou) · "raag biiga" (market trader).
+- Pattern-built, native review: "M zugã / pʋgã zabdame", "Bõe n zabda fo?", "Wẽnd na kõ-f laafɩ", "Kẽng ne laafɩ",
+  "Kẽng ne naoore", "M tadgame", "Paas-m bilfu", "Boog ligdã", "M pa tõe n boog ye", "Yaas ka", "Kaarã yiime".

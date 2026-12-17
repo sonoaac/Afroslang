@@ -31994,6 +31994,7881 @@ export const mooreLessons: Lesson[] = [
     ]
   },
   // <<< stage-4
+  // >>> stage-5 (art/lessons/moore_stage5.py)
+  {
+    "id": "mo-k5a-1",
+    "stageId": "moore-stage-5",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Raag-kãsenga: at the cloth stall",
+    "titleFr": "Raag-kãsenga : au stand de tissus",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k5a1-q1",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Kõ-m peendã.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Kõ-m peendã. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "Woven Faso Dan Fani cloth hangs all along the stalls of the big market.",
+        "explainFr": "Les pagnes tissés Faso Dan Fani pendent tout le long des étals du grand marché.",
+        "act": {
+          "scene": "cloth",
+          "line": "Kõ-m peendã.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k5a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Raaga\" mean?",
+        "questionFr": "Que veut dire « Raaga » ?",
+        "correctAnswer": "Market",
+        "options": [
+          "Wear nice clothes",
+          "This, like this",
+          "The big market",
+          "Market"
+        ],
+        "correctAnswerFr": "Marché",
+        "optionsFr": [
+          "Porter de beaux habits",
+          "Ceci, comme ça",
+          "Le grand marché",
+          "Marché"
+        ],
+        "explain": "\"Raaga\" = market; \"raag-kãsenga\" = the big market, like Rood Woko in Ouagadougou.",
+        "explainFr": "« Raaga » = marché ; « raag-kãsenga » = le grand marché, comme Rood Woko à Ouagadougou."
+      },
+      {
+        "id": "mo-k5a1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Raadenga\" mean?",
+        "questionFr": "Que veut dire « Raadenga » ?",
+        "correctAnswer": "Regular customer",
+        "options": [
+          "The big market",
+          "Regular customer",
+          "Market",
+          "Wear nice clothes"
+        ],
+        "correctAnswerFr": "Client fidèle",
+        "optionsFr": [
+          "Le grand marché",
+          "Client fidèle",
+          "Marché",
+          "Porter de beaux habits"
+        ],
+        "explain": "\"Raadenga\" = the customer who always comes back to the same seller.",
+        "explainFr": "« Raadenga » = le client qui revient toujours chez le même vendeur."
+      },
+      {
+        "id": "mo-k5a1-q4",
+        "type": "multiple-choice",
+        "question": "Do what Yaaba Kulga asks: \"Mam data fu-yergã.\"",
+        "questionFr": "Fais ce que demande Yaaba Kulga : « Mam data fu-yergã. »",
+        "correctAnswer": "Give the shirt",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals"
+        ],
+        "correctAnswerFr": "Donne la chemise",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales"
+        ],
+        "explain": "\"Fu-yergo\" = shirt.",
+        "explainFr": "« Fu-yergo » = chemise.",
+        "act": {
+          "scene": "cloth",
+          "line": "Mam data fu-yergã.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "mo-k5a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Kobre\" mean?",
+        "questionFr": "Que veut dire « Kobre » ?",
+        "correctAnswer": "Boubou, long robe",
+        "options": [
+          "The big market",
+          "This, like this",
+          "Boubou, long robe",
+          "Market"
+        ],
+        "correctAnswerFr": "Boubou",
+        "optionsFr": [
+          "Le grand marché",
+          "Ceci, comme ça",
+          "Boubou",
+          "Marché"
+        ],
+        "explain": "\"Kobre\" = Boubou, long robe.",
+        "explainFr": "« Kobre » = Boubou."
+      },
+      {
+        "id": "mo-k5a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Fidi\" mean?",
+        "questionFr": "Que veut dire « Fidi » ?",
+        "correctAnswer": "Wear nice clothes",
+        "options": [
+          "Boubou, long robe",
+          "Market",
+          "This, like this",
+          "Wear nice clothes"
+        ],
+        "correctAnswerFr": "Porter de beaux habits",
+        "optionsFr": [
+          "Boubou",
+          "Marché",
+          "Ceci, comme ça",
+          "Porter de beaux habits"
+        ],
+        "explain": "The dictionary: \"Pagã fida a meng ne fu-paale\" = the woman wears new clothes.",
+        "explainFr": "Le dictionnaire : « Pagã fida a meng ne fu-paale » = la femme porte des habits neufs."
+      },
+      {
+        "id": "mo-k5a1-q7",
+        "type": "multiple-choice",
+        "question": "Do what Noaga asks: \"Kõ-m korgã.\"",
+        "questionFr": "Fais ce que demande Noaga : « Kõ-m korgã. »",
+        "correctAnswer": "Give the bag",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le sac",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "\"Korgã\" = the bag.",
+        "explainFr": "« Korgã » = le sac.",
+        "act": {
+          "scene": "cloth",
+          "line": "Kõ-m korgã.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "mo-k5a1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Woto\" mean?",
+        "questionFr": "Que veut dire « Woto » ?",
+        "correctAnswer": "This, like this",
+        "options": [
+          "Regular customer",
+          "The big market",
+          "This, like this",
+          "Market"
+        ],
+        "correctAnswerFr": "Ceci, comme ça",
+        "optionsFr": [
+          "Client fidèle",
+          "Le grand marché",
+          "Ceci, comme ça",
+          "Marché"
+        ],
+        "explain": "\"Woto\" = This, like this.",
+        "explainFr": "« Woto » = Ceci, comme ça."
+      },
+      {
+        "id": "mo-k5a1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Raag-kãsenga\" mean?",
+        "questionFr": "Que veut dire « Raag-kãsenga » ?",
+        "correctAnswer": "The big market",
+        "options": [
+          "Market",
+          "Regular customer",
+          "Wear nice clothes",
+          "The big market"
+        ],
+        "correctAnswerFr": "Le grand marché",
+        "optionsFr": [
+          "Marché",
+          "Client fidèle",
+          "Porter de beaux habits",
+          "Le grand marché"
+        ],
+        "explain": "\"Raag-kãsenga\" = The big market.",
+        "explainFr": "« Raag-kãsenga » = Le grand marché."
+      },
+      {
+        "id": "mo-k5a1-q10",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Boabgã sẽn yaa neerã, m biiga.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Boabgã sẽn yaa neerã, m biiga. »",
+        "correctAnswer": "Give the head-tie",
+        "options": [
+          "Give the cap",
+          "Give the sandals",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le foulard",
+        "optionsFr": [
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "\"Sẽn yaa neerã\" = the one that is beautiful: the pretty headscarf.",
+        "explainFr": "« Sẽn yaa neerã » = celui qui est beau : le joli foulard.",
+        "act": {
+          "scene": "cloth",
+          "line": "Boabgã sẽn yaa neerã, m biiga.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k5a1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Market\" in Mooré?",
+        "questionFr": "Comment dit-on « Marché » en mooré ?",
+        "correctAnswer": "Raaga",
+        "options": [
+          "Raaga",
+          "Woto",
+          "Fidi",
+          "Kobre"
+        ],
+        "explain": "\"Raaga\" = market; \"raag-kãsenga\" = the big market, like Rood Woko in Ouagadougou.",
+        "explainFr": "« Raaga » = marché ; « raag-kãsenga » = le grand marché, comme Rood Woko à Ouagadougou."
+      },
+      {
+        "id": "mo-k5a1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wear nice clothes\" in Mooré?",
+        "questionFr": "Comment dit-on « Porter de beaux habits » en mooré ?",
+        "correctAnswer": "Fidi",
+        "options": [
+          "Fidi",
+          "Raadenga",
+          "Kobre",
+          "Raaga"
+        ],
+        "explain": "The dictionary: \"Pagã fida a meng ne fu-paale\" = the woman wears new clothes.",
+        "explainFr": "Le dictionnaire : « Pagã fida a meng ne fu-paale » = la femme porte des habits neufs."
+      },
+      {
+        "id": "mo-k5a1-q13",
+        "type": "multiple-choice",
+        "question": "A seller calls you \"M raadenga!\" What does it mean?",
+        "questionFr": "Une vendeuse t'appelle « M raadenga ! » Que veut-elle dire ?",
+        "correctAnswer": "My regular customer",
+        "options": [
+          "My regular customer",
+          "Thief",
+          "Teacher",
+          "Stranger"
+        ],
+        "correctAnswerFr": "Mon client fidèle",
+        "optionsFr": [
+          "Mon client fidèle",
+          "Voleur",
+          "Enseignant",
+          "Étranger"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "M raadenga, wa ka!",
+          "wave": true,
+          "reply": "Ne y yibeoogo!"
+        }
+      },
+      {
+        "id": "mo-k5a1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Boubou, long robe\" in Mooré?",
+        "questionFr": "Comment dit-on « Boubou » en mooré ?",
+        "correctAnswer": "Kobre",
+        "options": [
+          "Fidi",
+          "Raaga",
+          "Raag-kãsenga",
+          "Kobre"
+        ],
+        "explain": "\"Kobre\" = Boubou, long robe.",
+        "explainFr": "« Kobre » = Boubou."
+      },
+      {
+        "id": "mo-k5a1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Regular customer\" in Mooré?",
+        "questionFr": "Comment dit-on « Client fidèle » en mooré ?",
+        "correctAnswer": "Raadenga",
+        "options": [
+          "Raaga",
+          "Raadenga",
+          "Raag-kãsenga",
+          "Fidi"
+        ],
+        "explain": "\"Raadenga\" = the customer who always comes back to the same seller.",
+        "explainFr": "« Raadenga » = le client qui revient toujours chez le même vendeur."
+      },
+      {
+        "id": "mo-k5a1-q16",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Rɩk ligdã, m raadenga.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Rɩk ligdã, m raadenga. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "Take the money.",
+        "explainFr": "Prends l'argent.",
+        "act": {
+          "scene": "cloth",
+          "line": "Rɩk ligdã, m raadenga.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "mo-k5a1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"This, like this\" in Mooré?",
+        "questionFr": "Comment dit-on « Ceci, comme ça » en mooré ?",
+        "correctAnswer": "Woto",
+        "options": [
+          "Raag-kãsenga",
+          "Raadenga",
+          "Woto",
+          "Raaga"
+        ],
+        "explain": "\"Woto\" = This, like this.",
+        "explainFr": "« Woto » = Ceci, comme ça."
+      },
+      {
+        "id": "mo-k5a1-q18",
+        "type": "type-answer",
+        "question": "Type \"Market\" in Mooré",
+        "questionFr": "Écris « Marché » en mooré",
+        "correctAnswer": "Raaga",
+        "explain": "\"Raaga\" = market; \"raag-kãsenga\" = the big market, like Rood Woko in Ouagadougou.",
+        "explainFr": "« Raaga » = marché ; « raag-kãsenga » = le grand marché, comme Rood Woko à Ouagadougou."
+      },
+      {
+        "id": "mo-k5a1-q19",
+        "type": "multiple-choice",
+        "question": "Do what Noaga asks: \"Mam data neodã.\"",
+        "questionFr": "Fais ce que demande Noaga : « Mam data neodã. »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "The shoes (\"neoda\" = shoes).",
+        "explainFr": "Les chaussures (« neoda » = chaussures).",
+        "act": {
+          "scene": "cloth",
+          "line": "Mam data neodã.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "mo-k5a1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"The big market\" in Mooré?",
+        "questionFr": "Comment dit-on « Le grand marché » en mooré ?",
+        "correctAnswer": "Raag-kãsenga",
+        "options": [
+          "Woto",
+          "Kobre",
+          "Raaga",
+          "Raag-kãsenga"
+        ],
+        "explain": "\"Raag-kãsenga\" = The big market.",
+        "explainFr": "« Raag-kãsenga » = Le grand marché."
+      }
+    ]
+  },
+  {
+    "id": "mo-k5a-2",
+    "stageId": "moore-stage-5",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Tẽne to hato: the days",
+    "titleFr": "Tẽne à hato : les jours",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k5a2-q1",
+        "type": "multiple-choice",
+        "question": "Arzũma is the day of the big midday prayer at the mosque. Which day is it?",
+        "questionFr": "Arzũma est le jour de la grande prière de midi à la mosquée. Quel jour est-ce ?",
+        "correctAnswer": "Friday",
+        "options": [
+          "Friday",
+          "Sunday",
+          "Monday",
+          "Wednesday"
+        ],
+        "correctAnswerFr": "Vendredi",
+        "optionsFr": [
+          "Vendredi",
+          "Dimanche",
+          "Lundi",
+          "Mercredi"
+        ],
+        "explain": "Tẽne, talaato, arba, lamusa, arzũma, sibri, hato: Monday to Sunday.",
+        "explainFr": "Tẽne, talaato, arba, lamusa, arzũma, sibri, hato : de lundi à dimanche."
+      },
+      {
+        "id": "mo-k5a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Tẽne\" mean?",
+        "questionFr": "Que veut dire « Tẽne » ?",
+        "correctAnswer": "Monday",
+        "options": [
+          "Thursday",
+          "Monday",
+          "Friday",
+          "Wednesday"
+        ],
+        "correctAnswerFr": "Lundi",
+        "optionsFr": [
+          "Jeudi",
+          "Lundi",
+          "Vendredi",
+          "Mercredi"
+        ],
+        "explain": "\"Tẽne\" = Monday.",
+        "explainFr": "« Tẽne » = Lundi."
+      },
+      {
+        "id": "mo-k5a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Talaato\" mean?",
+        "questionFr": "Que veut dire « Talaato » ?",
+        "correctAnswer": "Tuesday",
+        "options": [
+          "Saturday",
+          "Monday",
+          "Wednesday",
+          "Tuesday"
+        ],
+        "correctAnswerFr": "Mardi",
+        "optionsFr": [
+          "Samedi",
+          "Lundi",
+          "Mercredi",
+          "Mardi"
+        ],
+        "explain": "\"Talaato\" = Tuesday.",
+        "explainFr": "« Talaato » = Mardi."
+      },
+      {
+        "id": "mo-k5a2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Arba\" mean?",
+        "questionFr": "Que veut dire « Arba » ?",
+        "correctAnswer": "Wednesday",
+        "options": [
+          "Wednesday",
+          "Saturday",
+          "Friday",
+          "Thursday"
+        ],
+        "correctAnswerFr": "Mercredi",
+        "optionsFr": [
+          "Mercredi",
+          "Samedi",
+          "Vendredi",
+          "Jeudi"
+        ],
+        "explain": "\"Arba\" = Wednesday.",
+        "explainFr": "« Arba » = Mercredi."
+      },
+      {
+        "id": "mo-k5a2-q5",
+        "type": "multiple-choice",
+        "question": "Rũndã yaa tẽne. Beoogo …?",
+        "questionFr": "Rũndã yaa tẽne. Beoogo … ?",
+        "correctAnswer": "Talaato",
+        "options": [
+          "Talaato",
+          "Hato",
+          "Arzũma",
+          "Sibri"
+        ],
+        "explain": "Today Monday, tomorrow Tuesday.",
+        "explainFr": "Aujourd'hui lundi, demain mardi."
+      },
+      {
+        "id": "mo-k5a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Lamusa\" mean?",
+        "questionFr": "Que veut dire « Lamusa » ?",
+        "correctAnswer": "Thursday",
+        "options": [
+          "Sunday",
+          "Thursday",
+          "Wednesday",
+          "Saturday"
+        ],
+        "correctAnswerFr": "Jeudi",
+        "optionsFr": [
+          "Dimanche",
+          "Jeudi",
+          "Mercredi",
+          "Samedi"
+        ],
+        "explain": "\"Lamusa\" = Thursday.",
+        "explainFr": "« Lamusa » = Jeudi."
+      },
+      {
+        "id": "mo-k5a2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Arzũma\" mean?",
+        "questionFr": "Que veut dire « Arzũma » ?",
+        "correctAnswer": "Friday",
+        "options": [
+          "Tuesday",
+          "Friday",
+          "Monday",
+          "Wednesday"
+        ],
+        "correctAnswerFr": "Vendredi",
+        "optionsFr": [
+          "Mardi",
+          "Vendredi",
+          "Lundi",
+          "Mercredi"
+        ],
+        "explain": "\"Arzũma\" = Friday: the day of the big midday prayer at the mosque.",
+        "explainFr": "« Arzũma » = vendredi : le jour de la grande prière de midi à la mosquée."
+      },
+      {
+        "id": "mo-k5a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Sibri\" mean?",
+        "questionFr": "Que veut dire « Sibri » ?",
+        "correctAnswer": "Saturday",
+        "options": [
+          "Sunday",
+          "Thursday",
+          "Tuesday",
+          "Saturday"
+        ],
+        "correctAnswerFr": "Samedi",
+        "optionsFr": [
+          "Dimanche",
+          "Jeudi",
+          "Mardi",
+          "Samedi"
+        ],
+        "explain": "\"Sibri\" = Saturday.",
+        "explainFr": "« Sibri » = Samedi."
+      },
+      {
+        "id": "mo-k5a2-q9",
+        "type": "multiple-choice",
+        "question": "Many families go to church on this day, after Saturday. Which day?",
+        "questionFr": "Beaucoup de familles vont à l'église ce jour-là, après samedi. Quel jour ?",
+        "correctAnswer": "Hato",
+        "options": [
+          "Hato",
+          "Tẽne",
+          "Arba",
+          "Lamusa"
+        ],
+        "explain": "In Burkina, Muslims, Christians and the old religion live side by side: arzũma at the mosque, hato at church.",
+        "explainFr": "Au Burkina, musulmans, chrétiens et la religion des ancêtres vivent côte à côte : arzũma à la mosquée, hato à l'église."
+      },
+      {
+        "id": "mo-k5a2-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Hato\" mean?",
+        "questionFr": "Que veut dire « Hato » ?",
+        "correctAnswer": "Sunday",
+        "options": [
+          "Sunday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday"
+        ],
+        "correctAnswerFr": "Dimanche",
+        "optionsFr": [
+          "Dimanche",
+          "Mardi",
+          "Mercredi",
+          "Jeudi"
+        ],
+        "explain": "\"Hato\" = Sunday.",
+        "explainFr": "« Hato » = Dimanche."
+      },
+      {
+        "id": "mo-k5a2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tuesday\" in Mooré?",
+        "questionFr": "Comment dit-on « Mardi » en mooré ?",
+        "correctAnswer": "Talaato",
+        "options": [
+          "Talaato",
+          "Sibri",
+          "Hato",
+          "Arzũma"
+        ],
+        "explain": "\"Talaato\" = Tuesday.",
+        "explainFr": "« Talaato » = Mardi."
+      },
+      {
+        "id": "mo-k5a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Saturday\" in Mooré?",
+        "questionFr": "Comment dit-on « Samedi » en mooré ?",
+        "correctAnswer": "Sibri",
+        "options": [
+          "Lamusa",
+          "Hato",
+          "Sibri",
+          "Arba"
+        ],
+        "explain": "\"Sibri\" = Saturday.",
+        "explainFr": "« Sibri » = Samedi."
+      },
+      {
+        "id": "mo-k5a2-q13",
+        "type": "multiple-choice",
+        "question": "Wednesday comes after Tuesday. Which day?",
+        "questionFr": "Mercredi vient après mardi. Lequel ?",
+        "correctAnswer": "Arba",
+        "options": [
+          "Arba",
+          "Talaato",
+          "Sibri",
+          "Hato"
+        ]
+      },
+      {
+        "id": "mo-k5a2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wednesday\" in Mooré?",
+        "questionFr": "Comment dit-on « Mercredi » en mooré ?",
+        "correctAnswer": "Arba",
+        "options": [
+          "Talaato",
+          "Hato",
+          "Arba",
+          "Sibri"
+        ],
+        "explain": "\"Arba\" = Wednesday.",
+        "explainFr": "« Arba » = Mercredi."
+      },
+      {
+        "id": "mo-k5a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Monday\" in Mooré?",
+        "questionFr": "Comment dit-on « Lundi » en mooré ?",
+        "correctAnswer": "Tẽne",
+        "options": [
+          "Tẽne",
+          "Sibri",
+          "Arzũma",
+          "Hato"
+        ],
+        "explain": "\"Tẽne\" = Monday.",
+        "explainFr": "« Tẽne » = Lundi."
+      },
+      {
+        "id": "mo-k5a2-q16",
+        "type": "type-answer",
+        "question": "Type \"Monday\" in Mooré",
+        "questionFr": "Écris « Lundi » en mooré",
+        "correctAnswer": "Tẽne",
+        "explain": "\"Tẽne\" = Monday.",
+        "explainFr": "« Tẽne » = Lundi."
+      },
+      {
+        "id": "mo-k5a2-q17",
+        "type": "type-answer",
+        "question": "Type \"Thursday\" in Mooré.",
+        "questionFr": "Écris « jeudi » en mooré.",
+        "correctAnswer": "Lamusa"
+      },
+      {
+        "id": "mo-k5a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Friday\" in Mooré?",
+        "questionFr": "Comment dit-on « Vendredi » en mooré ?",
+        "correctAnswer": "Arzũma",
+        "options": [
+          "Arzũma",
+          "Tẽne",
+          "Hato",
+          "Talaato"
+        ],
+        "explain": "\"Arzũma\" = Friday: the day of the big midday prayer at the mosque.",
+        "explainFr": "« Arzũma » = vendredi : le jour de la grande prière de midi à la mosquée."
+      },
+      {
+        "id": "mo-k5a2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sunday\" in Mooré?",
+        "questionFr": "Comment dit-on « Dimanche » en mooré ?",
+        "correctAnswer": "Hato",
+        "options": [
+          "Talaato",
+          "Sibri",
+          "Hato",
+          "Arba"
+        ],
+        "explain": "\"Hato\" = Sunday.",
+        "explainFr": "« Hato » = Dimanche."
+      },
+      {
+        "id": "mo-k5a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thursday\" in Mooré?",
+        "questionFr": "Comment dit-on « Jeudi » en mooré ?",
+        "correctAnswer": "Lamusa",
+        "options": [
+          "Hato",
+          "Lamusa",
+          "Tẽne",
+          "Arzũma"
+        ],
+        "explain": "\"Lamusa\" = Thursday.",
+        "explainFr": "« Lamusa » = Jeudi."
+      }
+    ]
+  },
+  {
+    "id": "mo-k5a-3",
+    "stageId": "moore-stage-5",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Boog ligdã! Bargaining",
+    "titleFr": "Boog ligdã ! Marchander",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k5a3-q1",
+        "type": "multiple-choice",
+        "question": "The cloth is 250 francs. You think it is too much. What do you say?",
+        "questionFr": "Le tissu coûte 250 francs. Tu trouves ça trop. Que dis-tu ?",
+        "correctAnswer": "A ka zug ye, boog ligdã",
+        "options": [
+          "A ka zug ye, boog ligdã",
+          "Kõ-m ligd-bãoonego",
+          "Yaa neere",
+          "Barka"
+        ]
+      },
+      {
+        "id": "mo-k5a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Barse\" mean?",
+        "questionFr": "Que veut dire « Barse » ?",
+        "correctAnswer": "Bargain",
+        "options": [
+          "I cannot",
+          "Add a little for me",
+          "Bargain",
+          "Lower the price"
+        ],
+        "correctAnswerFr": "Marchander",
+        "optionsFr": [
+          "Je ne peux pas",
+          "Ajoute-moi un peu",
+          "Marchander",
+          "Baisse le prix"
+        ],
+        "explain": "\"Barse\" = bargain a price down: you will hear it all day in the big market.",
+        "explainFr": "« Barse » = marchander : on l'entend toute la journée au grand marché."
+      },
+      {
+        "id": "mo-k5a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Boog ligdã\" mean?",
+        "questionFr": "Que veut dire « Boog ligdã » ?",
+        "correctAnswer": "Lower the price",
+        "options": [
+          "I cannot",
+          "Bargain",
+          "Money, price",
+          "Lower the price"
+        ],
+        "correctAnswerFr": "Baisse le prix",
+        "optionsFr": [
+          "Je ne peux pas",
+          "Marchander",
+          "Argent, prix",
+          "Baisse le prix"
+        ],
+        "explain": "\"Boog ligdã\" = Lower the price.",
+        "explainFr": "« Boog ligdã » = Baisse le prix."
+      },
+      {
+        "id": "mo-k5a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Paas-m bilfu\" mean?",
+        "questionFr": "Que veut dire « Paas-m bilfu » ?",
+        "correctAnswer": "Add a little for me",
+        "options": [
+          "Money, price",
+          "Add a little for me",
+          "Bargain",
+          "I cannot"
+        ],
+        "correctAnswerFr": "Ajoute-moi un peu",
+        "optionsFr": [
+          "Argent, prix",
+          "Ajoute-moi un peu",
+          "Marchander",
+          "Je ne peux pas"
+        ],
+        "explain": "\"Paase\" = add: a good customer asks for a little extra.",
+        "explainFr": "« Paase » = ajouter : un bon client demande un petit plus."
+      },
+      {
+        "id": "mo-k5a3-q5",
+        "type": "multiple-choice",
+        "question": "The seller: \"M pa tõe n boog ye.\" What does she mean?",
+        "questionFr": "La vendeuse : « M pa tõe n boog ye. » Que veut-elle dire ?",
+        "correctAnswer": "I cannot lower it",
+        "options": [
+          "I cannot lower it",
+          "I will lower it",
+          "It is free",
+          "Come tomorrow"
+        ],
+        "correctAnswerFr": "Je ne peux pas baisser",
+        "optionsFr": [
+          "Je ne peux pas baisser",
+          "Je vais baisser",
+          "C'est gratuit",
+          "Reviens demain"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "M pa tõe n boog ye."
+        }
+      },
+      {
+        "id": "mo-k5a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"M pa tõe ye\" mean?",
+        "questionFr": "Que veut dire « M pa tõe ye » ?",
+        "correctAnswer": "I cannot",
+        "options": [
+          "Bargain",
+          "Money, price",
+          "I cannot",
+          "Lower the price"
+        ],
+        "correctAnswerFr": "Je ne peux pas",
+        "optionsFr": [
+          "Marchander",
+          "Argent, prix",
+          "Je ne peux pas",
+          "Baisse le prix"
+        ],
+        "explain": "\"Tõe\" = can; \"pa … ye\" = not.",
+        "explainFr": "« Tõe » = pouvoir ; « pa … ye » = ne … pas."
+      },
+      {
+        "id": "mo-k5a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"A ka zug ye\" mean?",
+        "questionFr": "Que veut dire « A ka zug ye » ?",
+        "correctAnswer": "It is expensive",
+        "options": [
+          "It is expensive",
+          "Money, price",
+          "Bargain",
+          "Lower the price"
+        ],
+        "correctAnswerFr": "C'est cher",
+        "optionsFr": [
+          "C'est cher",
+          "Argent, prix",
+          "Marchander",
+          "Baisse le prix"
+        ],
+        "explain": "\"A ka zug ye\" = It is expensive.",
+        "explainFr": "« A ka zug ye » = C'est cher."
+      },
+      {
+        "id": "mo-k5a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ligdi\" mean?",
+        "questionFr": "Que veut dire « Ligdi » ?",
+        "correctAnswer": "Money, price",
+        "options": [
+          "Lower the price",
+          "Bargain",
+          "It is expensive",
+          "Money, price"
+        ],
+        "correctAnswerFr": "Argent, prix",
+        "optionsFr": [
+          "Baisse le prix",
+          "Marchander",
+          "C'est cher",
+          "Argent, prix"
+        ],
+        "explain": "\"Ligdi\" = Money, price.",
+        "explainFr": "« Ligdi » = Argent, prix."
+      },
+      {
+        "id": "mo-k5a3-q9",
+        "type": "multiple-choice",
+        "question": "Rasmata brought things for the shop and says: \"Yaa sõama, pis-naase.\" Pay in 50-franc coins.",
+        "questionFr": "Rasmata a livré la boutique et dit : « Yaa sõama, pis-naase. » Paie en pièces de 50 francs.",
+        "correctAnswer": "200",
+        "options": [
+          "100",
+          "150",
+          "200",
+          "250"
+        ],
+        "explain": "A deal: 200 francs.",
+        "explainFr": "Marché conclu : 200 francs.",
+        "act": {
+          "scene": "shop",
+          "line": "Yaa sõama, pis-naase.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 50
+        }
+      },
+      {
+        "id": "mo-k5a3-q10",
+        "type": "type-answer",
+        "question": "Type \"Lower the price\" in Mooré",
+        "questionFr": "Écris « Baisse le prix » en mooré",
+        "correctAnswer": "Boog ligdã",
+        "explain": "\"Boog ligdã\" = Lower the price.",
+        "explainFr": "« Boog ligdã » = Baisse le prix."
+      },
+      {
+        "id": "mo-k5a3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"I cannot\" in Mooré?",
+        "questionFr": "Comment dit-on « Je ne peux pas » en mooré ?",
+        "correctAnswer": "M pa tõe ye",
+        "options": [
+          "Ligdi",
+          "M pa tõe ye",
+          "Paas-m bilfu",
+          "A ka zug ye"
+        ],
+        "explain": "\"Tõe\" = can; \"pa … ye\" = not.",
+        "explainFr": "« Tõe » = pouvoir ; « pa … ye » = ne … pas."
+      },
+      {
+        "id": "mo-k5a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Money, price\" in Mooré?",
+        "questionFr": "Comment dit-on « Argent, prix » en mooré ?",
+        "correctAnswer": "Ligdi",
+        "options": [
+          "Barse",
+          "M pa tõe ye",
+          "A ka zug ye",
+          "Ligdi"
+        ],
+        "explain": "\"Ligdi\" = Money, price.",
+        "explainFr": "« Ligdi » = Argent, prix."
+      },
+      {
+        "id": "mo-k5a3-q13",
+        "type": "multiple-choice",
+        "question": "You buy a lot. You smile and ask for a little extra. What do you say?",
+        "questionFr": "Tu achètes beaucoup. Tu souris et demandes un petit plus. Que dis-tu ?",
+        "correctAnswer": "Paas-m bilfu",
+        "options": [
+          "Paas-m bilfu",
+          "Boog ligdã",
+          "M pa tõe ye",
+          "A saa"
+        ]
+      },
+      {
+        "id": "mo-k5a3-q14",
+        "type": "type-answer",
+        "question": "Type \"Bargain\" in Mooré",
+        "questionFr": "Écris « Marchander » en mooré",
+        "correctAnswer": "Barse",
+        "explain": "\"Barse\" = bargain a price down: you will hear it all day in the big market.",
+        "explainFr": "« Barse » = marchander : on l'entend toute la journée au grand marché."
+      },
+      {
+        "id": "mo-k5a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Add a little for me\" in Mooré?",
+        "questionFr": "Comment dit-on « Ajoute-moi un peu » en mooré ?",
+        "correctAnswer": "Paas-m bilfu",
+        "options": [
+          "Boog ligdã",
+          "M pa tõe ye",
+          "Paas-m bilfu",
+          "Ligdi"
+        ],
+        "explain": "\"Paase\" = add: a good customer asks for a little extra.",
+        "explainFr": "« Paase » = ajouter : un bon client demande un petit plus."
+      },
+      {
+        "id": "mo-k5a3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is expensive\" in Mooré?",
+        "questionFr": "Comment dit-on « C'est cher » en mooré ?",
+        "correctAnswer": "A ka zug ye",
+        "options": [
+          "M pa tõe ye",
+          "A ka zug ye",
+          "Boog ligdã",
+          "Paas-m bilfu"
+        ],
+        "explain": "\"A ka zug ye\" = It is expensive.",
+        "explainFr": "« A ka zug ye » = C'est cher."
+      },
+      {
+        "id": "mo-k5a3-q17",
+        "type": "multiple-choice",
+        "question": "Yaaba Kulga brought things for the shop and says: \"Fãa, pis-nu.\" Pay in 50-franc coins.",
+        "questionFr": "Yaaba Kulga a livré la boutique et dit : « Fãa, pis-nu. » Paie en pièces de 50 francs.",
+        "correctAnswer": "250",
+        "options": [
+          "100",
+          "150",
+          "200",
+          "250"
+        ],
+        "explain": "250 francs in all.",
+        "explainFr": "250 francs en tout.",
+        "act": {
+          "scene": "shop",
+          "line": "Fãa, pis-nu.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 50
+        }
+      },
+      {
+        "id": "mo-k5a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lower the price\" in Mooré?",
+        "questionFr": "Comment dit-on « Baisse le prix » en mooré ?",
+        "correctAnswer": "Boog ligdã",
+        "options": [
+          "A ka zug ye",
+          "Boog ligdã",
+          "Ligdi",
+          "Paas-m bilfu"
+        ],
+        "explain": "\"Boog ligdã\" = Lower the price.",
+        "explainFr": "« Boog ligdã » = Baisse le prix."
+      },
+      {
+        "id": "mo-k5a3-q19",
+        "type": "type-answer",
+        "question": "Type \"Add a little for me\" in Mooré",
+        "questionFr": "Écris « Ajoute-moi un peu » en mooré",
+        "correctAnswer": "Paas-m bilfu",
+        "explain": "\"Paase\" = add: a good customer asks for a little extra.",
+        "explainFr": "« Paase » = ajouter : un bon client demande un petit plus."
+      },
+      {
+        "id": "mo-k5a3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bargain\" in Mooré?",
+        "questionFr": "Comment dit-on « Marchander » en mooré ?",
+        "correctAnswer": "Barse",
+        "options": [
+          "Boog ligdã",
+          "A ka zug ye",
+          "Barse",
+          "Paas-m bilfu"
+        ],
+        "explain": "\"Barse\" = bargain a price down: you will hear it all day in the big market.",
+        "explainFr": "« Barse » = marchander : on l'entend toute la journée au grand marché."
+      }
+    ]
+  },
+  {
+    "id": "mo-k5a-4",
+    "stageId": "moore-stage-5",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Zugu, nifu, nugu: the body",
+    "titleFr": "Zugu, nifu, nugu : le corps",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k5a4-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Zugu\" mean?",
+        "questionFr": "Que veut dire « Zugu » ?",
+        "correctAnswer": "Head",
+        "options": [
+          "Nose",
+          "Head",
+          "Eye",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Nez",
+          "Tête",
+          "Œil",
+          "Bouche"
+        ],
+        "explain": "\"Zugu\" = head, and also \"on top\": taablã zugu = on the table's head.",
+        "explainFr": "« Zugu » = tête, et aussi « dessus » : taablã zugu = sur la table."
+      },
+      {
+        "id": "mo-k5a4-q2",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Wilg f zugu.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Wilg f zugu. »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Wilg\" = show; \"f zugu\" = your head.",
+        "explainFr": "« Wilg » = montre ; « f zugu » = ta tête.",
+        "act": {
+          "scene": "body",
+          "line": "Wilg f zugu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k5a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Nifu\" mean?",
+        "questionFr": "Que veut dire « Nifu » ?",
+        "correctAnswer": "Eye",
+        "options": [
+          "Eye",
+          "Nose",
+          "Leg, foot",
+          "Ear"
+        ],
+        "correctAnswerFr": "Œil",
+        "optionsFr": [
+          "Œil",
+          "Nez",
+          "Jambe, pied",
+          "Oreille"
+        ],
+        "explain": "\"Nifu\" = eye; \"nini\" = eyes.",
+        "explainFr": "« Nifu » = œil ; « nini » = yeux."
+      },
+      {
+        "id": "mo-k5a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Yõore\" mean?",
+        "questionFr": "Que veut dire « Yõore » ?",
+        "correctAnswer": "Nose",
+        "options": [
+          "Nose",
+          "Hand",
+          "Head",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Nez",
+        "optionsFr": [
+          "Nez",
+          "Main",
+          "Tête",
+          "Bouche"
+        ],
+        "explain": "\"Yõore\" = Nose.",
+        "explainFr": "« Yõore » = Nez."
+      },
+      {
+        "id": "mo-k5a4-q5",
+        "type": "multiple-choice",
+        "question": "Do what Noaga says: \"Wilg f nifu.\"",
+        "questionFr": "Fais ce que dit Noaga : « Wilg f nifu. »",
+        "correctAnswer": "Eyes",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Yeux",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Nifu\" = eye.",
+        "explainFr": "« Nifu » = œil.",
+        "act": {
+          "scene": "body",
+          "line": "Wilg f nifu.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "mo-k5a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Noore\" mean?",
+        "questionFr": "Que veut dire « Noore » ?",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Eye",
+          "Hand",
+          "Ear",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Œil",
+          "Main",
+          "Oreille",
+          "Bouche"
+        ],
+        "explain": "\"Noore\" = Mouth.",
+        "explainFr": "« Noore » = Bouche."
+      },
+      {
+        "id": "mo-k5a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Tʋbre\" mean?",
+        "questionFr": "Que veut dire « Tʋbre » ?",
+        "correctAnswer": "Ear",
+        "options": [
+          "Eye",
+          "Hand",
+          "Ear",
+          "Head"
+        ],
+        "correctAnswerFr": "Oreille",
+        "optionsFr": [
+          "Œil",
+          "Main",
+          "Oreille",
+          "Tête"
+        ],
+        "explain": "\"Tʋbre\" = Ear.",
+        "explainFr": "« Tʋbre » = Oreille."
+      },
+      {
+        "id": "mo-k5a4-q8",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Wilg f yõore.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Wilg f yõore. »",
+        "correctAnswer": "Nose",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Nez",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Yõore\" = nose (and life: \"yõ-woko\" = long life).",
+        "explainFr": "« Yõore » = nez (et la vie : « yõ-woko » = longue vie).",
+        "act": {
+          "scene": "body",
+          "line": "Wilg f yõore.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k5a4-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Nugu\" mean?",
+        "questionFr": "Que veut dire « Nugu » ?",
+        "correctAnswer": "Hand",
+        "options": [
+          "Ear",
+          "Nose",
+          "Hand",
+          "Head"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Oreille",
+          "Nez",
+          "Main",
+          "Tête"
+        ],
+        "explain": "\"Nugu\" = Hand.",
+        "explainFr": "« Nugu » = Main."
+      },
+      {
+        "id": "mo-k5a4-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Naoore\" mean?",
+        "questionFr": "Que veut dire « Naoore » ?",
+        "correctAnswer": "Leg, foot",
+        "options": [
+          "Leg, foot",
+          "Head",
+          "Mouth",
+          "Hand"
+        ],
+        "correctAnswerFr": "Jambe, pied",
+        "optionsFr": [
+          "Jambe, pied",
+          "Tête",
+          "Bouche",
+          "Main"
+        ],
+        "explain": "\"Naoore\" = Leg, foot.",
+        "explainFr": "« Naoore » = Jambe, pied."
+      },
+      {
+        "id": "mo-k5a4-q11",
+        "type": "multiple-choice",
+        "question": "Do what Yaaba Kulga says: \"Wilg f noore.\"",
+        "questionFr": "Fais ce que dit Yaaba Kulga : « Wilg f noore. »",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Noore\" = mouth.",
+        "explainFr": "« Noore » = bouche.",
+        "act": {
+          "scene": "body",
+          "line": "Wilg f noore.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "mo-k5a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hand\" in Mooré?",
+        "questionFr": "Comment dit-on « Main » en mooré ?",
+        "correctAnswer": "Nugu",
+        "options": [
+          "Nifu",
+          "Nugu",
+          "Tʋbre",
+          "Noore"
+        ],
+        "explain": "\"Nugu\" = Hand.",
+        "explainFr": "« Nugu » = Main."
+      },
+      {
+        "id": "mo-k5a4-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ear\" in Mooré?",
+        "questionFr": "Comment dit-on « Oreille » en mooré ?",
+        "correctAnswer": "Tʋbre",
+        "options": [
+          "Nifu",
+          "Tʋbre",
+          "Zugu",
+          "Noore"
+        ],
+        "explain": "\"Tʋbre\" = Ear.",
+        "explainFr": "« Tʋbre » = Oreille."
+      },
+      {
+        "id": "mo-k5a4-q14",
+        "type": "multiple-choice",
+        "question": "Do what Noaga says: \"Wilg f tʋbre.\"",
+        "questionFr": "Fais ce que dit Noaga : « Wilg f tʋbre. »",
+        "correctAnswer": "Ear",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Ear"
+        ],
+        "correctAnswerFr": "Oreille",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Oreille"
+        ],
+        "explain": "\"Tʋbre\" = ear.",
+        "explainFr": "« Tʋbre » = oreille.",
+        "act": {
+          "scene": "body",
+          "line": "Wilg f tʋbre.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "mo-k5a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mouth\" in Mooré?",
+        "questionFr": "Comment dit-on « Bouche » en mooré ?",
+        "correctAnswer": "Noore",
+        "options": [
+          "Noore",
+          "Nugu",
+          "Tʋbre",
+          "Zugu"
+        ],
+        "explain": "\"Noore\" = Mouth.",
+        "explainFr": "« Noore » = Bouche."
+      },
+      {
+        "id": "mo-k5a4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nose\" in Mooré?",
+        "questionFr": "Comment dit-on « Nez » en mooré ?",
+        "correctAnswer": "Yõore",
+        "options": [
+          "Tʋbre",
+          "Yõore",
+          "Zugu",
+          "Nifu"
+        ],
+        "explain": "\"Yõore\" = Nose.",
+        "explainFr": "« Yõore » = Nez."
+      },
+      {
+        "id": "mo-k5a4-q17",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Wilg-m f nugu.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Wilg-m f nugu. »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "\"Wilg-m\" = show me. Nugu = hand.",
+        "explainFr": "« Wilg-m » = montre-moi. Nugu = main.",
+        "act": {
+          "scene": "body",
+          "line": "Wilg-m f nugu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k5a4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eye\" in Mooré?",
+        "questionFr": "Comment dit-on « Œil » en mooré ?",
+        "correctAnswer": "Nifu",
+        "options": [
+          "Yõore",
+          "Nifu",
+          "Nugu",
+          "Naoore"
+        ],
+        "explain": "\"Nifu\" = eye; \"nini\" = eyes.",
+        "explainFr": "« Nifu » = œil ; « nini » = yeux."
+      },
+      {
+        "id": "mo-k5a4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Head\" in Mooré?",
+        "questionFr": "Comment dit-on « Tête » en mooré ?",
+        "correctAnswer": "Zugu",
+        "options": [
+          "Tʋbre",
+          "Zugu",
+          "Nifu",
+          "Yõore"
+        ],
+        "explain": "\"Zugu\" = head, and also \"on top\": taablã zugu = on the table's head.",
+        "explainFr": "« Zugu » = tête, et aussi « dessus » : taablã zugu = sur la table."
+      },
+      {
+        "id": "mo-k5a4-q20",
+        "type": "multiple-choice",
+        "question": "Do what Yaaba Kulga says: \"Wilg f naoore.\"",
+        "questionFr": "Fais ce que dit Yaaba Kulga : « Wilg f naoore. »",
+        "correctAnswer": "Leg and foot",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Leg and foot"
+        ],
+        "correctAnswerFr": "Jambe et pied",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Jambe et pied"
+        ],
+        "explain": "\"Naoore\" = leg and foot.",
+        "explainFr": "« Naoore » = jambe et pied.",
+        "act": {
+          "scene": "body",
+          "line": "Wilg f naoore.",
+          "npc": "elder"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mo-k5a-5",
+    "stageId": "moore-stage-5",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the market chest",
+    "titleFr": "Révision : le coffre du marché",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k5a5-q1",
+        "type": "multiple-choice",
+        "question": "Rasmata brought things for the shop and says: \"Yaa sõama, pis-naase.\" Pay in 50-franc coins.",
+        "questionFr": "Rasmata a livré la boutique et dit : « Yaa sõama, pis-naase. » Paie en pièces de 50 francs.",
+        "correctAnswer": "200",
+        "options": [
+          "100",
+          "150",
+          "200",
+          "250"
+        ],
+        "explain": "A deal: 200 francs.",
+        "explainFr": "Marché conclu : 200 francs.",
+        "act": {
+          "scene": "shop",
+          "line": "Yaa sõama, pis-naase.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 50
+        }
+      },
+      {
+        "id": "mo-k5a5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"M pa tõe ye\" mean?",
+        "questionFr": "Que veut dire « M pa tõe ye » ?",
+        "correctAnswer": "I cannot",
+        "options": [
+          "Bargain",
+          "Money, price",
+          "I cannot",
+          "Lower the price"
+        ],
+        "correctAnswerFr": "Je ne peux pas",
+        "optionsFr": [
+          "Marchander",
+          "Argent, prix",
+          "Je ne peux pas",
+          "Baisse le prix"
+        ],
+        "explain": "\"Tõe\" = can; \"pa … ye\" = not.",
+        "explainFr": "« Tõe » = pouvoir ; « pa … ye » = ne … pas."
+      },
+      {
+        "id": "mo-k5a5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Friday\" in Mooré?",
+        "questionFr": "Comment dit-on « Vendredi » en mooré ?",
+        "correctAnswer": "Arzũma",
+        "options": [
+          "Arzũma",
+          "Tẽne",
+          "Hato",
+          "Talaato"
+        ],
+        "explain": "\"Arzũma\" = Friday: the day of the big midday prayer at the mosque.",
+        "explainFr": "« Arzũma » = vendredi : le jour de la grande prière de midi à la mosquée."
+      },
+      {
+        "id": "mo-k5a5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"The big market\" in Mooré?",
+        "questionFr": "Comment dit-on « Le grand marché » en mooré ?",
+        "correctAnswer": "Raag-kãsenga",
+        "options": [
+          "Woto",
+          "Kobre",
+          "Raaga",
+          "Raag-kãsenga"
+        ],
+        "explain": "\"Raag-kãsenga\" = The big market.",
+        "explainFr": "« Raag-kãsenga » = Le grand marché."
+      },
+      {
+        "id": "mo-k5a5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nose\" in Mooré?",
+        "questionFr": "Comment dit-on « Nez » en mooré ?",
+        "correctAnswer": "Yõore",
+        "options": [
+          "Tʋbre",
+          "Yõore",
+          "Zugu",
+          "Nifu"
+        ],
+        "explain": "\"Yõore\" = Nose.",
+        "explainFr": "« Yõore » = Nez."
+      },
+      {
+        "id": "mo-k5a5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"This, like this\" in Mooré?",
+        "questionFr": "Comment dit-on « Ceci, comme ça » en mooré ?",
+        "correctAnswer": "Woto",
+        "options": [
+          "Raag-kãsenga",
+          "Raadenga",
+          "Woto",
+          "Raaga"
+        ],
+        "explain": "\"Woto\" = This, like this.",
+        "explainFr": "« Woto » = Ceci, comme ça."
+      },
+      {
+        "id": "mo-k5a5-q7",
+        "type": "multiple-choice",
+        "question": "Do what Noaga says: \"Wilg f nifu.\"",
+        "questionFr": "Fais ce que dit Noaga : « Wilg f nifu. »",
+        "correctAnswer": "Eyes",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Yeux",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Nifu\" = eye.",
+        "explainFr": "« Nifu » = œil.",
+        "act": {
+          "scene": "body",
+          "line": "Wilg f nifu.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "mo-k5a5-q8",
+        "type": "multiple-choice",
+        "question": "Do what Yaaba Kulga asks: \"Mam data fu-yergã.\"",
+        "questionFr": "Fais ce que demande Yaaba Kulga : « Mam data fu-yergã. »",
+        "correctAnswer": "Give the shirt",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals"
+        ],
+        "correctAnswerFr": "Donne la chemise",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales"
+        ],
+        "explain": "\"Fu-yergo\" = shirt.",
+        "explainFr": "« Fu-yergo » = chemise.",
+        "act": {
+          "scene": "cloth",
+          "line": "Mam data fu-yergã.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "mo-k5a5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Add a little for me\" in Mooré?",
+        "questionFr": "Comment dit-on « Ajoute-moi un peu » en mooré ?",
+        "correctAnswer": "Paas-m bilfu",
+        "options": [
+          "Boog ligdã",
+          "M pa tõe ye",
+          "Paas-m bilfu",
+          "Ligdi"
+        ],
+        "explain": "\"Paase\" = add: a good customer asks for a little extra.",
+        "explainFr": "« Paase » = ajouter : un bon client demande un petit plus."
+      },
+      {
+        "id": "mo-k5a5-q10",
+        "type": "multiple-choice",
+        "question": "Many families go to church on this day, after Saturday. Which day?",
+        "questionFr": "Beaucoup de familles vont à l'église ce jour-là, après samedi. Quel jour ?",
+        "correctAnswer": "Hato",
+        "options": [
+          "Hato",
+          "Tẽne",
+          "Arba",
+          "Lamusa"
+        ],
+        "explain": "In Burkina, Muslims, Christians and the old religion live side by side: arzũma at the mosque, hato at church.",
+        "explainFr": "Au Burkina, musulmans, chrétiens et la religion des ancêtres vivent côte à côte : arzũma à la mosquée, hato à l'église."
+      },
+      {
+        "id": "mo-k5a5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Zugu\" mean?",
+        "questionFr": "Que veut dire « Zugu » ?",
+        "correctAnswer": "Head",
+        "options": [
+          "Nose",
+          "Head",
+          "Eye",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Nez",
+          "Tête",
+          "Œil",
+          "Bouche"
+        ],
+        "explain": "\"Zugu\" = head, and also \"on top\": taablã zugu = on the table's head.",
+        "explainFr": "« Zugu » = tête, et aussi « dessus » : taablã zugu = sur la table."
+      },
+      {
+        "id": "mo-k5a5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Head\" in Mooré?",
+        "questionFr": "Comment dit-on « Tête » en mooré ?",
+        "correctAnswer": "Zugu",
+        "options": [
+          "Tʋbre",
+          "Zugu",
+          "Nifu",
+          "Yõore"
+        ],
+        "explain": "\"Zugu\" = head, and also \"on top\": taablã zugu = on the table's head.",
+        "explainFr": "« Zugu » = tête, et aussi « dessus » : taablã zugu = sur la table."
+      },
+      {
+        "id": "mo-k5a5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wear nice clothes\" in Mooré?",
+        "questionFr": "Comment dit-on « Porter de beaux habits » en mooré ?",
+        "correctAnswer": "Fidi",
+        "options": [
+          "Fidi",
+          "Raadenga",
+          "Kobre",
+          "Raaga"
+        ],
+        "explain": "The dictionary: \"Pagã fida a meng ne fu-paale\" = the woman wears new clothes.",
+        "explainFr": "Le dictionnaire : « Pagã fida a meng ne fu-paale » = la femme porte des habits neufs."
+      },
+      {
+        "id": "mo-k5a5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"A ka zug ye\" mean?",
+        "questionFr": "Que veut dire « A ka zug ye » ?",
+        "correctAnswer": "It is expensive",
+        "options": [
+          "It is expensive",
+          "Money, price",
+          "Bargain",
+          "Lower the price"
+        ],
+        "correctAnswerFr": "C'est cher",
+        "optionsFr": [
+          "C'est cher",
+          "Argent, prix",
+          "Marchander",
+          "Baisse le prix"
+        ],
+        "explain": "\"A ka zug ye\" = It is expensive.",
+        "explainFr": "« A ka zug ye » = C'est cher."
+      },
+      {
+        "id": "mo-k5a5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Arba\" mean?",
+        "questionFr": "Que veut dire « Arba » ?",
+        "correctAnswer": "Wednesday",
+        "options": [
+          "Wednesday",
+          "Saturday",
+          "Friday",
+          "Thursday"
+        ],
+        "correctAnswerFr": "Mercredi",
+        "optionsFr": [
+          "Mercredi",
+          "Samedi",
+          "Vendredi",
+          "Jeudi"
+        ],
+        "explain": "\"Arba\" = Wednesday.",
+        "explainFr": "« Arba » = Mercredi."
+      },
+      {
+        "id": "mo-k5a5-q16",
+        "type": "multiple-choice",
+        "question": "Rũndã yaa tẽne. Beoogo …?",
+        "questionFr": "Rũndã yaa tẽne. Beoogo … ?",
+        "correctAnswer": "Talaato",
+        "options": [
+          "Talaato",
+          "Hato",
+          "Arzũma",
+          "Sibri"
+        ],
+        "explain": "Today Monday, tomorrow Tuesday.",
+        "explainFr": "Aujourd'hui lundi, demain mardi."
+      },
+      {
+        "id": "mo-k5a5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Raag-kãsenga\" mean?",
+        "questionFr": "Que veut dire « Raag-kãsenga » ?",
+        "correctAnswer": "The big market",
+        "options": [
+          "Market",
+          "Regular customer",
+          "Wear nice clothes",
+          "The big market"
+        ],
+        "correctAnswerFr": "Le grand marché",
+        "optionsFr": [
+          "Marché",
+          "Client fidèle",
+          "Porter de beaux habits",
+          "Le grand marché"
+        ],
+        "explain": "\"Raag-kãsenga\" = The big market.",
+        "explainFr": "« Raag-kãsenga » = Le grand marché."
+      },
+      {
+        "id": "mo-k5a5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bargain\" in Mooré?",
+        "questionFr": "Comment dit-on « Marchander » en mooré ?",
+        "correctAnswer": "Barse",
+        "options": [
+          "Boog ligdã",
+          "A ka zug ye",
+          "Barse",
+          "Paas-m bilfu"
+        ],
+        "explain": "\"Barse\" = bargain a price down: you will hear it all day in the big market.",
+        "explainFr": "« Barse » = marchander : on l'entend toute la journée au grand marché."
+      },
+      {
+        "id": "mo-k5a5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Arzũma\" mean?",
+        "questionFr": "Que veut dire « Arzũma » ?",
+        "correctAnswer": "Friday",
+        "options": [
+          "Tuesday",
+          "Friday",
+          "Monday",
+          "Wednesday"
+        ],
+        "correctAnswerFr": "Vendredi",
+        "optionsFr": [
+          "Mardi",
+          "Vendredi",
+          "Lundi",
+          "Mercredi"
+        ],
+        "explain": "\"Arzũma\" = Friday: the day of the big midday prayer at the mosque.",
+        "explainFr": "« Arzũma » = vendredi : le jour de la grande prière de midi à la mosquée."
+      },
+      {
+        "id": "mo-k5a5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ear\" in Mooré?",
+        "questionFr": "Comment dit-on « Oreille » en mooré ?",
+        "correctAnswer": "Tʋbre",
+        "options": [
+          "Nifu",
+          "Tʋbre",
+          "Zugu",
+          "Noore"
+        ],
+        "explain": "\"Tʋbre\" = Ear.",
+        "explainFr": "« Tʋbre » = Oreille."
+      }
+    ]
+  },
+  {
+    "id": "mo-k5a-6",
+    "stageId": "moore-stage-5",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A Saturday at the big market",
+    "titleFr": "Un samedi au grand marché",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k5a6-q1",
+        "type": "multiple-choice",
+        "question": "Saturday morning: Rasmata says \"Wa tɩ d kẽng raag-kãsenga!\" What does she want?",
+        "questionFr": "Samedi matin : Rasmata dit « Wa tɩ d kẽng raag-kãsenga ! » Que veut-elle ?",
+        "correctAnswer": "To go to the big market",
+        "options": [
+          "To go to the big market",
+          "To sleep",
+          "To cook",
+          "To go to school"
+        ],
+        "correctAnswerFr": "Aller au grand marché",
+        "optionsFr": [
+          "Aller au grand marché",
+          "Dormir",
+          "Cuisiner",
+          "Aller à l'école"
+        ],
+        "explain": "\"Wa tɩ d kẽng\" = come, let us go.",
+        "explainFr": "« Wa tɩ d kẽng » = viens, allons-y.",
+        "talk": {
+          "who": "ada",
+          "line": "Wa tɩ d kẽng raag-kãsenga!",
+          "wave": true
+        }
+      },
+      {
+        "id": "mo-k5a6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Noore\" mean?",
+        "questionFr": "Que veut dire « Noore » ?",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Eye",
+          "Hand",
+          "Ear",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Œil",
+          "Main",
+          "Oreille",
+          "Bouche"
+        ],
+        "explain": "\"Noore\" = Mouth.",
+        "explainFr": "« Noore » = Bouche."
+      },
+      {
+        "id": "mo-k5a6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Fidi\" mean?",
+        "questionFr": "Que veut dire « Fidi » ?",
+        "correctAnswer": "Wear nice clothes",
+        "options": [
+          "Boubou, long robe",
+          "Market",
+          "This, like this",
+          "Wear nice clothes"
+        ],
+        "correctAnswerFr": "Porter de beaux habits",
+        "optionsFr": [
+          "Boubou",
+          "Marché",
+          "Ceci, comme ça",
+          "Porter de beaux habits"
+        ],
+        "explain": "The dictionary: \"Pagã fida a meng ne fu-paale\" = the woman wears new clothes.",
+        "explainFr": "Le dictionnaire : « Pagã fida a meng ne fu-paale » = la femme porte des habits neufs."
+      },
+      {
+        "id": "mo-k5a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Kõ-m peendã.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Kõ-m peendã. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "The cloth.",
+        "explainFr": "Le tissu.",
+        "act": {
+          "scene": "cloth",
+          "line": "Kõ-m peendã.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k5a6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Yõore\" mean?",
+        "questionFr": "Que veut dire « Yõore » ?",
+        "correctAnswer": "Nose",
+        "options": [
+          "Nose",
+          "Hand",
+          "Head",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Nez",
+        "optionsFr": [
+          "Nez",
+          "Main",
+          "Tête",
+          "Bouche"
+        ],
+        "explain": "\"Yõore\" = Nose.",
+        "explainFr": "« Yõore » = Nez."
+      },
+      {
+        "id": "mo-k5a6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Nugu\" mean?",
+        "questionFr": "Que veut dire « Nugu » ?",
+        "correctAnswer": "Hand",
+        "options": [
+          "Ear",
+          "Nose",
+          "Hand",
+          "Head"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Oreille",
+          "Nez",
+          "Main",
+          "Tête"
+        ],
+        "explain": "\"Nugu\" = Hand.",
+        "explainFr": "« Nugu » = Main."
+      },
+      {
+        "id": "mo-k5a6-q7",
+        "type": "multiple-choice",
+        "question": "Too dear! What do you say?",
+        "questionFr": "Trop cher ! Que dis-tu ?",
+        "correctAnswer": "A ka zug ye, boog ligdã",
+        "options": [
+          "A ka zug ye, boog ligdã",
+          "Kõ-m ligd-bãoonego",
+          "M pa tõe ye",
+          "Wa tɩ d kẽng"
+        ]
+      },
+      {
+        "id": "mo-k5a6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Monday\" in Mooré?",
+        "questionFr": "Comment dit-on « Lundi » en mooré ?",
+        "correctAnswer": "Tẽne",
+        "options": [
+          "Tẽne",
+          "Sibri",
+          "Arzũma",
+          "Hato"
+        ],
+        "explain": "\"Tẽne\" = Monday.",
+        "explainFr": "« Tẽne » = Lundi."
+      },
+      {
+        "id": "mo-k5a6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Market\" in Mooré?",
+        "questionFr": "Comment dit-on « Marché » en mooré ?",
+        "correctAnswer": "Raaga",
+        "options": [
+          "Raaga",
+          "Woto",
+          "Fidi",
+          "Kobre"
+        ],
+        "explain": "\"Raaga\" = market; \"raag-kãsenga\" = the big market, like Rood Woko in Ouagadougou.",
+        "explainFr": "« Raaga » = marché ; « raag-kãsenga » = le grand marché, comme Rood Woko à Ouagadougou."
+      },
+      {
+        "id": "mo-k5a6-q10",
+        "type": "multiple-choice",
+        "question": "Rasmata brought things for the shop and says: \"Yaa sõama, pis-naase.\" Pay in 50-franc coins.",
+        "questionFr": "Rasmata a livré la boutique et dit : « Yaa sõama, pis-naase. » Paie en pièces de 50 francs.",
+        "correctAnswer": "200",
+        "options": [
+          "100",
+          "150",
+          "200",
+          "250"
+        ],
+        "explain": "200 francs.",
+        "explainFr": "200 francs.",
+        "act": {
+          "scene": "shop",
+          "line": "Yaa sõama, pis-naase.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 50
+        }
+      },
+      {
+        "id": "mo-k5a6-q11",
+        "type": "multiple-choice",
+        "question": "The cloth is 250 francs. You think it is too much. What do you say?",
+        "questionFr": "Le tissu coûte 250 francs. Tu trouves ça trop. Que dis-tu ?",
+        "correctAnswer": "A ka zug ye, boog ligdã",
+        "options": [
+          "A ka zug ye, boog ligdã",
+          "Kõ-m ligd-bãoonego",
+          "Yaa neere",
+          "Barka"
+        ]
+      },
+      {
+        "id": "mo-k5a6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Tʋbre\" mean?",
+        "questionFr": "Que veut dire « Tʋbre » ?",
+        "correctAnswer": "Ear",
+        "options": [
+          "Eye",
+          "Hand",
+          "Ear",
+          "Head"
+        ],
+        "correctAnswerFr": "Oreille",
+        "optionsFr": [
+          "Œil",
+          "Main",
+          "Oreille",
+          "Tête"
+        ],
+        "explain": "\"Tʋbre\" = Ear.",
+        "explainFr": "« Tʋbre » = Oreille."
+      },
+      {
+        "id": "mo-k5a6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Yaaba Kulga says: \"Nebã yaa wʋsgo! Wilg-m f nugu.\"",
+        "questionFr": "Fais ce que dit Yaaba Kulga : « Nebã yaa wʋsgo! Wilg-m f nugu. »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "Big crowd: give Yaaba your hand so you don't get lost.",
+        "explainFr": "Grande foule : donne la main à Yaaba pour ne pas te perdre.",
+        "act": {
+          "scene": "body",
+          "line": "Nebã yaa wʋsgo! Wilg-m f nugu.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "mo-k5a6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Saturday\" in Mooré?",
+        "questionFr": "Comment dit-on « Samedi » en mooré ?",
+        "correctAnswer": "Sibri",
+        "options": [
+          "Lamusa",
+          "Hato",
+          "Sibri",
+          "Arba"
+        ],
+        "explain": "\"Sibri\" = Saturday.",
+        "explainFr": "« Sibri » = Samedi."
+      },
+      {
+        "id": "mo-k5a6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Boubou, long robe\" in Mooré?",
+        "questionFr": "Comment dit-on « Boubou » en mooré ?",
+        "correctAnswer": "Kobre",
+        "options": [
+          "Fidi",
+          "Raaga",
+          "Raag-kãsenga",
+          "Kobre"
+        ],
+        "explain": "\"Kobre\" = Boubou, long robe.",
+        "explainFr": "« Kobre » = Boubou."
+      },
+      {
+        "id": "mo-k5a6-q16",
+        "type": "multiple-choice",
+        "question": "Do what Noaga asks: \"Mam data neodã.\"",
+        "questionFr": "Fais ce que demande Noaga : « Mam data neodã. »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "New shoes for Noaga.",
+        "explainFr": "Des chaussures pour Noaga.",
+        "act": {
+          "scene": "cloth",
+          "line": "Mam data neodã.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "mo-k5a6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is expensive\" in Mooré?",
+        "questionFr": "Comment dit-on « C'est cher » en mooré ?",
+        "correctAnswer": "A ka zug ye",
+        "options": [
+          "M pa tõe ye",
+          "A ka zug ye",
+          "Boog ligdã",
+          "Paas-m bilfu"
+        ],
+        "explain": "\"A ka zug ye\" = It is expensive.",
+        "explainFr": "« A ka zug ye » = C'est cher."
+      },
+      {
+        "id": "mo-k5a6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bargain\" in Mooré?",
+        "questionFr": "Comment dit-on « Marchander » en mooré ?",
+        "correctAnswer": "Barse",
+        "options": [
+          "Boog ligdã",
+          "A ka zug ye",
+          "Barse",
+          "Paas-m bilfu"
+        ],
+        "explain": "\"Barse\" = bargain a price down: you will hear it all day in the big market.",
+        "explainFr": "« Barse » = marchander : on l'entend toute la journée au grand marché."
+      },
+      {
+        "id": "mo-k5a6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"This, like this\" in Mooré?",
+        "questionFr": "Comment dit-on « Ceci, comme ça » en mooré ?",
+        "correctAnswer": "Woto",
+        "options": [
+          "Raag-kãsenga",
+          "Raadenga",
+          "Woto",
+          "Raaga"
+        ],
+        "explain": "\"Woto\" = This, like this.",
+        "explainFr": "« Woto » = Ceci, comme ça."
+      },
+      {
+        "id": "mo-k5a6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Woto\" mean?",
+        "questionFr": "Que veut dire « Woto » ?",
+        "correctAnswer": "This, like this",
+        "options": [
+          "Regular customer",
+          "The big market",
+          "This, like this",
+          "Market"
+        ],
+        "correctAnswerFr": "Ceci, comme ça",
+        "optionsFr": [
+          "Client fidèle",
+          "Le grand marché",
+          "Ceci, comme ça",
+          "Marché"
+        ],
+        "explain": "\"Woto\" = This, like this.",
+        "explainFr": "« Woto » = Ceci, comme ça."
+      }
+    ]
+  },
+  {
+    "id": "mo-k5a-7",
+    "stageId": "moore-stage-5",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The market test",
+    "titleFr": "L'épreuve du marché",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k5a7-q1",
+        "type": "multiple-choice",
+        "question": "The market test. A seller asks 250 francs for a shirt worth 150. Best answer?",
+        "questionFr": "L'épreuve du marché. Une vendeuse demande 250 francs pour une chemise qui en vaut 150. Meilleure réponse ?",
+        "correctAnswer": "A ka zug ye, boog ligdã",
+        "options": [
+          "A ka zug ye, boog ligdã",
+          "Yaa sõama, kõ-m",
+          "Ayo, barka",
+          "Kõ-m ligd-bãoonego"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Pis-nu!"
+        }
+      },
+      {
+        "id": "mo-k5a7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Woto\" mean?",
+        "questionFr": "Que veut dire « Woto » ?",
+        "correctAnswer": "This, like this",
+        "options": [
+          "Regular customer",
+          "The big market",
+          "This, like this",
+          "Market"
+        ],
+        "correctAnswerFr": "Ceci, comme ça",
+        "optionsFr": [
+          "Client fidèle",
+          "Le grand marché",
+          "Ceci, comme ça",
+          "Marché"
+        ],
+        "explain": "\"Woto\" = This, like this.",
+        "explainFr": "« Woto » = Ceci, comme ça."
+      },
+      {
+        "id": "mo-k5a7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Add a little for me\" in Mooré?",
+        "questionFr": "Comment dit-on « Ajoute-moi un peu » en mooré ?",
+        "correctAnswer": "Paas-m bilfu",
+        "options": [
+          "Boog ligdã",
+          "M pa tõe ye",
+          "Paas-m bilfu",
+          "Ligdi"
+        ],
+        "explain": "\"Paase\" = add: a good customer asks for a little extra.",
+        "explainFr": "« Paase » = ajouter : un bon client demande un petit plus."
+      },
+      {
+        "id": "mo-k5a7-m3",
+        "type": "multiple-choice",
+        "question": "Many families go to church on this day, after Saturday. Which day?",
+        "questionFr": "Beaucoup de familles vont à l'église ce jour-là, après samedi. Quel jour ?",
+        "correctAnswer": "Hato",
+        "options": [
+          "Hato",
+          "Tẽne",
+          "Arba",
+          "Lamusa"
+        ],
+        "explain": "In Burkina, Muslims, Christians and the old religion live side by side: arzũma at the mosque, hato at church.",
+        "explainFr": "Au Burkina, musulmans, chrétiens et la religion des ancêtres vivent côte à côte : arzũma à la mosquée, hato à l'église."
+      },
+      {
+        "id": "mo-k5a7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Hato\" mean?",
+        "questionFr": "Que veut dire « Hato » ?",
+        "correctAnswer": "Sunday",
+        "options": [
+          "Sunday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday"
+        ],
+        "correctAnswerFr": "Dimanche",
+        "optionsFr": [
+          "Dimanche",
+          "Mardi",
+          "Mercredi",
+          "Jeudi"
+        ],
+        "explain": "\"Hato\" = Sunday.",
+        "explainFr": "« Hato » = Dimanche."
+      },
+      {
+        "id": "mo-k5a7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Tẽne\" mean?",
+        "questionFr": "Que veut dire « Tẽne » ?",
+        "correctAnswer": "Monday",
+        "options": [
+          "Thursday",
+          "Monday",
+          "Friday",
+          "Wednesday"
+        ],
+        "correctAnswerFr": "Lundi",
+        "optionsFr": [
+          "Jeudi",
+          "Lundi",
+          "Vendredi",
+          "Mercredi"
+        ],
+        "explain": "\"Tẽne\" = Monday.",
+        "explainFr": "« Tẽne » = Lundi."
+      },
+      {
+        "id": "mo-k5a7-m6",
+        "type": "multiple-choice",
+        "question": "Rasmata brought things for the shop and says: \"Yaa sõama, pis-naase.\" Pay in 50-franc coins.",
+        "questionFr": "Rasmata a livré la boutique et dit : « Yaa sõama, pis-naase. » Paie en pièces de 50 francs.",
+        "correctAnswer": "200",
+        "options": [
+          "100",
+          "150",
+          "200",
+          "250"
+        ],
+        "explain": "200 francs.",
+        "explainFr": "200 francs.",
+        "act": {
+          "scene": "shop",
+          "line": "Yaa sõama, pis-naase.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 50
+        }
+      },
+      {
+        "id": "mo-k5a7-m7",
+        "type": "multiple-choice",
+        "question": "Do what Yaaba Kulga says: \"Nebã yaa wʋsgo! Wilg-m f nugu.\"",
+        "questionFr": "Fais ce que dit Yaaba Kulga : « Nebã yaa wʋsgo! Wilg-m f nugu. »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "Big crowd: give Yaaba your hand so you don't get lost.",
+        "explainFr": "Grande foule : donne la main à Yaaba pour ne pas te perdre.",
+        "act": {
+          "scene": "body",
+          "line": "Nebã yaa wʋsgo! Wilg-m f nugu.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "mo-k5a7-m8",
+        "type": "type-answer",
+        "question": "Type \"Bargain\" in Mooré",
+        "questionFr": "Écris « Marchander » en mooré",
+        "correctAnswer": "Barse",
+        "explain": "\"Barse\" = bargain a price down: you will hear it all day in the big market.",
+        "explainFr": "« Barse » = marchander : on l'entend toute la journée au grand marché."
+      },
+      {
+        "id": "mo-k5a7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Naoore\" mean?",
+        "questionFr": "Que veut dire « Naoore » ?",
+        "correctAnswer": "Leg, foot",
+        "options": [
+          "Leg, foot",
+          "Head",
+          "Mouth",
+          "Hand"
+        ],
+        "correctAnswerFr": "Jambe, pied",
+        "optionsFr": [
+          "Jambe, pied",
+          "Tête",
+          "Bouche",
+          "Main"
+        ],
+        "explain": "\"Naoore\" = Leg, foot.",
+        "explainFr": "« Naoore » = Jambe, pied."
+      },
+      {
+        "id": "mo-k5a7-m10",
+        "type": "type-answer",
+        "question": "Type \"Thursday\" in Mooré.",
+        "questionFr": "Écris « jeudi » en mooré.",
+        "correctAnswer": "Lamusa"
+      },
+      {
+        "id": "mo-k5a7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Paas-m bilfu\" mean?",
+        "questionFr": "Que veut dire « Paas-m bilfu » ?",
+        "correctAnswer": "Add a little for me",
+        "options": [
+          "Money, price",
+          "Add a little for me",
+          "Bargain",
+          "I cannot"
+        ],
+        "correctAnswerFr": "Ajoute-moi un peu",
+        "optionsFr": [
+          "Argent, prix",
+          "Ajoute-moi un peu",
+          "Marchander",
+          "Je ne peux pas"
+        ],
+        "explain": "\"Paase\" = add: a good customer asks for a little extra.",
+        "explainFr": "« Paase » = ajouter : un bon client demande un petit plus."
+      },
+      {
+        "id": "mo-k5a7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"The big market\" in Mooré?",
+        "questionFr": "Comment dit-on « Le grand marché » en mooré ?",
+        "correctAnswer": "Raag-kãsenga",
+        "options": [
+          "Woto",
+          "Kobre",
+          "Raaga",
+          "Raag-kãsenga"
+        ],
+        "explain": "\"Raag-kãsenga\" = The big market.",
+        "explainFr": "« Raag-kãsenga » = Le grand marché."
+      },
+      {
+        "id": "mo-k5a7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eye\" in Mooré?",
+        "questionFr": "Comment dit-on « Œil » en mooré ?",
+        "correctAnswer": "Nifu",
+        "options": [
+          "Yõore",
+          "Nifu",
+          "Nugu",
+          "Naoore"
+        ],
+        "explain": "\"Nifu\" = eye; \"nini\" = eyes.",
+        "explainFr": "« Nifu » = œil ; « nini » = yeux."
+      },
+      {
+        "id": "mo-k5a7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nose\" in Mooré?",
+        "questionFr": "Comment dit-on « Nez » en mooré ?",
+        "correctAnswer": "Yõore",
+        "options": [
+          "Tʋbre",
+          "Yõore",
+          "Zugu",
+          "Nifu"
+        ],
+        "explain": "\"Yõore\" = Nose.",
+        "explainFr": "« Yõore » = Nez."
+      },
+      {
+        "id": "mo-k5a7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Zugu\" mean?",
+        "questionFr": "Que veut dire « Zugu » ?",
+        "correctAnswer": "Head",
+        "options": [
+          "Nose",
+          "Head",
+          "Eye",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Nez",
+          "Tête",
+          "Œil",
+          "Bouche"
+        ],
+        "explain": "\"Zugu\" = head, and also \"on top\": taablã zugu = on the table's head.",
+        "explainFr": "« Zugu » = tête, et aussi « dessus » : taablã zugu = sur la table."
+      },
+      {
+        "id": "mo-k5a7-m16",
+        "type": "type-answer",
+        "question": "Type \"Market\" in Mooré",
+        "questionFr": "Écris « Marché » en mooré",
+        "correctAnswer": "Raaga",
+        "explain": "\"Raaga\" = market; \"raag-kãsenga\" = the big market, like Rood Woko in Ouagadougou.",
+        "explainFr": "« Raaga » = marché ; « raag-kãsenga » = le grand marché, comme Rood Woko à Ouagadougou."
+      },
+      {
+        "id": "mo-k5a7-m17",
+        "type": "multiple-choice",
+        "question": "The cloth is 250 francs. You think it is too much. What do you say?",
+        "questionFr": "Le tissu coûte 250 francs. Tu trouves ça trop. Que dis-tu ?",
+        "correctAnswer": "A ka zug ye, boog ligdã",
+        "options": [
+          "A ka zug ye, boog ligdã",
+          "Kõ-m ligd-bãoonego",
+          "Yaa neere",
+          "Barka"
+        ]
+      },
+      {
+        "id": "mo-k5a7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Market\" in Mooré?",
+        "questionFr": "Comment dit-on « Marché » en mooré ?",
+        "correctAnswer": "Raaga",
+        "options": [
+          "Raaga",
+          "Woto",
+          "Fidi",
+          "Kobre"
+        ],
+        "explain": "\"Raaga\" = market; \"raag-kãsenga\" = the big market, like Rood Woko in Ouagadougou.",
+        "explainFr": "« Raaga » = marché ; « raag-kãsenga » = le grand marché, comme Rood Woko à Ouagadougou."
+      },
+      {
+        "id": "mo-k5a7-q20",
+        "type": "multiple-choice",
+        "question": "The seller laughs: \"Fo yaa raag biiga!\" What are you?",
+        "questionFr": "La vendeuse rit : « Fo yaa raag biiga ! » Que es-tu ?",
+        "correctAnswer": "A child of the market",
+        "options": [
+          "A child of the market",
+          "A stranger",
+          "A drummer",
+          "A teacher"
+        ],
+        "correctAnswerFr": "Un enfant du marché",
+        "optionsFr": [
+          "Un enfant du marché",
+          "Un étranger",
+          "Un tambourineur",
+          "Un enseignant"
+        ],
+        "explain": "\"Raag biiga\" = child of the market (the dictionary: a market trader): your title for this stage!",
+        "explainFr": "« Raag biiga » = enfant du marché (le dictionnaire : un commerçant du marché) : ton titre !",
+        "talk": {
+          "who": "ada",
+          "line": "Fo yaa raag biiga!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "mo-k5b-1",
+    "stageId": "moore-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "M bẽedame: I am sick",
+    "titleFr": "M bẽedame : je suis malade",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k5b1-q1",
+        "type": "multiple-choice",
+        "question": "Noaga looks pale: \"M bẽedame.\" What is wrong?",
+        "questionFr": "Noaga est pâle : « M bẽedame. » Qu'est-ce qui ne va pas ?",
+        "correctAnswer": "He is sick",
+        "options": [
+          "He is sick",
+          "He is hungry",
+          "He is happy",
+          "He is late"
+        ],
+        "correctAnswerFr": "Il est malade",
+        "optionsFr": [
+          "Il est malade",
+          "Il a faim",
+          "Il est content",
+          "Il est en retard"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "M bẽedame…"
+        }
+      },
+      {
+        "id": "mo-k5b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"M bẽedame\" mean?",
+        "questionFr": "Que veut dire « M bẽedame » ?",
+        "correctAnswer": "I am sick",
+        "options": [
+          "Body",
+          "Heat, fever, temperature",
+          "I am sick",
+          "Cold; malaria"
+        ],
+        "correctAnswerFr": "Je suis malade",
+        "optionsFr": [
+          "Corps",
+          "Chaleur, fièvre, température",
+          "Je suis malade",
+          "Rhume ; paludisme"
+        ],
+        "explain": "The dictionary: \"A bẽedame\" = he is sick.",
+        "explainFr": "Le dictionnaire : « A bẽedame » = il est malade."
+      },
+      {
+        "id": "mo-k5b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Tʋʋlem\" mean?",
+        "questionFr": "Que veut dire « Tʋʋlem » ?",
+        "correctAnswer": "Heat, fever, temperature",
+        "options": [
+          "I am well (peace only)",
+          "I am sick",
+          "Heat, fever, temperature",
+          "Body"
+        ],
+        "correctAnswerFr": "Chaleur, fièvre, température",
+        "optionsFr": [
+          "Je vais bien",
+          "Je suis malade",
+          "Chaleur, fièvre, température",
+          "Corps"
+        ],
+        "explain": "\"Tʋʋlem\" = Heat, fever, temperature.",
+        "explainFr": "« Tʋʋlem » = Chaleur, fièvre, température."
+      },
+      {
+        "id": "mo-k5b1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Meoogo\" mean?",
+        "questionFr": "Que veut dire « Meoogo » ?",
+        "correctAnswer": "Cold; malaria",
+        "options": [
+          "I am well (peace only)",
+          "Cold; malaria",
+          "Body",
+          "I am sick"
+        ],
+        "correctAnswerFr": "Rhume ; paludisme",
+        "optionsFr": [
+          "Je vais bien",
+          "Rhume ; paludisme",
+          "Corps",
+          "Je suis malade"
+        ],
+        "explain": "\"Meoogo\" = a cold, and also malaria: it comes with the mosquitoes in the rainy season.",
+        "explainFr": "« Meoogo » = rhume, et aussi paludisme : il arrive avec les moustiques à la saison des pluies."
+      },
+      {
+        "id": "mo-k5b1-q5",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Wilg f zugu. Tʋʋlem bee?\"",
+        "questionFr": "Fais ce que dit Rasmata : « Wilg f zugu. Tʋʋlem bee? »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Show your head: is there fever? A hot body (tʋʋlem) can mean meoogo, malaria.",
+        "explainFr": "Montre ta tête : y a-t-il de la fièvre ? Un corps chaud (tʋʋlem) peut vouloir dire meoogo, le paludisme.",
+        "act": {
+          "scene": "body",
+          "line": "Wilg f zugu. Tʋʋlem bee?",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k5b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"M tadgame\" mean?",
+        "questionFr": "Que veut dire « M tadgame » ?",
+        "correctAnswer": "I am tired",
+        "options": [
+          "Body",
+          "I am well (peace only)",
+          "I am tired",
+          "I am sick"
+        ],
+        "correctAnswerFr": "Je suis fatigué",
+        "optionsFr": [
+          "Corps",
+          "Je vais bien",
+          "Je suis fatigué",
+          "Je suis malade"
+        ],
+        "explain": "\"Tadge\" = be tired, worn out.",
+        "explainFr": "« Tadge » = être fatigué, épuisé."
+      },
+      {
+        "id": "mo-k5b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Yĩnga\" mean?",
+        "questionFr": "Que veut dire « Yĩnga » ?",
+        "correctAnswer": "Body",
+        "options": [
+          "Body",
+          "Cold; malaria",
+          "I am sick",
+          "Heat, fever, temperature"
+        ],
+        "correctAnswerFr": "Corps",
+        "optionsFr": [
+          "Corps",
+          "Rhume ; paludisme",
+          "Je suis malade",
+          "Chaleur, fièvre, température"
+        ],
+        "explain": "\"Yĩnga\" = Body.",
+        "explainFr": "« Yĩnga » = Corps."
+      },
+      {
+        "id": "mo-k5b1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Laafɩ bala\" mean?",
+        "questionFr": "Que veut dire « Laafɩ bala » ?",
+        "correctAnswer": "I am well (peace only)",
+        "options": [
+          "I am tired",
+          "Body",
+          "I am well (peace only)",
+          "I am sick"
+        ],
+        "correctAnswerFr": "Je vais bien",
+        "optionsFr": [
+          "Je suis fatigué",
+          "Corps",
+          "Je vais bien",
+          "Je suis malade"
+        ],
+        "explain": "\"Laafɩ bala\" = I am well (peace only).",
+        "explainFr": "« Laafɩ bala » = Je vais bien."
+      },
+      {
+        "id": "mo-k5b1-q9",
+        "type": "multiple-choice",
+        "question": "Rasmata asks \"Laafɩ bee?\" You feel fine. What do you say?",
+        "questionFr": "Rasmata demande « Laafɩ bee ? » Tu vas bien. Que dis-tu ?",
+        "correctAnswer": "Laafɩ bala",
+        "options": [
+          "Laafɩ bala",
+          "M bẽedame",
+          "M tadgame",
+          "Meoogo"
+        ]
+      },
+      {
+        "id": "mo-k5b1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am tired\" in Mooré?",
+        "questionFr": "Comment dit-on « Je suis fatigué » en mooré ?",
+        "correctAnswer": "M tadgame",
+        "options": [
+          "Laafɩ bala",
+          "M tadgame",
+          "Tʋʋlem",
+          "Yĩnga"
+        ],
+        "explain": "\"Tadge\" = be tired, worn out.",
+        "explainFr": "« Tadge » = être fatigué, épuisé."
+      },
+      {
+        "id": "mo-k5b1-q11",
+        "type": "type-answer",
+        "question": "Type \"Heat, fever, temperature\" in Mooré",
+        "questionFr": "Écris « Chaleur, fièvre, température » en mooré",
+        "correctAnswer": "Tʋʋlem",
+        "explain": "\"Tʋʋlem\" = Heat, fever, temperature.",
+        "explainFr": "« Tʋʋlem » = Chaleur, fièvre, température."
+      },
+      {
+        "id": "mo-k5b1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am sick\" in Mooré?",
+        "questionFr": "Comment dit-on « Je suis malade » en mooré ?",
+        "correctAnswer": "M bẽedame",
+        "options": [
+          "M bẽedame",
+          "Meoogo",
+          "Laafɩ bala",
+          "M tadgame"
+        ],
+        "explain": "The dictionary: \"A bẽedame\" = he is sick.",
+        "explainFr": "Le dictionnaire : « A bẽedame » = il est malade."
+      },
+      {
+        "id": "mo-k5b1-q13",
+        "type": "multiple-choice",
+        "question": "\"Meoogo\" comes with the mosquitoes in the rainy season. What is it here?",
+        "questionFr": "« Meoogo » arrive avec les moustiques à la saison des pluies. Qu'est-ce que c'est ici ?",
+        "correctAnswer": "Malaria",
+        "options": [
+          "Malaria",
+          "A food",
+          "A dance",
+          "A cloth"
+        ],
+        "correctAnswerFr": "Le paludisme",
+        "optionsFr": [
+          "Le paludisme",
+          "Un plat",
+          "Une danse",
+          "Un tissu"
+        ]
+      },
+      {
+        "id": "mo-k5b1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cold; malaria\" in Mooré?",
+        "questionFr": "Comment dit-on « Rhume ; paludisme » en mooré ?",
+        "correctAnswer": "Meoogo",
+        "options": [
+          "Yĩnga",
+          "M bẽedame",
+          "Meoogo",
+          "Tʋʋlem"
+        ],
+        "explain": "\"Meoogo\" = a cold, and also malaria: it comes with the mosquitoes in the rainy season.",
+        "explainFr": "« Meoogo » = rhume, et aussi paludisme : il arrive avec les moustiques à la saison des pluies."
+      },
+      {
+        "id": "mo-k5b1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Body\" in Mooré?",
+        "questionFr": "Comment dit-on « Corps » en mooré ?",
+        "correctAnswer": "Yĩnga",
+        "options": [
+          "Meoogo",
+          "Laafɩ bala",
+          "Yĩnga",
+          "M tadgame"
+        ],
+        "explain": "\"Yĩnga\" = Body.",
+        "explainFr": "« Yĩnga » = Corps."
+      },
+      {
+        "id": "mo-k5b1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Heat, fever, temperature\" in Mooré?",
+        "questionFr": "Comment dit-on « Chaleur, fièvre, température » en mooré ?",
+        "correctAnswer": "Tʋʋlem",
+        "options": [
+          "M bẽedame",
+          "Tʋʋlem",
+          "Laafɩ bala",
+          "M tadgame"
+        ],
+        "explain": "\"Tʋʋlem\" = Heat, fever, temperature.",
+        "explainFr": "« Tʋʋlem » = Chaleur, fièvre, température."
+      },
+      {
+        "id": "mo-k5b1-q17",
+        "type": "type-answer",
+        "question": "Say you are tired.",
+        "questionFr": "Dis que tu es fatigué.",
+        "correctAnswer": "M tadgame"
+      },
+      {
+        "id": "mo-k5b1-q18",
+        "type": "type-answer",
+        "question": "Type \"I am sick\" in Mooré",
+        "questionFr": "Écris « Je suis malade » en mooré",
+        "correctAnswer": "M bẽedame",
+        "explain": "The dictionary: \"A bẽedame\" = he is sick.",
+        "explainFr": "Le dictionnaire : « A bẽedame » = il est malade."
+      },
+      {
+        "id": "mo-k5b1-q19",
+        "type": "type-answer",
+        "question": "Type \"Cold; malaria\" in Mooré",
+        "questionFr": "Écris « Rhume ; paludisme » en mooré",
+        "correctAnswer": "Meoogo",
+        "explain": "\"Meoogo\" = a cold, and also malaria: it comes with the mosquitoes in the rainy season.",
+        "explainFr": "« Meoogo » = rhume, et aussi paludisme : il arrive avec les moustiques à la saison des pluies."
+      },
+      {
+        "id": "mo-k5b1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am well (peace only)\" in Mooré?",
+        "questionFr": "Comment dit-on « Je vais bien » en mooré ?",
+        "correctAnswer": "Laafɩ bala",
+        "options": [
+          "Yĩnga",
+          "Laafɩ bala",
+          "Meoogo",
+          "Tʋʋlem"
+        ],
+        "explain": "\"Laafɩ bala\" = I am well (peace only).",
+        "explainFr": "« Laafɩ bala » = Je vais bien."
+      }
+    ]
+  },
+  {
+    "id": "mo-k5b-2",
+    "stageId": "moore-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Bõe n zabda fo? Where it hurts",
+    "titleFr": "Bõe n zabda fo ? Où tu as mal",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k5b2-q1",
+        "type": "multiple-choice",
+        "question": "What does \"M zugã zabdame\" mean?",
+        "questionFr": "Que veut dire « M zugã zabdame » ?",
+        "correctAnswer": "My head hurts",
+        "options": [
+          "I fell down",
+          "Belly",
+          "What hurts you?",
+          "My head hurts"
+        ],
+        "correctAnswerFr": "J'ai mal à la tête",
+        "optionsFr": [
+          "Je suis tombé",
+          "Ventre",
+          "Qu'est-ce qui te fait mal ?",
+          "J'ai mal à la tête"
+        ],
+        "explain": "\"Zabde\" = hurt, ache: the dictionary has \"yĩns zabdame\" = the body aches, he is ill.",
+        "explainFr": "« Zabde » = faire mal : le dictionnaire a « yĩns zabdame » = le corps fait mal, il est malade."
+      },
+      {
+        "id": "mo-k5b2-q2",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Fo zugã zabdame? Wilg-a.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Fo zugã zabdame? Wilg-a. »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Does your head hurt? Show it.",
+        "explainFr": "Tu as mal à la tête ? Montre-la.",
+        "act": {
+          "scene": "body",
+          "line": "Fo zugã zabdame? Wilg-a.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k5b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"M pʋgã zabdame\" mean?",
+        "questionFr": "Que veut dire « M pʋgã zabdame » ?",
+        "correctAnswer": "My belly hurts",
+        "options": [
+          "Pain, hardship",
+          "What hurts you?",
+          "Belly",
+          "My belly hurts"
+        ],
+        "correctAnswerFr": "J'ai mal au ventre",
+        "optionsFr": [
+          "Douleur, peine",
+          "Qu'est-ce qui te fait mal ?",
+          "Ventre",
+          "J'ai mal au ventre"
+        ],
+        "explain": "\"M pʋgã zabdame\" = My belly hurts.",
+        "explainFr": "« M pʋgã zabdame » = J'ai mal au ventre."
+      },
+      {
+        "id": "mo-k5b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Pʋga\" mean?",
+        "questionFr": "Que veut dire « Pʋga » ?",
+        "correctAnswer": "Belly",
+        "options": [
+          "I fell down",
+          "My belly hurts",
+          "What hurts you?",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Je suis tombé",
+          "J'ai mal au ventre",
+          "Qu'est-ce qui te fait mal ?",
+          "Ventre"
+        ],
+        "explain": "\"Pʋga\" = Belly.",
+        "explainFr": "« Pʋga » = Ventre."
+      },
+      {
+        "id": "mo-k5b2-q5",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Fo pʋgã zabdame? Wilg-m.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Fo pʋgã zabdame? Wilg-m. »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "\"Pʋga\" = belly.",
+        "explainFr": "« Pʋga » = ventre.",
+        "act": {
+          "scene": "body",
+          "line": "Fo pʋgã zabdame? Wilg-m.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k5b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Bõe n zabda fo?\" mean?",
+        "questionFr": "Que veut dire « Bõe n zabda fo? » ?",
+        "correctAnswer": "What hurts you?",
+        "options": [
+          "What hurts you?",
+          "Pain, hardship",
+          "My head hurts",
+          "I fell down"
+        ],
+        "correctAnswerFr": "Qu'est-ce qui te fait mal ?",
+        "optionsFr": [
+          "Qu'est-ce qui te fait mal ?",
+          "Douleur, peine",
+          "J'ai mal à la tête",
+          "Je suis tombé"
+        ],
+        "explain": "\"Bõe n zabda fo?\" = What hurts you?",
+        "explainFr": "« Bõe n zabda fo? » = Qu'est-ce qui te fait mal ?"
+      },
+      {
+        "id": "mo-k5b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Toogo\" mean?",
+        "questionFr": "Que veut dire « Toogo » ?",
+        "correctAnswer": "Pain, hardship",
+        "options": [
+          "What hurts you?",
+          "Pain, hardship",
+          "Belly",
+          "My head hurts"
+        ],
+        "correctAnswerFr": "Douleur, peine",
+        "optionsFr": [
+          "Qu'est-ce qui te fait mal ?",
+          "Douleur, peine",
+          "Ventre",
+          "J'ai mal à la tête"
+        ],
+        "explain": "\"Toogo\" = Pain, hardship.",
+        "explainFr": "« Toogo » = Douleur, peine."
+      },
+      {
+        "id": "mo-k5b2-q8",
+        "type": "multiple-choice",
+        "question": "Do what Noaga says: \"Fo lʋɩɩme! Fo naoorã zabdame? Wilg-m.\"",
+        "questionFr": "Fais ce que dit Noaga : « Fo lʋɩɩme! Fo naoorã zabdame? Wilg-m. »",
+        "correctAnswer": "Leg and foot",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Leg and foot"
+        ],
+        "correctAnswerFr": "Jambe et pied",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Jambe et pied"
+        ],
+        "explain": "Noaga fell: does your leg hurt?",
+        "explainFr": "Noaga est tombé : ta jambe fait mal ?",
+        "act": {
+          "scene": "body",
+          "line": "Fo lʋɩɩme! Fo naoorã zabdame? Wilg-m.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "mo-k5b2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"M lʋɩɩme\" mean?",
+        "questionFr": "Que veut dire « M lʋɩɩme » ?",
+        "correctAnswer": "I fell down",
+        "options": [
+          "I fell down",
+          "Pain, hardship",
+          "My belly hurts",
+          "What hurts you?"
+        ],
+        "correctAnswerFr": "Je suis tombé",
+        "optionsFr": [
+          "Je suis tombé",
+          "Douleur, peine",
+          "J'ai mal au ventre",
+          "Qu'est-ce qui te fait mal ?"
+        ],
+        "explain": "\"M lʋɩɩme\" = I fell down.",
+        "explainFr": "« M lʋɩɩme » = Je suis tombé."
+      },
+      {
+        "id": "mo-k5b2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"My belly hurts\" in Mooré?",
+        "questionFr": "Comment dit-on « J'ai mal au ventre » en mooré ?",
+        "correctAnswer": "M pʋgã zabdame",
+        "options": [
+          "M lʋɩɩme",
+          "Toogo",
+          "M pʋgã zabdame",
+          "Pʋga"
+        ],
+        "explain": "\"M pʋgã zabdame\" = My belly hurts.",
+        "explainFr": "« M pʋgã zabdame » = J'ai mal au ventre."
+      },
+      {
+        "id": "mo-k5b2-q11",
+        "type": "multiple-choice",
+        "question": "Do what Yaaba Kulga says: \"Fo tʋbrã zabdame? Wilg-a.\"",
+        "questionFr": "Fais ce que dit Yaaba Kulga : « Fo tʋbrã zabdame? Wilg-a. »",
+        "correctAnswer": "Ear",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Ear"
+        ],
+        "correctAnswerFr": "Oreille",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Oreille"
+        ],
+        "explain": "Earache?",
+        "explainFr": "Mal à l'oreille ?",
+        "act": {
+          "scene": "body",
+          "line": "Fo tʋbrã zabdame? Wilg-a.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "mo-k5b2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I fell down\" in Mooré?",
+        "questionFr": "Comment dit-on « Je suis tombé » en mooré ?",
+        "correctAnswer": "M lʋɩɩme",
+        "options": [
+          "M zugã zabdame",
+          "M pʋgã zabdame",
+          "Bõe n zabda fo?",
+          "M lʋɩɩme"
+        ],
+        "explain": "\"M lʋɩɩme\" = I fell down.",
+        "explainFr": "« M lʋɩɩme » = Je suis tombé."
+      },
+      {
+        "id": "mo-k5b2-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"What hurts you?\" in Mooré?",
+        "questionFr": "Comment dit-on « Qu'est-ce qui te fait mal ? » en mooré ?",
+        "correctAnswer": "Bõe n zabda fo?",
+        "options": [
+          "Bõe n zabda fo?",
+          "Pʋga",
+          "M lʋɩɩme",
+          "Toogo"
+        ],
+        "explain": "\"Bõe n zabda fo?\" = What hurts you?",
+        "explainFr": "« Bõe n zabda fo? » = Qu'est-ce qui te fait mal ?"
+      },
+      {
+        "id": "mo-k5b2-q14",
+        "type": "multiple-choice",
+        "question": "The doctor asks \"Bõe n zabda fo?\" What does she want?",
+        "questionFr": "Le médecin demande « Bõe n zabda fo ? » Que veut-elle ?",
+        "correctAnswer": "Where it hurts",
+        "options": [
+          "Where it hurts",
+          "Your name",
+          "Your money",
+          "Your age"
+        ],
+        "correctAnswerFr": "Où tu as mal",
+        "optionsFr": [
+          "Où tu as mal",
+          "Ton nom",
+          "Ton argent",
+          "Ton âge"
+        ]
+      },
+      {
+        "id": "mo-k5b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pain, hardship\" in Mooré?",
+        "questionFr": "Comment dit-on « Douleur, peine » en mooré ?",
+        "correctAnswer": "Toogo",
+        "options": [
+          "M zugã zabdame",
+          "Toogo",
+          "M lʋɩɩme",
+          "M pʋgã zabdame"
+        ],
+        "explain": "\"Toogo\" = Pain, hardship.",
+        "explainFr": "« Toogo » = Douleur, peine."
+      },
+      {
+        "id": "mo-k5b2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"My head hurts\" in Mooré?",
+        "questionFr": "Comment dit-on « J'ai mal à la tête » en mooré ?",
+        "correctAnswer": "M zugã zabdame",
+        "options": [
+          "Toogo",
+          "Pʋga",
+          "M zugã zabdame",
+          "M lʋɩɩme"
+        ],
+        "explain": "\"Zabde\" = hurt, ache: the dictionary has \"yĩns zabdame\" = the body aches, he is ill.",
+        "explainFr": "« Zabde » = faire mal : le dictionnaire a « yĩns zabdame » = le corps fait mal, il est malade."
+      },
+      {
+        "id": "mo-k5b2-q17",
+        "type": "type-answer",
+        "question": "Say your head hurts.",
+        "questionFr": "Dis que tu as mal à la tête.",
+        "correctAnswer": "M zugã zabdame"
+      },
+      {
+        "id": "mo-k5b2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Belly\" in Mooré?",
+        "questionFr": "Comment dit-on « Ventre » en mooré ?",
+        "correctAnswer": "Pʋga",
+        "options": [
+          "M lʋɩɩme",
+          "M pʋgã zabdame",
+          "Pʋga",
+          "Toogo"
+        ],
+        "explain": "\"Pʋga\" = Belly.",
+        "explainFr": "« Pʋga » = Ventre."
+      },
+      {
+        "id": "mo-k5b2-q19",
+        "type": "type-answer",
+        "question": "Type \"My belly hurts\" in Mooré",
+        "questionFr": "Écris « J'ai mal au ventre » en mooré",
+        "correctAnswer": "M pʋgã zabdame",
+        "explain": "\"M pʋgã zabdame\" = My belly hurts.",
+        "explainFr": "« M pʋgã zabdame » = J'ai mal au ventre."
+      },
+      {
+        "id": "mo-k5b2-q20",
+        "type": "type-answer",
+        "question": "Type \"My head hurts\" in Mooré",
+        "questionFr": "Écris « J'ai mal à la tête » en mooré",
+        "correctAnswer": "M zugã zabdame",
+        "explain": "\"Zabde\" = hurt, ache: the dictionary has \"yĩns zabdame\" = the body aches, he is ill.",
+        "explainFr": "« Zabde » = faire mal : le dictionnaire a « yĩns zabdame » = le corps fait mal, il est malade."
+      }
+    ]
+  },
+  {
+    "id": "mo-k5b-3",
+    "stageId": "moore-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Logtor yiri: doctor and medicine",
+    "titleFr": "Logtor yiri : médecin et médicament",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k5b3-q1",
+        "type": "multiple-choice",
+        "question": "You have a high fever. Where do you go?",
+        "questionFr": "Tu as une forte fièvre. Où vas-tu ?",
+        "correctAnswer": "Logtor yiri",
+        "options": [
+          "Logtor yiri",
+          "Raaga",
+          "Lekolle",
+          "Sɛgl roogo"
+        ]
+      },
+      {
+        "id": "mo-k5b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Logtor yiri\" mean?",
+        "questionFr": "Que veut dire « Logtor yiri » ?",
+        "correctAnswer": "Hospital, clinic",
+        "options": [
+          "Healer, doctor",
+          "Doctor, nurse",
+          "Medicine",
+          "Hospital, clinic"
+        ],
+        "correctAnswerFr": "Hôpital, dispensaire",
+        "optionsFr": [
+          "Guérisseur, médecin",
+          "Médecin, infirmier",
+          "Médicament",
+          "Hôpital, dispensaire"
+        ],
+        "explain": "\"Logtor yiri\" = Hospital, clinic.",
+        "explainFr": "« Logtor yiri » = Hôpital, dispensaire."
+      },
+      {
+        "id": "mo-k5b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Logtore\" mean?",
+        "questionFr": "Que veut dire « Logtore » ?",
+        "correctAnswer": "Doctor, nurse",
+        "options": [
+          "Take the medicine",
+          "Hospital, clinic",
+          "Rest",
+          "Doctor, nurse"
+        ],
+        "correctAnswerFr": "Médecin, infirmier",
+        "optionsFr": [
+          "Prends le médicament",
+          "Hôpital, dispensaire",
+          "Se reposer",
+          "Médecin, infirmier"
+        ],
+        "explain": "\"Logtore\" comes from French \"le docteur\".",
+        "explainFr": "« Logtore » vient du français « le docteur »."
+      },
+      {
+        "id": "mo-k5b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Tɩɩm\" mean?",
+        "questionFr": "Que veut dire « Tɩɩm » ?",
+        "correctAnswer": "Medicine",
+        "options": [
+          "Rest",
+          "Hospital, clinic",
+          "Take the medicine",
+          "Medicine"
+        ],
+        "correctAnswerFr": "Médicament",
+        "optionsFr": [
+          "Se reposer",
+          "Hôpital, dispensaire",
+          "Prends le médicament",
+          "Médicament"
+        ],
+        "explain": "\"Tɩɩm\" = medicine, and the leaves and roots of the traditional healer (tɩpa).",
+        "explainFr": "« Tɩɩm » = médicament, et les feuilles et racines du guérisseur (tɩpa)."
+      },
+      {
+        "id": "mo-k5b3-q5",
+        "type": "multiple-choice",
+        "question": "The doctor: \"Rɩk tɩɩmã naoor a tãabo daar fãa.\" What must you do?",
+        "questionFr": "Le médecin : « Rɩk tɩɩmã naoor a tãabo daar fãa. » Que dois-tu faire ?",
+        "correctAnswer": "Take the medicine three times a day",
+        "options": [
+          "Take the medicine three times a day",
+          "Eat three times a day",
+          "Come back in three days",
+          "Sleep for three days"
+        ],
+        "correctAnswerFr": "Prendre le médicament trois fois par jour",
+        "optionsFr": [
+          "Prendre le médicament trois fois par jour",
+          "Manger trois fois par jour",
+          "Revenir dans trois jours",
+          "Dormir trois jours"
+        ],
+        "explain": "\"Naoor a tãabo\" = three times (the dictionary's own example); \"daar fãa\" = every day.",
+        "explainFr": "« Naoor a tãabo » = trois fois (l'exemple du dictionnaire) ; « daar fãa » = chaque jour."
+      },
+      {
+        "id": "mo-k5b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Rɩk tɩɩmã\" mean?",
+        "questionFr": "Que veut dire « Rɩk tɩɩmã » ?",
+        "correctAnswer": "Take the medicine",
+        "options": [
+          "Medicine",
+          "Take the medicine",
+          "Rest",
+          "Healer, doctor"
+        ],
+        "correctAnswerFr": "Prends le médicament",
+        "optionsFr": [
+          "Médicament",
+          "Prends le médicament",
+          "Se reposer",
+          "Guérisseur, médecin"
+        ],
+        "explain": "\"Rɩk tɩɩmã\" = Take the medicine.",
+        "explainFr": "« Rɩk tɩɩmã » = Prends le médicament."
+      },
+      {
+        "id": "mo-k5b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Vʋʋse\" mean?",
+        "questionFr": "Que veut dire « Vʋʋse » ?",
+        "correctAnswer": "Rest",
+        "options": [
+          "Doctor, nurse",
+          "Rest",
+          "Medicine",
+          "Take the medicine"
+        ],
+        "correctAnswerFr": "Se reposer",
+        "optionsFr": [
+          "Médecin, infirmier",
+          "Se reposer",
+          "Médicament",
+          "Prends le médicament"
+        ],
+        "explain": "\"Vʋʋse\" = Rest.",
+        "explainFr": "« Vʋʋse » = Se reposer."
+      },
+      {
+        "id": "mo-k5b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Tɩpa\" mean?",
+        "questionFr": "Que veut dire « Tɩpa » ?",
+        "correctAnswer": "Healer, doctor",
+        "options": [
+          "Hospital, clinic",
+          "Healer, doctor",
+          "Rest",
+          "Take the medicine"
+        ],
+        "correctAnswerFr": "Guérisseur, médecin",
+        "optionsFr": [
+          "Hôpital, dispensaire",
+          "Guérisseur, médecin",
+          "Se reposer",
+          "Prends le médicament"
+        ],
+        "explain": "\"Tɩpa\" = Healer, doctor.",
+        "explainFr": "« Tɩpa » = Guérisseur, médecin."
+      },
+      {
+        "id": "mo-k5b3-q9",
+        "type": "multiple-choice",
+        "question": "Yaaba Kulga brought things for the shop and says: \"Tɩɩmã, pisi.\" Pay in 50-franc coins.",
+        "questionFr": "Yaaba Kulga a livré la boutique et dit : « Tɩɩmã, pisi. » Paie en pièces de 50 francs.",
+        "correctAnswer": "100",
+        "options": [
+          "100",
+          "150",
+          "200",
+          "250"
+        ],
+        "explain": "The medicine costs 100 francs.",
+        "explainFr": "Le médicament coûte 100 francs.",
+        "act": {
+          "scene": "shop",
+          "line": "Tɩɩmã, pisi.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 50
+        }
+      },
+      {
+        "id": "mo-k5b3-q10",
+        "type": "type-answer",
+        "question": "Type \"Hospital, clinic\" in Mooré",
+        "questionFr": "Écris « Hôpital, dispensaire » en mooré",
+        "correctAnswer": "Logtor yiri",
+        "explain": "\"Logtor yiri\" = Hospital, clinic.",
+        "explainFr": "« Logtor yiri » = Hôpital, dispensaire."
+      },
+      {
+        "id": "mo-k5b3-q11",
+        "type": "type-answer",
+        "question": "Type \"Doctor, nurse\" in Mooré",
+        "questionFr": "Écris « Médecin, infirmier » en mooré",
+        "correctAnswer": "Logtore",
+        "explain": "\"Logtore\" comes from French \"le docteur\".",
+        "explainFr": "« Logtore » vient du français « le docteur »."
+      },
+      {
+        "id": "mo-k5b3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Take the medicine\" in Mooré?",
+        "questionFr": "Comment dit-on « Prends le médicament » en mooré ?",
+        "correctAnswer": "Rɩk tɩɩmã",
+        "options": [
+          "Tɩpa",
+          "Tɩɩm",
+          "Logtore",
+          "Rɩk tɩɩmã"
+        ],
+        "explain": "\"Rɩk tɩɩmã\" = Take the medicine.",
+        "explainFr": "« Rɩk tɩɩmã » = Prends le médicament."
+      },
+      {
+        "id": "mo-k5b3-q13",
+        "type": "multiple-choice",
+        "question": "The doctor says \"Vʋʋse!\" What should you do?",
+        "questionFr": "Le médecin dit « Vʋʋse ! » Que dois-tu faire ?",
+        "correctAnswer": "Rest",
+        "options": [
+          "Rest",
+          "Run",
+          "Dance",
+          "Shop"
+        ],
+        "correctAnswerFr": "Te reposer",
+        "optionsFr": [
+          "Te reposer",
+          "Courir",
+          "Danser",
+          "Faire des courses"
+        ]
+      },
+      {
+        "id": "mo-k5b3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rest\" in Mooré?",
+        "questionFr": "Comment dit-on « Se reposer » en mooré ?",
+        "correctAnswer": "Vʋʋse",
+        "options": [
+          "Vʋʋse",
+          "Logtor yiri",
+          "Logtore",
+          "Tɩpa"
+        ],
+        "explain": "\"Vʋʋse\" = Rest.",
+        "explainFr": "« Vʋʋse » = Se reposer."
+      },
+      {
+        "id": "mo-k5b3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Healer, doctor\" in Mooré?",
+        "questionFr": "Comment dit-on « Guérisseur, médecin » en mooré ?",
+        "correctAnswer": "Tɩpa",
+        "options": [
+          "Tɩɩm",
+          "Rɩk tɩɩmã",
+          "Tɩpa",
+          "Logtor yiri"
+        ],
+        "explain": "\"Tɩpa\" = Healer, doctor.",
+        "explainFr": "« Tɩpa » = Guérisseur, médecin."
+      },
+      {
+        "id": "mo-k5b3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hospital, clinic\" in Mooré?",
+        "questionFr": "Comment dit-on « Hôpital, dispensaire » en mooré ?",
+        "correctAnswer": "Logtor yiri",
+        "options": [
+          "Tɩpa",
+          "Tɩɩm",
+          "Logtor yiri",
+          "Vʋʋse"
+        ],
+        "explain": "\"Logtor yiri\" = Hospital, clinic.",
+        "explainFr": "« Logtor yiri » = Hôpital, dispensaire."
+      },
+      {
+        "id": "mo-k5b3-q17",
+        "type": "multiple-choice",
+        "question": "Who works at the logtor yiri?",
+        "questionFr": "Qui travaille au logtor yiri ?",
+        "correctAnswer": "Logtore",
+        "options": [
+          "Logtore",
+          "Lɛɛba",
+          "Karen-saamba",
+          "Raadenga"
+        ]
+      },
+      {
+        "id": "mo-k5b3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Doctor, nurse\" in Mooré?",
+        "questionFr": "Comment dit-on « Médecin, infirmier » en mooré ?",
+        "correctAnswer": "Logtore",
+        "options": [
+          "Tɩpa",
+          "Logtor yiri",
+          "Logtore",
+          "Tɩɩm"
+        ],
+        "explain": "\"Logtore\" comes from French \"le docteur\".",
+        "explainFr": "« Logtore » vient du français « le docteur »."
+      },
+      {
+        "id": "mo-k5b3-q19",
+        "type": "type-answer",
+        "question": "Type \"Medicine\" in Mooré",
+        "questionFr": "Écris « Médicament » en mooré",
+        "correctAnswer": "Tɩɩm",
+        "explain": "\"Tɩɩm\" = medicine, and the leaves and roots of the traditional healer (tɩpa).",
+        "explainFr": "« Tɩɩm » = médicament, et les feuilles et racines du guérisseur (tɩpa)."
+      },
+      {
+        "id": "mo-k5b3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Medicine\" in Mooré?",
+        "questionFr": "Comment dit-on « Médicament » en mooré ?",
+        "correctAnswer": "Tɩɩm",
+        "options": [
+          "Tɩpa",
+          "Vʋʋse",
+          "Rɩk tɩɩmã",
+          "Tɩɩm"
+        ],
+        "explain": "\"Tɩɩm\" = medicine, and the leaves and roots of the traditional healer (tɩpa).",
+        "explainFr": "« Tɩɩm » = médicament, et les feuilles et racines du guérisseur (tɩpa)."
+      }
+    ]
+  },
+  {
+    "id": "mo-k5b-4",
+    "stageId": "moore-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Wẽnd na kõ-f laafɩ: get well",
+    "titleFr": "Wẽnd na kõ-f laafɩ : bon rétablissement",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k5b4-q1",
+        "type": "multiple-choice",
+        "question": "Noaga is sick. What do you wish him?",
+        "questionFr": "Noaga est malade. Que lui souhaites-tu ?",
+        "correctAnswer": "Wẽnd na kõ-f laafɩ",
+        "options": [
+          "Wẽnd na kõ-f laafɩ",
+          "Barka",
+          "Yaa sõama",
+          "Wẽnd na kõ-d nindaare"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "M bẽedame…",
+          "reply": "Barka!"
+        }
+      },
+      {
+        "id": "mo-k5b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Wẽnd na kõ-f laafɩ\" mean?",
+        "questionFr": "Que veut dire « Wẽnd na kõ-f laafɩ » ?",
+        "correctAnswer": "May God give you health (get well)",
+        "options": [
+          "Come and see me",
+          "Strength",
+          "It hurts",
+          "May God give you health (get well)"
+        ],
+        "correctAnswerFr": "Que Dieu te donne la santé",
+        "optionsFr": [
+          "Viens me voir",
+          "Force",
+          "Ça fait mal",
+          "Que Dieu te donne la santé"
+        ],
+        "explain": "The dictionary has \"Wẽnd na kõt laafɩ!\" = may God give health: said to someone who is sick.",
+        "explainFr": "Le dictionnaire a « Wẽnd na kõt laafɩ ! » = que Dieu donne la santé : on le dit à un malade."
+      },
+      {
+        "id": "mo-k5b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Pãnga\" mean?",
+        "questionFr": "Que veut dire « Pãnga » ?",
+        "correctAnswer": "Strength",
+        "options": [
+          "Strength",
+          "Come and see me",
+          "May God give you health (get well)",
+          "Health, peace"
+        ],
+        "correctAnswerFr": "Force",
+        "optionsFr": [
+          "Force",
+          "Viens me voir",
+          "Que Dieu te donne la santé",
+          "Santé, paix"
+        ],
+        "explain": "\"Pãnga\" = Strength.",
+        "explainFr": "« Pãnga » = Force."
+      },
+      {
+        "id": "mo-k5b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"A zabdame\" mean?",
+        "questionFr": "Que veut dire « A zabdame » ?",
+        "correctAnswer": "It hurts",
+        "options": [
+          "Health, peace",
+          "It hurts",
+          "Come and see me",
+          "Strength"
+        ],
+        "correctAnswerFr": "Ça fait mal",
+        "optionsFr": [
+          "Santé, paix",
+          "Ça fait mal",
+          "Viens me voir",
+          "Force"
+        ],
+        "explain": "\"A zabdame\" = It hurts.",
+        "explainFr": "« A zabdame » = Ça fait mal."
+      },
+      {
+        "id": "mo-k5b4-q5",
+        "type": "multiple-choice",
+        "question": "Three days later Noaga smiles: \"Masã m yaa laafɩ!\" How is he?",
+        "questionFr": "Trois jours plus tard Noaga sourit : « Masã m yaa laafɩ ! » Comment va-t-il ?",
+        "correctAnswer": "Better",
+        "options": [
+          "Better",
+          "Worse",
+          "Hungry",
+          "Lost"
+        ],
+        "correctAnswerFr": "Mieux",
+        "optionsFr": [
+          "Mieux",
+          "Plus mal",
+          "Il a faim",
+          "Perdu"
+        ]
+      },
+      {
+        "id": "mo-k5b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Laafɩ\" mean?",
+        "questionFr": "Que veut dire « Laafɩ » ?",
+        "correctAnswer": "Health, peace",
+        "options": [
+          "Health, peace",
+          "I am well now",
+          "Strength",
+          "It hurts"
+        ],
+        "correctAnswerFr": "Santé, paix",
+        "optionsFr": [
+          "Santé, paix",
+          "Maintenant je vais bien",
+          "Force",
+          "Ça fait mal"
+        ],
+        "explain": "\"Laafɩ\" = Health, peace.",
+        "explainFr": "« Laafɩ » = Santé, paix."
+      },
+      {
+        "id": "mo-k5b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Masã m yaa laafɩ\" mean?",
+        "questionFr": "Que veut dire « Masã m yaa laafɩ » ?",
+        "correctAnswer": "I am well now",
+        "options": [
+          "I am well now",
+          "Health, peace",
+          "Come and see me",
+          "May God give you health (get well)"
+        ],
+        "correctAnswerFr": "Maintenant je vais bien",
+        "optionsFr": [
+          "Maintenant je vais bien",
+          "Santé, paix",
+          "Viens me voir",
+          "Que Dieu te donne la santé"
+        ],
+        "explain": "\"Masã\" = now.",
+        "explainFr": "« Masã » = maintenant."
+      },
+      {
+        "id": "mo-k5b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Wa n ges-m\" mean?",
+        "questionFr": "Que veut dire « Wa n ges-m » ?",
+        "correctAnswer": "Come and see me",
+        "options": [
+          "I am well now",
+          "May God give you health (get well)",
+          "Come and see me",
+          "It hurts"
+        ],
+        "correctAnswerFr": "Viens me voir",
+        "optionsFr": [
+          "Maintenant je vais bien",
+          "Que Dieu te donne la santé",
+          "Viens me voir",
+          "Ça fait mal"
+        ],
+        "explain": "\"Wa n ges-m\" = Come and see me.",
+        "explainFr": "« Wa n ges-m » = Viens me voir."
+      },
+      {
+        "id": "mo-k5b4-q9",
+        "type": "multiple-choice",
+        "question": "What is \"pãnga\"?",
+        "questionFr": "Qu'est-ce que « pãnga » ?",
+        "correctAnswer": "Strength",
+        "options": [
+          "Strength",
+          "Medicine",
+          "Pain",
+          "Doctor"
+        ],
+        "correctAnswerFr": "Force",
+        "optionsFr": [
+          "Force",
+          "Médicament",
+          "Douleur",
+          "Médecin"
+        ]
+      },
+      {
+        "id": "mo-k5b4-q10",
+        "type": "type-answer",
+        "question": "Type \"Health, peace\" in Mooré",
+        "questionFr": "Écris « Santé, paix » en mooré",
+        "correctAnswer": "Laafɩ",
+        "explain": "\"Laafɩ\" = Health, peace.",
+        "explainFr": "« Laafɩ » = Santé, paix."
+      },
+      {
+        "id": "mo-k5b4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Strength\" in Mooré?",
+        "questionFr": "Comment dit-on « Force » en mooré ?",
+        "correctAnswer": "Pãnga",
+        "options": [
+          "Pãnga",
+          "Laafɩ",
+          "A zabdame",
+          "Wa n ges-m"
+        ],
+        "explain": "\"Pãnga\" = Strength.",
+        "explainFr": "« Pãnga » = Force."
+      },
+      {
+        "id": "mo-k5b4-q12",
+        "type": "type-answer",
+        "question": "Type \"It hurts\" in Mooré",
+        "questionFr": "Écris « Ça fait mal » en mooré",
+        "correctAnswer": "A zabdame",
+        "explain": "\"A zabdame\" = It hurts.",
+        "explainFr": "« A zabdame » = Ça fait mal."
+      },
+      {
+        "id": "mo-k5b4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Yaaba Kulga says: \"Wilg-m f nugu, m na n sõng-f.\"",
+        "questionFr": "Fais ce que dit Yaaba Kulga : « Wilg-m f nugu, m na n sõng-f. »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "\"M na n sõng-f\" = I will help you.",
+        "explainFr": "« M na n sõng-f » = je vais t'aider.",
+        "act": {
+          "scene": "body",
+          "line": "Wilg-m f nugu, m na n sõng-f.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "mo-k5b4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am well now\" in Mooré?",
+        "questionFr": "Comment dit-on « Maintenant je vais bien » en mooré ?",
+        "correctAnswer": "Masã m yaa laafɩ",
+        "options": [
+          "Wẽnd na kõ-f laafɩ",
+          "Wa n ges-m",
+          "Pãnga",
+          "Masã m yaa laafɩ"
+        ],
+        "explain": "\"Masã\" = now.",
+        "explainFr": "« Masã » = maintenant."
+      },
+      {
+        "id": "mo-k5b4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"May God give you health (get well)\" in Mooré?",
+        "questionFr": "Comment dit-on « Que Dieu te donne la santé » en mooré ?",
+        "correctAnswer": "Wẽnd na kõ-f laafɩ",
+        "options": [
+          "Wẽnd na kõ-f laafɩ",
+          "A zabdame",
+          "Pãnga",
+          "Masã m yaa laafɩ"
+        ],
+        "explain": "The dictionary has \"Wẽnd na kõt laafɩ!\" = may God give health: said to someone who is sick.",
+        "explainFr": "Le dictionnaire a « Wẽnd na kõt laafɩ ! » = que Dieu donne la santé : on le dit à un malade."
+      },
+      {
+        "id": "mo-k5b4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"It hurts\" in Mooré?",
+        "questionFr": "Comment dit-on « Ça fait mal » en mooré ?",
+        "correctAnswer": "A zabdame",
+        "options": [
+          "Wẽnd na kõ-f laafɩ",
+          "A zabdame",
+          "Pãnga",
+          "Wa n ges-m"
+        ],
+        "explain": "\"A zabdame\" = It hurts.",
+        "explainFr": "« A zabdame » = Ça fait mal."
+      },
+      {
+        "id": "mo-k5b4-q17",
+        "type": "type-answer",
+        "question": "Wish someone health.",
+        "questionFr": "Souhaite la santé à quelqu'un.",
+        "correctAnswer": "Wẽnd na kõ-f laafɩ"
+      },
+      {
+        "id": "mo-k5b4-q18",
+        "type": "type-answer",
+        "question": "Type \"Strength\" in Mooré",
+        "questionFr": "Écris « Force » en mooré",
+        "correctAnswer": "Pãnga",
+        "explain": "\"Pãnga\" = Strength.",
+        "explainFr": "« Pãnga » = Force."
+      },
+      {
+        "id": "mo-k5b4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come and see me\" in Mooré?",
+        "questionFr": "Comment dit-on « Viens me voir » en mooré ?",
+        "correctAnswer": "Wa n ges-m",
+        "options": [
+          "Pãnga",
+          "A zabdame",
+          "Laafɩ",
+          "Wa n ges-m"
+        ],
+        "explain": "\"Wa n ges-m\" = Come and see me.",
+        "explainFr": "« Wa n ges-m » = Viens me voir."
+      },
+      {
+        "id": "mo-k5b4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Health, peace\" in Mooré?",
+        "questionFr": "Comment dit-on « Santé, paix » en mooré ?",
+        "correctAnswer": "Laafɩ",
+        "options": [
+          "Wa n ges-m",
+          "Masã m yaa laafɩ",
+          "Laafɩ",
+          "Wẽnd na kõ-f laafɩ"
+        ],
+        "explain": "\"Laafɩ\" = Health, peace.",
+        "explainFr": "« Laafɩ » = Santé, paix."
+      }
+    ]
+  },
+  {
+    "id": "mo-k5b-5",
+    "stageId": "moore-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the health chest",
+    "titleFr": "Révision : le coffre de la santé",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k5b5-q1",
+        "type": "type-answer",
+        "question": "Type \"Health, peace\" in Mooré",
+        "questionFr": "Écris « Santé, paix » en mooré",
+        "correctAnswer": "Laafɩ",
+        "explain": "\"Laafɩ\" = Health, peace.",
+        "explainFr": "« Laafɩ » = Santé, paix."
+      },
+      {
+        "id": "mo-k5b5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"A zabdame\" mean?",
+        "questionFr": "Que veut dire « A zabdame » ?",
+        "correctAnswer": "It hurts",
+        "options": [
+          "Health, peace",
+          "It hurts",
+          "Come and see me",
+          "Strength"
+        ],
+        "correctAnswerFr": "Ça fait mal",
+        "optionsFr": [
+          "Santé, paix",
+          "Ça fait mal",
+          "Viens me voir",
+          "Force"
+        ],
+        "explain": "\"A zabdame\" = It hurts.",
+        "explainFr": "« A zabdame » = Ça fait mal."
+      },
+      {
+        "id": "mo-k5b5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Pʋga\" mean?",
+        "questionFr": "Que veut dire « Pʋga » ?",
+        "correctAnswer": "Belly",
+        "options": [
+          "I fell down",
+          "My belly hurts",
+          "What hurts you?",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Je suis tombé",
+          "J'ai mal au ventre",
+          "Qu'est-ce qui te fait mal ?",
+          "Ventre"
+        ],
+        "explain": "\"Pʋga\" = Belly.",
+        "explainFr": "« Pʋga » = Ventre."
+      },
+      {
+        "id": "mo-k5b5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Tʋʋlem\" mean?",
+        "questionFr": "Que veut dire « Tʋʋlem » ?",
+        "correctAnswer": "Heat, fever, temperature",
+        "options": [
+          "I am well (peace only)",
+          "I am sick",
+          "Heat, fever, temperature",
+          "Body"
+        ],
+        "correctAnswerFr": "Chaleur, fièvre, température",
+        "optionsFr": [
+          "Je vais bien",
+          "Je suis malade",
+          "Chaleur, fièvre, température",
+          "Corps"
+        ],
+        "explain": "\"Tʋʋlem\" = Heat, fever, temperature.",
+        "explainFr": "« Tʋʋlem » = Chaleur, fièvre, température."
+      },
+      {
+        "id": "mo-k5b5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Bõe n zabda fo?\" mean?",
+        "questionFr": "Que veut dire « Bõe n zabda fo? » ?",
+        "correctAnswer": "What hurts you?",
+        "options": [
+          "What hurts you?",
+          "Pain, hardship",
+          "My head hurts",
+          "I fell down"
+        ],
+        "correctAnswerFr": "Qu'est-ce qui te fait mal ?",
+        "optionsFr": [
+          "Qu'est-ce qui te fait mal ?",
+          "Douleur, peine",
+          "J'ai mal à la tête",
+          "Je suis tombé"
+        ],
+        "explain": "\"Bõe n zabda fo?\" = What hurts you?",
+        "explainFr": "« Bõe n zabda fo? » = Qu'est-ce qui te fait mal ?"
+      },
+      {
+        "id": "mo-k5b5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Laafɩ bala\" mean?",
+        "questionFr": "Que veut dire « Laafɩ bala » ?",
+        "correctAnswer": "I am well (peace only)",
+        "options": [
+          "I am tired",
+          "Body",
+          "I am well (peace only)",
+          "I am sick"
+        ],
+        "correctAnswerFr": "Je vais bien",
+        "optionsFr": [
+          "Je suis fatigué",
+          "Corps",
+          "Je vais bien",
+          "Je suis malade"
+        ],
+        "explain": "\"Laafɩ bala\" = I am well (peace only).",
+        "explainFr": "« Laafɩ bala » = Je vais bien."
+      },
+      {
+        "id": "mo-k5b5-q7",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Wilg f zugu. Tʋʋlem bee?\"",
+        "questionFr": "Fais ce que dit Rasmata : « Wilg f zugu. Tʋʋlem bee? »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Show your head: is there fever? A hot body (tʋʋlem) can mean meoogo, malaria.",
+        "explainFr": "Montre ta tête : y a-t-il de la fièvre ? Un corps chaud (tʋʋlem) peut vouloir dire meoogo, le paludisme.",
+        "act": {
+          "scene": "body",
+          "line": "Wilg f zugu. Tʋʋlem bee?",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k5b5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pain, hardship\" in Mooré?",
+        "questionFr": "Comment dit-on « Douleur, peine » en mooré ?",
+        "correctAnswer": "Toogo",
+        "options": [
+          "M zugã zabdame",
+          "Toogo",
+          "M lʋɩɩme",
+          "M pʋgã zabdame"
+        ],
+        "explain": "\"Toogo\" = Pain, hardship.",
+        "explainFr": "« Toogo » = Douleur, peine."
+      },
+      {
+        "id": "mo-k5b5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Rɩk tɩɩmã\" mean?",
+        "questionFr": "Que veut dire « Rɩk tɩɩmã » ?",
+        "correctAnswer": "Take the medicine",
+        "options": [
+          "Medicine",
+          "Take the medicine",
+          "Rest",
+          "Healer, doctor"
+        ],
+        "correctAnswerFr": "Prends le médicament",
+        "optionsFr": [
+          "Médicament",
+          "Prends le médicament",
+          "Se reposer",
+          "Guérisseur, médecin"
+        ],
+        "explain": "\"Rɩk tɩɩmã\" = Take the medicine.",
+        "explainFr": "« Rɩk tɩɩmã » = Prends le médicament."
+      },
+      {
+        "id": "mo-k5b5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Laafɩ\" mean?",
+        "questionFr": "Que veut dire « Laafɩ » ?",
+        "correctAnswer": "Health, peace",
+        "options": [
+          "Health, peace",
+          "I am well now",
+          "Strength",
+          "It hurts"
+        ],
+        "correctAnswerFr": "Santé, paix",
+        "optionsFr": [
+          "Santé, paix",
+          "Maintenant je vais bien",
+          "Force",
+          "Ça fait mal"
+        ],
+        "explain": "\"Laafɩ\" = Health, peace.",
+        "explainFr": "« Laafɩ » = Santé, paix."
+      },
+      {
+        "id": "mo-k5b5-q11",
+        "type": "multiple-choice",
+        "question": "Yaaba Kulga brought things for the shop and says: \"Tɩɩmã, pisi.\" Pay in 50-franc coins.",
+        "questionFr": "Yaaba Kulga a livré la boutique et dit : « Tɩɩmã, pisi. » Paie en pièces de 50 francs.",
+        "correctAnswer": "100",
+        "options": [
+          "100",
+          "150",
+          "200",
+          "250"
+        ],
+        "explain": "The medicine costs 100 francs.",
+        "explainFr": "Le médicament coûte 100 francs.",
+        "act": {
+          "scene": "shop",
+          "line": "Tɩɩmã, pisi.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 50
+        }
+      },
+      {
+        "id": "mo-k5b5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Healer, doctor\" in Mooré?",
+        "questionFr": "Comment dit-on « Guérisseur, médecin » en mooré ?",
+        "correctAnswer": "Tɩpa",
+        "options": [
+          "Tɩɩm",
+          "Rɩk tɩɩmã",
+          "Tɩpa",
+          "Logtor yiri"
+        ],
+        "explain": "\"Tɩpa\" = Healer, doctor.",
+        "explainFr": "« Tɩpa » = Guérisseur, médecin."
+      },
+      {
+        "id": "mo-k5b5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Heat, fever, temperature\" in Mooré?",
+        "questionFr": "Comment dit-on « Chaleur, fièvre, température » en mooré ?",
+        "correctAnswer": "Tʋʋlem",
+        "options": [
+          "M bẽedame",
+          "Tʋʋlem",
+          "Laafɩ bala",
+          "M tadgame"
+        ],
+        "explain": "\"Tʋʋlem\" = Heat, fever, temperature.",
+        "explainFr": "« Tʋʋlem » = Chaleur, fièvre, température."
+      },
+      {
+        "id": "mo-k5b5-q14",
+        "type": "multiple-choice",
+        "question": "The doctor says \"Vʋʋse!\" What should you do?",
+        "questionFr": "Le médecin dit « Vʋʋse ! » Que dois-tu faire ?",
+        "correctAnswer": "Rest",
+        "options": [
+          "Rest",
+          "Run",
+          "Dance",
+          "Shop"
+        ],
+        "correctAnswerFr": "Te reposer",
+        "optionsFr": [
+          "Te reposer",
+          "Courir",
+          "Danser",
+          "Faire des courses"
+        ]
+      },
+      {
+        "id": "mo-k5b5-q15",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Fo pʋgã zabdame? Wilg-m.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Fo pʋgã zabdame? Wilg-m. »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "\"Pʋga\" = belly.",
+        "explainFr": "« Pʋga » = ventre.",
+        "act": {
+          "scene": "body",
+          "line": "Fo pʋgã zabdame? Wilg-m.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k5b5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Tɩpa\" mean?",
+        "questionFr": "Que veut dire « Tɩpa » ?",
+        "correctAnswer": "Healer, doctor",
+        "options": [
+          "Hospital, clinic",
+          "Healer, doctor",
+          "Rest",
+          "Take the medicine"
+        ],
+        "correctAnswerFr": "Guérisseur, médecin",
+        "optionsFr": [
+          "Hôpital, dispensaire",
+          "Guérisseur, médecin",
+          "Se reposer",
+          "Prends le médicament"
+        ],
+        "explain": "\"Tɩpa\" = Healer, doctor.",
+        "explainFr": "« Tɩpa » = Guérisseur, médecin."
+      },
+      {
+        "id": "mo-k5b5-q17",
+        "type": "multiple-choice",
+        "question": "Do what Yaaba Kulga says: \"Wilg-m f nugu, m na n sõng-f.\"",
+        "questionFr": "Fais ce que dit Yaaba Kulga : « Wilg-m f nugu, m na n sõng-f. »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "\"M na n sõng-f\" = I will help you.",
+        "explainFr": "« M na n sõng-f » = je vais t'aider.",
+        "act": {
+          "scene": "body",
+          "line": "Wilg-m f nugu, m na n sõng-f.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "mo-k5b5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"It hurts\" in Mooré?",
+        "questionFr": "Comment dit-on « Ça fait mal » en mooré ?",
+        "correctAnswer": "A zabdame",
+        "options": [
+          "Wẽnd na kõ-f laafɩ",
+          "A zabdame",
+          "Pãnga",
+          "Wa n ges-m"
+        ],
+        "explain": "\"A zabdame\" = It hurts.",
+        "explainFr": "« A zabdame » = Ça fait mal."
+      },
+      {
+        "id": "mo-k5b5-q19",
+        "type": "type-answer",
+        "question": "Type \"Cold; malaria\" in Mooré",
+        "questionFr": "Écris « Rhume ; paludisme » en mooré",
+        "correctAnswer": "Meoogo",
+        "explain": "\"Meoogo\" = a cold, and also malaria: it comes with the mosquitoes in the rainy season.",
+        "explainFr": "« Meoogo » = rhume, et aussi paludisme : il arrive avec les moustiques à la saison des pluies."
+      },
+      {
+        "id": "mo-k5b5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"M zugã zabdame\" mean?",
+        "questionFr": "Que veut dire « M zugã zabdame » ?",
+        "correctAnswer": "My head hurts",
+        "options": [
+          "I fell down",
+          "Belly",
+          "What hurts you?",
+          "My head hurts"
+        ],
+        "correctAnswerFr": "J'ai mal à la tête",
+        "optionsFr": [
+          "Je suis tombé",
+          "Ventre",
+          "Qu'est-ce qui te fait mal ?",
+          "J'ai mal à la tête"
+        ],
+        "explain": "\"Zabde\" = hurt, ache: the dictionary has \"yĩns zabdame\" = the body aches, he is ill.",
+        "explainFr": "« Zabde » = faire mal : le dictionnaire a « yĩns zabdame » = le corps fait mal, il est malade."
+      }
+    ]
+  },
+  {
+    "id": "mo-k5b-6",
+    "stageId": "moore-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A day at the clinic",
+    "titleFr": "Une journée au dispensaire",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k5b6-q1",
+        "type": "multiple-choice",
+        "question": "Rasmata wakes up: \"M bẽedame, m zugã zabdame.\" What is wrong?",
+        "questionFr": "Rasmata se réveille : « M bẽedame, m zugã zabdame. » Qu'est-ce qui ne va pas ?",
+        "correctAnswer": "She is sick, her head hurts",
+        "options": [
+          "She is sick, her head hurts",
+          "She is hungry",
+          "She is happy",
+          "She is late"
+        ],
+        "correctAnswerFr": "Elle est malade, elle a mal à la tête",
+        "optionsFr": [
+          "Elle est malade, elle a mal à la tête",
+          "Elle a faim",
+          "Elle est contente",
+          "Elle est en retard"
+        ]
+      },
+      {
+        "id": "mo-k5b6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Doctor, nurse\" in Mooré?",
+        "questionFr": "Comment dit-on « Médecin, infirmier » en mooré ?",
+        "correctAnswer": "Logtore",
+        "options": [
+          "Tɩpa",
+          "Logtor yiri",
+          "Logtore",
+          "Tɩɩm"
+        ],
+        "explain": "\"Logtore\" comes from French \"le docteur\".",
+        "explainFr": "« Logtore » vient du français « le docteur »."
+      },
+      {
+        "id": "mo-k5b6-q3",
+        "type": "type-answer",
+        "question": "Say you are tired.",
+        "questionFr": "Dis que tu es fatigué.",
+        "correctAnswer": "M tadgame"
+      },
+      {
+        "id": "mo-k5b6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Wilg f zugu.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Wilg f zugu. »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Ma checks: show your head.",
+        "explainFr": "Ma vérifie : montre ta tête.",
+        "act": {
+          "scene": "body",
+          "line": "Wilg f zugu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k5b6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"M pʋgã zabdame\" mean?",
+        "questionFr": "Que veut dire « M pʋgã zabdame » ?",
+        "correctAnswer": "My belly hurts",
+        "options": [
+          "Pain, hardship",
+          "What hurts you?",
+          "Belly",
+          "My belly hurts"
+        ],
+        "correctAnswerFr": "J'ai mal au ventre",
+        "optionsFr": [
+          "Douleur, peine",
+          "Qu'est-ce qui te fait mal ?",
+          "Ventre",
+          "J'ai mal au ventre"
+        ],
+        "explain": "\"M pʋgã zabdame\" = My belly hurts.",
+        "explainFr": "« M pʋgã zabdame » = J'ai mal au ventre."
+      },
+      {
+        "id": "mo-k5b6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Bõe n zabda fo?\" mean?",
+        "questionFr": "Que veut dire « Bõe n zabda fo? » ?",
+        "correctAnswer": "What hurts you?",
+        "options": [
+          "What hurts you?",
+          "Pain, hardship",
+          "My head hurts",
+          "I fell down"
+        ],
+        "correctAnswerFr": "Qu'est-ce qui te fait mal ?",
+        "optionsFr": [
+          "Qu'est-ce qui te fait mal ?",
+          "Douleur, peine",
+          "J'ai mal à la tête",
+          "Je suis tombé"
+        ],
+        "explain": "\"Bõe n zabda fo?\" = What hurts you?",
+        "explainFr": "« Bõe n zabda fo? » = Qu'est-ce qui te fait mal ?"
+      },
+      {
+        "id": "mo-k5b6-q7",
+        "type": "multiple-choice",
+        "question": "Hot head! Where do you take Rasmata?",
+        "questionFr": "Tête chaude ! Où emmènes-tu Rasmata ?",
+        "correctAnswer": "Logtor yiri",
+        "options": [
+          "Logtor yiri",
+          "Raaga",
+          "Lekolle",
+          "Sɛgl roogo"
+        ]
+      },
+      {
+        "id": "mo-k5b6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Healer, doctor\" in Mooré?",
+        "questionFr": "Comment dit-on « Guérisseur, médecin » en mooré ?",
+        "correctAnswer": "Tɩpa",
+        "options": [
+          "Tɩɩm",
+          "Rɩk tɩɩmã",
+          "Tɩpa",
+          "Logtor yiri"
+        ],
+        "explain": "\"Tɩpa\" = Healer, doctor.",
+        "explainFr": "« Tɩpa » = Guérisseur, médecin."
+      },
+      {
+        "id": "mo-k5b6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hospital, clinic\" in Mooré?",
+        "questionFr": "Comment dit-on « Hôpital, dispensaire » en mooré ?",
+        "correctAnswer": "Logtor yiri",
+        "options": [
+          "Tɩpa",
+          "Tɩɩm",
+          "Logtor yiri",
+          "Vʋʋse"
+        ],
+        "explain": "\"Logtor yiri\" = Hospital, clinic.",
+        "explainFr": "« Logtor yiri » = Hôpital, dispensaire."
+      },
+      {
+        "id": "mo-k5b6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Yaaba Kulga says: \"Bõe n zabda fo? Wilg-m.\"",
+        "questionFr": "Fais ce que dit Yaaba Kulga : « Bõe n zabda fo? Wilg-m. »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "The doctor asks what hurts: the belly.",
+        "explainFr": "Le médecin demande ce qui fait mal : le ventre.",
+        "act": {
+          "scene": "body",
+          "line": "Bõe n zabda fo? Wilg-m.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "mo-k5b6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"What hurts you?\" in Mooré?",
+        "questionFr": "Comment dit-on « Qu'est-ce qui te fait mal ? » en mooré ?",
+        "correctAnswer": "Bõe n zabda fo?",
+        "options": [
+          "Bõe n zabda fo?",
+          "Pʋga",
+          "M lʋɩɩme",
+          "Toogo"
+        ],
+        "explain": "\"Bõe n zabda fo?\" = What hurts you?",
+        "explainFr": "« Bõe n zabda fo? » = Qu'est-ce qui te fait mal ?"
+      },
+      {
+        "id": "mo-k5b6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"M zugã zabdame\" mean?",
+        "questionFr": "Que veut dire « M zugã zabdame » ?",
+        "correctAnswer": "My head hurts",
+        "options": [
+          "I fell down",
+          "Belly",
+          "What hurts you?",
+          "My head hurts"
+        ],
+        "correctAnswerFr": "J'ai mal à la tête",
+        "optionsFr": [
+          "Je suis tombé",
+          "Ventre",
+          "Qu'est-ce qui te fait mal ?",
+          "J'ai mal à la tête"
+        ],
+        "explain": "\"Zabde\" = hurt, ache: the dictionary has \"yĩns zabdame\" = the body aches, he is ill.",
+        "explainFr": "« Zabde » = faire mal : le dictionnaire a « yĩns zabdame » = le corps fait mal, il est malade."
+      },
+      {
+        "id": "mo-k5b6-q13",
+        "type": "multiple-choice",
+        "question": "Yaaba Kulga brought things for the shop and says: \"Tɩɩmã, pis-tã.\" Pay in 50-franc coins.",
+        "questionFr": "Yaaba Kulga a livré la boutique et dit : « Tɩɩmã, pis-tã. » Paie en pièces de 50 francs.",
+        "correctAnswer": "150",
+        "options": [
+          "100",
+          "150",
+          "200",
+          "250"
+        ],
+        "explain": "Pay for the medicine.",
+        "explainFr": "Paie le médicament.",
+        "act": {
+          "scene": "shop",
+          "line": "Tɩɩmã, pis-tã.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 50
+        }
+      },
+      {
+        "id": "mo-k5b6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am tired\" in Mooré?",
+        "questionFr": "Comment dit-on « Je suis fatigué » en mooré ?",
+        "correctAnswer": "M tadgame",
+        "options": [
+          "Laafɩ bala",
+          "M tadgame",
+          "Tʋʋlem",
+          "Yĩnga"
+        ],
+        "explain": "\"Tadge\" = be tired, worn out.",
+        "explainFr": "« Tadge » = être fatigué, épuisé."
+      },
+      {
+        "id": "mo-k5b6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Strength\" in Mooré?",
+        "questionFr": "Comment dit-on « Force » en mooré ?",
+        "correctAnswer": "Pãnga",
+        "options": [
+          "Pãnga",
+          "Laafɩ",
+          "A zabdame",
+          "Wa n ges-m"
+        ],
+        "explain": "\"Pãnga\" = Strength.",
+        "explainFr": "« Pãnga » = Force."
+      },
+      {
+        "id": "mo-k5b6-q16",
+        "type": "multiple-choice",
+        "question": "You leave. What do you say to Rasmata?",
+        "questionFr": "Tu pars. Que dis-tu à Rasmata ?",
+        "correctAnswer": "Wẽnd na kõ-f laafɩ",
+        "options": [
+          "Wẽnd na kõ-f laafɩ",
+          "Barka",
+          "Boog ligdã",
+          "Yaas ka"
+        ]
+      },
+      {
+        "id": "mo-k5b6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"A zabdame\" mean?",
+        "questionFr": "Que veut dire « A zabdame » ?",
+        "correctAnswer": "It hurts",
+        "options": [
+          "Health, peace",
+          "It hurts",
+          "Come and see me",
+          "Strength"
+        ],
+        "correctAnswerFr": "Ça fait mal",
+        "optionsFr": [
+          "Santé, paix",
+          "Ça fait mal",
+          "Viens me voir",
+          "Force"
+        ],
+        "explain": "\"A zabdame\" = It hurts.",
+        "explainFr": "« A zabdame » = Ça fait mal."
+      },
+      {
+        "id": "mo-k5b6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pain, hardship\" in Mooré?",
+        "questionFr": "Comment dit-on « Douleur, peine » en mooré ?",
+        "correctAnswer": "Toogo",
+        "options": [
+          "M zugã zabdame",
+          "Toogo",
+          "M lʋɩɩme",
+          "M pʋgã zabdame"
+        ],
+        "explain": "\"Toogo\" = Pain, hardship.",
+        "explainFr": "« Toogo » = Douleur, peine."
+      },
+      {
+        "id": "mo-k5b6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"My belly hurts\" in Mooré?",
+        "questionFr": "Comment dit-on « J'ai mal au ventre » en mooré ?",
+        "correctAnswer": "M pʋgã zabdame",
+        "options": [
+          "M lʋɩɩme",
+          "Toogo",
+          "M pʋgã zabdame",
+          "Pʋga"
+        ],
+        "explain": "\"M pʋgã zabdame\" = My belly hurts.",
+        "explainFr": "« M pʋgã zabdame » = J'ai mal au ventre."
+      },
+      {
+        "id": "mo-k5b6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Logtore\" mean?",
+        "questionFr": "Que veut dire « Logtore » ?",
+        "correctAnswer": "Doctor, nurse",
+        "options": [
+          "Take the medicine",
+          "Hospital, clinic",
+          "Rest",
+          "Doctor, nurse"
+        ],
+        "correctAnswerFr": "Médecin, infirmier",
+        "optionsFr": [
+          "Prends le médicament",
+          "Hôpital, dispensaire",
+          "Se reposer",
+          "Médecin, infirmier"
+        ],
+        "explain": "\"Logtore\" comes from French \"le docteur\".",
+        "explainFr": "« Logtore » vient du français « le docteur »."
+      }
+    ]
+  },
+  {
+    "id": "mo-k5b-7",
+    "stageId": "moore-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The health test",
+    "titleFr": "L'épreuve de la santé",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k5b7-q1",
+        "type": "multiple-choice",
+        "question": "The health test. Your belly hurts. Tell the doctor.",
+        "questionFr": "L'épreuve de la santé. Tu as mal au ventre. Dis-le au médecin.",
+        "correctAnswer": "M pʋgã zabdame",
+        "options": [
+          "M pʋgã zabdame",
+          "M zugã zabdame",
+          "Laafɩ bala",
+          "M tadgame"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Bõe n zabda fo?"
+        }
+      },
+      {
+        "id": "mo-k5b7-m1",
+        "type": "type-answer",
+        "question": "Type \"Hospital, clinic\" in Mooré",
+        "questionFr": "Écris « Hôpital, dispensaire » en mooré",
+        "correctAnswer": "Logtor yiri",
+        "explain": "\"Logtor yiri\" = Hospital, clinic.",
+        "explainFr": "« Logtor yiri » = Hôpital, dispensaire."
+      },
+      {
+        "id": "mo-k5b7-m2",
+        "type": "type-answer",
+        "question": "Type \"It hurts\" in Mooré",
+        "questionFr": "Écris « Ça fait mal » en mooré",
+        "correctAnswer": "A zabdame",
+        "explain": "\"A zabdame\" = It hurts.",
+        "explainFr": "« A zabdame » = Ça fait mal."
+      },
+      {
+        "id": "mo-k5b7-m3",
+        "type": "multiple-choice",
+        "question": "Who works at the logtor yiri?",
+        "questionFr": "Qui travaille au logtor yiri ?",
+        "correctAnswer": "Logtore",
+        "options": [
+          "Logtore",
+          "Lɛɛba",
+          "Karen-saamba",
+          "Raadenga"
+        ]
+      },
+      {
+        "id": "mo-k5b7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Logtor yiri\" mean?",
+        "questionFr": "Que veut dire « Logtor yiri » ?",
+        "correctAnswer": "Hospital, clinic",
+        "options": [
+          "Healer, doctor",
+          "Doctor, nurse",
+          "Medicine",
+          "Hospital, clinic"
+        ],
+        "correctAnswerFr": "Hôpital, dispensaire",
+        "optionsFr": [
+          "Guérisseur, médecin",
+          "Médecin, infirmier",
+          "Médicament",
+          "Hôpital, dispensaire"
+        ],
+        "explain": "\"Logtor yiri\" = Hospital, clinic.",
+        "explainFr": "« Logtor yiri » = Hôpital, dispensaire."
+      },
+      {
+        "id": "mo-k5b7-m5",
+        "type": "type-answer",
+        "question": "Type \"Cold; malaria\" in Mooré",
+        "questionFr": "Écris « Rhume ; paludisme » en mooré",
+        "correctAnswer": "Meoogo",
+        "explain": "\"Meoogo\" = a cold, and also malaria: it comes with the mosquitoes in the rainy season.",
+        "explainFr": "« Meoogo » = rhume, et aussi paludisme : il arrive avec les moustiques à la saison des pluies."
+      },
+      {
+        "id": "mo-k5b7-m6",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Wilg f zugu.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Wilg f zugu. »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Ma checks: show your head.",
+        "explainFr": "Ma vérifie : montre ta tête.",
+        "act": {
+          "scene": "body",
+          "line": "Wilg f zugu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k5b7-m7",
+        "type": "type-answer",
+        "question": "Wish someone health.",
+        "questionFr": "Souhaite la santé à quelqu'un.",
+        "correctAnswer": "Wẽnd na kõ-f laafɩ"
+      },
+      {
+        "id": "mo-k5b7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am tired\" in Mooré?",
+        "questionFr": "Comment dit-on « Je suis fatigué » en mooré ?",
+        "correctAnswer": "M tadgame",
+        "options": [
+          "Laafɩ bala",
+          "M tadgame",
+          "Tʋʋlem",
+          "Yĩnga"
+        ],
+        "explain": "\"Tadge\" = be tired, worn out.",
+        "explainFr": "« Tadge » = être fatigué, épuisé."
+      },
+      {
+        "id": "mo-k5b7-m9",
+        "type": "type-answer",
+        "question": "Type \"My head hurts\" in Mooré",
+        "questionFr": "Écris « J'ai mal à la tête » en mooré",
+        "correctAnswer": "M zugã zabdame",
+        "explain": "\"Zabde\" = hurt, ache: the dictionary has \"yĩns zabdame\" = the body aches, he is ill.",
+        "explainFr": "« Zabde » = faire mal : le dictionnaire a « yĩns zabdame » = le corps fait mal, il est malade."
+      },
+      {
+        "id": "mo-k5b7-m10",
+        "type": "multiple-choice",
+        "question": "Do what Yaaba Kulga says: \"Bõe n zabda fo? Wilg-m.\"",
+        "questionFr": "Fais ce que dit Yaaba Kulga : « Bõe n zabda fo? Wilg-m. »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "The doctor asks what hurts: the belly.",
+        "explainFr": "Le médecin demande ce qui fait mal : le ventre.",
+        "act": {
+          "scene": "body",
+          "line": "Bõe n zabda fo? Wilg-m.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "mo-k5b7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Wa n ges-m\" mean?",
+        "questionFr": "Que veut dire « Wa n ges-m » ?",
+        "correctAnswer": "Come and see me",
+        "options": [
+          "I am well now",
+          "May God give you health (get well)",
+          "Come and see me",
+          "It hurts"
+        ],
+        "correctAnswerFr": "Viens me voir",
+        "optionsFr": [
+          "Maintenant je vais bien",
+          "Que Dieu te donne la santé",
+          "Viens me voir",
+          "Ça fait mal"
+        ],
+        "explain": "\"Wa n ges-m\" = Come and see me.",
+        "explainFr": "« Wa n ges-m » = Viens me voir."
+      },
+      {
+        "id": "mo-k5b7-m12",
+        "type": "type-answer",
+        "question": "Type \"My belly hurts\" in Mooré",
+        "questionFr": "Écris « J'ai mal au ventre » en mooré",
+        "correctAnswer": "M pʋgã zabdame",
+        "explain": "\"M pʋgã zabdame\" = My belly hurts.",
+        "explainFr": "« M pʋgã zabdame » = J'ai mal au ventre."
+      },
+      {
+        "id": "mo-k5b7-m13",
+        "type": "multiple-choice",
+        "question": "Rasmata asks \"Laafɩ bee?\" You feel fine. What do you say?",
+        "questionFr": "Rasmata demande « Laafɩ bee ? » Tu vas bien. Que dis-tu ?",
+        "correctAnswer": "Laafɩ bala",
+        "options": [
+          "Laafɩ bala",
+          "M bẽedame",
+          "M tadgame",
+          "Meoogo"
+        ]
+      },
+      {
+        "id": "mo-k5b7-m14",
+        "type": "type-answer",
+        "question": "Say your head hurts.",
+        "questionFr": "Dis que tu as mal à la tête.",
+        "correctAnswer": "M zugã zabdame"
+      },
+      {
+        "id": "mo-k5b7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Pʋga\" mean?",
+        "questionFr": "Que veut dire « Pʋga » ?",
+        "correctAnswer": "Belly",
+        "options": [
+          "I fell down",
+          "My belly hurts",
+          "What hurts you?",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Je suis tombé",
+          "J'ai mal au ventre",
+          "Qu'est-ce qui te fait mal ?",
+          "Ventre"
+        ],
+        "explain": "\"Pʋga\" = Belly.",
+        "explainFr": "« Pʋga » = Ventre."
+      },
+      {
+        "id": "mo-k5b7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Rɩk tɩɩmã\" mean?",
+        "questionFr": "Que veut dire « Rɩk tɩɩmã » ?",
+        "correctAnswer": "Take the medicine",
+        "options": [
+          "Medicine",
+          "Take the medicine",
+          "Rest",
+          "Healer, doctor"
+        ],
+        "correctAnswerFr": "Prends le médicament",
+        "optionsFr": [
+          "Médicament",
+          "Prends le médicament",
+          "Se reposer",
+          "Guérisseur, médecin"
+        ],
+        "explain": "\"Rɩk tɩɩmã\" = Take the medicine.",
+        "explainFr": "« Rɩk tɩɩmã » = Prends le médicament."
+      },
+      {
+        "id": "mo-k5b7-m17",
+        "type": "multiple-choice",
+        "question": "Three days later Noaga smiles: \"Masã m yaa laafɩ!\" How is he?",
+        "questionFr": "Trois jours plus tard Noaga sourit : « Masã m yaa laafɩ ! » Comment va-t-il ?",
+        "correctAnswer": "Better",
+        "options": [
+          "Better",
+          "Worse",
+          "Hungry",
+          "Lost"
+        ],
+        "correctAnswerFr": "Mieux",
+        "optionsFr": [
+          "Mieux",
+          "Plus mal",
+          "Il a faim",
+          "Perdu"
+        ]
+      },
+      {
+        "id": "mo-k5b7-m18",
+        "type": "type-answer",
+        "question": "Type \"Heat, fever, temperature\" in Mooré",
+        "questionFr": "Écris « Chaleur, fièvre, température » en mooré",
+        "correctAnswer": "Tʋʋlem",
+        "explain": "\"Tʋʋlem\" = Heat, fever, temperature.",
+        "explainFr": "« Tʋʋlem » = Chaleur, fièvre, température."
+      },
+      {
+        "id": "mo-k5b7-q20",
+        "type": "multiple-choice",
+        "question": "The doctor: \"Fo gũusda f menga sõama!\" What does he say?",
+        "questionFr": "Le médecin : « Fo gũusda f menga sõama ! » Que dit-il ?",
+        "correctAnswer": "You take good care of yourself!",
+        "options": [
+          "You take good care of yourself!",
+          "You are very sick!",
+          "Go to the market!",
+          "Buy a shirt!"
+        ],
+        "correctAnswerFr": "Tu prends bien soin de toi !",
+        "optionsFr": [
+          "Tu prends bien soin de toi !",
+          "Tu es très malade !",
+          "Va au marché !",
+          "Achète une chemise !"
+        ],
+        "explain": "\"Gũus f menga\" = watch yourself (stage 2); \"sõama\" = well.",
+        "explainFr": "« Gũus f menga » = fais attention à toi (étape 2) ; « sõama » = bien.",
+        "talk": {
+          "who": "elder",
+          "line": "Fo gũusda f menga sõama!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "mo-k5c-1",
+    "stageId": "moore-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Kaare, montɛɛre: getting around",
+    "titleFr": "Kaare, montɛɛre : se déplacer",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k5c1-q1",
+        "type": "multiple-choice",
+        "question": "Every morning thousands of these fill the roads of Ouagadougou. What are they?",
+        "questionFr": "Chaque matin, des milliers remplissent les routes de Ouagadougou. Qu'est-ce que c'est ?",
+        "correctAnswer": "Montɛɛre",
+        "options": [
+          "Montɛɛre",
+          "Kaare",
+          "Wotoro",
+          "Sore"
+        ]
+      },
+      {
+        "id": "mo-k5c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kaare\" mean?",
+        "questionFr": "Que veut dire « Kaare » ?",
+        "correctAnswer": "Bus, coach",
+        "options": [
+          "Bus, coach",
+          "Motorbike, moped",
+          "Journey, going",
+          "Bicycle"
+        ],
+        "correctAnswerFr": "Car, autocar",
+        "optionsFr": [
+          "Car, autocar",
+          "Moto, mobylette",
+          "Voyage, marche",
+          "Vélo"
+        ],
+        "explain": "\"Kaare\" = the coach that goes from town to town, from French \"car\".",
+        "explainFr": "« Kaare » = l'autocar qui va de ville en ville, du français « car »."
+      },
+      {
+        "id": "mo-k5c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Wotoro\" mean?",
+        "questionFr": "Que veut dire « Wotoro » ?",
+        "correctAnswer": "Car",
+        "options": [
+          "Car",
+          "Journey, going",
+          "Motorbike, moped",
+          "Bicycle"
+        ],
+        "correctAnswerFr": "Voiture",
+        "optionsFr": [
+          "Voiture",
+          "Voyage, marche",
+          "Moto, mobylette",
+          "Vélo"
+        ],
+        "explain": "\"Wotoro\" = Car.",
+        "explainFr": "« Wotoro » = Voiture."
+      },
+      {
+        "id": "mo-k5c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Montɛɛre\" mean?",
+        "questionFr": "Que veut dire « Montɛɛre » ?",
+        "correctAnswer": "Motorbike, moped",
+        "options": [
+          "Car",
+          "Road, way",
+          "Motorbike, moped",
+          "Bus, coach"
+        ],
+        "correctAnswerFr": "Moto, mobylette",
+        "optionsFr": [
+          "Voiture",
+          "Route, chemin",
+          "Moto, mobylette",
+          "Car, autocar"
+        ],
+        "explain": "Ouagadougou is the city of mopeds: thousands of montɛɛr fill the roads every morning.",
+        "explainFr": "Ouagadougou est la ville des mobylettes : des milliers de motos remplissent les routes chaque matin."
+      },
+      {
+        "id": "mo-k5c1-q5",
+        "type": "multiple-choice",
+        "question": "Show Noaga the way. Tap the road.",
+        "questionFr": "Montre le chemin à Noaga. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Kaarã yalsg zĩigã\" = the place where the bus stops: on the right.",
+        "explainFr": "« Kaarã yalsg zĩigã » = l'endroit où le car s'arrête : à droite.",
+        "place": {
+          "kind": "road",
+          "line": "Kaarã yalsg zĩigã bee rɩtgo."
+        }
+      },
+      {
+        "id": "mo-k5c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kut-weefo\" mean?",
+        "questionFr": "Que veut dire « Kut-weefo » ?",
+        "correctAnswer": "Bicycle",
+        "options": [
+          "Bicycle",
+          "Motorbike, moped",
+          "Car",
+          "Bus, coach"
+        ],
+        "correctAnswerFr": "Vélo",
+        "optionsFr": [
+          "Vélo",
+          "Moto, mobylette",
+          "Voiture",
+          "Car, autocar"
+        ],
+        "explain": "The dictionary: \"A raa kut-weefo\" = he bought a bicycle.",
+        "explainFr": "Le dictionnaire : « A raa kut-weefo » = il a acheté un vélo."
+      },
+      {
+        "id": "mo-k5c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Sore\" mean?",
+        "questionFr": "Que veut dire « Sore » ?",
+        "correctAnswer": "Road, way",
+        "options": [
+          "Bus, coach",
+          "Bicycle",
+          "Journey, going",
+          "Road, way"
+        ],
+        "correctAnswerFr": "Route, chemin",
+        "optionsFr": [
+          "Car, autocar",
+          "Vélo",
+          "Voyage, marche",
+          "Route, chemin"
+        ],
+        "explain": "\"Sore\" = Road, way.",
+        "explainFr": "« Sore » = Route, chemin."
+      },
+      {
+        "id": "mo-k5c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kẽnda\" mean?",
+        "questionFr": "Que veut dire « Kẽnda » ?",
+        "correctAnswer": "Journey, going",
+        "options": [
+          "Car",
+          "Motorbike, moped",
+          "Journey, going",
+          "Road, way"
+        ],
+        "correctAnswerFr": "Voyage, marche",
+        "optionsFr": [
+          "Voiture",
+          "Moto, mobylette",
+          "Voyage, marche",
+          "Route, chemin"
+        ],
+        "explain": "\"Kẽnda\" = Journey, going.",
+        "explainFr": "« Kẽnda » = Voyage, marche."
+      },
+      {
+        "id": "mo-k5c1-q9",
+        "type": "multiple-choice",
+        "question": "You travel to Bobo-Dioulasso with big bags. Which one takes long trips?",
+        "questionFr": "Tu pars pour Bobo-Dioulasso avec de gros sacs. Lequel fait les longs trajets ?",
+        "correctAnswer": "Kaare",
+        "options": [
+          "Kaare",
+          "Kut-weefo",
+          "Naoore",
+          "Sore"
+        ]
+      },
+      {
+        "id": "mo-k5c1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Motorbike, moped\" in Mooré?",
+        "questionFr": "Comment dit-on « Moto, mobylette » en mooré ?",
+        "correctAnswer": "Montɛɛre",
+        "options": [
+          "Montɛɛre",
+          "Kaare",
+          "Sore",
+          "Kẽnda"
+        ],
+        "explain": "Ouagadougou is the city of mopeds: thousands of montɛɛr fill the roads every morning.",
+        "explainFr": "Ouagadougou est la ville des mobylettes : des milliers de motos remplissent les routes chaque matin."
+      },
+      {
+        "id": "mo-k5c1-q11",
+        "type": "type-answer",
+        "question": "Type \"Bus, coach\" in Mooré",
+        "questionFr": "Écris « Car, autocar » en mooré",
+        "correctAnswer": "Kaare",
+        "explain": "\"Kaare\" = the coach that goes from town to town, from French \"car\".",
+        "explainFr": "« Kaare » = l'autocar qui va de ville en ville, du français « car »."
+      },
+      {
+        "id": "mo-k5c1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Road, way\" in Mooré?",
+        "questionFr": "Comment dit-on « Route, chemin » en mooré ?",
+        "correctAnswer": "Sore",
+        "options": [
+          "Sore",
+          "Kẽnda",
+          "Kut-weefo",
+          "Wotoro"
+        ],
+        "explain": "\"Sore\" = Road, way.",
+        "explainFr": "« Sore » = Route, chemin."
+      },
+      {
+        "id": "mo-k5c1-q13",
+        "type": "multiple-choice",
+        "question": "Show Noaga the way. Tap the road.",
+        "questionFr": "Montre le chemin à Noaga. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"N tʋg raaga\" = up to the market: go straight.",
+        "explainFr": "« N tʋg raaga » = jusqu'au marché : tout droit.",
+        "place": {
+          "kind": "road",
+          "line": "Kẽng susi n tʋg raaga."
+        }
+      },
+      {
+        "id": "mo-k5c1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Car\" in Mooré?",
+        "questionFr": "Comment dit-on « Voiture » en mooré ?",
+        "correctAnswer": "Wotoro",
+        "options": [
+          "Sore",
+          "Wotoro",
+          "Montɛɛre",
+          "Kẽnda"
+        ],
+        "explain": "\"Wotoro\" = Car.",
+        "explainFr": "« Wotoro » = Voiture."
+      },
+      {
+        "id": "mo-k5c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Journey, going\" in Mooré?",
+        "questionFr": "Comment dit-on « Voyage, marche » en mooré ?",
+        "correctAnswer": "Kẽnda",
+        "options": [
+          "Kaare",
+          "Kut-weefo",
+          "Wotoro",
+          "Kẽnda"
+        ],
+        "explain": "\"Kẽnda\" = Journey, going.",
+        "explainFr": "« Kẽnda » = Voyage, marche."
+      },
+      {
+        "id": "mo-k5c1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bus, coach\" in Mooré?",
+        "questionFr": "Comment dit-on « Car, autocar » en mooré ?",
+        "correctAnswer": "Kaare",
+        "options": [
+          "Wotoro",
+          "Sore",
+          "Kaare",
+          "Kut-weefo"
+        ],
+        "explain": "\"Kaare\" = the coach that goes from town to town, from French \"car\".",
+        "explainFr": "« Kaare » = l'autocar qui va de ville en ville, du français « car »."
+      },
+      {
+        "id": "mo-k5c1-q17",
+        "type": "multiple-choice",
+        "question": "\"Kẽnda\" means …?",
+        "questionFr": "« Kẽnda » veut dire … ?",
+        "correctAnswer": "Journey",
+        "options": [
+          "Journey",
+          "Car",
+          "Road",
+          "Market"
+        ],
+        "correctAnswerFr": "Voyage",
+        "optionsFr": [
+          "Voyage",
+          "Voiture",
+          "Route",
+          "Marché"
+        ]
+      },
+      {
+        "id": "mo-k5c1-q18",
+        "type": "type-answer",
+        "question": "Type \"Motorbike, moped\" in Mooré",
+        "questionFr": "Écris « Moto, mobylette » en mooré",
+        "correctAnswer": "Montɛɛre",
+        "explain": "Ouagadougou is the city of mopeds: thousands of montɛɛr fill the roads every morning.",
+        "explainFr": "Ouagadougou est la ville des mobylettes : des milliers de motos remplissent les routes chaque matin."
+      },
+      {
+        "id": "mo-k5c1-q19",
+        "type": "type-answer",
+        "question": "Type \"Car\" in Mooré",
+        "questionFr": "Écris « Voiture » en mooré",
+        "correctAnswer": "Wotoro",
+        "explain": "\"Wotoro\" = Car.",
+        "explainFr": "« Wotoro » = Voiture."
+      },
+      {
+        "id": "mo-k5c1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bicycle\" in Mooré?",
+        "questionFr": "Comment dit-on « Vélo » en mooré ?",
+        "correctAnswer": "Kut-weefo",
+        "options": [
+          "Wotoro",
+          "Kaare",
+          "Montɛɛre",
+          "Kut-weefo"
+        ],
+        "explain": "The dictionary: \"A raa kut-weefo\" = he bought a bicycle.",
+        "explainFr": "Le dictionnaire : « A raa kut-weefo » = il a acheté un vélo."
+      }
+    ]
+  },
+  {
+    "id": "mo-k5c-2",
+    "stageId": "moore-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Pẽ, zãrga: near and far",
+    "titleFr": "Pẽ, zãrga : près et loin",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k5c2-q1",
+        "type": "multiple-choice",
+        "question": "Yaaba's house is two minutes away. Rasmata: \"A pẽ, kẽng ne naoore.\" What should you do?",
+        "questionFr": "La maison de Yaaba est à deux minutes. Rasmata : « A pẽ, kẽng ne naoore. » Que dois-tu faire ?",
+        "correctAnswer": "Walk, it is near",
+        "options": [
+          "Walk, it is near",
+          "Take a bus",
+          "Wait",
+          "Go home"
+        ],
+        "correctAnswerFr": "Marcher, c'est près",
+        "optionsFr": [
+          "Marcher, c'est près",
+          "Prendre le car",
+          "Attendre",
+          "Rentrer"
+        ]
+      },
+      {
+        "id": "mo-k5c2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Pẽ\" mean?",
+        "questionFr": "Que veut dire « Pẽ » ?",
+        "correctAnswer": "Near",
+        "options": [
+          "Quickly",
+          "Slowly, gently",
+          "Walk, go on foot",
+          "Near"
+        ],
+        "correctAnswerFr": "Près",
+        "optionsFr": [
+          "Vite",
+          "Doucement",
+          "Va à pied",
+          "Près"
+        ],
+        "explain": "\"Pẽ\" = Near.",
+        "explainFr": "« Pẽ » = Près."
+      },
+      {
+        "id": "mo-k5c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Zãrga\" mean?",
+        "questionFr": "Que veut dire « Zãrga » ?",
+        "correctAnswer": "Far",
+        "options": [
+          "Walk, go on foot",
+          "Hurry up",
+          "Near",
+          "Far"
+        ],
+        "correctAnswerFr": "Loin",
+        "optionsFr": [
+          "Va à pied",
+          "Dépêche-toi",
+          "Près",
+          "Loin"
+        ],
+        "explain": "\"Zãrga\" = Far.",
+        "explainFr": "« Zãrga » = Loin."
+      },
+      {
+        "id": "mo-k5c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kẽng ne naoore\" mean?",
+        "questionFr": "Que veut dire « Kẽng ne naoore » ?",
+        "correctAnswer": "Walk, go on foot",
+        "options": [
+          "Far",
+          "Walk, go on foot",
+          "Quickly",
+          "Slowly, gently"
+        ],
+        "correctAnswerFr": "Va à pied",
+        "optionsFr": [
+          "Loin",
+          "Va à pied",
+          "Vite",
+          "Doucement"
+        ],
+        "explain": "\"Ne naoore\" = with the foot.",
+        "explainFr": "« Ne naoore » = avec le pied."
+      },
+      {
+        "id": "mo-k5c2-q5",
+        "type": "multiple-choice",
+        "question": "Bobo-Dioulasso is far from Ouagadougou. Which fits?",
+        "questionFr": "Bobo-Dioulasso est loin de Ouagadougou. Lequel convient ?",
+        "correctAnswer": "Zãrga",
+        "options": [
+          "Zãrga",
+          "Pẽ",
+          "Kẽng ne naoore",
+          "Tao-tao"
+        ],
+        "explain": "The dictionary: \"Bobo … hal yɩɩga\" = Bobo is very far away.",
+        "explainFr": "Le dictionnaire : « Bobo … hal yɩɩga » = Bobo est très loin."
+      },
+      {
+        "id": "mo-k5c2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Luk karg\" mean?",
+        "questionFr": "Que veut dire « Luk karg » ?",
+        "correctAnswer": "Hurry up",
+        "options": [
+          "Near",
+          "Walk, go on foot",
+          "Hurry up",
+          "Slowly, gently"
+        ],
+        "correctAnswerFr": "Dépêche-toi",
+        "optionsFr": [
+          "Près",
+          "Va à pied",
+          "Dépêche-toi",
+          "Doucement"
+        ],
+        "explain": "The dictionary: \"Luk karg tɩ d paam n ta tao-tao\" = hurry so we get there fast.",
+        "explainFr": "Le dictionnaire : « Luk karg tɩ d paam n ta tao-tao » = dépêche-toi pour qu'on arrive vite."
+      },
+      {
+        "id": "mo-k5c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Tao-tao\" mean?",
+        "questionFr": "Que veut dire « Tao-tao » ?",
+        "correctAnswer": "Quickly",
+        "options": [
+          "Quickly",
+          "Walk, go on foot",
+          "Slowly, gently",
+          "Hurry up"
+        ],
+        "correctAnswerFr": "Vite",
+        "optionsFr": [
+          "Vite",
+          "Va à pied",
+          "Doucement",
+          "Dépêche-toi"
+        ],
+        "explain": "\"Tao-tao\" = Quickly.",
+        "explainFr": "« Tao-tao » = Vite."
+      },
+      {
+        "id": "mo-k5c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Bilf-bilfu\" mean?",
+        "questionFr": "Que veut dire « Bilf-bilfu » ?",
+        "correctAnswer": "Slowly, gently",
+        "options": [
+          "Slowly, gently",
+          "Quickly",
+          "Far",
+          "Near"
+        ],
+        "correctAnswerFr": "Doucement",
+        "optionsFr": [
+          "Doucement",
+          "Vite",
+          "Loin",
+          "Près"
+        ],
+        "explain": "\"Bilf-bilfu\" = Slowly, gently.",
+        "explainFr": "« Bilf-bilfu » = Doucement."
+      },
+      {
+        "id": "mo-k5c2-q9",
+        "type": "multiple-choice",
+        "question": "Show Noaga the way. Tap the road.",
+        "questionFr": "Montre le chemin à Noaga. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Near: go left on foot.",
+        "explainFr": "Près : à gauche, à pied.",
+        "place": {
+          "kind": "road",
+          "line": "A pẽ. Gõdg goabga, kẽng ne naoore."
+        }
+      },
+      {
+        "id": "mo-k5c2-q10",
+        "type": "type-answer",
+        "question": "Type \"Near\" in Mooré",
+        "questionFr": "Écris « Près » en mooré",
+        "correctAnswer": "Pẽ",
+        "explain": "\"Pẽ\" = Near.",
+        "explainFr": "« Pẽ » = Près."
+      },
+      {
+        "id": "mo-k5c2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Slowly, gently\" in Mooré?",
+        "questionFr": "Comment dit-on « Doucement » en mooré ?",
+        "correctAnswer": "Bilf-bilfu",
+        "options": [
+          "Kẽng ne naoore",
+          "Bilf-bilfu",
+          "Tao-tao",
+          "Pẽ"
+        ],
+        "explain": "\"Bilf-bilfu\" = Slowly, gently.",
+        "explainFr": "« Bilf-bilfu » = Doucement."
+      },
+      {
+        "id": "mo-k5c2-q12",
+        "type": "type-answer",
+        "question": "Type \"Far\" in Mooré",
+        "questionFr": "Écris « Loin » en mooré",
+        "correctAnswer": "Zãrga",
+        "explain": "\"Zãrga\" = Far.",
+        "explainFr": "« Zãrga » = Loin."
+      },
+      {
+        "id": "mo-k5c2-q13",
+        "type": "multiple-choice",
+        "question": "The moped goes too fast. What do you say?",
+        "questionFr": "La moto va trop vite. Que dis-tu ?",
+        "correctAnswer": "Bilf-bilfu!",
+        "options": [
+          "Bilf-bilfu!",
+          "Luk karg!",
+          "Tao-tao",
+          "Kẽng ne naoore"
+        ]
+      },
+      {
+        "id": "mo-k5c2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Near\" in Mooré?",
+        "questionFr": "Comment dit-on « Près » en mooré ?",
+        "correctAnswer": "Pẽ",
+        "options": [
+          "Zãrga",
+          "Pẽ",
+          "Kẽng ne naoore",
+          "Luk karg"
+        ],
+        "explain": "\"Pẽ\" = Near.",
+        "explainFr": "« Pẽ » = Près."
+      },
+      {
+        "id": "mo-k5c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hurry up\" in Mooré?",
+        "questionFr": "Comment dit-on « Dépêche-toi » en mooré ?",
+        "correctAnswer": "Luk karg",
+        "options": [
+          "Luk karg",
+          "Bilf-bilfu",
+          "Kẽng ne naoore",
+          "Pẽ"
+        ],
+        "explain": "The dictionary: \"Luk karg tɩ d paam n ta tao-tao\" = hurry so we get there fast.",
+        "explainFr": "Le dictionnaire : « Luk karg tɩ d paam n ta tao-tao » = dépêche-toi pour qu'on arrive vite."
+      },
+      {
+        "id": "mo-k5c2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Quickly\" in Mooré?",
+        "questionFr": "Comment dit-on « Vite » en mooré ?",
+        "correctAnswer": "Tao-tao",
+        "options": [
+          "Kẽng ne naoore",
+          "Bilf-bilfu",
+          "Tao-tao",
+          "Zãrga"
+        ],
+        "explain": "\"Tao-tao\" = Quickly.",
+        "explainFr": "« Tao-tao » = Vite."
+      },
+      {
+        "id": "mo-k5c2-q17",
+        "type": "multiple-choice",
+        "question": "Show Noaga the way. Tap the road.",
+        "questionFr": "Montre le chemin à Noaga. Touche la route.",
+        "correctAnswer": "Turn back",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Fais demi-tour",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Too far: turn back home.",
+        "explainFr": "Trop loin : retourne à la maison.",
+        "place": {
+          "kind": "road",
+          "line": "A yaa zãrga wʋsgo. Lebg n kuili."
+        }
+      },
+      {
+        "id": "mo-k5c2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Far\" in Mooré?",
+        "questionFr": "Comment dit-on « Loin » en mooré ?",
+        "correctAnswer": "Zãrga",
+        "options": [
+          "Zãrga",
+          "Kẽng ne naoore",
+          "Bilf-bilfu",
+          "Tao-tao"
+        ],
+        "explain": "\"Zãrga\" = Far.",
+        "explainFr": "« Zãrga » = Loin."
+      },
+      {
+        "id": "mo-k5c2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Walk, go on foot\" in Mooré?",
+        "questionFr": "Comment dit-on « Va à pied » en mooré ?",
+        "correctAnswer": "Kẽng ne naoore",
+        "options": [
+          "Pẽ",
+          "Zãrga",
+          "Kẽng ne naoore",
+          "Bilf-bilfu"
+        ],
+        "explain": "\"Ne naoore\" = with the foot.",
+        "explainFr": "« Ne naoore » = avec le pied."
+      },
+      {
+        "id": "mo-k5c2-q20",
+        "type": "type-answer",
+        "question": "Type \"Walk, go on foot\" in Mooré",
+        "questionFr": "Écris « Va à pied » en mooré",
+        "correctAnswer": "Kẽng ne naoore",
+        "explain": "\"Ne naoore\" = with the foot.",
+        "explainFr": "« Ne naoore » = avec le pied."
+      }
+    ]
+  },
+  {
+    "id": "mo-k5c-3",
+    "stageId": "moore-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Yaas ka! On the bus",
+    "titleFr": "Yaas ka ! Dans le car",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k5c3-q1",
+        "type": "multiple-choice",
+        "question": "The bus reaches your stop. What do you say?",
+        "questionFr": "Le car arrive à ton arrêt. Que dis-tu ?",
+        "correctAnswer": "Yaas ka!",
+        "options": [
+          "Yaas ka!",
+          "Yaas n gũ-ma!",
+          "Luk karg!",
+          "Ne y waoongo!"
+        ]
+      },
+      {
+        "id": "mo-k5c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Yaas ka\" mean?",
+        "questionFr": "Que veut dire « Yaas ka » ?",
+        "correctAnswer": "Stop here",
+        "options": [
+          "Here",
+          "The bus fare",
+          "Stop here",
+          "Stop and wait for me"
+        ],
+        "correctAnswerFr": "Arrête-toi ici",
+        "optionsFr": [
+          "Ici",
+          "Le prix du car",
+          "Arrête-toi ici",
+          "Arrête-toi et attends-moi"
+        ],
+        "explain": "\"Yaas\" = stop, wait: \"Yaas bilfu\" = wait a little (dictionary).",
+        "explainFr": "« Yaas » = arrête-toi, attends : « Yaas bilfu » = attends un peu (dictionnaire)."
+      },
+      {
+        "id": "mo-k5c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Yaas n gũ-ma\" mean?",
+        "questionFr": "Que veut dire « Yaas n gũ-ma » ?",
+        "correctAnswer": "Stop and wait for me",
+        "options": [
+          "Wait",
+          "The bus fare",
+          "Bus station",
+          "Stop and wait for me"
+        ],
+        "correctAnswerFr": "Arrête-toi et attends-moi",
+        "optionsFr": [
+          "Attendre",
+          "Le prix du car",
+          "Gare routière",
+          "Arrête-toi et attends-moi"
+        ],
+        "explain": "The dictionary's own example.",
+        "explainFr": "L'exemple du dictionnaire."
+      },
+      {
+        "id": "mo-k5c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Gũ\" mean?",
+        "questionFr": "Que veut dire « Gũ » ?",
+        "correctAnswer": "Wait",
+        "options": [
+          "Wait",
+          "Stop here",
+          "Bus station",
+          "Here"
+        ],
+        "correctAnswerFr": "Attendre",
+        "optionsFr": [
+          "Attendre",
+          "Arrête-toi ici",
+          "Gare routière",
+          "Ici"
+        ],
+        "explain": "\"Gũ\" = Wait.",
+        "explainFr": "« Gũ » = Attendre."
+      },
+      {
+        "id": "mo-k5c3-q5",
+        "type": "multiple-choice",
+        "question": "Noaga brought things for the shop and says: \"Kaarã ligdi, pis-tã.\" Pay in 50-franc coins.",
+        "questionFr": "Noaga a livré la boutique et dit : « Kaarã ligdi, pis-tã. » Paie en pièces de 50 francs.",
+        "correctAnswer": "150",
+        "options": [
+          "100",
+          "150",
+          "200",
+          "250"
+        ],
+        "explain": "The bus fare: 150 francs.",
+        "explainFr": "Le prix du car : 150 francs.",
+        "act": {
+          "scene": "shop",
+          "line": "Kaarã ligdi, pis-tã.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 50
+        }
+      },
+      {
+        "id": "mo-k5c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kaarã ligdi\" mean?",
+        "questionFr": "Que veut dire « Kaarã ligdi » ?",
+        "correctAnswer": "The bus fare",
+        "options": [
+          "Wait",
+          "Stop and wait for me",
+          "The bus fare",
+          "Bus station"
+        ],
+        "correctAnswerFr": "Le prix du car",
+        "optionsFr": [
+          "Attendre",
+          "Arrête-toi et attends-moi",
+          "Le prix du car",
+          "Gare routière"
+        ],
+        "explain": "\"Kaarã ligdi\" = The bus fare.",
+        "explainFr": "« Kaarã ligdi » = Le prix du car."
+      },
+      {
+        "id": "mo-k5c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Loay yalsgo zĩiga\" mean?",
+        "questionFr": "Que veut dire « Loay yalsgo zĩiga » ?",
+        "correctAnswer": "Bus station",
+        "options": [
+          "Bus station",
+          "Stop here",
+          "The bus fare",
+          "Stop and wait for me"
+        ],
+        "correctAnswerFr": "Gare routière",
+        "optionsFr": [
+          "Gare routière",
+          "Arrête-toi ici",
+          "Le prix du car",
+          "Arrête-toi et attends-moi"
+        ],
+        "explain": "\"The place where vehicles stand\": the bus station.",
+        "explainFr": "« L'endroit où les véhicules s'arrêtent » : la gare routière."
+      },
+      {
+        "id": "mo-k5c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ka\" mean?",
+        "questionFr": "Que veut dire « Ka » ?",
+        "correctAnswer": "Here",
+        "options": [
+          "Stop and wait for me",
+          "The bus fare",
+          "Stop here",
+          "Here"
+        ],
+        "correctAnswerFr": "Ici",
+        "optionsFr": [
+          "Arrête-toi et attends-moi",
+          "Le prix du car",
+          "Arrête-toi ici",
+          "Ici"
+        ],
+        "explain": "\"Ka\" = Here.",
+        "explainFr": "« Ka » = Ici."
+      },
+      {
+        "id": "mo-k5c3-q9",
+        "type": "multiple-choice",
+        "question": "You are running to the bus. What do you shout?",
+        "questionFr": "Tu cours vers le car. Que cries-tu ?",
+        "correctAnswer": "Yaas n gũ-ma!",
+        "options": [
+          "Yaas n gũ-ma!",
+          "Yaas ka!",
+          "Bilf-bilfu!",
+          "Kẽng ne laafɩ!"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Luk karg! Kaarã yiime!"
+        }
+      },
+      {
+        "id": "mo-k5c3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Here\" in Mooré?",
+        "questionFr": "Comment dit-on « Ici » en mooré ?",
+        "correctAnswer": "Ka",
+        "options": [
+          "Loay yalsgo zĩiga",
+          "Kaarã ligdi",
+          "Ka",
+          "Yaas n gũ-ma"
+        ],
+        "explain": "\"Ka\" = Here.",
+        "explainFr": "« Ka » = Ici."
+      },
+      {
+        "id": "mo-k5c3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stop and wait for me\" in Mooré?",
+        "questionFr": "Comment dit-on « Arrête-toi et attends-moi » en mooré ?",
+        "correctAnswer": "Yaas n gũ-ma",
+        "options": [
+          "Kaarã ligdi",
+          "Yaas ka",
+          "Ka",
+          "Yaas n gũ-ma"
+        ],
+        "explain": "The dictionary's own example.",
+        "explainFr": "L'exemple du dictionnaire."
+      },
+      {
+        "id": "mo-k5c3-q12",
+        "type": "type-answer",
+        "question": "Type \"Stop and wait for me\" in Mooré",
+        "questionFr": "Écris « Arrête-toi et attends-moi » en mooré",
+        "correctAnswer": "Yaas n gũ-ma",
+        "explain": "The dictionary's own example.",
+        "explainFr": "L'exemple du dictionnaire."
+      },
+      {
+        "id": "mo-k5c3-q13",
+        "type": "multiple-choice",
+        "question": "Where do you find the big coaches to Bobo?",
+        "questionFr": "Où trouves-tu les grands cars pour Bobo ?",
+        "correctAnswer": "Loay yalsgo zĩiga",
+        "options": [
+          "Loay yalsgo zĩiga",
+          "Logtor yiri",
+          "Lekolle",
+          "Bitga"
+        ]
+      },
+      {
+        "id": "mo-k5c3-q14",
+        "type": "type-answer",
+        "question": "Type \"Wait\" in Mooré",
+        "questionFr": "Écris « Attendre » en mooré",
+        "correctAnswer": "Gũ",
+        "explain": "\"Gũ\" = Wait.",
+        "explainFr": "« Gũ » = Attendre."
+      },
+      {
+        "id": "mo-k5c3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bus station\" in Mooré?",
+        "questionFr": "Comment dit-on « Gare routière » en mooré ?",
+        "correctAnswer": "Loay yalsgo zĩiga",
+        "options": [
+          "Loay yalsgo zĩiga",
+          "Kaarã ligdi",
+          "Yaas ka",
+          "Gũ"
+        ],
+        "explain": "\"The place where vehicles stand\": the bus station.",
+        "explainFr": "« L'endroit où les véhicules s'arrêtent » : la gare routière."
+      },
+      {
+        "id": "mo-k5c3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stop here\" in Mooré?",
+        "questionFr": "Comment dit-on « Arrête-toi ici » en mooré ?",
+        "correctAnswer": "Yaas ka",
+        "options": [
+          "Yaas ka",
+          "Gũ",
+          "Ka",
+          "Yaas n gũ-ma"
+        ],
+        "explain": "\"Yaas\" = stop, wait: \"Yaas bilfu\" = wait a little (dictionary).",
+        "explainFr": "« Yaas » = arrête-toi, attends : « Yaas bilfu » = attends un peu (dictionnaire)."
+      },
+      {
+        "id": "mo-k5c3-q17",
+        "type": "multiple-choice",
+        "question": "Noaga brought things for the shop and says: \"Tõnd yaa a yiibu, ligdã yaa pisi.\" Pay in 50-franc coins.",
+        "questionFr": "Noaga a livré la boutique et dit : « Tõnd yaa a yiibu, ligdã yaa pisi. » Paie en pièces de 50 francs.",
+        "correctAnswer": "100",
+        "options": [
+          "100",
+          "150",
+          "200",
+          "250"
+        ],
+        "explain": "\"Tõnd yaa a yiibu\" = we are two: 100 francs.",
+        "explainFr": "« Tõnd yaa a yiibu » = nous sommes deux : 100 francs.",
+        "act": {
+          "scene": "shop",
+          "line": "Tõnd yaa a yiibu, ligdã yaa pisi.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 50
+        }
+      },
+      {
+        "id": "mo-k5c3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"The bus fare\" in Mooré?",
+        "questionFr": "Comment dit-on « Le prix du car » en mooré ?",
+        "correctAnswer": "Kaarã ligdi",
+        "options": [
+          "Yaas ka",
+          "Loay yalsgo zĩiga",
+          "Kaarã ligdi",
+          "Gũ"
+        ],
+        "explain": "\"Kaarã ligdi\" = The bus fare.",
+        "explainFr": "« Kaarã ligdi » = Le prix du car."
+      },
+      {
+        "id": "mo-k5c3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wait\" in Mooré?",
+        "questionFr": "Comment dit-on « Attendre » en mooré ?",
+        "correctAnswer": "Gũ",
+        "options": [
+          "Gũ",
+          "Loay yalsgo zĩiga",
+          "Yaas ka",
+          "Yaas n gũ-ma"
+        ],
+        "explain": "\"Gũ\" = Wait.",
+        "explainFr": "« Gũ » = Attendre."
+      },
+      {
+        "id": "mo-k5c3-q20",
+        "type": "type-answer",
+        "question": "Type \"Stop here\" in Mooré",
+        "questionFr": "Écris « Arrête-toi ici » en mooré",
+        "correctAnswer": "Yaas ka",
+        "explain": "\"Yaas\" = stop, wait: \"Yaas bilfu\" = wait a little (dictionary).",
+        "explainFr": "« Yaas » = arrête-toi, attends : « Yaas bilfu » = attends un peu (dictionnaire)."
+      }
+    ]
+  },
+  {
+    "id": "mo-k5c-4",
+    "stageId": "moore-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Kẽng ne laafɩ, ne y waoongo: leaving and arriving",
+    "titleFr": "Kẽng ne laafɩ, ne y waoongo : partir et arriver",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k5c4-q1",
+        "type": "multiple-choice",
+        "question": "Noaga leaves for Koudougou. What do you say?",
+        "questionFr": "Noaga part pour Koudougou. Que dis-tu ?",
+        "correctAnswer": "Kẽng ne laafɩ",
+        "options": [
+          "Kẽng ne laafɩ",
+          "Ne y waoongo",
+          "M waame",
+          "Yaas ka"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Mam kẽnda Kʋdgo!",
+          "wave": true,
+          "reply": "Barka!"
+        }
+      },
+      {
+        "id": "mo-k5c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kẽng ne laafɩ\" mean?",
+        "questionFr": "Que veut dire « Kẽng ne laafɩ » ?",
+        "correctAnswer": "Go in peace, safe journey",
+        "options": [
+          "Go in peace, safe journey",
+          "Goodbye, see you another day",
+          "Welcome",
+          "I have come, I am back"
+        ],
+        "correctAnswerFr": "Va en paix, bon voyage",
+        "optionsFr": [
+          "Va en paix, bon voyage",
+          "Au revoir, à une autre fois",
+          "Bienvenue",
+          "Je suis arrivé"
+        ],
+        "explain": "\"Ne laafɩ\" = in health, in peace.",
+        "explainFr": "« Ne laafɩ » = en bonne santé, en paix."
+      },
+      {
+        "id": "mo-k5c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Wẽnd na kõ-d nindaare\" mean?",
+        "questionFr": "Que veut dire « Wẽnd na kõ-d nindaare » ?",
+        "correctAnswer": "Goodbye, see you another day",
+        "options": [
+          "Ouagadougou",
+          "Goodbye, see you another day",
+          "I have come, I am back",
+          "Town, land, village"
+        ],
+        "correctAnswerFr": "Au revoir, à une autre fois",
+        "optionsFr": [
+          "Ouagadougou",
+          "Au revoir, à une autre fois",
+          "Je suis arrivé",
+          "Ville, pays, village"
+        ],
+        "explain": "From the dictionary: may God give us another day.",
+        "explainFr": "Du dictionnaire : que Dieu nous donne un autre jour."
+      },
+      {
+        "id": "mo-k5c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ne y waoongo\" mean?",
+        "questionFr": "Que veut dire « Ne y waoongo » ?",
+        "correctAnswer": "Welcome",
+        "options": [
+          "I have come, I am back",
+          "Welcome",
+          "Town, land, village",
+          "Ouagadougou"
+        ],
+        "correctAnswerFr": "Bienvenue",
+        "optionsFr": [
+          "Je suis arrivé",
+          "Bienvenue",
+          "Ville, pays, village",
+          "Ouagadougou"
+        ],
+        "explain": "\"Ne y waoongo\" = Welcome.",
+        "explainFr": "« Ne y waoongo » = Bienvenue."
+      },
+      {
+        "id": "mo-k5c4-q5",
+        "type": "multiple-choice",
+        "question": "Noaga comes back. Ma says \"Ne y waoongo!\" What does he answer?",
+        "questionFr": "Noaga revient. Ma dit « Ne y waoongo ! » Que répond-il ?",
+        "correctAnswer": "Barka, m waame",
+        "options": [
+          "Barka, m waame",
+          "Yaas ka",
+          "Kẽng ne laafɩ",
+          "Yaas n gũ-ma"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ne y waoongo!",
+          "wave": true,
+          "reply": "Barka, m waame!"
+        }
+      },
+      {
+        "id": "mo-k5c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"M waame\" mean?",
+        "questionFr": "Que veut dire « M waame » ?",
+        "correctAnswer": "I have come, I am back",
+        "options": [
+          "Town, land, village",
+          "I have come, I am back",
+          "Go in peace, safe journey",
+          "Welcome"
+        ],
+        "correctAnswerFr": "Je suis arrivé",
+        "optionsFr": [
+          "Ville, pays, village",
+          "Je suis arrivé",
+          "Va en paix, bon voyage",
+          "Bienvenue"
+        ],
+        "explain": "\"M waame\" = I have come, I am back.",
+        "explainFr": "« M waame » = Je suis arrivé."
+      },
+      {
+        "id": "mo-k5c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Tẽnga\" mean?",
+        "questionFr": "Que veut dire « Tẽnga » ?",
+        "correctAnswer": "Town, land, village",
+        "options": [
+          "I have come, I am back",
+          "Goodbye, see you another day",
+          "Town, land, village",
+          "Ouagadougou"
+        ],
+        "correctAnswerFr": "Ville, pays, village",
+        "optionsFr": [
+          "Je suis arrivé",
+          "Au revoir, à une autre fois",
+          "Ville, pays, village",
+          "Ouagadougou"
+        ],
+        "explain": "\"Tẽnga\" = Town, land, village.",
+        "explainFr": "« Tẽnga » = Ville, pays, village."
+      },
+      {
+        "id": "mo-k5c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Waogdgo\" mean?",
+        "questionFr": "Que veut dire « Waogdgo » ?",
+        "correctAnswer": "Ouagadougou",
+        "options": [
+          "Goodbye, see you another day",
+          "Welcome",
+          "Go in peace, safe journey",
+          "Ouagadougou"
+        ],
+        "correctAnswerFr": "Ouagadougou",
+        "optionsFr": [
+          "Au revoir, à une autre fois",
+          "Bienvenue",
+          "Va en paix, bon voyage",
+          "Ouagadougou"
+        ],
+        "explain": "\"Waogdgo\" = Ouagadougou, the capital of Burkina Faso and home of the Mogho Naaba.",
+        "explainFr": "« Waogdgo » = Ouagadougou, la capitale du Burkina Faso et la ville du Mogho Naaba."
+      },
+      {
+        "id": "mo-k5c4-q9",
+        "type": "multiple-choice",
+        "question": "Waogdgo is a big …?",
+        "questionFr": "Waogdgo est une grande … ?",
+        "correctAnswer": "Tẽnga",
+        "options": [
+          "Tẽnga",
+          "Roogo",
+          "Sore",
+          "Kaare"
+        ]
+      },
+      {
+        "id": "mo-k5c4-q10",
+        "type": "type-answer",
+        "question": "Type \"Go in peace, safe journey\" in Mooré",
+        "questionFr": "Écris « Va en paix, bon voyage » en mooré",
+        "correctAnswer": "Kẽng ne laafɩ",
+        "explain": "\"Ne laafɩ\" = in health, in peace.",
+        "explainFr": "« Ne laafɩ » = en bonne santé, en paix."
+      },
+      {
+        "id": "mo-k5c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ouagadougou\" in Mooré?",
+        "questionFr": "Comment dit-on « Ouagadougou » en mooré ?",
+        "correctAnswer": "Waogdgo",
+        "options": [
+          "Waogdgo",
+          "M waame",
+          "Wẽnd na kõ-d nindaare",
+          "Ne y waoongo"
+        ],
+        "explain": "\"Waogdgo\" = Ouagadougou, the capital of Burkina Faso and home of the Mogho Naaba.",
+        "explainFr": "« Waogdgo » = Ouagadougou, la capitale du Burkina Faso et la ville du Mogho Naaba."
+      },
+      {
+        "id": "mo-k5c4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have come, I am back\" in Mooré?",
+        "questionFr": "Comment dit-on « Je suis arrivé » en mooré ?",
+        "correctAnswer": "M waame",
+        "options": [
+          "M waame",
+          "Wẽnd na kõ-d nindaare",
+          "Waogdgo",
+          "Kẽng ne laafɩ"
+        ],
+        "explain": "\"M waame\" = I have come, I am back.",
+        "explainFr": "« M waame » = Je suis arrivé."
+      },
+      {
+        "id": "mo-k5c4-q13",
+        "type": "multiple-choice",
+        "question": "Show Noaga the way. Tap the road.",
+        "questionFr": "Montre le chemin à Noaga. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "The road to town: right.",
+        "explainFr": "La route de la ville : à droite.",
+        "place": {
+          "kind": "road",
+          "line": "Tẽngã sore, gõdg rɩtgo."
+        }
+      },
+      {
+        "id": "mo-k5c4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Town, land, village\" in Mooré?",
+        "questionFr": "Comment dit-on « Ville, pays, village » en mooré ?",
+        "correctAnswer": "Tẽnga",
+        "options": [
+          "Waogdgo",
+          "Tẽnga",
+          "Ne y waoongo",
+          "Kẽng ne laafɩ"
+        ],
+        "explain": "\"Tẽnga\" = Town, land, village.",
+        "explainFr": "« Tẽnga » = Ville, pays, village."
+      },
+      {
+        "id": "mo-k5c4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Go in peace, safe journey\" in Mooré?",
+        "questionFr": "Comment dit-on « Va en paix, bon voyage » en mooré ?",
+        "correctAnswer": "Kẽng ne laafɩ",
+        "options": [
+          "Kẽng ne laafɩ",
+          "Ne y waoongo",
+          "M waame",
+          "Tẽnga"
+        ],
+        "explain": "\"Ne laafɩ\" = in health, in peace.",
+        "explainFr": "« Ne laafɩ » = en bonne santé, en paix."
+      },
+      {
+        "id": "mo-k5c4-q16",
+        "type": "type-answer",
+        "question": "Type \"Welcome\" in Mooré",
+        "questionFr": "Écris « Bienvenue » en mooré",
+        "correctAnswer": "Ne y waoongo",
+        "explain": "\"Ne y waoongo\" = Welcome.",
+        "explainFr": "« Ne y waoongo » = Bienvenue."
+      },
+      {
+        "id": "mo-k5c4-q17",
+        "type": "type-answer",
+        "question": "Wish someone a safe journey.",
+        "questionFr": "Souhaite bon voyage.",
+        "correctAnswer": "Kẽng ne laafɩ"
+      },
+      {
+        "id": "mo-k5c4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Welcome\" in Mooré?",
+        "questionFr": "Comment dit-on « Bienvenue » en mooré ?",
+        "correctAnswer": "Ne y waoongo",
+        "options": [
+          "M waame",
+          "Tẽnga",
+          "Wẽnd na kõ-d nindaare",
+          "Ne y waoongo"
+        ],
+        "explain": "\"Ne y waoongo\" = Welcome.",
+        "explainFr": "« Ne y waoongo » = Bienvenue."
+      },
+      {
+        "id": "mo-k5c4-q19",
+        "type": "type-answer",
+        "question": "Type \"I have come, I am back\" in Mooré",
+        "questionFr": "Écris « Je suis arrivé » en mooré",
+        "correctAnswer": "M waame",
+        "explain": "\"M waame\" = I have come, I am back.",
+        "explainFr": "« M waame » = Je suis arrivé."
+      },
+      {
+        "id": "mo-k5c4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Goodbye, see you another day\" in Mooré?",
+        "questionFr": "Comment dit-on « Au revoir, à une autre fois » en mooré ?",
+        "correctAnswer": "Wẽnd na kõ-d nindaare",
+        "options": [
+          "M waame",
+          "Tẽnga",
+          "Kẽng ne laafɩ",
+          "Wẽnd na kõ-d nindaare"
+        ],
+        "explain": "From the dictionary: may God give us another day.",
+        "explainFr": "Du dictionnaire : que Dieu nous donne un autre jour."
+      }
+    ]
+  },
+  {
+    "id": "mo-k5c-5",
+    "stageId": "moore-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the travel chest",
+    "titleFr": "Révision : le coffre du voyage",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k5c5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Kẽng ne naoore\" mean?",
+        "questionFr": "Que veut dire « Kẽng ne naoore » ?",
+        "correctAnswer": "Walk, go on foot",
+        "options": [
+          "Far",
+          "Walk, go on foot",
+          "Quickly",
+          "Slowly, gently"
+        ],
+        "correctAnswerFr": "Va à pied",
+        "optionsFr": [
+          "Loin",
+          "Va à pied",
+          "Vite",
+          "Doucement"
+        ],
+        "explain": "\"Ne naoore\" = with the foot.",
+        "explainFr": "« Ne naoore » = avec le pied."
+      },
+      {
+        "id": "mo-k5c5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Here\" in Mooré?",
+        "questionFr": "Comment dit-on « Ici » en mooré ?",
+        "correctAnswer": "Ka",
+        "options": [
+          "Loay yalsgo zĩiga",
+          "Kaarã ligdi",
+          "Ka",
+          "Yaas n gũ-ma"
+        ],
+        "explain": "\"Ka\" = Here.",
+        "explainFr": "« Ka » = Ici."
+      },
+      {
+        "id": "mo-k5c5-q3",
+        "type": "type-answer",
+        "question": "Type \"I have come, I am back\" in Mooré",
+        "questionFr": "Écris « Je suis arrivé » en mooré",
+        "correctAnswer": "M waame",
+        "explain": "\"M waame\" = I have come, I am back.",
+        "explainFr": "« M waame » = Je suis arrivé."
+      },
+      {
+        "id": "mo-k5c5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bicycle\" in Mooré?",
+        "questionFr": "Comment dit-on « Vélo » en mooré ?",
+        "correctAnswer": "Kut-weefo",
+        "options": [
+          "Wotoro",
+          "Kaare",
+          "Montɛɛre",
+          "Kut-weefo"
+        ],
+        "explain": "The dictionary: \"A raa kut-weefo\" = he bought a bicycle.",
+        "explainFr": "Le dictionnaire : « A raa kut-weefo » = il a acheté un vélo."
+      },
+      {
+        "id": "mo-k5c5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Kaarã ligdi\" mean?",
+        "questionFr": "Que veut dire « Kaarã ligdi » ?",
+        "correctAnswer": "The bus fare",
+        "options": [
+          "Wait",
+          "Stop and wait for me",
+          "The bus fare",
+          "Bus station"
+        ],
+        "correctAnswerFr": "Le prix du car",
+        "optionsFr": [
+          "Attendre",
+          "Arrête-toi et attends-moi",
+          "Le prix du car",
+          "Gare routière"
+        ],
+        "explain": "\"Kaarã ligdi\" = The bus fare.",
+        "explainFr": "« Kaarã ligdi » = Le prix du car."
+      },
+      {
+        "id": "mo-k5c5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Motorbike, moped\" in Mooré?",
+        "questionFr": "Comment dit-on « Moto, mobylette » en mooré ?",
+        "correctAnswer": "Montɛɛre",
+        "options": [
+          "Montɛɛre",
+          "Kaare",
+          "Sore",
+          "Kẽnda"
+        ],
+        "explain": "Ouagadougou is the city of mopeds: thousands of montɛɛr fill the roads every morning.",
+        "explainFr": "Ouagadougou est la ville des mobylettes : des milliers de motos remplissent les routes chaque matin."
+      },
+      {
+        "id": "mo-k5c5-q7",
+        "type": "multiple-choice",
+        "question": "Show Noaga the way. Tap the road.",
+        "questionFr": "Montre le chemin à Noaga. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"N tʋg raaga\" = up to the market: go straight.",
+        "explainFr": "« N tʋg raaga » = jusqu'au marché : tout droit.",
+        "place": {
+          "kind": "road",
+          "line": "Kẽng susi n tʋg raaga."
+        }
+      },
+      {
+        "id": "mo-k5c5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kut-weefo\" mean?",
+        "questionFr": "Que veut dire « Kut-weefo » ?",
+        "correctAnswer": "Bicycle",
+        "options": [
+          "Bicycle",
+          "Motorbike, moped",
+          "Car",
+          "Bus, coach"
+        ],
+        "correctAnswerFr": "Vélo",
+        "optionsFr": [
+          "Vélo",
+          "Moto, mobylette",
+          "Voiture",
+          "Car, autocar"
+        ],
+        "explain": "The dictionary: \"A raa kut-weefo\" = he bought a bicycle.",
+        "explainFr": "Le dictionnaire : « A raa kut-weefo » = il a acheté un vélo."
+      },
+      {
+        "id": "mo-k5c5-q9",
+        "type": "multiple-choice",
+        "question": "Show Noaga the way. Tap the road.",
+        "questionFr": "Montre le chemin à Noaga. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Near: go left on foot.",
+        "explainFr": "Près : à gauche, à pied.",
+        "place": {
+          "kind": "road",
+          "line": "A pẽ. Gõdg goabga, kẽng ne naoore."
+        }
+      },
+      {
+        "id": "mo-k5c5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Kaare\" mean?",
+        "questionFr": "Que veut dire « Kaare » ?",
+        "correctAnswer": "Bus, coach",
+        "options": [
+          "Bus, coach",
+          "Motorbike, moped",
+          "Journey, going",
+          "Bicycle"
+        ],
+        "correctAnswerFr": "Car, autocar",
+        "optionsFr": [
+          "Car, autocar",
+          "Moto, mobylette",
+          "Voyage, marche",
+          "Vélo"
+        ],
+        "explain": "\"Kaare\" = the coach that goes from town to town, from French \"car\".",
+        "explainFr": "« Kaare » = l'autocar qui va de ville en ville, du français « car »."
+      },
+      {
+        "id": "mo-k5c5-q11",
+        "type": "multiple-choice",
+        "question": "Show Noaga the way. Tap the road.",
+        "questionFr": "Montre le chemin à Noaga. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "The road to town: right.",
+        "explainFr": "La route de la ville : à droite.",
+        "place": {
+          "kind": "road",
+          "line": "Tẽngã sore, gõdg rɩtgo."
+        }
+      },
+      {
+        "id": "mo-k5c5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wait\" in Mooré?",
+        "questionFr": "Comment dit-on « Attendre » en mooré ?",
+        "correctAnswer": "Gũ",
+        "options": [
+          "Gũ",
+          "Loay yalsgo zĩiga",
+          "Yaas ka",
+          "Yaas n gũ-ma"
+        ],
+        "explain": "\"Gũ\" = Wait.",
+        "explainFr": "« Gũ » = Attendre."
+      },
+      {
+        "id": "mo-k5c5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Goodbye, see you another day\" in Mooré?",
+        "questionFr": "Comment dit-on « Au revoir, à une autre fois » en mooré ?",
+        "correctAnswer": "Wẽnd na kõ-d nindaare",
+        "options": [
+          "M waame",
+          "Tẽnga",
+          "Kẽng ne laafɩ",
+          "Wẽnd na kõ-d nindaare"
+        ],
+        "explain": "From the dictionary: may God give us another day.",
+        "explainFr": "Du dictionnaire : que Dieu nous donne un autre jour."
+      },
+      {
+        "id": "mo-k5c5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Pẽ\" mean?",
+        "questionFr": "Que veut dire « Pẽ » ?",
+        "correctAnswer": "Near",
+        "options": [
+          "Quickly",
+          "Slowly, gently",
+          "Walk, go on foot",
+          "Near"
+        ],
+        "correctAnswerFr": "Près",
+        "optionsFr": [
+          "Vite",
+          "Doucement",
+          "Va à pied",
+          "Près"
+        ],
+        "explain": "\"Pẽ\" = Near.",
+        "explainFr": "« Pẽ » = Près."
+      },
+      {
+        "id": "mo-k5c5-q15",
+        "type": "multiple-choice",
+        "question": "The moped goes too fast. What do you say?",
+        "questionFr": "La moto va trop vite. Que dis-tu ?",
+        "correctAnswer": "Bilf-bilfu!",
+        "options": [
+          "Bilf-bilfu!",
+          "Luk karg!",
+          "Tao-tao",
+          "Kẽng ne naoore"
+        ]
+      },
+      {
+        "id": "mo-k5c5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Wẽnd na kõ-d nindaare\" mean?",
+        "questionFr": "Que veut dire « Wẽnd na kõ-d nindaare » ?",
+        "correctAnswer": "Goodbye, see you another day",
+        "options": [
+          "Ouagadougou",
+          "Goodbye, see you another day",
+          "I have come, I am back",
+          "Town, land, village"
+        ],
+        "correctAnswerFr": "Au revoir, à une autre fois",
+        "optionsFr": [
+          "Ouagadougou",
+          "Au revoir, à une autre fois",
+          "Je suis arrivé",
+          "Ville, pays, village"
+        ],
+        "explain": "From the dictionary: may God give us another day.",
+        "explainFr": "Du dictionnaire : que Dieu nous donne un autre jour."
+      },
+      {
+        "id": "mo-k5c5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Luk karg\" mean?",
+        "questionFr": "Que veut dire « Luk karg » ?",
+        "correctAnswer": "Hurry up",
+        "options": [
+          "Near",
+          "Walk, go on foot",
+          "Hurry up",
+          "Slowly, gently"
+        ],
+        "correctAnswerFr": "Dépêche-toi",
+        "optionsFr": [
+          "Près",
+          "Va à pied",
+          "Dépêche-toi",
+          "Doucement"
+        ],
+        "explain": "The dictionary: \"Luk karg tɩ d paam n ta tao-tao\" = hurry so we get there fast.",
+        "explainFr": "Le dictionnaire : « Luk karg tɩ d paam n ta tao-tao » = dépêche-toi pour qu'on arrive vite."
+      },
+      {
+        "id": "mo-k5c5-q18",
+        "type": "multiple-choice",
+        "question": "Noaga brought things for the shop and says: \"Tõnd yaa a yiibu, ligdã yaa pisi.\" Pay in 50-franc coins.",
+        "questionFr": "Noaga a livré la boutique et dit : « Tõnd yaa a yiibu, ligdã yaa pisi. » Paie en pièces de 50 francs.",
+        "correctAnswer": "100",
+        "options": [
+          "100",
+          "150",
+          "200",
+          "250"
+        ],
+        "explain": "\"Tõnd yaa a yiibu\" = we are two: 100 francs.",
+        "explainFr": "« Tõnd yaa a yiibu » = nous sommes deux : 100 francs.",
+        "act": {
+          "scene": "shop",
+          "line": "Tõnd yaa a yiibu, ligdã yaa pisi.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 50
+        }
+      },
+      {
+        "id": "mo-k5c5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ouagadougou\" in Mooré?",
+        "questionFr": "Comment dit-on « Ouagadougou » en mooré ?",
+        "correctAnswer": "Waogdgo",
+        "options": [
+          "Waogdgo",
+          "M waame",
+          "Wẽnd na kõ-d nindaare",
+          "Ne y waoongo"
+        ],
+        "explain": "\"Waogdgo\" = Ouagadougou, the capital of Burkina Faso and home of the Mogho Naaba.",
+        "explainFr": "« Waogdgo » = Ouagadougou, la capitale du Burkina Faso et la ville du Mogho Naaba."
+      },
+      {
+        "id": "mo-k5c5-q20",
+        "type": "type-answer",
+        "question": "Type \"Stop here\" in Mooré",
+        "questionFr": "Écris « Arrête-toi ici » en mooré",
+        "correctAnswer": "Yaas ka",
+        "explain": "\"Yaas\" = stop, wait: \"Yaas bilfu\" = wait a little (dictionary).",
+        "explainFr": "« Yaas » = arrête-toi, attends : « Yaas bilfu » = attends un peu (dictionnaire)."
+      }
+    ]
+  },
+  {
+    "id": "mo-k5c-6",
+    "stageId": "moore-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A trip to the big market",
+    "titleFr": "Un voyage au grand marché",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k5c6-q1",
+        "type": "multiple-choice",
+        "question": "You go to the big market by bus. A boy calls the stops from the door. Which bus?",
+        "questionFr": "Tu vas au grand marché en car. Un garçon crie les arrêts depuis la porte. Quel car ?",
+        "correctAnswer": "The one calling \"Raaga!\"",
+        "options": [
+          "The one calling \"Raaga!\"",
+          "The one calling \"Airport!\"",
+          "Any bus",
+          "No bus"
+        ],
+        "correctAnswerFr": "Celui qui crie « Raaga ! »",
+        "optionsFr": [
+          "Celui qui crie « Raaga ! »",
+          "Celui qui crie « Aéroport ! »",
+          "N'importe quel car",
+          "Aucun car"
+        ]
+      },
+      {
+        "id": "mo-k5c6-q2",
+        "type": "multiple-choice",
+        "question": "Where do you find the big coaches to Bobo?",
+        "questionFr": "Où trouves-tu les grands cars pour Bobo ?",
+        "correctAnswer": "Loay yalsgo zĩiga",
+        "options": [
+          "Loay yalsgo zĩiga",
+          "Logtor yiri",
+          "Lekolle",
+          "Bitga"
+        ]
+      },
+      {
+        "id": "mo-k5c6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Waogdgo\" mean?",
+        "questionFr": "Que veut dire « Waogdgo » ?",
+        "correctAnswer": "Ouagadougou",
+        "options": [
+          "Goodbye, see you another day",
+          "Welcome",
+          "Go in peace, safe journey",
+          "Ouagadougou"
+        ],
+        "correctAnswerFr": "Ouagadougou",
+        "optionsFr": [
+          "Au revoir, à une autre fois",
+          "Bienvenue",
+          "Va en paix, bon voyage",
+          "Ouagadougou"
+        ],
+        "explain": "\"Waogdgo\" = Ouagadougou, the capital of Burkina Faso and home of the Mogho Naaba.",
+        "explainFr": "« Waogdgo » = Ouagadougou, la capitale du Burkina Faso et la ville du Mogho Naaba."
+      },
+      {
+        "id": "mo-k5c6-q4",
+        "type": "multiple-choice",
+        "question": "Noaga brought things for the shop and says: \"Kaarã ligdi, pis-tã.\" Pay in 50-franc coins.",
+        "questionFr": "Noaga a livré la boutique et dit : « Kaarã ligdi, pis-tã. » Paie en pièces de 50 francs.",
+        "correctAnswer": "150",
+        "options": [
+          "100",
+          "150",
+          "200",
+          "250"
+        ],
+        "explain": "The fare.",
+        "explainFr": "Le prix du trajet.",
+        "act": {
+          "scene": "shop",
+          "line": "Kaarã ligdi, pis-tã.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 50
+        }
+      },
+      {
+        "id": "mo-k5c6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Tẽnga\" mean?",
+        "questionFr": "Que veut dire « Tẽnga » ?",
+        "correctAnswer": "Town, land, village",
+        "options": [
+          "I have come, I am back",
+          "Goodbye, see you another day",
+          "Town, land, village",
+          "Ouagadougou"
+        ],
+        "correctAnswerFr": "Ville, pays, village",
+        "optionsFr": [
+          "Je suis arrivé",
+          "Au revoir, à une autre fois",
+          "Ville, pays, village",
+          "Ouagadougou"
+        ],
+        "explain": "\"Tẽnga\" = Town, land, village.",
+        "explainFr": "« Tẽnga » = Ville, pays, village."
+      },
+      {
+        "id": "mo-k5c6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Goodbye, see you another day\" in Mooré?",
+        "questionFr": "Comment dit-on « Au revoir, à une autre fois » en mooré ?",
+        "correctAnswer": "Wẽnd na kõ-d nindaare",
+        "options": [
+          "M waame",
+          "Tẽnga",
+          "Kẽng ne laafɩ",
+          "Wẽnd na kõ-d nindaare"
+        ],
+        "explain": "From the dictionary: may God give us another day.",
+        "explainFr": "Du dictionnaire : que Dieu nous donne un autre jour."
+      },
+      {
+        "id": "mo-k5c6-q7",
+        "type": "multiple-choice",
+        "question": "Your stop! You say:",
+        "questionFr": "Ton arrêt ! Tu dis :",
+        "correctAnswer": "Yaas ka!",
+        "options": [
+          "Yaas ka!",
+          "Yaas n gũ-ma!",
+          "Kẽng ne laafɩ!",
+          "Ne y waoongo!"
+        ]
+      },
+      {
+        "id": "mo-k5c6-q8",
+        "type": "type-answer",
+        "question": "Type \"Bus, coach\" in Mooré",
+        "questionFr": "Écris « Car, autocar » en mooré",
+        "correctAnswer": "Kaare",
+        "explain": "\"Kaare\" = the coach that goes from town to town, from French \"car\".",
+        "explainFr": "« Kaare » = l'autocar qui va de ville en ville, du français « car »."
+      },
+      {
+        "id": "mo-k5c6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ka\" mean?",
+        "questionFr": "Que veut dire « Ka » ?",
+        "correctAnswer": "Here",
+        "options": [
+          "Stop and wait for me",
+          "The bus fare",
+          "Stop here",
+          "Here"
+        ],
+        "correctAnswerFr": "Ici",
+        "optionsFr": [
+          "Arrête-toi et attends-moi",
+          "Le prix du car",
+          "Arrête-toi ici",
+          "Ici"
+        ],
+        "explain": "\"Ka\" = Here.",
+        "explainFr": "« Ka » = Ici."
+      },
+      {
+        "id": "mo-k5c6-q10",
+        "type": "multiple-choice",
+        "question": "Show Noaga the way. Tap the road.",
+        "questionFr": "Montre le chemin à Noaga. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Straight to the market.",
+        "explainFr": "Tout droit vers le marché.",
+        "place": {
+          "kind": "road",
+          "line": "Raagã? Kẽng susi!"
+        }
+      },
+      {
+        "id": "mo-k5c6-q11",
+        "type": "type-answer",
+        "question": "Type \"Stop and wait for me\" in Mooré",
+        "questionFr": "Écris « Arrête-toi et attends-moi » en mooré",
+        "correctAnswer": "Yaas n gũ-ma",
+        "explain": "The dictionary's own example.",
+        "explainFr": "L'exemple du dictionnaire."
+      },
+      {
+        "id": "mo-k5c6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Sore\" mean?",
+        "questionFr": "Que veut dire « Sore » ?",
+        "correctAnswer": "Road, way",
+        "options": [
+          "Bus, coach",
+          "Bicycle",
+          "Journey, going",
+          "Road, way"
+        ],
+        "correctAnswerFr": "Route, chemin",
+        "optionsFr": [
+          "Car, autocar",
+          "Vélo",
+          "Voyage, marche",
+          "Route, chemin"
+        ],
+        "explain": "\"Sore\" = Road, way.",
+        "explainFr": "« Sore » = Route, chemin."
+      },
+      {
+        "id": "mo-k5c6-q13",
+        "type": "multiple-choice",
+        "question": "Show Noaga the way. Tap the road.",
+        "questionFr": "Montre le chemin à Noaga. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Home: left.",
+        "explainFr": "La maison : à gauche.",
+        "place": {
+          "kind": "road",
+          "line": "Lebg zakã, gõdg goabga."
+        }
+      },
+      {
+        "id": "mo-k5c6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Near\" in Mooré?",
+        "questionFr": "Comment dit-on « Près » en mooré ?",
+        "correctAnswer": "Pẽ",
+        "options": [
+          "Zãrga",
+          "Pẽ",
+          "Kẽng ne naoore",
+          "Luk karg"
+        ],
+        "explain": "\"Pẽ\" = Near.",
+        "explainFr": "« Pẽ » = Près."
+      },
+      {
+        "id": "mo-k5c6-q15",
+        "type": "multiple-choice",
+        "question": "The bus reaches your stop. What do you say?",
+        "questionFr": "Le car arrive à ton arrêt. Que dis-tu ?",
+        "correctAnswer": "Yaas ka!",
+        "options": [
+          "Yaas ka!",
+          "Yaas n gũ-ma!",
+          "Luk karg!",
+          "Ne y waoongo!"
+        ]
+      },
+      {
+        "id": "mo-k5c6-q16",
+        "type": "multiple-choice",
+        "question": "Ma at the door: \"Ne y waoongo!\"",
+        "questionFr": "Ma à la porte : « Ne y waoongo ! »",
+        "correctAnswer": "Barka, m waame",
+        "options": [
+          "Barka, m waame",
+          "Kẽng ne laafɩ",
+          "Yaas ka",
+          "Luk karg"
+        ]
+      },
+      {
+        "id": "mo-k5c6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Kẽng ne laafɩ\" mean?",
+        "questionFr": "Que veut dire « Kẽng ne laafɩ » ?",
+        "correctAnswer": "Go in peace, safe journey",
+        "options": [
+          "Go in peace, safe journey",
+          "Goodbye, see you another day",
+          "Welcome",
+          "I have come, I am back"
+        ],
+        "correctAnswerFr": "Va en paix, bon voyage",
+        "optionsFr": [
+          "Va en paix, bon voyage",
+          "Au revoir, à une autre fois",
+          "Bienvenue",
+          "Je suis arrivé"
+        ],
+        "explain": "\"Ne laafɩ\" = in health, in peace.",
+        "explainFr": "« Ne laafɩ » = en bonne santé, en paix."
+      },
+      {
+        "id": "mo-k5c6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"M waame\" mean?",
+        "questionFr": "Que veut dire « M waame » ?",
+        "correctAnswer": "I have come, I am back",
+        "options": [
+          "Town, land, village",
+          "I have come, I am back",
+          "Go in peace, safe journey",
+          "Welcome"
+        ],
+        "correctAnswerFr": "Je suis arrivé",
+        "optionsFr": [
+          "Ville, pays, village",
+          "Je suis arrivé",
+          "Va en paix, bon voyage",
+          "Bienvenue"
+        ],
+        "explain": "\"M waame\" = I have come, I am back.",
+        "explainFr": "« M waame » = Je suis arrivé."
+      },
+      {
+        "id": "mo-k5c6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bus, coach\" in Mooré?",
+        "questionFr": "Comment dit-on « Car, autocar » en mooré ?",
+        "correctAnswer": "Kaare",
+        "options": [
+          "Wotoro",
+          "Sore",
+          "Kaare",
+          "Kut-weefo"
+        ],
+        "explain": "\"Kaare\" = the coach that goes from town to town, from French \"car\".",
+        "explainFr": "« Kaare » = l'autocar qui va de ville en ville, du français « car »."
+      },
+      {
+        "id": "mo-k5c6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Montɛɛre\" mean?",
+        "questionFr": "Que veut dire « Montɛɛre » ?",
+        "correctAnswer": "Motorbike, moped",
+        "options": [
+          "Car",
+          "Road, way",
+          "Motorbike, moped",
+          "Bus, coach"
+        ],
+        "correctAnswerFr": "Moto, mobylette",
+        "optionsFr": [
+          "Voiture",
+          "Route, chemin",
+          "Moto, mobylette",
+          "Car, autocar"
+        ],
+        "explain": "Ouagadougou is the city of mopeds: thousands of montɛɛr fill the roads every morning.",
+        "explainFr": "Ouagadougou est la ville des mobylettes : des milliers de motos remplissent les routes chaque matin."
+      }
+    ]
+  },
+  {
+    "id": "mo-k5c-7",
+    "stageId": "moore-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The travel test",
+    "titleFr": "L'épreuve du voyage",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k5c7-q1",
+        "type": "multiple-choice",
+        "question": "The travel test. You want the bus to wait. What do you shout?",
+        "questionFr": "L'épreuve du voyage. Tu veux que le car attende. Que cries-tu ?",
+        "correctAnswer": "Yaas n gũ-ma!",
+        "options": [
+          "Yaas n gũ-ma!",
+          "Yaas ka!",
+          "Kẽng ne laafɩ!",
+          "Bilf-bilfu!"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Kaarã yiime!"
+        }
+      },
+      {
+        "id": "mo-k5c7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Goodbye, see you another day\" in Mooré?",
+        "questionFr": "Comment dit-on « Au revoir, à une autre fois » en mooré ?",
+        "correctAnswer": "Wẽnd na kõ-d nindaare",
+        "options": [
+          "M waame",
+          "Tẽnga",
+          "Kẽng ne laafɩ",
+          "Wẽnd na kõ-d nindaare"
+        ],
+        "explain": "From the dictionary: may God give us another day.",
+        "explainFr": "Du dictionnaire : que Dieu nous donne un autre jour."
+      },
+      {
+        "id": "mo-k5c7-m2",
+        "type": "type-answer",
+        "question": "Type \"I have come, I am back\" in Mooré",
+        "questionFr": "Écris « Je suis arrivé » en mooré",
+        "correctAnswer": "M waame",
+        "explain": "\"M waame\" = I have come, I am back.",
+        "explainFr": "« M waame » = Je suis arrivé."
+      },
+      {
+        "id": "mo-k5c7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Gũ\" mean?",
+        "questionFr": "Que veut dire « Gũ » ?",
+        "correctAnswer": "Wait",
+        "options": [
+          "Wait",
+          "Stop here",
+          "Bus station",
+          "Here"
+        ],
+        "correctAnswerFr": "Attendre",
+        "optionsFr": [
+          "Attendre",
+          "Arrête-toi ici",
+          "Gare routière",
+          "Ici"
+        ],
+        "explain": "\"Gũ\" = Wait.",
+        "explainFr": "« Gũ » = Attendre."
+      },
+      {
+        "id": "mo-k5c7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Bilf-bilfu\" mean?",
+        "questionFr": "Que veut dire « Bilf-bilfu » ?",
+        "correctAnswer": "Slowly, gently",
+        "options": [
+          "Slowly, gently",
+          "Quickly",
+          "Far",
+          "Near"
+        ],
+        "correctAnswerFr": "Doucement",
+        "optionsFr": [
+          "Doucement",
+          "Vite",
+          "Loin",
+          "Près"
+        ],
+        "explain": "\"Bilf-bilfu\" = Slowly, gently.",
+        "explainFr": "« Bilf-bilfu » = Doucement."
+      },
+      {
+        "id": "mo-k5c7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Kut-weefo\" mean?",
+        "questionFr": "Que veut dire « Kut-weefo » ?",
+        "correctAnswer": "Bicycle",
+        "options": [
+          "Bicycle",
+          "Motorbike, moped",
+          "Car",
+          "Bus, coach"
+        ],
+        "correctAnswerFr": "Vélo",
+        "optionsFr": [
+          "Vélo",
+          "Moto, mobylette",
+          "Voiture",
+          "Car, autocar"
+        ],
+        "explain": "The dictionary: \"A raa kut-weefo\" = he bought a bicycle.",
+        "explainFr": "Le dictionnaire : « A raa kut-weefo » = il a acheté un vélo."
+      },
+      {
+        "id": "mo-k5c7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Journey, going\" in Mooré?",
+        "questionFr": "Comment dit-on « Voyage, marche » en mooré ?",
+        "correctAnswer": "Kẽnda",
+        "options": [
+          "Kaare",
+          "Kut-weefo",
+          "Wotoro",
+          "Kẽnda"
+        ],
+        "explain": "\"Kẽnda\" = Journey, going.",
+        "explainFr": "« Kẽnda » = Voyage, marche."
+      },
+      {
+        "id": "mo-k5c7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Kẽng ne laafɩ\" mean?",
+        "questionFr": "Que veut dire « Kẽng ne laafɩ » ?",
+        "correctAnswer": "Go in peace, safe journey",
+        "options": [
+          "Go in peace, safe journey",
+          "Goodbye, see you another day",
+          "Welcome",
+          "I have come, I am back"
+        ],
+        "correctAnswerFr": "Va en paix, bon voyage",
+        "optionsFr": [
+          "Va en paix, bon voyage",
+          "Au revoir, à une autre fois",
+          "Bienvenue",
+          "Je suis arrivé"
+        ],
+        "explain": "\"Ne laafɩ\" = in health, in peace.",
+        "explainFr": "« Ne laafɩ » = en bonne santé, en paix."
+      },
+      {
+        "id": "mo-k5c7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"The bus fare\" in Mooré?",
+        "questionFr": "Comment dit-on « Le prix du car » en mooré ?",
+        "correctAnswer": "Kaarã ligdi",
+        "options": [
+          "Yaas ka",
+          "Loay yalsgo zĩiga",
+          "Kaarã ligdi",
+          "Gũ"
+        ],
+        "explain": "\"Kaarã ligdi\" = The bus fare.",
+        "explainFr": "« Kaarã ligdi » = Le prix du car."
+      },
+      {
+        "id": "mo-k5c7-m9",
+        "type": "multiple-choice",
+        "question": "Show Noaga the way. Tap the road.",
+        "questionFr": "Montre le chemin à Noaga. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Home: left.",
+        "explainFr": "La maison : à gauche.",
+        "place": {
+          "kind": "road",
+          "line": "Lebg zakã, gõdg goabga."
+        }
+      },
+      {
+        "id": "mo-k5c7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Road, way\" in Mooré?",
+        "questionFr": "Comment dit-on « Route, chemin » en mooré ?",
+        "correctAnswer": "Sore",
+        "options": [
+          "Sore",
+          "Kẽnda",
+          "Kut-weefo",
+          "Wotoro"
+        ],
+        "explain": "\"Sore\" = Road, way.",
+        "explainFr": "« Sore » = Route, chemin."
+      },
+      {
+        "id": "mo-k5c7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Montɛɛre\" mean?",
+        "questionFr": "Que veut dire « Montɛɛre » ?",
+        "correctAnswer": "Motorbike, moped",
+        "options": [
+          "Car",
+          "Road, way",
+          "Motorbike, moped",
+          "Bus, coach"
+        ],
+        "correctAnswerFr": "Moto, mobylette",
+        "optionsFr": [
+          "Voiture",
+          "Route, chemin",
+          "Moto, mobylette",
+          "Car, autocar"
+        ],
+        "explain": "Ouagadougou is the city of mopeds: thousands of montɛɛr fill the roads every morning.",
+        "explainFr": "Ouagadougou est la ville des mobylettes : des milliers de motos remplissent les routes chaque matin."
+      },
+      {
+        "id": "mo-k5c7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Ka\" mean?",
+        "questionFr": "Que veut dire « Ka » ?",
+        "correctAnswer": "Here",
+        "options": [
+          "Stop and wait for me",
+          "The bus fare",
+          "Stop here",
+          "Here"
+        ],
+        "correctAnswerFr": "Ici",
+        "optionsFr": [
+          "Arrête-toi et attends-moi",
+          "Le prix du car",
+          "Arrête-toi ici",
+          "Ici"
+        ],
+        "explain": "\"Ka\" = Here.",
+        "explainFr": "« Ka » = Ici."
+      },
+      {
+        "id": "mo-k5c7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Walk, go on foot\" in Mooré?",
+        "questionFr": "Comment dit-on « Va à pied » en mooré ?",
+        "correctAnswer": "Kẽng ne naoore",
+        "options": [
+          "Pẽ",
+          "Zãrga",
+          "Kẽng ne naoore",
+          "Bilf-bilfu"
+        ],
+        "explain": "\"Ne naoore\" = with the foot.",
+        "explainFr": "« Ne naoore » = avec le pied."
+      },
+      {
+        "id": "mo-k5c7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bus station\" in Mooré?",
+        "questionFr": "Comment dit-on « Gare routière » en mooré ?",
+        "correctAnswer": "Loay yalsgo zĩiga",
+        "options": [
+          "Loay yalsgo zĩiga",
+          "Kaarã ligdi",
+          "Yaas ka",
+          "Gũ"
+        ],
+        "explain": "\"The place where vehicles stand\": the bus station.",
+        "explainFr": "« L'endroit où les véhicules s'arrêtent » : la gare routière."
+      },
+      {
+        "id": "mo-k5c7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Zãrga\" mean?",
+        "questionFr": "Que veut dire « Zãrga » ?",
+        "correctAnswer": "Far",
+        "options": [
+          "Walk, go on foot",
+          "Hurry up",
+          "Near",
+          "Far"
+        ],
+        "correctAnswerFr": "Loin",
+        "optionsFr": [
+          "Va à pied",
+          "Dépêche-toi",
+          "Près",
+          "Loin"
+        ],
+        "explain": "\"Zãrga\" = Far.",
+        "explainFr": "« Zãrga » = Loin."
+      },
+      {
+        "id": "mo-k5c7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Waogdgo\" mean?",
+        "questionFr": "Que veut dire « Waogdgo » ?",
+        "correctAnswer": "Ouagadougou",
+        "options": [
+          "Goodbye, see you another day",
+          "Welcome",
+          "Go in peace, safe journey",
+          "Ouagadougou"
+        ],
+        "correctAnswerFr": "Ouagadougou",
+        "optionsFr": [
+          "Au revoir, à une autre fois",
+          "Bienvenue",
+          "Va en paix, bon voyage",
+          "Ouagadougou"
+        ],
+        "explain": "\"Waogdgo\" = Ouagadougou, the capital of Burkina Faso and home of the Mogho Naaba.",
+        "explainFr": "« Waogdgo » = Ouagadougou, la capitale du Burkina Faso et la ville du Mogho Naaba."
+      },
+      {
+        "id": "mo-k5c7-m17",
+        "type": "multiple-choice",
+        "question": "Show Noaga the way. Tap the road.",
+        "questionFr": "Montre le chemin à Noaga. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Straight to the market.",
+        "explainFr": "Tout droit vers le marché.",
+        "place": {
+          "kind": "road",
+          "line": "Raagã? Kẽng susi!"
+        }
+      },
+      {
+        "id": "mo-k5c7-m18",
+        "type": "multiple-choice",
+        "question": "The moped goes too fast. What do you say?",
+        "questionFr": "La moto va trop vite. Que dis-tu ?",
+        "correctAnswer": "Bilf-bilfu!",
+        "options": [
+          "Bilf-bilfu!",
+          "Luk karg!",
+          "Tao-tao",
+          "Kẽng ne naoore"
+        ]
+      },
+      {
+        "id": "mo-k5c7-q20",
+        "type": "multiple-choice",
+        "question": "Noaga: \"Fo mii sore!\" What does he say?",
+        "questionFr": "Noaga : « Fo mii sore ! » Que dit-il ?",
+        "correctAnswer": "You know the way!",
+        "options": [
+          "You know the way!",
+          "You are lost!",
+          "Pay the fare!",
+          "Go home!"
+        ],
+        "correctAnswerFr": "Tu connais le chemin !",
+        "optionsFr": [
+          "Tu connais le chemin !",
+          "Tu es perdu !",
+          "Paie le trajet !",
+          "Rentre !"
+        ],
+        "explain": "\"Mii\" = know; \"sore\" = the road, the way.",
+        "explainFr": "« Mii » = connaître ; « sore » = la route, le chemin.",
+        "talk": {
+          "who": "ugo",
+          "line": "Fo mii sore!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-5
   // <<< new course end
   // Stage 1, Mission 1: Basic Greetings
   // Stage 1, Mission 2: Common Phrases
