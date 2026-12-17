@@ -26,6 +26,7 @@ import { LiveCook } from '../live/LiveCook';
 import { getStagesForLanguage } from '../../data/lessons';
 import { TalkCard, nameFrom } from './TalkCard';
 import { recapTaps, placeRecaps } from './lessonRecap';
+import { FindScene } from './FindScene';
 import { stepMode } from './lessonUtils';
 import './LessonPremium.css';
 import { recordAnswer, setLearnerName } from '../game/gameState';
@@ -738,7 +739,10 @@ export function LessonScreen({
           )}
         </div>
 
-        {currentExercise.scene ? (
+        {currentExercise.find ? (
+          <FindScene exercise={currentExercise} english={isEnglish} answered={showFeedback} correct={isCorrect}
+            onPick={action => { setUserAnswer(action); handleSubmit(action); }} />
+        ) : currentExercise.scene ? (
           <RoomScene exercise={currentExercise} english={isEnglish} answered={showFeedback} correct={isCorrect}
             onPick={action => { setUserAnswer(action); handleSubmit(action); }} />
         ) : currentExercise.place ? (
@@ -816,14 +820,14 @@ export function LessonScreen({
 
         {/* Feedback */}
         {showFeedback && (
-          <GuideFeedback guideBase={guideBase} languageId={languageId} exercise={currentExercise} correct={isCorrect} answer={getCorrectAnswer()} english={isEnglish} picked={userAnswer} noFigure={!!(currentExercise.scene || currentExercise.talk || currentExercise.place || currentExercise.act)} note={!isCorrect && !isRedemption ? (isEnglish ? "You'll get another try later." : 'Vous aurez un autre essai plus tard.') : undefined} />
+          <GuideFeedback guideBase={guideBase} languageId={languageId} exercise={currentExercise} correct={isCorrect} answer={getCorrectAnswer()} english={isEnglish} picked={userAnswer} noFigure={!!(currentExercise.scene || currentExercise.talk || currentExercise.place || currentExercise.act || currentExercise.find)} note={!isCorrect && !isRedemption ? (isEnglish ? "You'll get another try later." : 'Vous aurez un autre essai plus tard.') : undefined} />
         )}
       </div>
 
       {/* Bottom bar */}
       <div className="ls-bottom">
         <div className="ls-bottom-inner">
-          {!showFeedback && (currentExercise.scene || currentExercise.place || currentExercise.act) ? (
+          {!showFeedback && (currentExercise.scene || currentExercise.place || currentExercise.act || currentExercise.find) ? (
             <p className="ls-scene-tip">{isEnglish ? '👆 Tap it in the picture' : '👆 Touchez-le dans l’image'}</p>
           ) : !showFeedback && currentExercise.type === 'multiple-choice' ? (
             <p className="ls-scene-tip">{isEnglish ? '👆 Tap your answer' : '👆 Touchez votre réponse'}</p>

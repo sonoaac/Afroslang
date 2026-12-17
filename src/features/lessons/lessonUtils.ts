@@ -25,6 +25,8 @@ export interface EnrichedExercise extends Exercise {
   dressed?: boolean;
   /** an act / room / road step brought back from an earlier lesson as a recap (12/17: 30 %+ tap-it-in-the-scene) */
   recap?: boolean;
+  /** a "find it" / "what time is it?" scene (FindScene, sceneFind.ts) */
+  find?: import('./sceneFind').FindStep;
 }
 
 // ── Constants ─────────────────────────────────────────────────────────────────
@@ -369,7 +371,7 @@ const REPLY_RE = /\b(answer|reply|respond|say (it )?back|greet .{0,20}back|say g
 const MODE_ORDER: StepMode[] = ['meaning', 'say', 'reply', 'do'];
 
 export function stepMode(e: EnrichedExercise, languageId: string): StepMode | null {
-  if (e.act || e.scene || e.place || e.type === 'live-task') return 'do';
+  if (e.act || e.scene || e.place || e.find || e.type === 'live-task') return 'do';
   if (e.type === 'conversation') return 'reply';
   if (e.type === 'flashcard' || e.meaningTiles) return 'meaning';
   if (e.type === 'word-order') return 'say';
