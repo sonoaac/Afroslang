@@ -24147,6 +24147,7853 @@ export const mooreLessons: Lesson[] = [
     ]
   },
   // <<< stage-3
+  // >>> stage-4 (art/lessons/moore_stage4.py)
+  {
+    "id": "mo-k4a-1",
+    "stageId": "moore-stage-4",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Salif's shop: what is for sale",
+    "titleFr": "La boutique de Salif : ce qui est à vendre",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k4a1-q1",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Kõ-m safãnde.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Kõ-m safãnde. »",
+        "correctAnswer": "Give the soap",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le savon",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "\"Safãnde\" = soap.",
+        "explainFr": "« Safãnde » = savon.",
+        "act": {
+          "scene": "shop",
+          "line": "Kõ-m safãnde.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k4a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Safãnde\" mean?",
+        "questionFr": "Que veut dire « Safãnde » ?",
+        "correctAnswer": "Soap",
+        "options": [
+          "Soap",
+          "Egg",
+          "Shop",
+          "Bread"
+        ],
+        "correctAnswerFr": "Savon",
+        "optionsFr": [
+          "Savon",
+          "Œuf",
+          "Boutique",
+          "Pain"
+        ],
+        "explain": "\"Safãnde\" = Soap.",
+        "explainFr": "« Safãnde » = Savon."
+      },
+      {
+        "id": "mo-k4a1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Buri\" mean?",
+        "questionFr": "Que veut dire « Buri » ?",
+        "correctAnswer": "Bread",
+        "options": [
+          "Soap",
+          "Bread",
+          "Rice",
+          "Oil, shea butter"
+        ],
+        "correctAnswerFr": "Pain",
+        "optionsFr": [
+          "Savon",
+          "Pain",
+          "Riz",
+          "Huile, beurre de karité"
+        ],
+        "explain": "The dictionary's example: \"D data buri\" = we want bread.",
+        "explainFr": "L'exemple du dictionnaire : « D data buri » = nous voulons du pain."
+      },
+      {
+        "id": "mo-k4a1-q4",
+        "type": "multiple-choice",
+        "question": "Do what Noaga asks: \"Kõ-m buri.\"",
+        "questionFr": "Fais ce que demande Noaga : « Kõ-m buri. »",
+        "correctAnswer": "Give the bread",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le pain",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"Buri\" = bread.",
+        "explainFr": "« Buri » = pain.",
+        "act": {
+          "scene": "shop",
+          "line": "Kõ-m buri.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "mo-k4a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Gelle\" mean?",
+        "questionFr": "Que veut dire « Gelle » ?",
+        "correctAnswer": "Egg",
+        "options": [
+          "Bread",
+          "Egg",
+          "Shop",
+          "Rice"
+        ],
+        "correctAnswerFr": "Œuf",
+        "optionsFr": [
+          "Pain",
+          "Œuf",
+          "Boutique",
+          "Riz"
+        ],
+        "explain": "\"Gelle\" = Egg.",
+        "explainFr": "« Gelle » = Œuf."
+      },
+      {
+        "id": "mo-k4a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kaam\" mean?",
+        "questionFr": "Que veut dire « Kaam » ?",
+        "correctAnswer": "Oil, shea butter",
+        "options": [
+          "Sugar",
+          "Oil, shea butter",
+          "Soap",
+          "Egg"
+        ],
+        "correctAnswerFr": "Huile, beurre de karité",
+        "optionsFr": [
+          "Sucre",
+          "Huile, beurre de karité",
+          "Savon",
+          "Œuf"
+        ],
+        "explain": "\"Kaam\" = oil, butter, fat: shea butter (taam-kaam) is made by the women of Burkina.",
+        "explainFr": "« Kaam » = huile, beurre : le beurre de karité est fait par les femmes du Burkina."
+      },
+      {
+        "id": "mo-k4a1-q7",
+        "type": "multiple-choice",
+        "question": "Do what Yaaba Kulga asks: \"Mam data gelle.\"",
+        "questionFr": "Fais ce que demande Yaaba Kulga : « Mam data gelle. »",
+        "correctAnswer": "Give the eggs",
+        "options": [
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil",
+          "Give the rice"
+        ],
+        "correctAnswerFr": "Donne les œufs",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le riz"
+        ],
+        "explain": "\"Gelle\" = egg.",
+        "explainFr": "« Gelle » = œuf.",
+        "act": {
+          "scene": "shop",
+          "line": "Mam data gelle.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "mo-k4a1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Mui\" mean?",
+        "questionFr": "Que veut dire « Mui » ?",
+        "correctAnswer": "Rice",
+        "options": [
+          "Sugar",
+          "Bread",
+          "Oil, shea butter",
+          "Rice"
+        ],
+        "correctAnswerFr": "Riz",
+        "optionsFr": [
+          "Sucre",
+          "Pain",
+          "Huile, beurre de karité",
+          "Riz"
+        ],
+        "explain": "\"Mui\" = Rice.",
+        "explainFr": "« Mui » = Riz."
+      },
+      {
+        "id": "mo-k4a1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Sʋkre\" mean?",
+        "questionFr": "Que veut dire « Sʋkre » ?",
+        "correctAnswer": "Sugar",
+        "options": [
+          "Soap",
+          "Rice",
+          "Sugar",
+          "Shop"
+        ],
+        "correctAnswerFr": "Sucre",
+        "optionsFr": [
+          "Savon",
+          "Riz",
+          "Sucre",
+          "Boutique"
+        ],
+        "explain": "\"Sʋkre\" = Sugar.",
+        "explainFr": "« Sʋkre » = Sucre."
+      },
+      {
+        "id": "mo-k4a1-q10",
+        "type": "multiple-choice",
+        "question": "Do what Yaaba Kulga asks: \"Kõ-m kaam, m biiga.\"",
+        "questionFr": "Fais ce que demande Yaaba Kulga : « Kõ-m kaam, m biiga. »",
+        "correctAnswer": "Give the oil",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the oil",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne l'huile",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le sucre"
+        ],
+        "explain": "\"Kaam\" = oil.",
+        "explainFr": "« Kaam » = huile.",
+        "act": {
+          "scene": "shop",
+          "line": "Kõ-m kaam, m biiga.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "mo-k4a1-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Bitga\" mean?",
+        "questionFr": "Que veut dire « Bitga » ?",
+        "correctAnswer": "Shop",
+        "options": [
+          "Shop",
+          "Oil, shea butter",
+          "Rice",
+          "Sugar"
+        ],
+        "correctAnswerFr": "Boutique",
+        "optionsFr": [
+          "Boutique",
+          "Huile, beurre de karité",
+          "Riz",
+          "Sucre"
+        ],
+        "explain": "\"Bitga\" = Shop.",
+        "explainFr": "« Bitga » = Boutique."
+      },
+      {
+        "id": "mo-k4a1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Oil, shea butter\" in Mooré?",
+        "questionFr": "Comment dit-on « Huile, beurre de karité » en mooré ?",
+        "correctAnswer": "Kaam",
+        "options": [
+          "Safãnde",
+          "Mui",
+          "Kaam",
+          "Buri"
+        ],
+        "explain": "\"Kaam\" = oil, butter, fat: shea butter (taam-kaam) is made by the women of Burkina.",
+        "explainFr": "« Kaam » = huile, beurre : le beurre de karité est fait par les femmes du Burkina."
+      },
+      {
+        "id": "mo-k4a1-q13",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Fo tara mui? Kõ-m.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Fo tara mui? Kõ-m. »",
+        "correctAnswer": "Give the rice",
+        "options": [
+          "Give the bread",
+          "Give the oil",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le riz",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne l'huile",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"Fo tara mui?\" = do you have rice? \"Kõ-m\" = give me.",
+        "explainFr": "« Fo tara mui ? » = tu as du riz ? « Kõ-m » = donne-moi.",
+        "act": {
+          "scene": "shop",
+          "line": "Fo tara mui? Kõ-m.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k4a1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sugar\" in Mooré?",
+        "questionFr": "Comment dit-on « Sucre » en mooré ?",
+        "correctAnswer": "Sʋkre",
+        "options": [
+          "Gelle",
+          "Safãnde",
+          "Sʋkre",
+          "Buri"
+        ],
+        "explain": "\"Sʋkre\" = Sugar.",
+        "explainFr": "« Sʋkre » = Sucre."
+      },
+      {
+        "id": "mo-k4a1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rice\" in Mooré?",
+        "questionFr": "Comment dit-on « Riz » en mooré ?",
+        "correctAnswer": "Mui",
+        "options": [
+          "Mui",
+          "Gelle",
+          "Bitga",
+          "Buri"
+        ],
+        "explain": "\"Mui\" = Rice.",
+        "explainFr": "« Mui » = Riz."
+      },
+      {
+        "id": "mo-k4a1-q16",
+        "type": "multiple-choice",
+        "question": "Do what Noaga asks: \"Kõ-m sʋkr bilfu.\"",
+        "questionFr": "Fais ce que demande Noaga : « Kõ-m sʋkr bilfu. »",
+        "correctAnswer": "Give the sugar",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le sucre",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"Sʋkre\" = sugar, \"bilfu\" = a little.",
+        "explainFr": "« Sʋkre » = sucre, « bilfu » = un peu.",
+        "act": {
+          "scene": "shop",
+          "line": "Kõ-m sʋkr bilfu.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "mo-k4a1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Soap\" in Mooré?",
+        "questionFr": "Comment dit-on « Savon » en mooré ?",
+        "correctAnswer": "Safãnde",
+        "options": [
+          "Safãnde",
+          "Buri",
+          "Mui",
+          "Sʋkre"
+        ],
+        "explain": "\"Safãnde\" = Soap.",
+        "explainFr": "« Safãnde » = Savon."
+      },
+      {
+        "id": "mo-k4a1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Egg\" in Mooré?",
+        "questionFr": "Comment dit-on « Œuf » en mooré ?",
+        "correctAnswer": "Gelle",
+        "options": [
+          "Safãnde",
+          "Bitga",
+          "Buri",
+          "Gelle"
+        ],
+        "explain": "\"Gelle\" = Egg.",
+        "explainFr": "« Gelle » = Œuf."
+      },
+      {
+        "id": "mo-k4a1-q19",
+        "type": "multiple-choice",
+        "question": "Salif says \"Barka, fo sõng-m wʋsgo!\" What did you do?",
+        "questionFr": "Salif dit « Barka, fo sõng-m wʋsgo ! » Qu'as-tu fait ?",
+        "correctAnswer": "You helped him",
+        "options": [
+          "You helped him",
+          "You cooked",
+          "You sang",
+          "You went home"
+        ],
+        "correctAnswerFr": "Tu l'as aidé",
+        "optionsFr": [
+          "Tu l'as aidé",
+          "Tu as cuisiné",
+          "Tu as chanté",
+          "Tu es rentré"
+        ],
+        "explain": "\"Sõng\" = help; \"fo sõng-m\" = you helped me.",
+        "explainFr": "« Sõng » = aider ; « fo sõng-m » = tu m'as aidé."
+      },
+      {
+        "id": "mo-k4a1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bread\" in Mooré?",
+        "questionFr": "Comment dit-on « Pain » en mooré ?",
+        "correctAnswer": "Buri",
+        "options": [
+          "Buri",
+          "Gelle",
+          "Kaam",
+          "Safãnde"
+        ],
+        "explain": "The dictionary's example: \"D data buri\" = we want bread.",
+        "explainFr": "L'exemple du dictionnaire : « D data buri » = nous voulons du pain."
+      }
+    ]
+  },
+  {
+    "id": "mo-k4a-2",
+    "stageId": "moore-stage-4",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Miuugu, pɛɛlga, sablga: colours",
+    "titleFr": "Miuugu, pɛɛlga, sablga : les couleurs",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k4a2-q1",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Kõ-m vɛɛr-miuugã.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Kõ-m vɛɛr-miuugã. »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Vɛɛr-miuugã\" = the red cup: the colour comes after.",
+        "explainFr": "« Vɛɛr-miuugã » = la tasse rouge : la couleur vient après.",
+        "act": {
+          "scene": "shop",
+          "line": "Kõ-m vɛɛr-miuugã.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k4a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Miuugu\" mean?",
+        "questionFr": "Que veut dire « Miuugu » ?",
+        "correctAnswer": "Red",
+        "options": [
+          "Glass, cup",
+          "Green, blue",
+          "Red",
+          "Black"
+        ],
+        "correctAnswerFr": "Rouge",
+        "optionsFr": [
+          "Verre, tasse",
+          "Vert, bleu",
+          "Rouge",
+          "Noir"
+        ],
+        "explain": "The colour comes after the thing, joined to it: \"vɛɛr-miuugu\" = a red cup (like \"fu-pɛɛlga\" = a white garment).",
+        "explainFr": "La couleur vient après la chose, collée à elle : « vɛɛr-miuugu » = une tasse rouge (comme « fu-pɛɛlga » = un habit blanc)."
+      },
+      {
+        "id": "mo-k4a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Pɛɛlga\" mean?",
+        "questionFr": "Que veut dire « Pɛɛlga » ?",
+        "correctAnswer": "White",
+        "options": [
+          "Red",
+          "White",
+          "Green, blue",
+          "Yellow"
+        ],
+        "correctAnswerFr": "Blanc",
+        "optionsFr": [
+          "Rouge",
+          "Blanc",
+          "Vert, bleu",
+          "Jaune"
+        ],
+        "explain": "\"Pɛɛlga\" = White.",
+        "explainFr": "« Pɛɛlga » = Blanc."
+      },
+      {
+        "id": "mo-k4a2-q4",
+        "type": "multiple-choice",
+        "question": "Do what Yaaba Kulga asks: \"Mam data vɛɛr-pɛɛlgã.\"",
+        "questionFr": "Fais ce que demande Yaaba Kulga : « Mam data vɛɛr-pɛɛlgã. »",
+        "correctAnswer": "Give the white cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse blanche",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Pɛɛlga\" = white.",
+        "explainFr": "« Pɛɛlga » = blanc.",
+        "act": {
+          "scene": "shop",
+          "line": "Mam data vɛɛr-pɛɛlgã.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "mo-k4a2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Sablga\" mean?",
+        "questionFr": "Que veut dire « Sablga » ?",
+        "correctAnswer": "Black",
+        "options": [
+          "Black",
+          "White",
+          "Yellow",
+          "Green, blue"
+        ],
+        "correctAnswerFr": "Noir",
+        "optionsFr": [
+          "Noir",
+          "Blanc",
+          "Jaune",
+          "Vert, bleu"
+        ],
+        "explain": "\"Sablga\" = Black.",
+        "explainFr": "« Sablga » = Noir."
+      },
+      {
+        "id": "mo-k4a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kõodre\" mean?",
+        "questionFr": "Que veut dire « Kõodre » ?",
+        "correctAnswer": "Yellow",
+        "options": [
+          "Green, blue",
+          "Red",
+          "Yellow",
+          "Glass, cup"
+        ],
+        "correctAnswerFr": "Jaune",
+        "optionsFr": [
+          "Vert, bleu",
+          "Rouge",
+          "Jaune",
+          "Verre, tasse"
+        ],
+        "explain": "The dictionary: \"Yaa kõod wa rõodo\" = it is yellow like néré flour.",
+        "explainFr": "Le dictionnaire : « Yaa kõod wa rõodo » = c'est jaune comme la farine de néré."
+      },
+      {
+        "id": "mo-k4a2-q7",
+        "type": "multiple-choice",
+        "question": "Do what Noaga asks: \"Vɛɛr-sablgã, m biiga.\"",
+        "questionFr": "Fais ce que demande Noaga : « Vɛɛr-sablgã, m biiga. »",
+        "correctAnswer": "Give the black cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse noire",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Sablga\" = black.",
+        "explainFr": "« Sablga » = noir.",
+        "act": {
+          "scene": "shop",
+          "line": "Vɛɛr-sablgã, m biiga.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "mo-k4a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kẽega\" mean?",
+        "questionFr": "Que veut dire « Kẽega » ?",
+        "correctAnswer": "Green, blue",
+        "options": [
+          "White",
+          "Green, blue",
+          "Red",
+          "Yellow"
+        ],
+        "correctAnswerFr": "Vert, bleu",
+        "optionsFr": [
+          "Blanc",
+          "Vert, bleu",
+          "Rouge",
+          "Jaune"
+        ],
+        "explain": "\"Kẽega\" = green or blue: one word for both, like the leaves and the sky.",
+        "explainFr": "« Kẽega » = vert ou bleu : un seul mot pour les deux."
+      },
+      {
+        "id": "mo-k4a2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Vɛɛre\" mean?",
+        "questionFr": "Que veut dire « Vɛɛre » ?",
+        "correctAnswer": "Glass, cup",
+        "options": [
+          "Red",
+          "White",
+          "Glass, cup",
+          "Yellow"
+        ],
+        "correctAnswerFr": "Verre, tasse",
+        "optionsFr": [
+          "Rouge",
+          "Blanc",
+          "Verre, tasse",
+          "Jaune"
+        ],
+        "explain": "\"Vɛɛre\" = Glass, cup.",
+        "explainFr": "« Vɛɛre » = Verre, tasse."
+      },
+      {
+        "id": "mo-k4a2-q10",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Kõ-m vɛɛr-kõodrã.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Kõ-m vɛɛr-kõodrã. »",
+        "correctAnswer": "Give the yellow cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse jaune",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Kõodre\" = yellow.",
+        "explainFr": "« Kõodre » = jaune.",
+        "act": {
+          "scene": "shop",
+          "line": "Kõ-m vɛɛr-kõodrã.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k4a2-q11",
+        "type": "type-answer",
+        "question": "Type \"White\" in Mooré",
+        "questionFr": "Écris « Blanc » en mooré",
+        "correctAnswer": "Pɛɛlga",
+        "explain": "\"Pɛɛlga\" = White.",
+        "explainFr": "« Pɛɛlga » = Blanc."
+      },
+      {
+        "id": "mo-k4a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Red\" in Mooré?",
+        "questionFr": "Comment dit-on « Rouge » en mooré ?",
+        "correctAnswer": "Miuugu",
+        "options": [
+          "Miuugu",
+          "Pɛɛlga",
+          "Kõodre",
+          "Kẽega"
+        ],
+        "explain": "The colour comes after the thing, joined to it: \"vɛɛr-miuugu\" = a red cup (like \"fu-pɛɛlga\" = a white garment).",
+        "explainFr": "La couleur vient après la chose, collée à elle : « vɛɛr-miuugu » = une tasse rouge (comme « fu-pɛɛlga » = un habit blanc)."
+      },
+      {
+        "id": "mo-k4a2-q13",
+        "type": "multiple-choice",
+        "question": "Burkina Faso's flag is red on top, green below, with a yellow star. Which word is yellow?",
+        "questionFr": "Le drapeau du Burkina Faso est rouge en haut, vert en bas, avec une étoile jaune. Quel mot veut dire jaune ?",
+        "correctAnswer": "Kõodre",
+        "options": [
+          "Kõodre",
+          "Miuugu",
+          "Kẽega",
+          "Sablga"
+        ],
+        "explain": "\"Bãndiera\" = flag: miuugu (red), kẽega (green) and a kõodre (yellow) star.",
+        "explainFr": "Le drapeau : miuugu (rouge), kẽega (vert) et une étoile kõodre (jaune)."
+      },
+      {
+        "id": "mo-k4a2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Green, blue\" in Mooré?",
+        "questionFr": "Comment dit-on « Vert, bleu » en mooré ?",
+        "correctAnswer": "Kẽega",
+        "options": [
+          "Kõodre",
+          "Vɛɛre",
+          "Kẽega",
+          "Pɛɛlga"
+        ],
+        "explain": "\"Kẽega\" = green or blue: one word for both, like the leaves and the sky.",
+        "explainFr": "« Kẽega » = vert ou bleu : un seul mot pour les deux."
+      },
+      {
+        "id": "mo-k4a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Black\" in Mooré?",
+        "questionFr": "Comment dit-on « Noir » en mooré ?",
+        "correctAnswer": "Sablga",
+        "options": [
+          "Miuugu",
+          "Kẽega",
+          "Vɛɛre",
+          "Sablga"
+        ],
+        "explain": "\"Sablga\" = Black.",
+        "explainFr": "« Sablga » = Noir."
+      },
+      {
+        "id": "mo-k4a2-q16",
+        "type": "multiple-choice",
+        "question": "Do what Yaaba Kulga asks: \"Vɛɛr-miuugã, pa vɛɛr-pɛɛlgã ye.\"",
+        "questionFr": "Fais ce que demande Yaaba Kulga : « Vɛɛr-miuugã, pa vɛɛr-pɛɛlgã ye. »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Pa … ye\" = not: the red one, not the white one.",
+        "explainFr": "« Pa … ye » = pas : la rouge, pas la blanche.",
+        "act": {
+          "scene": "shop",
+          "line": "Vɛɛr-miuugã, pa vɛɛr-pɛɛlgã ye.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "mo-k4a2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Glass, cup\" in Mooré?",
+        "questionFr": "Comment dit-on « Verre, tasse » en mooré ?",
+        "correctAnswer": "Vɛɛre",
+        "options": [
+          "Pɛɛlga",
+          "Vɛɛre",
+          "Sablga",
+          "Kõodre"
+        ],
+        "explain": "\"Vɛɛre\" = Glass, cup.",
+        "explainFr": "« Vɛɛre » = Verre, tasse."
+      },
+      {
+        "id": "mo-k4a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"White\" in Mooré?",
+        "questionFr": "Comment dit-on « Blanc » en mooré ?",
+        "correctAnswer": "Pɛɛlga",
+        "options": [
+          "Kõodre",
+          "Kẽega",
+          "Pɛɛlga",
+          "Miuugu"
+        ],
+        "explain": "\"Pɛɛlga\" = White.",
+        "explainFr": "« Pɛɛlga » = Blanc."
+      },
+      {
+        "id": "mo-k4a2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yellow\" in Mooré?",
+        "questionFr": "Comment dit-on « Jaune » en mooré ?",
+        "correctAnswer": "Kõodre",
+        "options": [
+          "Kõodre",
+          "Vɛɛre",
+          "Pɛɛlga",
+          "Kẽega"
+        ],
+        "explain": "The dictionary: \"Yaa kõod wa rõodo\" = it is yellow like néré flour.",
+        "explainFr": "Le dictionnaire : « Yaa kõod wa rõodo » = c'est jaune comme la farine de néré."
+      },
+      {
+        "id": "mo-k4a2-q20",
+        "type": "type-answer",
+        "question": "Type \"Red\" in Mooré",
+        "questionFr": "Écris « Rouge » en mooré",
+        "correctAnswer": "Miuugu",
+        "explain": "The colour comes after the thing, joined to it: \"vɛɛr-miuugu\" = a red cup (like \"fu-pɛɛlga\" = a white garment).",
+        "explainFr": "La couleur vient après la chose, collée à elle : « vɛɛr-miuugu » = une tasse rouge (comme « fu-pɛɛlga » = un habit blanc)."
+      }
+    ]
+  },
+  {
+    "id": "mo-k4a-3",
+    "stageId": "moore-stage-4",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Yao: paying in CFA francs",
+    "titleFr": "Yao : payer en francs CFA",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k4a3-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Pisi\" mean?",
+        "questionFr": "Que veut dire « Pisi » ?",
+        "correctAnswer": "100 francs (twenty pieces of 5)",
+        "options": [
+          "Pay",
+          "250 francs",
+          "100 francs (twenty pieces of 5)",
+          "200 francs"
+        ],
+        "correctAnswerFr": "100 francs (vingt pièces de 5)",
+        "optionsFr": [
+          "Payer",
+          "250 francs",
+          "100 francs (vingt pièces de 5)",
+          "200 francs"
+        ],
+        "explain": "In money, Mossi count 5-franc pieces: \"pisi\" = twenty = 100 francs CFA.",
+        "explainFr": "En argent, les Mossi comptent les pièces de 5 francs : « pisi » = vingt = 100 francs CFA."
+      },
+      {
+        "id": "mo-k4a3-q2",
+        "type": "multiple-choice",
+        "question": "Yaaba Kulga brought things for the shop and says: \"Pisi.\" Pay in 50-franc coins.",
+        "questionFr": "Yaaba Kulga a livré la boutique et dit : « Pisi. » Paie en pièces de 50 francs.",
+        "correctAnswer": "100",
+        "options": [
+          "100",
+          "150",
+          "200",
+          "250"
+        ],
+        "explain": "\"Pisi\" = 100 francs: two 50-franc coins.",
+        "explainFr": "« Pisi » = 100 francs : deux pièces de 50.",
+        "act": {
+          "scene": "shop",
+          "line": "Pisi.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 50
+        }
+      },
+      {
+        "id": "mo-k4a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Pis-tã\" mean?",
+        "questionFr": "Que veut dire « Pis-tã » ?",
+        "correctAnswer": "150 francs",
+        "options": [
+          "250 francs",
+          "Pay",
+          "Change (coins)",
+          "150 francs"
+        ],
+        "correctAnswerFr": "150 francs",
+        "optionsFr": [
+          "250 francs",
+          "Payer",
+          "La monnaie",
+          "150 francs"
+        ],
+        "explain": "\"Pis-tã\" = thirty pieces of 5 = 150 F.",
+        "explainFr": "« Pis-tã » = trente pièces de 5 = 150 F."
+      },
+      {
+        "id": "mo-k4a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Pis-naase\" mean?",
+        "questionFr": "Que veut dire « Pis-naase » ?",
+        "correctAnswer": "200 francs",
+        "options": [
+          "250 francs",
+          "Pay",
+          "200 francs",
+          "100 francs (twenty pieces of 5)"
+        ],
+        "correctAnswerFr": "200 francs",
+        "optionsFr": [
+          "250 francs",
+          "Payer",
+          "200 francs",
+          "100 francs (vingt pièces de 5)"
+        ],
+        "explain": "\"Pis-naase\" = 200 francs.",
+        "explainFr": "« Pis-naase » = 200 francs."
+      },
+      {
+        "id": "mo-k4a3-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Pis-nu\" mean?",
+        "questionFr": "Que veut dire « Pis-nu » ?",
+        "correctAnswer": "250 francs",
+        "options": [
+          "Change (coins)",
+          "100 francs (twenty pieces of 5)",
+          "250 francs",
+          "200 francs"
+        ],
+        "correctAnswerFr": "250 francs",
+        "optionsFr": [
+          "La monnaie",
+          "100 francs (vingt pièces de 5)",
+          "250 francs",
+          "200 francs"
+        ],
+        "explain": "\"Pis-nu\" = 250 francs.",
+        "explainFr": "« Pis-nu » = 250 francs."
+      },
+      {
+        "id": "mo-k4a3-q6",
+        "type": "multiple-choice",
+        "question": "Rasmata brought things for the shop and says: \"Yao pis-tã.\" Pay in 50-franc coins.",
+        "questionFr": "Rasmata a livré la boutique et dit : « Yao pis-tã. » Paie en pièces de 50 francs.",
+        "correctAnswer": "150",
+        "options": [
+          "100",
+          "150",
+          "200",
+          "250"
+        ],
+        "explain": "\"Pis-tã\" = 150 francs.",
+        "explainFr": "« Pis-tã » = 150 francs.",
+        "act": {
+          "scene": "shop",
+          "line": "Yao pis-tã.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 50
+        }
+      },
+      {
+        "id": "mo-k4a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Yao\" mean?",
+        "questionFr": "Que veut dire « Yao » ?",
+        "correctAnswer": "Pay",
+        "options": [
+          "Pay",
+          "200 francs",
+          "Change (coins)",
+          "150 francs"
+        ],
+        "correctAnswerFr": "Payer",
+        "optionsFr": [
+          "Payer",
+          "200 francs",
+          "La monnaie",
+          "150 francs"
+        ],
+        "explain": "\"Yao\" = Pay.",
+        "explainFr": "« Yao » = Payer."
+      },
+      {
+        "id": "mo-k4a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ligd-bãoonego\" mean?",
+        "questionFr": "Que veut dire « Ligd-bãoonego » ?",
+        "correctAnswer": "Change (coins)",
+        "options": [
+          "150 francs",
+          "250 francs",
+          "Change (coins)",
+          "100 francs (twenty pieces of 5)"
+        ],
+        "correctAnswerFr": "La monnaie",
+        "optionsFr": [
+          "150 francs",
+          "250 francs",
+          "La monnaie",
+          "100 francs (vingt pièces de 5)"
+        ],
+        "explain": "\"Ligd-bãoonego\" = Change (coins).",
+        "explainFr": "« Ligd-bãoonego » = La monnaie."
+      },
+      {
+        "id": "mo-k4a3-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"150 francs\" in Mooré?",
+        "questionFr": "Comment dit-on « 150 francs » en mooré ?",
+        "correctAnswer": "Pis-tã",
+        "options": [
+          "Pis-naase",
+          "Ligd-bãoonego",
+          "Pis-nu",
+          "Pis-tã"
+        ],
+        "explain": "\"Pis-tã\" = thirty pieces of 5 = 150 F.",
+        "explainFr": "« Pis-tã » = trente pièces de 5 = 150 F."
+      },
+      {
+        "id": "mo-k4a3-q10",
+        "type": "multiple-choice",
+        "question": "Noaga brought things for the shop and says: \"Fãa, pis-naase.\" Pay in 50-franc coins.",
+        "questionFr": "Noaga a livré la boutique et dit : « Fãa, pis-naase. » Paie en pièces de 50 francs.",
+        "correctAnswer": "200",
+        "options": [
+          "100",
+          "150",
+          "200",
+          "250"
+        ],
+        "explain": "\"Fãa\" = all together: 200 francs.",
+        "explainFr": "« Fãa » = tout : 200 francs.",
+        "act": {
+          "scene": "shop",
+          "line": "Fãa, pis-naase.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 50
+        }
+      },
+      {
+        "id": "mo-k4a3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"100 francs (twenty pieces of 5)\" in Mooré?",
+        "questionFr": "Comment dit-on « 100 francs (vingt pièces de 5) » en mooré ?",
+        "correctAnswer": "Pisi",
+        "options": [
+          "Pis-naase",
+          "Pis-nu",
+          "Pisi",
+          "Pis-tã"
+        ],
+        "explain": "In money, Mossi count 5-franc pieces: \"pisi\" = twenty = 100 francs CFA.",
+        "explainFr": "En argent, les Mossi comptent les pièces de 5 francs : « pisi » = vingt = 100 francs CFA."
+      },
+      {
+        "id": "mo-k4a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"250 francs\" in Mooré?",
+        "questionFr": "Comment dit-on « 250 francs » en mooré ?",
+        "correctAnswer": "Pis-nu",
+        "options": [
+          "Pis-naase",
+          "Yao",
+          "Pis-nu",
+          "Ligd-bãoonego"
+        ],
+        "explain": "\"Pis-nu\" = 250 francs.",
+        "explainFr": "« Pis-nu » = 250 francs."
+      },
+      {
+        "id": "mo-k4a3-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Change (coins)\" in Mooré?",
+        "questionFr": "Comment dit-on « La monnaie » en mooré ?",
+        "correctAnswer": "Ligd-bãoonego",
+        "options": [
+          "Yao",
+          "Ligd-bãoonego",
+          "Pisi",
+          "Pis-tã"
+        ],
+        "explain": "\"Ligd-bãoonego\" = Change (coins).",
+        "explainFr": "« Ligd-bãoonego » = La monnaie."
+      },
+      {
+        "id": "mo-k4a3-q14",
+        "type": "multiple-choice",
+        "question": "Yaaba Kulga brought things for the shop and says: \"Pis-nu.\" Pay in 50-franc coins.",
+        "questionFr": "Yaaba Kulga a livré la boutique et dit : « Pis-nu. » Paie en pièces de 50 francs.",
+        "correctAnswer": "250",
+        "options": [
+          "100",
+          "150",
+          "200",
+          "250"
+        ],
+        "explain": "\"Pis-nu\" = 250 francs.",
+        "explainFr": "« Pis-nu » = 250 francs.",
+        "act": {
+          "scene": "shop",
+          "line": "Pis-nu.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 50
+        }
+      },
+      {
+        "id": "mo-k4a3-q15",
+        "type": "type-answer",
+        "question": "Type \"100 francs (twenty pieces of 5)\" in Mooré",
+        "questionFr": "Écris « 100 francs (vingt pièces de 5) » en mooré",
+        "correctAnswer": "Pisi",
+        "explain": "In money, Mossi count 5-franc pieces: \"pisi\" = twenty = 100 francs CFA.",
+        "explainFr": "En argent, les Mossi comptent les pièces de 5 francs : « pisi » = vingt = 100 francs CFA."
+      },
+      {
+        "id": "mo-k4a3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pay\" in Mooré?",
+        "questionFr": "Comment dit-on « Payer » en mooré ?",
+        "correctAnswer": "Yao",
+        "options": [
+          "Pis-naase",
+          "Ligd-bãoonego",
+          "Pis-nu",
+          "Yao"
+        ],
+        "explain": "\"Yao\" = Pay.",
+        "explainFr": "« Yao » = Payer."
+      },
+      {
+        "id": "mo-k4a3-q17",
+        "type": "multiple-choice",
+        "question": "You paid too much. What do you ask for?",
+        "questionFr": "Tu as trop payé. Que demandes-tu ?",
+        "correctAnswer": "Kõ-m ligd-bãoonego",
+        "options": [
+          "Kõ-m ligd-bãoonego",
+          "Kõ-m safãnde",
+          "Yao",
+          "Wẽnd na kõ-d bilfu"
+        ],
+        "explain": "\"Ligd-bãoonego\" = small coins, the change.",
+        "explainFr": "« Ligd-bãoonego » = la petite monnaie."
+      },
+      {
+        "id": "mo-k4a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"200 francs\" in Mooré?",
+        "questionFr": "Comment dit-on « 200 francs » en mooré ?",
+        "correctAnswer": "Pis-naase",
+        "options": [
+          "Pis-tã",
+          "Pis-naase",
+          "Pisi",
+          "Pis-nu"
+        ],
+        "explain": "\"Pis-naase\" = 200 francs.",
+        "explainFr": "« Pis-naase » = 200 francs."
+      },
+      {
+        "id": "mo-k4a3-q19",
+        "type": "type-answer",
+        "question": "Type \"200 francs\" in Mooré",
+        "questionFr": "Écris « 200 francs » en mooré",
+        "correctAnswer": "Pis-naase",
+        "explain": "\"Pis-naase\" = 200 francs.",
+        "explainFr": "« Pis-naase » = 200 francs."
+      },
+      {
+        "id": "mo-k4a3-q20",
+        "type": "type-answer",
+        "question": "Type \"150 francs\" in Mooré",
+        "questionFr": "Écris « 150 francs » en mooré",
+        "correctAnswer": "Pis-tã",
+        "explain": "\"Pis-tã\" = thirty pieces of 5 = 150 F.",
+        "explainFr": "« Pis-tã » = trente pièces de 5 = 150 F."
+      }
+    ]
+  },
+  {
+    "id": "mo-k4a-4",
+    "stageId": "moore-stage-4",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Zugu, pʋgẽ, tẽngre: on, in, under",
+    "titleFr": "Zugu, pʋgẽ, tẽngre : sur, dans, sous",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k4a4-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Ning\" mean?",
+        "questionFr": "Que veut dire « Ning » ?",
+        "correctAnswer": "Put",
+        "options": [
+          "Put",
+          "Bench, chair",
+          "On (top of)",
+          "In, inside"
+        ],
+        "correctAnswerFr": "Mets",
+        "optionsFr": [
+          "Mets",
+          "Banc, chaise",
+          "Sur",
+          "Dans"
+        ],
+        "explain": "\"Ning\" = Put.",
+        "explainFr": "« Ning » = Mets."
+      },
+      {
+        "id": "mo-k4a4-q2",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Ning safãndã taablã zugu.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Ning safãndã taablã zugu. »",
+        "correctAnswer": "Put the soap on the table",
+        "options": [
+          "Put the soap on the table",
+          "Put the soap in the basket",
+          "Put the soap under the bench",
+          "Put the bread on the table"
+        ],
+        "correctAnswerFr": "Mets le savon sur la table",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets le savon dans le panier",
+          "Mets le savon sous le banc",
+          "Mets le pain sur la table"
+        ],
+        "explain": "\"Taablã zugu\" = on the table.",
+        "explainFr": "« Taablã zugu » = sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "Ning safãndã taablã zugu.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "mo-k4a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Zugu\" mean?",
+        "questionFr": "Que veut dire « Zugu » ?",
+        "correctAnswer": "On (top of)",
+        "options": [
+          "Table",
+          "Put",
+          "In, inside",
+          "On (top of)"
+        ],
+        "correctAnswerFr": "Sur",
+        "optionsFr": [
+          "Table",
+          "Mets",
+          "Dans",
+          "Sur"
+        ],
+        "explain": "\"Taablã zugu\" = on the table: the place word comes after the thing.",
+        "explainFr": "« Taablã zugu » = sur la table : le mot de lieu vient après la chose."
+      },
+      {
+        "id": "mo-k4a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Pʋgẽ\" mean?",
+        "questionFr": "Que veut dire « Pʋgẽ » ?",
+        "correctAnswer": "In, inside",
+        "options": [
+          "On (top of)",
+          "Put",
+          "Under",
+          "In, inside"
+        ],
+        "correctAnswerFr": "Dans",
+        "optionsFr": [
+          "Sur",
+          "Mets",
+          "Sous",
+          "Dans"
+        ],
+        "explain": "\"Pʋgẽ\" = In, inside.",
+        "explainFr": "« Pʋgẽ » = Dans."
+      },
+      {
+        "id": "mo-k4a4-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Tẽngre\" mean?",
+        "questionFr": "Que veut dire « Tẽngre » ?",
+        "correctAnswer": "Under",
+        "options": [
+          "Table",
+          "Bench, chair",
+          "On (top of)",
+          "Under"
+        ],
+        "correctAnswerFr": "Sous",
+        "optionsFr": [
+          "Table",
+          "Banc, chaise",
+          "Sur",
+          "Sous"
+        ],
+        "explain": "\"Tẽngre\" = Under.",
+        "explainFr": "« Tẽngre » = Sous."
+      },
+      {
+        "id": "mo-k4a4-q6",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Ning burã gũndgã pʋgẽ.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Ning burã gũndgã pʋgẽ. »",
+        "correctAnswer": "Put the bread in the basket",
+        "options": [
+          "Put the bread on the table",
+          "Put the bread in the basket",
+          "Put the bread under the bench",
+          "Put the eggs in the basket"
+        ],
+        "correctAnswerFr": "Mets le pain dans le panier",
+        "optionsFr": [
+          "Mets le pain sur la table",
+          "Mets le pain dans le panier",
+          "Mets le pain sous le banc",
+          "Mets les œufs dans le panier"
+        ],
+        "explain": "\"Gũndgã pʋgẽ\" = in the basket.",
+        "explainFr": "« Gũndgã pʋgẽ » = dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Ning burã gũndgã pʋgẽ.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "mo-k4a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Goeele\" mean?",
+        "questionFr": "Que veut dire « Goeele » ?",
+        "correctAnswer": "Bench, chair",
+        "options": [
+          "Bench, chair",
+          "Under",
+          "Table",
+          "In, inside"
+        ],
+        "correctAnswerFr": "Banc, chaise",
+        "optionsFr": [
+          "Banc, chaise",
+          "Sous",
+          "Table",
+          "Dans"
+        ],
+        "explain": "\"Goeele\" = Bench, chair.",
+        "explainFr": "« Goeele » = Banc, chaise."
+      },
+      {
+        "id": "mo-k4a4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Taable\" mean?",
+        "questionFr": "Que veut dire « Taable » ?",
+        "correctAnswer": "Table",
+        "options": [
+          "Bench, chair",
+          "Under",
+          "On (top of)",
+          "Table"
+        ],
+        "correctAnswerFr": "Table",
+        "optionsFr": [
+          "Banc, chaise",
+          "Sous",
+          "Sur",
+          "Table"
+        ],
+        "explain": "\"Taable\" = Table.",
+        "explainFr": "« Taable » = Table."
+      },
+      {
+        "id": "mo-k4a4-q9",
+        "type": "type-answer",
+        "question": "Type \"Put\" in Mooré",
+        "questionFr": "Écris « Mets » en mooré",
+        "correctAnswer": "Ning",
+        "explain": "\"Ning\" = Put.",
+        "explainFr": "« Ning » = Mets."
+      },
+      {
+        "id": "mo-k4a4-q10",
+        "type": "multiple-choice",
+        "question": "Do what Yaaba Kulga says: \"Ning kaamã goeelã tẽngre.\"",
+        "questionFr": "Fais ce que dit Yaaba Kulga : « Ning kaamã goeelã tẽngre. »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the oil on the table",
+          "Put the oil in the basket",
+          "Put the oil under the bench",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets l'huile sur la table",
+          "Mets l'huile dans le panier",
+          "Mets l'huile sous le banc",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "\"Goeelã tẽngre\" = under the bench.",
+        "explainFr": "« Goeelã tẽngre » = sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Ning kaamã goeelã tẽngre.",
+          "npc": "elder",
+          "put": true
+        }
+      },
+      {
+        "id": "mo-k4a4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bench, chair\" in Mooré?",
+        "questionFr": "Comment dit-on « Banc, chaise » en mooré ?",
+        "correctAnswer": "Goeele",
+        "options": [
+          "Ning",
+          "Tẽngre",
+          "Taable",
+          "Goeele"
+        ],
+        "explain": "\"Goeele\" = Bench, chair.",
+        "explainFr": "« Goeele » = Banc, chaise."
+      },
+      {
+        "id": "mo-k4a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"On (top of)\" in Mooré?",
+        "questionFr": "Comment dit-on « Sur » en mooré ?",
+        "correctAnswer": "Zugu",
+        "options": [
+          "Pʋgẽ",
+          "Zugu",
+          "Taable",
+          "Ning"
+        ],
+        "explain": "\"Taablã zugu\" = on the table: the place word comes after the thing.",
+        "explainFr": "« Taablã zugu » = sur la table : le mot de lieu vient après la chose."
+      },
+      {
+        "id": "mo-k4a4-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"In, inside\" in Mooré?",
+        "questionFr": "Comment dit-on « Dans » en mooré ?",
+        "correctAnswer": "Pʋgẽ",
+        "options": [
+          "Pʋgẽ",
+          "Ning",
+          "Goeele",
+          "Taable"
+        ],
+        "explain": "\"Pʋgẽ\" = In, inside.",
+        "explainFr": "« Pʋgẽ » = Dans."
+      },
+      {
+        "id": "mo-k4a4-q14",
+        "type": "multiple-choice",
+        "question": "Do what Noaga says: \"Ning gellã taablã zugu, bilf-bilfu!\"",
+        "questionFr": "Fais ce que dit Noaga : « Ning gellã taablã zugu, bilf-bilfu! »",
+        "correctAnswer": "Put the eggs on the table",
+        "options": [
+          "Put the eggs on the table",
+          "Put the eggs in the basket",
+          "Put the eggs under the bench",
+          "Put the sugar on the table"
+        ],
+        "correctAnswerFr": "Mets les œufs sur la table",
+        "optionsFr": [
+          "Mets les œufs sur la table",
+          "Mets les œufs dans le panier",
+          "Mets les œufs sous le banc",
+          "Mets le sucre sur la table"
+        ],
+        "explain": "The eggs on the table: slowly!",
+        "explainFr": "Les œufs sur la table : doucement !",
+        "act": {
+          "scene": "shop",
+          "line": "Ning gellã taablã zugu, bilf-bilfu!",
+          "npc": "ugo",
+          "put": true
+        }
+      },
+      {
+        "id": "mo-k4a4-q15",
+        "type": "type-answer",
+        "question": "Type \"In, inside\" in Mooré",
+        "questionFr": "Écris « Dans » en mooré",
+        "correctAnswer": "Pʋgẽ",
+        "explain": "\"Pʋgẽ\" = In, inside.",
+        "explainFr": "« Pʋgẽ » = Dans."
+      },
+      {
+        "id": "mo-k4a4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table\" in Mooré?",
+        "questionFr": "Comment dit-on « Table » en mooré ?",
+        "correctAnswer": "Taable",
+        "options": [
+          "Tẽngre",
+          "Taable",
+          "Ning",
+          "Zugu"
+        ],
+        "explain": "\"Taable\" = Table.",
+        "explainFr": "« Taable » = Table."
+      },
+      {
+        "id": "mo-k4a4-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Under\" in Mooré?",
+        "questionFr": "Comment dit-on « Sous » en mooré ?",
+        "correctAnswer": "Tẽngre",
+        "options": [
+          "Goeele",
+          "Taable",
+          "Tẽngre",
+          "Pʋgẽ"
+        ],
+        "explain": "\"Tẽngre\" = Under.",
+        "explainFr": "« Tẽngre » = Sous."
+      },
+      {
+        "id": "mo-k4a4-q18",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Ning sʋkrã gũndgã pʋgẽ.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Ning sʋkrã gũndgã pʋgẽ. »",
+        "correctAnswer": "Put the sugar in the basket",
+        "options": [
+          "Put the soap in the basket",
+          "Put the sugar on the table",
+          "Put the sugar in the basket",
+          "Put the sugar under the bench"
+        ],
+        "correctAnswerFr": "Mets le sucre dans le panier",
+        "optionsFr": [
+          "Mets le savon dans le panier",
+          "Mets le sucre sur la table",
+          "Mets le sucre dans le panier",
+          "Mets le sucre sous le banc"
+        ],
+        "explain": "Sugar in the basket.",
+        "explainFr": "Le sucre dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Ning sʋkrã gũndgã pʋgẽ.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "mo-k4a4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Put\" in Mooré?",
+        "questionFr": "Comment dit-on « Mets » en mooré ?",
+        "correctAnswer": "Ning",
+        "options": [
+          "Zugu",
+          "Taable",
+          "Ning",
+          "Goeele"
+        ],
+        "explain": "\"Ning\" = Put.",
+        "explainFr": "« Ning » = Mets."
+      },
+      {
+        "id": "mo-k4a4-q20",
+        "type": "type-answer",
+        "question": "Type \"On (top of)\" in Mooré",
+        "questionFr": "Écris « Sur » en mooré",
+        "correctAnswer": "Zugu",
+        "explain": "\"Taablã zugu\" = on the table: the place word comes after the thing.",
+        "explainFr": "« Taablã zugu » = sur la table : le mot de lieu vient après la chose."
+      }
+    ]
+  },
+  {
+    "id": "mo-k4a-5",
+    "stageId": "moore-stage-4",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the shop chest",
+    "titleFr": "Révision : le coffre de la boutique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k4a5-q1",
+        "type": "type-answer",
+        "question": "Type \"100 francs (twenty pieces of 5)\" in Mooré",
+        "questionFr": "Écris « 100 francs (vingt pièces de 5) » en mooré",
+        "correctAnswer": "Pisi",
+        "explain": "In money, Mossi count 5-franc pieces: \"pisi\" = twenty = 100 francs CFA.",
+        "explainFr": "En argent, les Mossi comptent les pièces de 5 francs : « pisi » = vingt = 100 francs CFA."
+      },
+      {
+        "id": "mo-k4a5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yellow\" in Mooré?",
+        "questionFr": "Comment dit-on « Jaune » en mooré ?",
+        "correctAnswer": "Kõodre",
+        "options": [
+          "Kõodre",
+          "Vɛɛre",
+          "Pɛɛlga",
+          "Kẽega"
+        ],
+        "explain": "The dictionary: \"Yaa kõod wa rõodo\" = it is yellow like néré flour.",
+        "explainFr": "Le dictionnaire : « Yaa kõod wa rõodo » = c'est jaune comme la farine de néré."
+      },
+      {
+        "id": "mo-k4a5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sugar\" in Mooré?",
+        "questionFr": "Comment dit-on « Sucre » en mooré ?",
+        "correctAnswer": "Sʋkre",
+        "options": [
+          "Gelle",
+          "Safãnde",
+          "Sʋkre",
+          "Buri"
+        ],
+        "explain": "\"Sʋkre\" = Sugar.",
+        "explainFr": "« Sʋkre » = Sucre."
+      },
+      {
+        "id": "mo-k4a5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Red\" in Mooré?",
+        "questionFr": "Comment dit-on « Rouge » en mooré ?",
+        "correctAnswer": "Miuugu",
+        "options": [
+          "Miuugu",
+          "Pɛɛlga",
+          "Kõodre",
+          "Kẽega"
+        ],
+        "explain": "The colour comes after the thing, joined to it: \"vɛɛr-miuugu\" = a red cup (like \"fu-pɛɛlga\" = a white garment).",
+        "explainFr": "La couleur vient après la chose, collée à elle : « vɛɛr-miuugu » = une tasse rouge (comme « fu-pɛɛlga » = un habit blanc)."
+      },
+      {
+        "id": "mo-k4a5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"200 francs\" in Mooré?",
+        "questionFr": "Comment dit-on « 200 francs » en mooré ?",
+        "correctAnswer": "Pis-naase",
+        "options": [
+          "Pis-tã",
+          "Pis-naase",
+          "Pisi",
+          "Pis-nu"
+        ],
+        "explain": "\"Pis-naase\" = 200 francs.",
+        "explainFr": "« Pis-naase » = 200 francs."
+      },
+      {
+        "id": "mo-k4a5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Glass, cup\" in Mooré?",
+        "questionFr": "Comment dit-on « Verre, tasse » en mooré ?",
+        "correctAnswer": "Vɛɛre",
+        "options": [
+          "Pɛɛlga",
+          "Vɛɛre",
+          "Sablga",
+          "Kõodre"
+        ],
+        "explain": "\"Vɛɛre\" = Glass, cup.",
+        "explainFr": "« Vɛɛre » = Verre, tasse."
+      },
+      {
+        "id": "mo-k4a5-q7",
+        "type": "multiple-choice",
+        "question": "Rasmata brought things for the shop and says: \"Yao pis-tã.\" Pay in 50-franc coins.",
+        "questionFr": "Rasmata a livré la boutique et dit : « Yao pis-tã. » Paie en pièces de 50 francs.",
+        "correctAnswer": "150",
+        "options": [
+          "100",
+          "150",
+          "200",
+          "250"
+        ],
+        "explain": "\"Pis-tã\" = 150 francs.",
+        "explainFr": "« Pis-tã » = 150 francs.",
+        "act": {
+          "scene": "shop",
+          "line": "Yao pis-tã.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 50
+        }
+      },
+      {
+        "id": "mo-k4a5-q8",
+        "type": "type-answer",
+        "question": "Type \"On (top of)\" in Mooré",
+        "questionFr": "Écris « Sur » en mooré",
+        "correctAnswer": "Zugu",
+        "explain": "\"Taablã zugu\" = on the table: the place word comes after the thing.",
+        "explainFr": "« Taablã zugu » = sur la table : le mot de lieu vient après la chose."
+      },
+      {
+        "id": "mo-k4a5-q9",
+        "type": "multiple-choice",
+        "question": "You paid too much. What do you ask for?",
+        "questionFr": "Tu as trop payé. Que demandes-tu ?",
+        "correctAnswer": "Kõ-m ligd-bãoonego",
+        "options": [
+          "Kõ-m ligd-bãoonego",
+          "Kõ-m safãnde",
+          "Yao",
+          "Wẽnd na kõ-d bilfu"
+        ],
+        "explain": "\"Ligd-bãoonego\" = small coins, the change.",
+        "explainFr": "« Ligd-bãoonego » = la petite monnaie."
+      },
+      {
+        "id": "mo-k4a5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Ning\" mean?",
+        "questionFr": "Que veut dire « Ning » ?",
+        "correctAnswer": "Put",
+        "options": [
+          "Put",
+          "Bench, chair",
+          "On (top of)",
+          "In, inside"
+        ],
+        "correctAnswerFr": "Mets",
+        "optionsFr": [
+          "Mets",
+          "Banc, chaise",
+          "Sur",
+          "Dans"
+        ],
+        "explain": "\"Ning\" = Put.",
+        "explainFr": "« Ning » = Mets."
+      },
+      {
+        "id": "mo-k4a5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Oil, shea butter\" in Mooré?",
+        "questionFr": "Comment dit-on « Huile, beurre de karité » en mooré ?",
+        "correctAnswer": "Kaam",
+        "options": [
+          "Safãnde",
+          "Mui",
+          "Kaam",
+          "Buri"
+        ],
+        "explain": "\"Kaam\" = oil, butter, fat: shea butter (taam-kaam) is made by the women of Burkina.",
+        "explainFr": "« Kaam » = huile, beurre : le beurre de karité est fait par les femmes du Burkina."
+      },
+      {
+        "id": "mo-k4a5-q12",
+        "type": "multiple-choice",
+        "question": "Salif says \"Barka, fo sõng-m wʋsgo!\" What did you do?",
+        "questionFr": "Salif dit « Barka, fo sõng-m wʋsgo ! » Qu'as-tu fait ?",
+        "correctAnswer": "You helped him",
+        "options": [
+          "You helped him",
+          "You cooked",
+          "You sang",
+          "You went home"
+        ],
+        "correctAnswerFr": "Tu l'as aidé",
+        "optionsFr": [
+          "Tu l'as aidé",
+          "Tu as cuisiné",
+          "Tu as chanté",
+          "Tu es rentré"
+        ],
+        "explain": "\"Sõng\" = help; \"fo sõng-m\" = you helped me.",
+        "explainFr": "« Sõng » = aider ; « fo sõng-m » = tu m'as aidé."
+      },
+      {
+        "id": "mo-k4a5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Pis-nu\" mean?",
+        "questionFr": "Que veut dire « Pis-nu » ?",
+        "correctAnswer": "250 francs",
+        "options": [
+          "Change (coins)",
+          "100 francs (twenty pieces of 5)",
+          "250 francs",
+          "200 francs"
+        ],
+        "correctAnswerFr": "250 francs",
+        "optionsFr": [
+          "La monnaie",
+          "100 francs (vingt pièces de 5)",
+          "250 francs",
+          "200 francs"
+        ],
+        "explain": "\"Pis-nu\" = 250 francs.",
+        "explainFr": "« Pis-nu » = 250 francs."
+      },
+      {
+        "id": "mo-k4a5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Miuugu\" mean?",
+        "questionFr": "Que veut dire « Miuugu » ?",
+        "correctAnswer": "Red",
+        "options": [
+          "Glass, cup",
+          "Green, blue",
+          "Red",
+          "Black"
+        ],
+        "correctAnswerFr": "Rouge",
+        "optionsFr": [
+          "Verre, tasse",
+          "Vert, bleu",
+          "Rouge",
+          "Noir"
+        ],
+        "explain": "The colour comes after the thing, joined to it: \"vɛɛr-miuugu\" = a red cup (like \"fu-pɛɛlga\" = a white garment).",
+        "explainFr": "La couleur vient après la chose, collée à elle : « vɛɛr-miuugu » = une tasse rouge (comme « fu-pɛɛlga » = un habit blanc)."
+      },
+      {
+        "id": "mo-k4a5-q15",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Ning safãndã taablã zugu.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Ning safãndã taablã zugu. »",
+        "correctAnswer": "Put the soap on the table",
+        "options": [
+          "Put the soap on the table",
+          "Put the soap in the basket",
+          "Put the soap under the bench",
+          "Put the bread on the table"
+        ],
+        "correctAnswerFr": "Mets le savon sur la table",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets le savon dans le panier",
+          "Mets le savon sous le banc",
+          "Mets le pain sur la table"
+        ],
+        "explain": "\"Taablã zugu\" = on the table.",
+        "explainFr": "« Taablã zugu » = sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "Ning safãndã taablã zugu.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "mo-k4a5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Zugu\" mean?",
+        "questionFr": "Que veut dire « Zugu » ?",
+        "correctAnswer": "On (top of)",
+        "options": [
+          "Table",
+          "Put",
+          "In, inside",
+          "On (top of)"
+        ],
+        "correctAnswerFr": "Sur",
+        "optionsFr": [
+          "Table",
+          "Mets",
+          "Dans",
+          "Sur"
+        ],
+        "explain": "\"Taablã zugu\" = on the table: the place word comes after the thing.",
+        "explainFr": "« Taablã zugu » = sur la table : le mot de lieu vient après la chose."
+      },
+      {
+        "id": "mo-k4a5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Put\" in Mooré?",
+        "questionFr": "Comment dit-on « Mets » en mooré ?",
+        "correctAnswer": "Ning",
+        "options": [
+          "Zugu",
+          "Taable",
+          "Ning",
+          "Goeele"
+        ],
+        "explain": "\"Ning\" = Put.",
+        "explainFr": "« Ning » = Mets."
+      },
+      {
+        "id": "mo-k4a5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Sʋkre\" mean?",
+        "questionFr": "Que veut dire « Sʋkre » ?",
+        "correctAnswer": "Sugar",
+        "options": [
+          "Soap",
+          "Rice",
+          "Sugar",
+          "Shop"
+        ],
+        "correctAnswerFr": "Sucre",
+        "optionsFr": [
+          "Savon",
+          "Riz",
+          "Sucre",
+          "Boutique"
+        ],
+        "explain": "\"Sʋkre\" = Sugar.",
+        "explainFr": "« Sʋkre » = Sucre."
+      },
+      {
+        "id": "mo-k4a5-q19",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Kõ-m safãnde.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Kõ-m safãnde. »",
+        "correctAnswer": "Give the soap",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le savon",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "\"Safãnde\" = soap.",
+        "explainFr": "« Safãnde » = savon.",
+        "act": {
+          "scene": "shop",
+          "line": "Kõ-m safãnde.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k4a5-q20",
+        "type": "multiple-choice",
+        "question": "Do what Yaaba Kulga asks: \"Vɛɛr-miuugã, pa vɛɛr-pɛɛlgã ye.\"",
+        "questionFr": "Fais ce que demande Yaaba Kulga : « Vɛɛr-miuugã, pa vɛɛr-pɛɛlgã ye. »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Pa … ye\" = not: the red one, not the white one.",
+        "explainFr": "« Pa … ye » = pas : la rouge, pas la blanche.",
+        "act": {
+          "scene": "shop",
+          "line": "Vɛɛr-miuugã, pa vɛɛr-pɛɛlgã ye.",
+          "npc": "elder"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mo-k4a-6",
+    "stageId": "moore-stage-4",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A day at the shop",
+    "titleFr": "Une journée à la boutique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k4a6-q1",
+        "type": "multiple-choice",
+        "question": "Rasmata opens Salif's shop: \"Ne y yibeoogo! Sõng-m.\" What does she want?",
+        "questionFr": "Rasmata ouvre la boutique de Salif : « Ne y yibeoogo ! Sõng-m. » Que veut-elle ?",
+        "correctAnswer": "Help",
+        "options": [
+          "Help",
+          "Money",
+          "Water",
+          "A song"
+        ],
+        "correctAnswerFr": "De l'aide",
+        "optionsFr": [
+          "De l'aide",
+          "De l'argent",
+          "De l'eau",
+          "Une chanson"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ne y yibeoogo! Sõng-m.",
+          "wave": true
+        }
+      },
+      {
+        "id": "mo-k4a6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Green, blue\" in Mooré?",
+        "questionFr": "Comment dit-on « Vert, bleu » en mooré ?",
+        "correctAnswer": "Kẽega",
+        "options": [
+          "Kõodre",
+          "Vɛɛre",
+          "Kẽega",
+          "Pɛɛlga"
+        ],
+        "explain": "\"Kẽega\" = green or blue: one word for both, like the leaves and the sky.",
+        "explainFr": "« Kẽega » = vert ou bleu : un seul mot pour les deux."
+      },
+      {
+        "id": "mo-k4a6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"White\" in Mooré?",
+        "questionFr": "Comment dit-on « Blanc » en mooré ?",
+        "correctAnswer": "Pɛɛlga",
+        "options": [
+          "Kõodre",
+          "Kẽega",
+          "Pɛɛlga",
+          "Miuugu"
+        ],
+        "explain": "\"Pɛɛlga\" = White.",
+        "explainFr": "« Pɛɛlga » = Blanc."
+      },
+      {
+        "id": "mo-k4a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Noaga asks: \"Buri ne gelle… burã reng.\"",
+        "questionFr": "Fais ce que demande Noaga : « Buri ne gelle… burã reng. »",
+        "correctAnswer": "Give the bread",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le pain",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "Bread first (\"reng\" = first).",
+        "explainFr": "Le pain d'abord (« reng » = d'abord).",
+        "act": {
+          "scene": "shop",
+          "line": "Buri ne gelle… burã reng.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "mo-k4a6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Goeele\" mean?",
+        "questionFr": "Que veut dire « Goeele » ?",
+        "correctAnswer": "Bench, chair",
+        "options": [
+          "Bench, chair",
+          "Under",
+          "Table",
+          "In, inside"
+        ],
+        "correctAnswerFr": "Banc, chaise",
+        "optionsFr": [
+          "Banc, chaise",
+          "Sous",
+          "Table",
+          "Dans"
+        ],
+        "explain": "\"Goeele\" = Bench, chair.",
+        "explainFr": "« Goeele » = Banc, chaise."
+      },
+      {
+        "id": "mo-k4a6-q6",
+        "type": "type-answer",
+        "question": "Type \"100 francs (twenty pieces of 5)\" in Mooré",
+        "questionFr": "Écris « 100 francs (vingt pièces de 5) » en mooré",
+        "correctAnswer": "Pisi",
+        "explain": "In money, Mossi count 5-franc pieces: \"pisi\" = twenty = 100 francs CFA.",
+        "explainFr": "En argent, les Mossi comptent les pièces de 5 francs : « pisi » = vingt = 100 francs CFA."
+      },
+      {
+        "id": "mo-k4a6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Yaaba Kulga asks: \"Vɛɛr-kõodrã.\"",
+        "questionFr": "Fais ce que demande Yaaba Kulga : « Vɛɛr-kõodrã. »",
+        "correctAnswer": "Give the yellow cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse jaune",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "The yellow cup.",
+        "explainFr": "La tasse jaune.",
+        "act": {
+          "scene": "shop",
+          "line": "Vɛɛr-kõodrã.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "mo-k4a6-q8",
+        "type": "type-answer",
+        "question": "Type \"150 francs\" in Mooré",
+        "questionFr": "Écris « 150 francs » en mooré",
+        "correctAnswer": "Pis-tã",
+        "explain": "\"Pis-tã\" = thirty pieces of 5 = 150 F.",
+        "explainFr": "« Pis-tã » = trente pièces de 5 = 150 F."
+      },
+      {
+        "id": "mo-k4a6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Under\" in Mooré?",
+        "questionFr": "Comment dit-on « Sous » en mooré ?",
+        "correctAnswer": "Tẽngre",
+        "options": [
+          "Goeele",
+          "Taable",
+          "Tẽngre",
+          "Pʋgẽ"
+        ],
+        "explain": "\"Tẽngre\" = Under.",
+        "explainFr": "« Tẽngre » = Sous."
+      },
+      {
+        "id": "mo-k4a6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Ning muiã gũndgã pʋgẽ.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Ning muiã gũndgã pʋgẽ. »",
+        "correctAnswer": "Put the rice in the basket",
+        "options": [
+          "Put the soap in the basket",
+          "Put the rice on the table",
+          "Put the rice in the basket",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets le riz dans le panier",
+        "optionsFr": [
+          "Mets le savon dans le panier",
+          "Mets le riz sur la table",
+          "Mets le riz dans le panier",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Rice in the basket.",
+        "explainFr": "Le riz dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Ning muiã gũndgã pʋgẽ.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "mo-k4a6-q11",
+        "type": "type-answer",
+        "question": "Type \"In, inside\" in Mooré",
+        "questionFr": "Écris « Dans » en mooré",
+        "correctAnswer": "Pʋgẽ",
+        "explain": "\"Pʋgẽ\" = In, inside.",
+        "explainFr": "« Pʋgẽ » = Dans."
+      },
+      {
+        "id": "mo-k4a6-q12",
+        "type": "type-answer",
+        "question": "Type \"White\" in Mooré",
+        "questionFr": "Écris « Blanc » en mooré",
+        "correctAnswer": "Pɛɛlga",
+        "explain": "\"Pɛɛlga\" = White.",
+        "explainFr": "« Pɛɛlga » = Blanc."
+      },
+      {
+        "id": "mo-k4a6-q13",
+        "type": "multiple-choice",
+        "question": "Yaaba Kulga brought things for the shop and says: \"Pis-tã.\" Pay in 50-franc coins.",
+        "questionFr": "Yaaba Kulga a livré la boutique et dit : « Pis-tã. » Paie en pièces de 50 francs.",
+        "correctAnswer": "150",
+        "options": [
+          "100",
+          "150",
+          "200",
+          "250"
+        ],
+        "explain": "150 francs for the delivery.",
+        "explainFr": "150 francs pour la livraison.",
+        "act": {
+          "scene": "shop",
+          "line": "Pis-tã.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 50
+        }
+      },
+      {
+        "id": "mo-k4a6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Pis-tã\" mean?",
+        "questionFr": "Que veut dire « Pis-tã » ?",
+        "correctAnswer": "150 francs",
+        "options": [
+          "250 francs",
+          "Pay",
+          "Change (coins)",
+          "150 francs"
+        ],
+        "correctAnswerFr": "150 francs",
+        "optionsFr": [
+          "250 francs",
+          "Payer",
+          "La monnaie",
+          "150 francs"
+        ],
+        "explain": "\"Pis-tã\" = thirty pieces of 5 = 150 F.",
+        "explainFr": "« Pis-tã » = trente pièces de 5 = 150 F."
+      },
+      {
+        "id": "mo-k4a6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Black\" in Mooré?",
+        "questionFr": "Comment dit-on « Noir » en mooré ?",
+        "correctAnswer": "Sablga",
+        "options": [
+          "Miuugu",
+          "Kẽega",
+          "Vɛɛre",
+          "Sablga"
+        ],
+        "explain": "\"Sablga\" = Black.",
+        "explainFr": "« Sablga » = Noir."
+      },
+      {
+        "id": "mo-k4a6-q16",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Kõ-m kaam.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Kõ-m kaam. »",
+        "correctAnswer": "Give the oil",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the oil",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne l'huile",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le sucre"
+        ],
+        "explain": "Oil for the cooking.",
+        "explainFr": "De l'huile pour la cuisine.",
+        "act": {
+          "scene": "shop",
+          "line": "Kõ-m kaam.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k4a6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Pis-nu\" mean?",
+        "questionFr": "Que veut dire « Pis-nu » ?",
+        "correctAnswer": "250 francs",
+        "options": [
+          "Change (coins)",
+          "100 francs (twenty pieces of 5)",
+          "250 francs",
+          "200 francs"
+        ],
+        "correctAnswerFr": "250 francs",
+        "optionsFr": [
+          "La monnaie",
+          "100 francs (vingt pièces de 5)",
+          "250 francs",
+          "200 francs"
+        ],
+        "explain": "\"Pis-nu\" = 250 francs.",
+        "explainFr": "« Pis-nu » = 250 francs."
+      },
+      {
+        "id": "mo-k4a6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Gelle\" mean?",
+        "questionFr": "Que veut dire « Gelle » ?",
+        "correctAnswer": "Egg",
+        "options": [
+          "Bread",
+          "Egg",
+          "Shop",
+          "Rice"
+        ],
+        "correctAnswerFr": "Œuf",
+        "optionsFr": [
+          "Pain",
+          "Œuf",
+          "Boutique",
+          "Riz"
+        ],
+        "explain": "\"Gelle\" = Egg.",
+        "explainFr": "« Gelle » = Œuf."
+      },
+      {
+        "id": "mo-k4a6-q19",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Wa ne rɩɩbã, wa n rɩ!\"",
+        "questionFr": "Fais ce que demande Rasmata : « Wa ne rɩɩbã, wa n rɩ! »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "Lunch at the shop: bring the food and eat.",
+        "explainFr": "Le déjeuner à la boutique : apporte le repas et mange.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Wa ne rɩɩbã, wa n rɩ!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k4a6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pay\" in Mooré?",
+        "questionFr": "Comment dit-on « Payer » en mooré ?",
+        "correctAnswer": "Yao",
+        "options": [
+          "Pis-naase",
+          "Ligd-bãoonego",
+          "Pis-nu",
+          "Yao"
+        ],
+        "explain": "\"Yao\" = Pay.",
+        "explainFr": "« Yao » = Payer."
+      }
+    ]
+  },
+  {
+    "id": "mo-k4a-7",
+    "stageId": "moore-stage-4",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The shop test",
+    "titleFr": "L'épreuve de la boutique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k4a7-q1",
+        "type": "multiple-choice",
+        "question": "The shop test. A woman wants the white cup and some soap. What does she say?",
+        "questionFr": "L'épreuve de la boutique. Une femme veut la tasse blanche et du savon. Que dit-elle ?",
+        "correctAnswer": "Kõ-m vɛɛr-pɛɛlgã ne safãnde",
+        "options": [
+          "Kõ-m vɛɛr-pɛɛlgã ne safãnde",
+          "Kõ-m vɛɛr-sablgã ne buri",
+          "Kõ-m mui ne kaam",
+          "Kõ-m gelle"
+        ],
+        "explain": "\"Ne\" between two things = and, with: vɛɛr-pɛɛlgã NE safãnde.",
+        "explainFr": "« Ne » entre deux choses = et, avec : vɛɛr-pɛɛlgã NE safãnde.",
+        "talk": {
+          "who": "ada",
+          "line": "Ne y yibeoogo…"
+        }
+      },
+      {
+        "id": "mo-k4a7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"200 francs\" in Mooré?",
+        "questionFr": "Comment dit-on « 200 francs » en mooré ?",
+        "correctAnswer": "Pis-naase",
+        "options": [
+          "Pis-tã",
+          "Pis-naase",
+          "Pisi",
+          "Pis-nu"
+        ],
+        "explain": "\"Pis-naase\" = 200 francs.",
+        "explainFr": "« Pis-naase » = 200 francs."
+      },
+      {
+        "id": "mo-k4a7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Green, blue\" in Mooré?",
+        "questionFr": "Comment dit-on « Vert, bleu » en mooré ?",
+        "correctAnswer": "Kẽega",
+        "options": [
+          "Kõodre",
+          "Vɛɛre",
+          "Kẽega",
+          "Pɛɛlga"
+        ],
+        "explain": "\"Kẽega\" = green or blue: one word for both, like the leaves and the sky.",
+        "explainFr": "« Kẽega » = vert ou bleu : un seul mot pour les deux."
+      },
+      {
+        "id": "mo-k4a7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Pɛɛlga\" mean?",
+        "questionFr": "Que veut dire « Pɛɛlga » ?",
+        "correctAnswer": "White",
+        "options": [
+          "Red",
+          "White",
+          "Green, blue",
+          "Yellow"
+        ],
+        "correctAnswerFr": "Blanc",
+        "optionsFr": [
+          "Rouge",
+          "Blanc",
+          "Vert, bleu",
+          "Jaune"
+        ],
+        "explain": "\"Pɛɛlga\" = White.",
+        "explainFr": "« Pɛɛlga » = Blanc."
+      },
+      {
+        "id": "mo-k4a7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rice\" in Mooré?",
+        "questionFr": "Comment dit-on « Riz » en mooré ?",
+        "correctAnswer": "Mui",
+        "options": [
+          "Mui",
+          "Gelle",
+          "Bitga",
+          "Buri"
+        ],
+        "explain": "\"Mui\" = Rice.",
+        "explainFr": "« Mui » = Riz."
+      },
+      {
+        "id": "mo-k4a7-m5",
+        "type": "type-answer",
+        "question": "Type \"200 francs\" in Mooré",
+        "questionFr": "Écris « 200 francs » en mooré",
+        "correctAnswer": "Pis-naase",
+        "explain": "\"Pis-naase\" = 200 francs.",
+        "explainFr": "« Pis-naase » = 200 francs."
+      },
+      {
+        "id": "mo-k4a7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Goeele\" mean?",
+        "questionFr": "Que veut dire « Goeele » ?",
+        "correctAnswer": "Bench, chair",
+        "options": [
+          "Bench, chair",
+          "Under",
+          "Table",
+          "In, inside"
+        ],
+        "correctAnswerFr": "Banc, chaise",
+        "optionsFr": [
+          "Banc, chaise",
+          "Sous",
+          "Table",
+          "Dans"
+        ],
+        "explain": "\"Goeele\" = Bench, chair.",
+        "explainFr": "« Goeele » = Banc, chaise."
+      },
+      {
+        "id": "mo-k4a7-m7",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Kõ-m kaam.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Kõ-m kaam. »",
+        "correctAnswer": "Give the oil",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the oil",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne l'huile",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le sucre"
+        ],
+        "explain": "Oil for the cooking.",
+        "explainFr": "De l'huile pour la cuisine.",
+        "act": {
+          "scene": "shop",
+          "line": "Kõ-m kaam.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k4a7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Ning\" mean?",
+        "questionFr": "Que veut dire « Ning » ?",
+        "correctAnswer": "Put",
+        "options": [
+          "Put",
+          "Bench, chair",
+          "On (top of)",
+          "In, inside"
+        ],
+        "correctAnswerFr": "Mets",
+        "optionsFr": [
+          "Mets",
+          "Banc, chaise",
+          "Sur",
+          "Dans"
+        ],
+        "explain": "\"Ning\" = Put.",
+        "explainFr": "« Ning » = Mets."
+      },
+      {
+        "id": "mo-k4a7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Soap\" in Mooré?",
+        "questionFr": "Comment dit-on « Savon » en mooré ?",
+        "correctAnswer": "Safãnde",
+        "options": [
+          "Safãnde",
+          "Buri",
+          "Mui",
+          "Sʋkre"
+        ],
+        "explain": "\"Safãnde\" = Soap.",
+        "explainFr": "« Safãnde » = Savon."
+      },
+      {
+        "id": "mo-k4a7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Pis-naase\" mean?",
+        "questionFr": "Que veut dire « Pis-naase » ?",
+        "correctAnswer": "200 francs",
+        "options": [
+          "250 francs",
+          "Pay",
+          "200 francs",
+          "100 francs (twenty pieces of 5)"
+        ],
+        "correctAnswerFr": "200 francs",
+        "optionsFr": [
+          "250 francs",
+          "Payer",
+          "200 francs",
+          "100 francs (vingt pièces de 5)"
+        ],
+        "explain": "\"Pis-naase\" = 200 francs.",
+        "explainFr": "« Pis-naase » = 200 francs."
+      },
+      {
+        "id": "mo-k4a7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Bitga\" mean?",
+        "questionFr": "Que veut dire « Bitga » ?",
+        "correctAnswer": "Shop",
+        "options": [
+          "Shop",
+          "Oil, shea butter",
+          "Rice",
+          "Sugar"
+        ],
+        "correctAnswerFr": "Boutique",
+        "optionsFr": [
+          "Boutique",
+          "Huile, beurre de karité",
+          "Riz",
+          "Sucre"
+        ],
+        "explain": "\"Bitga\" = Shop.",
+        "explainFr": "« Bitga » = Boutique."
+      },
+      {
+        "id": "mo-k4a7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Pʋgẽ\" mean?",
+        "questionFr": "Que veut dire « Pʋgẽ » ?",
+        "correctAnswer": "In, inside",
+        "options": [
+          "On (top of)",
+          "Put",
+          "Under",
+          "In, inside"
+        ],
+        "correctAnswerFr": "Dans",
+        "optionsFr": [
+          "Sur",
+          "Mets",
+          "Sous",
+          "Dans"
+        ],
+        "explain": "\"Pʋgẽ\" = In, inside.",
+        "explainFr": "« Pʋgẽ » = Dans."
+      },
+      {
+        "id": "mo-k4a7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table\" in Mooré?",
+        "questionFr": "Comment dit-on « Table » en mooré ?",
+        "correctAnswer": "Taable",
+        "options": [
+          "Tẽngre",
+          "Taable",
+          "Ning",
+          "Zugu"
+        ],
+        "explain": "\"Taable\" = Table.",
+        "explainFr": "« Taable » = Table."
+      },
+      {
+        "id": "mo-k4a7-m14",
+        "type": "multiple-choice",
+        "question": "Do what Noaga asks: \"Buri ne gelle… burã reng.\"",
+        "questionFr": "Fais ce que demande Noaga : « Buri ne gelle… burã reng. »",
+        "correctAnswer": "Give the bread",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le pain",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "Bread first (\"reng\" = first).",
+        "explainFr": "Le pain d'abord (« reng » = d'abord).",
+        "act": {
+          "scene": "shop",
+          "line": "Buri ne gelle… burã reng.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "mo-k4a7-m15",
+        "type": "type-answer",
+        "question": "Type \"Red\" in Mooré",
+        "questionFr": "Écris « Rouge » en mooré",
+        "correctAnswer": "Miuugu",
+        "explain": "The colour comes after the thing, joined to it: \"vɛɛr-miuugu\" = a red cup (like \"fu-pɛɛlga\" = a white garment).",
+        "explainFr": "La couleur vient après la chose, collée à elle : « vɛɛr-miuugu » = une tasse rouge (comme « fu-pɛɛlga » = un habit blanc)."
+      },
+      {
+        "id": "mo-k4a7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Safãnde\" mean?",
+        "questionFr": "Que veut dire « Safãnde » ?",
+        "correctAnswer": "Soap",
+        "options": [
+          "Soap",
+          "Egg",
+          "Shop",
+          "Bread"
+        ],
+        "correctAnswerFr": "Savon",
+        "optionsFr": [
+          "Savon",
+          "Œuf",
+          "Boutique",
+          "Pain"
+        ],
+        "explain": "\"Safãnde\" = Soap.",
+        "explainFr": "« Safãnde » = Savon."
+      },
+      {
+        "id": "mo-k4a7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Glass, cup\" in Mooré?",
+        "questionFr": "Comment dit-on « Verre, tasse » en mooré ?",
+        "correctAnswer": "Vɛɛre",
+        "options": [
+          "Pɛɛlga",
+          "Vɛɛre",
+          "Sablga",
+          "Kõodre"
+        ],
+        "explain": "\"Vɛɛre\" = Glass, cup.",
+        "explainFr": "« Vɛɛre » = Verre, tasse."
+      },
+      {
+        "id": "mo-k4a7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Pis-nu\" mean?",
+        "questionFr": "Que veut dire « Pis-nu » ?",
+        "correctAnswer": "250 francs",
+        "options": [
+          "Change (coins)",
+          "100 francs (twenty pieces of 5)",
+          "250 francs",
+          "200 francs"
+        ],
+        "correctAnswerFr": "250 francs",
+        "optionsFr": [
+          "La monnaie",
+          "100 francs (vingt pièces de 5)",
+          "250 francs",
+          "200 francs"
+        ],
+        "explain": "\"Pis-nu\" = 250 francs.",
+        "explainFr": "« Pis-nu » = 250 francs."
+      },
+      {
+        "id": "mo-k4a7-q20",
+        "type": "multiple-choice",
+        "question": "Salif: \"Fo yaa lɛɛb sõngo!\" What does he say?",
+        "questionFr": "Salif : « Fo yaa lɛɛb sõngo ! » Que dit-il ?",
+        "correctAnswer": "You are a good trader!",
+        "options": [
+          "You are a good trader!",
+          "You are late!",
+          "Go home!",
+          "Buy bread!"
+        ],
+        "correctAnswerFr": "Tu es un bon commerçant !",
+        "optionsFr": [
+          "Tu es un bon commerçant !",
+          "Tu es en retard !",
+          "Rentre !",
+          "Achète du pain !"
+        ],
+        "explain": "\"Lɛɛba\" = a trader, \"sõngo\" = good: your title for this stage!",
+        "explainFr": "« Lɛɛba » = un commerçant, « sõngo » = bon : ton titre !",
+        "talk": {
+          "who": "elder",
+          "line": "Yaa sõama! Fo yaa lɛɛb sõngo!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "mo-k4b-1",
+    "stageId": "moore-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Mam data: I want",
+    "titleFr": "Mam data : je veux",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k4b1-q1",
+        "type": "multiple-choice",
+        "question": "Rasmata asks a child \"Fo data bõe?\" What does she ask?",
+        "questionFr": "Rasmata demande à un enfant « Fo data bõe ? » Que demande-t-elle ?",
+        "correctAnswer": "What do you want?",
+        "options": [
+          "What do you want?",
+          "Where do you live?",
+          "How old are you?",
+          "Who are you?"
+        ],
+        "correctAnswerFr": "Que veux-tu ?",
+        "optionsFr": [
+          "Que veux-tu ?",
+          "Où habites-tu ?",
+          "Quel âge as-tu ?",
+          "Qui es-tu ?"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Fo data bõe?",
+          "reply": "Mam data buri!"
+        }
+      },
+      {
+        "id": "mo-k4b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Mam data\" mean?",
+        "questionFr": "Que veut dire « Mam data » ?",
+        "correctAnswer": "I want",
+        "options": [
+          "A lot, many",
+          "A little",
+          "I want",
+          "No, thank you"
+        ],
+        "correctAnswerFr": "Je veux",
+        "optionsFr": [
+          "Beaucoup",
+          "Un peu",
+          "Je veux",
+          "Non, merci"
+        ],
+        "explain": "\"Mam data\" = I want.",
+        "explainFr": "« Mam data » = Je veux."
+      },
+      {
+        "id": "mo-k4b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ayo, barka\" mean?",
+        "questionFr": "Que veut dire « Ayo, barka » ?",
+        "correctAnswer": "No, thank you",
+        "options": [
+          "No, thank you",
+          "Add (more)",
+          "A lot, many",
+          "A little"
+        ],
+        "correctAnswerFr": "Non, merci",
+        "optionsFr": [
+          "Non, merci",
+          "Ajouter",
+          "Beaucoup",
+          "Un peu"
+        ],
+        "explain": "\"Ayo, barka\" = No, thank you.",
+        "explainFr": "« Ayo, barka » = Non, merci."
+      },
+      {
+        "id": "mo-k4b1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Fo data bõe?\" mean?",
+        "questionFr": "Que veut dire « Fo data bõe? » ?",
+        "correctAnswer": "What do you want?",
+        "options": [
+          "What do you want?",
+          "Add (more)",
+          "A lot, many",
+          "No, thank you"
+        ],
+        "correctAnswerFr": "Que veux-tu ?",
+        "optionsFr": [
+          "Que veux-tu ?",
+          "Ajouter",
+          "Beaucoup",
+          "Non, merci"
+        ],
+        "explain": "\"Data\" = want, \"bõe\" = what.",
+        "explainFr": "« Data » = veux, « bõe » = quoi."
+      },
+      {
+        "id": "mo-k4b1-q5",
+        "type": "multiple-choice",
+        "question": "Do what Noaga asks: \"Mam data sʋkr bilfu.\"",
+        "questionFr": "Fais ce que demande Noaga : « Mam data sʋkr bilfu. »",
+        "correctAnswer": "Give the sugar",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le sucre",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"Bilfu\" = a little.",
+        "explainFr": "« Bilfu » = un peu.",
+        "act": {
+          "scene": "shop",
+          "line": "Mam data sʋkr bilfu.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "mo-k4b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Paase\" mean?",
+        "questionFr": "Que veut dire « Paase » ?",
+        "correctAnswer": "Add (more)",
+        "options": [
+          "No, thank you",
+          "Add (more)",
+          "A lot, many",
+          "A little"
+        ],
+        "correctAnswerFr": "Ajouter",
+        "optionsFr": [
+          "Non, merci",
+          "Ajouter",
+          "Beaucoup",
+          "Un peu"
+        ],
+        "explain": "\"Paase\" = Add (more).",
+        "explainFr": "« Paase » = Ajouter."
+      },
+      {
+        "id": "mo-k4b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Bilfu\" mean?",
+        "questionFr": "Que veut dire « Bilfu » ?",
+        "correctAnswer": "A little",
+        "options": [
+          "What do you want?",
+          "A little",
+          "A lot, many",
+          "Add (more)"
+        ],
+        "correctAnswerFr": "Un peu",
+        "optionsFr": [
+          "Que veux-tu ?",
+          "Un peu",
+          "Beaucoup",
+          "Ajouter"
+        ],
+        "explain": "\"Bilfu\" = A little.",
+        "explainFr": "« Bilfu » = Un peu."
+      },
+      {
+        "id": "mo-k4b1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Wʋsgo\" mean?",
+        "questionFr": "Que veut dire « Wʋsgo » ?",
+        "correctAnswer": "A lot, many",
+        "options": [
+          "A lot, many",
+          "No, thank you",
+          "What do you want?",
+          "I want"
+        ],
+        "correctAnswerFr": "Beaucoup",
+        "optionsFr": [
+          "Beaucoup",
+          "Non, merci",
+          "Que veux-tu ?",
+          "Je veux"
+        ],
+        "explain": "\"Wʋsgo\" = A lot, many.",
+        "explainFr": "« Wʋsgo » = Beaucoup."
+      },
+      {
+        "id": "mo-k4b1-q9",
+        "type": "multiple-choice",
+        "question": "You are offered very hot kipare, but you do not want it. What do you say?",
+        "questionFr": "On te propose du kipare très fort, mais tu n'en veux pas. Que dis-tu ?",
+        "correctAnswer": "Ayo, barka",
+        "options": [
+          "Ayo, barka",
+          "N-ye, mam data",
+          "Paase",
+          "Maan-m sugri"
+        ],
+        "explain": "\"Ayo\" = no; add \"barka\" to be kind.",
+        "explainFr": "« Ayo » = non ; ajoute « barka » pour être gentil."
+      },
+      {
+        "id": "mo-k4b1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"A little\" in Mooré?",
+        "questionFr": "Comment dit-on « Un peu » en mooré ?",
+        "correctAnswer": "Bilfu",
+        "options": [
+          "Fo data bõe?",
+          "Ayo, barka",
+          "Wʋsgo",
+          "Bilfu"
+        ],
+        "explain": "\"Bilfu\" = A little.",
+        "explainFr": "« Bilfu » = Un peu."
+      },
+      {
+        "id": "mo-k4b1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Add (more)\" in Mooré?",
+        "questionFr": "Comment dit-on « Ajouter » en mooré ?",
+        "correctAnswer": "Paase",
+        "options": [
+          "Paase",
+          "Fo data bõe?",
+          "Bilfu",
+          "Mam data"
+        ],
+        "explain": "\"Paase\" = Add (more).",
+        "explainFr": "« Paase » = Ajouter."
+      },
+      {
+        "id": "mo-k4b1-q12",
+        "type": "type-answer",
+        "question": "Type \"What do you want?\" in Mooré",
+        "questionFr": "Écris « Que veux-tu ? » en mooré",
+        "correctAnswer": "Fo data bõe",
+        "explain": "\"Data\" = want, \"bõe\" = what.",
+        "explainFr": "« Data » = veux, « bõe » = quoi."
+      },
+      {
+        "id": "mo-k4b1-q13",
+        "type": "multiple-choice",
+        "question": "Do what Yaaba Kulga asks: \"Mam data gelle wʋsgo!\"",
+        "questionFr": "Fais ce que demande Yaaba Kulga : « Mam data gelle wʋsgo! »",
+        "correctAnswer": "Give the eggs",
+        "options": [
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil",
+          "Give the rice"
+        ],
+        "correctAnswerFr": "Donne les œufs",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le riz"
+        ],
+        "explain": "\"Wʋsgo\" = a lot.",
+        "explainFr": "« Wʋsgo » = beaucoup.",
+        "act": {
+          "scene": "shop",
+          "line": "Mam data gelle wʋsgo!",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "mo-k4b1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I want\" in Mooré?",
+        "questionFr": "Comment dit-on « Je veux » en mooré ?",
+        "correctAnswer": "Mam data",
+        "options": [
+          "Mam data",
+          "Ayo, barka",
+          "Wʋsgo",
+          "Bilfu"
+        ],
+        "explain": "\"Mam data\" = I want.",
+        "explainFr": "« Mam data » = Je veux."
+      },
+      {
+        "id": "mo-k4b1-q15",
+        "type": "type-answer",
+        "question": "Type \"I want\" in Mooré",
+        "questionFr": "Écris « Je veux » en mooré",
+        "correctAnswer": "Mam data",
+        "explain": "\"Mam data\" = I want.",
+        "explainFr": "« Mam data » = Je veux."
+      },
+      {
+        "id": "mo-k4b1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"No, thank you\" in Mooré?",
+        "questionFr": "Comment dit-on « Non, merci » en mooré ?",
+        "correctAnswer": "Ayo, barka",
+        "options": [
+          "Fo data bõe?",
+          "Ayo, barka",
+          "Mam data",
+          "Wʋsgo"
+        ],
+        "explain": "\"Ayo, barka\" = No, thank you.",
+        "explainFr": "« Ayo, barka » = Non, merci."
+      },
+      {
+        "id": "mo-k4b1-q17",
+        "type": "type-answer",
+        "question": "Say you want rice.",
+        "questionFr": "Dis que tu veux du riz.",
+        "correctAnswer": "Mam data mui"
+      },
+      {
+        "id": "mo-k4b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"A lot, many\" in Mooré?",
+        "questionFr": "Comment dit-on « Beaucoup » en mooré ?",
+        "correctAnswer": "Wʋsgo",
+        "options": [
+          "Fo data bõe?",
+          "Wʋsgo",
+          "Mam data",
+          "Ayo, barka"
+        ],
+        "explain": "\"Wʋsgo\" = A lot, many.",
+        "explainFr": "« Wʋsgo » = Beaucoup."
+      },
+      {
+        "id": "mo-k4b1-q19",
+        "type": "type-answer",
+        "question": "Type \"No, thank you\" in Mooré",
+        "questionFr": "Écris « Non, merci » en mooré",
+        "correctAnswer": "Ayo, barka",
+        "explain": "\"Ayo, barka\" = No, thank you.",
+        "explainFr": "« Ayo, barka » = Non, merci."
+      },
+      {
+        "id": "mo-k4b1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"What do you want?\" in Mooré?",
+        "questionFr": "Comment dit-on « Que veux-tu ? » en mooré ?",
+        "correctAnswer": "Fo data bõe?",
+        "options": [
+          "Wʋsgo",
+          "Mam data",
+          "Bilfu",
+          "Fo data bõe?"
+        ],
+        "explain": "\"Data\" = want, \"bõe\" = what.",
+        "explainFr": "« Data » = veux, « bõe » = quoi."
+      }
+    ]
+  },
+  {
+    "id": "mo-k4b-2",
+    "stageId": "moore-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "M tara ligdi: having, buying, selling",
+    "titleFr": "M tara ligdi : avoir, acheter, vendre",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k4b2-q1",
+        "type": "multiple-choice",
+        "question": "Noaga wants bread but says \"M ka tar ligd ye.\" What is his problem?",
+        "questionFr": "Noaga veut du pain mais dit « M ka tar ligd ye. » Quel est son problème ?",
+        "correctAnswer": "He has no money",
+        "options": [
+          "He has no money",
+          "He is not hungry",
+          "He is lost",
+          "He is tired"
+        ],
+        "correctAnswerFr": "Il n'a pas d'argent",
+        "optionsFr": [
+          "Il n'a pas d'argent",
+          "Il n'a pas faim",
+          "Il est perdu",
+          "Il est fatigué"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "M ka tar ligd ye…"
+        }
+      },
+      {
+        "id": "mo-k4b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"M tara ligdi\" mean?",
+        "questionFr": "Que veut dire « M tara ligdi » ?",
+        "correctAnswer": "I have money",
+        "options": [
+          "I have money",
+          "Trader, merchant",
+          "Sells, is selling",
+          "Buy"
+        ],
+        "correctAnswerFr": "J'ai de l'argent",
+        "optionsFr": [
+          "J'ai de l'argent",
+          "Commerçant",
+          "Vend",
+          "Acheter"
+        ],
+        "explain": "\"M tara ligdi\" = I have money.",
+        "explainFr": "« M tara ligdi » = J'ai de l'argent."
+      },
+      {
+        "id": "mo-k4b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"M ka tar ligd ye\" mean?",
+        "questionFr": "Que veut dire « M ka tar ligd ye » ?",
+        "correctAnswer": "I don't have money",
+        "options": [
+          "Buy",
+          "Trader, merchant",
+          "Buys, is buying",
+          "I don't have money"
+        ],
+        "correctAnswerFr": "Je n'ai pas d'argent",
+        "optionsFr": [
+          "Acheter",
+          "Commerçant",
+          "Achète",
+          "Je n'ai pas d'argent"
+        ],
+        "explain": "\"Ka … ye\" = not: m tara = I have, m ka tar … ye = I do not have.",
+        "explainFr": "« Ka … ye » = ne … pas : m tara = j'ai, m ka tar … ye = je n'ai pas."
+      },
+      {
+        "id": "mo-k4b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ra\" mean?",
+        "questionFr": "Que veut dire « Ra » ?",
+        "correctAnswer": "Buy",
+        "options": [
+          "I don't have money",
+          "Sells, is selling",
+          "Buy",
+          "I have money"
+        ],
+        "correctAnswerFr": "Acheter",
+        "optionsFr": [
+          "Je n'ai pas d'argent",
+          "Vend",
+          "Acheter",
+          "J'ai de l'argent"
+        ],
+        "explain": "The dictionary: \"A raa kut-weefo\" = he bought a bicycle.",
+        "explainFr": "Le dictionnaire : « A raa kut-weefo » = il a acheté un vélo."
+      },
+      {
+        "id": "mo-k4b2-q5",
+        "type": "multiple-choice",
+        "question": "Which word means \"to sell\"?",
+        "questionFr": "Quel mot veut dire « vendre » ?",
+        "correctAnswer": "Koose",
+        "options": [
+          "Koose",
+          "Ra",
+          "Yao",
+          "Ning"
+        ]
+      },
+      {
+        "id": "mo-k4b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Lɛɛba\" mean?",
+        "questionFr": "Que veut dire « Lɛɛba » ?",
+        "correctAnswer": "Trader, merchant",
+        "options": [
+          "Buys, is buying",
+          "I don't have money",
+          "Trader, merchant",
+          "Sells, is selling"
+        ],
+        "correctAnswerFr": "Commerçant",
+        "optionsFr": [
+          "Achète",
+          "Je n'ai pas d'argent",
+          "Commerçant",
+          "Vend"
+        ],
+        "explain": "\"Lɛɛba\" = Trader, merchant.",
+        "explainFr": "« Lɛɛba » = Commerçant."
+      },
+      {
+        "id": "mo-k4b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Koosda\" mean?",
+        "questionFr": "Que veut dire « Koosda » ?",
+        "correctAnswer": "Sells, is selling",
+        "options": [
+          "I don't have money",
+          "Sells, is selling",
+          "I have money",
+          "Trader, merchant"
+        ],
+        "correctAnswerFr": "Vend",
+        "optionsFr": [
+          "Je n'ai pas d'argent",
+          "Vend",
+          "J'ai de l'argent",
+          "Commerçant"
+        ],
+        "explain": "\"Koosda\" = Sells, is selling.",
+        "explainFr": "« Koosda » = Vend."
+      },
+      {
+        "id": "mo-k4b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Raada\" mean?",
+        "questionFr": "Que veut dire « Raada » ?",
+        "correctAnswer": "Buys, is buying",
+        "options": [
+          "I don't have money",
+          "Trader, merchant",
+          "Buys, is buying",
+          "Sells, is selling"
+        ],
+        "correctAnswerFr": "Achète",
+        "optionsFr": [
+          "Je n'ai pas d'argent",
+          "Commerçant",
+          "Achète",
+          "Vend"
+        ],
+        "explain": "\"Raada\" = Buys, is buying.",
+        "explainFr": "« Raada » = Achète."
+      },
+      {
+        "id": "mo-k4b2-q9",
+        "type": "multiple-choice",
+        "question": "\"Salif koosda buri.\" What does he do?",
+        "questionFr": "« Salif koosda buri. » Que fait-il ?",
+        "correctAnswer": "He sells bread",
+        "options": [
+          "He sells bread",
+          "He buys bread",
+          "He eats bread",
+          "He bakes bread"
+        ],
+        "correctAnswerFr": "Il vend du pain",
+        "optionsFr": [
+          "Il vend du pain",
+          "Il achète du pain",
+          "Il mange du pain",
+          "Il fait du pain"
+        ]
+      },
+      {
+        "id": "mo-k4b2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have money\" in Mooré?",
+        "questionFr": "Comment dit-on « J'ai de l'argent » en mooré ?",
+        "correctAnswer": "M tara ligdi",
+        "options": [
+          "Raada",
+          "M tara ligdi",
+          "Ra",
+          "Koosda"
+        ],
+        "explain": "\"M tara ligdi\" = I have money.",
+        "explainFr": "« M tara ligdi » = J'ai de l'argent."
+      },
+      {
+        "id": "mo-k4b2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sells, is selling\" in Mooré?",
+        "questionFr": "Comment dit-on « Vend » en mooré ?",
+        "correctAnswer": "Koosda",
+        "options": [
+          "M tara ligdi",
+          "Koosda",
+          "Ra",
+          "Lɛɛba"
+        ],
+        "explain": "\"Koosda\" = Sells, is selling.",
+        "explainFr": "« Koosda » = Vend."
+      },
+      {
+        "id": "mo-k4b2-q12",
+        "type": "type-answer",
+        "question": "Type \"Trader, merchant\" in Mooré",
+        "questionFr": "Écris « Commerçant » en mooré",
+        "correctAnswer": "Lɛɛba",
+        "explain": "\"Lɛɛba\" = Trader, merchant.",
+        "explainFr": "« Lɛɛba » = Commerçant."
+      },
+      {
+        "id": "mo-k4b2-q13",
+        "type": "multiple-choice",
+        "question": "Rasmata brought things for the shop and says: \"Fo tara ligdi? Pisi.\" Pay in 50-franc coins.",
+        "questionFr": "Rasmata a livré la boutique et dit : « Fo tara ligdi? Pisi. » Paie en pièces de 50 francs.",
+        "correctAnswer": "100",
+        "options": [
+          "100",
+          "150",
+          "200",
+          "250"
+        ],
+        "explain": "\"Fo tara ligdi?\" = do you have money? Pisi = 100 francs.",
+        "explainFr": "« Fo tara ligdi ? » = tu as de l'argent ? Pisi = 100 francs.",
+        "act": {
+          "scene": "shop",
+          "line": "Fo tara ligdi? Pisi.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 50
+        }
+      },
+      {
+        "id": "mo-k4b2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Buys, is buying\" in Mooré?",
+        "questionFr": "Comment dit-on « Achète » en mooré ?",
+        "correctAnswer": "Raada",
+        "options": [
+          "Ra",
+          "Lɛɛba",
+          "Raada",
+          "Koosda"
+        ],
+        "explain": "\"Raada\" = Buys, is buying.",
+        "explainFr": "« Raada » = Achète."
+      },
+      {
+        "id": "mo-k4b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't have money\" in Mooré?",
+        "questionFr": "Comment dit-on « Je n'ai pas d'argent » en mooré ?",
+        "correctAnswer": "M ka tar ligd ye",
+        "options": [
+          "Koosda",
+          "M ka tar ligd ye",
+          "Ra",
+          "Raada"
+        ],
+        "explain": "\"Ka … ye\" = not: m tara = I have, m ka tar … ye = I do not have.",
+        "explainFr": "« Ka … ye » = ne … pas : m tara = j'ai, m ka tar … ye = je n'ai pas."
+      },
+      {
+        "id": "mo-k4b2-q16",
+        "type": "type-answer",
+        "question": "Type \"I have money\" in Mooré",
+        "questionFr": "Écris « J'ai de l'argent » en mooré",
+        "correctAnswer": "M tara ligdi",
+        "explain": "\"M tara ligdi\" = I have money.",
+        "explainFr": "« M tara ligdi » = J'ai de l'argent."
+      },
+      {
+        "id": "mo-k4b2-q17",
+        "type": "type-answer",
+        "question": "Say you have money.",
+        "questionFr": "Dis que tu as de l'argent.",
+        "correctAnswer": "M tara ligdi"
+      },
+      {
+        "id": "mo-k4b2-q18",
+        "type": "type-answer",
+        "question": "Type \"Buy\" in Mooré",
+        "questionFr": "Écris « Acheter » en mooré",
+        "correctAnswer": "Ra",
+        "explain": "The dictionary: \"A raa kut-weefo\" = he bought a bicycle.",
+        "explainFr": "Le dictionnaire : « A raa kut-weefo » = il a acheté un vélo."
+      },
+      {
+        "id": "mo-k4b2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Trader, merchant\" in Mooré?",
+        "questionFr": "Comment dit-on « Commerçant » en mooré ?",
+        "correctAnswer": "Lɛɛba",
+        "options": [
+          "Lɛɛba",
+          "Koosda",
+          "Ra",
+          "M tara ligdi"
+        ],
+        "explain": "\"Lɛɛba\" = Trader, merchant.",
+        "explainFr": "« Lɛɛba » = Commerçant."
+      },
+      {
+        "id": "mo-k4b2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Buy\" in Mooré?",
+        "questionFr": "Comment dit-on « Acheter » en mooré ?",
+        "correctAnswer": "Ra",
+        "options": [
+          "Lɛɛba",
+          "M tara ligdi",
+          "M ka tar ligd ye",
+          "Ra"
+        ],
+        "explain": "The dictionary: \"A raa kut-weefo\" = he bought a bicycle.",
+        "explainFr": "Le dictionnaire : « A raa kut-weefo » = il a acheté un vélo."
+      }
+    ]
+  },
+  {
+    "id": "mo-k4b-3",
+    "stageId": "moore-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "A be, a saa: there is, sold out",
+    "titleFr": "A be, a saa : il y en a, épuisé",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k4b3-q1",
+        "type": "multiple-choice",
+        "question": "Yaaba asks \"Gelle be?\" There are eggs. What do you answer?",
+        "questionFr": "Yaaba demande « Gelle be ? » Il y a des œufs. Que réponds-tu ?",
+        "correctAnswer": "N-ye, a be",
+        "options": [
+          "N-ye, a be",
+          "Ayo, a ka be ye",
+          "A saa",
+          "Ayo, barka"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Gelle be?"
+        }
+      },
+      {
+        "id": "mo-k4b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"A be\" mean?",
+        "questionFr": "Que veut dire « A be » ?",
+        "correctAnswer": "There is (some)",
+        "options": [
+          "Tomorrow",
+          "There is none",
+          "It is finished",
+          "There is (some)"
+        ],
+        "correctAnswerFr": "Il y en a",
+        "optionsFr": [
+          "Demain",
+          "Il n'y en a pas",
+          "C'est fini",
+          "Il y en a"
+        ],
+        "explain": "\"A be\" = There is (some).",
+        "explainFr": "« A be » = Il y en a."
+      },
+      {
+        "id": "mo-k4b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"A ka be ye\" mean?",
+        "questionFr": "Que veut dire « A ka be ye » ?",
+        "correctAnswer": "There is none",
+        "options": [
+          "There is (some)",
+          "There is none",
+          "Come back",
+          "It is finished"
+        ],
+        "correctAnswerFr": "Il n'y en a pas",
+        "optionsFr": [
+          "Il y en a",
+          "Il n'y en a pas",
+          "Reviens",
+          "C'est fini"
+        ],
+        "explain": "\"A ka be ye\" = There is none.",
+        "explainFr": "« A ka be ye » = Il n'y en a pas."
+      },
+      {
+        "id": "mo-k4b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"A saa\" mean?",
+        "questionFr": "Que veut dire « A saa » ?",
+        "correctAnswer": "It is finished",
+        "options": [
+          "It is finished",
+          "Come back tomorrow",
+          "There is (some)",
+          "Come back"
+        ],
+        "correctAnswerFr": "C'est fini",
+        "optionsFr": [
+          "C'est fini",
+          "Reviens demain",
+          "Il y en a",
+          "Reviens"
+        ],
+        "explain": "\"Sa\" = finish, run out. The dictionary: \"Tʋʋmdã saa\" = the work is finished.",
+        "explainFr": "« Sa » = finir, s'épuiser. Le dictionnaire : « Tʋʋmdã saa » = le travail est fini."
+      },
+      {
+        "id": "mo-k4b3-q5",
+        "type": "multiple-choice",
+        "question": "All the bread is sold. What does Rasmata say?",
+        "questionFr": "Tout le pain est vendu. Que dit Rasmata ?",
+        "correctAnswer": "Burã saa",
+        "options": [
+          "Burã saa",
+          "Buri be",
+          "Mam data buri",
+          "M raada buri"
+        ]
+      },
+      {
+        "id": "mo-k4b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Lebg n wa\" mean?",
+        "questionFr": "Que veut dire « Lebg n wa » ?",
+        "correctAnswer": "Come back",
+        "options": [
+          "It is finished",
+          "Come back",
+          "There is (some)",
+          "There is none"
+        ],
+        "correctAnswerFr": "Reviens",
+        "optionsFr": [
+          "C'est fini",
+          "Reviens",
+          "Il y en a",
+          "Il n'y en a pas"
+        ],
+        "explain": "\"Lebg n wa\" = Come back.",
+        "explainFr": "« Lebg n wa » = Reviens."
+      },
+      {
+        "id": "mo-k4b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Lebg n wa beoogo\" mean?",
+        "questionFr": "Que veut dire « Lebg n wa beoogo » ?",
+        "correctAnswer": "Come back tomorrow",
+        "options": [
+          "Come back tomorrow",
+          "Come back",
+          "Tomorrow",
+          "It is finished"
+        ],
+        "correctAnswerFr": "Reviens demain",
+        "optionsFr": [
+          "Reviens demain",
+          "Reviens",
+          "Demain",
+          "C'est fini"
+        ],
+        "explain": "\"Lebg n wa beoogo\" = Come back tomorrow.",
+        "explainFr": "« Lebg n wa beoogo » = Reviens demain."
+      },
+      {
+        "id": "mo-k4b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Beoogo\" mean?",
+        "questionFr": "Que veut dire « Beoogo » ?",
+        "correctAnswer": "Tomorrow",
+        "options": [
+          "Come back",
+          "There is (some)",
+          "There is none",
+          "Tomorrow"
+        ],
+        "correctAnswerFr": "Demain",
+        "optionsFr": [
+          "Reviens",
+          "Il y en a",
+          "Il n'y en a pas",
+          "Demain"
+        ],
+        "explain": "\"Beoogo\" = Tomorrow.",
+        "explainFr": "« Beoogo » = Demain."
+      },
+      {
+        "id": "mo-k4b3-q9",
+        "type": "multiple-choice",
+        "question": "\"Mui ka be ye. Lebg n wa beoogo.\" What should the customer do?",
+        "questionFr": "« Mui ka be ye. Lebg n wa beoogo. » Que doit faire le client ?",
+        "correctAnswer": "Come back tomorrow",
+        "options": [
+          "Come back tomorrow",
+          "Pay now",
+          "Take the rice",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Revenir demain",
+        "optionsFr": [
+          "Revenir demain",
+          "Payer maintenant",
+          "Prendre le riz",
+          "S'asseoir"
+        ]
+      },
+      {
+        "id": "mo-k4b3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is finished\" in Mooré?",
+        "questionFr": "Comment dit-on « C'est fini » en mooré ?",
+        "correctAnswer": "A saa",
+        "options": [
+          "A be",
+          "A saa",
+          "Lebg n wa beoogo",
+          "Lebg n wa"
+        ],
+        "explain": "\"Sa\" = finish, run out. The dictionary: \"Tʋʋmdã saa\" = the work is finished.",
+        "explainFr": "« Sa » = finir, s'épuiser. Le dictionnaire : « Tʋʋmdã saa » = le travail est fini."
+      },
+      {
+        "id": "mo-k4b3-q11",
+        "type": "type-answer",
+        "question": "Type \"There is (some)\" in Mooré",
+        "questionFr": "Écris « Il y en a » en mooré",
+        "correctAnswer": "A be",
+        "explain": "\"A be\" = There is (some).",
+        "explainFr": "« A be » = Il y en a."
+      },
+      {
+        "id": "mo-k4b3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"There is (some)\" in Mooré?",
+        "questionFr": "Comment dit-on « Il y en a » en mooré ?",
+        "correctAnswer": "A be",
+        "options": [
+          "Lebg n wa",
+          "A be",
+          "Beoogo",
+          "Lebg n wa beoogo"
+        ],
+        "explain": "\"A be\" = There is (some).",
+        "explainFr": "« A be » = Il y en a."
+      },
+      {
+        "id": "mo-k4b3-q13",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Safãnde be? Kõ-m a ye.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Safãnde be? Kõ-m a ye. »",
+        "correctAnswer": "Give the soap",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le savon",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "There is soap: give her one (\"a ye\" = one).",
+        "explainFr": "Il y a du savon : donne-lui en un (« a ye » = un).",
+        "act": {
+          "scene": "shop",
+          "line": "Safãnde be? Kõ-m a ye.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k4b3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tomorrow\" in Mooré?",
+        "questionFr": "Comment dit-on « Demain » en mooré ?",
+        "correctAnswer": "Beoogo",
+        "options": [
+          "Lebg n wa beoogo",
+          "Beoogo",
+          "Lebg n wa",
+          "A be"
+        ],
+        "explain": "\"Beoogo\" = Tomorrow.",
+        "explainFr": "« Beoogo » = Demain."
+      },
+      {
+        "id": "mo-k4b3-q15",
+        "type": "type-answer",
+        "question": "Type \"It is finished\" in Mooré",
+        "questionFr": "Écris « C'est fini » en mooré",
+        "correctAnswer": "A saa",
+        "explain": "\"Sa\" = finish, run out. The dictionary: \"Tʋʋmdã saa\" = the work is finished.",
+        "explainFr": "« Sa » = finir, s'épuiser. Le dictionnaire : « Tʋʋmdã saa » = le travail est fini."
+      },
+      {
+        "id": "mo-k4b3-q16",
+        "type": "type-answer",
+        "question": "Type \"Come back\" in Mooré",
+        "questionFr": "Écris « Reviens » en mooré",
+        "correctAnswer": "Lebg n wa",
+        "explain": "\"Lebg n wa\" = Come back.",
+        "explainFr": "« Lebg n wa » = Reviens."
+      },
+      {
+        "id": "mo-k4b3-q17",
+        "type": "type-answer",
+        "question": "Say \"it is finished\".",
+        "questionFr": "Dis « c'est fini ».",
+        "correctAnswer": "A saa"
+      },
+      {
+        "id": "mo-k4b3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"There is none\" in Mooré?",
+        "questionFr": "Comment dit-on « Il n'y en a pas » en mooré ?",
+        "correctAnswer": "A ka be ye",
+        "options": [
+          "A ka be ye",
+          "Lebg n wa",
+          "Lebg n wa beoogo",
+          "A saa"
+        ],
+        "explain": "\"A ka be ye\" = There is none.",
+        "explainFr": "« A ka be ye » = Il n'y en a pas."
+      },
+      {
+        "id": "mo-k4b3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come back tomorrow\" in Mooré?",
+        "questionFr": "Comment dit-on « Reviens demain » en mooré ?",
+        "correctAnswer": "Lebg n wa beoogo",
+        "options": [
+          "A saa",
+          "Lebg n wa beoogo",
+          "Lebg n wa",
+          "A ka be ye"
+        ],
+        "explain": "\"Lebg n wa beoogo\" = Come back tomorrow.",
+        "explainFr": "« Lebg n wa beoogo » = Reviens demain."
+      },
+      {
+        "id": "mo-k4b3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come back\" in Mooré?",
+        "questionFr": "Comment dit-on « Reviens » en mooré ?",
+        "correctAnswer": "Lebg n wa",
+        "options": [
+          "Lebg n wa beoogo",
+          "Lebg n wa",
+          "A be",
+          "A saa"
+        ],
+        "explain": "\"Lebg n wa\" = Come back.",
+        "explainFr": "« Lebg n wa » = Reviens."
+      }
+    ]
+  },
+  {
+    "id": "mo-k4b-4",
+    "stageId": "moore-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "M rẽnda, fo rẽnda: mine and yours",
+    "titleFr": "M rẽnda, fo rẽnda : à moi et à toi",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k4b4-q1",
+        "type": "multiple-choice",
+        "question": "A bag is left in the shop. Rasmata asks \"Woto yaa ãnda rẽnda?\" What does she ask?",
+        "questionFr": "Un sac est oublié à la boutique. Rasmata demande « Woto yaa ãnda rẽnda ? » Que demande-t-elle ?",
+        "correctAnswer": "Whose is this?",
+        "options": [
+          "Whose is this?",
+          "What is this?",
+          "How much is this?",
+          "Where is this?"
+        ],
+        "correctAnswerFr": "À qui est-ce ?",
+        "optionsFr": [
+          "À qui est-ce ?",
+          "Qu'est-ce que c'est ?",
+          "Combien ça coûte ?",
+          "Où est-ce ?"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Woto yaa ãnda rẽnda?",
+          "reply": "Yaa m korgo!"
+        }
+      },
+      {
+        "id": "mo-k4b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"M rẽnda\" mean?",
+        "questionFr": "Que veut dire « M rẽnda » ?",
+        "correctAnswer": "Mine",
+        "options": [
+          "Whose is this?",
+          "Yours",
+          "My bag",
+          "Mine"
+        ],
+        "correctAnswerFr": "À moi",
+        "optionsFr": [
+          "C'est à qui ?",
+          "À toi",
+          "Mon sac",
+          "À moi"
+        ],
+        "explain": "\"Rẽnda\" = the one of: m rẽnda = mine, fo rẽnda = yours, tõnd dẽnda = ours.",
+        "explainFr": "« Rẽnda » = celui de : m rẽnda = à moi, fo rẽnda = à toi, tõnd dẽnda = à nous."
+      },
+      {
+        "id": "mo-k4b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Fo rẽnda\" mean?",
+        "questionFr": "Que veut dire « Fo rẽnda » ?",
+        "correctAnswer": "Yours",
+        "options": [
+          "My bag",
+          "Yours",
+          "This, like this",
+          "Mine"
+        ],
+        "correctAnswerFr": "À toi",
+        "optionsFr": [
+          "Mon sac",
+          "À toi",
+          "Ceci, comme ça",
+          "À moi"
+        ],
+        "explain": "\"Fo rẽnda\" = Yours.",
+        "explainFr": "« Fo rẽnda » = À toi."
+      },
+      {
+        "id": "mo-k4b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Woto yaa ãnda rẽnda?\" mean?",
+        "questionFr": "Que veut dire « Woto yaa ãnda rẽnda? » ?",
+        "correctAnswer": "Whose is this?",
+        "options": [
+          "This, like this",
+          "Mine",
+          "Whose is this?",
+          "Yours"
+        ],
+        "correctAnswerFr": "C'est à qui ?",
+        "optionsFr": [
+          "Ceci, comme ça",
+          "À moi",
+          "C'est à qui ?",
+          "À toi"
+        ],
+        "explain": "The dictionary's own example.",
+        "explainFr": "L'exemple du dictionnaire."
+      },
+      {
+        "id": "mo-k4b4-q5",
+        "type": "multiple-choice",
+        "question": "The bag is yours. What do you say?",
+        "questionFr": "Le sac est à toi. Que dis-tu ?",
+        "correctAnswer": "Yaa m korgo",
+        "options": [
+          "Yaa m korgo",
+          "Yaa fo rẽnda",
+          "A saa",
+          "Ayo, barka"
+        ]
+      },
+      {
+        "id": "mo-k4b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Woto\" mean?",
+        "questionFr": "Que veut dire « Woto » ?",
+        "correctAnswer": "This, like this",
+        "options": [
+          "Yours",
+          "My bag",
+          "Mine",
+          "This, like this"
+        ],
+        "correctAnswerFr": "Ceci, comme ça",
+        "optionsFr": [
+          "À toi",
+          "Mon sac",
+          "À moi",
+          "Ceci, comme ça"
+        ],
+        "explain": "\"Woto\" = This, like this.",
+        "explainFr": "« Woto » = Ceci, comme ça."
+      },
+      {
+        "id": "mo-k4b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"M korgo\" mean?",
+        "questionFr": "Que veut dire « M korgo » ?",
+        "correctAnswer": "My bag",
+        "options": [
+          "My bag",
+          "It is my bag",
+          "Mine",
+          "Yours"
+        ],
+        "correctAnswerFr": "Mon sac",
+        "optionsFr": [
+          "Mon sac",
+          "C'est mon sac",
+          "À moi",
+          "À toi"
+        ],
+        "explain": "\"M korgo\" = My bag.",
+        "explainFr": "« M korgo » = Mon sac."
+      },
+      {
+        "id": "mo-k4b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Yaa m korgo\" mean?",
+        "questionFr": "Que veut dire « Yaa m korgo » ?",
+        "correctAnswer": "It is my bag",
+        "options": [
+          "Mine",
+          "This, like this",
+          "My bag",
+          "It is my bag"
+        ],
+        "correctAnswerFr": "C'est mon sac",
+        "optionsFr": [
+          "À moi",
+          "Ceci, comme ça",
+          "Mon sac",
+          "C'est mon sac"
+        ],
+        "explain": "\"Yaa m korgo\" = It is my bag.",
+        "explainFr": "« Yaa m korgo » = C'est mon sac."
+      },
+      {
+        "id": "mo-k4b4-q9",
+        "type": "multiple-choice",
+        "question": "Do what Noaga asks: \"Vɛɛr-miuugã yaa m rẽnda. Kõ-m.\"",
+        "questionFr": "Fais ce que demande Noaga : « Vɛɛr-miuugã yaa m rẽnda. Kõ-m. »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Yaa m rẽnda\" = it is mine: the red cup.",
+        "explainFr": "« Yaa m rẽnda » = c'est à moi : la tasse rouge.",
+        "act": {
+          "scene": "shop",
+          "line": "Vɛɛr-miuugã yaa m rẽnda. Kõ-m.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "mo-k4b4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"My bag\" in Mooré?",
+        "questionFr": "Comment dit-on « Mon sac » en mooré ?",
+        "correctAnswer": "M korgo",
+        "options": [
+          "Woto yaa ãnda rẽnda?",
+          "Yaa m korgo",
+          "M rẽnda",
+          "M korgo"
+        ],
+        "explain": "\"M korgo\" = My bag.",
+        "explainFr": "« M korgo » = Mon sac."
+      },
+      {
+        "id": "mo-k4b4-q11",
+        "type": "type-answer",
+        "question": "Type \"This, like this\" in Mooré",
+        "questionFr": "Écris « Ceci, comme ça » en mooré",
+        "correctAnswer": "Woto",
+        "explain": "\"Woto\" = This, like this.",
+        "explainFr": "« Woto » = Ceci, comme ça."
+      },
+      {
+        "id": "mo-k4b4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Whose is this?\" in Mooré?",
+        "questionFr": "Comment dit-on « C'est à qui ? » en mooré ?",
+        "correctAnswer": "Woto yaa ãnda rẽnda?",
+        "options": [
+          "Yaa m korgo",
+          "Woto yaa ãnda rẽnda?",
+          "M korgo",
+          "M rẽnda"
+        ],
+        "explain": "The dictionary's own example.",
+        "explainFr": "L'exemple du dictionnaire."
+      },
+      {
+        "id": "mo-k4b4-q13",
+        "type": "multiple-choice",
+        "question": "\"Burã yaa fo rẽnda.\" Whose bread?",
+        "questionFr": "« Burã yaa fo rẽnda. » À qui est le pain ?",
+        "correctAnswer": "Yours",
+        "options": [
+          "Yours",
+          "Mine",
+          "Nobody's",
+          "Yaaba's"
+        ],
+        "correctAnswerFr": "À toi",
+        "optionsFr": [
+          "À toi",
+          "À moi",
+          "À personne",
+          "À Yaaba"
+        ]
+      },
+      {
+        "id": "mo-k4b4-q14",
+        "type": "type-answer",
+        "question": "Type \"Yours\" in Mooré",
+        "questionFr": "Écris « À toi » en mooré",
+        "correctAnswer": "Fo rẽnda",
+        "explain": "\"Fo rẽnda\" = Yours.",
+        "explainFr": "« Fo rẽnda » = À toi."
+      },
+      {
+        "id": "mo-k4b4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mine\" in Mooré?",
+        "questionFr": "Comment dit-on « À moi » en mooré ?",
+        "correctAnswer": "M rẽnda",
+        "options": [
+          "Yaa m korgo",
+          "M rẽnda",
+          "M korgo",
+          "Woto"
+        ],
+        "explain": "\"Rẽnda\" = the one of: m rẽnda = mine, fo rẽnda = yours, tõnd dẽnda = ours.",
+        "explainFr": "« Rẽnda » = celui de : m rẽnda = à moi, fo rẽnda = à toi, tõnd dẽnda = à nous."
+      },
+      {
+        "id": "mo-k4b4-q16",
+        "type": "type-answer",
+        "question": "Type \"Mine\" in Mooré",
+        "questionFr": "Écris « À moi » en mooré",
+        "correctAnswer": "M rẽnda",
+        "explain": "\"Rẽnda\" = the one of: m rẽnda = mine, fo rẽnda = yours, tõnd dẽnda = ours.",
+        "explainFr": "« Rẽnda » = celui de : m rẽnda = à moi, fo rẽnda = à toi, tõnd dẽnda = à nous."
+      },
+      {
+        "id": "mo-k4b4-q17",
+        "type": "type-answer",
+        "question": "Say \"it is my bag\".",
+        "questionFr": "Dis « c'est mon sac ».",
+        "correctAnswer": "Yaa m korgo"
+      },
+      {
+        "id": "mo-k4b4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is my bag\" in Mooré?",
+        "questionFr": "Comment dit-on « C'est mon sac » en mooré ?",
+        "correctAnswer": "Yaa m korgo",
+        "options": [
+          "Woto",
+          "Woto yaa ãnda rẽnda?",
+          "Yaa m korgo",
+          "Fo rẽnda"
+        ],
+        "explain": "\"Yaa m korgo\" = It is my bag.",
+        "explainFr": "« Yaa m korgo » = C'est mon sac."
+      },
+      {
+        "id": "mo-k4b4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yours\" in Mooré?",
+        "questionFr": "Comment dit-on « À toi » en mooré ?",
+        "correctAnswer": "Fo rẽnda",
+        "options": [
+          "Woto",
+          "M rẽnda",
+          "Fo rẽnda",
+          "Yaa m korgo"
+        ],
+        "explain": "\"Fo rẽnda\" = Yours.",
+        "explainFr": "« Fo rẽnda » = À toi."
+      },
+      {
+        "id": "mo-k4b4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"This, like this\" in Mooré?",
+        "questionFr": "Comment dit-on « Ceci, comme ça » en mooré ?",
+        "correctAnswer": "Woto",
+        "options": [
+          "Woto",
+          "Woto yaa ãnda rẽnda?",
+          "Yaa m korgo",
+          "M rẽnda"
+        ],
+        "explain": "\"Woto\" = This, like this.",
+        "explainFr": "« Woto » = Ceci, comme ça."
+      }
+    ]
+  },
+  {
+    "id": "mo-k4b-5",
+    "stageId": "moore-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the wants chest",
+    "titleFr": "Révision : le coffre des envies",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k4b5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"M korgo\" mean?",
+        "questionFr": "Que veut dire « M korgo » ?",
+        "correctAnswer": "My bag",
+        "options": [
+          "My bag",
+          "It is my bag",
+          "Mine",
+          "Yours"
+        ],
+        "correctAnswerFr": "Mon sac",
+        "optionsFr": [
+          "Mon sac",
+          "C'est mon sac",
+          "À moi",
+          "À toi"
+        ],
+        "explain": "\"M korgo\" = My bag.",
+        "explainFr": "« M korgo » = Mon sac."
+      },
+      {
+        "id": "mo-k4b5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Beoogo\" mean?",
+        "questionFr": "Que veut dire « Beoogo » ?",
+        "correctAnswer": "Tomorrow",
+        "options": [
+          "Come back",
+          "There is (some)",
+          "There is none",
+          "Tomorrow"
+        ],
+        "correctAnswerFr": "Demain",
+        "optionsFr": [
+          "Reviens",
+          "Il y en a",
+          "Il n'y en a pas",
+          "Demain"
+        ],
+        "explain": "\"Beoogo\" = Tomorrow.",
+        "explainFr": "« Beoogo » = Demain."
+      },
+      {
+        "id": "mo-k4b5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't have money\" in Mooré?",
+        "questionFr": "Comment dit-on « Je n'ai pas d'argent » en mooré ?",
+        "correctAnswer": "M ka tar ligd ye",
+        "options": [
+          "Koosda",
+          "M ka tar ligd ye",
+          "Ra",
+          "Raada"
+        ],
+        "explain": "\"Ka … ye\" = not: m tara = I have, m ka tar … ye = I do not have.",
+        "explainFr": "« Ka … ye » = ne … pas : m tara = j'ai, m ka tar … ye = je n'ai pas."
+      },
+      {
+        "id": "mo-k4b5-q4",
+        "type": "multiple-choice",
+        "question": "Which word means \"to sell\"?",
+        "questionFr": "Quel mot veut dire « vendre » ?",
+        "correctAnswer": "Koose",
+        "options": [
+          "Koose",
+          "Ra",
+          "Yao",
+          "Ning"
+        ]
+      },
+      {
+        "id": "mo-k4b5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Bilfu\" mean?",
+        "questionFr": "Que veut dire « Bilfu » ?",
+        "correctAnswer": "A little",
+        "options": [
+          "What do you want?",
+          "A little",
+          "A lot, many",
+          "Add (more)"
+        ],
+        "correctAnswerFr": "Un peu",
+        "optionsFr": [
+          "Que veux-tu ?",
+          "Un peu",
+          "Beaucoup",
+          "Ajouter"
+        ],
+        "explain": "\"Bilfu\" = A little.",
+        "explainFr": "« Bilfu » = Un peu."
+      },
+      {
+        "id": "mo-k4b5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Lebg n wa beoogo\" mean?",
+        "questionFr": "Que veut dire « Lebg n wa beoogo » ?",
+        "correctAnswer": "Come back tomorrow",
+        "options": [
+          "Come back tomorrow",
+          "Come back",
+          "Tomorrow",
+          "It is finished"
+        ],
+        "correctAnswerFr": "Reviens demain",
+        "optionsFr": [
+          "Reviens demain",
+          "Reviens",
+          "Demain",
+          "C'est fini"
+        ],
+        "explain": "\"Lebg n wa beoogo\" = Come back tomorrow.",
+        "explainFr": "« Lebg n wa beoogo » = Reviens demain."
+      },
+      {
+        "id": "mo-k4b5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Wʋsgo\" mean?",
+        "questionFr": "Que veut dire « Wʋsgo » ?",
+        "correctAnswer": "A lot, many",
+        "options": [
+          "A lot, many",
+          "No, thank you",
+          "What do you want?",
+          "I want"
+        ],
+        "correctAnswerFr": "Beaucoup",
+        "optionsFr": [
+          "Beaucoup",
+          "Non, merci",
+          "Que veux-tu ?",
+          "Je veux"
+        ],
+        "explain": "\"Wʋsgo\" = A lot, many.",
+        "explainFr": "« Wʋsgo » = Beaucoup."
+      },
+      {
+        "id": "mo-k4b5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yours\" in Mooré?",
+        "questionFr": "Comment dit-on « À toi » en mooré ?",
+        "correctAnswer": "Fo rẽnda",
+        "options": [
+          "Woto",
+          "M rẽnda",
+          "Fo rẽnda",
+          "Yaa m korgo"
+        ],
+        "explain": "\"Fo rẽnda\" = Yours.",
+        "explainFr": "« Fo rẽnda » = À toi."
+      },
+      {
+        "id": "mo-k4b5-q9",
+        "type": "multiple-choice",
+        "question": "\"Burã yaa fo rẽnda.\" Whose bread?",
+        "questionFr": "« Burã yaa fo rẽnda. » À qui est le pain ?",
+        "correctAnswer": "Yours",
+        "options": [
+          "Yours",
+          "Mine",
+          "Nobody's",
+          "Yaaba's"
+        ],
+        "correctAnswerFr": "À toi",
+        "optionsFr": [
+          "À toi",
+          "À moi",
+          "À personne",
+          "À Yaaba"
+        ]
+      },
+      {
+        "id": "mo-k4b5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"M rẽnda\" mean?",
+        "questionFr": "Que veut dire « M rẽnda » ?",
+        "correctAnswer": "Mine",
+        "options": [
+          "Whose is this?",
+          "Yours",
+          "My bag",
+          "Mine"
+        ],
+        "correctAnswerFr": "À moi",
+        "optionsFr": [
+          "C'est à qui ?",
+          "À toi",
+          "Mon sac",
+          "À moi"
+        ],
+        "explain": "\"Rẽnda\" = the one of: m rẽnda = mine, fo rẽnda = yours, tõnd dẽnda = ours.",
+        "explainFr": "« Rẽnda » = celui de : m rẽnda = à moi, fo rẽnda = à toi, tõnd dẽnda = à nous."
+      },
+      {
+        "id": "mo-k4b5-q11",
+        "type": "multiple-choice",
+        "question": "Do what Noaga asks: \"Mam data sʋkr bilfu.\"",
+        "questionFr": "Fais ce que demande Noaga : « Mam data sʋkr bilfu. »",
+        "correctAnswer": "Give the sugar",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le sucre",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"Bilfu\" = a little.",
+        "explainFr": "« Bilfu » = un peu.",
+        "act": {
+          "scene": "shop",
+          "line": "Mam data sʋkr bilfu.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "mo-k4b5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"No, thank you\" in Mooré?",
+        "questionFr": "Comment dit-on « Non, merci » en mooré ?",
+        "correctAnswer": "Ayo, barka",
+        "options": [
+          "Fo data bõe?",
+          "Ayo, barka",
+          "Mam data",
+          "Wʋsgo"
+        ],
+        "explain": "\"Ayo, barka\" = No, thank you.",
+        "explainFr": "« Ayo, barka » = Non, merci."
+      },
+      {
+        "id": "mo-k4b5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Trader, merchant\" in Mooré?",
+        "questionFr": "Comment dit-on « Commerçant » en mooré ?",
+        "correctAnswer": "Lɛɛba",
+        "options": [
+          "Lɛɛba",
+          "Koosda",
+          "Ra",
+          "M tara ligdi"
+        ],
+        "explain": "\"Lɛɛba\" = Trader, merchant.",
+        "explainFr": "« Lɛɛba » = Commerçant."
+      },
+      {
+        "id": "mo-k4b5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Buys, is buying\" in Mooré?",
+        "questionFr": "Comment dit-on « Achète » en mooré ?",
+        "correctAnswer": "Raada",
+        "options": [
+          "Ra",
+          "Lɛɛba",
+          "Raada",
+          "Koosda"
+        ],
+        "explain": "\"Raada\" = Buys, is buying.",
+        "explainFr": "« Raada » = Achète."
+      },
+      {
+        "id": "mo-k4b5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Fo data bõe?\" mean?",
+        "questionFr": "Que veut dire « Fo data bõe? » ?",
+        "correctAnswer": "What do you want?",
+        "options": [
+          "What do you want?",
+          "Add (more)",
+          "A lot, many",
+          "No, thank you"
+        ],
+        "correctAnswerFr": "Que veux-tu ?",
+        "optionsFr": [
+          "Que veux-tu ?",
+          "Ajouter",
+          "Beaucoup",
+          "Non, merci"
+        ],
+        "explain": "\"Data\" = want, \"bõe\" = what.",
+        "explainFr": "« Data » = veux, « bõe » = quoi."
+      },
+      {
+        "id": "mo-k4b5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is finished\" in Mooré?",
+        "questionFr": "Comment dit-on « C'est fini » en mooré ?",
+        "correctAnswer": "A saa",
+        "options": [
+          "A be",
+          "A saa",
+          "Lebg n wa beoogo",
+          "Lebg n wa"
+        ],
+        "explain": "\"Sa\" = finish, run out. The dictionary: \"Tʋʋmdã saa\" = the work is finished.",
+        "explainFr": "« Sa » = finir, s'épuiser. Le dictionnaire : « Tʋʋmdã saa » = le travail est fini."
+      },
+      {
+        "id": "mo-k4b5-q17",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Safãnde be? Kõ-m a ye.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Safãnde be? Kõ-m a ye. »",
+        "correctAnswer": "Give the soap",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le savon",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "There is soap: give her one (\"a ye\" = one).",
+        "explainFr": "Il y a du savon : donne-lui en un (« a ye » = un).",
+        "act": {
+          "scene": "shop",
+          "line": "Safãnde be? Kõ-m a ye.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k4b5-q18",
+        "type": "type-answer",
+        "question": "Say \"it is finished\".",
+        "questionFr": "Dis « c'est fini ».",
+        "correctAnswer": "A saa"
+      },
+      {
+        "id": "mo-k4b5-q19",
+        "type": "multiple-choice",
+        "question": "Rasmata brought things for the shop and says: \"Fo tara ligdi? Pisi.\" Pay in 50-franc coins.",
+        "questionFr": "Rasmata a livré la boutique et dit : « Fo tara ligdi? Pisi. » Paie en pièces de 50 francs.",
+        "correctAnswer": "100",
+        "options": [
+          "100",
+          "150",
+          "200",
+          "250"
+        ],
+        "explain": "\"Fo tara ligdi?\" = do you have money? Pisi = 100 francs.",
+        "explainFr": "« Fo tara ligdi ? » = tu as de l'argent ? Pisi = 100 francs.",
+        "act": {
+          "scene": "shop",
+          "line": "Fo tara ligdi? Pisi.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 50
+        }
+      },
+      {
+        "id": "mo-k4b5-q20",
+        "type": "multiple-choice",
+        "question": "Do what Noaga asks: \"Vɛɛr-miuugã yaa m rẽnda. Kõ-m.\"",
+        "questionFr": "Fais ce que demande Noaga : « Vɛɛr-miuugã yaa m rẽnda. Kõ-m. »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Yaa m rẽnda\" = it is mine: the red cup.",
+        "explainFr": "« Yaa m rẽnda » = c'est à moi : la tasse rouge.",
+        "act": {
+          "scene": "shop",
+          "line": "Vɛɛr-miuugã yaa m rẽnda. Kõ-m.",
+          "npc": "ugo"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mo-k4b-6",
+    "stageId": "moore-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A busy afternoon at the shop",
+    "titleFr": "Un après-midi chargé à la boutique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k4b6-q1",
+        "type": "multiple-choice",
+        "question": "A child comes in: \"Mam data buri, la m ka tar ligd ye.\" What does it mean?",
+        "questionFr": "Un enfant entre : « Mam data buri, la m ka tar ligd ye. » Que veut-il dire ?",
+        "correctAnswer": "I want bread, but I have no money",
+        "options": [
+          "I want bread, but I have no money",
+          "I have bread and money",
+          "I sell bread",
+          "I do not want bread"
+        ],
+        "correctAnswerFr": "Je veux du pain, mais je n'ai pas d'argent",
+        "optionsFr": [
+          "Je veux du pain, mais je n'ai pas d'argent",
+          "J'ai du pain et de l'argent",
+          "Je vends du pain",
+          "Je ne veux pas de pain"
+        ],
+        "explain": "\"La\" between two parts = but.",
+        "explainFr": "« La » entre deux parties = mais."
+      },
+      {
+        "id": "mo-k4b6-q2",
+        "type": "multiple-choice",
+        "question": "You are offered very hot kipare, but you do not want it. What do you say?",
+        "questionFr": "On te propose du kipare très fort, mais tu n'en veux pas. Que dis-tu ?",
+        "correctAnswer": "Ayo, barka",
+        "options": [
+          "Ayo, barka",
+          "N-ye, mam data",
+          "Paase",
+          "Maan-m sugri"
+        ],
+        "explain": "\"Ayo\" = no; add \"barka\" to be kind.",
+        "explainFr": "« Ayo » = non ; ajoute « barka » pour être gentil."
+      },
+      {
+        "id": "mo-k4b6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"There is none\" in Mooré?",
+        "questionFr": "Comment dit-on « Il n'y en a pas » en mooré ?",
+        "correctAnswer": "A ka be ye",
+        "options": [
+          "A ka be ye",
+          "Lebg n wa",
+          "Lebg n wa beoogo",
+          "A saa"
+        ],
+        "explain": "\"A ka be ye\" = There is none.",
+        "explainFr": "« A ka be ye » = Il n'y en a pas."
+      },
+      {
+        "id": "mo-k4b6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Rɩk burã, yaa kũuni.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Rɩk burã, yaa kũuni. »",
+        "correctAnswer": "Give the bread",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le pain",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "Rasmata gives it as a gift (\"yaa kũuni\" = it is a gift): hand him the bread.",
+        "explainFr": "Rasmata l'offre (« yaa kũuni » = c'est un cadeau) : donne-lui le pain.",
+        "act": {
+          "scene": "shop",
+          "line": "Rɩk burã, yaa kũuni.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k4b6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Whose is this?\" in Mooré?",
+        "questionFr": "Comment dit-on « C'est à qui ? » en mooré ?",
+        "correctAnswer": "Woto yaa ãnda rẽnda?",
+        "options": [
+          "Yaa m korgo",
+          "Woto yaa ãnda rẽnda?",
+          "M korgo",
+          "M rẽnda"
+        ],
+        "explain": "The dictionary's own example.",
+        "explainFr": "L'exemple du dictionnaire."
+      },
+      {
+        "id": "mo-k4b6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Lebg n wa beoogo\" mean?",
+        "questionFr": "Que veut dire « Lebg n wa beoogo » ?",
+        "correctAnswer": "Come back tomorrow",
+        "options": [
+          "Come back tomorrow",
+          "Come back",
+          "Tomorrow",
+          "It is finished"
+        ],
+        "correctAnswerFr": "Reviens demain",
+        "optionsFr": [
+          "Reviens demain",
+          "Reviens",
+          "Demain",
+          "C'est fini"
+        ],
+        "explain": "\"Lebg n wa beoogo\" = Come back tomorrow.",
+        "explainFr": "« Lebg n wa beoogo » = Reviens demain."
+      },
+      {
+        "id": "mo-k4b6-q7",
+        "type": "multiple-choice",
+        "question": "Yaaba asks for sugar. It is sold out. What do you say?",
+        "questionFr": "Yaaba demande du sucre. Il n'y en a plus. Que dis-tu ?",
+        "correctAnswer": "Sʋkrã saa, Yaaba",
+        "options": [
+          "Sʋkrã saa, Yaaba",
+          "Sʋkre be, Yaaba",
+          "Mam data sʋkre, Yaaba",
+          "Yaa m sʋkre, Yaaba"
+        ]
+      },
+      {
+        "id": "mo-k4b6-q8",
+        "type": "type-answer",
+        "question": "Type \"Mine\" in Mooré",
+        "questionFr": "Écris « À moi » en mooré",
+        "correctAnswer": "M rẽnda",
+        "explain": "\"Rẽnda\" = the one of: m rẽnda = mine, fo rẽnda = yours, tõnd dẽnda = ours.",
+        "explainFr": "« Rẽnda » = celui de : m rẽnda = à moi, fo rẽnda = à toi, tõnd dẽnda = à nous."
+      },
+      {
+        "id": "mo-k4b6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Buys, is buying\" in Mooré?",
+        "questionFr": "Comment dit-on « Achète » en mooré ?",
+        "correctAnswer": "Raada",
+        "options": [
+          "Ra",
+          "Lɛɛba",
+          "Raada",
+          "Koosda"
+        ],
+        "explain": "\"Raada\" = Buys, is buying.",
+        "explainFr": "« Raada » = Achète."
+      },
+      {
+        "id": "mo-k4b6-q10",
+        "type": "multiple-choice",
+        "question": "Yaaba Kulga brought things for the shop and says: \"Fo tara ligdi? Pis-naase.\" Pay in 50-franc coins.",
+        "questionFr": "Yaaba Kulga a livré la boutique et dit : « Fo tara ligdi? Pis-naase. » Paie en pièces de 50 francs.",
+        "correctAnswer": "200",
+        "options": [
+          "100",
+          "150",
+          "200",
+          "250"
+        ],
+        "explain": "200 francs.",
+        "explainFr": "200 francs.",
+        "act": {
+          "scene": "shop",
+          "line": "Fo tara ligdi? Pis-naase.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 50
+        }
+      },
+      {
+        "id": "mo-k4b6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"My bag\" in Mooré?",
+        "questionFr": "Comment dit-on « Mon sac » en mooré ?",
+        "correctAnswer": "M korgo",
+        "options": [
+          "Woto yaa ãnda rẽnda?",
+          "Yaa m korgo",
+          "M rẽnda",
+          "M korgo"
+        ],
+        "explain": "\"M korgo\" = My bag.",
+        "explainFr": "« M korgo » = Mon sac."
+      },
+      {
+        "id": "mo-k4b6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"A lot, many\" in Mooré?",
+        "questionFr": "Comment dit-on « Beaucoup » en mooré ?",
+        "correctAnswer": "Wʋsgo",
+        "options": [
+          "Fo data bõe?",
+          "Wʋsgo",
+          "Mam data",
+          "Ayo, barka"
+        ],
+        "explain": "\"Wʋsgo\" = A lot, many.",
+        "explainFr": "« Wʋsgo » = Beaucoup."
+      },
+      {
+        "id": "mo-k4b6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Ning safãndã goeelã tẽngre.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Ning safãndã goeelã tẽngre. »",
+        "correctAnswer": "Put the soap under the bench",
+        "options": [
+          "Put the soap on the table",
+          "Put the soap in the basket",
+          "Put the soap under the bench",
+          "Put the bread under the bench"
+        ],
+        "correctAnswerFr": "Mets le savon sous le banc",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets le savon dans le panier",
+          "Mets le savon sous le banc",
+          "Mets le pain sous le banc"
+        ],
+        "explain": "Soap under the bench.",
+        "explainFr": "Le savon sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Ning safãndã goeelã tẽngre.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "mo-k4b6-q14",
+        "type": "type-answer",
+        "question": "Type \"I have money\" in Mooré",
+        "questionFr": "Écris « J'ai de l'argent » en mooré",
+        "correctAnswer": "M tara ligdi",
+        "explain": "\"M tara ligdi\" = I have money.",
+        "explainFr": "« M tara ligdi » = J'ai de l'argent."
+      },
+      {
+        "id": "mo-k4b6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yours\" in Mooré?",
+        "questionFr": "Comment dit-on « À toi » en mooré ?",
+        "correctAnswer": "Fo rẽnda",
+        "options": [
+          "Woto",
+          "M rẽnda",
+          "Fo rẽnda",
+          "Yaa m korgo"
+        ],
+        "explain": "\"Fo rẽnda\" = Yours.",
+        "explainFr": "« Fo rẽnda » = À toi."
+      },
+      {
+        "id": "mo-k4b6-q16",
+        "type": "multiple-choice",
+        "question": "Closing time. Rasmata: \"Rũndã m koosa wʋsgo!\" How was the day?",
+        "questionFr": "La fermeture. Rasmata : « Rũndã m koosa wʋsgo ! » Comment était la journée ?",
+        "correctAnswer": "She sold a lot",
+        "options": [
+          "She sold a lot",
+          "She bought a lot",
+          "She slept a lot",
+          "She sold nothing"
+        ],
+        "correctAnswerFr": "Elle a beaucoup vendu",
+        "optionsFr": [
+          "Elle a beaucoup vendu",
+          "Elle a beaucoup acheté",
+          "Elle a beaucoup dormi",
+          "Elle n'a rien vendu"
+        ]
+      },
+      {
+        "id": "mo-k4b6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Trader, merchant\" in Mooré?",
+        "questionFr": "Comment dit-on « Commerçant » en mooré ?",
+        "correctAnswer": "Lɛɛba",
+        "options": [
+          "Lɛɛba",
+          "Koosda",
+          "Ra",
+          "M tara ligdi"
+        ],
+        "explain": "\"Lɛɛba\" = Trader, merchant.",
+        "explainFr": "« Lɛɛba » = Commerçant."
+      },
+      {
+        "id": "mo-k4b6-q18",
+        "type": "multiple-choice",
+        "question": "Which word means \"to sell\"?",
+        "questionFr": "Quel mot veut dire « vendre » ?",
+        "correctAnswer": "Koose",
+        "options": [
+          "Koose",
+          "Ra",
+          "Yao",
+          "Ning"
+        ]
+      },
+      {
+        "id": "mo-k4b6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tomorrow\" in Mooré?",
+        "questionFr": "Comment dit-on « Demain » en mooré ?",
+        "correctAnswer": "Beoogo",
+        "options": [
+          "Lebg n wa beoogo",
+          "Beoogo",
+          "Lebg n wa",
+          "A be"
+        ],
+        "explain": "\"Beoogo\" = Tomorrow.",
+        "explainFr": "« Beoogo » = Demain."
+      },
+      {
+        "id": "mo-k4b6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"What do you want?\" in Mooré?",
+        "questionFr": "Comment dit-on « Que veux-tu ? » en mooré ?",
+        "correctAnswer": "Fo data bõe?",
+        "options": [
+          "Wʋsgo",
+          "Mam data",
+          "Bilfu",
+          "Fo data bõe?"
+        ],
+        "explain": "\"Data\" = want, \"bõe\" = what.",
+        "explainFr": "« Data » = veux, « bõe » = quoi."
+      }
+    ]
+  },
+  {
+    "id": "mo-k4b-7",
+    "stageId": "moore-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The trader test",
+    "titleFr": "L'épreuve du commerçant",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k4b7-q1",
+        "type": "multiple-choice",
+        "question": "The trader test. A customer: \"Mui be?\" There is none. Best answer?",
+        "questionFr": "L'épreuve du commerçant. Un client : « Mui be ? » Il n'y en a pas. Meilleure réponse ?",
+        "correctAnswer": "Ayo, a ka be ye. Lebg n wa beoogo",
+        "options": [
+          "Ayo, a ka be ye. Lebg n wa beoogo",
+          "N-ye, a be",
+          "Mam data mui",
+          "Yaa m mui"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Mui be?"
+        }
+      },
+      {
+        "id": "mo-k4b7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"No, thank you\" in Mooré?",
+        "questionFr": "Comment dit-on « Non, merci » en mooré ?",
+        "correctAnswer": "Ayo, barka",
+        "options": [
+          "Fo data bõe?",
+          "Ayo, barka",
+          "Mam data",
+          "Wʋsgo"
+        ],
+        "explain": "\"Ayo, barka\" = No, thank you.",
+        "explainFr": "« Ayo, barka » = Non, merci."
+      },
+      {
+        "id": "mo-k4b7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Woto\" mean?",
+        "questionFr": "Que veut dire « Woto » ?",
+        "correctAnswer": "This, like this",
+        "options": [
+          "Yours",
+          "My bag",
+          "Mine",
+          "This, like this"
+        ],
+        "correctAnswerFr": "Ceci, comme ça",
+        "optionsFr": [
+          "À toi",
+          "Mon sac",
+          "À moi",
+          "Ceci, comme ça"
+        ],
+        "explain": "\"Woto\" = This, like this.",
+        "explainFr": "« Woto » = Ceci, comme ça."
+      },
+      {
+        "id": "mo-k4b7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is my bag\" in Mooré?",
+        "questionFr": "Comment dit-on « C'est mon sac » en mooré ?",
+        "correctAnswer": "Yaa m korgo",
+        "options": [
+          "Woto",
+          "Woto yaa ãnda rẽnda?",
+          "Yaa m korgo",
+          "Fo rẽnda"
+        ],
+        "explain": "\"Yaa m korgo\" = It is my bag.",
+        "explainFr": "« Yaa m korgo » = C'est mon sac."
+      },
+      {
+        "id": "mo-k4b7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"There is (some)\" in Mooré?",
+        "questionFr": "Comment dit-on « Il y en a » en mooré ?",
+        "correctAnswer": "A be",
+        "options": [
+          "Lebg n wa",
+          "A be",
+          "Beoogo",
+          "Lebg n wa beoogo"
+        ],
+        "explain": "\"A be\" = There is (some).",
+        "explainFr": "« A be » = Il y en a."
+      },
+      {
+        "id": "mo-k4b7-m5",
+        "type": "type-answer",
+        "question": "Type \"There is (some)\" in Mooré",
+        "questionFr": "Écris « Il y en a » en mooré",
+        "correctAnswer": "A be",
+        "explain": "\"A be\" = There is (some).",
+        "explainFr": "« A be » = Il y en a."
+      },
+      {
+        "id": "mo-k4b7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Koosda\" mean?",
+        "questionFr": "Que veut dire « Koosda » ?",
+        "correctAnswer": "Sells, is selling",
+        "options": [
+          "I don't have money",
+          "Sells, is selling",
+          "I have money",
+          "Trader, merchant"
+        ],
+        "correctAnswerFr": "Vend",
+        "optionsFr": [
+          "Je n'ai pas d'argent",
+          "Vend",
+          "J'ai de l'argent",
+          "Commerçant"
+        ],
+        "explain": "\"Koosda\" = Sells, is selling.",
+        "explainFr": "« Koosda » = Vend."
+      },
+      {
+        "id": "mo-k4b7-m7",
+        "type": "type-answer",
+        "question": "Type \"Buy\" in Mooré",
+        "questionFr": "Écris « Acheter » en mooré",
+        "correctAnswer": "Ra",
+        "explain": "The dictionary: \"A raa kut-weefo\" = he bought a bicycle.",
+        "explainFr": "Le dictionnaire : « A raa kut-weefo » = il a acheté un vélo."
+      },
+      {
+        "id": "mo-k4b7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Buys, is buying\" in Mooré?",
+        "questionFr": "Comment dit-on « Achète » en mooré ?",
+        "correctAnswer": "Raada",
+        "options": [
+          "Ra",
+          "Lɛɛba",
+          "Raada",
+          "Koosda"
+        ],
+        "explain": "\"Raada\" = Buys, is buying.",
+        "explainFr": "« Raada » = Achète."
+      },
+      {
+        "id": "mo-k4b7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"What do you want?\" in Mooré?",
+        "questionFr": "Comment dit-on « Que veux-tu ? » en mooré ?",
+        "correctAnswer": "Fo data bõe?",
+        "options": [
+          "Wʋsgo",
+          "Mam data",
+          "Bilfu",
+          "Fo data bõe?"
+        ],
+        "explain": "\"Data\" = want, \"bõe\" = what.",
+        "explainFr": "« Data » = veux, « bõe » = quoi."
+      },
+      {
+        "id": "mo-k4b7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"A saa\" mean?",
+        "questionFr": "Que veut dire « A saa » ?",
+        "correctAnswer": "It is finished",
+        "options": [
+          "It is finished",
+          "Come back tomorrow",
+          "There is (some)",
+          "Come back"
+        ],
+        "correctAnswerFr": "C'est fini",
+        "optionsFr": [
+          "C'est fini",
+          "Reviens demain",
+          "Il y en a",
+          "Reviens"
+        ],
+        "explain": "\"Sa\" = finish, run out. The dictionary: \"Tʋʋmdã saa\" = the work is finished.",
+        "explainFr": "« Sa » = finir, s'épuiser. Le dictionnaire : « Tʋʋmdã saa » = le travail est fini."
+      },
+      {
+        "id": "mo-k4b7-m11",
+        "type": "multiple-choice",
+        "question": "Yaaba Kulga brought things for the shop and says: \"Fo tara ligdi? Pis-naase.\" Pay in 50-franc coins.",
+        "questionFr": "Yaaba Kulga a livré la boutique et dit : « Fo tara ligdi? Pis-naase. » Paie en pièces de 50 francs.",
+        "correctAnswer": "200",
+        "options": [
+          "100",
+          "150",
+          "200",
+          "250"
+        ],
+        "explain": "200 francs.",
+        "explainFr": "200 francs.",
+        "act": {
+          "scene": "shop",
+          "line": "Fo tara ligdi? Pis-naase.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 50
+        }
+      },
+      {
+        "id": "mo-k4b7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tomorrow\" in Mooré?",
+        "questionFr": "Comment dit-on « Demain » en mooré ?",
+        "correctAnswer": "Beoogo",
+        "options": [
+          "Lebg n wa beoogo",
+          "Beoogo",
+          "Lebg n wa",
+          "A be"
+        ],
+        "explain": "\"Beoogo\" = Tomorrow.",
+        "explainFr": "« Beoogo » = Demain."
+      },
+      {
+        "id": "mo-k4b7-m13",
+        "type": "type-answer",
+        "question": "Type \"I want\" in Mooré",
+        "questionFr": "Écris « Je veux » en mooré",
+        "correctAnswer": "Mam data",
+        "explain": "\"Mam data\" = I want.",
+        "explainFr": "« Mam data » = Je veux."
+      },
+      {
+        "id": "mo-k4b7-m14",
+        "type": "type-answer",
+        "question": "Say you want rice.",
+        "questionFr": "Dis que tu veux du riz.",
+        "correctAnswer": "Mam data mui"
+      },
+      {
+        "id": "mo-k4b7-m15",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Ning safãndã goeelã tẽngre.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Ning safãndã goeelã tẽngre. »",
+        "correctAnswer": "Put the soap under the bench",
+        "options": [
+          "Put the soap on the table",
+          "Put the soap in the basket",
+          "Put the soap under the bench",
+          "Put the bread under the bench"
+        ],
+        "correctAnswerFr": "Mets le savon sous le banc",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets le savon dans le panier",
+          "Mets le savon sous le banc",
+          "Mets le pain sous le banc"
+        ],
+        "explain": "Soap under the bench.",
+        "explainFr": "Le savon sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Ning safãndã goeelã tẽngre.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "mo-k4b7-m16",
+        "type": "type-answer",
+        "question": "Say \"it is my bag\".",
+        "questionFr": "Dis « c'est mon sac ».",
+        "correctAnswer": "Yaa m korgo"
+      },
+      {
+        "id": "mo-k4b7-m17",
+        "type": "type-answer",
+        "question": "Say you have money.",
+        "questionFr": "Dis que tu as de l'argent.",
+        "correctAnswer": "M tara ligdi"
+      },
+      {
+        "id": "mo-k4b7-m18",
+        "type": "multiple-choice",
+        "question": "The bag is yours. What do you say?",
+        "questionFr": "Le sac est à toi. Que dis-tu ?",
+        "correctAnswer": "Yaa m korgo",
+        "options": [
+          "Yaa m korgo",
+          "Yaa fo rẽnda",
+          "A saa",
+          "Ayo, barka"
+        ]
+      },
+      {
+        "id": "mo-k4b7-q20",
+        "type": "multiple-choice",
+        "question": "Salif: \"Fo bãngame n koosẽ!\" What does he say?",
+        "questionFr": "Salif : « Fo bãngame n koosẽ ! » Que dit-il ?",
+        "correctAnswer": "You know how to sell!",
+        "options": [
+          "You know how to sell!",
+          "You are late!",
+          "Go home!",
+          "Buy bread!"
+        ],
+        "correctAnswerFr": "Tu sais vendre !",
+        "optionsFr": [
+          "Tu sais vendre !",
+          "Tu es en retard !",
+          "Rentre !",
+          "Achète du pain !"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Fo bãngame n koosẽ!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "mo-k4c-1",
+    "stageId": "moore-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Bedre, bilfu: big and small",
+    "titleFr": "Bedre, bilfu : grand et petit",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k4c1-q1",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Kõ-m peendã, a yaa bedre.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Kõ-m peendã, a yaa bedre. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "\"A yaa bedre\" = it is big: the big cloth.",
+        "explainFr": "« A yaa bedre » = c'est grand : le grand tissu.",
+        "act": {
+          "scene": "cloth",
+          "line": "Kõ-m peendã, a yaa bedre.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k4c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Bedre\" mean?",
+        "questionFr": "Que veut dire « Bedre » ?",
+        "correctAnswer": "Big",
+        "options": [
+          "Big",
+          "Cloth, woven strip",
+          "Small, a little",
+          "Shirt"
+        ],
+        "correctAnswerFr": "Grand",
+        "optionsFr": [
+          "Grand",
+          "Tissu, bande tissée",
+          "Petit, un peu",
+          "Chemise"
+        ],
+        "explain": "\"Bedre\" = Big.",
+        "explainFr": "« Bedre » = Grand."
+      },
+      {
+        "id": "mo-k4c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Bilfu\" mean?",
+        "questionFr": "Que veut dire « Bilfu » ?",
+        "correctAnswer": "Small, a little",
+        "options": [
+          "Big",
+          "Cloth, woven strip",
+          "Cap, hat",
+          "Small, a little"
+        ],
+        "correctAnswerFr": "Petit, un peu",
+        "optionsFr": [
+          "Grand",
+          "Tissu, bande tissée",
+          "Bonnet, chapeau",
+          "Petit, un peu"
+        ],
+        "explain": "\"Bilfu\" = Small, a little.",
+        "explainFr": "« Bilfu » = Petit, un peu."
+      },
+      {
+        "id": "mo-k4c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Peende\" mean?",
+        "questionFr": "Que veut dire « Peende » ?",
+        "correctAnswer": "Cloth, woven strip",
+        "options": [
+          "Clothes",
+          "Small, a little",
+          "Cap, hat",
+          "Cloth, woven strip"
+        ],
+        "correctAnswerFr": "Tissu, bande tissée",
+        "optionsFr": [
+          "Vêtements",
+          "Petit, un peu",
+          "Bonnet, chapeau",
+          "Tissu, bande tissée"
+        ],
+        "explain": "\"Peende\" = woven cloth: the Faso Dan Fani is woven in strips on the loom.",
+        "explainFr": "« Peende » = tissu tissé : le Faso Dan Fani est tissé en bandes sur le métier."
+      },
+      {
+        "id": "mo-k4c1-q5",
+        "type": "multiple-choice",
+        "question": "Do what Noaga asks: \"Mam data pugl bilfu.\"",
+        "questionFr": "Fais ce que demande Noaga : « Mam data pugl bilfu. »",
+        "correctAnswer": "Give the cap",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals"
+        ],
+        "correctAnswerFr": "Donne le bonnet",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales"
+        ],
+        "explain": "\"Pugla\" = cap, \"bilfu\" = small.",
+        "explainFr": "« Pugla » = bonnet, « bilfu » = petit.",
+        "act": {
+          "scene": "cloth",
+          "line": "Mam data pugl bilfu.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "mo-k4c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Futu\" mean?",
+        "questionFr": "Que veut dire « Futu » ?",
+        "correctAnswer": "Clothes",
+        "options": [
+          "Clothes",
+          "Big",
+          "Cloth, woven strip",
+          "Cap, hat"
+        ],
+        "correctAnswerFr": "Vêtements",
+        "optionsFr": [
+          "Vêtements",
+          "Grand",
+          "Tissu, bande tissée",
+          "Bonnet, chapeau"
+        ],
+        "explain": "\"Futu\" = Clothes.",
+        "explainFr": "« Futu » = Vêtements."
+      },
+      {
+        "id": "mo-k4c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Fu-yergo\" mean?",
+        "questionFr": "Que veut dire « Fu-yergo » ?",
+        "correctAnswer": "Shirt",
+        "options": [
+          "Big",
+          "Clothes",
+          "Shirt",
+          "Cloth, woven strip"
+        ],
+        "correctAnswerFr": "Chemise",
+        "optionsFr": [
+          "Grand",
+          "Vêtements",
+          "Chemise",
+          "Tissu, bande tissée"
+        ],
+        "explain": "\"Fu-yergo\" = Shirt.",
+        "explainFr": "« Fu-yergo » = Chemise."
+      },
+      {
+        "id": "mo-k4c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Pugla\" mean?",
+        "questionFr": "Que veut dire « Pugla » ?",
+        "correctAnswer": "Cap, hat",
+        "options": [
+          "Small, a little",
+          "Shirt",
+          "Cloth, woven strip",
+          "Cap, hat"
+        ],
+        "correctAnswerFr": "Bonnet, chapeau",
+        "optionsFr": [
+          "Petit, un peu",
+          "Chemise",
+          "Tissu, bande tissée",
+          "Bonnet, chapeau"
+        ],
+        "explain": "\"Pugla\" = Cap, hat.",
+        "explainFr": "« Pugla » = Bonnet, chapeau."
+      },
+      {
+        "id": "mo-k4c1-q9",
+        "type": "multiple-choice",
+        "question": "Which word means clothes?",
+        "questionFr": "Quel mot veut dire vêtements ?",
+        "correctAnswer": "Futu",
+        "options": [
+          "Futu",
+          "Safãnde",
+          "Buri",
+          "Vɛɛre"
+        ]
+      },
+      {
+        "id": "mo-k4c1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cloth, woven strip\" in Mooré?",
+        "questionFr": "Comment dit-on « Tissu, bande tissée » en mooré ?",
+        "correctAnswer": "Peende",
+        "options": [
+          "Futu",
+          "Pugla",
+          "Peende",
+          "Bedre"
+        ],
+        "explain": "\"Peende\" = woven cloth: the Faso Dan Fani is woven in strips on the loom.",
+        "explainFr": "« Peende » = tissu tissé : le Faso Dan Fani est tissé en bandes sur le métier."
+      },
+      {
+        "id": "mo-k4c1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Big\" in Mooré?",
+        "questionFr": "Comment dit-on « Grand » en mooré ?",
+        "correctAnswer": "Bedre",
+        "options": [
+          "Fu-yergo",
+          "Bedre",
+          "Bilfu",
+          "Futu"
+        ],
+        "explain": "\"Bedre\" = Big.",
+        "explainFr": "« Bedre » = Grand."
+      },
+      {
+        "id": "mo-k4c1-q12",
+        "type": "type-answer",
+        "question": "Type \"Cloth, woven strip\" in Mooré",
+        "questionFr": "Écris « Tissu, bande tissée » en mooré",
+        "correctAnswer": "Peende",
+        "explain": "\"Peende\" = woven cloth: the Faso Dan Fani is woven in strips on the loom.",
+        "explainFr": "« Peende » = tissu tissé : le Faso Dan Fani est tissé en bandes sur le métier."
+      },
+      {
+        "id": "mo-k4c1-q13",
+        "type": "multiple-choice",
+        "question": "Do what Yaaba Kulga asks: \"Kõ-m fu-yergã.\"",
+        "questionFr": "Fais ce que demande Yaaba Kulga : « Kõ-m fu-yergã. »",
+        "correctAnswer": "Give the shirt",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne la chemise",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "\"Fu-yergo\" = shirt.",
+        "explainFr": "« Fu-yergo » = chemise.",
+        "act": {
+          "scene": "cloth",
+          "line": "Kõ-m fu-yergã.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "mo-k4c1-q14",
+        "type": "type-answer",
+        "question": "Type \"Big\" in Mooré",
+        "questionFr": "Écris « Grand » en mooré",
+        "correctAnswer": "Bedre",
+        "explain": "\"Bedre\" = Big.",
+        "explainFr": "« Bedre » = Grand."
+      },
+      {
+        "id": "mo-k4c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shirt\" in Mooré?",
+        "questionFr": "Comment dit-on « Chemise » en mooré ?",
+        "correctAnswer": "Fu-yergo",
+        "options": [
+          "Bedre",
+          "Bilfu",
+          "Peende",
+          "Fu-yergo"
+        ],
+        "explain": "\"Fu-yergo\" = Shirt.",
+        "explainFr": "« Fu-yergo » = Chemise."
+      },
+      {
+        "id": "mo-k4c1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Clothes\" in Mooré?",
+        "questionFr": "Comment dit-on « Vêtements » en mooré ?",
+        "correctAnswer": "Futu",
+        "options": [
+          "Peende",
+          "Pugla",
+          "Bilfu",
+          "Futu"
+        ],
+        "explain": "\"Futu\" = Clothes.",
+        "explainFr": "« Futu » = Vêtements."
+      },
+      {
+        "id": "mo-k4c1-q17",
+        "type": "multiple-choice",
+        "question": "Rasmata's cloth is very big. Which word fits?",
+        "questionFr": "Le tissu de Rasmata est très grand. Quel mot convient ?",
+        "correctAnswer": "Bedre",
+        "options": [
+          "Bedre",
+          "Bilfu",
+          "A saa",
+          "A ka be ye"
+        ]
+      },
+      {
+        "id": "mo-k4c1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cap, hat\" in Mooré?",
+        "questionFr": "Comment dit-on « Bonnet, chapeau » en mooré ?",
+        "correctAnswer": "Pugla",
+        "options": [
+          "Pugla",
+          "Bedre",
+          "Peende",
+          "Futu"
+        ],
+        "explain": "\"Pugla\" = Cap, hat.",
+        "explainFr": "« Pugla » = Bonnet, chapeau."
+      },
+      {
+        "id": "mo-k4c1-q19",
+        "type": "type-answer",
+        "question": "Type \"Small, a little\" in Mooré",
+        "questionFr": "Écris « Petit, un peu » en mooré",
+        "correctAnswer": "Bilfu",
+        "explain": "\"Bilfu\" = Small, a little.",
+        "explainFr": "« Bilfu » = Petit, un peu."
+      },
+      {
+        "id": "mo-k4c1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Small, a little\" in Mooré?",
+        "questionFr": "Comment dit-on « Petit, un peu » en mooré ?",
+        "correctAnswer": "Bilfu",
+        "options": [
+          "Fu-yergo",
+          "Futu",
+          "Bilfu",
+          "Bedre"
+        ],
+        "explain": "\"Bilfu\" = Small, a little.",
+        "explainFr": "« Bilfu » = Petit, un peu."
+      }
+    ]
+  },
+  {
+    "id": "mo-k4c-2",
+    "stageId": "moore-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Paalga, kʋdgo: new and old at the cloth stall",
+    "titleFr": "Paalga, kʋdgo : neuf et vieux au stand de tissus",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k4c2-q1",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Mam data neod-paala.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Mam data neod-paala. »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cloth",
+          "Give the sandals",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne les sandales",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "\"Neoda\" = shoes, \"paala\" = new.",
+        "explainFr": "« Neoda » = chaussures, « paala » = neuves.",
+        "act": {
+          "scene": "cloth",
+          "line": "Mam data neod-paala.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k4c2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Paalga\" mean?",
+        "questionFr": "Que veut dire « Paalga » ?",
+        "correctAnswer": "New",
+        "options": [
+          "Headscarf",
+          "It is beautiful",
+          "Shoes",
+          "New"
+        ],
+        "correctAnswerFr": "Neuf",
+        "optionsFr": [
+          "Foulard",
+          "C'est beau",
+          "Chaussures",
+          "Neuf"
+        ],
+        "explain": "The dictionary: \"Pagã fida a meng ne fu-paale\" = the woman wears new clothes.",
+        "explainFr": "Le dictionnaire : « Pagã fida a meng ne fu-paale » = la femme porte des habits neufs."
+      },
+      {
+        "id": "mo-k4c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kʋdgo\" mean?",
+        "questionFr": "Que veut dire « Kʋdgo » ?",
+        "correctAnswer": "Old",
+        "options": [
+          "It is beautiful",
+          "New",
+          "Old",
+          "Headscarf"
+        ],
+        "correctAnswerFr": "Vieux",
+        "optionsFr": [
+          "C'est beau",
+          "Neuf",
+          "Vieux",
+          "Foulard"
+        ],
+        "explain": "\"Kʋdgo\" = Old.",
+        "explainFr": "« Kʋdgo » = Vieux."
+      },
+      {
+        "id": "mo-k4c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Neoda\" mean?",
+        "questionFr": "Que veut dire « Neoda » ?",
+        "correctAnswer": "Shoes",
+        "options": [
+          "Shoes",
+          "It is beautiful",
+          "Headscarf",
+          "Look"
+        ],
+        "correctAnswerFr": "Chaussures",
+        "optionsFr": [
+          "Chaussures",
+          "C'est beau",
+          "Foulard",
+          "Regarde"
+        ],
+        "explain": "\"Neoda\" = Shoes.",
+        "explainFr": "« Neoda » = Chaussures."
+      },
+      {
+        "id": "mo-k4c2-q5",
+        "type": "multiple-choice",
+        "question": "Do what Yaaba Kulga asks: \"Kõ-m boabgã.\"",
+        "questionFr": "Fais ce que demande Yaaba Kulga : « Kõ-m boabgã. »",
+        "correctAnswer": "Give the head-tie",
+        "options": [
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals",
+          "Give the head-tie"
+        ],
+        "correctAnswerFr": "Donne le foulard",
+        "optionsFr": [
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le foulard"
+        ],
+        "explain": "\"Boabga\" = headscarf.",
+        "explainFr": "« Boabga » = foulard.",
+        "act": {
+          "scene": "cloth",
+          "line": "Kõ-m boabgã.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "mo-k4c2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Boabga\" mean?",
+        "questionFr": "Que veut dire « Boabga » ?",
+        "correctAnswer": "Headscarf",
+        "options": [
+          "Headscarf",
+          "Shoes",
+          "Look",
+          "It is beautiful"
+        ],
+        "correctAnswerFr": "Foulard",
+        "optionsFr": [
+          "Foulard",
+          "Chaussures",
+          "Regarde",
+          "C'est beau"
+        ],
+        "explain": "\"Boabga\" = Headscarf.",
+        "explainFr": "« Boabga » = Foulard."
+      },
+      {
+        "id": "mo-k4c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Yaa neere\" mean?",
+        "questionFr": "Que veut dire « Yaa neere » ?",
+        "correctAnswer": "It is beautiful",
+        "options": [
+          "It is beautiful",
+          "Headscarf",
+          "Shoes",
+          "New"
+        ],
+        "correctAnswerFr": "C'est beau",
+        "optionsFr": [
+          "C'est beau",
+          "Foulard",
+          "Chaussures",
+          "Neuf"
+        ],
+        "explain": "\"Yaa neere\" = It is beautiful.",
+        "explainFr": "« Yaa neere » = C'est beau."
+      },
+      {
+        "id": "mo-k4c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ges\" mean?",
+        "questionFr": "Que veut dire « Ges » ?",
+        "correctAnswer": "Look",
+        "options": [
+          "Look",
+          "New",
+          "Old",
+          "It is beautiful"
+        ],
+        "correctAnswerFr": "Regarde",
+        "optionsFr": [
+          "Regarde",
+          "Neuf",
+          "Vieux",
+          "C'est beau"
+        ],
+        "explain": "\"Ges\" = Look.",
+        "explainFr": "« Ges » = Regarde."
+      },
+      {
+        "id": "mo-k4c2-q9",
+        "type": "multiple-choice",
+        "question": "\"M neodã kʋdgame.\" What are her shoes like?",
+        "questionFr": "« M neodã kʋdgame. » Comment sont ses chaussures ?",
+        "correctAnswer": "Old",
+        "options": [
+          "Old",
+          "New",
+          "Big",
+          "Red"
+        ],
+        "correctAnswerFr": "Vieilles",
+        "optionsFr": [
+          "Vieilles",
+          "Neuves",
+          "Grandes",
+          "Rouges"
+        ],
+        "explain": "\"Kʋdge\" = get old (things); the dictionary: \"Fuugã kʋdgame\" = the cloth has got old.",
+        "explainFr": "« Kʋdge » = vieillir (les choses) ; le dictionnaire : « Fuugã kʋdgame » = l'habit a vieilli."
+      },
+      {
+        "id": "mo-k4c2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shoes\" in Mooré?",
+        "questionFr": "Comment dit-on « Chaussures » en mooré ?",
+        "correctAnswer": "Neoda",
+        "options": [
+          "Neoda",
+          "Yaa neere",
+          "Kʋdgo",
+          "Paalga"
+        ],
+        "explain": "\"Neoda\" = Shoes.",
+        "explainFr": "« Neoda » = Chaussures."
+      },
+      {
+        "id": "mo-k4c2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"New\" in Mooré?",
+        "questionFr": "Comment dit-on « Neuf » en mooré ?",
+        "correctAnswer": "Paalga",
+        "options": [
+          "Yaa neere",
+          "Paalga",
+          "Ges",
+          "Neoda"
+        ],
+        "explain": "The dictionary: \"Pagã fida a meng ne fu-paale\" = the woman wears new clothes.",
+        "explainFr": "Le dictionnaire : « Pagã fida a meng ne fu-paale » = la femme porte des habits neufs."
+      },
+      {
+        "id": "mo-k4c2-q12",
+        "type": "type-answer",
+        "question": "Type \"Shoes\" in Mooré",
+        "questionFr": "Écris « Chaussures » en mooré",
+        "correctAnswer": "Neoda",
+        "explain": "\"Neoda\" = Shoes.",
+        "explainFr": "« Neoda » = Chaussures."
+      },
+      {
+        "id": "mo-k4c2-q13",
+        "type": "multiple-choice",
+        "question": "Rasmata holds up a cloth: \"Ges! Yaa neere!\" What does she say?",
+        "questionFr": "Rasmata montre un tissu : « Ges ! Yaa neere ! » Que dit-elle ?",
+        "correctAnswer": "Look! It is beautiful!",
+        "options": [
+          "Look! It is beautiful!",
+          "Look! It is old!",
+          "Buy it now!",
+          "It is finished!"
+        ],
+        "correctAnswerFr": "Regarde ! C'est beau !",
+        "optionsFr": [
+          "Regarde ! C'est beau !",
+          "Regarde ! C'est vieux !",
+          "Achète-le !",
+          "C'est fini !"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ges! Yaa neere!",
+          "wave": true
+        }
+      },
+      {
+        "id": "mo-k4c2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Headscarf\" in Mooré?",
+        "questionFr": "Comment dit-on « Foulard » en mooré ?",
+        "correctAnswer": "Boabga",
+        "options": [
+          "Boabga",
+          "Yaa neere",
+          "Paalga",
+          "Neoda"
+        ],
+        "explain": "\"Boabga\" = Headscarf.",
+        "explainFr": "« Boabga » = Foulard."
+      },
+      {
+        "id": "mo-k4c2-q15",
+        "type": "type-answer",
+        "question": "Type \"New\" in Mooré",
+        "questionFr": "Écris « Neuf » en mooré",
+        "correctAnswer": "Paalga",
+        "explain": "The dictionary: \"Pagã fida a meng ne fu-paale\" = the woman wears new clothes.",
+        "explainFr": "Le dictionnaire : « Pagã fida a meng ne fu-paale » = la femme porte des habits neufs."
+      },
+      {
+        "id": "mo-k4c2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Look\" in Mooré?",
+        "questionFr": "Comment dit-on « Regarde » en mooré ?",
+        "correctAnswer": "Ges",
+        "options": [
+          "Yaa neere",
+          "Paalga",
+          "Kʋdgo",
+          "Ges"
+        ],
+        "explain": "\"Ges\" = Look.",
+        "explainFr": "« Ges » = Regarde."
+      },
+      {
+        "id": "mo-k4c2-q17",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Rɩk ligdã.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Rɩk ligdã. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "Sold: take the money.",
+        "explainFr": "Vendu : prends l'argent.",
+        "act": {
+          "scene": "cloth",
+          "line": "Rɩk ligdã.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "mo-k4c2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Old\" in Mooré?",
+        "questionFr": "Comment dit-on « Vieux » en mooré ?",
+        "correctAnswer": "Kʋdgo",
+        "options": [
+          "Kʋdgo",
+          "Paalga",
+          "Yaa neere",
+          "Boabga"
+        ],
+        "explain": "\"Kʋdgo\" = Old.",
+        "explainFr": "« Kʋdgo » = Vieux."
+      },
+      {
+        "id": "mo-k4c2-q19",
+        "type": "type-answer",
+        "question": "Type \"Old\" in Mooré",
+        "questionFr": "Écris « Vieux » en mooré",
+        "correctAnswer": "Kʋdgo",
+        "explain": "\"Kʋdgo\" = Old.",
+        "explainFr": "« Kʋdgo » = Vieux."
+      },
+      {
+        "id": "mo-k4c2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is beautiful\" in Mooré?",
+        "questionFr": "Comment dit-on « C'est beau » en mooré ?",
+        "correctAnswer": "Yaa neere",
+        "options": [
+          "Neoda",
+          "Yaa neere",
+          "Ges",
+          "Boabga"
+        ],
+        "explain": "\"Yaa neere\" = It is beautiful.",
+        "explainFr": "« Yaa neere » = C'est beau."
+      }
+    ]
+  },
+  {
+    "id": "mo-k4c-3",
+    "stageId": "moore-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Tʋʋlga, maasa: hot and cool",
+    "titleFr": "Tʋʋlga, maasa : chaud et frais",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k4c3-q1",
+        "type": "multiple-choice",
+        "question": "Noaga tastes the food too fast: \"Yaa tʋʋlga!\" What happened?",
+        "questionFr": "Noaga goûte le repas trop vite : « Yaa tʋʋlga ! » Que se passe-t-il ?",
+        "correctAnswer": "It is hot",
+        "options": [
+          "It is hot",
+          "It is cold",
+          "It is old",
+          "It is finished"
+        ],
+        "correctAnswerFr": "C'est chaud",
+        "optionsFr": [
+          "C'est chaud",
+          "C'est froid",
+          "C'est vieux",
+          "C'est fini"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Yaa tʋʋlga!"
+        }
+      },
+      {
+        "id": "mo-k4c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Yaa tʋʋlga\" mean?",
+        "questionFr": "Que veut dire « Yaa tʋʋlga » ?",
+        "correctAnswer": "It is hot",
+        "options": [
+          "It is hot",
+          "Sauce, soup",
+          "Meat",
+          "Hot weather, hot season"
+        ],
+        "correctAnswerFr": "C'est chaud",
+        "optionsFr": [
+          "C'est chaud",
+          "Sauce",
+          "Viande",
+          "La chaleur, saison chaude"
+        ],
+        "explain": "The dictionary: \"Roogẽ wã yaa tʋʋlg\" = it is hot in the room; \"Koomã tʋʋla wʋsgo\" = the water is very hot.",
+        "explainFr": "Le dictionnaire : « Roogẽ wã yaa tʋʋlg » = il fait chaud dans la case."
+      },
+      {
+        "id": "mo-k4c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Maasa\" mean?",
+        "questionFr": "Que veut dire « Maasa » ?",
+        "correctAnswer": "Cool, cold",
+        "options": [
+          "Hot weather, hot season",
+          "Cold water",
+          "Cool, cold",
+          "Sauce, soup"
+        ],
+        "correctAnswerFr": "Frais, froid",
+        "optionsFr": [
+          "La chaleur, saison chaude",
+          "Eau fraîche",
+          "Frais, froid",
+          "Sauce"
+        ],
+        "explain": "The dictionary: \"Koomã maasa wʋsgo\" = the water is very cool.",
+        "explainFr": "Le dictionnaire : « Koomã maasa wʋsgo » = l'eau est très fraîche."
+      },
+      {
+        "id": "mo-k4c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Zẽedo\" mean?",
+        "questionFr": "Que veut dire « Zẽedo » ?",
+        "correctAnswer": "Sauce, soup",
+        "options": [
+          "Meat",
+          "Hot weather, hot season",
+          "Sauce, soup",
+          "Cool, cold"
+        ],
+        "correctAnswerFr": "Sauce",
+        "optionsFr": [
+          "Viande",
+          "La chaleur, saison chaude",
+          "Sauce",
+          "Frais, froid"
+        ],
+        "explain": "\"Zẽedo\" = Sauce, soup.",
+        "explainFr": "« Zẽedo » = Sauce."
+      },
+      {
+        "id": "mo-k4c3-q5",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Zẽedã maasame. Wa ne raado.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Zẽedã maasame. Wa ne raado. »",
+        "correctAnswer": "Bring the firewood",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte le bois",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "The sauce has gone cold (\"maasame\"): bring firewood to warm it.",
+        "explainFr": "La sauce a refroidi (« maasame ») : apporte du bois pour la réchauffer.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Zẽedã maasame. Wa ne raado.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k4c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Nemdo\" mean?",
+        "questionFr": "Que veut dire « Nemdo » ?",
+        "correctAnswer": "Meat",
+        "options": [
+          "Meat",
+          "Cool, cold",
+          "Hot weather, hot season",
+          "Sauce, soup"
+        ],
+        "correctAnswerFr": "Viande",
+        "optionsFr": [
+          "Viande",
+          "Frais, froid",
+          "La chaleur, saison chaude",
+          "Sauce"
+        ],
+        "explain": "\"Nemdo\" = Meat.",
+        "explainFr": "« Nemdo » = Viande."
+      },
+      {
+        "id": "mo-k4c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ko-maasga\" mean?",
+        "questionFr": "Que veut dire « Ko-maasga » ?",
+        "correctAnswer": "Cold water",
+        "options": [
+          "Cool, cold",
+          "It is hot",
+          "Meat",
+          "Cold water"
+        ],
+        "correctAnswerFr": "Eau fraîche",
+        "optionsFr": [
+          "Frais, froid",
+          "C'est chaud",
+          "Viande",
+          "Eau fraîche"
+        ],
+        "explain": "\"Ko-maasga\" = Cold water.",
+        "explainFr": "« Ko-maasga » = Eau fraîche."
+      },
+      {
+        "id": "mo-k4c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Tʋʋlgo\" mean?",
+        "questionFr": "Que veut dire « Tʋʋlgo » ?",
+        "correctAnswer": "Hot weather, hot season",
+        "options": [
+          "Sauce, soup",
+          "It is hot",
+          "Cold water",
+          "Hot weather, hot season"
+        ],
+        "correctAnswerFr": "La chaleur, saison chaude",
+        "optionsFr": [
+          "Sauce",
+          "C'est chaud",
+          "Eau fraîche",
+          "La chaleur, saison chaude"
+        ],
+        "explain": "\"Tʋʋlgo\" = Hot weather, hot season.",
+        "explainFr": "« Tʋʋlgo » = La chaleur, saison chaude."
+      },
+      {
+        "id": "mo-k4c3-q9",
+        "type": "multiple-choice",
+        "question": "A hot day. What do you ask for?",
+        "questionFr": "Une journée chaude. Que demandes-tu ?",
+        "correctAnswer": "Ko-maasga",
+        "options": [
+          "Ko-maasga",
+          "Zẽedo",
+          "Raado",
+          "Peende"
+        ]
+      },
+      {
+        "id": "mo-k4c3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Meat\" in Mooré?",
+        "questionFr": "Comment dit-on « Viande » en mooré ?",
+        "correctAnswer": "Nemdo",
+        "options": [
+          "Yaa tʋʋlga",
+          "Tʋʋlgo",
+          "Nemdo",
+          "Ko-maasga"
+        ],
+        "explain": "\"Nemdo\" = Meat.",
+        "explainFr": "« Nemdo » = Viande."
+      },
+      {
+        "id": "mo-k4c3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is hot\" in Mooré?",
+        "questionFr": "Comment dit-on « C'est chaud » en mooré ?",
+        "correctAnswer": "Yaa tʋʋlga",
+        "options": [
+          "Yaa tʋʋlga",
+          "Maasa",
+          "Tʋʋlgo",
+          "Zẽedo"
+        ],
+        "explain": "The dictionary: \"Roogẽ wã yaa tʋʋlg\" = it is hot in the room; \"Koomã tʋʋla wʋsgo\" = the water is very hot.",
+        "explainFr": "Le dictionnaire : « Roogẽ wã yaa tʋʋlg » = il fait chaud dans la case."
+      },
+      {
+        "id": "mo-k4c3-q12",
+        "type": "type-answer",
+        "question": "Type \"It is hot\" in Mooré",
+        "questionFr": "Écris « C'est chaud » en mooré",
+        "correctAnswer": "Yaa tʋʋlga",
+        "explain": "The dictionary: \"Roogẽ wã yaa tʋʋlg\" = it is hot in the room; \"Koomã tʋʋla wʋsgo\" = the water is very hot.",
+        "explainFr": "Le dictionnaire : « Roogẽ wã yaa tʋʋlg » = il fait chaud dans la case."
+      },
+      {
+        "id": "mo-k4c3-q13",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Wa ne sagbã ne nemdã.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Wa ne sagbã ne nemdã. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "Bring the tô (sagbo) and the meat.",
+        "explainFr": "Apporte le tô (sagbo) et la viande.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Wa ne sagbã ne nemdã.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k4c3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hot weather, hot season\" in Mooré?",
+        "questionFr": "Comment dit-on « La chaleur, saison chaude » en mooré ?",
+        "correctAnswer": "Tʋʋlgo",
+        "options": [
+          "Yaa tʋʋlga",
+          "Tʋʋlgo",
+          "Zẽedo",
+          "Maasa"
+        ],
+        "explain": "\"Tʋʋlgo\" = Hot weather, hot season.",
+        "explainFr": "« Tʋʋlgo » = La chaleur, saison chaude."
+      },
+      {
+        "id": "mo-k4c3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cool, cold\" in Mooré?",
+        "questionFr": "Comment dit-on « Frais, froid » en mooré ?",
+        "correctAnswer": "Maasa",
+        "options": [
+          "Zẽedo",
+          "Ko-maasga",
+          "Yaa tʋʋlga",
+          "Maasa"
+        ],
+        "explain": "The dictionary: \"Koomã maasa wʋsgo\" = the water is very cool.",
+        "explainFr": "Le dictionnaire : « Koomã maasa wʋsgo » = l'eau est très fraîche."
+      },
+      {
+        "id": "mo-k4c3-q16",
+        "type": "type-answer",
+        "question": "Type \"Cool, cold\" in Mooré",
+        "questionFr": "Écris « Frais, froid » en mooré",
+        "correctAnswer": "Maasa",
+        "explain": "The dictionary: \"Koomã maasa wʋsgo\" = the water is very cool.",
+        "explainFr": "Le dictionnaire : « Koomã maasa wʋsgo » = l'eau est très fraîche."
+      },
+      {
+        "id": "mo-k4c3-q17",
+        "type": "type-answer",
+        "question": "Say \"cool, cold\".",
+        "questionFr": "Dis « frais, froid ».",
+        "correctAnswer": "Maasa"
+      },
+      {
+        "id": "mo-k4c3-q18",
+        "type": "type-answer",
+        "question": "Type \"Sauce, soup\" in Mooré",
+        "questionFr": "Écris « Sauce » en mooré",
+        "correctAnswer": "Zẽedo",
+        "explain": "\"Zẽedo\" = Sauce, soup.",
+        "explainFr": "« Zẽedo » = Sauce."
+      },
+      {
+        "id": "mo-k4c3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cold water\" in Mooré?",
+        "questionFr": "Comment dit-on « Eau fraîche » en mooré ?",
+        "correctAnswer": "Ko-maasga",
+        "options": [
+          "Ko-maasga",
+          "Nemdo",
+          "Maasa",
+          "Zẽedo"
+        ],
+        "explain": "\"Ko-maasga\" = Cold water.",
+        "explainFr": "« Ko-maasga » = Eau fraîche."
+      },
+      {
+        "id": "mo-k4c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sauce, soup\" in Mooré?",
+        "questionFr": "Comment dit-on « Sauce » en mooré ?",
+        "correctAnswer": "Zẽedo",
+        "options": [
+          "Nemdo",
+          "Maasa",
+          "Zẽedo",
+          "Yaa tʋʋlga"
+        ],
+        "explain": "\"Zẽedo\" = Sauce, soup.",
+        "explainFr": "« Zẽedo » = Sauce."
+      }
+    ]
+  },
+  {
+    "id": "mo-k4c-4",
+    "stageId": "moore-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "A ka zug ye: dear, cheap, heavy, light",
+    "titleFr": "A ka zug ye : cher, bon marché, lourd, léger",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k4c4-q1",
+        "type": "multiple-choice",
+        "question": "The cloth is 10,000 francs. Rasmata gasps: \"A ka zug ye!\" What does she mean?",
+        "questionFr": "Le tissu coûte 10 000 francs. Rasmata s'exclame : « A ka zug ye ! » Que veut-elle dire ?",
+        "correctAnswer": "It is expensive",
+        "options": [
+          "It is expensive",
+          "It is cheap",
+          "It is heavy",
+          "It is beautiful"
+        ],
+        "correctAnswerFr": "C'est cher",
+        "optionsFr": [
+          "C'est cher",
+          "C'est bon marché",
+          "C'est lourd",
+          "C'est beau"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "A ka zug ye!"
+        }
+      },
+      {
+        "id": "mo-k4c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"A ka zug ye\" mean?",
+        "questionFr": "Que veut dire « A ka zug ye » ?",
+        "correctAnswer": "It is expensive",
+        "options": [
+          "Heavy",
+          "Light, thin",
+          "Bargain",
+          "It is expensive"
+        ],
+        "correctAnswerFr": "C'est cher",
+        "optionsFr": [
+          "Lourd",
+          "Léger, mince",
+          "Marchander",
+          "C'est cher"
+        ],
+        "explain": "Word for word \"it is not cheap\": the dictionary's \"Ad fo nemdã ka zug rũndã ye\" = your meat is expensive today.",
+        "explainFr": "Mot à mot « ce n'est pas bon marché » : le dictionnaire, « Ad fo nemdã ka zug rũndã ye » = ta viande est chère aujourd'hui."
+      },
+      {
+        "id": "mo-k4c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"A bee zugu\" mean?",
+        "questionFr": "Que veut dire « A bee zugu » ?",
+        "correctAnswer": "It is cheap",
+        "options": [
+          "It is cheap",
+          "Bargain",
+          "Can you lower the price?",
+          "Heavy"
+        ],
+        "correctAnswerFr": "C'est bon marché",
+        "optionsFr": [
+          "C'est bon marché",
+          "Marchander",
+          "Pouvez-vous baisser le prix ?",
+          "Lourd"
+        ],
+        "explain": "\"A bee zugu\" = It is cheap.",
+        "explainFr": "« A bee zugu » = C'est bon marché."
+      },
+      {
+        "id": "mo-k4c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Y tõe n booga ligdã?\" mean?",
+        "questionFr": "Que veut dire « Y tõe n booga ligdã? » ?",
+        "correctAnswer": "Can you lower the price?",
+        "options": [
+          "It is cheap",
+          "Bargain",
+          "Heavy",
+          "Can you lower the price?"
+        ],
+        "correctAnswerFr": "Pouvez-vous baisser le prix ?",
+        "optionsFr": [
+          "C'est bon marché",
+          "Marchander",
+          "Lourd",
+          "Pouvez-vous baisser le prix ?"
+        ],
+        "explain": "From the dictionary: \"Yãmb tõe n booga weefã ligdi?\" = can you lower the price of the bicycle?",
+        "explainFr": "Du dictionnaire : « Yãmb tõe n booga weefã ligdi ? » = pouvez-vous baisser le prix du vélo ?"
+      },
+      {
+        "id": "mo-k4c4-q5",
+        "type": "multiple-choice",
+        "question": "Rasmata wants a lower price. What does she say?",
+        "questionFr": "Rasmata veut un prix plus bas. Que dit-elle ?",
+        "correctAnswer": "Y tõe n booga ligdã?",
+        "options": [
+          "Y tõe n booga ligdã?",
+          "A bee zugu",
+          "Kõ-m ligd-bãoonego",
+          "Yaa neere"
+        ]
+      },
+      {
+        "id": "mo-k4c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Zɩʋsgo\" mean?",
+        "questionFr": "Que veut dire « Zɩʋsgo » ?",
+        "correctAnswer": "Heavy",
+        "options": [
+          "Heavy",
+          "It is expensive",
+          "It is cheap",
+          "Light, thin"
+        ],
+        "correctAnswerFr": "Lourd",
+        "optionsFr": [
+          "Lourd",
+          "C'est cher",
+          "C'est bon marché",
+          "Léger, mince"
+        ],
+        "explain": "\"Zɩʋsgo\" = Heavy.",
+        "explainFr": "« Zɩʋsgo » = Lourd."
+      },
+      {
+        "id": "mo-k4c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Faaga\" mean?",
+        "questionFr": "Que veut dire « Faaga » ?",
+        "correctAnswer": "Light, thin",
+        "options": [
+          "Heavy",
+          "Light, thin",
+          "Can you lower the price?",
+          "It is expensive"
+        ],
+        "correctAnswerFr": "Léger, mince",
+        "optionsFr": [
+          "Lourd",
+          "Léger, mince",
+          "Pouvez-vous baisser le prix ?",
+          "C'est cher"
+        ],
+        "explain": "The dictionary: \"Fuugã yaa faaga\" = the cloth is light.",
+        "explainFr": "Le dictionnaire : « Fuugã yaa faaga » = l'habit est léger."
+      },
+      {
+        "id": "mo-k4c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Barse\" mean?",
+        "questionFr": "Que veut dire « Barse » ?",
+        "correctAnswer": "Bargain",
+        "options": [
+          "It is cheap",
+          "Bargain",
+          "Light, thin",
+          "Can you lower the price?"
+        ],
+        "correctAnswerFr": "Marchander",
+        "optionsFr": [
+          "C'est bon marché",
+          "Marchander",
+          "Léger, mince",
+          "Pouvez-vous baisser le prix ?"
+        ],
+        "explain": "\"Barse\" = Bargain.",
+        "explainFr": "« Barse » = Marchander."
+      },
+      {
+        "id": "mo-k4c4-q9",
+        "type": "multiple-choice",
+        "question": "Noaga lifts the sack of rice: \"A yaa zɩʋsgo!\" How is it?",
+        "questionFr": "Noaga soulève le sac de riz : « A yaa zɩʋsgo ! » Comment est-il ?",
+        "correctAnswer": "Heavy",
+        "options": [
+          "Heavy",
+          "Light",
+          "Cheap",
+          "Cold"
+        ],
+        "correctAnswerFr": "Lourd",
+        "optionsFr": [
+          "Lourd",
+          "Léger",
+          "Bon marché",
+          "Froid"
+        ]
+      },
+      {
+        "id": "mo-k4c4-q10",
+        "type": "type-answer",
+        "question": "Type \"Light, thin\" in Mooré",
+        "questionFr": "Écris « Léger, mince » en mooré",
+        "correctAnswer": "Faaga",
+        "explain": "The dictionary: \"Fuugã yaa faaga\" = the cloth is light.",
+        "explainFr": "Le dictionnaire : « Fuugã yaa faaga » = l'habit est léger."
+      },
+      {
+        "id": "mo-k4c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is expensive\" in Mooré?",
+        "questionFr": "Comment dit-on « C'est cher » en mooré ?",
+        "correctAnswer": "A ka zug ye",
+        "options": [
+          "A ka zug ye",
+          "Barse",
+          "Y tõe n booga ligdã?",
+          "Faaga"
+        ],
+        "explain": "Word for word \"it is not cheap\": the dictionary's \"Ad fo nemdã ka zug rũndã ye\" = your meat is expensive today.",
+        "explainFr": "Mot à mot « ce n'est pas bon marché » : le dictionnaire, « Ad fo nemdã ka zug rũndã ye » = ta viande est chère aujourd'hui."
+      },
+      {
+        "id": "mo-k4c4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Heavy\" in Mooré?",
+        "questionFr": "Comment dit-on « Lourd » en mooré ?",
+        "correctAnswer": "Zɩʋsgo",
+        "options": [
+          "Zɩʋsgo",
+          "Y tõe n booga ligdã?",
+          "A ka zug ye",
+          "Barse"
+        ],
+        "explain": "\"Zɩʋsgo\" = Heavy.",
+        "explainFr": "« Zɩʋsgo » = Lourd."
+      },
+      {
+        "id": "mo-k4c4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Yaaba Kulga asks: \"A bee zugu! Kõ-m peendã.\"",
+        "questionFr": "Fais ce que demande Yaaba Kulga : « A bee zugu! Kõ-m peendã. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales"
+        ],
+        "explain": "A cheap price: he buys the cloth.",
+        "explainFr": "Un bon prix : il achète le tissu.",
+        "act": {
+          "scene": "cloth",
+          "line": "A bee zugu! Kõ-m peendã.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "mo-k4c4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Light, thin\" in Mooré?",
+        "questionFr": "Comment dit-on « Léger, mince » en mooré ?",
+        "correctAnswer": "Faaga",
+        "options": [
+          "Barse",
+          "Y tõe n booga ligdã?",
+          "A bee zugu",
+          "Faaga"
+        ],
+        "explain": "The dictionary: \"Fuugã yaa faaga\" = the cloth is light.",
+        "explainFr": "Le dictionnaire : « Fuugã yaa faaga » = l'habit est léger."
+      },
+      {
+        "id": "mo-k4c4-q15",
+        "type": "type-answer",
+        "question": "Type \"It is cheap\" in Mooré",
+        "questionFr": "Écris « C'est bon marché » en mooré",
+        "correctAnswer": "A bee zugu",
+        "explain": "\"A bee zugu\" = It is cheap.",
+        "explainFr": "« A bee zugu » = C'est bon marché."
+      },
+      {
+        "id": "mo-k4c4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is cheap\" in Mooré?",
+        "questionFr": "Comment dit-on « C'est bon marché » en mooré ?",
+        "correctAnswer": "A bee zugu",
+        "options": [
+          "Y tõe n booga ligdã?",
+          "A ka zug ye",
+          "Zɩʋsgo",
+          "A bee zugu"
+        ],
+        "explain": "\"A bee zugu\" = It is cheap.",
+        "explainFr": "« A bee zugu » = C'est bon marché."
+      },
+      {
+        "id": "mo-k4c4-q17",
+        "type": "multiple-choice",
+        "question": "A feather is … ?",
+        "questionFr": "Une plume est … ?",
+        "correctAnswer": "Faaga",
+        "options": [
+          "Faaga",
+          "Zɩʋsgo",
+          "A ka zug ye",
+          "Yaa tʋʋlga"
+        ]
+      },
+      {
+        "id": "mo-k4c4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bargain\" in Mooré?",
+        "questionFr": "Comment dit-on « Marchander » en mooré ?",
+        "correctAnswer": "Barse",
+        "options": [
+          "A ka zug ye",
+          "Zɩʋsgo",
+          "Faaga",
+          "Barse"
+        ],
+        "explain": "\"Barse\" = Bargain.",
+        "explainFr": "« Barse » = Marchander."
+      },
+      {
+        "id": "mo-k4c4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Can you lower the price?\" in Mooré?",
+        "questionFr": "Comment dit-on « Pouvez-vous baisser le prix ? » en mooré ?",
+        "correctAnswer": "Y tõe n booga ligdã?",
+        "options": [
+          "Y tõe n booga ligdã?",
+          "Faaga",
+          "A ka zug ye",
+          "A bee zugu"
+        ],
+        "explain": "From the dictionary: \"Yãmb tõe n booga weefã ligdi?\" = can you lower the price of the bicycle?",
+        "explainFr": "Du dictionnaire : « Yãmb tõe n booga weefã ligdi ? » = pouvez-vous baisser le prix du vélo ?"
+      },
+      {
+        "id": "mo-k4c4-q20",
+        "type": "type-answer",
+        "question": "Type \"Heavy\" in Mooré",
+        "questionFr": "Écris « Lourd » en mooré",
+        "correctAnswer": "Zɩʋsgo",
+        "explain": "\"Zɩʋsgo\" = Heavy.",
+        "explainFr": "« Zɩʋsgo » = Lourd."
+      }
+    ]
+  },
+  {
+    "id": "mo-k4c-5",
+    "stageId": "moore-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the describing chest",
+    "titleFr": "Révision : le coffre des descriptions",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k4c5-q1",
+        "type": "type-answer",
+        "question": "Type \"New\" in Mooré",
+        "questionFr": "Écris « Neuf » en mooré",
+        "correctAnswer": "Paalga",
+        "explain": "The dictionary: \"Pagã fida a meng ne fu-paale\" = the woman wears new clothes.",
+        "explainFr": "Le dictionnaire : « Pagã fida a meng ne fu-paale » = la femme porte des habits neufs."
+      },
+      {
+        "id": "mo-k4c5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Light, thin\" in Mooré?",
+        "questionFr": "Comment dit-on « Léger, mince » en mooré ?",
+        "correctAnswer": "Faaga",
+        "options": [
+          "Barse",
+          "Y tõe n booga ligdã?",
+          "A bee zugu",
+          "Faaga"
+        ],
+        "explain": "The dictionary: \"Fuugã yaa faaga\" = the cloth is light.",
+        "explainFr": "Le dictionnaire : « Fuugã yaa faaga » = l'habit est léger."
+      },
+      {
+        "id": "mo-k4c5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Small, a little\" in Mooré?",
+        "questionFr": "Comment dit-on « Petit, un peu » en mooré ?",
+        "correctAnswer": "Bilfu",
+        "options": [
+          "Fu-yergo",
+          "Futu",
+          "Bilfu",
+          "Bedre"
+        ],
+        "explain": "\"Bilfu\" = Small, a little.",
+        "explainFr": "« Bilfu » = Petit, un peu."
+      },
+      {
+        "id": "mo-k4c5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Paalga\" mean?",
+        "questionFr": "Que veut dire « Paalga » ?",
+        "correctAnswer": "New",
+        "options": [
+          "Headscarf",
+          "It is beautiful",
+          "Shoes",
+          "New"
+        ],
+        "correctAnswerFr": "Neuf",
+        "optionsFr": [
+          "Foulard",
+          "C'est beau",
+          "Chaussures",
+          "Neuf"
+        ],
+        "explain": "The dictionary: \"Pagã fida a meng ne fu-paale\" = the woman wears new clothes.",
+        "explainFr": "Le dictionnaire : « Pagã fida a meng ne fu-paale » = la femme porte des habits neufs."
+      },
+      {
+        "id": "mo-k4c5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Clothes\" in Mooré?",
+        "questionFr": "Comment dit-on « Vêtements » en mooré ?",
+        "correctAnswer": "Futu",
+        "options": [
+          "Peende",
+          "Pugla",
+          "Bilfu",
+          "Futu"
+        ],
+        "explain": "\"Futu\" = Clothes.",
+        "explainFr": "« Futu » = Vêtements."
+      },
+      {
+        "id": "mo-k4c5-q6",
+        "type": "type-answer",
+        "question": "Type \"Old\" in Mooré",
+        "questionFr": "Écris « Vieux » en mooré",
+        "correctAnswer": "Kʋdgo",
+        "explain": "\"Kʋdgo\" = Old.",
+        "explainFr": "« Kʋdgo » = Vieux."
+      },
+      {
+        "id": "mo-k4c5-q7",
+        "type": "multiple-choice",
+        "question": "Do what Yaaba Kulga asks: \"Kõ-m boabgã.\"",
+        "questionFr": "Fais ce que demande Yaaba Kulga : « Kõ-m boabgã. »",
+        "correctAnswer": "Give the head-tie",
+        "options": [
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals",
+          "Give the head-tie"
+        ],
+        "correctAnswerFr": "Donne le foulard",
+        "optionsFr": [
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le foulard"
+        ],
+        "explain": "\"Boabga\" = headscarf.",
+        "explainFr": "« Boabga » = foulard.",
+        "act": {
+          "scene": "cloth",
+          "line": "Kõ-m boabgã.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "mo-k4c5-q8",
+        "type": "type-answer",
+        "question": "Type \"Cool, cold\" in Mooré",
+        "questionFr": "Écris « Frais, froid » en mooré",
+        "correctAnswer": "Maasa",
+        "explain": "The dictionary: \"Koomã maasa wʋsgo\" = the water is very cool.",
+        "explainFr": "Le dictionnaire : « Koomã maasa wʋsgo » = l'eau est très fraîche."
+      },
+      {
+        "id": "mo-k4c5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ko-maasga\" mean?",
+        "questionFr": "Que veut dire « Ko-maasga » ?",
+        "correctAnswer": "Cold water",
+        "options": [
+          "Cool, cold",
+          "It is hot",
+          "Meat",
+          "Cold water"
+        ],
+        "correctAnswerFr": "Eau fraîche",
+        "optionsFr": [
+          "Frais, froid",
+          "C'est chaud",
+          "Viande",
+          "Eau fraîche"
+        ],
+        "explain": "\"Ko-maasga\" = Cold water.",
+        "explainFr": "« Ko-maasga » = Eau fraîche."
+      },
+      {
+        "id": "mo-k4c5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Futu\" mean?",
+        "questionFr": "Que veut dire « Futu » ?",
+        "correctAnswer": "Clothes",
+        "options": [
+          "Clothes",
+          "Big",
+          "Cloth, woven strip",
+          "Cap, hat"
+        ],
+        "correctAnswerFr": "Vêtements",
+        "optionsFr": [
+          "Vêtements",
+          "Grand",
+          "Tissu, bande tissée",
+          "Bonnet, chapeau"
+        ],
+        "explain": "\"Futu\" = Clothes.",
+        "explainFr": "« Futu » = Vêtements."
+      },
+      {
+        "id": "mo-k4c5-q11",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Wa ne sagbã ne nemdã.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Wa ne sagbã ne nemdã. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "Bring the tô (sagbo) and the meat.",
+        "explainFr": "Apporte le tô (sagbo) et la viande.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Wa ne sagbã ne nemdã.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k4c5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is beautiful\" in Mooré?",
+        "questionFr": "Comment dit-on « C'est beau » en mooré ?",
+        "correctAnswer": "Yaa neere",
+        "options": [
+          "Neoda",
+          "Yaa neere",
+          "Ges",
+          "Boabga"
+        ],
+        "explain": "\"Yaa neere\" = It is beautiful.",
+        "explainFr": "« Yaa neere » = C'est beau."
+      },
+      {
+        "id": "mo-k4c5-q13",
+        "type": "multiple-choice",
+        "question": "Do what Noaga asks: \"Mam data pugl bilfu.\"",
+        "questionFr": "Fais ce que demande Noaga : « Mam data pugl bilfu. »",
+        "correctAnswer": "Give the cap",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals"
+        ],
+        "correctAnswerFr": "Donne le bonnet",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales"
+        ],
+        "explain": "\"Pugla\" = cap, \"bilfu\" = small.",
+        "explainFr": "« Pugla » = bonnet, « bilfu » = petit.",
+        "act": {
+          "scene": "cloth",
+          "line": "Mam data pugl bilfu.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "mo-k4c5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is cheap\" in Mooré?",
+        "questionFr": "Comment dit-on « C'est bon marché » en mooré ?",
+        "correctAnswer": "A bee zugu",
+        "options": [
+          "Y tõe n booga ligdã?",
+          "A ka zug ye",
+          "Zɩʋsgo",
+          "A bee zugu"
+        ],
+        "explain": "\"A bee zugu\" = It is cheap.",
+        "explainFr": "« A bee zugu » = C'est bon marché."
+      },
+      {
+        "id": "mo-k4c5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hot weather, hot season\" in Mooré?",
+        "questionFr": "Comment dit-on « La chaleur, saison chaude » en mooré ?",
+        "correctAnswer": "Tʋʋlgo",
+        "options": [
+          "Yaa tʋʋlga",
+          "Tʋʋlgo",
+          "Zẽedo",
+          "Maasa"
+        ],
+        "explain": "\"Tʋʋlgo\" = Hot weather, hot season.",
+        "explainFr": "« Tʋʋlgo » = La chaleur, saison chaude."
+      },
+      {
+        "id": "mo-k4c5-q16",
+        "type": "type-answer",
+        "question": "Type \"It is hot\" in Mooré",
+        "questionFr": "Écris « C'est chaud » en mooré",
+        "correctAnswer": "Yaa tʋʋlga",
+        "explain": "The dictionary: \"Roogẽ wã yaa tʋʋlg\" = it is hot in the room; \"Koomã tʋʋla wʋsgo\" = the water is very hot.",
+        "explainFr": "Le dictionnaire : « Roogẽ wã yaa tʋʋlg » = il fait chaud dans la case."
+      },
+      {
+        "id": "mo-k4c5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Heavy\" in Mooré?",
+        "questionFr": "Comment dit-on « Lourd » en mooré ?",
+        "correctAnswer": "Zɩʋsgo",
+        "options": [
+          "Zɩʋsgo",
+          "Y tõe n booga ligdã?",
+          "A ka zug ye",
+          "Barse"
+        ],
+        "explain": "\"Zɩʋsgo\" = Heavy.",
+        "explainFr": "« Zɩʋsgo » = Lourd."
+      },
+      {
+        "id": "mo-k4c5-q18",
+        "type": "multiple-choice",
+        "question": "Rasmata's cloth is very big. Which word fits?",
+        "questionFr": "Le tissu de Rasmata est très grand. Quel mot convient ?",
+        "correctAnswer": "Bedre",
+        "options": [
+          "Bedre",
+          "Bilfu",
+          "A saa",
+          "A ka be ye"
+        ]
+      },
+      {
+        "id": "mo-k4c5-q19",
+        "type": "multiple-choice",
+        "question": "Do what Yaaba Kulga asks: \"A bee zugu! Kõ-m peendã.\"",
+        "questionFr": "Fais ce que demande Yaaba Kulga : « A bee zugu! Kõ-m peendã. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales"
+        ],
+        "explain": "A cheap price: he buys the cloth.",
+        "explainFr": "Un bon prix : il achète le tissu.",
+        "act": {
+          "scene": "cloth",
+          "line": "A bee zugu! Kõ-m peendã.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "mo-k4c5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"A bee zugu\" mean?",
+        "questionFr": "Que veut dire « A bee zugu » ?",
+        "correctAnswer": "It is cheap",
+        "options": [
+          "It is cheap",
+          "Bargain",
+          "Can you lower the price?",
+          "Heavy"
+        ],
+        "correctAnswerFr": "C'est bon marché",
+        "optionsFr": [
+          "C'est bon marché",
+          "Marchander",
+          "Pouvez-vous baisser le prix ?",
+          "Lourd"
+        ],
+        "explain": "\"A bee zugu\" = It is cheap.",
+        "explainFr": "« A bee zugu » = C'est bon marché."
+      }
+    ]
+  },
+  {
+    "id": "mo-k4c-6",
+    "stageId": "moore-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Shopping at the cloth stall",
+    "titleFr": "Les courses au stand de tissus",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k4c6-q1",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Kõ-m peendã, a yaa bedre.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Kõ-m peendã, a yaa bedre. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "The big cloth.",
+        "explainFr": "Le grand tissu.",
+        "act": {
+          "scene": "cloth",
+          "line": "Kõ-m peendã, a yaa bedre.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k4c6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"A bee zugu\" mean?",
+        "questionFr": "Que veut dire « A bee zugu » ?",
+        "correctAnswer": "It is cheap",
+        "options": [
+          "It is cheap",
+          "Bargain",
+          "Can you lower the price?",
+          "Heavy"
+        ],
+        "correctAnswerFr": "C'est bon marché",
+        "optionsFr": [
+          "C'est bon marché",
+          "Marchander",
+          "Pouvez-vous baisser le prix ?",
+          "Lourd"
+        ],
+        "explain": "\"A bee zugu\" = It is cheap.",
+        "explainFr": "« A bee zugu » = C'est bon marché."
+      },
+      {
+        "id": "mo-k4c6-q3",
+        "type": "multiple-choice",
+        "question": "Rasmata's cloth is very big. Which word fits?",
+        "questionFr": "Le tissu de Rasmata est très grand. Quel mot convient ?",
+        "correctAnswer": "Bedre",
+        "options": [
+          "Bedre",
+          "Bilfu",
+          "A saa",
+          "A ka be ye"
+        ]
+      },
+      {
+        "id": "mo-k4c6-q4",
+        "type": "multiple-choice",
+        "question": "Rasmata: \"A ka zug ye. Y tõe n booga ligdã?\" What is she doing?",
+        "questionFr": "Rasmata : « A ka zug ye. Y tõe n booga ligdã ? » Que fait-elle ?",
+        "correctAnswer": "Bargaining",
+        "options": [
+          "Bargaining",
+          "Singing",
+          "Cooking",
+          "Sleeping"
+        ],
+        "correctAnswerFr": "Elle marchande",
+        "optionsFr": [
+          "Elle marchande",
+          "Elle chante",
+          "Elle cuisine",
+          "Elle dort"
+        ]
+      },
+      {
+        "id": "mo-k4c6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hot weather, hot season\" in Mooré?",
+        "questionFr": "Comment dit-on « La chaleur, saison chaude » en mooré ?",
+        "correctAnswer": "Tʋʋlgo",
+        "options": [
+          "Yaa tʋʋlga",
+          "Tʋʋlgo",
+          "Zẽedo",
+          "Maasa"
+        ],
+        "explain": "\"Tʋʋlgo\" = Hot weather, hot season.",
+        "explainFr": "« Tʋʋlgo » = La chaleur, saison chaude."
+      },
+      {
+        "id": "mo-k4c6-q6",
+        "type": "type-answer",
+        "question": "Type \"Small, a little\" in Mooré",
+        "questionFr": "Écris « Petit, un peu » en mooré",
+        "correctAnswer": "Bilfu",
+        "explain": "\"Bilfu\" = Small, a little.",
+        "explainFr": "« Bilfu » = Petit, un peu."
+      },
+      {
+        "id": "mo-k4c6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Noaga asks: \"Mam data neod-paala.\"",
+        "questionFr": "Fais ce que demande Noaga : « Mam data neod-paala. »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cloth",
+          "Give the sandals",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne les sandales",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "New shoes.",
+        "explainFr": "Des chaussures neuves.",
+        "act": {
+          "scene": "cloth",
+          "line": "Mam data neod-paala.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "mo-k4c6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is hot\" in Mooré?",
+        "questionFr": "Comment dit-on « C'est chaud » en mooré ?",
+        "correctAnswer": "Yaa tʋʋlga",
+        "options": [
+          "Yaa tʋʋlga",
+          "Maasa",
+          "Tʋʋlgo",
+          "Zẽedo"
+        ],
+        "explain": "The dictionary: \"Roogẽ wã yaa tʋʋlg\" = it is hot in the room; \"Koomã tʋʋla wʋsgo\" = the water is very hot.",
+        "explainFr": "Le dictionnaire : « Roogẽ wã yaa tʋʋlg » = il fait chaud dans la case."
+      },
+      {
+        "id": "mo-k4c6-q9",
+        "type": "type-answer",
+        "question": "Type \"It is hot\" in Mooré",
+        "questionFr": "Écris « C'est chaud » en mooré",
+        "correctAnswer": "Yaa tʋʋlga",
+        "explain": "The dictionary: \"Roogẽ wã yaa tʋʋlg\" = it is hot in the room; \"Koomã tʋʋla wʋsgo\" = the water is very hot.",
+        "explainFr": "Le dictionnaire : « Roogẽ wã yaa tʋʋlg » = il fait chaud dans la case."
+      },
+      {
+        "id": "mo-k4c6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Rɩk ligdã.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Rɩk ligdã. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "Take the money.",
+        "explainFr": "Prends l'argent.",
+        "act": {
+          "scene": "cloth",
+          "line": "Rɩk ligdã.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "mo-k4c6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Meat\" in Mooré?",
+        "questionFr": "Comment dit-on « Viande » en mooré ?",
+        "correctAnswer": "Nemdo",
+        "options": [
+          "Yaa tʋʋlga",
+          "Tʋʋlgo",
+          "Nemdo",
+          "Ko-maasga"
+        ],
+        "explain": "\"Nemdo\" = Meat.",
+        "explainFr": "« Nemdo » = Viande."
+      },
+      {
+        "id": "mo-k4c6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Clothes\" in Mooré?",
+        "questionFr": "Comment dit-on « Vêtements » en mooré ?",
+        "correctAnswer": "Futu",
+        "options": [
+          "Peende",
+          "Pugla",
+          "Bilfu",
+          "Futu"
+        ],
+        "explain": "\"Futu\" = Clothes.",
+        "explainFr": "« Futu » = Vêtements."
+      },
+      {
+        "id": "mo-k4c6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Wa ne ko-maasga, rũndã yaa tʋʋlga.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Wa ne ko-maasga, rũndã yaa tʋʋlga. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "A hot day: bring cool water.",
+        "explainFr": "Une journée chaude : apporte de l'eau fraîche.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Wa ne ko-maasga, rũndã yaa tʋʋlga.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k4c6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bargain\" in Mooré?",
+        "questionFr": "Comment dit-on « Marchander » en mooré ?",
+        "correctAnswer": "Barse",
+        "options": [
+          "A ka zug ye",
+          "Zɩʋsgo",
+          "Faaga",
+          "Barse"
+        ],
+        "explain": "\"Barse\" = Bargain.",
+        "explainFr": "« Barse » = Marchander."
+      },
+      {
+        "id": "mo-k4c6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cold water\" in Mooré?",
+        "questionFr": "Comment dit-on « Eau fraîche » en mooré ?",
+        "correctAnswer": "Ko-maasga",
+        "options": [
+          "Ko-maasga",
+          "Nemdo",
+          "Maasa",
+          "Zẽedo"
+        ],
+        "explain": "\"Ko-maasga\" = Cold water.",
+        "explainFr": "« Ko-maasga » = Eau fraîche."
+      },
+      {
+        "id": "mo-k4c6-q16",
+        "type": "multiple-choice",
+        "question": "The sack of rice \"yaa zɩʋsgo\". Who helps Noaga carry it?",
+        "questionFr": "Le sac de riz « yaa zɩʋsgo ». Qui aide Noaga à le porter ?",
+        "correctAnswer": "You",
+        "options": [
+          "You",
+          "Nobody",
+          "The goat",
+          "The wind"
+        ],
+        "correctAnswerFr": "Toi",
+        "optionsFr": [
+          "Toi",
+          "Personne",
+          "La chèvre",
+          "Le vent"
+        ]
+      },
+      {
+        "id": "mo-k4c6-q17",
+        "type": "type-answer",
+        "question": "Type \"Light, thin\" in Mooré",
+        "questionFr": "Écris « Léger, mince » en mooré",
+        "correctAnswer": "Faaga",
+        "explain": "The dictionary: \"Fuugã yaa faaga\" = the cloth is light.",
+        "explainFr": "Le dictionnaire : « Fuugã yaa faaga » = l'habit est léger."
+      },
+      {
+        "id": "mo-k4c6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"A ka zug ye\" mean?",
+        "questionFr": "Que veut dire « A ka zug ye » ?",
+        "correctAnswer": "It is expensive",
+        "options": [
+          "Heavy",
+          "Light, thin",
+          "Bargain",
+          "It is expensive"
+        ],
+        "correctAnswerFr": "C'est cher",
+        "optionsFr": [
+          "Lourd",
+          "Léger, mince",
+          "Marchander",
+          "C'est cher"
+        ],
+        "explain": "Word for word \"it is not cheap\": the dictionary's \"Ad fo nemdã ka zug rũndã ye\" = your meat is expensive today.",
+        "explainFr": "Mot à mot « ce n'est pas bon marché » : le dictionnaire, « Ad fo nemdã ka zug rũndã ye » = ta viande est chère aujourd'hui."
+      },
+      {
+        "id": "mo-k4c6-q19",
+        "type": "type-answer",
+        "question": "Type \"New\" in Mooré",
+        "questionFr": "Écris « Neuf » en mooré",
+        "correctAnswer": "Paalga",
+        "explain": "The dictionary: \"Pagã fida a meng ne fu-paale\" = the woman wears new clothes.",
+        "explainFr": "Le dictionnaire : « Pagã fida a meng ne fu-paale » = la femme porte des habits neufs."
+      },
+      {
+        "id": "mo-k4c6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is cheap\" in Mooré?",
+        "questionFr": "Comment dit-on « C'est bon marché » en mooré ?",
+        "correctAnswer": "A bee zugu",
+        "options": [
+          "Y tõe n booga ligdã?",
+          "A ka zug ye",
+          "Zɩʋsgo",
+          "A bee zugu"
+        ],
+        "explain": "\"A bee zugu\" = It is cheap.",
+        "explainFr": "« A bee zugu » = C'est bon marché."
+      }
+    ]
+  },
+  {
+    "id": "mo-k4c-7",
+    "stageId": "moore-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The describing test",
+    "titleFr": "L'épreuve des descriptions",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k4c7-q1",
+        "type": "multiple-choice",
+        "question": "The describing test. A big, new, beautiful cloth. Which is right?",
+        "questionFr": "L'épreuve des descriptions. Un grand tissu neuf et beau. Lequel est juste ?",
+        "correctAnswer": "Peende bedre, paalga, yaa neere",
+        "options": [
+          "Peende bedre, paalga, yaa neere",
+          "Peende bilfu, kʋdgo",
+          "Peende yaa tʋʋlga",
+          "Peendã saa"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ges peendã!",
+          "wave": true
+        }
+      },
+      {
+        "id": "mo-k4c7-m1",
+        "type": "type-answer",
+        "question": "Type \"Shoes\" in Mooré",
+        "questionFr": "Écris « Chaussures » en mooré",
+        "correctAnswer": "Neoda",
+        "explain": "\"Neoda\" = Shoes.",
+        "explainFr": "« Neoda » = Chaussures."
+      },
+      {
+        "id": "mo-k4c7-m2",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Wa ne ko-maasga, rũndã yaa tʋʋlga.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Wa ne ko-maasga, rũndã yaa tʋʋlga. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "A hot day: bring cool water.",
+        "explainFr": "Une journée chaude : apporte de l'eau fraîche.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Wa ne ko-maasga, rũndã yaa tʋʋlga.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k4c7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shirt\" in Mooré?",
+        "questionFr": "Comment dit-on « Chemise » en mooré ?",
+        "correctAnswer": "Fu-yergo",
+        "options": [
+          "Bedre",
+          "Bilfu",
+          "Peende",
+          "Fu-yergo"
+        ],
+        "explain": "\"Fu-yergo\" = Shirt.",
+        "explainFr": "« Fu-yergo » = Chemise."
+      },
+      {
+        "id": "mo-k4c7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"New\" in Mooré?",
+        "questionFr": "Comment dit-on « Neuf » en mooré ?",
+        "correctAnswer": "Paalga",
+        "options": [
+          "Yaa neere",
+          "Paalga",
+          "Ges",
+          "Neoda"
+        ],
+        "explain": "The dictionary: \"Pagã fida a meng ne fu-paale\" = the woman wears new clothes.",
+        "explainFr": "Le dictionnaire : « Pagã fida a meng ne fu-paale » = la femme porte des habits neufs."
+      },
+      {
+        "id": "mo-k4c7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cap, hat\" in Mooré?",
+        "questionFr": "Comment dit-on « Bonnet, chapeau » en mooré ?",
+        "correctAnswer": "Pugla",
+        "options": [
+          "Pugla",
+          "Bedre",
+          "Peende",
+          "Futu"
+        ],
+        "explain": "\"Pugla\" = Cap, hat.",
+        "explainFr": "« Pugla » = Bonnet, chapeau."
+      },
+      {
+        "id": "mo-k4c7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hot weather, hot season\" in Mooré?",
+        "questionFr": "Comment dit-on « La chaleur, saison chaude » en mooré ?",
+        "correctAnswer": "Tʋʋlgo",
+        "options": [
+          "Yaa tʋʋlga",
+          "Tʋʋlgo",
+          "Zẽedo",
+          "Maasa"
+        ],
+        "explain": "\"Tʋʋlgo\" = Hot weather, hot season.",
+        "explainFr": "« Tʋʋlgo » = La chaleur, saison chaude."
+      },
+      {
+        "id": "mo-k4c7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Heavy\" in Mooré?",
+        "questionFr": "Comment dit-on « Lourd » en mooré ?",
+        "correctAnswer": "Zɩʋsgo",
+        "options": [
+          "Zɩʋsgo",
+          "Y tõe n booga ligdã?",
+          "A ka zug ye",
+          "Barse"
+        ],
+        "explain": "\"Zɩʋsgo\" = Heavy.",
+        "explainFr": "« Zɩʋsgo » = Lourd."
+      },
+      {
+        "id": "mo-k4c7-m8",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Rɩk ligdã.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Rɩk ligdã. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "Take the money.",
+        "explainFr": "Prends l'argent.",
+        "act": {
+          "scene": "cloth",
+          "line": "Rɩk ligdã.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "mo-k4c7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Paalga\" mean?",
+        "questionFr": "Que veut dire « Paalga » ?",
+        "correctAnswer": "New",
+        "options": [
+          "Headscarf",
+          "It is beautiful",
+          "Shoes",
+          "New"
+        ],
+        "correctAnswerFr": "Neuf",
+        "optionsFr": [
+          "Foulard",
+          "C'est beau",
+          "Chaussures",
+          "Neuf"
+        ],
+        "explain": "The dictionary: \"Pagã fida a meng ne fu-paale\" = the woman wears new clothes.",
+        "explainFr": "Le dictionnaire : « Pagã fida a meng ne fu-paale » = la femme porte des habits neufs."
+      },
+      {
+        "id": "mo-k4c7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Kʋdgo\" mean?",
+        "questionFr": "Que veut dire « Kʋdgo » ?",
+        "correctAnswer": "Old",
+        "options": [
+          "It is beautiful",
+          "New",
+          "Old",
+          "Headscarf"
+        ],
+        "correctAnswerFr": "Vieux",
+        "optionsFr": [
+          "C'est beau",
+          "Neuf",
+          "Vieux",
+          "Foulard"
+        ],
+        "explain": "\"Kʋdgo\" = Old.",
+        "explainFr": "« Kʋdgo » = Vieux."
+      },
+      {
+        "id": "mo-k4c7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cloth, woven strip\" in Mooré?",
+        "questionFr": "Comment dit-on « Tissu, bande tissée » en mooré ?",
+        "correctAnswer": "Peende",
+        "options": [
+          "Futu",
+          "Pugla",
+          "Peende",
+          "Bedre"
+        ],
+        "explain": "\"Peende\" = woven cloth: the Faso Dan Fani is woven in strips on the loom.",
+        "explainFr": "« Peende » = tissu tissé : le Faso Dan Fani est tissé en bandes sur le métier."
+      },
+      {
+        "id": "mo-k4c7-m12",
+        "type": "type-answer",
+        "question": "Type \"Big\" in Mooré",
+        "questionFr": "Écris « Grand » en mooré",
+        "correctAnswer": "Bedre",
+        "explain": "\"Bedre\" = Big.",
+        "explainFr": "« Bedre » = Grand."
+      },
+      {
+        "id": "mo-k4c7-m13",
+        "type": "multiple-choice",
+        "question": "A hot day. What do you ask for?",
+        "questionFr": "Une journée chaude. Que demandes-tu ?",
+        "correctAnswer": "Ko-maasga",
+        "options": [
+          "Ko-maasga",
+          "Zẽedo",
+          "Raado",
+          "Peende"
+        ]
+      },
+      {
+        "id": "mo-k4c7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"Y tõe n booga ligdã?\" mean?",
+        "questionFr": "Que veut dire « Y tõe n booga ligdã? » ?",
+        "correctAnswer": "Can you lower the price?",
+        "options": [
+          "It is cheap",
+          "Bargain",
+          "Heavy",
+          "Can you lower the price?"
+        ],
+        "correctAnswerFr": "Pouvez-vous baisser le prix ?",
+        "optionsFr": [
+          "C'est bon marché",
+          "Marchander",
+          "Lourd",
+          "Pouvez-vous baisser le prix ?"
+        ],
+        "explain": "From the dictionary: \"Yãmb tõe n booga weefã ligdi?\" = can you lower the price of the bicycle?",
+        "explainFr": "Du dictionnaire : « Yãmb tõe n booga weefã ligdi ? » = pouvez-vous baisser le prix du vélo ?"
+      },
+      {
+        "id": "mo-k4c7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"A bee zugu\" mean?",
+        "questionFr": "Que veut dire « A bee zugu » ?",
+        "correctAnswer": "It is cheap",
+        "options": [
+          "It is cheap",
+          "Bargain",
+          "Can you lower the price?",
+          "Heavy"
+        ],
+        "correctAnswerFr": "C'est bon marché",
+        "optionsFr": [
+          "C'est bon marché",
+          "Marchander",
+          "Pouvez-vous baisser le prix ?",
+          "Lourd"
+        ],
+        "explain": "\"A bee zugu\" = It is cheap.",
+        "explainFr": "« A bee zugu » = C'est bon marché."
+      },
+      {
+        "id": "mo-k4c7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Tʋʋlgo\" mean?",
+        "questionFr": "Que veut dire « Tʋʋlgo » ?",
+        "correctAnswer": "Hot weather, hot season",
+        "options": [
+          "Sauce, soup",
+          "It is hot",
+          "Cold water",
+          "Hot weather, hot season"
+        ],
+        "correctAnswerFr": "La chaleur, saison chaude",
+        "optionsFr": [
+          "Sauce",
+          "C'est chaud",
+          "Eau fraîche",
+          "La chaleur, saison chaude"
+        ],
+        "explain": "\"Tʋʋlgo\" = Hot weather, hot season.",
+        "explainFr": "« Tʋʋlgo » = La chaleur, saison chaude."
+      },
+      {
+        "id": "mo-k4c7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Meat\" in Mooré?",
+        "questionFr": "Comment dit-on « Viande » en mooré ?",
+        "correctAnswer": "Nemdo",
+        "options": [
+          "Yaa tʋʋlga",
+          "Tʋʋlgo",
+          "Nemdo",
+          "Ko-maasga"
+        ],
+        "explain": "\"Nemdo\" = Meat.",
+        "explainFr": "« Nemdo » = Viande."
+      },
+      {
+        "id": "mo-k4c7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bargain\" in Mooré?",
+        "questionFr": "Comment dit-on « Marchander » en mooré ?",
+        "correctAnswer": "Barse",
+        "options": [
+          "A ka zug ye",
+          "Zɩʋsgo",
+          "Faaga",
+          "Barse"
+        ],
+        "explain": "\"Barse\" = Bargain.",
+        "explainFr": "« Barse » = Marchander."
+      },
+      {
+        "id": "mo-k4c7-q20",
+        "type": "multiple-choice",
+        "question": "Salif: \"Fo bãngame n togs bũmb fãa!\" What does he say?",
+        "questionFr": "Salif : « Fo bãngame n togs bũmb fãa ! » Que dit-il ?",
+        "correctAnswer": "You can describe everything!",
+        "options": [
+          "You can describe everything!",
+          "You are late!",
+          "Go home!",
+          "Buy the cloth!"
+        ],
+        "correctAnswerFr": "Tu sais tout décrire !",
+        "optionsFr": [
+          "Tu sais tout décrire !",
+          "Tu es en retard !",
+          "Rentre !",
+          "Achète le tissu !"
+        ],
+        "explain": "\"Bũmb fãa\" = everything, \"n togs\" = to tell (it).",
+        "explainFr": "« Bũmb fãa » = toute chose, « n togs » = le dire.",
+        "talk": {
+          "who": "elder",
+          "line": "Fo bãngame n togs bũmb fãa!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-4
   // <<< new course end
   // Stage 1, Mission 1: Basic Greetings
   // Stage 1, Mission 2: Common Phrases

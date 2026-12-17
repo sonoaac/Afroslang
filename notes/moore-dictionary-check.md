@@ -47,3 +47,16 @@ Every Mooré word in the new course is checked with `Downloads/Afroslang_tests/m
   100 francs CFA (both in the dictionary); pis-yoobe = 60 (pis- = tens).
 - Pattern-built, needs native review: "Wa n rɩ" (come and eat), "Rɩɩbã bɩɩme" (food is cooked), "M ka wʋm ye", "M ka tar ye",
   "Vʋʋsg wakat ta" (break time), "Rũndã yaa m daar tẽegre", "Mam zãmsda moore".
+
+## Stage 4 (mo4.json: 86 words, 35 phrases)
+- Found: 75 of 86 (64 headwords, 11 in examples).
+- Not found as written (definite -ã forms of found words): boabgã, fu-yergã, muiã, neodã, sʋkrã; koosẽ (koose + -ẽ).
+  Colour compounds vɛɛr-miuugã / -pɛɛlgã / -sablgã / -kõodrã and neod-paala are made like the dictionary's "fu-pɛɛlga"
+  (white garment) and "fu-paale" (new clothes): native review.
+- **Money:** the dictionary gives the price meaning of every number used: pisi = 100 F, pis-tã = 150 F, pis-naase = 200 F,
+  pis-nu = 250 F, pis-yoobe = 300 F (Mossi count 5-franc pieces). Pay steps use 50-franc coins.
+- From the dictionary as they stand: "D data buri" · "Woto yaa ãnda rẽnda?" · "Yãmb tõe n booga … ligdi?" (shortened to
+  "Y tõe n booga ligdã?") · "… ka zug … ye" (expensive) / "bee zugu" (cheap) · "Fuugã yaa faaga" · "Fuugã kʋdgame" ·
+  "Roogẽ wã yaa tʋʋlg" · "Koomã maasa wʋsgo" · "Tʋʋmdã saa" · "Pagã fida a meng ne fu-paale" · "Yaa kõod wa rõodo".
+- Pattern-built, native review: "Mam data …", "M ka tar ligd ye", "A ka be ye", "Burã saa", "Lebg n wa beoogo",
+  "Fo yaa lɛɛb sõngo", "Fo bãngame n koosẽ", "Vɛɛr-miuugã, pa vɛɛr-pɛɛlgã ye".
