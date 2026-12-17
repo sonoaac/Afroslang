@@ -10,7 +10,7 @@ import info from './logoScroll.json';
 import './LogoScroll.css';
 
 const TITLE = 'INGREDIENTS';
-const LINES = ['54 countries', '15 languages', '147 lessons each', 'real home cooking', 'no sign-in, free'];
+const LINES = ['54 countries', '15 languages', 'real home cooking', 'no sign-in, free'];
 
 const TOTAL = info.pour + info.spin;
 const src = (n: number) => `/logo_scroll/${String(n).padStart(3, '0')}.webp`;

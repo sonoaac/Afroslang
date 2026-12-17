@@ -149,7 +149,7 @@ def logo_text(body, size, loc, m, name, outline=0.03, spacing=1.06, shadow=0.055
     bpy.context.scene.collection.objects.link(sh)
     sh.parent = o
     sh.matrix_parent_inverse.identity()
-    sh.location, sh.rotation_euler, sh.scale = (shadow, -shadow, 0.09), (0, 0, 0), (1, 1, 1)   # local: x right, y up, +z = away from the camera (behind)
+    sh.location, sh.rotation_euler, sh.scale = (shadow, -shadow, -0.09), (0, 0, 0), (1, 1, 1)   # local: x right, y up, -z = away from the camera (behind; +z put it IN FRONT)
     return o
 
 

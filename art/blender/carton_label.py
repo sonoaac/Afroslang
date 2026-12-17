@@ -7,7 +7,7 @@ from PIL import Image, ImageDraw, ImageFont
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, '..', 'ui_renders', 'carton_label.png')
 TITLE = 'INGREDIENTS'
-LINES = ['54 countries', '15 languages', '147 lessons each', 'real home cooking', 'no sign-in, free']
+LINES = ['54 countries', '15 languages', 'real home cooking', 'no sign-in, free']
 W, H = 700, 1000
 im = Image.new('RGBA', (W, H), (0, 0, 0, 0))
 d = ImageDraw.Draw(im)
@@ -17,6 +17,7 @@ f2 = ImageFont.truetype('C:/Windows/Fonts/comicbd.ttf', 64)
 d.text((W / 2, 120), TITLE, font=f1, fill='#a80d2c', anchor='mm')
 d.line((70, 190, W - 70, 190), fill='#4a1233', width=8)
 for i, t in enumerate(LINES):
-    d.text((W / 2, 300 + i * 140), t, font=f2, fill='#4a1233', anchor='mm')
+    y0 = (190 + H) / 2 - (len(LINES) - 1) * 70        # the lines centred under the title rule, however many there are
+    d.text((W / 2, y0 + i * 140), t, font=f2, fill='#4a1233', anchor='mm')
 im.save(OUT)
 print(OUT)
