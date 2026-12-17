@@ -18,6 +18,7 @@ import { shonaLessons } from '../src/data/lessons/shona';
 import { chichewaLessons } from '../src/data/lessons/chichewa';
 import { wolofLessons } from '../src/data/lessons/wolof';
 import { somaliLessons } from '../src/data/lessons/somali';
+import { mooreLessons } from '../src/data/lessons/moore';
 import { wordsOf, type LangWords } from '../src/data/langWords';
 import { normalizeAnswer } from '../src/utils/answerCheck';
 import type { Exercise } from '../src/types';
@@ -35,6 +36,7 @@ const COURSES: [string, { id: string; exercises: Exercise[] }[]][] = [
   ['chichewa', (chichewaLessons as { id: string; exercises: Exercise[] }[]).filter(l => /^ny-(lesson-\d|s1[bc]-|k\d)/.test(l.id))],
   ['wolof', (wolofLessons as { id: string; exercises: Exercise[] }[]).filter(l => /^wo-(lesson-\d|s1[bc]-|k\d)/.test(l.id))],
   ['somali', (somaliLessons as { id: string; exercises: Exercise[] }[]).filter(l => /^so-(lesson-\d|s1[bc]-|k\d)/.test(l.id))],
+  ['moore', (mooreLessons as { id: string; exercises: Exercise[] }[]).filter(l => /^mo-(lesson-\d|s1[bc]-|k\d)/.test(l.id))],
 ];
 type Level = 'ERROR' | 'WARN';
 const found: { level: Level; check: string; where: string; msg: string }[] = [];
@@ -122,7 +124,7 @@ for (const [lang, LESSONS] of COURSES) {
 
   // 3 interactive check + 4 singularity check
   // act-scene lines (12/14): checked for these languages so far; the others still miss ~100 words (notes/act-line-words.md)
-  const ACT_LINE_LANGS = new Set<string>(['lingala', 'somali']);
+  const ACT_LINE_LANGS = new Set<string>(['lingala', 'somali', 'moore']);
   const missing = new Map<string, string>();
   for (const lesson of LESSONS) for (const e of lesson.exercises.filter(quizzed)) {
     const where = `${lesson.id} / ${e.id}`;
