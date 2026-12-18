@@ -162,8 +162,10 @@ export function ActScene({ exercise, english, answered, correct, onPick }: Props
   const meLayers = useMemo(() => layers(look), [look]);
   const W = SCHOOL.writing;
   const myName = name || (english ? 'My name' : 'Mon nom');
-  // the stick points at the upper right of the writing, so it angles out from your hand and is easy to see
-  const tipAt = { x: W.x0 + (W.x1 - W.x0) * 0.8, y: W.y0 + (W.y1 - W.y0) * 0.3 };
+  // the stick points at the left part of the writing, so it angles out from your hand and is easy to see
+  // (you stand almost under the middle of the board, so it points LEFT from your left hand: a clear diagonal)
+  const tipAt = { x: W.x0 + (W.x1 - W.x0) * 0.2, y: W.y0 + (W.y1 - W.y0) * 0.3 };
+  const lHand = { x: me.left + me.width * 0.32, y: hand.y };
 
   return (
     <div className="as">
@@ -205,8 +207,10 @@ export function ActScene({ exercise, english, answered, correct, onPick }: Props
             hand to the words, which get a chalk circle and lift; it stays that way, like an opened door */}
         {pointing && (
           <svg className="as-stick" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-            <line x1={hand.x} y1={hand.y} x2={tipAt.x} y2={tipAt.y} pathLength={1} className="as-stick-wood" />
-            <line x1={hand.x + (tipAt.x - hand.x) * 0.88} y1={hand.y + (tipAt.y - hand.y) * 0.88} x2={tipAt.x} y2={tipAt.y} className="as-stick-tip" />
+            <g className="as-stick-grow" style={{ transformOrigin: `${lHand.x}px ${lHand.y}px` }}>
+              <line x1={lHand.x} y1={lHand.y} x2={tipAt.x} y2={tipAt.y} className="as-stick-wood" />
+              <line x1={lHand.x + (tipAt.x - lHand.x) * 0.88} y1={lHand.y + (tipAt.y - lHand.y) * 0.88} x2={tipAt.x} y2={tipAt.y} className="as-stick-tip" />
+            </g>
           </svg>
         )}
 
