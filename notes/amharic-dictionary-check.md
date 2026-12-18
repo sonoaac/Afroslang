@@ -58,3 +58,10 @@ About 75 new words checked: kitchen and food (እሳት, ድስት, ጨው, በ�
 - Not found as written, root found: እንጨቱን / እሳቱ / ግቢውን / ፊትዎን (+ -ኑን / -ዎን), ይጥረጉ / እጠርጋለሁ (ጠረገ HEAD), ይሞክሩ (ሞከረ FSI), እናብስል / እናበስላለን (ማብሰል FSI), እማማ (እናት HEAD; used as the cook's name, "mother").
 - "Have you eaten?" is taught to a boy (በላህ?, FSI) because the polite በልተዋል? has no source.
 - Native review: ጉርሻ / እንብላ culture notes, ሁሉንም በደንብ ይሠራሉ, ማብሰል as the stage title, እንደምን አደርሽ / እደሪ (Wikivoyage forms).
+
+## Stage 7 (12/18): Meskel, Ethiopian names, ተረት folk tales
+
+About 78 new words checked: the feast (መስቀል, ከበሮ, እስክስታ, ዘፈን, ዘፈነ, ቄስ HEAD; ደመራ, እንኳን አደረሳችሁ / አደረሰዎ / አደረሰን, ጨፈረ, ሰዎች FSI; በዓል, አደይ, ችቦ, አብሮ FSI~2 checked by meaning), names (ፍቅር, ብርሃን, አበበ, መሠረት, ቤተሰብ, ክርስትና, ሕፃን, ወንድም HEAD; ተስፋዬ, መንታ, ኢትዮጵያዊ, ዮናስ FSI; አባቴ, እናቴ, ሊቅ FSI~2), tales (ጅብ, ቀበሮ, እርሻ, ገብስ, ዘራ, ቅጠል, ታሪክ, ጥበበኛ, ነገር HEAD; ተረት, ኦቾሎኒ, ብልጥ, ሆዳም, ይስሙ, ይንገሩኝ FSI; ተረቴን መልሱ፣ አፌን በዳቦ አብሱ: መልሱ FSI, አፌን / አብሱ FSI~2).
+- Not found as written, root found: ስሞቻችንን (ስም HEAD), እንዝፈን (ዘፈነ HEAD), ጥበበኛው (ጥበበኛ HEAD), ተረቱን / ተረቴን (ተረት FSI), ሁላችንም (ሁሉ HEAD).
+- Changed after the check: greedy ስግብግብ (no source) -> ሆዳም (FSI); "clap" (ማጨብጨብ, no source) left out.
+- The fox-and-hyena field tale is the shared African tale type (the Mooré course tells it with the hare); the call "ተረት ተረት" -> "የመሠረት" and the ending "ተረቴን መልሱ፣ አፌን በዳቦ አብሱ" need native review, as does የአማርኛ ሊቅ as the final title.
