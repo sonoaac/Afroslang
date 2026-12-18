@@ -9,7 +9,8 @@ html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
   touch-action: pan-x pan-y;
-  background: #0a0602;
+  overscroll-behavior-y: none;   /* 12/17 user: no black (or any) gap when you scroll past the edge */
+  background: #fde4f1;
 }
 
 @tailwind base;
@@ -49,13 +50,13 @@ html {
 
 body {
   font-family: inherit;
-  background: #0a0602;
+  background: #fde4f1;
   color: var(--text-primary);
   line-height: 1.6;
 }
 
 #root {
-  background: #0a0602;
+  background: #fde4f1;
   min-height: 100dvh;
 }
 

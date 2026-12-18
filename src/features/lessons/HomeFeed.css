@@ -1000,3 +1000,22 @@
 .lp-nav-item .ico3d { transition: transform 0.18s, opacity 0.18s, filter 0.18s; }
 .lp-nav-item:not(.lp-nav-item--active) .ico3d { opacity: 0.78; filter: saturate(0.75); }
 .lp-nav-item--active .ico3d { transform: scale(1.12) translateY(-1px); }
+
+/* 12/17 user: "I want the headers to match the bg". On the village map the page behind the top bar and the bottom
+   menu is the language's own ground picture (not pink), and both bars are see-through sand glass over it. */
+.lp-shell--world { background: #e9cfa0 var(--ground) center / cover no-repeat; }
+.lp-shell--world .lp-topbar {
+  background: linear-gradient(rgba(246, 228, 196, 0.72), rgba(246, 228, 196, 0.5));
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(74, 18, 51, 0.12);
+}
+.lp-shell--world ~ .lp-bottom-nav, .lp-shell--world .lp-bottom-nav {
+  background: rgba(246, 228, 196, 0.78);
+  border-top: 1px solid rgba(74, 18, 51, 0.14);
+}
+.lp-shell--world .lp-sidebar {
+  background: rgba(246, 228, 196, 0.8);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  border-right: 1px solid rgba(74, 18, 51, 0.12);
+}
+.lp-shell--world .lp-nav-item--active { background: rgba(176, 0, 32, 0.12); border-color: rgba(176, 0, 32, 0.35); color: #7a1030 !important; }
