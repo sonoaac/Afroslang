@@ -44,3 +44,10 @@ About 90 new words checked with `amdict.py` before writing: shop goods, colours,
 - Not found as written, root found: ያስቀምጡ (አስቀመጠ FSI), ይመልከቱ (ተመልከት FSI), ይቀንሱ (ቀንሱ FSI, ቀነሰ HEAD), ይጨምሩ (ጨመረ HEAD, ጨምሩ FSI), ሳሙናውን / ዳቦውን (ሳሙና / ዳቦ HEAD + -ውን), በቅርጫቱ / ከወንበሩ (ቅርጫት, ወንበር + በ- / ከ- … -ው), ቦርሳዬ / ጫማዬ (+ -ዬ "my").
 - Changed after the check: headscarf ሻሽ (no source) -> ነጠላ netela shawl (FSI); flag ባንዲራ (no source) -> ሰንደቅ ዓላማ (FSI); "bargain" is taught as ትንሽ ይቀንሱ (lower it a little) because መደራደር has no source.
 - Native review: the polite ይሸጣሉ for an older woman, ረዳኸኝ, ዛሬ ብዙ ሸጥኩ, ሁሉንም መግለጽ ያውቃሉ, ጎበዝ ነጋዴ as the stage title.
+
+## Stage 5 (12/18): Merkato, health, getting around
+
+About 90 new words checked: days ሰኞ..እሁድ (HEAD; እሁድ PHRASE), body parts (all HEAD), health (ሆስፒታል, ሐኪም, ወባ, ሕመም HEAD; መድኃኒት, ጉንፋን, አሞኛል, ያመኛል, ተሻለኝ FSI), transport (መኪና, ጋሪ, መንገድ, ጉዞ, ከተማ HEAD; አውቶቡስ, ሹፌር, ወራጅ, ሂሳብ FSI; ታክሲ PHRASE; ባጃጅ FSI~2, checked by meaning).
+- Not found as written, root found: ዓይንዎን / አፍንጫዎን / ጆሮዎን / ሆድዎን (+ -ዎን "your"), ያምዎታል (ያመኛል FSI), ይጠብቁኝ (ጠበቀ HEAD, ይጠብቁ FSI), ይፍጠኑ (ፍጠን FSI), ጨምሩልኝ (ጨምሩ FSI + -ልኝ), አልቀንስም (ቀነሰ HEAD), እረዳዎታለሁ (ረዳ HEAD), ጤናዎን (ጤና HEAD), ቆንጆውን / ቦርሳውን (+ -ውን).
+- Changed after the check: "I am sick" ታምሜአለሁ (no source) -> አሞኛል (FSI); fever ትኩሳት (no source) -> ሙቀት "heat" (HEAD); bicycle ብስክሌት (no source) -> ጋሪ horse cart (HEAD); bus station መናኸሪያ (no source) left out; ኑ (no source) left out.
+- Native review: ወራጅ አለ as the minibus call, ጤናዎን በደንብ ይጠብቃሉ, የገበያ ልጅ as the stage title, ይማርሽ / ይማርዎ.

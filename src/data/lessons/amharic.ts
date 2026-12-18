@@ -32025,6 +32025,7833 @@ export const amharicLessons: Lesson[] = [
     ]
   },
   // <<< stage-4
+  // >>> stage-5 (art/lessons/amharic_stage5.py)
+  {
+    "id": "am-k5a-1",
+    "stageId": "amharic-stage-5",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "መርካቶ: at the cloth stall",
+    "titleFr": "መርካቶ : au stand de tissus",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k5a1-q1",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ጨርቁን ይስጡኝ።\"",
+        "questionFr": "Fais ce que demande Meron : « ጨርቁን ይስጡኝ። »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "White cotton cloth with coloured borders hangs all along the stalls.",
+        "explainFr": "Le tissu de coton blanc à bordures colorées pend tout le long des étals.",
+        "act": {
+          "scene": "cloth",
+          "line": "ጨርቁን ይስጡኝ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k5a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"ገበያ\" mean?",
+        "questionFr": "Que veut dire « ገበያ » ?",
+        "correctAnswer": "Market",
+        "options": [
+          "Regular customer",
+          "Merkato (the big market)",
+          "Market",
+          "Trousers"
+        ],
+        "correctAnswerFr": "Marché",
+        "optionsFr": [
+          "Client fidèle",
+          "Merkato (le grand marché)",
+          "Marché",
+          "Pantalon"
+        ],
+        "explain": "\"ገበያ\" = market; Merkato (መርካቶ) in Addis Ababa is one of the biggest open markets in Africa.",
+        "explainFr": "« ገበያ » = marché ; Merkato (መርካቶ) à Addis-Abeba est l'un des plus grands marchés à ciel ouvert d'Afrique."
+      },
+      {
+        "id": "am-k5a1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ደንበኛ\" mean?",
+        "questionFr": "Que veut dire « ደንበኛ » ?",
+        "correctAnswer": "Regular customer",
+        "options": [
+          "Market",
+          "Regular customer",
+          "Gabi (thick cotton shawl)",
+          "Trousers"
+        ],
+        "correctAnswerFr": "Client fidèle",
+        "optionsFr": [
+          "Marché",
+          "Client fidèle",
+          "Gabi (épais châle de coton)",
+          "Pantalon"
+        ],
+        "explain": "\"ደንበኛ\" = the customer who always comes back to the same seller.",
+        "explainFr": "« ደንበኛ » = le client qui revient toujours chez le même vendeur."
+      },
+      {
+        "id": "am-k5a1-q4",
+        "type": "multiple-choice",
+        "question": "Do what Gash Tesfaye asks: \"ሸሚዙን እፈልጋለሁ።\"",
+        "questionFr": "Fais ce que demande Gash Tesfaye : « ሸሚዙን እፈልጋለሁ። »",
+        "correctAnswer": "Give the shirt",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals"
+        ],
+        "correctAnswerFr": "Donne la chemise",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales"
+        ],
+        "explain": "\"ሸሚዝ\" = shirt.",
+        "explainFr": "« ሸሚዝ » = chemise.",
+        "act": {
+          "scene": "cloth",
+          "line": "ሸሚዙን እፈልጋለሁ።",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "am-k5a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"ቀሚስ\" mean?",
+        "questionFr": "Que veut dire « ቀሚስ » ?",
+        "correctAnswer": "Dress",
+        "options": [
+          "Regular customer",
+          "Dress",
+          "Merkato (the big market)",
+          "Market"
+        ],
+        "correctAnswerFr": "Robe",
+        "optionsFr": [
+          "Client fidèle",
+          "Robe",
+          "Merkato (le grand marché)",
+          "Marché"
+        ],
+        "explain": "\"ሀበሻ ቀሚስ\" = the white cotton dress with a woven, coloured border (ጥለት).",
+        "explainFr": "« ሀበሻ ቀሚስ » = la robe de coton blanc à bordure tissée colorée (ጥለት)."
+      },
+      {
+        "id": "am-k5a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ጋቢ\" mean?",
+        "questionFr": "Que veut dire « ጋቢ » ?",
+        "correctAnswer": "Gabi (thick cotton shawl)",
+        "options": [
+          "Gabi (thick cotton shawl)",
+          "Regular customer",
+          "Market",
+          "Dress"
+        ],
+        "correctAnswerFr": "Gabi (épais châle de coton)",
+        "optionsFr": [
+          "Gabi (épais châle de coton)",
+          "Client fidèle",
+          "Marché",
+          "Robe"
+        ],
+        "explain": "\"ጋቢ\" = the thick, warm cotton wrap; ነጠላ is the thin one.",
+        "explainFr": "« ጋቢ » = l'épais châle chaud ; ነጠላ est le fin."
+      },
+      {
+        "id": "am-k5a1-q7",
+        "type": "multiple-choice",
+        "question": "Do what Dawit asks: \"ቦርሳውን ይስጡኝ።\"",
+        "questionFr": "Fais ce que demande Dawit : « ቦርሳውን ይስጡኝ። »",
+        "correctAnswer": "Give the bag",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le sac",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "\"ቦርሳውን\" = the bag.",
+        "explainFr": "« ቦርሳውን » = le sac.",
+        "act": {
+          "scene": "cloth",
+          "line": "ቦርሳውን ይስጡኝ።",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "am-k5a1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ሱሪ\" mean?",
+        "questionFr": "Que veut dire « ሱሪ » ?",
+        "correctAnswer": "Trousers",
+        "options": [
+          "Regular customer",
+          "Dress",
+          "Trousers",
+          "Gabi (thick cotton shawl)"
+        ],
+        "correctAnswerFr": "Pantalon",
+        "optionsFr": [
+          "Client fidèle",
+          "Robe",
+          "Pantalon",
+          "Gabi (épais châle de coton)"
+        ],
+        "explain": "\"ሱሪ\" = Trousers.",
+        "explainFr": "« ሱሪ » = Pantalon."
+      },
+      {
+        "id": "am-k5a1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"መርካቶ\" mean?",
+        "questionFr": "Que veut dire « መርካቶ » ?",
+        "correctAnswer": "Merkato (the big market)",
+        "options": [
+          "Merkato (the big market)",
+          "Gabi (thick cotton shawl)",
+          "Dress",
+          "Trousers"
+        ],
+        "correctAnswerFr": "Merkato (le grand marché)",
+        "optionsFr": [
+          "Merkato (le grand marché)",
+          "Gabi (épais châle de coton)",
+          "Robe",
+          "Pantalon"
+        ],
+        "explain": "\"መርካቶ\" = Merkato (the big market).",
+        "explainFr": "« መርካቶ » = Merkato (le grand marché)."
+      },
+      {
+        "id": "am-k5a1-q10",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ቆንጆውን ነጠላ ይስጡኝ።\"",
+        "questionFr": "Fais ce que demande Meron : « ቆንጆውን ነጠላ ይስጡኝ። »",
+        "correctAnswer": "Give the head-tie",
+        "options": [
+          "Give the cap",
+          "Give the sandals",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le foulard",
+        "optionsFr": [
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "\"ቆንጆውን\" = the beautiful one: the pretty netela.",
+        "explainFr": "« ቆንጆውን » = le beau : le joli netela.",
+        "act": {
+          "scene": "cloth",
+          "line": "ቆንጆውን ነጠላ ይስጡኝ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k5a1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Regular customer\" in Amharic?",
+        "questionFr": "Comment dit-on « Client fidèle » en amharique ?",
+        "correctAnswer": "ደንበኛ",
+        "options": [
+          "ጋቢ",
+          "ደንበኛ",
+          "ሱሪ",
+          "መርካቶ"
+        ],
+        "explain": "\"ደንበኛ\" = the customer who always comes back to the same seller.",
+        "explainFr": "« ደንበኛ » = le client qui revient toujours chez le même vendeur."
+      },
+      {
+        "id": "am-k5a1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Merkato (the big market)\" in Amharic?",
+        "questionFr": "Comment dit-on « Merkato (le grand marché) » en amharique ?",
+        "correctAnswer": "መርካቶ",
+        "options": [
+          "ቀሚስ",
+          "ሱሪ",
+          "መርካቶ",
+          "ጋቢ"
+        ],
+        "explain": "\"መርካቶ\" = Merkato (the big market).",
+        "explainFr": "« መርካቶ » = Merkato (le grand marché)."
+      },
+      {
+        "id": "am-k5a1-q13",
+        "type": "multiple-choice",
+        "question": "A seller calls you \"ደንበኛዬ!\" What does it mean?",
+        "questionFr": "Une vendeuse t'appelle « ደንበኛዬ ! » Que veut-elle dire ?",
+        "correctAnswer": "My regular customer",
+        "options": [
+          "My regular customer",
+          "Thief",
+          "Teacher",
+          "Stranger"
+        ],
+        "correctAnswerFr": "Mon client fidèle",
+        "optionsFr": [
+          "Mon client fidèle",
+          "Voleur",
+          "Enseignant",
+          "Étranger"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "ደንበኛዬ፣ ይምጡ!",
+          "wave": true,
+          "reply": "ሰላም!"
+        }
+      },
+      {
+        "id": "am-k5a1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Trousers\" in Amharic?",
+        "questionFr": "Comment dit-on « Pantalon » en amharique ?",
+        "correctAnswer": "ሱሪ",
+        "options": [
+          "ጋቢ",
+          "መርካቶ",
+          "ሱሪ",
+          "ቀሚስ"
+        ],
+        "explain": "\"ሱሪ\" = Trousers.",
+        "explainFr": "« ሱሪ » = Pantalon."
+      },
+      {
+        "id": "am-k5a1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Gabi (thick cotton shawl)\" in Amharic?",
+        "questionFr": "Comment dit-on « Gabi (épais châle de coton) » en amharique ?",
+        "correctAnswer": "ጋቢ",
+        "options": [
+          "ሱሪ",
+          "ገበያ",
+          "ቀሚስ",
+          "ጋቢ"
+        ],
+        "explain": "\"ጋቢ\" = the thick, warm cotton wrap; ነጠላ is the thin one.",
+        "explainFr": "« ጋቢ » = l'épais châle chaud ; ነጠላ est le fin."
+      },
+      {
+        "id": "am-k5a1-q16",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ገንዘቡን ይውሰዱ፣ ደንበኛዬ።\"",
+        "questionFr": "Fais ce que demande Meron : « ገንዘቡን ይውሰዱ፣ ደንበኛዬ። »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "Take the money.",
+        "explainFr": "Prends l'argent.",
+        "act": {
+          "scene": "cloth",
+          "line": "ገንዘቡን ይውሰዱ፣ ደንበኛዬ።",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "am-k5a1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Market\" in Amharic?",
+        "questionFr": "Comment dit-on « Marché » en amharique ?",
+        "correctAnswer": "ገበያ",
+        "options": [
+          "ሱሪ",
+          "ጋቢ",
+          "መርካቶ",
+          "ገበያ"
+        ],
+        "explain": "\"ገበያ\" = market; Merkato (መርካቶ) in Addis Ababa is one of the biggest open markets in Africa.",
+        "explainFr": "« ገበያ » = marché ; Merkato (መርካቶ) à Addis-Abeba est l'un des plus grands marchés à ciel ouvert d'Afrique."
+      },
+      {
+        "id": "am-k5a1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dress\" in Amharic?",
+        "questionFr": "Comment dit-on « Robe » en amharique ?",
+        "correctAnswer": "ቀሚስ",
+        "options": [
+          "ገበያ",
+          "ሱሪ",
+          "ቀሚስ",
+          "ደንበኛ"
+        ],
+        "explain": "\"ሀበሻ ቀሚስ\" = the white cotton dress with a woven, coloured border (ጥለት).",
+        "explainFr": "« ሀበሻ ቀሚስ » = la robe de coton blanc à bordure tissée colorée (ጥለት)."
+      },
+      {
+        "id": "am-k5a1-q19",
+        "type": "multiple-choice",
+        "question": "Do what Dawit asks: \"ጫማውን እፈልጋለሁ።\"",
+        "questionFr": "Fais ce que demande Dawit : « ጫማውን እፈልጋለሁ። »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "The shoes (\"ጫማ\" = shoes).",
+        "explainFr": "Les chaussures (« ጫማ » = chaussures).",
+        "act": {
+          "scene": "cloth",
+          "line": "ጫማውን እፈልጋለሁ።",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "am-k5a1-q20",
+        "type": "type-answer",
+        "question": "Type \"Market\" in Amharic",
+        "questionFr": "Écris « Marché » en amharique",
+        "correctAnswer": "ገበያ",
+        "explain": "\"ገበያ\" = market; Merkato (መርካቶ) in Addis Ababa is one of the biggest open markets in Africa.",
+        "explainFr": "« ገበያ » = marché ; Merkato (መርካቶ) à Addis-Abeba est l'un des plus grands marchés à ciel ouvert d'Afrique."
+      }
+    ]
+  },
+  {
+    "id": "am-k5a-2",
+    "stageId": "amharic-stage-5",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "ሰኞ to እሁድ: the days",
+    "titleFr": "ሰኞ à እሁድ : les jours",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k5a2-q1",
+        "type": "multiple-choice",
+        "question": "ዓርብ is the day of the big prayer at the mosque. Which day is it?",
+        "questionFr": "ዓርብ est le jour de la grande prière à la mosquée. Quel jour est-ce ?",
+        "correctAnswer": "Friday",
+        "options": [
+          "Friday",
+          "Sunday",
+          "Monday",
+          "Wednesday"
+        ],
+        "correctAnswerFr": "Vendredi",
+        "optionsFr": [
+          "Vendredi",
+          "Dimanche",
+          "Lundi",
+          "Mercredi"
+        ],
+        "explain": "ሰኞ, ማክሰኞ, ረቡዕ, ሐሙስ, ዓርብ, ቅዳሜ, እሁድ: Monday to Sunday.",
+        "explainFr": "ሰኞ, ማክሰኞ, ረቡዕ, ሐሙስ, ዓርብ, ቅዳሜ, እሁድ : de lundi à dimanche."
+      },
+      {
+        "id": "am-k5a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"ሰኞ\" mean?",
+        "questionFr": "Que veut dire « ሰኞ » ?",
+        "correctAnswer": "Monday",
+        "options": [
+          "Sunday",
+          "Tuesday",
+          "Friday",
+          "Monday"
+        ],
+        "correctAnswerFr": "Lundi",
+        "optionsFr": [
+          "Dimanche",
+          "Mardi",
+          "Vendredi",
+          "Lundi"
+        ],
+        "explain": "\"ሰኞ\" = Monday.",
+        "explainFr": "« ሰኞ » = Lundi."
+      },
+      {
+        "id": "am-k5a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ማክሰኞ\" mean?",
+        "questionFr": "Que veut dire « ማክሰኞ » ?",
+        "correctAnswer": "Tuesday",
+        "options": [
+          "Friday",
+          "Tuesday",
+          "Monday",
+          "Saturday"
+        ],
+        "correctAnswerFr": "Mardi",
+        "optionsFr": [
+          "Vendredi",
+          "Mardi",
+          "Lundi",
+          "Samedi"
+        ],
+        "explain": "\"ማክሰኞ\" = the day after ሰኞ (Monday).",
+        "explainFr": "« ማክሰኞ » = le jour après ሰኞ (lundi)."
+      },
+      {
+        "id": "am-k5a2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"ረቡዕ\" mean?",
+        "questionFr": "Que veut dire « ረቡዕ » ?",
+        "correctAnswer": "Wednesday",
+        "options": [
+          "Tuesday",
+          "Saturday",
+          "Wednesday",
+          "Thursday"
+        ],
+        "correctAnswerFr": "Mercredi",
+        "optionsFr": [
+          "Mardi",
+          "Samedi",
+          "Mercredi",
+          "Jeudi"
+        ],
+        "explain": "\"ረቡዕ\" = Wednesday: an Orthodox fasting day, no meat or milk.",
+        "explainFr": "« ረቡዕ » = mercredi : un jour de jeûne orthodoxe, sans viande ni lait."
+      },
+      {
+        "id": "am-k5a2-q5",
+        "type": "multiple-choice",
+        "question": "ዛሬ ሰኞ ነው። ነገ …?",
+        "questionFr": "ዛሬ ሰኞ ነው። ነገ … ?",
+        "correctAnswer": "ማክሰኞ",
+        "options": [
+          "ማክሰኞ",
+          "እሁድ",
+          "ዓርብ",
+          "ቅዳሜ"
+        ],
+        "explain": "Today Monday, tomorrow Tuesday.",
+        "explainFr": "Aujourd'hui lundi, demain mardi."
+      },
+      {
+        "id": "am-k5a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ሐሙስ\" mean?",
+        "questionFr": "Que veut dire « ሐሙስ » ?",
+        "correctAnswer": "Thursday",
+        "options": [
+          "Wednesday",
+          "Thursday",
+          "Monday",
+          "Tuesday"
+        ],
+        "correctAnswerFr": "Jeudi",
+        "optionsFr": [
+          "Mercredi",
+          "Jeudi",
+          "Lundi",
+          "Mardi"
+        ],
+        "explain": "\"ሐሙስ\" = Thursday.",
+        "explainFr": "« ሐሙስ » = Jeudi."
+      },
+      {
+        "id": "am-k5a2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ዓርብ\" mean?",
+        "questionFr": "Que veut dire « ዓርብ » ?",
+        "correctAnswer": "Friday",
+        "options": [
+          "Sunday",
+          "Thursday",
+          "Friday",
+          "Monday"
+        ],
+        "correctAnswerFr": "Vendredi",
+        "optionsFr": [
+          "Dimanche",
+          "Jeudi",
+          "Vendredi",
+          "Lundi"
+        ],
+        "explain": "\"ዓርብ\" = Friday: the big prayer at the mosque, and a fasting day for Orthodox Christians.",
+        "explainFr": "« ዓርብ » = vendredi : la grande prière à la mosquée, et un jour de jeûne pour les orthodoxes."
+      },
+      {
+        "id": "am-k5a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ቅዳሜ\" mean?",
+        "questionFr": "Que veut dire « ቅዳሜ » ?",
+        "correctAnswer": "Saturday",
+        "options": [
+          "Friday",
+          "Monday",
+          "Sunday",
+          "Saturday"
+        ],
+        "correctAnswerFr": "Samedi",
+        "optionsFr": [
+          "Vendredi",
+          "Lundi",
+          "Dimanche",
+          "Samedi"
+        ],
+        "explain": "\"ቅዳሜ\" = Saturday.",
+        "explainFr": "« ቅዳሜ » = Samedi."
+      },
+      {
+        "id": "am-k5a2-q9",
+        "type": "multiple-choice",
+        "question": "Many families go to church (ቤተ ክርስቲያን) on this day, after Saturday. Which day?",
+        "questionFr": "Beaucoup de familles vont à l'église (ቤተ ክርስቲያን) ce jour-là, après samedi. Quel jour ?",
+        "correctAnswer": "እሁድ",
+        "options": [
+          "እሁድ",
+          "ሰኞ",
+          "ረቡዕ",
+          "ሐሙስ"
+        ],
+        "explain": "In Ethiopia, Orthodox Christians, Muslims and others live side by side: ዓርብ at the mosque, እሁድ at church.",
+        "explainFr": "En Éthiopie, orthodoxes, musulmans et autres vivent côte à côte : ዓርብ à la mosquée, እሁድ à l'église."
+      },
+      {
+        "id": "am-k5a2-q10",
+        "type": "multiple-choice",
+        "question": "What does \"እሁድ\" mean?",
+        "questionFr": "Que veut dire « እሁድ » ?",
+        "correctAnswer": "Sunday",
+        "options": [
+          "Wednesday",
+          "Sunday",
+          "Thursday",
+          "Friday"
+        ],
+        "correctAnswerFr": "Dimanche",
+        "optionsFr": [
+          "Mercredi",
+          "Dimanche",
+          "Jeudi",
+          "Vendredi"
+        ],
+        "explain": "\"እሁድ\" = Sunday.",
+        "explainFr": "« እሁድ » = Dimanche."
+      },
+      {
+        "id": "am-k5a2-q11",
+        "type": "type-answer",
+        "question": "Type \"Monday\" in Amharic",
+        "questionFr": "Écris « Lundi » en amharique",
+        "correctAnswer": "ሰኞ",
+        "explain": "\"ሰኞ\" = Monday.",
+        "explainFr": "« ሰኞ » = Lundi."
+      },
+      {
+        "id": "am-k5a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Monday\" in Amharic?",
+        "questionFr": "Comment dit-on « Lundi » en amharique ?",
+        "correctAnswer": "ሰኞ",
+        "options": [
+          "ሰኞ",
+          "ሐሙስ",
+          "እሁድ",
+          "ዓርብ"
+        ],
+        "explain": "\"ሰኞ\" = Monday.",
+        "explainFr": "« ሰኞ » = Lundi."
+      },
+      {
+        "id": "am-k5a2-q13",
+        "type": "multiple-choice",
+        "question": "Wednesday comes after Tuesday. Which day?",
+        "questionFr": "Mercredi vient après mardi. Lequel ?",
+        "correctAnswer": "ረቡዕ",
+        "options": [
+          "ረቡዕ",
+          "ማክሰኞ",
+          "ቅዳሜ",
+          "እሁድ"
+        ]
+      },
+      {
+        "id": "am-k5a2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Saturday\" in Amharic?",
+        "questionFr": "Comment dit-on « Samedi » en amharique ?",
+        "correctAnswer": "ቅዳሜ",
+        "options": [
+          "ዓርብ",
+          "ቅዳሜ",
+          "ሰኞ",
+          "እሁድ"
+        ],
+        "explain": "\"ቅዳሜ\" = Saturday.",
+        "explainFr": "« ቅዳሜ » = Samedi."
+      },
+      {
+        "id": "am-k5a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Friday\" in Amharic?",
+        "questionFr": "Comment dit-on « Vendredi » en amharique ?",
+        "correctAnswer": "ዓርብ",
+        "options": [
+          "ቅዳሜ",
+          "ዓርብ",
+          "ሰኞ",
+          "ሐሙስ"
+        ],
+        "explain": "\"ዓርብ\" = Friday: the big prayer at the mosque, and a fasting day for Orthodox Christians.",
+        "explainFr": "« ዓርብ » = vendredi : la grande prière à la mosquée, et un jour de jeûne pour les orthodoxes."
+      },
+      {
+        "id": "am-k5a2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sunday\" in Amharic?",
+        "questionFr": "Comment dit-on « Dimanche » en amharique ?",
+        "correctAnswer": "እሁድ",
+        "options": [
+          "እሁድ",
+          "ረቡዕ",
+          "ሰኞ",
+          "ቅዳሜ"
+        ],
+        "explain": "\"እሁድ\" = Sunday.",
+        "explainFr": "« እሁድ » = Dimanche."
+      },
+      {
+        "id": "am-k5a2-q17",
+        "type": "type-answer",
+        "question": "Type \"Thursday\" in Amharic.",
+        "questionFr": "Écris « jeudi » en amharique.",
+        "correctAnswer": "ሐሙስ"
+      },
+      {
+        "id": "am-k5a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tuesday\" in Amharic?",
+        "questionFr": "Comment dit-on « Mardi » en amharique ?",
+        "correctAnswer": "ማክሰኞ",
+        "options": [
+          "ሐሙስ",
+          "ዓርብ",
+          "ማክሰኞ",
+          "እሁድ"
+        ],
+        "explain": "\"ማክሰኞ\" = the day after ሰኞ (Monday).",
+        "explainFr": "« ማክሰኞ » = le jour après ሰኞ (lundi)."
+      },
+      {
+        "id": "am-k5a2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wednesday\" in Amharic?",
+        "questionFr": "Comment dit-on « Mercredi » en amharique ?",
+        "correctAnswer": "ረቡዕ",
+        "options": [
+          "ሰኞ",
+          "ሐሙስ",
+          "ረቡዕ",
+          "ዓርብ"
+        ],
+        "explain": "\"ረቡዕ\" = Wednesday: an Orthodox fasting day, no meat or milk.",
+        "explainFr": "« ረቡዕ » = mercredi : un jour de jeûne orthodoxe, sans viande ni lait."
+      },
+      {
+        "id": "am-k5a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thursday\" in Amharic?",
+        "questionFr": "Comment dit-on « Jeudi » en amharique ?",
+        "correctAnswer": "ሐሙስ",
+        "options": [
+          "እሁድ",
+          "ሐሙስ",
+          "ሰኞ",
+          "ቅዳሜ"
+        ],
+        "explain": "\"ሐሙስ\" = Thursday.",
+        "explainFr": "« ሐሙስ » = Jeudi."
+      }
+    ]
+  },
+  {
+    "id": "am-k5a-3",
+    "stageId": "amharic-stage-5",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "ትንሽ ይቀንሱ! Bargaining",
+    "titleFr": "ትንሽ ይቀንሱ ! Marchander",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k5a3-q1",
+        "type": "multiple-choice",
+        "question": "The cloth is 50 birr. You think it is too much. What do you say?",
+        "questionFr": "Le tissu coûte 50 birr. Tu trouves ça trop. Que dis-tu ?",
+        "correctAnswer": "ዋጋው ውድ ነው፣ ትንሽ ይቀንሱ",
+        "options": [
+          "ዋጋው ውድ ነው፣ ትንሽ ይቀንሱ",
+          "መልሱን ይስጡኝ",
+          "ቆንጆ ነው",
+          "አመሰግናለሁ"
+        ]
+      },
+      {
+        "id": "am-k5a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"ዋጋው ውድ ነው\" mean?",
+        "questionFr": "Que veut dire « ዋጋው ውድ ነው » ?",
+        "correctAnswer": "The price is high",
+        "options": [
+          "OK, all right",
+          "Lower it a little",
+          "Add a little for me",
+          "The price is high"
+        ],
+        "correctAnswerFr": "Le prix est élevé",
+        "optionsFr": [
+          "D'accord",
+          "Baissez un peu",
+          "Ajoutez-moi un peu",
+          "Le prix est élevé"
+        ],
+        "explain": "\"ዋጋው\" = the price, \"ውድ ነው\" = is dear.",
+        "explainFr": "« ዋጋው » = le prix, « ውድ ነው » = est cher."
+      },
+      {
+        "id": "am-k5a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ትንሽ ይቀንሱ\" mean?",
+        "questionFr": "Que veut dire « ትንሽ ይቀንሱ » ?",
+        "correctAnswer": "Lower it a little",
+        "options": [
+          "OK, all right",
+          "Lower it a little",
+          "Price",
+          "The price is high"
+        ],
+        "correctAnswerFr": "Baissez un peu",
+        "optionsFr": [
+          "D'accord",
+          "Baissez un peu",
+          "Prix",
+          "Le prix est élevé"
+        ],
+        "explain": "\"ትንሽ ይቀንሱ\" = Lower it a little.",
+        "explainFr": "« ትንሽ ይቀንሱ » = Baissez un peu."
+      },
+      {
+        "id": "am-k5a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"ጨምሩልኝ\" mean?",
+        "questionFr": "Que veut dire « ጨምሩልኝ » ?",
+        "correctAnswer": "Add a little for me",
+        "options": [
+          "OK, all right",
+          "Add a little for me",
+          "The price is high",
+          "Lower it a little"
+        ],
+        "correctAnswerFr": "Ajoutez-moi un peu",
+        "optionsFr": [
+          "D'accord",
+          "Ajoutez-moi un peu",
+          "Le prix est élevé",
+          "Baissez un peu"
+        ],
+        "explain": "\"ጨምሩ\" = add, \"-ልኝ\" = for me: a good customer asks for a little extra.",
+        "explainFr": "« ጨምሩ » = ajoutez, « -ልኝ » = pour moi : un bon client demande un petit plus."
+      },
+      {
+        "id": "am-k5a3-q5",
+        "type": "multiple-choice",
+        "question": "The seller: \"አልችልም፣ አልቀንስም።\" What does she mean?",
+        "questionFr": "La vendeuse : « አልችልም፣ አልቀንስም። » Que veut-elle dire ?",
+        "correctAnswer": "I cannot lower it",
+        "options": [
+          "I cannot lower it",
+          "I will lower it",
+          "It is free",
+          "Come tomorrow"
+        ],
+        "correctAnswerFr": "Je ne peux pas baisser",
+        "optionsFr": [
+          "Je ne peux pas baisser",
+          "Je vais baisser",
+          "C'est gratuit",
+          "Revenez demain"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "አልችልም፣ አልቀንስም።"
+        }
+      },
+      {
+        "id": "am-k5a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"አልችልም\" mean?",
+        "questionFr": "Que veut dire « አልችልም » ?",
+        "correctAnswer": "I cannot",
+        "options": [
+          "Add a little for me",
+          "I cannot",
+          "Price",
+          "The price is high"
+        ],
+        "correctAnswerFr": "Je ne peux pas",
+        "optionsFr": [
+          "Ajoutez-moi un peu",
+          "Je ne peux pas",
+          "Prix",
+          "Le prix est élevé"
+        ],
+        "explain": "\"አል-…-ም\" = not: እችላለሁ (I can), አልችልም (I cannot).",
+        "explainFr": "« አል-…-ም » = ne … pas : እችላለሁ (je peux), አልችልም (je ne peux pas)."
+      },
+      {
+        "id": "am-k5a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ዋጋ\" mean?",
+        "questionFr": "Que veut dire « ዋጋ » ?",
+        "correctAnswer": "Price",
+        "options": [
+          "I cannot",
+          "The price is high",
+          "Lower it a little",
+          "Price"
+        ],
+        "correctAnswerFr": "Prix",
+        "optionsFr": [
+          "Je ne peux pas",
+          "Le prix est élevé",
+          "Baissez un peu",
+          "Prix"
+        ],
+        "explain": "\"ዋጋ\" = Price.",
+        "explainFr": "« ዋጋ » = Prix."
+      },
+      {
+        "id": "am-k5a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"እሺ\" mean?",
+        "questionFr": "Que veut dire « እሺ » ?",
+        "correctAnswer": "OK, all right",
+        "options": [
+          "I cannot",
+          "Add a little for me",
+          "OK, all right",
+          "The price is high"
+        ],
+        "correctAnswerFr": "D'accord",
+        "optionsFr": [
+          "Je ne peux pas",
+          "Ajoutez-moi un peu",
+          "D'accord",
+          "Le prix est élevé"
+        ],
+        "explain": "\"እሺ\" = OK, all right.",
+        "explainFr": "« እሺ » = D'accord."
+      },
+      {
+        "id": "am-k5a3-q9",
+        "type": "multiple-choice",
+        "question": "Meron brought things for the shop and says: \"እሺ፣ አርባ ብር።\" Pay in 10-birr notes.",
+        "questionFr": "Meron a livré la boutique et dit : « እሺ፣ አርባ ብር። » Paie en billets de 10 birr.",
+        "correctAnswer": "40",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "A deal: 40 birr.",
+        "explainFr": "Marché conclu : 40 birr.",
+        "act": {
+          "scene": "shop",
+          "line": "እሺ፣ አርባ ብር።",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "am-k5a3-q10",
+        "type": "type-answer",
+        "question": "Type \"Add a little for me\" in Amharic",
+        "questionFr": "Écris « Ajoutez-moi un peu » en amharique",
+        "correctAnswer": "ጨምሩልኝ",
+        "explain": "\"ጨምሩ\" = add, \"-ልኝ\" = for me: a good customer asks for a little extra.",
+        "explainFr": "« ጨምሩ » = ajoutez, « -ልኝ » = pour moi : un bon client demande un petit plus."
+      },
+      {
+        "id": "am-k5a3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"OK, all right\" in Amharic?",
+        "questionFr": "Comment dit-on « D'accord » en amharique ?",
+        "correctAnswer": "እሺ",
+        "options": [
+          "ጨምሩልኝ",
+          "አልችልም",
+          "እሺ",
+          "ትንሽ ይቀንሱ"
+        ],
+        "explain": "\"እሺ\" = OK, all right.",
+        "explainFr": "« እሺ » = D'accord."
+      },
+      {
+        "id": "am-k5a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Price\" in Amharic?",
+        "questionFr": "Comment dit-on « Prix » en amharique ?",
+        "correctAnswer": "ዋጋ",
+        "options": [
+          "አልችልም",
+          "እሺ",
+          "ዋጋ",
+          "ጨምሩልኝ"
+        ],
+        "explain": "\"ዋጋ\" = Price.",
+        "explainFr": "« ዋጋ » = Prix."
+      },
+      {
+        "id": "am-k5a3-q13",
+        "type": "multiple-choice",
+        "question": "You buy a lot. You smile and ask for a little extra. What do you say?",
+        "questionFr": "Tu achètes beaucoup. Tu souris et demandes un petit plus. Que dis-tu ?",
+        "correctAnswer": "ጨምሩልኝ",
+        "options": [
+          "ጨምሩልኝ",
+          "ትንሽ ይቀንሱ",
+          "አልችልም",
+          "አለቀ"
+        ]
+      },
+      {
+        "id": "am-k5a3-q14",
+        "type": "type-answer",
+        "question": "Type \"Lower it a little\" in Amharic",
+        "questionFr": "Écris « Baissez un peu » en amharique",
+        "correctAnswer": "ትንሽ ይቀንሱ",
+        "explain": "\"ትንሽ ይቀንሱ\" = Lower it a little.",
+        "explainFr": "« ትንሽ ይቀንሱ » = Baissez un peu."
+      },
+      {
+        "id": "am-k5a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"The price is high\" in Amharic?",
+        "questionFr": "Comment dit-on « Le prix est élevé » en amharique ?",
+        "correctAnswer": "ዋጋው ውድ ነው",
+        "options": [
+          "ትንሽ ይቀንሱ",
+          "ዋጋ",
+          "ጨምሩልኝ",
+          "ዋጋው ውድ ነው"
+        ],
+        "explain": "\"ዋጋው\" = the price, \"ውድ ነው\" = is dear.",
+        "explainFr": "« ዋጋው » = le prix, « ውድ ነው » = est cher."
+      },
+      {
+        "id": "am-k5a3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lower it a little\" in Amharic?",
+        "questionFr": "Comment dit-on « Baissez un peu » en amharique ?",
+        "correctAnswer": "ትንሽ ይቀንሱ",
+        "options": [
+          "ዋጋው ውድ ነው",
+          "ጨምሩልኝ",
+          "ትንሽ ይቀንሱ",
+          "አልችልም"
+        ],
+        "explain": "\"ትንሽ ይቀንሱ\" = Lower it a little.",
+        "explainFr": "« ትንሽ ይቀንሱ » = Baissez un peu."
+      },
+      {
+        "id": "am-k5a3-q17",
+        "type": "multiple-choice",
+        "question": "Gash Tesfaye brought things for the shop and says: \"ሁሉም ሃምሳ ብር።\" Pay in 10-birr notes.",
+        "questionFr": "Gash Tesfaye a livré la boutique et dit : « ሁሉም ሃምሳ ብር። » Paie en billets de 10 birr.",
+        "correctAnswer": "50",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "50 birr in all.",
+        "explainFr": "50 birr en tout.",
+        "act": {
+          "scene": "shop",
+          "line": "ሁሉም ሃምሳ ብር።",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "am-k5a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Add a little for me\" in Amharic?",
+        "questionFr": "Comment dit-on « Ajoutez-moi un peu » en amharique ?",
+        "correctAnswer": "ጨምሩልኝ",
+        "options": [
+          "ትንሽ ይቀንሱ",
+          "ጨምሩልኝ",
+          "ዋጋ",
+          "አልችልም"
+        ],
+        "explain": "\"ጨምሩ\" = add, \"-ልኝ\" = for me: a good customer asks for a little extra.",
+        "explainFr": "« ጨምሩ » = ajoutez, « -ልኝ » = pour moi : un bon client demande un petit plus."
+      },
+      {
+        "id": "am-k5a3-q19",
+        "type": "type-answer",
+        "question": "Type \"The price is high\" in Amharic",
+        "questionFr": "Écris « Le prix est élevé » en amharique",
+        "correctAnswer": "ዋጋው ውድ ነው",
+        "explain": "\"ዋጋው\" = the price, \"ውድ ነው\" = is dear.",
+        "explainFr": "« ዋጋው » = le prix, « ውድ ነው » = est cher."
+      },
+      {
+        "id": "am-k5a3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"I cannot\" in Amharic?",
+        "questionFr": "Comment dit-on « Je ne peux pas » en amharique ?",
+        "correctAnswer": "አልችልም",
+        "options": [
+          "ትንሽ ይቀንሱ",
+          "አልችልም",
+          "እሺ",
+          "ጨምሩልኝ"
+        ],
+        "explain": "\"አል-…-ም\" = not: እችላለሁ (I can), አልችልም (I cannot).",
+        "explainFr": "« አል-…-ም » = ne … pas : እችላለሁ (je peux), አልችልም (je ne peux pas)."
+      }
+    ]
+  },
+  {
+    "id": "am-k5a-4",
+    "stageId": "amharic-stage-5",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "ራስ, ዓይን, እጅ: the body",
+    "titleFr": "ራስ, ዓይን, እጅ : le corps",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k5a4-q1",
+        "type": "multiple-choice",
+        "question": "What does \"ራስ\" mean?",
+        "questionFr": "Que veut dire « ራስ » ?",
+        "correctAnswer": "Head",
+        "options": [
+          "Hand",
+          "Ear",
+          "Eye",
+          "Head"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Main",
+          "Oreille",
+          "Œil",
+          "Tête"
+        ],
+        "explain": "\"ራስ\" = head; it is also a noble title: Ras Tafari.",
+        "explainFr": "« ራስ » = tête ; c'est aussi un titre de noblesse : Ras Tafari."
+      },
+      {
+        "id": "am-k5a4-q2",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"ራስዎን ያሳዩ።\"",
+        "questionFr": "Fais ce que dit Meron : « ራስዎን ያሳዩ። »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"ያሳዩ\" = show; \"ራስዎን\" = your head.",
+        "explainFr": "« ያሳዩ » = montrez ; « ራስዎን » = votre tête.",
+        "act": {
+          "scene": "body",
+          "line": "ራስዎን ያሳዩ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k5a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ዓይን\" mean?",
+        "questionFr": "Que veut dire « ዓይን » ?",
+        "correctAnswer": "Eye",
+        "options": [
+          "Head",
+          "Leg, foot",
+          "Mouth",
+          "Eye"
+        ],
+        "correctAnswerFr": "Œil",
+        "optionsFr": [
+          "Tête",
+          "Jambe, pied",
+          "Bouche",
+          "Œil"
+        ],
+        "explain": "\"ዓይን\" = Eye.",
+        "explainFr": "« ዓይን » = Œil."
+      },
+      {
+        "id": "am-k5a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"አፍንጫ\" mean?",
+        "questionFr": "Que veut dire « አፍንጫ » ?",
+        "correctAnswer": "Nose",
+        "options": [
+          "Mouth",
+          "Nose",
+          "Head",
+          "Leg, foot"
+        ],
+        "correctAnswerFr": "Nez",
+        "optionsFr": [
+          "Bouche",
+          "Nez",
+          "Tête",
+          "Jambe, pied"
+        ],
+        "explain": "\"አፍንጫ\" = Nose.",
+        "explainFr": "« አፍንጫ » = Nez."
+      },
+      {
+        "id": "am-k5a4-q5",
+        "type": "multiple-choice",
+        "question": "Do what Dawit says: \"ዓይንዎን ያሳዩ።\"",
+        "questionFr": "Fais ce que dit Dawit : « ዓይንዎን ያሳዩ። »",
+        "correctAnswer": "Eyes",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Yeux",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"ዓይን\" = eye.",
+        "explainFr": "« ዓይን » = œil.",
+        "act": {
+          "scene": "body",
+          "line": "ዓይንዎን ያሳዩ።",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "am-k5a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"አፍ\" mean?",
+        "questionFr": "Que veut dire « አፍ » ?",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Leg, foot",
+          "Mouth",
+          "Head",
+          "Hand"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Jambe, pied",
+          "Bouche",
+          "Tête",
+          "Main"
+        ],
+        "explain": "\"አፍ\" = Mouth.",
+        "explainFr": "« አፍ » = Bouche."
+      },
+      {
+        "id": "am-k5a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ጆሮ\" mean?",
+        "questionFr": "Que veut dire « ጆሮ » ?",
+        "correctAnswer": "Ear",
+        "options": [
+          "Ear",
+          "Hand",
+          "Head",
+          "Nose"
+        ],
+        "correctAnswerFr": "Oreille",
+        "optionsFr": [
+          "Oreille",
+          "Main",
+          "Tête",
+          "Nez"
+        ],
+        "explain": "\"ጆሮ\" = Ear.",
+        "explainFr": "« ጆሮ » = Oreille."
+      },
+      {
+        "id": "am-k5a4-q8",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"አፍንጫዎን ያሳዩ።\"",
+        "questionFr": "Fais ce que dit Meron : « አፍንጫዎን ያሳዩ። »",
+        "correctAnswer": "Nose",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Nez",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"አፍንጫ\" = nose.",
+        "explainFr": "« አፍንጫ » = nez.",
+        "act": {
+          "scene": "body",
+          "line": "አፍንጫዎን ያሳዩ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k5a4-q9",
+        "type": "multiple-choice",
+        "question": "What does \"እጅ\" mean?",
+        "questionFr": "Que veut dire « እጅ » ?",
+        "correctAnswer": "Hand",
+        "options": [
+          "Eye",
+          "Hand",
+          "Mouth",
+          "Head"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Œil",
+          "Main",
+          "Bouche",
+          "Tête"
+        ],
+        "explain": "\"እጅ\" = Hand.",
+        "explainFr": "« እጅ » = Main."
+      },
+      {
+        "id": "am-k5a4-q10",
+        "type": "multiple-choice",
+        "question": "What does \"እግር\" mean?",
+        "questionFr": "Que veut dire « እግር » ?",
+        "correctAnswer": "Leg, foot",
+        "options": [
+          "Nose",
+          "Leg, foot",
+          "Head",
+          "Hand"
+        ],
+        "correctAnswerFr": "Jambe, pied",
+        "optionsFr": [
+          "Nez",
+          "Jambe, pied",
+          "Tête",
+          "Main"
+        ],
+        "explain": "\"እግር\" = Leg, foot.",
+        "explainFr": "« እግር » = Jambe, pied."
+      },
+      {
+        "id": "am-k5a4-q11",
+        "type": "multiple-choice",
+        "question": "Do what Gash Tesfaye says: \"አፍዎን ያሳዩ።\"",
+        "questionFr": "Fais ce que dit Gash Tesfaye : « አፍዎን ያሳዩ። »",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"አፍ\" = mouth.",
+        "explainFr": "« አፍ » = bouche.",
+        "act": {
+          "scene": "body",
+          "line": "አፍዎን ያሳዩ።",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "am-k5a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hand\" in Amharic?",
+        "questionFr": "Comment dit-on « Main » en amharique ?",
+        "correctAnswer": "እጅ",
+        "options": [
+          "እጅ",
+          "አፍንጫ",
+          "ጆሮ",
+          "ራስ"
+        ],
+        "explain": "\"እጅ\" = Hand.",
+        "explainFr": "« እጅ » = Main."
+      },
+      {
+        "id": "am-k5a4-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Head\" in Amharic?",
+        "questionFr": "Comment dit-on « Tête » en amharique ?",
+        "correctAnswer": "ራስ",
+        "options": [
+          "ራስ",
+          "ጆሮ",
+          "አፍንጫ",
+          "እጅ"
+        ],
+        "explain": "\"ራስ\" = head; it is also a noble title: Ras Tafari.",
+        "explainFr": "« ራስ » = tête ; c'est aussi un titre de noblesse : Ras Tafari."
+      },
+      {
+        "id": "am-k5a4-q14",
+        "type": "multiple-choice",
+        "question": "Do what Dawit says: \"ጆሮዎን ያሳዩ።\"",
+        "questionFr": "Fais ce que dit Dawit : « ጆሮዎን ያሳዩ። »",
+        "correctAnswer": "Ear",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Ear"
+        ],
+        "correctAnswerFr": "Oreille",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Oreille"
+        ],
+        "explain": "\"ጆሮ\" = ear.",
+        "explainFr": "« ጆሮ » = oreille.",
+        "act": {
+          "scene": "body",
+          "line": "ጆሮዎን ያሳዩ።",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "am-k5a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ear\" in Amharic?",
+        "questionFr": "Comment dit-on « Oreille » en amharique ?",
+        "correctAnswer": "ጆሮ",
+        "options": [
+          "ዓይን",
+          "ጆሮ",
+          "አፍንጫ",
+          "ራስ"
+        ],
+        "explain": "\"ጆሮ\" = Ear.",
+        "explainFr": "« ጆሮ » = Oreille."
+      },
+      {
+        "id": "am-k5a4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nose\" in Amharic?",
+        "questionFr": "Comment dit-on « Nez » en amharique ?",
+        "correctAnswer": "አፍንጫ",
+        "options": [
+          "አፍ",
+          "ራስ",
+          "አፍንጫ",
+          "ዓይን"
+        ],
+        "explain": "\"አፍንጫ\" = Nose.",
+        "explainFr": "« አፍንጫ » = Nez."
+      },
+      {
+        "id": "am-k5a4-q17",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"እጅዎን ያሳዩኝ።\"",
+        "questionFr": "Fais ce que dit Meron : « እጅዎን ያሳዩኝ። »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "\"ያሳዩኝ\" = show me. እጅ = hand.",
+        "explainFr": "« ያሳዩኝ » = montrez-moi. እጅ = main.",
+        "act": {
+          "scene": "body",
+          "line": "እጅዎን ያሳዩኝ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k5a4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eye\" in Amharic?",
+        "questionFr": "Comment dit-on « Œil » en amharique ?",
+        "correctAnswer": "ዓይን",
+        "options": [
+          "አፍንጫ",
+          "አፍ",
+          "ራስ",
+          "ዓይን"
+        ],
+        "explain": "\"ዓይን\" = Eye.",
+        "explainFr": "« ዓይን » = Œil."
+      },
+      {
+        "id": "am-k5a4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mouth\" in Amharic?",
+        "questionFr": "Comment dit-on « Bouche » en amharique ?",
+        "correctAnswer": "አፍ",
+        "options": [
+          "እጅ",
+          "አፍ",
+          "ራስ",
+          "ጆሮ"
+        ],
+        "explain": "\"አፍ\" = Mouth.",
+        "explainFr": "« አፍ » = Bouche."
+      },
+      {
+        "id": "am-k5a4-q20",
+        "type": "multiple-choice",
+        "question": "Do what Gash Tesfaye says: \"እግርዎን ያሳዩ።\"",
+        "questionFr": "Fais ce que dit Gash Tesfaye : « እግርዎን ያሳዩ። »",
+        "correctAnswer": "Leg and foot",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Leg and foot"
+        ],
+        "correctAnswerFr": "Jambe et pied",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Jambe et pied"
+        ],
+        "explain": "\"እግር\" = leg and foot.",
+        "explainFr": "« እግር » = jambe et pied.",
+        "act": {
+          "scene": "body",
+          "line": "እግርዎን ያሳዩ።",
+          "npc": "elder"
+        }
+      }
+    ]
+  },
+  {
+    "id": "am-k5a-5",
+    "stageId": "amharic-stage-5",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the market chest",
+    "titleFr": "Révision : le coffre du marché",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k5a5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"The price is high\" in Amharic?",
+        "questionFr": "Comment dit-on « Le prix est élevé » en amharique ?",
+        "correctAnswer": "ዋጋው ውድ ነው",
+        "options": [
+          "ትንሽ ይቀንሱ",
+          "ዋጋ",
+          "ጨምሩልኝ",
+          "ዋጋው ውድ ነው"
+        ],
+        "explain": "\"ዋጋው\" = the price, \"ውድ ነው\" = is dear.",
+        "explainFr": "« ዋጋው » = le prix, « ውድ ነው » = est cher."
+      },
+      {
+        "id": "am-k5a5-q2",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ቆንጆውን ነጠላ ይስጡኝ።\"",
+        "questionFr": "Fais ce que demande Meron : « ቆንጆውን ነጠላ ይስጡኝ። »",
+        "correctAnswer": "Give the head-tie",
+        "options": [
+          "Give the cap",
+          "Give the sandals",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le foulard",
+        "optionsFr": [
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "\"ቆንጆውን\" = the beautiful one: the pretty netela.",
+        "explainFr": "« ቆንጆውን » = le beau : le joli netela.",
+        "act": {
+          "scene": "cloth",
+          "line": "ቆንጆውን ነጠላ ይስጡኝ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k5a5-q3",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"አፍንጫዎን ያሳዩ።\"",
+        "questionFr": "Fais ce que dit Meron : « አፍንጫዎን ያሳዩ። »",
+        "correctAnswer": "Nose",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Nez",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"አፍንጫ\" = nose.",
+        "explainFr": "« አፍንጫ » = nez.",
+        "act": {
+          "scene": "body",
+          "line": "አፍንጫዎን ያሳዩ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k5a5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"ዓይን\" mean?",
+        "questionFr": "Que veut dire « ዓይን » ?",
+        "correctAnswer": "Eye",
+        "options": [
+          "Head",
+          "Leg, foot",
+          "Mouth",
+          "Eye"
+        ],
+        "correctAnswerFr": "Œil",
+        "optionsFr": [
+          "Tête",
+          "Jambe, pied",
+          "Bouche",
+          "Œil"
+        ],
+        "explain": "\"ዓይን\" = Eye.",
+        "explainFr": "« ዓይን » = Œil."
+      },
+      {
+        "id": "am-k5a5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"ዓርብ\" mean?",
+        "questionFr": "Que veut dire « ዓርብ » ?",
+        "correctAnswer": "Friday",
+        "options": [
+          "Sunday",
+          "Thursday",
+          "Friday",
+          "Monday"
+        ],
+        "correctAnswerFr": "Vendredi",
+        "optionsFr": [
+          "Dimanche",
+          "Jeudi",
+          "Vendredi",
+          "Lundi"
+        ],
+        "explain": "\"ዓርብ\" = Friday: the big prayer at the mosque, and a fasting day for Orthodox Christians.",
+        "explainFr": "« ዓርብ » = vendredi : la grande prière à la mosquée, et un jour de jeûne pour les orthodoxes."
+      },
+      {
+        "id": "am-k5a5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ሰኞ\" mean?",
+        "questionFr": "Que veut dire « ሰኞ » ?",
+        "correctAnswer": "Monday",
+        "options": [
+          "Sunday",
+          "Tuesday",
+          "Friday",
+          "Monday"
+        ],
+        "correctAnswerFr": "Lundi",
+        "optionsFr": [
+          "Dimanche",
+          "Mardi",
+          "Vendredi",
+          "Lundi"
+        ],
+        "explain": "\"ሰኞ\" = Monday.",
+        "explainFr": "« ሰኞ » = Lundi."
+      },
+      {
+        "id": "am-k5a5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ደንበኛ\" mean?",
+        "questionFr": "Que veut dire « ደንበኛ » ?",
+        "correctAnswer": "Regular customer",
+        "options": [
+          "Market",
+          "Regular customer",
+          "Gabi (thick cotton shawl)",
+          "Trousers"
+        ],
+        "correctAnswerFr": "Client fidèle",
+        "optionsFr": [
+          "Marché",
+          "Client fidèle",
+          "Gabi (épais châle de coton)",
+          "Pantalon"
+        ],
+        "explain": "\"ደንበኛ\" = the customer who always comes back to the same seller.",
+        "explainFr": "« ደንበኛ » = le client qui revient toujours chez le même vendeur."
+      },
+      {
+        "id": "am-k5a5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lower it a little\" in Amharic?",
+        "questionFr": "Comment dit-on « Baissez un peu » en amharique ?",
+        "correctAnswer": "ትንሽ ይቀንሱ",
+        "options": [
+          "ዋጋው ውድ ነው",
+          "ጨምሩልኝ",
+          "ትንሽ ይቀንሱ",
+          "አልችልም"
+        ],
+        "explain": "\"ትንሽ ይቀንሱ\" = Lower it a little.",
+        "explainFr": "« ትንሽ ይቀንሱ » = Baissez un peu."
+      },
+      {
+        "id": "am-k5a5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Add a little for me\" in Amharic?",
+        "questionFr": "Comment dit-on « Ajoutez-moi un peu » en amharique ?",
+        "correctAnswer": "ጨምሩልኝ",
+        "options": [
+          "ትንሽ ይቀንሱ",
+          "ጨምሩልኝ",
+          "ዋጋ",
+          "አልችልም"
+        ],
+        "explain": "\"ጨምሩ\" = add, \"-ልኝ\" = for me: a good customer asks for a little extra.",
+        "explainFr": "« ጨምሩ » = ajoutez, « -ልኝ » = pour moi : un bon client demande un petit plus."
+      },
+      {
+        "id": "am-k5a5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"ሱሪ\" mean?",
+        "questionFr": "Que veut dire « ሱሪ » ?",
+        "correctAnswer": "Trousers",
+        "options": [
+          "Regular customer",
+          "Dress",
+          "Trousers",
+          "Gabi (thick cotton shawl)"
+        ],
+        "correctAnswerFr": "Pantalon",
+        "optionsFr": [
+          "Client fidèle",
+          "Robe",
+          "Pantalon",
+          "Gabi (épais châle de coton)"
+        ],
+        "explain": "\"ሱሪ\" = Trousers.",
+        "explainFr": "« ሱሪ » = Pantalon."
+      },
+      {
+        "id": "am-k5a5-q11",
+        "type": "multiple-choice",
+        "question": "The cloth is 50 birr. You think it is too much. What do you say?",
+        "questionFr": "Le tissu coûte 50 birr. Tu trouves ça trop. Que dis-tu ?",
+        "correctAnswer": "ዋጋው ውድ ነው፣ ትንሽ ይቀንሱ",
+        "options": [
+          "ዋጋው ውድ ነው፣ ትንሽ ይቀንሱ",
+          "መልሱን ይስጡኝ",
+          "ቆንጆ ነው",
+          "አመሰግናለሁ"
+        ]
+      },
+      {
+        "id": "am-k5a5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"እጅ\" mean?",
+        "questionFr": "Que veut dire « እጅ » ?",
+        "correctAnswer": "Hand",
+        "options": [
+          "Eye",
+          "Hand",
+          "Mouth",
+          "Head"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Œil",
+          "Main",
+          "Bouche",
+          "Tête"
+        ],
+        "explain": "\"እጅ\" = Hand.",
+        "explainFr": "« እጅ » = Main."
+      },
+      {
+        "id": "am-k5a5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Friday\" in Amharic?",
+        "questionFr": "Comment dit-on « Vendredi » en amharique ?",
+        "correctAnswer": "ዓርብ",
+        "options": [
+          "ቅዳሜ",
+          "ዓርብ",
+          "ሰኞ",
+          "ሐሙስ"
+        ],
+        "explain": "\"ዓርብ\" = Friday: the big prayer at the mosque, and a fasting day for Orthodox Christians.",
+        "explainFr": "« ዓርብ » = vendredi : la grande prière à la mosquée, et un jour de jeûne pour les orthodoxes."
+      },
+      {
+        "id": "am-k5a5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mouth\" in Amharic?",
+        "questionFr": "Comment dit-on « Bouche » en amharique ?",
+        "correctAnswer": "አፍ",
+        "options": [
+          "እጅ",
+          "አፍ",
+          "ራስ",
+          "ጆሮ"
+        ],
+        "explain": "\"አፍ\" = Mouth.",
+        "explainFr": "« አፍ » = Bouche."
+      },
+      {
+        "id": "am-k5a5-q15",
+        "type": "multiple-choice",
+        "question": "Meron brought things for the shop and says: \"እሺ፣ አርባ ብር።\" Pay in 10-birr notes.",
+        "questionFr": "Meron a livré la boutique et dit : « እሺ፣ አርባ ብር። » Paie en billets de 10 birr.",
+        "correctAnswer": "40",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "A deal: 40 birr.",
+        "explainFr": "Marché conclu : 40 birr.",
+        "act": {
+          "scene": "shop",
+          "line": "እሺ፣ አርባ ብር።",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "am-k5a5-q16",
+        "type": "multiple-choice",
+        "question": "Wednesday comes after Tuesday. Which day?",
+        "questionFr": "Mercredi vient après mardi. Lequel ?",
+        "correctAnswer": "ረቡዕ",
+        "options": [
+          "ረቡዕ",
+          "ማክሰኞ",
+          "ቅዳሜ",
+          "እሁድ"
+        ]
+      },
+      {
+        "id": "am-k5a5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eye\" in Amharic?",
+        "questionFr": "Comment dit-on « Œil » en amharique ?",
+        "correctAnswer": "ዓይን",
+        "options": [
+          "አፍንጫ",
+          "አፍ",
+          "ራስ",
+          "ዓይን"
+        ],
+        "explain": "\"ዓይን\" = Eye.",
+        "explainFr": "« ዓይን » = Œil."
+      },
+      {
+        "id": "am-k5a5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"እሁድ\" mean?",
+        "questionFr": "Que veut dire « እሁድ » ?",
+        "correctAnswer": "Sunday",
+        "options": [
+          "Wednesday",
+          "Sunday",
+          "Thursday",
+          "Friday"
+        ],
+        "correctAnswerFr": "Dimanche",
+        "optionsFr": [
+          "Mercredi",
+          "Dimanche",
+          "Jeudi",
+          "Vendredi"
+        ],
+        "explain": "\"እሁድ\" = Sunday.",
+        "explainFr": "« እሁድ » = Dimanche."
+      },
+      {
+        "id": "am-k5a5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Trousers\" in Amharic?",
+        "questionFr": "Comment dit-on « Pantalon » en amharique ?",
+        "correctAnswer": "ሱሪ",
+        "options": [
+          "ጋቢ",
+          "መርካቶ",
+          "ሱሪ",
+          "ቀሚስ"
+        ],
+        "explain": "\"ሱሪ\" = Trousers.",
+        "explainFr": "« ሱሪ » = Pantalon."
+      },
+      {
+        "id": "am-k5a5-q20",
+        "type": "type-answer",
+        "question": "Type \"Market\" in Amharic",
+        "questionFr": "Écris « Marché » en amharique",
+        "correctAnswer": "ገበያ",
+        "explain": "\"ገበያ\" = market; Merkato (መርካቶ) in Addis Ababa is one of the biggest open markets in Africa.",
+        "explainFr": "« ገበያ » = marché ; Merkato (መርካቶ) à Addis-Abeba est l'un des plus grands marchés à ciel ouvert d'Afrique."
+      }
+    ]
+  },
+  {
+    "id": "am-k5a-6",
+    "stageId": "amharic-stage-5",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A Saturday at Merkato",
+    "titleFr": "Un samedi à Merkato",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k5a6-q1",
+        "type": "multiple-choice",
+        "question": "Saturday morning: Meron says \"ወደ መርካቶ እንሂድ!\" What does she want?",
+        "questionFr": "Samedi matin : Meron dit « ወደ መርካቶ እንሂድ ! » Que veut-elle ?",
+        "correctAnswer": "To go to Merkato",
+        "options": [
+          "To go to Merkato",
+          "To sleep",
+          "To cook",
+          "To go to school"
+        ],
+        "correctAnswerFr": "Aller à Merkato",
+        "optionsFr": [
+          "Aller à Merkato",
+          "Dormir",
+          "Cuisiner",
+          "Aller à l'école"
+        ],
+        "explain": "\"እንሂድ\" = let us go.",
+        "explainFr": "« እንሂድ » = allons-y.",
+        "talk": {
+          "who": "ada",
+          "line": "ወደ መርካቶ እንሂድ!",
+          "wave": true
+        }
+      },
+      {
+        "id": "am-k5a6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"ዓይን\" mean?",
+        "questionFr": "Que veut dire « ዓይን » ?",
+        "correctAnswer": "Eye",
+        "options": [
+          "Head",
+          "Leg, foot",
+          "Mouth",
+          "Eye"
+        ],
+        "correctAnswerFr": "Œil",
+        "optionsFr": [
+          "Tête",
+          "Jambe, pied",
+          "Bouche",
+          "Œil"
+        ],
+        "explain": "\"ዓይን\" = Eye.",
+        "explainFr": "« ዓይን » = Œil."
+      },
+      {
+        "id": "am-k5a6-q3",
+        "type": "type-answer",
+        "question": "Type \"Market\" in Amharic",
+        "questionFr": "Écris « Marché » en amharique",
+        "correctAnswer": "ገበያ",
+        "explain": "\"ገበያ\" = market; Merkato (መርካቶ) in Addis Ababa is one of the biggest open markets in Africa.",
+        "explainFr": "« ገበያ » = marché ; Merkato (መርካቶ) à Addis-Abeba est l'un des plus grands marchés à ciel ouvert d'Afrique."
+      },
+      {
+        "id": "am-k5a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ጨርቁን ይስጡኝ።\"",
+        "questionFr": "Fais ce que demande Meron : « ጨርቁን ይስጡኝ። »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "The cloth.",
+        "explainFr": "Le tissu.",
+        "act": {
+          "scene": "cloth",
+          "line": "ጨርቁን ይስጡኝ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k5a6-q5",
+        "type": "multiple-choice",
+        "question": "The cloth is 50 birr. You think it is too much. What do you say?",
+        "questionFr": "Le tissu coûte 50 birr. Tu trouves ça trop. Que dis-tu ?",
+        "correctAnswer": "ዋጋው ውድ ነው፣ ትንሽ ይቀንሱ",
+        "options": [
+          "ዋጋው ውድ ነው፣ ትንሽ ይቀንሱ",
+          "መልሱን ይስጡኝ",
+          "ቆንጆ ነው",
+          "አመሰግናለሁ"
+        ]
+      },
+      {
+        "id": "am-k5a6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Market\" in Amharic?",
+        "questionFr": "Comment dit-on « Marché » en amharique ?",
+        "correctAnswer": "ገበያ",
+        "options": [
+          "ሱሪ",
+          "ጋቢ",
+          "መርካቶ",
+          "ገበያ"
+        ],
+        "explain": "\"ገበያ\" = market; Merkato (መርካቶ) in Addis Ababa is one of the biggest open markets in Africa.",
+        "explainFr": "« ገበያ » = marché ; Merkato (መርካቶ) à Addis-Abeba est l'un des plus grands marchés à ciel ouvert d'Afrique."
+      },
+      {
+        "id": "am-k5a6-q7",
+        "type": "multiple-choice",
+        "question": "Too dear! What do you say?",
+        "questionFr": "Trop cher ! Que dis-tu ?",
+        "correctAnswer": "ዋጋው ውድ ነው፣ ትንሽ ይቀንሱ",
+        "options": [
+          "ዋጋው ውድ ነው፣ ትንሽ ይቀንሱ",
+          "መልሱን ይስጡኝ",
+          "አልችልም",
+          "እንሂድ"
+        ]
+      },
+      {
+        "id": "am-k5a6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ዋጋ\" mean?",
+        "questionFr": "Que veut dire « ዋጋ » ?",
+        "correctAnswer": "Price",
+        "options": [
+          "I cannot",
+          "The price is high",
+          "Lower it a little",
+          "Price"
+        ],
+        "correctAnswerFr": "Prix",
+        "optionsFr": [
+          "Je ne peux pas",
+          "Le prix est élevé",
+          "Baissez un peu",
+          "Prix"
+        ],
+        "explain": "\"ዋጋ\" = Price.",
+        "explainFr": "« ዋጋ » = Prix."
+      },
+      {
+        "id": "am-k5a6-q9",
+        "type": "type-answer",
+        "question": "Type \"Lower it a little\" in Amharic",
+        "questionFr": "Écris « Baissez un peu » en amharique",
+        "correctAnswer": "ትንሽ ይቀንሱ",
+        "explain": "\"ትንሽ ይቀንሱ\" = Lower it a little.",
+        "explainFr": "« ትንሽ ይቀንሱ » = Baissez un peu."
+      },
+      {
+        "id": "am-k5a6-q10",
+        "type": "multiple-choice",
+        "question": "Meron brought things for the shop and says: \"እሺ፣ አርባ ብር።\" Pay in 10-birr notes.",
+        "questionFr": "Meron a livré la boutique et dit : « እሺ፣ አርባ ብር። » Paie en billets de 10 birr.",
+        "correctAnswer": "40",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "40 birr.",
+        "explainFr": "40 birr.",
+        "act": {
+          "scene": "shop",
+          "line": "እሺ፣ አርባ ብር።",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "am-k5a6-q11",
+        "type": "multiple-choice",
+        "question": "Wednesday comes after Tuesday. Which day?",
+        "questionFr": "Mercredi vient après mardi. Lequel ?",
+        "correctAnswer": "ረቡዕ",
+        "options": [
+          "ረቡዕ",
+          "ማክሰኞ",
+          "ቅዳሜ",
+          "እሁድ"
+        ]
+      },
+      {
+        "id": "am-k5a6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"አፍ\" mean?",
+        "questionFr": "Que veut dire « አፍ » ?",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Leg, foot",
+          "Mouth",
+          "Head",
+          "Hand"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Jambe, pied",
+          "Bouche",
+          "Tête",
+          "Main"
+        ],
+        "explain": "\"አፍ\" = Mouth.",
+        "explainFr": "« አፍ » = Bouche."
+      },
+      {
+        "id": "am-k5a6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Gash Tesfaye says: \"ብዙ ሰው አለ! እጅዎን ያሳዩኝ።\"",
+        "questionFr": "Fais ce que dit Gash Tesfaye : « ብዙ ሰው አለ! እጅዎን ያሳዩኝ። »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "Big crowd: give Gash Tesfaye your hand so you don't get lost.",
+        "explainFr": "Grande foule : donne la main à Gash Tesfaye pour ne pas te perdre.",
+        "act": {
+          "scene": "body",
+          "line": "ብዙ ሰው አለ! እጅዎን ያሳዩኝ።",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "am-k5a6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"ዋጋው ውድ ነው\" mean?",
+        "questionFr": "Que veut dire « ዋጋው ውድ ነው » ?",
+        "correctAnswer": "The price is high",
+        "options": [
+          "OK, all right",
+          "Lower it a little",
+          "Add a little for me",
+          "The price is high"
+        ],
+        "correctAnswerFr": "Le prix est élevé",
+        "optionsFr": [
+          "D'accord",
+          "Baissez un peu",
+          "Ajoutez-moi un peu",
+          "Le prix est élevé"
+        ],
+        "explain": "\"ዋጋው\" = the price, \"ውድ ነው\" = is dear.",
+        "explainFr": "« ዋጋው » = le prix, « ውድ ነው » = est cher."
+      },
+      {
+        "id": "am-k5a6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ear\" in Amharic?",
+        "questionFr": "Comment dit-on « Oreille » en amharique ?",
+        "correctAnswer": "ጆሮ",
+        "options": [
+          "ዓይን",
+          "ጆሮ",
+          "አፍንጫ",
+          "ራስ"
+        ],
+        "explain": "\"ጆሮ\" = Ear.",
+        "explainFr": "« ጆሮ » = Oreille."
+      },
+      {
+        "id": "am-k5a6-q16",
+        "type": "multiple-choice",
+        "question": "Do what Dawit asks: \"ጫማውን እፈልጋለሁ።\"",
+        "questionFr": "Fais ce que demande Dawit : « ጫማውን እፈልጋለሁ። »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "New shoes for Dawit.",
+        "explainFr": "Des chaussures pour Dawit.",
+        "act": {
+          "scene": "cloth",
+          "line": "ጫማውን እፈልጋለሁ።",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "am-k5a6-q17",
+        "type": "type-answer",
+        "question": "Type \"The price is high\" in Amharic",
+        "questionFr": "Écris « Le prix est élevé » en amharique",
+        "correctAnswer": "ዋጋው ውድ ነው",
+        "explain": "\"ዋጋው\" = the price, \"ውድ ነው\" = is dear.",
+        "explainFr": "« ዋጋው » = le prix, « ውድ ነው » = est cher."
+      },
+      {
+        "id": "am-k5a6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"ሰኞ\" mean?",
+        "questionFr": "Que veut dire « ሰኞ » ?",
+        "correctAnswer": "Monday",
+        "options": [
+          "Sunday",
+          "Tuesday",
+          "Friday",
+          "Monday"
+        ],
+        "correctAnswerFr": "Lundi",
+        "optionsFr": [
+          "Dimanche",
+          "Mardi",
+          "Vendredi",
+          "Lundi"
+        ],
+        "explain": "\"ሰኞ\" = Monday.",
+        "explainFr": "« ሰኞ » = Lundi."
+      },
+      {
+        "id": "am-k5a6-q19",
+        "type": "multiple-choice",
+        "question": "What does \"እሁድ\" mean?",
+        "questionFr": "Que veut dire « እሁድ » ?",
+        "correctAnswer": "Sunday",
+        "options": [
+          "Wednesday",
+          "Sunday",
+          "Thursday",
+          "Friday"
+        ],
+        "correctAnswerFr": "Dimanche",
+        "optionsFr": [
+          "Mercredi",
+          "Dimanche",
+          "Jeudi",
+          "Vendredi"
+        ],
+        "explain": "\"እሁድ\" = Sunday.",
+        "explainFr": "« እሁድ » = Dimanche."
+      },
+      {
+        "id": "am-k5a6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"ትንሽ ይቀንሱ\" mean?",
+        "questionFr": "Que veut dire « ትንሽ ይቀንሱ » ?",
+        "correctAnswer": "Lower it a little",
+        "options": [
+          "OK, all right",
+          "Lower it a little",
+          "Price",
+          "The price is high"
+        ],
+        "correctAnswerFr": "Baissez un peu",
+        "optionsFr": [
+          "D'accord",
+          "Baissez un peu",
+          "Prix",
+          "Le prix est élevé"
+        ],
+        "explain": "\"ትንሽ ይቀንሱ\" = Lower it a little.",
+        "explainFr": "« ትንሽ ይቀንሱ » = Baissez un peu."
+      }
+    ]
+  },
+  {
+    "id": "am-k5a-7",
+    "stageId": "amharic-stage-5",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The market test",
+    "titleFr": "L'épreuve du marché",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k5a7-q1",
+        "type": "multiple-choice",
+        "question": "The market test. A seller asks 50 birr for a shirt worth 30. Best answer?",
+        "questionFr": "L'épreuve du marché. Une vendeuse demande 50 birr pour une chemise qui en vaut 30. Meilleure réponse ?",
+        "correctAnswer": "ዋጋው ውድ ነው፣ ትንሽ ይቀንሱ",
+        "options": [
+          "ዋጋው ውድ ነው፣ ትንሽ ይቀንሱ",
+          "እሺ፣ ይስጡኝ",
+          "አይ፣ አመሰግናለሁ",
+          "መልሱን ይስጡኝ"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "ሃምሳ ብር!"
+        }
+      },
+      {
+        "id": "am-k5a7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Monday\" in Amharic?",
+        "questionFr": "Comment dit-on « Lundi » en amharique ?",
+        "correctAnswer": "ሰኞ",
+        "options": [
+          "ሰኞ",
+          "ሐሙስ",
+          "እሁድ",
+          "ዓርብ"
+        ],
+        "explain": "\"ሰኞ\" = Monday.",
+        "explainFr": "« ሰኞ » = Lundi."
+      },
+      {
+        "id": "am-k5a7-m2",
+        "type": "type-answer",
+        "question": "Type \"The price is high\" in Amharic",
+        "questionFr": "Écris « Le prix est élevé » en amharique",
+        "correctAnswer": "ዋጋው ውድ ነው",
+        "explain": "\"ዋጋው\" = the price, \"ውድ ነው\" = is dear.",
+        "explainFr": "« ዋጋው » = le prix, « ውድ ነው » = est cher."
+      },
+      {
+        "id": "am-k5a7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Merkato (the big market)\" in Amharic?",
+        "questionFr": "Comment dit-on « Merkato (le grand marché) » en amharique ?",
+        "correctAnswer": "መርካቶ",
+        "options": [
+          "ቀሚስ",
+          "ሱሪ",
+          "መርካቶ",
+          "ጋቢ"
+        ],
+        "explain": "\"መርካቶ\" = Merkato (the big market).",
+        "explainFr": "« መርካቶ » = Merkato (le grand marché)."
+      },
+      {
+        "id": "am-k5a7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"ጋቢ\" mean?",
+        "questionFr": "Que veut dire « ጋቢ » ?",
+        "correctAnswer": "Gabi (thick cotton shawl)",
+        "options": [
+          "Gabi (thick cotton shawl)",
+          "Regular customer",
+          "Market",
+          "Dress"
+        ],
+        "correctAnswerFr": "Gabi (épais châle de coton)",
+        "optionsFr": [
+          "Gabi (épais châle de coton)",
+          "Client fidèle",
+          "Marché",
+          "Robe"
+        ],
+        "explain": "\"ጋቢ\" = the thick, warm cotton wrap; ነጠላ is the thin one.",
+        "explainFr": "« ጋቢ » = l'épais châle chaud ; ነጠላ est le fin."
+      },
+      {
+        "id": "am-k5a7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Gabi (thick cotton shawl)\" in Amharic?",
+        "questionFr": "Comment dit-on « Gabi (épais châle de coton) » en amharique ?",
+        "correctAnswer": "ጋቢ",
+        "options": [
+          "ሱሪ",
+          "ገበያ",
+          "ቀሚስ",
+          "ጋቢ"
+        ],
+        "explain": "\"ጋቢ\" = the thick, warm cotton wrap; ነጠላ is the thin one.",
+        "explainFr": "« ጋቢ » = l'épais châle chaud ; ነጠላ est le fin."
+      },
+      {
+        "id": "am-k5a7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nose\" in Amharic?",
+        "questionFr": "Comment dit-on « Nez » en amharique ?",
+        "correctAnswer": "አፍንጫ",
+        "options": [
+          "አፍ",
+          "ራስ",
+          "አፍንጫ",
+          "ዓይን"
+        ],
+        "explain": "\"አፍንጫ\" = Nose.",
+        "explainFr": "« አፍንጫ » = Nez."
+      },
+      {
+        "id": "am-k5a7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thursday\" in Amharic?",
+        "questionFr": "Comment dit-on « Jeudi » en amharique ?",
+        "correctAnswer": "ሐሙስ",
+        "options": [
+          "እሁድ",
+          "ሐሙስ",
+          "ሰኞ",
+          "ቅዳሜ"
+        ],
+        "explain": "\"ሐሙስ\" = Thursday.",
+        "explainFr": "« ሐሙስ » = Jeudi."
+      },
+      {
+        "id": "am-k5a7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"ራስ\" mean?",
+        "questionFr": "Que veut dire « ራስ » ?",
+        "correctAnswer": "Head",
+        "options": [
+          "Hand",
+          "Ear",
+          "Eye",
+          "Head"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Main",
+          "Oreille",
+          "Œil",
+          "Tête"
+        ],
+        "explain": "\"ራስ\" = head; it is also a noble title: Ras Tafari.",
+        "explainFr": "« ራስ » = tête ; c'est aussi un titre de noblesse : Ras Tafari."
+      },
+      {
+        "id": "am-k5a7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Trousers\" in Amharic?",
+        "questionFr": "Comment dit-on « Pantalon » en amharique ?",
+        "correctAnswer": "ሱሪ",
+        "options": [
+          "ጋቢ",
+          "መርካቶ",
+          "ሱሪ",
+          "ቀሚስ"
+        ],
+        "explain": "\"ሱሪ\" = Trousers.",
+        "explainFr": "« ሱሪ » = Pantalon."
+      },
+      {
+        "id": "am-k5a7-m10",
+        "type": "type-answer",
+        "question": "Type \"Add a little for me\" in Amharic",
+        "questionFr": "Écris « Ajoutez-moi un peu » en amharique",
+        "correctAnswer": "ጨምሩልኝ",
+        "explain": "\"ጨምሩ\" = add, \"-ልኝ\" = for me: a good customer asks for a little extra.",
+        "explainFr": "« ጨምሩ » = ajoutez, « -ልኝ » = pour moi : un bon client demande un petit plus."
+      },
+      {
+        "id": "am-k5a7-m11",
+        "type": "multiple-choice",
+        "question": "Do what Dawit asks: \"ጫማውን እፈልጋለሁ።\"",
+        "questionFr": "Fais ce que demande Dawit : « ጫማውን እፈልጋለሁ። »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "New shoes for Dawit.",
+        "explainFr": "Des chaussures pour Dawit.",
+        "act": {
+          "scene": "cloth",
+          "line": "ጫማውን እፈልጋለሁ።",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "am-k5a7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"ዓይን\" mean?",
+        "questionFr": "Que veut dire « ዓይን » ?",
+        "correctAnswer": "Eye",
+        "options": [
+          "Head",
+          "Leg, foot",
+          "Mouth",
+          "Eye"
+        ],
+        "correctAnswerFr": "Œil",
+        "optionsFr": [
+          "Tête",
+          "Jambe, pied",
+          "Bouche",
+          "Œil"
+        ],
+        "explain": "\"ዓይን\" = Eye.",
+        "explainFr": "« ዓይን » = Œil."
+      },
+      {
+        "id": "am-k5a7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"ጆሮ\" mean?",
+        "questionFr": "Que veut dire « ጆሮ » ?",
+        "correctAnswer": "Ear",
+        "options": [
+          "Ear",
+          "Hand",
+          "Head",
+          "Nose"
+        ],
+        "correctAnswerFr": "Oreille",
+        "optionsFr": [
+          "Oreille",
+          "Main",
+          "Tête",
+          "Nez"
+        ],
+        "explain": "\"ጆሮ\" = Ear.",
+        "explainFr": "« ጆሮ » = Oreille."
+      },
+      {
+        "id": "am-k5a7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"ዋጋ\" mean?",
+        "questionFr": "Que veut dire « ዋጋ » ?",
+        "correctAnswer": "Price",
+        "options": [
+          "I cannot",
+          "The price is high",
+          "Lower it a little",
+          "Price"
+        ],
+        "correctAnswerFr": "Prix",
+        "optionsFr": [
+          "Je ne peux pas",
+          "Le prix est élevé",
+          "Baissez un peu",
+          "Prix"
+        ],
+        "explain": "\"ዋጋ\" = Price.",
+        "explainFr": "« ዋጋ » = Prix."
+      },
+      {
+        "id": "am-k5a7-m15",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ጨርቁን ይስጡኝ።\"",
+        "questionFr": "Fais ce que demande Meron : « ጨርቁን ይስጡኝ። »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "The cloth.",
+        "explainFr": "Le tissu.",
+        "act": {
+          "scene": "cloth",
+          "line": "ጨርቁን ይስጡኝ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k5a7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sunday\" in Amharic?",
+        "questionFr": "Comment dit-on « Dimanche » en amharique ?",
+        "correctAnswer": "እሁድ",
+        "options": [
+          "እሁድ",
+          "ረቡዕ",
+          "ሰኞ",
+          "ቅዳሜ"
+        ],
+        "explain": "\"እሁድ\" = Sunday.",
+        "explainFr": "« እሁድ » = Dimanche."
+      },
+      {
+        "id": "am-k5a7-m17",
+        "type": "multiple-choice",
+        "question": "Wednesday comes after Tuesday. Which day?",
+        "questionFr": "Mercredi vient après mardi. Lequel ?",
+        "correctAnswer": "ረቡዕ",
+        "options": [
+          "ረቡዕ",
+          "ማክሰኞ",
+          "ቅዳሜ",
+          "እሁድ"
+        ]
+      },
+      {
+        "id": "am-k5a7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"ጨምሩልኝ\" mean?",
+        "questionFr": "Que veut dire « ጨምሩልኝ » ?",
+        "correctAnswer": "Add a little for me",
+        "options": [
+          "OK, all right",
+          "Add a little for me",
+          "The price is high",
+          "Lower it a little"
+        ],
+        "correctAnswerFr": "Ajoutez-moi un peu",
+        "optionsFr": [
+          "D'accord",
+          "Ajoutez-moi un peu",
+          "Le prix est élevé",
+          "Baissez un peu"
+        ],
+        "explain": "\"ጨምሩ\" = add, \"-ልኝ\" = for me: a good customer asks for a little extra.",
+        "explainFr": "« ጨምሩ » = ajoutez, « -ልኝ » = pour moi : un bon client demande un petit plus."
+      },
+      {
+        "id": "am-k5a7-q20",
+        "type": "multiple-choice",
+        "question": "The seller laughs: \"የገበያ ልጅ ነዎት!\" What are you?",
+        "questionFr": "La vendeuse rit : « የገበያ ልጅ ነዎት ! » Que es-tu ?",
+        "correctAnswer": "A child of the market",
+        "options": [
+          "A child of the market",
+          "A stranger",
+          "A drummer",
+          "A teacher"
+        ],
+        "correctAnswerFr": "Un enfant du marché",
+        "optionsFr": [
+          "Un enfant du marché",
+          "Un étranger",
+          "Un tambourineur",
+          "Un enseignant"
+        ],
+        "explain": "\"የገበያ ልጅ\" = child of the market: your title for this stage!",
+        "explainFr": "« የገበያ ልጅ » = enfant du marché : ton titre !",
+        "talk": {
+          "who": "ada",
+          "line": "የገበያ ልጅ ነዎት!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "am-k5b-1",
+    "stageId": "amharic-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "አሞኛል: I am ill",
+    "titleFr": "አሞኛል : je suis malade",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k5b1-q1",
+        "type": "multiple-choice",
+        "question": "Dawit looks pale: \"አሞኛል።\" What is wrong?",
+        "questionFr": "Dawit est pâle : « አሞኛል። » Qu'est-ce qui ne va pas ?",
+        "correctAnswer": "He is ill",
+        "options": [
+          "He is ill",
+          "He is hungry",
+          "He is happy",
+          "He is late"
+        ],
+        "correctAnswerFr": "Il est malade",
+        "optionsFr": [
+          "Il est malade",
+          "Il a faim",
+          "Il est content",
+          "Il est en retard"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "አሞኛል…"
+        }
+      },
+      {
+        "id": "am-k5b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"አሞኛል\" mean?",
+        "questionFr": "Que veut dire « አሞኛል » ?",
+        "correctAnswer": "I am ill",
+        "options": [
+          "Body",
+          "Cold, flu",
+          "I am tired",
+          "I am ill"
+        ],
+        "correctAnswerFr": "Je suis malade",
+        "optionsFr": [
+          "Corps",
+          "Rhume, grippe",
+          "Je suis fatigué",
+          "Je suis malade"
+        ],
+        "explain": "\"አሞኛል\" = I am ill (word for word: it has made me ill).",
+        "explainFr": "« አሞኛል » = je suis malade (mot à mot : ça m'a rendu malade)."
+      },
+      {
+        "id": "am-k5b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ጉንፋን\" mean?",
+        "questionFr": "Que veut dire « ጉንፋን » ?",
+        "correctAnswer": "Cold, flu",
+        "options": [
+          "Body",
+          "I am ill",
+          "I am well",
+          "Cold, flu"
+        ],
+        "correctAnswerFr": "Rhume, grippe",
+        "optionsFr": [
+          "Corps",
+          "Je suis malade",
+          "Je vais bien",
+          "Rhume, grippe"
+        ],
+        "explain": "\"ጉንፋን\" = Cold, flu.",
+        "explainFr": "« ጉንፋን » = Rhume, grippe."
+      },
+      {
+        "id": "am-k5b1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"ወባ\" mean?",
+        "questionFr": "Que veut dire « ወባ » ?",
+        "correctAnswer": "Malaria",
+        "options": [
+          "I am well",
+          "I am ill",
+          "Malaria",
+          "I am tired"
+        ],
+        "correctAnswerFr": "Paludisme",
+        "optionsFr": [
+          "Je vais bien",
+          "Je suis malade",
+          "Paludisme",
+          "Je suis fatigué"
+        ],
+        "explain": "\"ወባ\" = malaria: it lives in the hot lowlands, not up in cool Addis.",
+        "explainFr": "« ወባ » = paludisme : il vit dans les basses terres chaudes, pas dans la fraîche Addis."
+      },
+      {
+        "id": "am-k5b1-q5",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"ራስዎን ያሳዩ። ሙቀት አለ?\"",
+        "questionFr": "Fais ce que dit Meron : « ራስዎን ያሳዩ። ሙቀት አለ? »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Show your head: is there a fever (\"ሙቀት\" = heat)?",
+        "explainFr": "Montre ta tête : y a-t-il de la fièvre (« ሙቀት » = chaleur) ?",
+        "act": {
+          "scene": "body",
+          "line": "ራስዎን ያሳዩ። ሙቀት አለ?",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k5b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ደክሞኛል\" mean?",
+        "questionFr": "Que veut dire « ደክሞኛል » ?",
+        "correctAnswer": "I am tired",
+        "options": [
+          "Malaria",
+          "I am tired",
+          "I am well",
+          "Cold, flu"
+        ],
+        "correctAnswerFr": "Je suis fatigué",
+        "optionsFr": [
+          "Paludisme",
+          "Je suis fatigué",
+          "Je vais bien",
+          "Rhume, grippe"
+        ],
+        "explain": "\"ደክሞኛል\" = I am tired.",
+        "explainFr": "« ደክሞኛል » = Je suis fatigué."
+      },
+      {
+        "id": "am-k5b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ሰውነት\" mean?",
+        "questionFr": "Que veut dire « ሰውነት » ?",
+        "correctAnswer": "Body",
+        "options": [
+          "I am well",
+          "Body",
+          "Cold, flu",
+          "I am ill"
+        ],
+        "correctAnswerFr": "Corps",
+        "optionsFr": [
+          "Je vais bien",
+          "Corps",
+          "Rhume, grippe",
+          "Je suis malade"
+        ],
+        "explain": "\"ሰውነት\" = Body.",
+        "explainFr": "« ሰውነት » = Corps."
+      },
+      {
+        "id": "am-k5b1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ደህና ነኝ\" mean?",
+        "questionFr": "Que veut dire « ደህና ነኝ » ?",
+        "correctAnswer": "I am well",
+        "options": [
+          "I am well",
+          "I am ill",
+          "Body",
+          "Malaria"
+        ],
+        "correctAnswerFr": "Je vais bien",
+        "optionsFr": [
+          "Je vais bien",
+          "Je suis malade",
+          "Corps",
+          "Paludisme"
+        ],
+        "explain": "\"ደህና ነኝ\" = I am well.",
+        "explainFr": "« ደህና ነኝ » = Je vais bien."
+      },
+      {
+        "id": "am-k5b1-q9",
+        "type": "multiple-choice",
+        "question": "Meron asks \"እንዴት ነዎት?\" You feel fine. What do you say?",
+        "questionFr": "Meron demande « እንዴት ነዎት ? » Tu vas bien. Que dis-tu ?",
+        "correctAnswer": "ደህና ነኝ",
+        "options": [
+          "ደህና ነኝ",
+          "አሞኛል",
+          "ደክሞኛል",
+          "ጉንፋን"
+        ]
+      },
+      {
+        "id": "am-k5b1-q10",
+        "type": "type-answer",
+        "question": "Type \"Cold, flu\" in Amharic",
+        "questionFr": "Écris « Rhume, grippe » en amharique",
+        "correctAnswer": "ጉንፋን",
+        "explain": "\"ጉንፋን\" = Cold, flu.",
+        "explainFr": "« ጉንፋን » = Rhume, grippe."
+      },
+      {
+        "id": "am-k5b1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cold, flu\" in Amharic?",
+        "questionFr": "Comment dit-on « Rhume, grippe » en amharique ?",
+        "correctAnswer": "ጉንፋን",
+        "options": [
+          "ደክሞኛል",
+          "ጉንፋን",
+          "ሰውነት",
+          "አሞኛል"
+        ],
+        "explain": "\"ጉንፋን\" = Cold, flu.",
+        "explainFr": "« ጉንፋን » = Rhume, grippe."
+      },
+      {
+        "id": "am-k5b1-q12",
+        "type": "type-answer",
+        "question": "Type \"Malaria\" in Amharic",
+        "questionFr": "Écris « Paludisme » en amharique",
+        "correctAnswer": "ወባ",
+        "explain": "\"ወባ\" = malaria: it lives in the hot lowlands, not up in cool Addis.",
+        "explainFr": "« ወባ » = paludisme : il vit dans les basses terres chaudes, pas dans la fraîche Addis."
+      },
+      {
+        "id": "am-k5b1-q13",
+        "type": "multiple-choice",
+        "question": "\"ወባ\" comes with mosquitoes in the hot lowlands. What is it?",
+        "questionFr": "« ወባ » vient avec les moustiques des basses terres chaudes. Qu'est-ce que c'est ?",
+        "correctAnswer": "Malaria",
+        "options": [
+          "Malaria",
+          "A food",
+          "A dance",
+          "A cloth"
+        ],
+        "correctAnswerFr": "Le paludisme",
+        "optionsFr": [
+          "Le paludisme",
+          "Un plat",
+          "Une danse",
+          "Un tissu"
+        ]
+      },
+      {
+        "id": "am-k5b1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Body\" in Amharic?",
+        "questionFr": "Comment dit-on « Corps » en amharique ?",
+        "correctAnswer": "ሰውነት",
+        "options": [
+          "ጉንፋን",
+          "አሞኛል",
+          "ደክሞኛል",
+          "ሰውነት"
+        ],
+        "explain": "\"ሰውነት\" = Body.",
+        "explainFr": "« ሰውነት » = Corps."
+      },
+      {
+        "id": "am-k5b1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Malaria\" in Amharic?",
+        "questionFr": "Comment dit-on « Paludisme » en amharique ?",
+        "correctAnswer": "ወባ",
+        "options": [
+          "ደክሞኛል",
+          "ደህና ነኝ",
+          "ወባ",
+          "ሰውነት"
+        ],
+        "explain": "\"ወባ\" = malaria: it lives in the hot lowlands, not up in cool Addis.",
+        "explainFr": "« ወባ » = paludisme : il vit dans les basses terres chaudes, pas dans la fraîche Addis."
+      },
+      {
+        "id": "am-k5b1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am tired\" in Amharic?",
+        "questionFr": "Comment dit-on « Je suis fatigué » en amharique ?",
+        "correctAnswer": "ደክሞኛል",
+        "options": [
+          "ወባ",
+          "ጉንፋን",
+          "ደክሞኛል",
+          "አሞኛል"
+        ],
+        "explain": "\"ደክሞኛል\" = I am tired.",
+        "explainFr": "« ደክሞኛል » = Je suis fatigué."
+      },
+      {
+        "id": "am-k5b1-q17",
+        "type": "type-answer",
+        "question": "Say you are tired.",
+        "questionFr": "Dis que tu es fatigué.",
+        "correctAnswer": "ደክሞኛል"
+      },
+      {
+        "id": "am-k5b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am well\" in Amharic?",
+        "questionFr": "Comment dit-on « Je vais bien » en amharique ?",
+        "correctAnswer": "ደህና ነኝ",
+        "options": [
+          "ወባ",
+          "ጉንፋን",
+          "ደህና ነኝ",
+          "ደክሞኛል"
+        ],
+        "explain": "\"ደህና ነኝ\" = I am well.",
+        "explainFr": "« ደህና ነኝ » = Je vais bien."
+      },
+      {
+        "id": "am-k5b1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am ill\" in Amharic?",
+        "questionFr": "Comment dit-on « Je suis malade » en amharique ?",
+        "correctAnswer": "አሞኛል",
+        "options": [
+          "ደህና ነኝ",
+          "አሞኛል",
+          "ደክሞኛል",
+          "ሰውነት"
+        ],
+        "explain": "\"አሞኛል\" = I am ill (word for word: it has made me ill).",
+        "explainFr": "« አሞኛል » = je suis malade (mot à mot : ça m'a rendu malade)."
+      },
+      {
+        "id": "am-k5b1-q20",
+        "type": "type-answer",
+        "question": "Type \"I am ill\" in Amharic",
+        "questionFr": "Écris « Je suis malade » en amharique",
+        "correctAnswer": "አሞኛል",
+        "explain": "\"አሞኛል\" = I am ill (word for word: it has made me ill).",
+        "explainFr": "« አሞኛል » = je suis malade (mot à mot : ça m'a rendu malade)."
+      }
+    ]
+  },
+  {
+    "id": "am-k5b-2",
+    "stageId": "amharic-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "ምን ያምዎታል? Where it hurts",
+    "titleFr": "ምን ያምዎታል ? Où vous avez mal",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k5b2-q1",
+        "type": "multiple-choice",
+        "question": "What does \"ራሴን ያመኛል\" mean?",
+        "questionFr": "Que veut dire « ራሴን ያመኛል » ?",
+        "correctAnswer": "My head hurts",
+        "options": [
+          "Belly, stomach",
+          "My head hurts",
+          "I fell down",
+          "What hurts you? (polite)"
+        ],
+        "correctAnswerFr": "J'ai mal à la tête",
+        "optionsFr": [
+          "Ventre",
+          "J'ai mal à la tête",
+          "Je suis tombé",
+          "Qu'est-ce qui vous fait mal ?"
+        ],
+        "explain": "\"ያመኛል\" = it hurts me; \"ራሴን\" = my head.",
+        "explainFr": "« ያመኛል » = ça me fait mal ; « ራሴን » = ma tête."
+      },
+      {
+        "id": "am-k5b2-q2",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"ራስዎን ያምዎታል? ያሳዩ።\"",
+        "questionFr": "Fais ce que dit Meron : « ራስዎን ያምዎታል? ያሳዩ። »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Does your head hurt? Show it.",
+        "explainFr": "Vous avez mal à la tête ? Montrez-la.",
+        "act": {
+          "scene": "body",
+          "line": "ራስዎን ያምዎታል? ያሳዩ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k5b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ሆዴን ያመኛል\" mean?",
+        "questionFr": "Que veut dire « ሆዴን ያመኛል » ?",
+        "correctAnswer": "My belly hurts",
+        "options": [
+          "What hurts you? (polite)",
+          "Pain, illness",
+          "My belly hurts",
+          "My head hurts"
+        ],
+        "correctAnswerFr": "J'ai mal au ventre",
+        "optionsFr": [
+          "Qu'est-ce qui vous fait mal ?",
+          "Douleur, maladie",
+          "J'ai mal au ventre",
+          "J'ai mal à la tête"
+        ],
+        "explain": "\"ሆዴን ያመኛል\" = My belly hurts.",
+        "explainFr": "« ሆዴን ያመኛል » = J'ai mal au ventre."
+      },
+      {
+        "id": "am-k5b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"ሆድ\" mean?",
+        "questionFr": "Que veut dire « ሆድ » ?",
+        "correctAnswer": "Belly, stomach",
+        "options": [
+          "Belly, stomach",
+          "My head hurts",
+          "I fell down",
+          "My belly hurts"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Ventre",
+          "J'ai mal à la tête",
+          "Je suis tombé",
+          "J'ai mal au ventre"
+        ],
+        "explain": "\"ሆድ\" = Belly, stomach.",
+        "explainFr": "« ሆድ » = Ventre."
+      },
+      {
+        "id": "am-k5b2-q5",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"ሆድዎን ያምዎታል? ያሳዩኝ።\"",
+        "questionFr": "Fais ce que dit Meron : « ሆድዎን ያምዎታል? ያሳዩኝ። »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "\"ሆድ\" = belly.",
+        "explainFr": "« ሆድ » = ventre.",
+        "act": {
+          "scene": "body",
+          "line": "ሆድዎን ያምዎታል? ያሳዩኝ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k5b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ምን ያምዎታል?\" mean?",
+        "questionFr": "Que veut dire « ምን ያምዎታል? » ?",
+        "correctAnswer": "What hurts you? (polite)",
+        "options": [
+          "I fell down",
+          "My belly hurts",
+          "What hurts you? (polite)",
+          "My head hurts"
+        ],
+        "correctAnswerFr": "Qu'est-ce qui vous fait mal ?",
+        "optionsFr": [
+          "Je suis tombé",
+          "J'ai mal au ventre",
+          "Qu'est-ce qui vous fait mal ?",
+          "J'ai mal à la tête"
+        ],
+        "explain": "\"ምን ያምዎታል?\" = What hurts you? (polite).",
+        "explainFr": "« ምን ያምዎታል? » = Qu'est-ce qui vous fait mal ?"
+      },
+      {
+        "id": "am-k5b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ሕመም\" mean?",
+        "questionFr": "Que veut dire « ሕመም » ?",
+        "correctAnswer": "Pain, illness",
+        "options": [
+          "I fell down",
+          "Pain, illness",
+          "What hurts you? (polite)",
+          "My head hurts"
+        ],
+        "correctAnswerFr": "Douleur, maladie",
+        "optionsFr": [
+          "Je suis tombé",
+          "Douleur, maladie",
+          "Qu'est-ce qui vous fait mal ?",
+          "J'ai mal à la tête"
+        ],
+        "explain": "\"ሕመም\" = Pain, illness.",
+        "explainFr": "« ሕመም » = Douleur, maladie."
+      },
+      {
+        "id": "am-k5b2-q8",
+        "type": "multiple-choice",
+        "question": "Do what Dawit says: \"ወደቁ! እግርዎን ያምዎታል? ያሳዩኝ።\"",
+        "questionFr": "Fais ce que dit Dawit : « ወደቁ! እግርዎን ያምዎታል? ያሳዩኝ። »",
+        "correctAnswer": "Leg and foot",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Leg and foot"
+        ],
+        "correctAnswerFr": "Jambe et pied",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Jambe et pied"
+        ],
+        "explain": "You fell: does your leg hurt?",
+        "explainFr": "Tu es tombé : ta jambe fait mal ?",
+        "act": {
+          "scene": "body",
+          "line": "ወደቁ! እግርዎን ያምዎታል? ያሳዩኝ።",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "am-k5b2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"ወደቅኩ\" mean?",
+        "questionFr": "Que veut dire « ወደቅኩ » ?",
+        "correctAnswer": "I fell down",
+        "options": [
+          "I fell down",
+          "My head hurts",
+          "Belly, stomach",
+          "Pain, illness"
+        ],
+        "correctAnswerFr": "Je suis tombé",
+        "optionsFr": [
+          "Je suis tombé",
+          "J'ai mal à la tête",
+          "Ventre",
+          "Douleur, maladie"
+        ],
+        "explain": "\"ወደቅኩ\" = I fell down.",
+        "explainFr": "« ወደቅኩ » = Je suis tombé."
+      },
+      {
+        "id": "am-k5b2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"My belly hurts\" in Amharic?",
+        "questionFr": "Comment dit-on « J'ai mal au ventre » en amharique ?",
+        "correctAnswer": "ሆዴን ያመኛል",
+        "options": [
+          "ሕመም",
+          "ወደቅኩ",
+          "ሆዴን ያመኛል",
+          "ራሴን ያመኛል"
+        ],
+        "explain": "\"ሆዴን ያመኛል\" = My belly hurts.",
+        "explainFr": "« ሆዴን ያመኛል » = J'ai mal au ventre."
+      },
+      {
+        "id": "am-k5b2-q11",
+        "type": "multiple-choice",
+        "question": "Do what Gash Tesfaye says: \"ጆሮዎን ያምዎታል? ያሳዩ።\"",
+        "questionFr": "Fais ce que dit Gash Tesfaye : « ጆሮዎን ያምዎታል? ያሳዩ። »",
+        "correctAnswer": "Ear",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Ear"
+        ],
+        "correctAnswerFr": "Oreille",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Oreille"
+        ],
+        "explain": "Earache?",
+        "explainFr": "Mal à l'oreille ?",
+        "act": {
+          "scene": "body",
+          "line": "ጆሮዎን ያምዎታል? ያሳዩ።",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "am-k5b2-q12",
+        "type": "type-answer",
+        "question": "Type \"My belly hurts\" in Amharic",
+        "questionFr": "Écris « J'ai mal au ventre » en amharique",
+        "correctAnswer": "ሆዴን ያመኛል",
+        "explain": "\"ሆዴን ያመኛል\" = My belly hurts.",
+        "explainFr": "« ሆዴን ያመኛል » = J'ai mal au ventre."
+      },
+      {
+        "id": "am-k5b2-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"What hurts you? (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Qu'est-ce qui vous fait mal ? » en amharique ?",
+        "correctAnswer": "ምን ያምዎታል?",
+        "options": [
+          "ሆድ",
+          "ሆዴን ያመኛል",
+          "ራሴን ያመኛል",
+          "ምን ያምዎታል?"
+        ],
+        "explain": "\"ምን ያምዎታል?\" = What hurts you? (polite).",
+        "explainFr": "« ምን ያምዎታል? » = Qu'est-ce qui vous fait mal ?"
+      },
+      {
+        "id": "am-k5b2-q14",
+        "type": "multiple-choice",
+        "question": "The doctor asks \"ምን ያምዎታል?\" What does she want?",
+        "questionFr": "Le médecin demande « ምን ያምዎታል ? » Que veut-elle ?",
+        "correctAnswer": "Where it hurts",
+        "options": [
+          "Where it hurts",
+          "Your name",
+          "Your money",
+          "Your age"
+        ],
+        "correctAnswerFr": "Où tu as mal",
+        "optionsFr": [
+          "Où tu as mal",
+          "Ton nom",
+          "Ton argent",
+          "Ton âge"
+        ]
+      },
+      {
+        "id": "am-k5b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I fell down\" in Amharic?",
+        "questionFr": "Comment dit-on « Je suis tombé » en amharique ?",
+        "correctAnswer": "ወደቅኩ",
+        "options": [
+          "ራሴን ያመኛል",
+          "ሆዴን ያመኛል",
+          "ወደቅኩ",
+          "ምን ያምዎታል?"
+        ],
+        "explain": "\"ወደቅኩ\" = I fell down.",
+        "explainFr": "« ወደቅኩ » = Je suis tombé."
+      },
+      {
+        "id": "am-k5b2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"My head hurts\" in Amharic?",
+        "questionFr": "Comment dit-on « J'ai mal à la tête » en amharique ?",
+        "correctAnswer": "ራሴን ያመኛል",
+        "options": [
+          "ምን ያምዎታል?",
+          "ወደቅኩ",
+          "ሆድ",
+          "ራሴን ያመኛል"
+        ],
+        "explain": "\"ያመኛል\" = it hurts me; \"ራሴን\" = my head.",
+        "explainFr": "« ያመኛል » = ça me fait mal ; « ራሴን » = ma tête."
+      },
+      {
+        "id": "am-k5b2-q17",
+        "type": "type-answer",
+        "question": "Say your head hurts.",
+        "questionFr": "Dis que tu as mal à la tête.",
+        "correctAnswer": "ራሴን ያመኛል"
+      },
+      {
+        "id": "am-k5b2-q18",
+        "type": "type-answer",
+        "question": "Type \"My head hurts\" in Amharic",
+        "questionFr": "Écris « J'ai mal à la tête » en amharique",
+        "correctAnswer": "ራሴን ያመኛል",
+        "explain": "\"ያመኛል\" = it hurts me; \"ራሴን\" = my head.",
+        "explainFr": "« ያመኛል » = ça me fait mal ; « ራሴን » = ma tête."
+      },
+      {
+        "id": "am-k5b2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Belly, stomach\" in Amharic?",
+        "questionFr": "Comment dit-on « Ventre » en amharique ?",
+        "correctAnswer": "ሆድ",
+        "options": [
+          "ሆድ",
+          "ሕመም",
+          "ራሴን ያመኛል",
+          "ወደቅኩ"
+        ],
+        "explain": "\"ሆድ\" = Belly, stomach.",
+        "explainFr": "« ሆድ » = Ventre."
+      },
+      {
+        "id": "am-k5b2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pain, illness\" in Amharic?",
+        "questionFr": "Comment dit-on « Douleur, maladie » en amharique ?",
+        "correctAnswer": "ሕመም",
+        "options": [
+          "ሕመም",
+          "ራሴን ያመኛል",
+          "ሆድ",
+          "ሆዴን ያመኛል"
+        ],
+        "explain": "\"ሕመም\" = Pain, illness.",
+        "explainFr": "« ሕመም » = Douleur, maladie."
+      }
+    ]
+  },
+  {
+    "id": "am-k5b-3",
+    "stageId": "amharic-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "ሆስፒታል: doctor and medicine",
+    "titleFr": "ሆስፒታል : médecin et médicament",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k5b3-q1",
+        "type": "multiple-choice",
+        "question": "You have a high fever. Where do you go?",
+        "questionFr": "Tu as une forte fièvre. Où vas-tu ?",
+        "correctAnswer": "ሆስፒታል",
+        "options": [
+          "ሆስፒታል",
+          "ገበያ",
+          "ትምህርት ቤት",
+          "ሱቅ"
+        ]
+      },
+      {
+        "id": "am-k5b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"ሆስፒታል\" mean?",
+        "questionFr": "Que veut dire « ሆስፒታል » ?",
+        "correctAnswer": "Hospital",
+        "options": [
+          "Doctor",
+          "Help",
+          "Hospital",
+          "Rest (polite)"
+        ],
+        "correctAnswerFr": "Hôpital",
+        "optionsFr": [
+          "Médecin",
+          "Aide",
+          "Hôpital",
+          "Reposez-vous"
+        ],
+        "explain": "\"ሆስፒታል\" = Hospital.",
+        "explainFr": "« ሆስፒታል » = Hôpital."
+      },
+      {
+        "id": "am-k5b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ሐኪም\" mean?",
+        "questionFr": "Que veut dire « ሐኪም » ?",
+        "correctAnswer": "Doctor",
+        "options": [
+          "Rest (polite)",
+          "Doctor",
+          "Take the medicine",
+          "Help"
+        ],
+        "correctAnswerFr": "Médecin",
+        "optionsFr": [
+          "Reposez-vous",
+          "Médecin",
+          "Prenez le médicament",
+          "Aide"
+        ],
+        "explain": "\"ሐኪም\" = Doctor.",
+        "explainFr": "« ሐኪም » = Médecin."
+      },
+      {
+        "id": "am-k5b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"መድኃኒት\" mean?",
+        "questionFr": "Que veut dire « መድኃኒት » ?",
+        "correctAnswer": "Medicine",
+        "options": [
+          "Take the medicine",
+          "Medicine",
+          "Help",
+          "Hospital"
+        ],
+        "correctAnswerFr": "Médicament",
+        "optionsFr": [
+          "Prenez le médicament",
+          "Médicament",
+          "Aide",
+          "Hôpital"
+        ],
+        "explain": "\"መድኃኒት\" = Medicine.",
+        "explainFr": "« መድኃኒት » = Médicament."
+      },
+      {
+        "id": "am-k5b3-q5",
+        "type": "multiple-choice",
+        "question": "The doctor: \"በቀን ሦስት ጊዜ መድኃኒቱን ይውሰዱ።\" What must you do?",
+        "questionFr": "Le médecin : « በቀን ሦስት ጊዜ መድኃኒቱን ይውሰዱ። » Que dois-tu faire ?",
+        "correctAnswer": "Take the medicine three times a day",
+        "options": [
+          "Take the medicine three times a day",
+          "Eat three times a day",
+          "Come back in three days",
+          "Sleep for three days"
+        ],
+        "correctAnswerFr": "Prendre le médicament trois fois par jour",
+        "optionsFr": [
+          "Prendre le médicament trois fois par jour",
+          "Manger trois fois par jour",
+          "Revenir dans trois jours",
+          "Dormir trois jours"
+        ],
+        "explain": "\"በቀን\" = a day, \"ሦስት ጊዜ\" = three times.",
+        "explainFr": "« በቀን » = par jour, « ሦስት ጊዜ » = trois fois."
+      },
+      {
+        "id": "am-k5b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"መድኃኒቱን ይውሰዱ\" mean?",
+        "questionFr": "Que veut dire « መድኃኒቱን ይውሰዱ » ?",
+        "correctAnswer": "Take the medicine",
+        "options": [
+          "Rest (polite)",
+          "Medicine",
+          "Take the medicine",
+          "Doctor"
+        ],
+        "correctAnswerFr": "Prenez le médicament",
+        "optionsFr": [
+          "Reposez-vous",
+          "Médicament",
+          "Prenez le médicament",
+          "Médecin"
+        ],
+        "explain": "\"መድኃኒቱን ይውሰዱ\" = Take the medicine.",
+        "explainFr": "« መድኃኒቱን ይውሰዱ » = Prenez le médicament."
+      },
+      {
+        "id": "am-k5b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ያርፉ\" mean?",
+        "questionFr": "Que veut dire « ያርፉ » ?",
+        "correctAnswer": "Rest (polite)",
+        "options": [
+          "Help",
+          "Rest (polite)",
+          "Medicine",
+          "Take the medicine"
+        ],
+        "correctAnswerFr": "Reposez-vous",
+        "optionsFr": [
+          "Aide",
+          "Reposez-vous",
+          "Médicament",
+          "Prenez le médicament"
+        ],
+        "explain": "\"ያርፉ\" = Rest (polite).",
+        "explainFr": "« ያርፉ » = Reposez-vous."
+      },
+      {
+        "id": "am-k5b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"እርዳታ\" mean?",
+        "questionFr": "Que veut dire « እርዳታ » ?",
+        "correctAnswer": "Help",
+        "options": [
+          "Rest (polite)",
+          "Hospital",
+          "Help",
+          "Medicine"
+        ],
+        "correctAnswerFr": "Aide",
+        "optionsFr": [
+          "Reposez-vous",
+          "Hôpital",
+          "Aide",
+          "Médicament"
+        ],
+        "explain": "\"እርዳታ\" = Help.",
+        "explainFr": "« እርዳታ » = Aide."
+      },
+      {
+        "id": "am-k5b3-q9",
+        "type": "multiple-choice",
+        "question": "Gash Tesfaye brought things for the shop and says: \"መድኃኒቱ ሃያ ብር ነው።\" Pay in 10-birr notes.",
+        "questionFr": "Gash Tesfaye a livré la boutique et dit : « መድኃኒቱ ሃያ ብር ነው። » Paie en billets de 10 birr.",
+        "correctAnswer": "20",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "The medicine costs 20 birr.",
+        "explainFr": "Le médicament coûte 20 birr.",
+        "act": {
+          "scene": "shop",
+          "line": "መድኃኒቱ ሃያ ብር ነው።",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "am-k5b3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Medicine\" in Amharic?",
+        "questionFr": "Comment dit-on « Médicament » en amharique ?",
+        "correctAnswer": "መድኃኒት",
+        "options": [
+          "እርዳታ",
+          "መድኃኒቱን ይውሰዱ",
+          "መድኃኒት",
+          "ያርፉ"
+        ],
+        "explain": "\"መድኃኒት\" = Medicine.",
+        "explainFr": "« መድኃኒት » = Médicament."
+      },
+      {
+        "id": "am-k5b3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hospital\" in Amharic?",
+        "questionFr": "Comment dit-on « Hôpital » en amharique ?",
+        "correctAnswer": "ሆስፒታል",
+        "options": [
+          "ሐኪም",
+          "መድኃኒቱን ይውሰዱ",
+          "እርዳታ",
+          "ሆስፒታል"
+        ],
+        "explain": "\"ሆስፒታል\" = Hospital.",
+        "explainFr": "« ሆስፒታል » = Hôpital."
+      },
+      {
+        "id": "am-k5b3-q12",
+        "type": "type-answer",
+        "question": "Type \"Hospital\" in Amharic",
+        "questionFr": "Écris « Hôpital » en amharique",
+        "correctAnswer": "ሆስፒታል",
+        "explain": "\"ሆስፒታል\" = Hospital.",
+        "explainFr": "« ሆስፒታል » = Hôpital."
+      },
+      {
+        "id": "am-k5b3-q13",
+        "type": "multiple-choice",
+        "question": "The doctor says \"ያርፉ!\" What should you do?",
+        "questionFr": "Le médecin dit « ያርፉ ! » Que dois-tu faire ?",
+        "correctAnswer": "Rest",
+        "options": [
+          "Rest",
+          "Run",
+          "Dance",
+          "Shop"
+        ],
+        "correctAnswerFr": "Te reposer",
+        "optionsFr": [
+          "Te reposer",
+          "Courir",
+          "Danser",
+          "Faire des courses"
+        ]
+      },
+      {
+        "id": "am-k5b3-q14",
+        "type": "type-answer",
+        "question": "Type \"Medicine\" in Amharic",
+        "questionFr": "Écris « Médicament » en amharique",
+        "correctAnswer": "መድኃኒት",
+        "explain": "\"መድኃኒት\" = Medicine.",
+        "explainFr": "« መድኃኒት » = Médicament."
+      },
+      {
+        "id": "am-k5b3-q15",
+        "type": "type-answer",
+        "question": "Type \"Doctor\" in Amharic",
+        "questionFr": "Écris « Médecin » en amharique",
+        "correctAnswer": "ሐኪም",
+        "explain": "\"ሐኪም\" = Doctor.",
+        "explainFr": "« ሐኪም » = Médecin."
+      },
+      {
+        "id": "am-k5b3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Doctor\" in Amharic?",
+        "questionFr": "Comment dit-on « Médecin » en amharique ?",
+        "correctAnswer": "ሐኪም",
+        "options": [
+          "መድኃኒቱን ይውሰዱ",
+          "መድኃኒት",
+          "ሐኪም",
+          "ያርፉ"
+        ],
+        "explain": "\"ሐኪም\" = Doctor.",
+        "explainFr": "« ሐኪም » = Médecin."
+      },
+      {
+        "id": "am-k5b3-q17",
+        "type": "multiple-choice",
+        "question": "Who works at the ሆስፒታል?",
+        "questionFr": "Qui travaille au ሆስፒታል ?",
+        "correctAnswer": "ሐኪም",
+        "options": [
+          "ሐኪም",
+          "ነጋዴ",
+          "መምህር",
+          "ደንበኛ"
+        ]
+      },
+      {
+        "id": "am-k5b3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Help\" in Amharic?",
+        "questionFr": "Comment dit-on « Aide » en amharique ?",
+        "correctAnswer": "እርዳታ",
+        "options": [
+          "መድኃኒቱን ይውሰዱ",
+          "መድኃኒት",
+          "እርዳታ",
+          "ሐኪም"
+        ],
+        "explain": "\"እርዳታ\" = Help.",
+        "explainFr": "« እርዳታ » = Aide."
+      },
+      {
+        "id": "am-k5b3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rest (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Reposez-vous » en amharique ?",
+        "correctAnswer": "ያርፉ",
+        "options": [
+          "መድኃኒቱን ይውሰዱ",
+          "ሆስፒታል",
+          "ያርፉ",
+          "ሐኪም"
+        ],
+        "explain": "\"ያርፉ\" = Rest (polite).",
+        "explainFr": "« ያርፉ » = Reposez-vous."
+      },
+      {
+        "id": "am-k5b3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Take the medicine\" in Amharic?",
+        "questionFr": "Comment dit-on « Prenez le médicament » en amharique ?",
+        "correctAnswer": "መድኃኒቱን ይውሰዱ",
+        "options": [
+          "ሆስፒታል",
+          "መድኃኒት",
+          "መድኃኒቱን ይውሰዱ",
+          "እርዳታ"
+        ],
+        "explain": "\"መድኃኒቱን ይውሰዱ\" = Take the medicine.",
+        "explainFr": "« መድኃኒቱን ይውሰዱ » = Prenez le médicament."
+      }
+    ]
+  },
+  {
+    "id": "am-k5b-4",
+    "stageId": "amharic-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "እግዚአብሔር ይማርዎ: get well",
+    "titleFr": "እግዚአብሔር ይማርዎ : bon rétablissement",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k5b4-q1",
+        "type": "multiple-choice",
+        "question": "Dawit is ill. What do you wish him?",
+        "questionFr": "Dawit est malade. Que lui souhaites-tu ?",
+        "correctAnswer": "እግዚአብሔር ይማርዎ",
+        "options": [
+          "እግዚአብሔር ይማርዎ",
+          "አመሰግናለሁ",
+          "መልካም ልደት",
+          "ደህና እደሩ"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "አሞኛል…",
+          "reply": "አመሰግናለሁ!"
+        }
+      },
+      {
+        "id": "am-k5b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"እግዚአብሔር ይማርዎ\" mean?",
+        "questionFr": "Que veut dire « እግዚአብሔር ይማርዎ » ?",
+        "correctAnswer": "May God heal you (get well)",
+        "options": [
+          "Strength",
+          "May God heal you (get well)",
+          "Now",
+          "It hurts me"
+        ],
+        "correctAnswerFr": "Que Dieu vous guérisse",
+        "optionsFr": [
+          "Force",
+          "Que Dieu vous guérisse",
+          "Maintenant",
+          "Ça me fait mal"
+        ],
+        "explain": "Said to someone who is ill: \"ይማርዎ\" = may He heal you (polite).",
+        "explainFr": "On le dit à un malade : « ይማርዎ » = qu'Il vous guérisse."
+      },
+      {
+        "id": "am-k5b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ጉልበት\" mean?",
+        "questionFr": "Que veut dire « ጉልበት » ?",
+        "correctAnswer": "Strength",
+        "options": [
+          "Now",
+          "May God heal you (get well)",
+          "Strength",
+          "It hurts me"
+        ],
+        "correctAnswerFr": "Force",
+        "optionsFr": [
+          "Maintenant",
+          "Que Dieu vous guérisse",
+          "Force",
+          "Ça me fait mal"
+        ],
+        "explain": "\"ጉልበት\" = Strength.",
+        "explainFr": "« ጉልበት » = Force."
+      },
+      {
+        "id": "am-k5b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"ያመኛል\" mean?",
+        "questionFr": "Que veut dire « ያመኛል » ?",
+        "correctAnswer": "It hurts me",
+        "options": [
+          "It hurts me",
+          "May God heal you (get well)",
+          "Strength",
+          "I am better now"
+        ],
+        "correctAnswerFr": "Ça me fait mal",
+        "optionsFr": [
+          "Ça me fait mal",
+          "Que Dieu vous guérisse",
+          "Force",
+          "Je vais mieux maintenant"
+        ],
+        "explain": "\"ያመኛል\" = It hurts me.",
+        "explainFr": "« ያመኛል » = Ça me fait mal."
+      },
+      {
+        "id": "am-k5b4-q5",
+        "type": "multiple-choice",
+        "question": "Three days later Dawit smiles: \"አሁን ተሻለኝ!\" How is he?",
+        "questionFr": "Trois jours plus tard Dawit sourit : « አሁን ተሻለኝ ! » Comment va-t-il ?",
+        "correctAnswer": "Better",
+        "options": [
+          "Better",
+          "Worse",
+          "Hungry",
+          "Lost"
+        ],
+        "correctAnswerFr": "Mieux",
+        "optionsFr": [
+          "Mieux",
+          "Plus mal",
+          "Il a faim",
+          "Perdu"
+        ]
+      },
+      {
+        "id": "am-k5b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ጤና\" mean?",
+        "questionFr": "Que veut dire « ጤና » ?",
+        "correctAnswer": "Health",
+        "options": [
+          "Now",
+          "May God heal you (get well)",
+          "Strength",
+          "Health"
+        ],
+        "correctAnswerFr": "Santé",
+        "optionsFr": [
+          "Maintenant",
+          "Que Dieu vous guérisse",
+          "Force",
+          "Santé"
+        ],
+        "explain": "\"ጤና\" = Health.",
+        "explainFr": "« ጤና » = Santé."
+      },
+      {
+        "id": "am-k5b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"አሁን ተሻለኝ\" mean?",
+        "questionFr": "Que veut dire « አሁን ተሻለኝ » ?",
+        "correctAnswer": "I am better now",
+        "options": [
+          "May God heal you (get well)",
+          "Strength",
+          "It hurts me",
+          "I am better now"
+        ],
+        "correctAnswerFr": "Je vais mieux maintenant",
+        "optionsFr": [
+          "Que Dieu vous guérisse",
+          "Force",
+          "Ça me fait mal",
+          "Je vais mieux maintenant"
+        ],
+        "explain": "\"አሁን\" = now, \"ተሻለኝ\" = I got better.",
+        "explainFr": "« አሁን » = maintenant, « ተሻለኝ » = je vais mieux."
+      },
+      {
+        "id": "am-k5b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"አሁን\" mean?",
+        "questionFr": "Que veut dire « አሁን » ?",
+        "correctAnswer": "Now",
+        "options": [
+          "Strength",
+          "Now",
+          "It hurts me",
+          "May God heal you (get well)"
+        ],
+        "correctAnswerFr": "Maintenant",
+        "optionsFr": [
+          "Force",
+          "Maintenant",
+          "Ça me fait mal",
+          "Que Dieu vous guérisse"
+        ],
+        "explain": "\"አሁን\" = Now.",
+        "explainFr": "« አሁን » = Maintenant."
+      },
+      {
+        "id": "am-k5b4-q9",
+        "type": "multiple-choice",
+        "question": "What is \"ጉልበት\"?",
+        "questionFr": "Qu'est-ce que « ጉልበት » ?",
+        "correctAnswer": "Strength",
+        "options": [
+          "Strength",
+          "Medicine",
+          "Pain",
+          "Doctor"
+        ],
+        "correctAnswerFr": "Force",
+        "optionsFr": [
+          "Force",
+          "Médicament",
+          "Douleur",
+          "Médecin"
+        ]
+      },
+      {
+        "id": "am-k5b4-q10",
+        "type": "type-answer",
+        "question": "Type \"It hurts me\" in Amharic",
+        "questionFr": "Écris « Ça me fait mal » en amharique",
+        "correctAnswer": "ያመኛል",
+        "explain": "\"ያመኛል\" = It hurts me.",
+        "explainFr": "« ያመኛል » = Ça me fait mal."
+      },
+      {
+        "id": "am-k5b4-q11",
+        "type": "type-answer",
+        "question": "Type \"Strength\" in Amharic",
+        "questionFr": "Écris « Force » en amharique",
+        "correctAnswer": "ጉልበት",
+        "explain": "\"ጉልበት\" = Strength.",
+        "explainFr": "« ጉልበት » = Force."
+      },
+      {
+        "id": "am-k5b4-q12",
+        "type": "type-answer",
+        "question": "Type \"May God heal you (get well)\" in Amharic",
+        "questionFr": "Écris « Que Dieu vous guérisse » en amharique",
+        "correctAnswer": "እግዚአብሔር ይማርዎ",
+        "explain": "Said to someone who is ill: \"ይማርዎ\" = may He heal you (polite).",
+        "explainFr": "On le dit à un malade : « ይማርዎ » = qu'Il vous guérisse."
+      },
+      {
+        "id": "am-k5b4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Gash Tesfaye says: \"እጅዎን ያሳዩኝ፣ እረዳዎታለሁ።\"",
+        "questionFr": "Fais ce que dit Gash Tesfaye : « እጅዎን ያሳዩኝ፣ እረዳዎታለሁ። »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "\"እረዳዎታለሁ\" = I will help you.",
+        "explainFr": "« እረዳዎታለሁ » = je vais vous aider.",
+        "act": {
+          "scene": "body",
+          "line": "እጅዎን ያሳዩኝ፣ እረዳዎታለሁ።",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "am-k5b4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"May God heal you (get well)\" in Amharic?",
+        "questionFr": "Comment dit-on « Que Dieu vous guérisse » en amharique ?",
+        "correctAnswer": "እግዚአብሔር ይማርዎ",
+        "options": [
+          "ጉልበት",
+          "አሁን",
+          "እግዚአብሔር ይማርዎ",
+          "አሁን ተሻለኝ"
+        ],
+        "explain": "Said to someone who is ill: \"ይማርዎ\" = may He heal you (polite).",
+        "explainFr": "On le dit à un malade : « ይማርዎ » = qu'Il vous guérisse."
+      },
+      {
+        "id": "am-k5b4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am better now\" in Amharic?",
+        "questionFr": "Comment dit-on « Je vais mieux maintenant » en amharique ?",
+        "correctAnswer": "አሁን ተሻለኝ",
+        "options": [
+          "አሁን",
+          "ያመኛል",
+          "አሁን ተሻለኝ",
+          "ጉልበት"
+        ],
+        "explain": "\"አሁን\" = now, \"ተሻለኝ\" = I got better.",
+        "explainFr": "« አሁን » = maintenant, « ተሻለኝ » = je vais mieux."
+      },
+      {
+        "id": "am-k5b4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"It hurts me\" in Amharic?",
+        "questionFr": "Comment dit-on « Ça me fait mal » en amharique ?",
+        "correctAnswer": "ያመኛል",
+        "options": [
+          "ጉልበት",
+          "ያመኛል",
+          "እግዚአብሔር ይማርዎ",
+          "አሁን ተሻለኝ"
+        ],
+        "explain": "\"ያመኛል\" = It hurts me.",
+        "explainFr": "« ያመኛል » = Ça me fait mal."
+      },
+      {
+        "id": "am-k5b4-q17",
+        "type": "type-answer",
+        "question": "Wish someone well when they are ill.",
+        "questionFr": "Souhaite un bon rétablissement.",
+        "correctAnswer": "እግዚአብሔር ይማርዎ"
+      },
+      {
+        "id": "am-k5b4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Health\" in Amharic?",
+        "questionFr": "Comment dit-on « Santé » en amharique ?",
+        "correctAnswer": "ጤና",
+        "options": [
+          "ያመኛል",
+          "ጤና",
+          "ጉልበት",
+          "እግዚአብሔር ይማርዎ"
+        ],
+        "explain": "\"ጤና\" = Health.",
+        "explainFr": "« ጤና » = Santé."
+      },
+      {
+        "id": "am-k5b4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Now\" in Amharic?",
+        "questionFr": "Comment dit-on « Maintenant » en amharique ?",
+        "correctAnswer": "አሁን",
+        "options": [
+          "እግዚአብሔር ይማርዎ",
+          "አሁን",
+          "አሁን ተሻለኝ",
+          "ያመኛል"
+        ],
+        "explain": "\"አሁን\" = Now.",
+        "explainFr": "« አሁን » = Maintenant."
+      },
+      {
+        "id": "am-k5b4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Strength\" in Amharic?",
+        "questionFr": "Comment dit-on « Force » en amharique ?",
+        "correctAnswer": "ጉልበት",
+        "options": [
+          "አሁን ተሻለኝ",
+          "ጤና",
+          "አሁን",
+          "ጉልበት"
+        ],
+        "explain": "\"ጉልበት\" = Strength.",
+        "explainFr": "« ጉልበት » = Force."
+      }
+    ]
+  },
+  {
+    "id": "am-k5b-5",
+    "stageId": "amharic-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the health chest",
+    "titleFr": "Révision : le coffre de la santé",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k5b5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am ill\" in Amharic?",
+        "questionFr": "Comment dit-on « Je suis malade » en amharique ?",
+        "correctAnswer": "አሞኛል",
+        "options": [
+          "ደህና ነኝ",
+          "አሞኛል",
+          "ደክሞኛል",
+          "ሰውነት"
+        ],
+        "explain": "\"አሞኛል\" = I am ill (word for word: it has made me ill).",
+        "explainFr": "« አሞኛል » = je suis malade (mot à mot : ça m'a rendu malade)."
+      },
+      {
+        "id": "am-k5b5-q2",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"ሆድዎን ያምዎታል? ያሳዩኝ።\"",
+        "questionFr": "Fais ce que dit Meron : « ሆድዎን ያምዎታል? ያሳዩኝ። »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "\"ሆድ\" = belly.",
+        "explainFr": "« ሆድ » = ventre.",
+        "act": {
+          "scene": "body",
+          "line": "ሆድዎን ያምዎታል? ያሳዩኝ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k5b5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Body\" in Amharic?",
+        "questionFr": "Comment dit-on « Corps » en amharique ?",
+        "correctAnswer": "ሰውነት",
+        "options": [
+          "ጉንፋን",
+          "አሞኛል",
+          "ደክሞኛል",
+          "ሰውነት"
+        ],
+        "explain": "\"ሰውነት\" = Body.",
+        "explainFr": "« ሰውነት » = Corps."
+      },
+      {
+        "id": "am-k5b5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"ደህና ነኝ\" mean?",
+        "questionFr": "Que veut dire « ደህና ነኝ » ?",
+        "correctAnswer": "I am well",
+        "options": [
+          "I am well",
+          "I am ill",
+          "Body",
+          "Malaria"
+        ],
+        "correctAnswerFr": "Je vais bien",
+        "optionsFr": [
+          "Je vais bien",
+          "Je suis malade",
+          "Corps",
+          "Paludisme"
+        ],
+        "explain": "\"ደህና ነኝ\" = I am well.",
+        "explainFr": "« ደህና ነኝ » = Je vais bien."
+      },
+      {
+        "id": "am-k5b5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pain, illness\" in Amharic?",
+        "questionFr": "Comment dit-on « Douleur, maladie » en amharique ?",
+        "correctAnswer": "ሕመም",
+        "options": [
+          "ሕመም",
+          "ራሴን ያመኛል",
+          "ሆድ",
+          "ሆዴን ያመኛል"
+        ],
+        "explain": "\"ሕመም\" = Pain, illness.",
+        "explainFr": "« ሕመም » = Douleur, maladie."
+      },
+      {
+        "id": "am-k5b5-q6",
+        "type": "type-answer",
+        "question": "Type \"Malaria\" in Amharic",
+        "questionFr": "Écris « Paludisme » en amharique",
+        "correctAnswer": "ወባ",
+        "explain": "\"ወባ\" = malaria: it lives in the hot lowlands, not up in cool Addis.",
+        "explainFr": "« ወባ » = paludisme : il vit dans les basses terres chaudes, pas dans la fraîche Addis."
+      },
+      {
+        "id": "am-k5b5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Help\" in Amharic?",
+        "questionFr": "Comment dit-on « Aide » en amharique ?",
+        "correctAnswer": "እርዳታ",
+        "options": [
+          "መድኃኒቱን ይውሰዱ",
+          "መድኃኒት",
+          "እርዳታ",
+          "ሐኪም"
+        ],
+        "explain": "\"እርዳታ\" = Help.",
+        "explainFr": "« እርዳታ » = Aide."
+      },
+      {
+        "id": "am-k5b5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ሆስፒታል\" mean?",
+        "questionFr": "Que veut dire « ሆስፒታል » ?",
+        "correctAnswer": "Hospital",
+        "options": [
+          "Doctor",
+          "Help",
+          "Hospital",
+          "Rest (polite)"
+        ],
+        "correctAnswerFr": "Hôpital",
+        "optionsFr": [
+          "Médecin",
+          "Aide",
+          "Hôpital",
+          "Reposez-vous"
+        ],
+        "explain": "\"ሆስፒታል\" = Hospital.",
+        "explainFr": "« ሆስፒታል » = Hôpital."
+      },
+      {
+        "id": "am-k5b5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"What hurts you? (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Qu'est-ce qui vous fait mal ? » en amharique ?",
+        "correctAnswer": "ምን ያምዎታል?",
+        "options": [
+          "ሆድ",
+          "ሆዴን ያመኛል",
+          "ራሴን ያመኛል",
+          "ምን ያምዎታል?"
+        ],
+        "explain": "\"ምን ያምዎታል?\" = What hurts you? (polite).",
+        "explainFr": "« ምን ያምዎታል? » = Qu'est-ce qui vous fait mal ?"
+      },
+      {
+        "id": "am-k5b5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rest (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Reposez-vous » en amharique ?",
+        "correctAnswer": "ያርፉ",
+        "options": [
+          "መድኃኒቱን ይውሰዱ",
+          "ሆስፒታል",
+          "ያርፉ",
+          "ሐኪም"
+        ],
+        "explain": "\"ያርፉ\" = Rest (polite).",
+        "explainFr": "« ያርፉ » = Reposez-vous."
+      },
+      {
+        "id": "am-k5b5-q11",
+        "type": "multiple-choice",
+        "question": "Gash Tesfaye brought things for the shop and says: \"መድኃኒቱ ሃያ ብር ነው።\" Pay in 10-birr notes.",
+        "questionFr": "Gash Tesfaye a livré la boutique et dit : « መድኃኒቱ ሃያ ብር ነው። » Paie en billets de 10 birr.",
+        "correctAnswer": "20",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "The medicine costs 20 birr.",
+        "explainFr": "Le médicament coûte 20 birr.",
+        "act": {
+          "scene": "shop",
+          "line": "መድኃኒቱ ሃያ ብር ነው።",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "am-k5b5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"ጉልበት\" mean?",
+        "questionFr": "Que veut dire « ጉልበት » ?",
+        "correctAnswer": "Strength",
+        "options": [
+          "Now",
+          "May God heal you (get well)",
+          "Strength",
+          "It hurts me"
+        ],
+        "correctAnswerFr": "Force",
+        "optionsFr": [
+          "Maintenant",
+          "Que Dieu vous guérisse",
+          "Force",
+          "Ça me fait mal"
+        ],
+        "explain": "\"ጉልበት\" = Strength.",
+        "explainFr": "« ጉልበት » = Force."
+      },
+      {
+        "id": "am-k5b5-q13",
+        "type": "multiple-choice",
+        "question": "Do what Gash Tesfaye says: \"እጅዎን ያሳዩኝ፣ እረዳዎታለሁ።\"",
+        "questionFr": "Fais ce que dit Gash Tesfaye : « እጅዎን ያሳዩኝ፣ እረዳዎታለሁ። »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "\"እረዳዎታለሁ\" = I will help you.",
+        "explainFr": "« እረዳዎታለሁ » = je vais vous aider.",
+        "act": {
+          "scene": "body",
+          "line": "እጅዎን ያሳዩኝ፣ እረዳዎታለሁ።",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "am-k5b5-q14",
+        "type": "type-answer",
+        "question": "Type \"May God heal you (get well)\" in Amharic",
+        "questionFr": "Écris « Que Dieu vous guérisse » en amharique",
+        "correctAnswer": "እግዚአብሔር ይማርዎ",
+        "explain": "Said to someone who is ill: \"ይማርዎ\" = may He heal you (polite).",
+        "explainFr": "On le dit à un malade : « ይማርዎ » = qu'Il vous guérisse."
+      },
+      {
+        "id": "am-k5b5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Health\" in Amharic?",
+        "questionFr": "Comment dit-on « Santé » en amharique ?",
+        "correctAnswer": "ጤና",
+        "options": [
+          "ያመኛል",
+          "ጤና",
+          "ጉልበት",
+          "እግዚአብሔር ይማርዎ"
+        ],
+        "explain": "\"ጤና\" = Health.",
+        "explainFr": "« ጤና » = Santé."
+      },
+      {
+        "id": "am-k5b5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"My head hurts\" in Amharic?",
+        "questionFr": "Comment dit-on « J'ai mal à la tête » en amharique ?",
+        "correctAnswer": "ራሴን ያመኛል",
+        "options": [
+          "ምን ያምዎታል?",
+          "ወደቅኩ",
+          "ሆድ",
+          "ራሴን ያመኛል"
+        ],
+        "explain": "\"ያመኛል\" = it hurts me; \"ራሴን\" = my head.",
+        "explainFr": "« ያመኛል » = ça me fait mal ; « ራሴን » = ma tête."
+      },
+      {
+        "id": "am-k5b5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Medicine\" in Amharic?",
+        "questionFr": "Comment dit-on « Médicament » en amharique ?",
+        "correctAnswer": "መድኃኒት",
+        "options": [
+          "እርዳታ",
+          "መድኃኒቱን ይውሰዱ",
+          "መድኃኒት",
+          "ያርፉ"
+        ],
+        "explain": "\"መድኃኒት\" = Medicine.",
+        "explainFr": "« መድኃኒት » = Médicament."
+      },
+      {
+        "id": "am-k5b5-q18",
+        "type": "type-answer",
+        "question": "Type \"My head hurts\" in Amharic",
+        "questionFr": "Écris « J'ai mal à la tête » en amharique",
+        "correctAnswer": "ራሴን ያመኛል",
+        "explain": "\"ያመኛል\" = it hurts me; \"ራሴን\" = my head.",
+        "explainFr": "« ያመኛል » = ça me fait mal ; « ራሴን » = ma tête."
+      },
+      {
+        "id": "am-k5b5-q19",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"ራስዎን ያሳዩ። ሙቀት አለ?\"",
+        "questionFr": "Fais ce que dit Meron : « ራስዎን ያሳዩ። ሙቀት አለ? »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Show your head: is there a fever (\"ሙቀት\" = heat)?",
+        "explainFr": "Montre ta tête : y a-t-il de la fièvre (« ሙቀት » = chaleur) ?",
+        "act": {
+          "scene": "body",
+          "line": "ራስዎን ያሳዩ። ሙቀት አለ?",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k5b5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"ጤና\" mean?",
+        "questionFr": "Que veut dire « ጤና » ?",
+        "correctAnswer": "Health",
+        "options": [
+          "Now",
+          "May God heal you (get well)",
+          "Strength",
+          "Health"
+        ],
+        "correctAnswerFr": "Santé",
+        "optionsFr": [
+          "Maintenant",
+          "Que Dieu vous guérisse",
+          "Force",
+          "Santé"
+        ],
+        "explain": "\"ጤና\" = Health.",
+        "explainFr": "« ጤና » = Santé."
+      }
+    ]
+  },
+  {
+    "id": "am-k5b-6",
+    "stageId": "amharic-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A day at the clinic",
+    "titleFr": "Une journée au dispensaire",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k5b6-q1",
+        "type": "multiple-choice",
+        "question": "Meron wakes up: \"አሞኛል፣ ራሴን ያመኛል።\" What is wrong?",
+        "questionFr": "Meron se réveille : « አሞኛል፣ ራሴን ያመኛል። » Qu'est-ce qui ne va pas ?",
+        "correctAnswer": "She is ill, her head hurts",
+        "options": [
+          "She is ill, her head hurts",
+          "She is hungry",
+          "She is happy",
+          "She is late"
+        ],
+        "correctAnswerFr": "Elle est malade, elle a mal à la tête",
+        "optionsFr": [
+          "Elle est malade, elle a mal à la tête",
+          "Elle a faim",
+          "Elle est contente",
+          "Elle est en retard"
+        ]
+      },
+      {
+        "id": "am-k5b6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am well\" in Amharic?",
+        "questionFr": "Comment dit-on « Je vais bien » en amharique ?",
+        "correctAnswer": "ደህና ነኝ",
+        "options": [
+          "ወባ",
+          "ጉንፋን",
+          "ደህና ነኝ",
+          "ደክሞኛል"
+        ],
+        "explain": "\"ደህና ነኝ\" = I am well.",
+        "explainFr": "« ደህና ነኝ » = Je vais bien."
+      },
+      {
+        "id": "am-k5b6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ደህና ነኝ\" mean?",
+        "questionFr": "Que veut dire « ደህና ነኝ » ?",
+        "correctAnswer": "I am well",
+        "options": [
+          "I am well",
+          "I am ill",
+          "Body",
+          "Malaria"
+        ],
+        "correctAnswerFr": "Je vais bien",
+        "optionsFr": [
+          "Je vais bien",
+          "Je suis malade",
+          "Corps",
+          "Paludisme"
+        ],
+        "explain": "\"ደህና ነኝ\" = I am well.",
+        "explainFr": "« ደህና ነኝ » = Je vais bien."
+      },
+      {
+        "id": "am-k5b6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"ራስዎን ያሳዩ።\"",
+        "questionFr": "Fais ce que dit Meron : « ራስዎን ያሳዩ። »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Emama checks: show your head.",
+        "explainFr": "Emama vérifie : montre ta tête.",
+        "act": {
+          "scene": "body",
+          "line": "ራስዎን ያሳዩ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k5b6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"ያርፉ\" mean?",
+        "questionFr": "Que veut dire « ያርፉ » ?",
+        "correctAnswer": "Rest (polite)",
+        "options": [
+          "Help",
+          "Rest (polite)",
+          "Medicine",
+          "Take the medicine"
+        ],
+        "correctAnswerFr": "Reposez-vous",
+        "optionsFr": [
+          "Aide",
+          "Reposez-vous",
+          "Médicament",
+          "Prenez le médicament"
+        ],
+        "explain": "\"ያርፉ\" = Rest (polite).",
+        "explainFr": "« ያርፉ » = Reposez-vous."
+      },
+      {
+        "id": "am-k5b6-q6",
+        "type": "type-answer",
+        "question": "Type \"It hurts me\" in Amharic",
+        "questionFr": "Écris « Ça me fait mal » en amharique",
+        "correctAnswer": "ያመኛል",
+        "explain": "\"ያመኛል\" = It hurts me.",
+        "explainFr": "« ያመኛል » = Ça me fait mal."
+      },
+      {
+        "id": "am-k5b6-q7",
+        "type": "multiple-choice",
+        "question": "Hot head! Where do you take Meron?",
+        "questionFr": "Tête chaude ! Où emmènes-tu Meron ?",
+        "correctAnswer": "ሆስፒታል",
+        "options": [
+          "ሆስፒታል",
+          "ገበያ",
+          "ትምህርት ቤት",
+          "ሱቅ"
+        ]
+      },
+      {
+        "id": "am-k5b6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cold, flu\" in Amharic?",
+        "questionFr": "Comment dit-on « Rhume, grippe » en amharique ?",
+        "correctAnswer": "ጉንፋን",
+        "options": [
+          "ደክሞኛል",
+          "ጉንፋን",
+          "ሰውነት",
+          "አሞኛል"
+        ],
+        "explain": "\"ጉንፋን\" = Cold, flu.",
+        "explainFr": "« ጉንፋን » = Rhume, grippe."
+      },
+      {
+        "id": "am-k5b6-q9",
+        "type": "type-answer",
+        "question": "Say you are tired.",
+        "questionFr": "Dis que tu es fatigué.",
+        "correctAnswer": "ደክሞኛል"
+      },
+      {
+        "id": "am-k5b6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Gash Tesfaye says: \"ምን ያምዎታል? ያሳዩኝ።\"",
+        "questionFr": "Fais ce que dit Gash Tesfaye : « ምን ያምዎታል? ያሳዩኝ። »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "The doctor asks what hurts: the belly.",
+        "explainFr": "Le médecin demande ce qui fait mal : le ventre.",
+        "act": {
+          "scene": "body",
+          "line": "ምን ያምዎታል? ያሳዩኝ።",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "am-k5b6-q11",
+        "type": "multiple-choice",
+        "question": "What is \"ጉልበት\"?",
+        "questionFr": "Qu'est-ce que « ጉልበት » ?",
+        "correctAnswer": "Strength",
+        "options": [
+          "Strength",
+          "Medicine",
+          "Pain",
+          "Doctor"
+        ],
+        "correctAnswerFr": "Force",
+        "optionsFr": [
+          "Force",
+          "Médicament",
+          "Douleur",
+          "Médecin"
+        ]
+      },
+      {
+        "id": "am-k5b6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"አሁን ተሻለኝ\" mean?",
+        "questionFr": "Que veut dire « አሁን ተሻለኝ » ?",
+        "correctAnswer": "I am better now",
+        "options": [
+          "May God heal you (get well)",
+          "Strength",
+          "It hurts me",
+          "I am better now"
+        ],
+        "correctAnswerFr": "Je vais mieux maintenant",
+        "optionsFr": [
+          "Que Dieu vous guérisse",
+          "Force",
+          "Ça me fait mal",
+          "Je vais mieux maintenant"
+        ],
+        "explain": "\"አሁን\" = now, \"ተሻለኝ\" = I got better.",
+        "explainFr": "« አሁን » = maintenant, « ተሻለኝ » = je vais mieux."
+      },
+      {
+        "id": "am-k5b6-q13",
+        "type": "multiple-choice",
+        "question": "Gash Tesfaye brought things for the shop and says: \"መድኃኒቱ ሰላሳ ብር ነው።\" Pay in 10-birr notes.",
+        "questionFr": "Gash Tesfaye a livré la boutique et dit : « መድኃኒቱ ሰላሳ ብር ነው። » Paie en billets de 10 birr.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "Pay for the medicine.",
+        "explainFr": "Paie le médicament.",
+        "act": {
+          "scene": "shop",
+          "line": "መድኃኒቱ ሰላሳ ብር ነው።",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "am-k5b6-q14",
+        "type": "type-answer",
+        "question": "Say your head hurts.",
+        "questionFr": "Dis que tu as mal à la tête.",
+        "correctAnswer": "ራሴን ያመኛል"
+      },
+      {
+        "id": "am-k5b6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"ሆድ\" mean?",
+        "questionFr": "Que veut dire « ሆድ » ?",
+        "correctAnswer": "Belly, stomach",
+        "options": [
+          "Belly, stomach",
+          "My head hurts",
+          "I fell down",
+          "My belly hurts"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Ventre",
+          "J'ai mal à la tête",
+          "Je suis tombé",
+          "J'ai mal au ventre"
+        ],
+        "explain": "\"ሆድ\" = Belly, stomach.",
+        "explainFr": "« ሆድ » = Ventre."
+      },
+      {
+        "id": "am-k5b6-q16",
+        "type": "multiple-choice",
+        "question": "You leave. What do you say to Meron?",
+        "questionFr": "Tu pars. Que dis-tu à Meron ?",
+        "correctAnswer": "እግዚአብሔር ይማርሽ",
+        "options": [
+          "እግዚአብሔር ይማርሽ",
+          "አመሰግናለሁ",
+          "ትንሽ ይቀንሱ",
+          "ወራጅ አለ"
+        ],
+        "explain": "\"ይማርሽ\" = may He heal you, said to a girl or woman (ይማርዎ is the polite form).",
+        "explainFr": "« ይማርሽ » = qu'Il te guérisse, à une fille (ይማርዎ est la forme polie)."
+      },
+      {
+        "id": "am-k5b6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"አሞኛል\" mean?",
+        "questionFr": "Que veut dire « አሞኛል » ?",
+        "correctAnswer": "I am ill",
+        "options": [
+          "Body",
+          "Cold, flu",
+          "I am tired",
+          "I am ill"
+        ],
+        "correctAnswerFr": "Je suis malade",
+        "optionsFr": [
+          "Corps",
+          "Rhume, grippe",
+          "Je suis fatigué",
+          "Je suis malade"
+        ],
+        "explain": "\"አሞኛል\" = I am ill (word for word: it has made me ill).",
+        "explainFr": "« አሞኛል » = je suis malade (mot à mot : ça m'a rendu malade)."
+      },
+      {
+        "id": "am-k5b6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Health\" in Amharic?",
+        "questionFr": "Comment dit-on « Santé » en amharique ?",
+        "correctAnswer": "ጤና",
+        "options": [
+          "ያመኛል",
+          "ጤና",
+          "ጉልበት",
+          "እግዚአብሔር ይማርዎ"
+        ],
+        "explain": "\"ጤና\" = Health.",
+        "explainFr": "« ጤና » = Santé."
+      },
+      {
+        "id": "am-k5b6-q19",
+        "type": "multiple-choice",
+        "question": "What does \"አሁን\" mean?",
+        "questionFr": "Que veut dire « አሁን » ?",
+        "correctAnswer": "Now",
+        "options": [
+          "Strength",
+          "Now",
+          "It hurts me",
+          "May God heal you (get well)"
+        ],
+        "correctAnswerFr": "Maintenant",
+        "optionsFr": [
+          "Force",
+          "Maintenant",
+          "Ça me fait mal",
+          "Que Dieu vous guérisse"
+        ],
+        "explain": "\"አሁን\" = Now.",
+        "explainFr": "« አሁን » = Maintenant."
+      },
+      {
+        "id": "am-k5b6-q20",
+        "type": "type-answer",
+        "question": "Type \"Strength\" in Amharic",
+        "questionFr": "Écris « Force » en amharique",
+        "correctAnswer": "ጉልበት",
+        "explain": "\"ጉልበት\" = Strength.",
+        "explainFr": "« ጉልበት » = Force."
+      }
+    ]
+  },
+  {
+    "id": "am-k5b-7",
+    "stageId": "amharic-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The health test",
+    "titleFr": "L'épreuve de la santé",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k5b7-q1",
+        "type": "multiple-choice",
+        "question": "The health test. Your belly hurts. Tell the doctor.",
+        "questionFr": "L'épreuve de la santé. Tu as mal au ventre. Dis-le au médecin.",
+        "correctAnswer": "ሆዴን ያመኛል",
+        "options": [
+          "ሆዴን ያመኛል",
+          "ራሴን ያመኛል",
+          "ደህና ነኝ",
+          "ደክሞኛል"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "ምን ያምዎታል?"
+        }
+      },
+      {
+        "id": "am-k5b7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"I fell down\" in Amharic?",
+        "questionFr": "Comment dit-on « Je suis tombé » en amharique ?",
+        "correctAnswer": "ወደቅኩ",
+        "options": [
+          "ራሴን ያመኛል",
+          "ሆዴን ያመኛል",
+          "ወደቅኩ",
+          "ምን ያምዎታል?"
+        ],
+        "explain": "\"ወደቅኩ\" = I fell down.",
+        "explainFr": "« ወደቅኩ » = Je suis tombé."
+      },
+      {
+        "id": "am-k5b7-m2",
+        "type": "type-answer",
+        "question": "Type \"Malaria\" in Amharic",
+        "questionFr": "Écris « Paludisme » en amharique",
+        "correctAnswer": "ወባ",
+        "explain": "\"ወባ\" = malaria: it lives in the hot lowlands, not up in cool Addis.",
+        "explainFr": "« ወባ » = paludisme : il vit dans les basses terres chaudes, pas dans la fraîche Addis."
+      },
+      {
+        "id": "am-k5b7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"አሁን\" mean?",
+        "questionFr": "Que veut dire « አሁን » ?",
+        "correctAnswer": "Now",
+        "options": [
+          "Strength",
+          "Now",
+          "It hurts me",
+          "May God heal you (get well)"
+        ],
+        "correctAnswerFr": "Maintenant",
+        "optionsFr": [
+          "Force",
+          "Maintenant",
+          "Ça me fait mal",
+          "Que Dieu vous guérisse"
+        ],
+        "explain": "\"አሁን\" = Now.",
+        "explainFr": "« አሁን » = Maintenant."
+      },
+      {
+        "id": "am-k5b7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Malaria\" in Amharic?",
+        "questionFr": "Comment dit-on « Paludisme » en amharique ?",
+        "correctAnswer": "ወባ",
+        "options": [
+          "ደክሞኛል",
+          "ደህና ነኝ",
+          "ወባ",
+          "ሰውነት"
+        ],
+        "explain": "\"ወባ\" = malaria: it lives in the hot lowlands, not up in cool Addis.",
+        "explainFr": "« ወባ » = paludisme : il vit dans les basses terres chaudes, pas dans la fraîche Addis."
+      },
+      {
+        "id": "am-k5b7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pain, illness\" in Amharic?",
+        "questionFr": "Comment dit-on « Douleur, maladie » en amharique ?",
+        "correctAnswer": "ሕመም",
+        "options": [
+          "ሕመም",
+          "ራሴን ያመኛል",
+          "ሆድ",
+          "ሆዴን ያመኛል"
+        ],
+        "explain": "\"ሕመም\" = Pain, illness.",
+        "explainFr": "« ሕመም » = Douleur, maladie."
+      },
+      {
+        "id": "am-k5b7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am tired\" in Amharic?",
+        "questionFr": "Comment dit-on « Je suis fatigué » en amharique ?",
+        "correctAnswer": "ደክሞኛል",
+        "options": [
+          "ወባ",
+          "ጉንፋን",
+          "ደክሞኛል",
+          "አሞኛል"
+        ],
+        "explain": "\"ደክሞኛል\" = I am tired.",
+        "explainFr": "« ደክሞኛል » = Je suis fatigué."
+      },
+      {
+        "id": "am-k5b7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"ጤና\" mean?",
+        "questionFr": "Que veut dire « ጤና » ?",
+        "correctAnswer": "Health",
+        "options": [
+          "Now",
+          "May God heal you (get well)",
+          "Strength",
+          "Health"
+        ],
+        "correctAnswerFr": "Santé",
+        "optionsFr": [
+          "Maintenant",
+          "Que Dieu vous guérisse",
+          "Force",
+          "Santé"
+        ],
+        "explain": "\"ጤና\" = Health.",
+        "explainFr": "« ጤና » = Santé."
+      },
+      {
+        "id": "am-k5b7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hospital\" in Amharic?",
+        "questionFr": "Comment dit-on « Hôpital » en amharique ?",
+        "correctAnswer": "ሆስፒታል",
+        "options": [
+          "ሐኪም",
+          "መድኃኒቱን ይውሰዱ",
+          "እርዳታ",
+          "ሆስፒታል"
+        ],
+        "explain": "\"ሆስፒታል\" = Hospital.",
+        "explainFr": "« ሆስፒታል » = Hôpital."
+      },
+      {
+        "id": "am-k5b7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"መድኃኒት\" mean?",
+        "questionFr": "Que veut dire « መድኃኒት » ?",
+        "correctAnswer": "Medicine",
+        "options": [
+          "Take the medicine",
+          "Medicine",
+          "Help",
+          "Hospital"
+        ],
+        "correctAnswerFr": "Médicament",
+        "optionsFr": [
+          "Prenez le médicament",
+          "Médicament",
+          "Aide",
+          "Hôpital"
+        ],
+        "explain": "\"መድኃኒት\" = Medicine.",
+        "explainFr": "« መድኃኒት » = Médicament."
+      },
+      {
+        "id": "am-k5b7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"ያርፉ\" mean?",
+        "questionFr": "Que veut dire « ያርፉ » ?",
+        "correctAnswer": "Rest (polite)",
+        "options": [
+          "Help",
+          "Rest (polite)",
+          "Medicine",
+          "Take the medicine"
+        ],
+        "correctAnswerFr": "Reposez-vous",
+        "optionsFr": [
+          "Aide",
+          "Reposez-vous",
+          "Médicament",
+          "Prenez le médicament"
+        ],
+        "explain": "\"ያርፉ\" = Rest (polite).",
+        "explainFr": "« ያርፉ » = Reposez-vous."
+      },
+      {
+        "id": "am-k5b7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"ጉልበት\" mean?",
+        "questionFr": "Que veut dire « ጉልበት » ?",
+        "correctAnswer": "Strength",
+        "options": [
+          "Now",
+          "May God heal you (get well)",
+          "Strength",
+          "It hurts me"
+        ],
+        "correctAnswerFr": "Force",
+        "optionsFr": [
+          "Maintenant",
+          "Que Dieu vous guérisse",
+          "Force",
+          "Ça me fait mal"
+        ],
+        "explain": "\"ጉልበት\" = Strength.",
+        "explainFr": "« ጉልበት » = Force."
+      },
+      {
+        "id": "am-k5b7-m12",
+        "type": "multiple-choice",
+        "question": "Meron asks \"እንዴት ነዎት?\" You feel fine. What do you say?",
+        "questionFr": "Meron demande « እንዴት ነዎት ? » Tu vas bien. Que dis-tu ?",
+        "correctAnswer": "ደህና ነኝ",
+        "options": [
+          "ደህና ነኝ",
+          "አሞኛል",
+          "ደክሞኛል",
+          "ጉንፋን"
+        ]
+      },
+      {
+        "id": "am-k5b7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"ምን ያምዎታል?\" mean?",
+        "questionFr": "Que veut dire « ምን ያምዎታል? » ?",
+        "correctAnswer": "What hurts you? (polite)",
+        "options": [
+          "I fell down",
+          "My belly hurts",
+          "What hurts you? (polite)",
+          "My head hurts"
+        ],
+        "correctAnswerFr": "Qu'est-ce qui vous fait mal ?",
+        "optionsFr": [
+          "Je suis tombé",
+          "J'ai mal au ventre",
+          "Qu'est-ce qui vous fait mal ?",
+          "J'ai mal à la tête"
+        ],
+        "explain": "\"ምን ያምዎታል?\" = What hurts you? (polite).",
+        "explainFr": "« ምን ያምዎታል? » = Qu'est-ce qui vous fait mal ?"
+      },
+      {
+        "id": "am-k5b7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Medicine\" in Amharic?",
+        "questionFr": "Comment dit-on « Médicament » en amharique ?",
+        "correctAnswer": "መድኃኒት",
+        "options": [
+          "እርዳታ",
+          "መድኃኒቱን ይውሰዱ",
+          "መድኃኒት",
+          "ያርፉ"
+        ],
+        "explain": "\"መድኃኒት\" = Medicine.",
+        "explainFr": "« መድኃኒት » = Médicament."
+      },
+      {
+        "id": "am-k5b7-m15",
+        "type": "multiple-choice",
+        "question": "Gash Tesfaye brought things for the shop and says: \"መድኃኒቱ ሰላሳ ብር ነው።\" Pay in 10-birr notes.",
+        "questionFr": "Gash Tesfaye a livré la boutique et dit : « መድኃኒቱ ሰላሳ ብር ነው። » Paie en billets de 10 birr.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "Pay for the medicine.",
+        "explainFr": "Paie le médicament.",
+        "act": {
+          "scene": "shop",
+          "line": "መድኃኒቱ ሰላሳ ብር ነው።",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "am-k5b7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Now\" in Amharic?",
+        "questionFr": "Comment dit-on « Maintenant » en amharique ?",
+        "correctAnswer": "አሁን",
+        "options": [
+          "እግዚአብሔር ይማርዎ",
+          "አሁን",
+          "አሁን ተሻለኝ",
+          "ያመኛል"
+        ],
+        "explain": "\"አሁን\" = Now.",
+        "explainFr": "« አሁን » = Maintenant."
+      },
+      {
+        "id": "am-k5b7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"ወደቅኩ\" mean?",
+        "questionFr": "Que veut dire « ወደቅኩ » ?",
+        "correctAnswer": "I fell down",
+        "options": [
+          "I fell down",
+          "My head hurts",
+          "Belly, stomach",
+          "Pain, illness"
+        ],
+        "correctAnswerFr": "Je suis tombé",
+        "optionsFr": [
+          "Je suis tombé",
+          "J'ai mal à la tête",
+          "Ventre",
+          "Douleur, maladie"
+        ],
+        "explain": "\"ወደቅኩ\" = I fell down.",
+        "explainFr": "« ወደቅኩ » = Je suis tombé."
+      },
+      {
+        "id": "am-k5b7-m18",
+        "type": "multiple-choice",
+        "question": "Do what Gash Tesfaye says: \"ምን ያምዎታል? ያሳዩኝ።\"",
+        "questionFr": "Fais ce que dit Gash Tesfaye : « ምን ያምዎታል? ያሳዩኝ። »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "The doctor asks what hurts: the belly.",
+        "explainFr": "Le médecin demande ce qui fait mal : le ventre.",
+        "act": {
+          "scene": "body",
+          "line": "ምን ያምዎታል? ያሳዩኝ።",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "am-k5b7-q20",
+        "type": "multiple-choice",
+        "question": "The doctor: \"ጤናዎን በደንብ ይጠብቃሉ!\" What does he say?",
+        "questionFr": "Le médecin : « ጤናዎን በደንብ ይጠብቃሉ ! » Que dit-il ?",
+        "correctAnswer": "You take good care of your health!",
+        "options": [
+          "You take good care of your health!",
+          "You are very ill!",
+          "Go to the market!",
+          "Buy a shirt!"
+        ],
+        "correctAnswerFr": "Vous prenez bien soin de votre santé !",
+        "optionsFr": [
+          "Vous prenez bien soin de votre santé !",
+          "Vous êtes très malade !",
+          "Allez au marché !",
+          "Achetez une chemise !"
+        ],
+        "explain": "\"ጤናዎን\" = your health, \"በደንብ\" = well, \"ይጠብቃሉ\" = you keep, you look after.",
+        "explainFr": "« ጤናዎን » = votre santé, « በደንብ » = bien, « ይጠብቃሉ » = vous gardez.",
+        "talk": {
+          "who": "elder",
+          "line": "ጤናዎን በደንብ ይጠብቃሉ!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "am-k5c-1",
+    "stageId": "amharic-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "ታክሲ, ባጃጅ: getting around",
+    "titleFr": "ታክሲ, ባጃጅ : se déplacer",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k5c1-q1",
+        "type": "multiple-choice",
+        "question": "Blue three-wheeled taxis fill the streets of Ethiopian towns. What are they?",
+        "questionFr": "Des taxis bleus à trois roues remplissent les rues des villes éthiopiennes. Qu'est-ce que c'est ?",
+        "correctAnswer": "ባጃጅ",
+        "options": [
+          "ባጃጅ",
+          "አውቶቡስ",
+          "መኪና",
+          "መንገድ"
+        ]
+      },
+      {
+        "id": "am-k5c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"አውቶቡስ\" mean?",
+        "questionFr": "Que veut dire « አውቶቡስ » ?",
+        "correctAnswer": "Bus",
+        "options": [
+          "Bus",
+          "Minibus taxi",
+          "Car",
+          "Journey, trip"
+        ],
+        "correctAnswerFr": "Bus",
+        "optionsFr": [
+          "Bus",
+          "Minibus taxi",
+          "Voiture",
+          "Voyage"
+        ],
+        "explain": "\"አውቶቡስ\" = Bus.",
+        "explainFr": "« አውቶቡስ » = Bus."
+      },
+      {
+        "id": "am-k5c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"መኪና\" mean?",
+        "questionFr": "Que veut dire « መኪና » ?",
+        "correctAnswer": "Car",
+        "options": [
+          "Horse cart",
+          "Road, way",
+          "Bajaj (three-wheeler)",
+          "Car"
+        ],
+        "correctAnswerFr": "Voiture",
+        "optionsFr": [
+          "Charrette à cheval",
+          "Route, chemin",
+          "Bajaj (tricycle)",
+          "Voiture"
+        ],
+        "explain": "\"መኪና\" = Car.",
+        "explainFr": "« መኪና » = Voiture."
+      },
+      {
+        "id": "am-k5c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"ታክሲ\" mean?",
+        "questionFr": "Que veut dire « ታክሲ » ?",
+        "correctAnswer": "Minibus taxi",
+        "options": [
+          "Car",
+          "Bus",
+          "Minibus taxi",
+          "Bajaj (three-wheeler)"
+        ],
+        "correctAnswerFr": "Minibus taxi",
+        "optionsFr": [
+          "Voiture",
+          "Bus",
+          "Minibus taxi",
+          "Bajaj (tricycle)"
+        ],
+        "explain": "\"ታክሲ\" = the blue-and-white minibus that runs set routes in Addis.",
+        "explainFr": "« ታክሲ » = le minibus bleu et blanc qui fait des trajets fixes à Addis."
+      },
+      {
+        "id": "am-k5c1-q5",
+        "type": "multiple-choice",
+        "question": "Show Dawit the way. Tap the road.",
+        "questionFr": "Montre le chemin à Dawit. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Where is the taxi? Turn right.",
+        "explainFr": "Où est le taxi ? Tournez à droite.",
+        "place": {
+          "kind": "road",
+          "line": "ታክሲው የት ነው? ወደ ቀኝ ይታጠፉ!"
+        }
+      },
+      {
+        "id": "am-k5c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ባጃጅ\" mean?",
+        "questionFr": "Que veut dire « ባጃጅ » ?",
+        "correctAnswer": "Bajaj (three-wheeler)",
+        "options": [
+          "Car",
+          "Bus",
+          "Journey, trip",
+          "Bajaj (three-wheeler)"
+        ],
+        "correctAnswerFr": "Bajaj (tricycle)",
+        "optionsFr": [
+          "Voiture",
+          "Bus",
+          "Voyage",
+          "Bajaj (tricycle)"
+        ],
+        "explain": "\"ባጃጅ\" = the little blue three-wheeled taxi of Ethiopian towns.",
+        "explainFr": "« ባጃጅ » = le petit taxi bleu à trois roues des villes éthiopiennes."
+      },
+      {
+        "id": "am-k5c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ጋሪ\" mean?",
+        "questionFr": "Que veut dire « ጋሪ » ?",
+        "correctAnswer": "Horse cart",
+        "options": [
+          "Road, way",
+          "Journey, trip",
+          "Bajaj (three-wheeler)",
+          "Horse cart"
+        ],
+        "correctAnswerFr": "Charrette à cheval",
+        "optionsFr": [
+          "Route, chemin",
+          "Voyage",
+          "Bajaj (tricycle)",
+          "Charrette à cheval"
+        ],
+        "explain": "\"ጋሪ\" = the horse-drawn cart still used in many towns.",
+        "explainFr": "« ጋሪ » = la charrette tirée par un cheval, encore utilisée dans beaucoup de villes."
+      },
+      {
+        "id": "am-k5c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"መንገድ\" mean?",
+        "questionFr": "Que veut dire « መንገድ » ?",
+        "correctAnswer": "Road, way",
+        "options": [
+          "Car",
+          "Bus",
+          "Road, way",
+          "Horse cart"
+        ],
+        "correctAnswerFr": "Route, chemin",
+        "optionsFr": [
+          "Voiture",
+          "Bus",
+          "Route, chemin",
+          "Charrette à cheval"
+        ],
+        "explain": "\"መንገድ\" = Road, way.",
+        "explainFr": "« መንገድ » = Route, chemin."
+      },
+      {
+        "id": "am-k5c1-q9",
+        "type": "multiple-choice",
+        "question": "You travel to Bahir Dar with big bags. Which one takes long trips?",
+        "questionFr": "Tu pars pour Bahir Dar avec de gros sacs. Lequel fait les longs trajets ?",
+        "correctAnswer": "አውቶቡስ",
+        "options": [
+          "አውቶቡስ",
+          "ባጃጅ",
+          "ጋሪ",
+          "መንገድ"
+        ]
+      },
+      {
+        "id": "am-k5c1-q10",
+        "type": "multiple-choice",
+        "question": "What does \"ጉዞ\" mean?",
+        "questionFr": "Que veut dire « ጉዞ » ?",
+        "correctAnswer": "Journey, trip",
+        "options": [
+          "Journey, trip",
+          "Bajaj (three-wheeler)",
+          "Minibus taxi",
+          "Horse cart"
+        ],
+        "correctAnswerFr": "Voyage",
+        "optionsFr": [
+          "Voyage",
+          "Bajaj (tricycle)",
+          "Minibus taxi",
+          "Charrette à cheval"
+        ],
+        "explain": "\"ጉዞ\" = Journey, trip.",
+        "explainFr": "« ጉዞ » = Voyage."
+      },
+      {
+        "id": "am-k5c1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bajaj (three-wheeler)\" in Amharic?",
+        "questionFr": "Comment dit-on « Bajaj (tricycle) » en amharique ?",
+        "correctAnswer": "ባጃጅ",
+        "options": [
+          "ጉዞ",
+          "መንገድ",
+          "ታክሲ",
+          "ባጃጅ"
+        ],
+        "explain": "\"ባጃጅ\" = the little blue three-wheeled taxi of Ethiopian towns.",
+        "explainFr": "« ባጃጅ » = le petit taxi bleu à trois roues des villes éthiopiennes."
+      },
+      {
+        "id": "am-k5c1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Journey, trip\" in Amharic?",
+        "questionFr": "Comment dit-on « Voyage » en amharique ?",
+        "correctAnswer": "ጉዞ",
+        "options": [
+          "ታክሲ",
+          "ጉዞ",
+          "አውቶቡስ",
+          "መንገድ"
+        ],
+        "explain": "\"ጉዞ\" = Journey, trip.",
+        "explainFr": "« ጉዞ » = Voyage."
+      },
+      {
+        "id": "am-k5c1-q13",
+        "type": "multiple-choice",
+        "question": "Show Dawit the way. Tap the road.",
+        "questionFr": "Montre le chemin à Dawit. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "The market: go straight.",
+        "explainFr": "Le marché : tout droit.",
+        "place": {
+          "kind": "road",
+          "line": "ገበያው የት ነው? በቀጥታ ይሂዱ!"
+        }
+      },
+      {
+        "id": "am-k5c1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Road, way\" in Amharic?",
+        "questionFr": "Comment dit-on « Route, chemin » en amharique ?",
+        "correctAnswer": "መንገድ",
+        "options": [
+          "ጉዞ",
+          "ታክሲ",
+          "መንገድ",
+          "አውቶቡስ"
+        ],
+        "explain": "\"መንገድ\" = Road, way.",
+        "explainFr": "« መንገድ » = Route, chemin."
+      },
+      {
+        "id": "am-k5c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Minibus taxi\" in Amharic?",
+        "questionFr": "Comment dit-on « Minibus taxi » en amharique ?",
+        "correctAnswer": "ታክሲ",
+        "options": [
+          "ባጃጅ",
+          "ጋሪ",
+          "ታክሲ",
+          "መኪና"
+        ],
+        "explain": "\"ታክሲ\" = the blue-and-white minibus that runs set routes in Addis.",
+        "explainFr": "« ታክሲ » = le minibus bleu et blanc qui fait des trajets fixes à Addis."
+      },
+      {
+        "id": "am-k5c1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bus\" in Amharic?",
+        "questionFr": "Comment dit-on « Bus » en amharique ?",
+        "correctAnswer": "አውቶቡስ",
+        "options": [
+          "ጉዞ",
+          "መኪና",
+          "ጋሪ",
+          "አውቶቡስ"
+        ],
+        "explain": "\"አውቶቡስ\" = Bus.",
+        "explainFr": "« አውቶቡስ » = Bus."
+      },
+      {
+        "id": "am-k5c1-q17",
+        "type": "multiple-choice",
+        "question": "\"ጉዞ\" means …?",
+        "questionFr": "« ጉዞ » veut dire … ?",
+        "correctAnswer": "Journey",
+        "options": [
+          "Journey",
+          "Car",
+          "Road",
+          "Market"
+        ],
+        "correctAnswerFr": "Voyage",
+        "optionsFr": [
+          "Voyage",
+          "Voiture",
+          "Route",
+          "Marché"
+        ]
+      },
+      {
+        "id": "am-k5c1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Horse cart\" in Amharic?",
+        "questionFr": "Comment dit-on « Charrette à cheval » en amharique ?",
+        "correctAnswer": "ጋሪ",
+        "options": [
+          "መንገድ",
+          "ታክሲ",
+          "ጉዞ",
+          "ጋሪ"
+        ],
+        "explain": "\"ጋሪ\" = the horse-drawn cart still used in many towns.",
+        "explainFr": "« ጋሪ » = la charrette tirée par un cheval, encore utilisée dans beaucoup de villes."
+      },
+      {
+        "id": "am-k5c1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Car\" in Amharic?",
+        "questionFr": "Comment dit-on « Voiture » en amharique ?",
+        "correctAnswer": "መኪና",
+        "options": [
+          "ጋሪ",
+          "መንገድ",
+          "መኪና",
+          "ታክሲ"
+        ],
+        "explain": "\"መኪና\" = Car.",
+        "explainFr": "« መኪና » = Voiture."
+      },
+      {
+        "id": "am-k5c1-q20",
+        "type": "type-answer",
+        "question": "Type \"Bus\" in Amharic",
+        "questionFr": "Écris « Bus » en amharique",
+        "correctAnswer": "አውቶቡስ",
+        "explain": "\"አውቶቡስ\" = Bus.",
+        "explainFr": "« አውቶቡስ » = Bus."
+      }
+    ]
+  },
+  {
+    "id": "am-k5c-2",
+    "stageId": "amharic-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "ቅርብ, ሩቅ: near and far",
+    "titleFr": "ቅርብ, ሩቅ : près et loin",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k5c2-q1",
+        "type": "multiple-choice",
+        "question": "Gash Tesfaye's house is two minutes away. Meron: \"ቅርብ ነው፣ በእግር ይሂዱ።\" What should you do?",
+        "questionFr": "La maison de Gash Tesfaye est à deux minutes. Meron : « ቅርብ ነው፣ በእግር ይሂዱ። » Que dois-tu faire ?",
+        "correctAnswer": "Walk, it is near",
+        "options": [
+          "Walk, it is near",
+          "Take a bus",
+          "Wait",
+          "Go home"
+        ],
+        "correctAnswerFr": "Marcher, c'est près",
+        "optionsFr": [
+          "Marcher, c'est près",
+          "Prendre le bus",
+          "Attendre",
+          "Rentrer"
+        ]
+      },
+      {
+        "id": "am-k5c2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"ቅርብ\" mean?",
+        "questionFr": "Que veut dire « ቅርብ » ?",
+        "correctAnswer": "Near",
+        "options": [
+          "Near",
+          "On foot",
+          "Hurry up (polite)",
+          "Far"
+        ],
+        "correctAnswerFr": "Près",
+        "optionsFr": [
+          "Près",
+          "À pied",
+          "Dépêchez-vous",
+          "Loin"
+        ],
+        "explain": "\"ቅርብ\" = Near.",
+        "explainFr": "« ቅርብ » = Près."
+      },
+      {
+        "id": "am-k5c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ሩቅ\" mean?",
+        "questionFr": "Que veut dire « ሩቅ » ?",
+        "correctAnswer": "Far",
+        "options": [
+          "Quickly",
+          "Far",
+          "Near",
+          "Slowly (polite)"
+        ],
+        "correctAnswerFr": "Loin",
+        "optionsFr": [
+          "Vite",
+          "Loin",
+          "Près",
+          "Doucement"
+        ],
+        "explain": "\"ሩቅ\" = Far.",
+        "explainFr": "« ሩቅ » = Loin."
+      },
+      {
+        "id": "am-k5c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"በእግር\" mean?",
+        "questionFr": "Que veut dire « በእግር » ?",
+        "correctAnswer": "On foot",
+        "options": [
+          "Slowly (polite)",
+          "Near",
+          "On foot",
+          "Hurry up (polite)"
+        ],
+        "correctAnswerFr": "À pied",
+        "optionsFr": [
+          "Doucement",
+          "Près",
+          "À pied",
+          "Dépêchez-vous"
+        ],
+        "explain": "\"በእግር\" = with the foot.",
+        "explainFr": "« በእግር » = avec le pied."
+      },
+      {
+        "id": "am-k5c2-q5",
+        "type": "multiple-choice",
+        "question": "Bahir Dar is far from Addis Ababa. Which fits?",
+        "questionFr": "Bahir Dar est loin d'Addis-Abeba. Lequel convient ?",
+        "correctAnswer": "ሩቅ",
+        "options": [
+          "ሩቅ",
+          "ቅርብ",
+          "በእግር",
+          "ቶሎ"
+        ]
+      },
+      {
+        "id": "am-k5c2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ይፍጠኑ\" mean?",
+        "questionFr": "Que veut dire « ይፍጠኑ » ?",
+        "correctAnswer": "Hurry up (polite)",
+        "options": [
+          "Slowly (polite)",
+          "Far",
+          "Hurry up (polite)",
+          "On foot"
+        ],
+        "correctAnswerFr": "Dépêchez-vous",
+        "optionsFr": [
+          "Doucement",
+          "Loin",
+          "Dépêchez-vous",
+          "À pied"
+        ],
+        "explain": "\"ይፍጠኑ\" = Hurry up (polite).",
+        "explainFr": "« ይፍጠኑ » = Dépêchez-vous."
+      },
+      {
+        "id": "am-k5c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ቶሎ\" mean?",
+        "questionFr": "Que veut dire « ቶሎ » ?",
+        "correctAnswer": "Quickly",
+        "options": [
+          "Hurry up (polite)",
+          "Slowly (polite)",
+          "Far",
+          "Quickly"
+        ],
+        "correctAnswerFr": "Vite",
+        "optionsFr": [
+          "Dépêchez-vous",
+          "Doucement",
+          "Loin",
+          "Vite"
+        ],
+        "explain": "\"ቶሎ\" = Quickly.",
+        "explainFr": "« ቶሎ » = Vite."
+      },
+      {
+        "id": "am-k5c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ቀስ ብለው\" mean?",
+        "questionFr": "Que veut dire « ቀስ ብለው » ?",
+        "correctAnswer": "Slowly (polite)",
+        "options": [
+          "On foot",
+          "Near",
+          "Slowly (polite)",
+          "Far"
+        ],
+        "correctAnswerFr": "Doucement",
+        "optionsFr": [
+          "À pied",
+          "Près",
+          "Doucement",
+          "Loin"
+        ],
+        "explain": "\"ቀስ ብለው\" = Slowly (polite).",
+        "explainFr": "« ቀስ ብለው » = Doucement."
+      },
+      {
+        "id": "am-k5c2-q9",
+        "type": "multiple-choice",
+        "question": "Show Dawit the way. Tap the road.",
+        "questionFr": "Montre le chemin à Dawit. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Near: go left on foot.",
+        "explainFr": "Près : à gauche, à pied.",
+        "place": {
+          "kind": "road",
+          "line": "ቅርብ ነው። ወደ ግራ ይታጠፉ፣ በእግር ይሂዱ።"
+        }
+      },
+      {
+        "id": "am-k5c2-q10",
+        "type": "type-answer",
+        "question": "Type \"Near\" in Amharic",
+        "questionFr": "Écris « Près » en amharique",
+        "correctAnswer": "ቅርብ",
+        "explain": "\"ቅርብ\" = Near.",
+        "explainFr": "« ቅርብ » = Près."
+      },
+      {
+        "id": "am-k5c2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Slowly (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Doucement » en amharique ?",
+        "correctAnswer": "ቀስ ብለው",
+        "options": [
+          "በእግር",
+          "ቅርብ",
+          "ቶሎ",
+          "ቀስ ብለው"
+        ],
+        "explain": "\"ቀስ ብለው\" = Slowly (polite).",
+        "explainFr": "« ቀስ ብለው » = Doucement."
+      },
+      {
+        "id": "am-k5c2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Near\" in Amharic?",
+        "questionFr": "Comment dit-on « Près » en amharique ?",
+        "correctAnswer": "ቅርብ",
+        "options": [
+          "ቅርብ",
+          "ይፍጠኑ",
+          "በእግር",
+          "ሩቅ"
+        ],
+        "explain": "\"ቅርብ\" = Near.",
+        "explainFr": "« ቅርብ » = Près."
+      },
+      {
+        "id": "am-k5c2-q13",
+        "type": "multiple-choice",
+        "question": "The bajaj goes too fast. What do you say?",
+        "questionFr": "Le bajaj va trop vite. Que dis-tu ?",
+        "correctAnswer": "ቀስ ብለው!",
+        "options": [
+          "ቀስ ብለው!",
+          "ይፍጠኑ!",
+          "ቶሎ",
+          "በእግር"
+        ]
+      },
+      {
+        "id": "am-k5c2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hurry up (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Dépêchez-vous » en amharique ?",
+        "correctAnswer": "ይፍጠኑ",
+        "options": [
+          "በእግር",
+          "ቀስ ብለው",
+          "ሩቅ",
+          "ይፍጠኑ"
+        ],
+        "explain": "\"ይፍጠኑ\" = Hurry up (polite).",
+        "explainFr": "« ይፍጠኑ » = Dépêchez-vous."
+      },
+      {
+        "id": "am-k5c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"On foot\" in Amharic?",
+        "questionFr": "Comment dit-on « À pied » en amharique ?",
+        "correctAnswer": "በእግር",
+        "options": [
+          "ሩቅ",
+          "ቀስ ብለው",
+          "በእግር",
+          "ቶሎ"
+        ],
+        "explain": "\"በእግር\" = with the foot.",
+        "explainFr": "« በእግር » = avec le pied."
+      },
+      {
+        "id": "am-k5c2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Quickly\" in Amharic?",
+        "questionFr": "Comment dit-on « Vite » en amharique ?",
+        "correctAnswer": "ቶሎ",
+        "options": [
+          "ቶሎ",
+          "ሩቅ",
+          "በእግር",
+          "ቅርብ"
+        ],
+        "explain": "\"ቶሎ\" = Quickly.",
+        "explainFr": "« ቶሎ » = Vite."
+      },
+      {
+        "id": "am-k5c2-q17",
+        "type": "multiple-choice",
+        "question": "Show Dawit the way. Tap the road.",
+        "questionFr": "Montre le chemin à Dawit. Touche la route.",
+        "correctAnswer": "Turn back",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Fais demi-tour",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Too far: go back home.",
+        "explainFr": "Trop loin : rentrez à la maison.",
+        "place": {
+          "kind": "road",
+          "line": "በጣም ሩቅ ነው። ወደ ቤት ይመለሱ።"
+        }
+      },
+      {
+        "id": "am-k5c2-q18",
+        "type": "type-answer",
+        "question": "Type \"Far\" in Amharic",
+        "questionFr": "Écris « Loin » en amharique",
+        "correctAnswer": "ሩቅ",
+        "explain": "\"ሩቅ\" = Far.",
+        "explainFr": "« ሩቅ » = Loin."
+      },
+      {
+        "id": "am-k5c2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Far\" in Amharic?",
+        "questionFr": "Comment dit-on « Loin » en amharique ?",
+        "correctAnswer": "ሩቅ",
+        "options": [
+          "ሩቅ",
+          "ቀስ ብለው",
+          "ቶሎ",
+          "በእግር"
+        ],
+        "explain": "\"ሩቅ\" = Far.",
+        "explainFr": "« ሩቅ » = Loin."
+      },
+      {
+        "id": "am-k5c2-q20",
+        "type": "type-answer",
+        "question": "Type \"On foot\" in Amharic",
+        "questionFr": "Écris « À pied » en amharique",
+        "correctAnswer": "በእግር",
+        "explain": "\"በእግር\" = with the foot.",
+        "explainFr": "« በእግር » = avec le pied."
+      }
+    ]
+  },
+  {
+    "id": "am-k5c-3",
+    "stageId": "amharic-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "ወራጅ አለ! In the minibus",
+    "titleFr": "ወራጅ አለ ! Dans le minibus",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k5c3-q1",
+        "type": "multiple-choice",
+        "question": "The minibus reaches your stop. What do you call out?",
+        "questionFr": "Le minibus arrive à ton arrêt. Que cries-tu ?",
+        "correctAnswer": "ወራጅ አለ!",
+        "options": [
+          "ወራጅ አለ!",
+          "ይጠብቁኝ!",
+          "ይፍጠኑ!",
+          "እንኳን ደህና መጡ!"
+        ]
+      },
+      {
+        "id": "am-k5c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"ወራጅ አለ\" mean?",
+        "questionFr": "Que veut dire « ወራጅ አለ » ?",
+        "correctAnswer": "Someone is getting off! (stop)",
+        "options": [
+          "Wait for me (polite)",
+          "Fare, bill",
+          "Someone is getting off! (stop)",
+          "Wait, stay (polite)"
+        ],
+        "correctAnswerFr": "Quelqu'un descend ! (arrêtez)",
+        "optionsFr": [
+          "Attendez-moi",
+          "Le prix du trajet, l'addition",
+          "Quelqu'un descend ! (arrêtez)",
+          "Attendez, restez"
+        ],
+        "explain": "What you call out in a minibus taxi to get off: \"ወራጅ\" = one who gets off.",
+        "explainFr": "Ce qu'on crie dans le minibus pour descendre : « ወራጅ » = celui qui descend."
+      },
+      {
+        "id": "am-k5c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ይጠብቁኝ\" mean?",
+        "questionFr": "Que veut dire « ይጠብቁኝ » ?",
+        "correctAnswer": "Wait for me (polite)",
+        "options": [
+          "Someone is getting off! (stop)",
+          "Wait for me (polite)",
+          "Wait, stay (polite)",
+          "Here"
+        ],
+        "correctAnswerFr": "Attendez-moi",
+        "optionsFr": [
+          "Quelqu'un descend ! (arrêtez)",
+          "Attendez-moi",
+          "Attendez, restez",
+          "Ici"
+        ],
+        "explain": "\"ይጠብቁኝ\" = Wait for me (polite).",
+        "explainFr": "« ይጠብቁኝ » = Attendez-moi."
+      },
+      {
+        "id": "am-k5c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"ይቆዩ\" mean?",
+        "questionFr": "Que veut dire « ይቆዩ » ?",
+        "correctAnswer": "Wait, stay (polite)",
+        "options": [
+          "Wait, stay (polite)",
+          "Wait for me (polite)",
+          "Fare, bill",
+          "Driver"
+        ],
+        "correctAnswerFr": "Attendez, restez",
+        "optionsFr": [
+          "Attendez, restez",
+          "Attendez-moi",
+          "Le prix du trajet, l'addition",
+          "Chauffeur"
+        ],
+        "explain": "\"ይቆዩ\" = Wait, stay (polite).",
+        "explainFr": "« ይቆዩ » = Attendez, restez."
+      },
+      {
+        "id": "am-k5c3-q5",
+        "type": "multiple-choice",
+        "question": "Dawit brought things for the shop and says: \"ሂሳብ፣ ሃያ ብር።\" Pay in 10-birr notes.",
+        "questionFr": "Dawit a livré la boutique et dit : « ሂሳብ፣ ሃያ ብር። » Paie en billets de 10 birr.",
+        "correctAnswer": "20",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "The fare: 20 birr.",
+        "explainFr": "Le prix du trajet : 20 birr.",
+        "act": {
+          "scene": "shop",
+          "line": "ሂሳብ፣ ሃያ ብር።",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "am-k5c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ሂሳብ\" mean?",
+        "questionFr": "Que veut dire « ሂሳብ » ?",
+        "correctAnswer": "Fare, bill",
+        "options": [
+          "Wait for me (polite)",
+          "Fare, bill",
+          "Someone is getting off! (stop)",
+          "Driver"
+        ],
+        "correctAnswerFr": "Le prix du trajet, l'addition",
+        "optionsFr": [
+          "Attendez-moi",
+          "Le prix du trajet, l'addition",
+          "Quelqu'un descend ! (arrêtez)",
+          "Chauffeur"
+        ],
+        "explain": "\"ሂሳብ\" = Fare, bill.",
+        "explainFr": "« ሂሳብ » = Le prix du trajet, l'addition."
+      },
+      {
+        "id": "am-k5c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ሹፌር\" mean?",
+        "questionFr": "Que veut dire « ሹፌር » ?",
+        "correctAnswer": "Driver",
+        "options": [
+          "Here",
+          "Driver",
+          "Wait, stay (polite)",
+          "Someone is getting off! (stop)"
+        ],
+        "correctAnswerFr": "Chauffeur",
+        "optionsFr": [
+          "Ici",
+          "Chauffeur",
+          "Attendez, restez",
+          "Quelqu'un descend ! (arrêtez)"
+        ],
+        "explain": "\"ሹፌር\" = Driver.",
+        "explainFr": "« ሹፌር » = Chauffeur."
+      },
+      {
+        "id": "am-k5c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"እዚህ\" mean?",
+        "questionFr": "Que veut dire « እዚህ » ?",
+        "correctAnswer": "Here",
+        "options": [
+          "Driver",
+          "Here",
+          "Wait, stay (polite)",
+          "Wait for me (polite)"
+        ],
+        "correctAnswerFr": "Ici",
+        "optionsFr": [
+          "Chauffeur",
+          "Ici",
+          "Attendez, restez",
+          "Attendez-moi"
+        ],
+        "explain": "\"እዚህ\" = Here.",
+        "explainFr": "« እዚህ » = Ici."
+      },
+      {
+        "id": "am-k5c3-q9",
+        "type": "multiple-choice",
+        "question": "You are running to the bus. What do you shout?",
+        "questionFr": "Tu cours vers le bus. Que cries-tu ?",
+        "correctAnswer": "ይጠብቁኝ!",
+        "options": [
+          "ይጠብቁኝ!",
+          "ወራጅ አለ!",
+          "ቀስ ብለው!",
+          "መልካም ጉዞ!"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "ይፍጠኑ! አውቶቡሱ መጣ!"
+        }
+      },
+      {
+        "id": "am-k5c3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fare, bill\" in Amharic?",
+        "questionFr": "Comment dit-on « Le prix du trajet, l'addition » en amharique ?",
+        "correctAnswer": "ሂሳብ",
+        "options": [
+          "ወራጅ አለ",
+          "ይቆዩ",
+          "ሂሳብ",
+          "ይጠብቁኝ"
+        ],
+        "explain": "\"ሂሳብ\" = Fare, bill.",
+        "explainFr": "« ሂሳብ » = Le prix du trajet, l'addition."
+      },
+      {
+        "id": "am-k5c3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Driver\" in Amharic?",
+        "questionFr": "Comment dit-on « Chauffeur » en amharique ?",
+        "correctAnswer": "ሹፌር",
+        "options": [
+          "እዚህ",
+          "ወራጅ አለ",
+          "ሹፌር",
+          "ይጠብቁኝ"
+        ],
+        "explain": "\"ሹፌር\" = Driver.",
+        "explainFr": "« ሹፌር » = Chauffeur."
+      },
+      {
+        "id": "am-k5c3-q12",
+        "type": "type-answer",
+        "question": "Type \"Wait, stay (polite)\" in Amharic",
+        "questionFr": "Écris « Attendez, restez » en amharique",
+        "correctAnswer": "ይቆዩ",
+        "explain": "\"ይቆዩ\" = Wait, stay (polite).",
+        "explainFr": "« ይቆዩ » = Attendez, restez."
+      },
+      {
+        "id": "am-k5c3-q13",
+        "type": "multiple-choice",
+        "question": "Who drives the bus?",
+        "questionFr": "Qui conduit le bus ?",
+        "correctAnswer": "ሹፌር",
+        "options": [
+          "ሹፌር",
+          "ሐኪም",
+          "መምህር",
+          "ደንበኛ"
+        ]
+      },
+      {
+        "id": "am-k5c3-q14",
+        "type": "type-answer",
+        "question": "Type \"Someone is getting off! (stop)\" in Amharic",
+        "questionFr": "Écris « Quelqu'un descend ! (arrêtez) » en amharique",
+        "correctAnswer": "ወራጅ አለ",
+        "explain": "What you call out in a minibus taxi to get off: \"ወራጅ\" = one who gets off.",
+        "explainFr": "Ce qu'on crie dans le minibus pour descendre : « ወራጅ » = celui qui descend."
+      },
+      {
+        "id": "am-k5c3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Here\" in Amharic?",
+        "questionFr": "Comment dit-on « Ici » en amharique ?",
+        "correctAnswer": "እዚህ",
+        "options": [
+          "ሂሳብ",
+          "ወራጅ አለ",
+          "እዚህ",
+          "ሹፌር"
+        ],
+        "explain": "\"እዚህ\" = Here.",
+        "explainFr": "« እዚህ » = Ici."
+      },
+      {
+        "id": "am-k5c3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wait for me (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Attendez-moi » en amharique ?",
+        "correctAnswer": "ይጠብቁኝ",
+        "options": [
+          "ይቆዩ",
+          "ሹፌር",
+          "ይጠብቁኝ",
+          "ወራጅ አለ"
+        ],
+        "explain": "\"ይጠብቁኝ\" = Wait for me (polite).",
+        "explainFr": "« ይጠብቁኝ » = Attendez-moi."
+      },
+      {
+        "id": "am-k5c3-q17",
+        "type": "multiple-choice",
+        "question": "Dawit brought things for the shop and says: \"ሁለት ነን፣ ሂሳቡ አርባ ብር ነው።\" Pay in 10-birr notes.",
+        "questionFr": "Dawit a livré la boutique et dit : « ሁለት ነን፣ ሂሳቡ አርባ ብር ነው። » Paie en billets de 10 birr.",
+        "correctAnswer": "40",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "\"ሁለት ነን\" = we are two: 40 birr.",
+        "explainFr": "« ሁለት ነን » = nous sommes deux : 40 birr.",
+        "act": {
+          "scene": "shop",
+          "line": "ሁለት ነን፣ ሂሳቡ አርባ ብር ነው።",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "am-k5c3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wait, stay (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Attendez, restez » en amharique ?",
+        "correctAnswer": "ይቆዩ",
+        "options": [
+          "እዚህ",
+          "ወራጅ አለ",
+          "ይጠብቁኝ",
+          "ይቆዩ"
+        ],
+        "explain": "\"ይቆዩ\" = Wait, stay (polite).",
+        "explainFr": "« ይቆዩ » = Attendez, restez."
+      },
+      {
+        "id": "am-k5c3-q19",
+        "type": "type-answer",
+        "question": "Type \"Wait for me (polite)\" in Amharic",
+        "questionFr": "Écris « Attendez-moi » en amharique",
+        "correctAnswer": "ይጠብቁኝ",
+        "explain": "\"ይጠብቁኝ\" = Wait for me (polite).",
+        "explainFr": "« ይጠብቁኝ » = Attendez-moi."
+      },
+      {
+        "id": "am-k5c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Someone is getting off! (stop)\" in Amharic?",
+        "questionFr": "Comment dit-on « Quelqu'un descend ! (arrêtez) » en amharique ?",
+        "correctAnswer": "ወራጅ አለ",
+        "options": [
+          "ወራጅ አለ",
+          "እዚህ",
+          "ይቆዩ",
+          "ሂሳብ"
+        ],
+        "explain": "What you call out in a minibus taxi to get off: \"ወራጅ\" = one who gets off.",
+        "explainFr": "Ce qu'on crie dans le minibus pour descendre : « ወራጅ » = celui qui descend."
+      }
+    ]
+  },
+  {
+    "id": "am-k5c-4",
+    "stageId": "amharic-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "መልካም ጉዞ, እንኳን ደህና መጡ: leaving and arriving",
+    "titleFr": "መልካም ጉዞ, እንኳን ደህና መጡ : partir et arriver",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k5c4-q1",
+        "type": "multiple-choice",
+        "question": "Dawit leaves for Gondar. What do you say?",
+        "questionFr": "Dawit part pour Gondar. Que dis-tu ?",
+        "correctAnswer": "መልካም ጉዞ",
+        "options": [
+          "መልካም ጉዞ",
+          "እንኳን ደህና መጡ",
+          "መጣሁ",
+          "ወራጅ አለ"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "ወደ ጎንደር እሄዳለሁ!",
+          "wave": true,
+          "reply": "አመሰግናለሁ!"
+        }
+      },
+      {
+        "id": "am-k5c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"መልካም ጉዞ\" mean?",
+        "questionFr": "Que veut dire « መልካም ጉዞ » ?",
+        "correctAnswer": "Safe journey",
+        "options": [
+          "Addis Ababa",
+          "Safe journey",
+          "Town, city",
+          "Goodbye, stay well (polite)"
+        ],
+        "correctAnswerFr": "Bon voyage",
+        "optionsFr": [
+          "Addis-Abeba",
+          "Bon voyage",
+          "Ville",
+          "Au revoir, portez-vous bien"
+        ],
+        "explain": "\"መልካም\" = good, \"ጉዞ\" = journey.",
+        "explainFr": "« መልካም » = bon, « ጉዞ » = voyage."
+      },
+      {
+        "id": "am-k5c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ደህና ይሁኑ\" mean?",
+        "questionFr": "Que veut dire « ደህና ይሁኑ » ?",
+        "correctAnswer": "Goodbye, stay well (polite)",
+        "options": [
+          "Safe journey",
+          "Goodbye, stay well (polite)",
+          "Addis Ababa",
+          "Town, city"
+        ],
+        "correctAnswerFr": "Au revoir, portez-vous bien",
+        "optionsFr": [
+          "Bon voyage",
+          "Au revoir, portez-vous bien",
+          "Addis-Abeba",
+          "Ville"
+        ],
+        "explain": "\"ደህና ይሁኑ\" = Goodbye, stay well (polite).",
+        "explainFr": "« ደህና ይሁኑ » = Au revoir, portez-vous bien."
+      },
+      {
+        "id": "am-k5c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"እንኳን ደህና መጡ\" mean?",
+        "questionFr": "Que veut dire « እንኳን ደህና መጡ » ?",
+        "correctAnswer": "Welcome",
+        "options": [
+          "Goodbye, stay well (polite)",
+          "Welcome",
+          "Town, city",
+          "I have come, I am back"
+        ],
+        "correctAnswerFr": "Bienvenue",
+        "optionsFr": [
+          "Au revoir, portez-vous bien",
+          "Bienvenue",
+          "Ville",
+          "Je suis arrivé"
+        ],
+        "explain": "\"እንኳን ደህና መጡ\" = Welcome.",
+        "explainFr": "« እንኳን ደህና መጡ » = Bienvenue."
+      },
+      {
+        "id": "am-k5c4-q5",
+        "type": "multiple-choice",
+        "question": "Dawit comes back. Emama says \"እንኳን ደህና መጣህ!\" What does he answer?",
+        "questionFr": "Dawit revient. Emama dit « እንኳን ደህና መጣህ ! » Que répond-il ?",
+        "correctAnswer": "አመሰግናለሁ፣ መጣሁ",
+        "options": [
+          "አመሰግናለሁ፣ መጣሁ",
+          "ወራጅ አለ",
+          "መልካም ጉዞ",
+          "ይጠብቁኝ"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "እንኳን ደህና መጣህ!",
+          "wave": true,
+          "reply": "አመሰግናለሁ፣ መጣሁ!"
+        }
+      },
+      {
+        "id": "am-k5c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"መጣሁ\" mean?",
+        "questionFr": "Que veut dire « መጣሁ » ?",
+        "correctAnswer": "I have come, I am back",
+        "options": [
+          "I have come, I am back",
+          "Safe journey",
+          "Welcome",
+          "Town, city"
+        ],
+        "correctAnswerFr": "Je suis arrivé",
+        "optionsFr": [
+          "Je suis arrivé",
+          "Bon voyage",
+          "Bienvenue",
+          "Ville"
+        ],
+        "explain": "\"መጣሁ\" = I have come, I am back.",
+        "explainFr": "« መጣሁ » = Je suis arrivé."
+      },
+      {
+        "id": "am-k5c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ከተማ\" mean?",
+        "questionFr": "Que veut dire « ከተማ » ?",
+        "correctAnswer": "Town, city",
+        "options": [
+          "Welcome",
+          "Goodbye, stay well (polite)",
+          "Addis Ababa",
+          "Town, city"
+        ],
+        "correctAnswerFr": "Ville",
+        "optionsFr": [
+          "Bienvenue",
+          "Au revoir, portez-vous bien",
+          "Addis-Abeba",
+          "Ville"
+        ],
+        "explain": "\"ከተማ\" = Town, city.",
+        "explainFr": "« ከተማ » = Ville."
+      },
+      {
+        "id": "am-k5c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"አዲስ አበባ\" mean?",
+        "questionFr": "Que veut dire « አዲስ አበባ » ?",
+        "correctAnswer": "Addis Ababa",
+        "options": [
+          "Town, city",
+          "I have come, I am back",
+          "Welcome",
+          "Addis Ababa"
+        ],
+        "correctAnswerFr": "Addis-Abeba",
+        "optionsFr": [
+          "Ville",
+          "Je suis arrivé",
+          "Bienvenue",
+          "Addis-Abeba"
+        ],
+        "explain": "\"አዲስ አበባ\" = new flower: the capital, high in the mountains.",
+        "explainFr": "« አዲስ አበባ » = nouvelle fleur : la capitale, haut dans les montagnes."
+      },
+      {
+        "id": "am-k5c4-q9",
+        "type": "multiple-choice",
+        "question": "አዲስ አበባ is a big …?",
+        "questionFr": "አዲስ አበባ est une grande … ?",
+        "correctAnswer": "ከተማ",
+        "options": [
+          "ከተማ",
+          "ቤት",
+          "መንገድ",
+          "አውቶቡስ"
+        ]
+      },
+      {
+        "id": "am-k5c4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Welcome\" in Amharic?",
+        "questionFr": "Comment dit-on « Bienvenue » en amharique ?",
+        "correctAnswer": "እንኳን ደህና መጡ",
+        "options": [
+          "ደህና ይሁኑ",
+          "እንኳን ደህና መጡ",
+          "መልካም ጉዞ",
+          "ከተማ"
+        ],
+        "explain": "\"እንኳን ደህና መጡ\" = Welcome.",
+        "explainFr": "« እንኳን ደህና መጡ » = Bienvenue."
+      },
+      {
+        "id": "am-k5c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have come, I am back\" in Amharic?",
+        "questionFr": "Comment dit-on « Je suis arrivé » en amharique ?",
+        "correctAnswer": "መጣሁ",
+        "options": [
+          "ከተማ",
+          "አዲስ አበባ",
+          "እንኳን ደህና መጡ",
+          "መጣሁ"
+        ],
+        "explain": "\"መጣሁ\" = I have come, I am back.",
+        "explainFr": "« መጣሁ » = Je suis arrivé."
+      },
+      {
+        "id": "am-k5c4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Addis Ababa\" in Amharic?",
+        "questionFr": "Comment dit-on « Addis-Abeba » en amharique ?",
+        "correctAnswer": "አዲስ አበባ",
+        "options": [
+          "ከተማ",
+          "አዲስ አበባ",
+          "መጣሁ",
+          "እንኳን ደህና መጡ"
+        ],
+        "explain": "\"አዲስ አበባ\" = new flower: the capital, high in the mountains.",
+        "explainFr": "« አዲስ አበባ » = nouvelle fleur : la capitale, haut dans les montagnes."
+      },
+      {
+        "id": "am-k5c4-q13",
+        "type": "multiple-choice",
+        "question": "Show Dawit the way. Tap the road.",
+        "questionFr": "Montre le chemin à Dawit. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "The road to town: right.",
+        "explainFr": "La route de la ville : à droite.",
+        "place": {
+          "kind": "road",
+          "line": "ከተማው በቀኝ ነው። ወደ ቀኝ ይታጠፉ!"
+        }
+      },
+      {
+        "id": "am-k5c4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Town, city\" in Amharic?",
+        "questionFr": "Comment dit-on « Ville » en amharique ?",
+        "correctAnswer": "ከተማ",
+        "options": [
+          "አዲስ አበባ",
+          "መልካም ጉዞ",
+          "ከተማ",
+          "እንኳን ደህና መጡ"
+        ],
+        "explain": "\"ከተማ\" = Town, city.",
+        "explainFr": "« ከተማ » = Ville."
+      },
+      {
+        "id": "am-k5c4-q15",
+        "type": "type-answer",
+        "question": "Type \"Goodbye, stay well (polite)\" in Amharic",
+        "questionFr": "Écris « Au revoir, portez-vous bien » en amharique",
+        "correctAnswer": "ደህና ይሁኑ",
+        "explain": "\"ደህና ይሁኑ\" = Goodbye, stay well (polite).",
+        "explainFr": "« ደህና ይሁኑ » = Au revoir, portez-vous bien."
+      },
+      {
+        "id": "am-k5c4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Safe journey\" in Amharic?",
+        "questionFr": "Comment dit-on « Bon voyage » en amharique ?",
+        "correctAnswer": "መልካም ጉዞ",
+        "options": [
+          "ከተማ",
+          "እንኳን ደህና መጡ",
+          "መልካም ጉዞ",
+          "ደህና ይሁኑ"
+        ],
+        "explain": "\"መልካም\" = good, \"ጉዞ\" = journey.",
+        "explainFr": "« መልካም » = bon, « ጉዞ » = voyage."
+      },
+      {
+        "id": "am-k5c4-q17",
+        "type": "type-answer",
+        "question": "Wish someone a safe journey.",
+        "questionFr": "Souhaite bon voyage.",
+        "correctAnswer": "መልካም ጉዞ"
+      },
+      {
+        "id": "am-k5c4-q18",
+        "type": "type-answer",
+        "question": "Type \"Welcome\" in Amharic",
+        "questionFr": "Écris « Bienvenue » en amharique",
+        "correctAnswer": "እንኳን ደህና መጡ",
+        "explain": "\"እንኳን ደህና መጡ\" = Welcome.",
+        "explainFr": "« እንኳን ደህና መጡ » = Bienvenue."
+      },
+      {
+        "id": "am-k5c4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Goodbye, stay well (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Au revoir, portez-vous bien » en amharique ?",
+        "correctAnswer": "ደህና ይሁኑ",
+        "options": [
+          "ደህና ይሁኑ",
+          "ከተማ",
+          "መልካም ጉዞ",
+          "መጣሁ"
+        ],
+        "explain": "\"ደህና ይሁኑ\" = Goodbye, stay well (polite).",
+        "explainFr": "« ደህና ይሁኑ » = Au revoir, portez-vous bien."
+      },
+      {
+        "id": "am-k5c4-q20",
+        "type": "type-answer",
+        "question": "Type \"Safe journey\" in Amharic",
+        "questionFr": "Écris « Bon voyage » en amharique",
+        "correctAnswer": "መልካም ጉዞ",
+        "explain": "\"መልካም\" = good, \"ጉዞ\" = journey.",
+        "explainFr": "« መልካም » = bon, « ጉዞ » = voyage."
+      }
+    ]
+  },
+  {
+    "id": "am-k5c-5",
+    "stageId": "amharic-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the travel chest",
+    "titleFr": "Révision : le coffre du voyage",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k5c5-q1",
+        "type": "type-answer",
+        "question": "Type \"Near\" in Amharic",
+        "questionFr": "Écris « Près » en amharique",
+        "correctAnswer": "ቅርብ",
+        "explain": "\"ቅርብ\" = Near.",
+        "explainFr": "« ቅርብ » = Près."
+      },
+      {
+        "id": "am-k5c5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bajaj (three-wheeler)\" in Amharic?",
+        "questionFr": "Comment dit-on « Bajaj (tricycle) » en amharique ?",
+        "correctAnswer": "ባጃጅ",
+        "options": [
+          "ጉዞ",
+          "መንገድ",
+          "ታክሲ",
+          "ባጃጅ"
+        ],
+        "explain": "\"ባጃጅ\" = the little blue three-wheeled taxi of Ethiopian towns.",
+        "explainFr": "« ባጃጅ » = le petit taxi bleu à trois roues des villes éthiopiennes."
+      },
+      {
+        "id": "am-k5c5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wait, stay (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Attendez, restez » en amharique ?",
+        "correctAnswer": "ይቆዩ",
+        "options": [
+          "እዚህ",
+          "ወራጅ አለ",
+          "ይጠብቁኝ",
+          "ይቆዩ"
+        ],
+        "explain": "\"ይቆዩ\" = Wait, stay (polite).",
+        "explainFr": "« ይቆዩ » = Attendez, restez."
+      },
+      {
+        "id": "am-k5c5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Far\" in Amharic?",
+        "questionFr": "Comment dit-on « Loin » en amharique ?",
+        "correctAnswer": "ሩቅ",
+        "options": [
+          "ሩቅ",
+          "ቀስ ብለው",
+          "ቶሎ",
+          "በእግር"
+        ],
+        "explain": "\"ሩቅ\" = Far.",
+        "explainFr": "« ሩቅ » = Loin."
+      },
+      {
+        "id": "am-k5c5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"እንኳን ደህና መጡ\" mean?",
+        "questionFr": "Que veut dire « እንኳን ደህና መጡ » ?",
+        "correctAnswer": "Welcome",
+        "options": [
+          "Goodbye, stay well (polite)",
+          "Welcome",
+          "Town, city",
+          "I have come, I am back"
+        ],
+        "correctAnswerFr": "Bienvenue",
+        "optionsFr": [
+          "Au revoir, portez-vous bien",
+          "Bienvenue",
+          "Ville",
+          "Je suis arrivé"
+        ],
+        "explain": "\"እንኳን ደህና መጡ\" = Welcome.",
+        "explainFr": "« እንኳን ደህና መጡ » = Bienvenue."
+      },
+      {
+        "id": "am-k5c5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hurry up (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Dépêchez-vous » en amharique ?",
+        "correctAnswer": "ይፍጠኑ",
+        "options": [
+          "በእግር",
+          "ቀስ ብለው",
+          "ሩቅ",
+          "ይፍጠኑ"
+        ],
+        "explain": "\"ይፍጠኑ\" = Hurry up (polite).",
+        "explainFr": "« ይፍጠኑ » = Dépêchez-vous."
+      },
+      {
+        "id": "am-k5c5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ደህና ይሁኑ\" mean?",
+        "questionFr": "Que veut dire « ደህና ይሁኑ » ?",
+        "correctAnswer": "Goodbye, stay well (polite)",
+        "options": [
+          "Safe journey",
+          "Goodbye, stay well (polite)",
+          "Addis Ababa",
+          "Town, city"
+        ],
+        "correctAnswerFr": "Au revoir, portez-vous bien",
+        "optionsFr": [
+          "Bon voyage",
+          "Au revoir, portez-vous bien",
+          "Addis-Abeba",
+          "Ville"
+        ],
+        "explain": "\"ደህና ይሁኑ\" = Goodbye, stay well (polite).",
+        "explainFr": "« ደህና ይሁኑ » = Au revoir, portez-vous bien."
+      },
+      {
+        "id": "am-k5c5-q8",
+        "type": "type-answer",
+        "question": "Type \"Wait for me (polite)\" in Amharic",
+        "questionFr": "Écris « Attendez-moi » en amharique",
+        "correctAnswer": "ይጠብቁኝ",
+        "explain": "\"ይጠብቁኝ\" = Wait for me (polite).",
+        "explainFr": "« ይጠብቁኝ » = Attendez-moi."
+      },
+      {
+        "id": "am-k5c5-q9",
+        "type": "multiple-choice",
+        "question": "Show Dawit the way. Tap the road.",
+        "questionFr": "Montre le chemin à Dawit. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Where is the taxi? Turn right.",
+        "explainFr": "Où est le taxi ? Tournez à droite.",
+        "place": {
+          "kind": "road",
+          "line": "ታክሲው የት ነው? ወደ ቀኝ ይታጠፉ!"
+        }
+      },
+      {
+        "id": "am-k5c5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Road, way\" in Amharic?",
+        "questionFr": "Comment dit-on « Route, chemin » en amharique ?",
+        "correctAnswer": "መንገድ",
+        "options": [
+          "ጉዞ",
+          "ታክሲ",
+          "መንገድ",
+          "አውቶቡስ"
+        ],
+        "explain": "\"መንገድ\" = Road, way.",
+        "explainFr": "« መንገድ » = Route, chemin."
+      },
+      {
+        "id": "am-k5c5-q11",
+        "type": "type-answer",
+        "question": "Type \"Safe journey\" in Amharic",
+        "questionFr": "Écris « Bon voyage » en amharique",
+        "correctAnswer": "መልካም ጉዞ",
+        "explain": "\"መልካም\" = good, \"ጉዞ\" = journey.",
+        "explainFr": "« መልካም » = bon, « ጉዞ » = voyage."
+      },
+      {
+        "id": "am-k5c5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"መንገድ\" mean?",
+        "questionFr": "Que veut dire « መንገድ » ?",
+        "correctAnswer": "Road, way",
+        "options": [
+          "Car",
+          "Bus",
+          "Road, way",
+          "Horse cart"
+        ],
+        "correctAnswerFr": "Route, chemin",
+        "optionsFr": [
+          "Voiture",
+          "Bus",
+          "Route, chemin",
+          "Charrette à cheval"
+        ],
+        "explain": "\"መንገድ\" = Road, way.",
+        "explainFr": "« መንገድ » = Route, chemin."
+      },
+      {
+        "id": "am-k5c5-q13",
+        "type": "multiple-choice",
+        "question": "Dawit brought things for the shop and says: \"ሁለት ነን፣ ሂሳቡ አርባ ብር ነው።\" Pay in 10-birr notes.",
+        "questionFr": "Dawit a livré la boutique et dit : « ሁለት ነን፣ ሂሳቡ አርባ ብር ነው። » Paie en billets de 10 birr.",
+        "correctAnswer": "40",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "\"ሁለት ነን\" = we are two: 40 birr.",
+        "explainFr": "« ሁለት ነን » = nous sommes deux : 40 birr.",
+        "act": {
+          "scene": "shop",
+          "line": "ሁለት ነን፣ ሂሳቡ አርባ ብር ነው።",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "am-k5c5-q14",
+        "type": "multiple-choice",
+        "question": "Show Dawit the way. Tap the road.",
+        "questionFr": "Montre le chemin à Dawit. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "The road to town: right.",
+        "explainFr": "La route de la ville : à droite.",
+        "place": {
+          "kind": "road",
+          "line": "ከተማው በቀኝ ነው። ወደ ቀኝ ይታጠፉ!"
+        }
+      },
+      {
+        "id": "am-k5c5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Someone is getting off! (stop)\" in Amharic?",
+        "questionFr": "Comment dit-on « Quelqu'un descend ! (arrêtez) » en amharique ?",
+        "correctAnswer": "ወራጅ አለ",
+        "options": [
+          "ወራጅ አለ",
+          "እዚህ",
+          "ይቆዩ",
+          "ሂሳብ"
+        ],
+        "explain": "What you call out in a minibus taxi to get off: \"ወራጅ\" = one who gets off.",
+        "explainFr": "Ce qu'on crie dans le minibus pour descendre : « ወራጅ » = celui qui descend."
+      },
+      {
+        "id": "am-k5c5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Car\" in Amharic?",
+        "questionFr": "Comment dit-on « Voiture » en amharique ?",
+        "correctAnswer": "መኪና",
+        "options": [
+          "ጋሪ",
+          "መንገድ",
+          "መኪና",
+          "ታክሲ"
+        ],
+        "explain": "\"መኪና\" = Car.",
+        "explainFr": "« መኪና » = Voiture."
+      },
+      {
+        "id": "am-k5c5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"አዲስ አበባ\" mean?",
+        "questionFr": "Que veut dire « አዲስ አበባ » ?",
+        "correctAnswer": "Addis Ababa",
+        "options": [
+          "Town, city",
+          "I have come, I am back",
+          "Welcome",
+          "Addis Ababa"
+        ],
+        "correctAnswerFr": "Addis-Abeba",
+        "optionsFr": [
+          "Ville",
+          "Je suis arrivé",
+          "Bienvenue",
+          "Addis-Abeba"
+        ],
+        "explain": "\"አዲስ አበባ\" = new flower: the capital, high in the mountains.",
+        "explainFr": "« አዲስ አበባ » = nouvelle fleur : la capitale, haut dans les montagnes."
+      },
+      {
+        "id": "am-k5c5-q18",
+        "type": "multiple-choice",
+        "question": "Show Dawit the way. Tap the road.",
+        "questionFr": "Montre le chemin à Dawit. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Near: go left on foot.",
+        "explainFr": "Près : à gauche, à pied.",
+        "place": {
+          "kind": "road",
+          "line": "ቅርብ ነው። ወደ ግራ ይታጠፉ፣ በእግር ይሂዱ።"
+        }
+      },
+      {
+        "id": "am-k5c5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Driver\" in Amharic?",
+        "questionFr": "Comment dit-on « Chauffeur » en amharique ?",
+        "correctAnswer": "ሹፌር",
+        "options": [
+          "እዚህ",
+          "ወራጅ አለ",
+          "ሹፌር",
+          "ይጠብቁኝ"
+        ],
+        "explain": "\"ሹፌር\" = Driver.",
+        "explainFr": "« ሹፌር » = Chauffeur."
+      },
+      {
+        "id": "am-k5c5-q20",
+        "type": "multiple-choice",
+        "question": "Gash Tesfaye's house is two minutes away. Meron: \"ቅርብ ነው፣ በእግር ይሂዱ።\" What should you do?",
+        "questionFr": "La maison de Gash Tesfaye est à deux minutes. Meron : « ቅርብ ነው፣ በእግር ይሂዱ። » Que dois-tu faire ?",
+        "correctAnswer": "Walk, it is near",
+        "options": [
+          "Walk, it is near",
+          "Take a bus",
+          "Wait",
+          "Go home"
+        ],
+        "correctAnswerFr": "Marcher, c'est près",
+        "optionsFr": [
+          "Marcher, c'est près",
+          "Prendre le bus",
+          "Attendre",
+          "Rentrer"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "am-k5c-6",
+    "stageId": "amharic-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A trip to Merkato",
+    "titleFr": "Un voyage à Merkato",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k5c6-q1",
+        "type": "multiple-choice",
+        "question": "You go to Merkato by minibus. The ወያላ (helper) calls the stops from the door. Which minibus?",
+        "questionFr": "Tu vas à Merkato en minibus. Le ወያላ (aide) crie les arrêts depuis la porte. Quel minibus ?",
+        "correctAnswer": "The one calling \"Merkato!\"",
+        "options": [
+          "The one calling \"Merkato!\"",
+          "The one calling \"Airport!\"",
+          "Any minibus",
+          "No minibus"
+        ],
+        "correctAnswerFr": "Celui qui crie « Merkato ! »",
+        "optionsFr": [
+          "Celui qui crie « Merkato ! »",
+          "Celui qui crie « Aéroport ! »",
+          "N'importe quel minibus",
+          "Aucun minibus"
+        ]
+      },
+      {
+        "id": "am-k5c6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bajaj (three-wheeler)\" in Amharic?",
+        "questionFr": "Comment dit-on « Bajaj (tricycle) » en amharique ?",
+        "correctAnswer": "ባጃጅ",
+        "options": [
+          "ጉዞ",
+          "መንገድ",
+          "ታክሲ",
+          "ባጃጅ"
+        ],
+        "explain": "\"ባጃጅ\" = the little blue three-wheeled taxi of Ethiopian towns.",
+        "explainFr": "« ባጃጅ » = le petit taxi bleu à trois roues des villes éthiopiennes."
+      },
+      {
+        "id": "am-k5c6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Safe journey\" in Amharic?",
+        "questionFr": "Comment dit-on « Bon voyage » en amharique ?",
+        "correctAnswer": "መልካም ጉዞ",
+        "options": [
+          "ከተማ",
+          "እንኳን ደህና መጡ",
+          "መልካም ጉዞ",
+          "ደህና ይሁኑ"
+        ],
+        "explain": "\"መልካም\" = good, \"ጉዞ\" = journey.",
+        "explainFr": "« መልካም » = bon, « ጉዞ » = voyage."
+      },
+      {
+        "id": "am-k5c6-q4",
+        "type": "multiple-choice",
+        "question": "Dawit brought things for the shop and says: \"ሂሳብ፣ ሃያ ብር።\" Pay in 10-birr notes.",
+        "questionFr": "Dawit a livré la boutique et dit : « ሂሳብ፣ ሃያ ብር። » Paie en billets de 10 birr.",
+        "correctAnswer": "20",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "The fare.",
+        "explainFr": "Le prix du trajet.",
+        "act": {
+          "scene": "shop",
+          "line": "ሂሳብ፣ ሃያ ብር።",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "am-k5c6-q5",
+        "type": "multiple-choice",
+        "question": "አዲስ አበባ is a big …?",
+        "questionFr": "አዲስ አበባ est une grande … ?",
+        "correctAnswer": "ከተማ",
+        "options": [
+          "ከተማ",
+          "ቤት",
+          "መንገድ",
+          "አውቶቡስ"
+        ]
+      },
+      {
+        "id": "am-k5c6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ሹፌር\" mean?",
+        "questionFr": "Que veut dire « ሹፌር » ?",
+        "correctAnswer": "Driver",
+        "options": [
+          "Here",
+          "Driver",
+          "Wait, stay (polite)",
+          "Someone is getting off! (stop)"
+        ],
+        "correctAnswerFr": "Chauffeur",
+        "optionsFr": [
+          "Ici",
+          "Chauffeur",
+          "Attendez, restez",
+          "Quelqu'un descend ! (arrêtez)"
+        ],
+        "explain": "\"ሹፌር\" = Driver.",
+        "explainFr": "« ሹፌር » = Chauffeur."
+      },
+      {
+        "id": "am-k5c6-q7",
+        "type": "multiple-choice",
+        "question": "Your stop! You call out:",
+        "questionFr": "Ton arrêt ! Tu cries :",
+        "correctAnswer": "ወራጅ አለ!",
+        "options": [
+          "ወራጅ አለ!",
+          "ይጠብቁኝ!",
+          "መልካም ጉዞ!",
+          "እንኳን ደህና መጡ!"
+        ]
+      },
+      {
+        "id": "am-k5c6-q8",
+        "type": "type-answer",
+        "question": "Type \"Someone is getting off! (stop)\" in Amharic",
+        "questionFr": "Écris « Quelqu'un descend ! (arrêtez) » en amharique",
+        "correctAnswer": "ወራጅ አለ",
+        "explain": "What you call out in a minibus taxi to get off: \"ወራጅ\" = one who gets off.",
+        "explainFr": "Ce qu'on crie dans le minibus pour descendre : « ወራጅ » = celui qui descend."
+      },
+      {
+        "id": "am-k5c6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"ጋሪ\" mean?",
+        "questionFr": "Que veut dire « ጋሪ » ?",
+        "correctAnswer": "Horse cart",
+        "options": [
+          "Road, way",
+          "Journey, trip",
+          "Bajaj (three-wheeler)",
+          "Horse cart"
+        ],
+        "correctAnswerFr": "Charrette à cheval",
+        "optionsFr": [
+          "Route, chemin",
+          "Voyage",
+          "Bajaj (tricycle)",
+          "Charrette à cheval"
+        ],
+        "explain": "\"ጋሪ\" = the horse-drawn cart still used in many towns.",
+        "explainFr": "« ጋሪ » = la charrette tirée par un cheval, encore utilisée dans beaucoup de villes."
+      },
+      {
+        "id": "am-k5c6-q10",
+        "type": "multiple-choice",
+        "question": "Show Dawit the way. Tap the road.",
+        "questionFr": "Montre le chemin à Dawit. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Straight to the market.",
+        "explainFr": "Tout droit vers le marché.",
+        "place": {
+          "kind": "road",
+          "line": "ገበያው የት ነው? በቀጥታ ይሂዱ!"
+        }
+      },
+      {
+        "id": "am-k5c6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"አዲስ አበባ\" mean?",
+        "questionFr": "Que veut dire « አዲስ አበባ » ?",
+        "correctAnswer": "Addis Ababa",
+        "options": [
+          "Town, city",
+          "I have come, I am back",
+          "Welcome",
+          "Addis Ababa"
+        ],
+        "correctAnswerFr": "Addis-Abeba",
+        "optionsFr": [
+          "Ville",
+          "Je suis arrivé",
+          "Bienvenue",
+          "Addis-Abeba"
+        ],
+        "explain": "\"አዲስ አበባ\" = new flower: the capital, high in the mountains.",
+        "explainFr": "« አዲስ አበባ » = nouvelle fleur : la capitale, haut dans les montagnes."
+      },
+      {
+        "id": "am-k5c6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Driver\" in Amharic?",
+        "questionFr": "Comment dit-on « Chauffeur » en amharique ?",
+        "correctAnswer": "ሹፌር",
+        "options": [
+          "እዚህ",
+          "ወራጅ አለ",
+          "ሹፌር",
+          "ይጠብቁኝ"
+        ],
+        "explain": "\"ሹፌር\" = Driver.",
+        "explainFr": "« ሹፌር » = Chauffeur."
+      },
+      {
+        "id": "am-k5c6-q13",
+        "type": "multiple-choice",
+        "question": "Show Dawit the way. Tap the road.",
+        "questionFr": "Montre le chemin à Dawit. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Home: left.",
+        "explainFr": "La maison : à gauche.",
+        "place": {
+          "kind": "road",
+          "line": "ቤቱ የት ነው? ወደ ግራ ይታጠፉ!"
+        }
+      },
+      {
+        "id": "am-k5c6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Minibus taxi\" in Amharic?",
+        "questionFr": "Comment dit-on « Minibus taxi » en amharique ?",
+        "correctAnswer": "ታክሲ",
+        "options": [
+          "ባጃጅ",
+          "ጋሪ",
+          "ታክሲ",
+          "መኪና"
+        ],
+        "explain": "\"ታክሲ\" = the blue-and-white minibus that runs set routes in Addis.",
+        "explainFr": "« ታክሲ » = le minibus bleu et blanc qui fait des trajets fixes à Addis."
+      },
+      {
+        "id": "am-k5c6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Town, city\" in Amharic?",
+        "questionFr": "Comment dit-on « Ville » en amharique ?",
+        "correctAnswer": "ከተማ",
+        "options": [
+          "አዲስ አበባ",
+          "መልካም ጉዞ",
+          "ከተማ",
+          "እንኳን ደህና መጡ"
+        ],
+        "explain": "\"ከተማ\" = Town, city.",
+        "explainFr": "« ከተማ » = Ville."
+      },
+      {
+        "id": "am-k5c6-q16",
+        "type": "multiple-choice",
+        "question": "Emama at the door: \"እንኳን ደህና መጣህ!\"",
+        "questionFr": "Emama à la porte : « እንኳን ደህና መጣህ ! »",
+        "correctAnswer": "አመሰግናለሁ፣ መጣሁ",
+        "options": [
+          "አመሰግናለሁ፣ መጣሁ",
+          "መልካም ጉዞ",
+          "ወራጅ አለ",
+          "ይፍጠኑ"
+        ]
+      },
+      {
+        "id": "am-k5c6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Goodbye, stay well (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Au revoir, portez-vous bien » en amharique ?",
+        "correctAnswer": "ደህና ይሁኑ",
+        "options": [
+          "ደህና ይሁኑ",
+          "ከተማ",
+          "መልካም ጉዞ",
+          "መጣሁ"
+        ],
+        "explain": "\"ደህና ይሁኑ\" = Goodbye, stay well (polite).",
+        "explainFr": "« ደህና ይሁኑ » = Au revoir, portez-vous bien."
+      },
+      {
+        "id": "am-k5c6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Far\" in Amharic?",
+        "questionFr": "Comment dit-on « Loin » en amharique ?",
+        "correctAnswer": "ሩቅ",
+        "options": [
+          "ሩቅ",
+          "ቀስ ብለው",
+          "ቶሎ",
+          "በእግር"
+        ],
+        "explain": "\"ሩቅ\" = Far.",
+        "explainFr": "« ሩቅ » = Loin."
+      },
+      {
+        "id": "am-k5c6-q19",
+        "type": "multiple-choice",
+        "question": "Blue three-wheeled taxis fill the streets of Ethiopian towns. What are they?",
+        "questionFr": "Des taxis bleus à trois roues remplissent les rues des villes éthiopiennes. Qu'est-ce que c'est ?",
+        "correctAnswer": "ባጃጅ",
+        "options": [
+          "ባጃጅ",
+          "አውቶቡስ",
+          "መኪና",
+          "መንገድ"
+        ]
+      },
+      {
+        "id": "am-k5c6-q20",
+        "type": "multiple-choice",
+        "question": "The bajaj goes too fast. What do you say?",
+        "questionFr": "Le bajaj va trop vite. Que dis-tu ?",
+        "correctAnswer": "ቀስ ብለው!",
+        "options": [
+          "ቀስ ብለው!",
+          "ይፍጠኑ!",
+          "ቶሎ",
+          "በእግር"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "am-k5c-7",
+    "stageId": "amharic-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The travel test",
+    "titleFr": "L'épreuve du voyage",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k5c7-q1",
+        "type": "multiple-choice",
+        "question": "The travel test. You want the bus to wait. What do you shout?",
+        "questionFr": "L'épreuve du voyage. Tu veux que le bus attende. Que cries-tu ?",
+        "correctAnswer": "ይጠብቁኝ!",
+        "options": [
+          "ይጠብቁኝ!",
+          "ወራጅ አለ!",
+          "መልካም ጉዞ!",
+          "ቀስ ብለው!"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "አውቶቡሱ መጣ!"
+        }
+      },
+      {
+        "id": "am-k5c7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wait for me (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Attendez-moi » en amharique ?",
+        "correctAnswer": "ይጠብቁኝ",
+        "options": [
+          "ይቆዩ",
+          "ሹፌር",
+          "ይጠብቁኝ",
+          "ወራጅ አለ"
+        ],
+        "explain": "\"ይጠብቁኝ\" = Wait for me (polite).",
+        "explainFr": "« ይጠብቁኝ » = Attendez-moi."
+      },
+      {
+        "id": "am-k5c7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Quickly\" in Amharic?",
+        "questionFr": "Comment dit-on « Vite » en amharique ?",
+        "correctAnswer": "ቶሎ",
+        "options": [
+          "ቶሎ",
+          "ሩቅ",
+          "በእግር",
+          "ቅርብ"
+        ],
+        "explain": "\"ቶሎ\" = Quickly.",
+        "explainFr": "« ቶሎ » = Vite."
+      },
+      {
+        "id": "am-k5c7-m3",
+        "type": "multiple-choice",
+        "question": "You travel to Bahir Dar with big bags. Which one takes long trips?",
+        "questionFr": "Tu pars pour Bahir Dar avec de gros sacs. Lequel fait les longs trajets ?",
+        "correctAnswer": "አውቶቡስ",
+        "options": [
+          "አውቶቡስ",
+          "ባጃጅ",
+          "ጋሪ",
+          "መንገድ"
+        ]
+      },
+      {
+        "id": "am-k5c7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"እንኳን ደህና መጡ\" mean?",
+        "questionFr": "Que veut dire « እንኳን ደህና መጡ » ?",
+        "correctAnswer": "Welcome",
+        "options": [
+          "Goodbye, stay well (polite)",
+          "Welcome",
+          "Town, city",
+          "I have come, I am back"
+        ],
+        "correctAnswerFr": "Bienvenue",
+        "optionsFr": [
+          "Au revoir, portez-vous bien",
+          "Bienvenue",
+          "Ville",
+          "Je suis arrivé"
+        ],
+        "explain": "\"እንኳን ደህና መጡ\" = Welcome.",
+        "explainFr": "« እንኳን ደህና መጡ » = Bienvenue."
+      },
+      {
+        "id": "am-k5c7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"ሂሳብ\" mean?",
+        "questionFr": "Que veut dire « ሂሳብ » ?",
+        "correctAnswer": "Fare, bill",
+        "options": [
+          "Wait for me (polite)",
+          "Fare, bill",
+          "Someone is getting off! (stop)",
+          "Driver"
+        ],
+        "correctAnswerFr": "Le prix du trajet, l'addition",
+        "optionsFr": [
+          "Attendez-moi",
+          "Le prix du trajet, l'addition",
+          "Quelqu'un descend ! (arrêtez)",
+          "Chauffeur"
+        ],
+        "explain": "\"ሂሳብ\" = Fare, bill.",
+        "explainFr": "« ሂሳብ » = Le prix du trajet, l'addition."
+      },
+      {
+        "id": "am-k5c7-m6",
+        "type": "type-answer",
+        "question": "Type \"Bus\" in Amharic",
+        "questionFr": "Écris « Bus » en amharique",
+        "correctAnswer": "አውቶቡስ",
+        "explain": "\"አውቶቡስ\" = Bus.",
+        "explainFr": "« አውቶቡስ » = Bus."
+      },
+      {
+        "id": "am-k5c7-m7",
+        "type": "multiple-choice",
+        "question": "The minibus reaches your stop. What do you call out?",
+        "questionFr": "Le minibus arrive à ton arrêt. Que cries-tu ?",
+        "correctAnswer": "ወራጅ አለ!",
+        "options": [
+          "ወራጅ አለ!",
+          "ይጠብቁኝ!",
+          "ይፍጠኑ!",
+          "እንኳን ደህና መጡ!"
+        ]
+      },
+      {
+        "id": "am-k5c7-m8",
+        "type": "type-answer",
+        "question": "Type \"Far\" in Amharic",
+        "questionFr": "Écris « Loin » en amharique",
+        "correctAnswer": "ሩቅ",
+        "explain": "\"ሩቅ\" = Far.",
+        "explainFr": "« ሩቅ » = Loin."
+      },
+      {
+        "id": "am-k5c7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"መልካም ጉዞ\" mean?",
+        "questionFr": "Que veut dire « መልካም ጉዞ » ?",
+        "correctAnswer": "Safe journey",
+        "options": [
+          "Addis Ababa",
+          "Safe journey",
+          "Town, city",
+          "Goodbye, stay well (polite)"
+        ],
+        "correctAnswerFr": "Bon voyage",
+        "optionsFr": [
+          "Addis-Abeba",
+          "Bon voyage",
+          "Ville",
+          "Au revoir, portez-vous bien"
+        ],
+        "explain": "\"መልካም\" = good, \"ጉዞ\" = journey.",
+        "explainFr": "« መልካም » = bon, « ጉዞ » = voyage."
+      },
+      {
+        "id": "am-k5c7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"ከተማ\" mean?",
+        "questionFr": "Que veut dire « ከተማ » ?",
+        "correctAnswer": "Town, city",
+        "options": [
+          "Welcome",
+          "Goodbye, stay well (polite)",
+          "Addis Ababa",
+          "Town, city"
+        ],
+        "correctAnswerFr": "Ville",
+        "optionsFr": [
+          "Bienvenue",
+          "Au revoir, portez-vous bien",
+          "Addis-Abeba",
+          "Ville"
+        ],
+        "explain": "\"ከተማ\" = Town, city.",
+        "explainFr": "« ከተማ » = Ville."
+      },
+      {
+        "id": "am-k5c7-m11",
+        "type": "type-answer",
+        "question": "Type \"Goodbye, stay well (polite)\" in Amharic",
+        "questionFr": "Écris « Au revoir, portez-vous bien » en amharique",
+        "correctAnswer": "ደህና ይሁኑ",
+        "explain": "\"ደህና ይሁኑ\" = Goodbye, stay well (polite).",
+        "explainFr": "« ደህና ይሁኑ » = Au revoir, portez-vous bien."
+      },
+      {
+        "id": "am-k5c7-m12",
+        "type": "multiple-choice",
+        "question": "Dawit brought things for the shop and says: \"ሂሳብ፣ ሃያ ብር።\" Pay in 10-birr notes.",
+        "questionFr": "Dawit a livré la boutique et dit : « ሂሳብ፣ ሃያ ብር። » Paie en billets de 10 birr.",
+        "correctAnswer": "20",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "The fare.",
+        "explainFr": "Le prix du trajet.",
+        "act": {
+          "scene": "shop",
+          "line": "ሂሳብ፣ ሃያ ብር።",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "am-k5c7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Horse cart\" in Amharic?",
+        "questionFr": "Comment dit-on « Charrette à cheval » en amharique ?",
+        "correctAnswer": "ጋሪ",
+        "options": [
+          "መንገድ",
+          "ታክሲ",
+          "ጉዞ",
+          "ጋሪ"
+        ],
+        "explain": "\"ጋሪ\" = the horse-drawn cart still used in many towns.",
+        "explainFr": "« ጋሪ » = la charrette tirée par un cheval, encore utilisée dans beaucoup de villes."
+      },
+      {
+        "id": "am-k5c7-m14",
+        "type": "multiple-choice",
+        "question": "Show Dawit the way. Tap the road.",
+        "questionFr": "Montre le chemin à Dawit. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Straight to the market.",
+        "explainFr": "Tout droit vers le marché.",
+        "place": {
+          "kind": "road",
+          "line": "ገበያው የት ነው? በቀጥታ ይሂዱ!"
+        }
+      },
+      {
+        "id": "am-k5c7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"አውቶቡስ\" mean?",
+        "questionFr": "Que veut dire « አውቶቡስ » ?",
+        "correctAnswer": "Bus",
+        "options": [
+          "Bus",
+          "Minibus taxi",
+          "Car",
+          "Journey, trip"
+        ],
+        "correctAnswerFr": "Bus",
+        "optionsFr": [
+          "Bus",
+          "Minibus taxi",
+          "Voiture",
+          "Voyage"
+        ],
+        "explain": "\"አውቶቡስ\" = Bus.",
+        "explainFr": "« አውቶቡስ » = Bus."
+      },
+      {
+        "id": "am-k5c7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"በእግር\" mean?",
+        "questionFr": "Que veut dire « በእግር » ?",
+        "correctAnswer": "On foot",
+        "options": [
+          "Slowly (polite)",
+          "Near",
+          "On foot",
+          "Hurry up (polite)"
+        ],
+        "correctAnswerFr": "À pied",
+        "optionsFr": [
+          "Doucement",
+          "Près",
+          "À pied",
+          "Dépêchez-vous"
+        ],
+        "explain": "\"በእግር\" = with the foot.",
+        "explainFr": "« በእግር » = avec le pied."
+      },
+      {
+        "id": "am-k5c7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"ሩቅ\" mean?",
+        "questionFr": "Que veut dire « ሩቅ » ?",
+        "correctAnswer": "Far",
+        "options": [
+          "Quickly",
+          "Far",
+          "Near",
+          "Slowly (polite)"
+        ],
+        "correctAnswerFr": "Loin",
+        "optionsFr": [
+          "Vite",
+          "Loin",
+          "Près",
+          "Doucement"
+        ],
+        "explain": "\"ሩቅ\" = Far.",
+        "explainFr": "« ሩቅ » = Loin."
+      },
+      {
+        "id": "am-k5c7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Driver\" in Amharic?",
+        "questionFr": "Comment dit-on « Chauffeur » en amharique ?",
+        "correctAnswer": "ሹፌር",
+        "options": [
+          "እዚህ",
+          "ወራጅ አለ",
+          "ሹፌር",
+          "ይጠብቁኝ"
+        ],
+        "explain": "\"ሹፌር\" = Driver.",
+        "explainFr": "« ሹፌር » = Chauffeur."
+      },
+      {
+        "id": "am-k5c7-q20",
+        "type": "multiple-choice",
+        "question": "Dawit: \"መንገዱን ያውቃሉ!\" What does he say?",
+        "questionFr": "Dawit : « መንገዱን ያውቃሉ ! » Que dit-il ?",
+        "correctAnswer": "You know the way!",
+        "options": [
+          "You know the way!",
+          "You are lost!",
+          "Pay the fare!",
+          "Go home!"
+        ],
+        "correctAnswerFr": "Tu connais le chemin !",
+        "optionsFr": [
+          "Tu connais le chemin !",
+          "Tu es perdu !",
+          "Paie le trajet !",
+          "Rentre !"
+        ],
+        "explain": "\"መንገዱን\" = the road, the way; \"ያውቃሉ\" = you know.",
+        "explainFr": "« መንገዱን » = la route, le chemin ; « ያውቃሉ » = vous savez.",
+        "talk": {
+          "who": "ugo",
+          "line": "መንገዱን ያውቃሉ!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-5
   // <<< new course end
   // Stage 1, Mission 1: Basic Greetings
   // Stage 1, Mission 2: Common Phrases
