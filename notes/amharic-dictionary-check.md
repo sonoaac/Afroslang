@@ -28,3 +28,11 @@ Sources (all free):
 - Dropped: መስተንግዶ (hospitality) was in none of the sources, so it was replaced by ጀበና (FSI).
 - **Proverbs** come from ProverbEval (Hugging Face `israel/ProverbEval`, `amh_meaining_generation_english.csv` + `amh_all.csv`, arXiv 2411.05049), which pairs Amharic proverbs with English meanings: ቀስ በቀስ እንቁላል በእግሩ ይሄዳል (approach a goal slowly and steadily), አንድ እጅ እድፍ አያወጣም (amh_all), የአባይ ልጅ ውሃ ጠማው (losing what is abundant), ጅብ ከሄደ ውሻ ጮኸ (complaining after the problem has passed). The word-for-word English is my own; a native speaker should confirm it.
 - Native review: በርቱ as the greeting to someone at work, ጨዋ ልጅ / ጥበበኛ as titles, and ምሳሌ የአባቶች ቃል ነው.
+
+## Stage 3 (12/17): school, Meron's stall, Emama's kitchen, classroom, 11-20 + age
+
+101 words checked: 40 HEAD, 2 FORM, 2 PHRASE, 42 FSI~, 7 FSI~2 (weak: ሸጠ-type short words, checked by meaning), 8 not found as written.
+- The 8 not found are suffixed forms of words that are found: መጽሐፍ-ዎን (your book), ሰሌዳ-ውን / በ-ሰሌዳ-ው (the board / on the board), ሳህን → ሳህኖቹን (the plates), ቦርሳ-ዎን (your bag), ዕድሜ-ዎ / ዕድሜ-ዬ (your age / my age), ይክፈቱ-ና (open and).
+- Not used because no source has them: እስክርቢቶ (pen; እርሳስ pencil instead), ኑ (come, plural).
+- The age question ዕድሜዎ ስንት ነው? / ዕድሜዬ … ነው is built from ዕድሜ + ስንት + ነው; the answer pattern "ዕድሜዬ ___ ነው" is in the Preply Amharic introduction guide. Native review.
+- Polite singular (ይቀመጡ) vs plural (ተቀመጡ) commands: the teacher uses the plural to the class.

@@ -16083,6 +16083,7981 @@ export const amharicLessons: Lesson[] = [
     ]
   },
   // <<< stage-2
+  // >>> stage-3 (art/lessons/amharic_stage3.py)
+  {
+    "id": "am-k3a-1",
+    "stageId": "amharic-stage-3",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "ትምህርት ቤት: at school",
+    "titleFr": "ትምህርት ቤት : à l'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k3a1-q1",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"ተነሱ!\"",
+        "questionFr": "Fais ce que dit l'enseignant : « ተነሱ! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Class starts: \"ተነሱ!\" = stand up (all of you). Tap yourself.",
+        "explainFr": "La classe commence : « ተነሱ ! » = levez-vous. Touche-toi.",
+        "act": {
+          "scene": "school",
+          "line": "ተነሱ!"
+        }
+      },
+      {
+        "id": "am-k3a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"መምህር\" mean?",
+        "questionFr": "Que veut dire « መምህር » ?",
+        "correctAnswer": "Teacher",
+        "options": [
+          "Bag",
+          "Book",
+          "School",
+          "Teacher"
+        ],
+        "correctAnswerFr": "Enseignant",
+        "optionsFr": [
+          "Sac",
+          "Livre",
+          "École",
+          "Enseignant"
+        ],
+        "explain": "\"መምህር\" = a (man) teacher; a woman teacher is \"መምህርት\".",
+        "explainFr": "« መምህር » = un enseignant ; une enseignante = « መምህርት »."
+      },
+      {
+        "id": "am-k3a1-q3",
+        "type": "multiple-choice",
+        "question": "The class greets the teacher in the morning. What do they say?",
+        "questionFr": "La classe salue l'enseignant le matin. Que dit-elle ?",
+        "correctAnswer": "እንደምን አደሩ፣ መምህር",
+        "options": [
+          "እንደምን አደሩ፣ መምህር",
+          "ደህና እደሩ፣ መምህር",
+          "መልካም ልደት",
+          "ቆሎ ይውሰዱ"
+        ],
+        "explain": "The class stands and greets the teacher together with the polite morning greeting.",
+        "explainFr": "La classe se lève et salue l'enseignant ensemble avec la salutation polie du matin."
+      },
+      {
+        "id": "am-k3a1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"ተማሪ\" mean?",
+        "questionFr": "Que veut dire « ተማሪ » ?",
+        "correctAnswer": "Pupil, student",
+        "options": [
+          "Bag",
+          "Board, blackboard",
+          "Book",
+          "Pupil, student"
+        ],
+        "correctAnswerFr": "Élève",
+        "optionsFr": [
+          "Sac",
+          "Tableau",
+          "Livre",
+          "Élève"
+        ],
+        "explain": "\"ተማሪ\" comes from \"መማር\" = to learn: the one who learns.",
+        "explainFr": "« ተማሪ » vient de « መማር » = apprendre : celui qui apprend."
+      },
+      {
+        "id": "am-k3a1-q5",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"ተቀመጡ።\"",
+        "questionFr": "Fais ce que dit l'enseignant : « ተቀመጡ። »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Efface le tableau"
+        ],
+        "explain": "\"ተቀመጡ\" = sit down (all of you). Tap your bench.",
+        "explainFr": "« ተቀመጡ » = asseyez-vous. Touche ton banc.",
+        "act": {
+          "scene": "school",
+          "line": "ተቀመጡ።",
+          "start": {
+            "seated": false
+          }
+        }
+      },
+      {
+        "id": "am-k3a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ቦርሳ\" mean?",
+        "questionFr": "Que veut dire « ቦርሳ » ?",
+        "correctAnswer": "Bag",
+        "options": [
+          "Board, blackboard",
+          "Bag",
+          "Chalk",
+          "School"
+        ],
+        "correctAnswerFr": "Sac",
+        "optionsFr": [
+          "Tableau",
+          "Sac",
+          "Craie",
+          "École"
+        ],
+        "explain": "\"ቦርሳ\" = Bag.",
+        "explainFr": "« ቦርሳ » = Sac."
+      },
+      {
+        "id": "am-k3a1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ሰሌዳ\" mean?",
+        "questionFr": "Que veut dire « ሰሌዳ » ?",
+        "correctAnswer": "Board, blackboard",
+        "options": [
+          "Book",
+          "Teacher",
+          "Board, blackboard",
+          "Chalk"
+        ],
+        "correctAnswerFr": "Tableau",
+        "optionsFr": [
+          "Livre",
+          "Enseignant",
+          "Tableau",
+          "Craie"
+        ],
+        "explain": "\"ሰሌዳ\" = Board, blackboard.",
+        "explainFr": "« ሰሌዳ » = Tableau."
+      },
+      {
+        "id": "am-k3a1-q8",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"ቦርሳዎን ይያዙ።\"",
+        "questionFr": "Fais ce que dit l'enseignant : « ቦርሳዎን ይያዙ። »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "\"ቦርሳዎን\" = your bag, \"ይያዙ\" = take, hold.",
+        "explainFr": "« ቦርሳዎን » = votre sac, « ይያዙ » = prenez.",
+        "act": {
+          "scene": "school",
+          "line": "ቦርሳዎን ይያዙ።"
+        }
+      },
+      {
+        "id": "am-k3a1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"መጽሐፍ\" mean?",
+        "questionFr": "Que veut dire « መጽሐፍ » ?",
+        "correctAnswer": "Book",
+        "options": [
+          "Bag",
+          "Teacher",
+          "Book",
+          "Chalk"
+        ],
+        "correctAnswerFr": "Livre",
+        "optionsFr": [
+          "Sac",
+          "Enseignant",
+          "Livre",
+          "Craie"
+        ],
+        "explain": "\"መጽሐፍ\" = Book.",
+        "explainFr": "« መጽሐፍ » = Livre."
+      },
+      {
+        "id": "am-k3a1-q10",
+        "type": "multiple-choice",
+        "question": "What does \"ትምህርት ቤት\" mean?",
+        "questionFr": "Que veut dire « ትምህርት ቤት » ?",
+        "correctAnswer": "School",
+        "options": [
+          "School",
+          "Chalk",
+          "Teacher",
+          "Board, blackboard"
+        ],
+        "correctAnswerFr": "École",
+        "optionsFr": [
+          "École",
+          "Craie",
+          "Enseignant",
+          "Tableau"
+        ],
+        "explain": "\"ትምህርት\" = learning, lesson; \"ቤት\" = house: the house of learning.",
+        "explainFr": "« ትምህርት » = enseignement, leçon ; « ቤት » = maison : la maison du savoir."
+      },
+      {
+        "id": "am-k3a1-q11",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"ሰሌዳውን ያሳዩ።\"",
+        "questionFr": "Fais ce que dit l'enseignant : « ሰሌዳውን ያሳዩ። »",
+        "correctAnswer": "Point at the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Montre le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Efface le tableau"
+        ],
+        "explain": "\"ያሳዩ\" = show; \"ሰሌዳውን\" = the board.",
+        "explainFr": "« ያሳዩ » = montrez ; « ሰሌዳውን » = le tableau.",
+        "act": {
+          "scene": "school",
+          "line": "ሰሌዳውን ያሳዩ።"
+        }
+      },
+      {
+        "id": "am-k3a1-q12",
+        "type": "multiple-choice",
+        "question": "What does \"ጠመኔ\" mean?",
+        "questionFr": "Que veut dire « ጠመኔ » ?",
+        "correctAnswer": "Chalk",
+        "options": [
+          "Book",
+          "School",
+          "Chalk",
+          "Board, blackboard"
+        ],
+        "correctAnswerFr": "Craie",
+        "optionsFr": [
+          "Livre",
+          "École",
+          "Craie",
+          "Tableau"
+        ],
+        "explain": "\"ጠመኔ\" = Chalk.",
+        "explainFr": "« ጠመኔ » = Craie."
+      },
+      {
+        "id": "am-k3a1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bag\" in Amharic?",
+        "questionFr": "Comment dit-on « Sac » en amharique ?",
+        "correctAnswer": "ቦርሳ",
+        "options": [
+          "ቦርሳ",
+          "ጠመኔ",
+          "መጽሐፍ",
+          "መምህር"
+        ],
+        "explain": "\"ቦርሳ\" = Bag.",
+        "explainFr": "« ቦርሳ » = Sac."
+      },
+      {
+        "id": "am-k3a1-q14",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"ሰሌዳውን ያጥፉ።\"",
+        "questionFr": "Fais ce que dit l'enseignant : « ሰሌዳውን ያጥፉ። »",
+        "correctAnswer": "Wipe the board",
+        "options": [
+          "Sit down",
+          "Take your bag",
+          "Wipe the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Efface le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Prends ton sac",
+          "Efface le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"ያጥፉ\" = wipe off, erase (and switch off a light). Fetch the duster.",
+        "explainFr": "« ያጥፉ » = effacez (et éteignez une lampe). Va chercher la brosse.",
+        "act": {
+          "scene": "school",
+          "line": "ሰሌዳውን ያጥፉ።"
+        }
+      },
+      {
+        "id": "am-k3a1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Board, blackboard\" in Amharic?",
+        "questionFr": "Comment dit-on « Tableau » en amharique ?",
+        "correctAnswer": "ሰሌዳ",
+        "options": [
+          "ሰሌዳ",
+          "ጠመኔ",
+          "ቦርሳ",
+          "ተማሪ"
+        ],
+        "explain": "\"ሰሌዳ\" = Board, blackboard.",
+        "explainFr": "« ሰሌዳ » = Tableau."
+      },
+      {
+        "id": "am-k3a1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Teacher\" in Amharic?",
+        "questionFr": "Comment dit-on « Enseignant » en amharique ?",
+        "correctAnswer": "መምህር",
+        "options": [
+          "መምህር",
+          "ትምህርት ቤት",
+          "ተማሪ",
+          "ቦርሳ"
+        ],
+        "explain": "\"መምህር\" = a (man) teacher; a woman teacher is \"መምህርት\".",
+        "explainFr": "« መምህር » = un enseignant ; une enseignante = « መምህርት »."
+      },
+      {
+        "id": "am-k3a1-q17",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"ስምዎን በሰሌዳው ላይ ይጻፉ።\"",
+        "questionFr": "Fais ce que dit l'enseignant : « ስምዎን በሰሌዳው ላይ ይጻፉ። »",
+        "correctAnswer": "Write your name on the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Wipe the board",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Écris ton nom au tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Efface le tableau",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "\"ይጻፉ\" = write, \"ስምዎን\" = your name, \"በሰሌዳው ላይ\" = on the board.",
+        "explainFr": "« ይጻፉ » = écrivez, « ስምዎን » = votre nom, « በሰሌዳው ላይ » = sur le tableau.",
+        "act": {
+          "scene": "school",
+          "line": "ስምዎን በሰሌዳው ላይ ይጻፉ።",
+          "start": {
+            "board": "clean"
+          }
+        }
+      },
+      {
+        "id": "am-k3a1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Book\" in Amharic?",
+        "questionFr": "Comment dit-on « Livre » en amharique ?",
+        "correctAnswer": "መጽሐፍ",
+        "options": [
+          "ትምህርት ቤት",
+          "ጠመኔ",
+          "መጽሐፍ",
+          "ሰሌዳ"
+        ],
+        "explain": "\"መጽሐፍ\" = Book.",
+        "explainFr": "« መጽሐፍ » = Livre."
+      },
+      {
+        "id": "am-k3a1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pupil, student\" in Amharic?",
+        "questionFr": "Comment dit-on « Élève » en amharique ?",
+        "correctAnswer": "ተማሪ",
+        "options": [
+          "መጽሐፍ",
+          "ትምህርት ቤት",
+          "መምህር",
+          "ተማሪ"
+        ],
+        "explain": "\"ተማሪ\" comes from \"መማር\" = to learn: the one who learns.",
+        "explainFr": "« ተማሪ » vient de « መማር » = apprendre : celui qui apprend."
+      },
+      {
+        "id": "am-k3a1-q20",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"መጽሐፍዎን ይክፈቱ።\"",
+        "questionFr": "Fais ce que dit l'enseignant : « መጽሐፍዎን ይክፈቱ። »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"መጽሐፍዎን ይክፈቱ\" = open your book.",
+        "explainFr": "« መጽሐፍዎን ይክፈቱ » = ouvrez votre livre.",
+        "act": {
+          "scene": "school",
+          "line": "መጽሐፍዎን ይክፈቱ።"
+        }
+      }
+    ]
+  },
+  {
+    "id": "am-k3a-2",
+    "stageId": "amharic-stage-3",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Meron's food stall",
+    "titleFr": "L'étal de Meron",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k3a2-q1",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"በቆሎ ይስጡኝ።\"",
+        "questionFr": "Fais ce que demande Meron : « በቆሎ ይስጡኝ። »",
+        "correctAnswer": "Give the corn",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam"
+        ],
+        "correctAnswerFr": "Donne le maïs",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname"
+        ],
+        "explain": "\"በቆሎ ይስጡኝ\" = give me maize.",
+        "explainFr": "« በቆሎ ይስጡኝ » = donnez-moi du maïs.",
+        "act": {
+          "scene": "food",
+          "line": "በቆሎ ይስጡኝ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k3a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"በቆሎ\" mean?",
+        "questionFr": "Que veut dire « በቆሎ » ?",
+        "correctAnswer": "Corn, maize",
+        "options": [
+          "Green chili pepper",
+          "Corn, maize",
+          "Money",
+          "Yam"
+        ],
+        "correctAnswerFr": "Maïs",
+        "optionsFr": [
+          "Piment vert",
+          "Maïs",
+          "Argent",
+          "Igname"
+        ],
+        "explain": "\"በቆሎ\" = maize; roasted cobs are sold by the road.",
+        "explainFr": "« በቆሎ » = maïs ; on vend des épis grillés au bord de la route."
+      },
+      {
+        "id": "am-k3a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ቃሪያ\" mean?",
+        "questionFr": "Que veut dire « ቃሪያ » ?",
+        "correctAnswer": "Green chili pepper",
+        "options": [
+          "How much is it?",
+          "Green chili pepper",
+          "Yam",
+          "Food"
+        ],
+        "correctAnswerFr": "Piment vert",
+        "optionsFr": [
+          "Combien ça coûte ?",
+          "Piment vert",
+          "Igname",
+          "Nourriture"
+        ],
+        "explain": "\"ቃሪያ\" = the fresh chili; \"በርበሬ\" = the red spice mix.",
+        "explainFr": "« ቃሪያ » = le piment frais ; « በርበሬ » = le mélange d'épices rouge."
+      },
+      {
+        "id": "am-k3a2-q4",
+        "type": "multiple-choice",
+        "question": "Do what Dawit asks: \"ቃሪያ ይስጡኝ።\"",
+        "questionFr": "Fais ce que demande Dawit : « ቃሪያ ይስጡኝ። »",
+        "correctAnswer": "Give the pepper",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Donne le piment",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "\"ቃሪያ\" = green chili.",
+        "explainFr": "« ቃሪያ » = piment vert.",
+        "act": {
+          "scene": "food",
+          "line": "ቃሪያ ይስጡኝ።",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "am-k3a2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"ሙዝ\" mean?",
+        "questionFr": "Que veut dire « ሙዝ » ?",
+        "correctAnswer": "Banana, plantain",
+        "options": [
+          "Banana, plantain",
+          "Green chili pepper",
+          "Food",
+          "How much is it?"
+        ],
+        "correctAnswerFr": "Banane",
+        "optionsFr": [
+          "Banane",
+          "Piment vert",
+          "Nourriture",
+          "Combien ça coûte ?"
+        ],
+        "explain": "\"ሙዝ\" = Banana, plantain.",
+        "explainFr": "« ሙዝ » = Banane."
+      },
+      {
+        "id": "am-k3a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ገንዘብ\" mean?",
+        "questionFr": "Que veut dire « ገንዘብ » ?",
+        "correctAnswer": "Money",
+        "options": [
+          "Money",
+          "Yam",
+          "Banana, plantain",
+          "Green chili pepper"
+        ],
+        "correctAnswerFr": "Argent",
+        "optionsFr": [
+          "Argent",
+          "Igname",
+          "Banane",
+          "Piment vert"
+        ],
+        "explain": "\"ገንዘብ\" = Money.",
+        "explainFr": "« ገንዘብ » = Argent."
+      },
+      {
+        "id": "am-k3a2-q7",
+        "type": "multiple-choice",
+        "question": "Do what Gash Tesfaye asks: \"ሙዝ እፈልጋለሁ።\"",
+        "questionFr": "Fais ce que demande Gash Tesfaye : « ሙዝ እፈልጋለሁ። »",
+        "correctAnswer": "Give the plantain",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam"
+        ],
+        "correctAnswerFr": "Donne la banane plantain",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname"
+        ],
+        "explain": "\"እፈልጋለሁ\" = I want, \"ሙዝ\" = banana, plantain.",
+        "explainFr": "« እፈልጋለሁ » = je veux, « ሙዝ » = banane.",
+        "act": {
+          "scene": "food",
+          "line": "ሙዝ እፈልጋለሁ።",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "am-k3a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ምግብ\" mean?",
+        "questionFr": "Que veut dire « ምግብ » ?",
+        "correctAnswer": "Food",
+        "options": [
+          "Yam",
+          "Banana, plantain",
+          "Money",
+          "Food"
+        ],
+        "correctAnswerFr": "Nourriture",
+        "optionsFr": [
+          "Igname",
+          "Banane",
+          "Argent",
+          "Nourriture"
+        ],
+        "explain": "\"ምግብ\" = Food.",
+        "explainFr": "« ምግብ » = Nourriture."
+      },
+      {
+        "id": "am-k3a2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"ዋጋው ስንት ነው?\" mean?",
+        "questionFr": "Que veut dire « ዋጋው ስንት ነው? » ?",
+        "correctAnswer": "How much is it?",
+        "options": [
+          "Yam",
+          "Corn, maize",
+          "How much is it?",
+          "Food"
+        ],
+        "correctAnswerFr": "Combien ça coûte ?",
+        "optionsFr": [
+          "Igname",
+          "Maïs",
+          "Combien ça coûte ?",
+          "Nourriture"
+        ],
+        "explain": "\"ዋጋው\" = the price, \"ስንት ነው\" = how much is it.",
+        "explainFr": "« ዋጋው » = le prix, « ስንት ነው » = c'est combien."
+      },
+      {
+        "id": "am-k3a2-q10",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ገንዘቡን ይውሰዱ።\"",
+        "questionFr": "Fais ce que demande Meron : « ገንዘቡን ይውሰዱ። »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the corn",
+          "Give the plantain",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne la banane plantain",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "\"ገንዘቡን ይውሰዱ\" = take the money.",
+        "explainFr": "« ገንዘቡን ይውሰዱ » = prenez l'argent.",
+        "act": {
+          "scene": "food",
+          "line": "ገንዘቡን ይውሰዱ።",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "am-k3a2-q11",
+        "type": "multiple-choice",
+        "question": "What does \"ቦዬ\" mean?",
+        "questionFr": "Que veut dire « ቦዬ » ?",
+        "correctAnswer": "Yam",
+        "options": [
+          "Food",
+          "Money",
+          "Yam",
+          "How much is it?"
+        ],
+        "correctAnswerFr": "Igname",
+        "optionsFr": [
+          "Nourriture",
+          "Argent",
+          "Igname",
+          "Combien ça coûte ?"
+        ],
+        "explain": "\"ቦዬ\" = Yam.",
+        "explainFr": "« ቦዬ » = Igname."
+      },
+      {
+        "id": "am-k3a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Money\" in Amharic?",
+        "questionFr": "Comment dit-on « Argent » en amharique ?",
+        "correctAnswer": "ገንዘብ",
+        "options": [
+          "ቦዬ",
+          "በቆሎ",
+          "ዋጋው ስንት ነው?",
+          "ገንዘብ"
+        ],
+        "explain": "\"ገንዘብ\" = Money.",
+        "explainFr": "« ገንዘብ » = Argent."
+      },
+      {
+        "id": "am-k3a2-q13",
+        "type": "multiple-choice",
+        "question": "Do what Gash Tesfaye asks: \"ቦዬ ይስጡኝ፣ ልጄ።\"",
+        "questionFr": "Fais ce que demande Gash Tesfaye : « ቦዬ ይስጡኝ፣ ልጄ። »",
+        "correctAnswer": "Give the yam",
+        "options": [
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Donne l'igname",
+        "optionsFr": [
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "\"ቦዬ\" = yam. \"ልጄ\" = my child.",
+        "explainFr": "« ቦዬ » = igname. « ልጄ » = mon enfant.",
+        "act": {
+          "scene": "food",
+          "line": "ቦዬ ይስጡኝ፣ ልጄ።",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "am-k3a2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Banana, plantain\" in Amharic?",
+        "questionFr": "Comment dit-on « Banane » en amharique ?",
+        "correctAnswer": "ሙዝ",
+        "options": [
+          "ምግብ",
+          "ቦዬ",
+          "ሙዝ",
+          "ገንዘብ"
+        ],
+        "explain": "\"ሙዝ\" = Banana, plantain.",
+        "explainFr": "« ሙዝ » = Banane."
+      },
+      {
+        "id": "am-k3a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"How much is it?\" in Amharic?",
+        "questionFr": "Comment dit-on « Combien ça coûte ? » en amharique ?",
+        "correctAnswer": "ዋጋው ስንት ነው?",
+        "options": [
+          "ሙዝ",
+          "ዋጋው ስንት ነው?",
+          "ምግብ",
+          "በቆሎ"
+        ],
+        "explain": "\"ዋጋው\" = the price, \"ስንት ነው\" = how much is it.",
+        "explainFr": "« ዋጋው » = le prix, « ስንት ነው » = c'est combien."
+      },
+      {
+        "id": "am-k3a2-q16",
+        "type": "multiple-choice",
+        "question": "A customer asks \"ዋጋው ስንት ነው?\" What does she want to know?",
+        "questionFr": "Une cliente demande « ዋጋው ስንት ነው ? » Que veut-elle savoir ?",
+        "correctAnswer": "The price",
+        "options": [
+          "The price",
+          "Your name",
+          "The time",
+          "The way home"
+        ],
+        "correctAnswerFr": "Le prix",
+        "optionsFr": [
+          "Le prix",
+          "Ton nom",
+          "L'heure",
+          "Le chemin de la maison"
+        ],
+        "explain": "\"ዋጋው ስንት ነው?\" = how much is it? Prices are in birr (ብር).",
+        "explainFr": "« ዋጋው ስንት ነው ? » = combien ? Les prix sont en birr (ብር).",
+        "talk": {
+          "who": "ada",
+          "line": "ዋጋው ስንት ነው?",
+          "reply": "አስር ብር!"
+        }
+      },
+      {
+        "id": "am-k3a2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Food\" in Amharic?",
+        "questionFr": "Comment dit-on « Nourriture » en amharique ?",
+        "correctAnswer": "ምግብ",
+        "options": [
+          "ገንዘብ",
+          "ምግብ",
+          "ቃሪያ",
+          "ሙዝ"
+        ],
+        "explain": "\"ምግብ\" = Food.",
+        "explainFr": "« ምግብ » = Nourriture."
+      },
+      {
+        "id": "am-k3a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Corn, maize\" in Amharic?",
+        "questionFr": "Comment dit-on « Maïs » en amharique ?",
+        "correctAnswer": "በቆሎ",
+        "options": [
+          "ምግብ",
+          "ቦዬ",
+          "በቆሎ",
+          "ገንዘብ"
+        ],
+        "explain": "\"በቆሎ\" = maize; roasted cobs are sold by the road.",
+        "explainFr": "« በቆሎ » = maïs ; on vend des épis grillés au bord de la route."
+      },
+      {
+        "id": "am-k3a2-q19",
+        "type": "multiple-choice",
+        "question": "Do what Dawit asks: \"አመሰግናለሁ! ገንዘቡን ይውሰዱ።\"",
+        "questionFr": "Fais ce que demande Dawit : « አመሰግናለሁ! ገንዘቡን ይውሰዱ። »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "Last customer: take the money. Well done at the stall!",
+        "explainFr": "Dernier client : prends l'argent. Bravo à l'étal !",
+        "act": {
+          "scene": "food",
+          "line": "አመሰግናለሁ! ገንዘቡን ይውሰዱ።",
+          "npc": "ugo",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "am-k3a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Green chili pepper\" in Amharic?",
+        "questionFr": "Comment dit-on « Piment vert » en amharique ?",
+        "correctAnswer": "ቃሪያ",
+        "options": [
+          "ገንዘብ",
+          "በቆሎ",
+          "ቃሪያ",
+          "ሙዝ"
+        ],
+        "explain": "\"ቃሪያ\" = the fresh chili; \"በርበሬ\" = the red spice mix.",
+        "explainFr": "« ቃሪያ » = le piment frais ; « በርበሬ » = le mélange d'épices rouge."
+      }
+    ]
+  },
+  {
+    "id": "am-k3a-3",
+    "stageId": "amharic-stage-3",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "ወጥ ቤት: in the kitchen",
+    "titleFr": "ወጥ ቤት : dans la cuisine",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k3a3-q1",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"እንጨት ያምጡ።\"",
+        "questionFr": "Fais ce que demande Meron : « እንጨት ያምጡ። »",
+        "correctAnswer": "Bring the firewood",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte le bois",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "\"እንጨት ያምጡ\" = bring firewood, for the fire.",
+        "explainFr": "« እንጨት ያምጡ » = apportez du bois, pour le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "እንጨት ያምጡ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k3a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"እንጨት\" mean?",
+        "questionFr": "Que veut dire « እንጨት » ?",
+        "correctAnswer": "Firewood, wood",
+        "options": [
+          "The food is cooked",
+          "Firewood, wood",
+          "Salt",
+          "Plate, dish"
+        ],
+        "correctAnswerFr": "Bois",
+        "optionsFr": [
+          "Le repas est cuit",
+          "Bois",
+          "Sel",
+          "Assiette"
+        ],
+        "explain": "\"እንጨት\" = Firewood, wood.",
+        "explainFr": "« እንጨት » = Bois."
+      },
+      {
+        "id": "am-k3a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ጨው\" mean?",
+        "questionFr": "Que veut dire « ጨው » ?",
+        "correctAnswer": "Salt",
+        "options": [
+          "The food is cooked",
+          "Plate, dish",
+          "Firewood, wood",
+          "Salt"
+        ],
+        "correctAnswerFr": "Sel",
+        "optionsFr": [
+          "Le repas est cuit",
+          "Assiette",
+          "Bois",
+          "Sel"
+        ],
+        "explain": "\"ጨው\" = Salt.",
+        "explainFr": "« ጨው » = Sel."
+      },
+      {
+        "id": "am-k3a3-q4",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ጨው ያምጡ።\"",
+        "questionFr": "Fais ce que demande Meron : « ጨው ያምጡ። »",
+        "correctAnswer": "Bring the salt",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring the pepper",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte le sel",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte le piment",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"ጨው\" = salt.",
+        "explainFr": "« ጨው » = sel.",
+        "act": {
+          "scene": "kitchen",
+          "line": "ጨው ያምጡ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k3a3-q5",
+        "type": "multiple-choice",
+        "question": "What does \"ሳህን\" mean?",
+        "questionFr": "Que veut dire « ሳህን » ?",
+        "correctAnswer": "Plate, dish",
+        "options": [
+          "Fire",
+          "Plate, dish",
+          "Come and eat",
+          "Firewood, wood"
+        ],
+        "correctAnswerFr": "Assiette",
+        "optionsFr": [
+          "Feu",
+          "Assiette",
+          "Venez manger",
+          "Bois"
+        ],
+        "explain": "\"ሳህን\" = a plate; \"ሳህኖቹ\" = the plates.",
+        "explainFr": "« ሳህን » = une assiette ; « ሳህኖቹ » = les assiettes."
+      },
+      {
+        "id": "am-k3a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ወጥ ቤት\" mean?",
+        "questionFr": "Que veut dire « ወጥ ቤት » ?",
+        "correctAnswer": "Kitchen",
+        "options": [
+          "Fire",
+          "Plate, dish",
+          "Salt",
+          "Kitchen"
+        ],
+        "correctAnswerFr": "Cuisine",
+        "optionsFr": [
+          "Feu",
+          "Assiette",
+          "Sel",
+          "Cuisine"
+        ],
+        "explain": "\"ወጥ\" = stew, \"ቤት\" = house: the stew house.",
+        "explainFr": "« ወጥ » = ragoût, « ቤት » = maison : la maison du ragoût."
+      },
+      {
+        "id": "am-k3a3-q7",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ቃሪያ ያምጡ።\"",
+        "questionFr": "Fais ce que demande Meron : « ቃሪያ ያምጡ። »",
+        "correctAnswer": "Bring the pepper",
+        "options": [
+          "Bring the salt",
+          "Bring the pepper",
+          "Bring water",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Apporte le piment",
+        "optionsFr": [
+          "Apporte le sel",
+          "Apporte le piment",
+          "Apporte de l'eau",
+          "Lève-toi"
+        ],
+        "explain": "\"ቃሪያ\" = chili: for the ወጥ (stew).",
+        "explainFr": "« ቃሪያ » = piment : pour le ወጥ (ragoût).",
+        "act": {
+          "scene": "kitchen",
+          "line": "ቃሪያ ያምጡ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k3a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"እሳት\" mean?",
+        "questionFr": "Que veut dire « እሳት » ?",
+        "correctAnswer": "Fire",
+        "options": [
+          "The food is cooked",
+          "Kitchen",
+          "Salt",
+          "Fire"
+        ],
+        "correctAnswerFr": "Feu",
+        "optionsFr": [
+          "Le repas est cuit",
+          "Cuisine",
+          "Sel",
+          "Feu"
+        ],
+        "explain": "\"እሳት\" = Fire.",
+        "explainFr": "« እሳት » = Feu."
+      },
+      {
+        "id": "am-k3a3-q9",
+        "type": "multiple-choice",
+        "question": "What does \"ምግቡ በሰለ\" mean?",
+        "questionFr": "Que veut dire « ምግቡ በሰለ » ?",
+        "correctAnswer": "The food is cooked",
+        "options": [
+          "Come and eat",
+          "The food is cooked",
+          "Plate, dish",
+          "Fire"
+        ],
+        "correctAnswerFr": "Le repas est cuit",
+        "optionsFr": [
+          "Venez manger",
+          "Le repas est cuit",
+          "Assiette",
+          "Feu"
+        ],
+        "explain": "\"በሰለ\" = it is cooked, it is ripe.",
+        "explainFr": "« በሰለ » = c'est cuit, c'est mûr."
+      },
+      {
+        "id": "am-k3a3-q10",
+        "type": "multiple-choice",
+        "question": "Do what Dawit asks: \"ውሃ ያምጡ።\"",
+        "questionFr": "Fais ce que demande Dawit : « ውሃ ያምጡ። »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "\"ውሃ\" = water.",
+        "explainFr": "« ውሃ » = eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "ውሃ ያምጡ።",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "am-k3a3-q11",
+        "type": "multiple-choice",
+        "question": "What does \"ይምጡ ይብሉ\" mean?",
+        "questionFr": "Que veut dire « ይምጡ ይብሉ » ?",
+        "correctAnswer": "Come and eat",
+        "options": [
+          "The food is cooked",
+          "Salt",
+          "Firewood, wood",
+          "Come and eat"
+        ],
+        "correctAnswerFr": "Venez manger",
+        "optionsFr": [
+          "Le repas est cuit",
+          "Sel",
+          "Bois",
+          "Venez manger"
+        ],
+        "explain": "\"ይምጡ\" = come, \"ይብሉ\" = eat (polite).",
+        "explainFr": "« ይምጡ » = venez, « ይብሉ » = mangez."
+      },
+      {
+        "id": "am-k3a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Salt\" in Amharic?",
+        "questionFr": "Comment dit-on « Sel » en amharique ?",
+        "correctAnswer": "ጨው",
+        "options": [
+          "ይምጡ ይብሉ",
+          "ሳህን",
+          "ጨው",
+          "ወጥ ቤት"
+        ],
+        "explain": "\"ጨው\" = Salt.",
+        "explainFr": "« ጨው » = Sel."
+      },
+      {
+        "id": "am-k3a3-q13",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ሳህኖቹን ያምጡ።\"",
+        "questionFr": "Fais ce que demande Meron : « ሳህኖቹን ያምጡ። »",
+        "correctAnswer": "Bring the plates",
+        "options": [
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte les assiettes",
+        "optionsFr": [
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"ሳህኖቹን\" = the plates.",
+        "explainFr": "« ሳህኖቹን » = les assiettes.",
+        "act": {
+          "scene": "kitchen",
+          "line": "ሳህኖቹን ያምጡ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k3a3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"The food is cooked\" in Amharic?",
+        "questionFr": "Comment dit-on « Le repas est cuit » en amharique ?",
+        "correctAnswer": "ምግቡ በሰለ",
+        "options": [
+          "ምግቡ በሰለ",
+          "ወጥ ቤት",
+          "ይምጡ ይብሉ",
+          "ሳህን"
+        ],
+        "explain": "\"በሰለ\" = it is cooked, it is ripe.",
+        "explainFr": "« በሰለ » = c'est cuit, c'est mûr."
+      },
+      {
+        "id": "am-k3a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Firewood, wood\" in Amharic?",
+        "questionFr": "Comment dit-on « Bois » en amharique ?",
+        "correctAnswer": "እንጨት",
+        "options": [
+          "ምግቡ በሰለ",
+          "እንጨት",
+          "ወጥ ቤት",
+          "ጨው"
+        ],
+        "explain": "\"እንጨት\" = Firewood, wood.",
+        "explainFr": "« እንጨት » = Bois."
+      },
+      {
+        "id": "am-k3a3-q16",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ምግቡ በሰለ። ያምጡት።\"",
+        "questionFr": "Fais ce que demande Meron : « ምግቡ በሰለ። ያምጡት። »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"ምግቡ በሰለ\" = the food is cooked; \"ያምጡት\" = bring it.",
+        "explainFr": "« ምግቡ በሰለ » = le repas est cuit ; « ያምጡት » = apportez-le.",
+        "act": {
+          "scene": "kitchen",
+          "line": "ምግቡ በሰለ። ያምጡት።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k3a3-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Plate, dish\" in Amharic?",
+        "questionFr": "Comment dit-on « Assiette » en amharique ?",
+        "correctAnswer": "ሳህን",
+        "options": [
+          "ጨው",
+          "ወጥ ቤት",
+          "ሳህን",
+          "እንጨት"
+        ],
+        "explain": "\"ሳህን\" = a plate; \"ሳህኖቹ\" = the plates.",
+        "explainFr": "« ሳህን » = une assiette ; « ሳህኖቹ » = les assiettes."
+      },
+      {
+        "id": "am-k3a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fire\" in Amharic?",
+        "questionFr": "Comment dit-on « Feu » en amharique ?",
+        "correctAnswer": "እሳት",
+        "options": [
+          "ጨው",
+          "ሳህን",
+          "እሳት",
+          "ወጥ ቤት"
+        ],
+        "explain": "\"እሳት\" = Fire.",
+        "explainFr": "« እሳት » = Feu."
+      },
+      {
+        "id": "am-k3a3-q19",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ይምጡ ይብሉ! ይውሰዱና ይቀመጡ።\"",
+        "questionFr": "Fais ce que demande Meron : « ይምጡ ይብሉ! ይውሰዱና ይቀመጡ። »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "\"ይምጡ ይብሉ\" = come and eat; \"ይውሰዱና ይቀመጡ\" = take it and sit.",
+        "explainFr": "« ይምጡ ይብሉ » = venez manger ; « ይውሰዱና ይቀመጡ » = prenez-le et asseyez-vous.",
+        "act": {
+          "scene": "kitchen",
+          "line": "ይምጡ ይብሉ! ይውሰዱና ይቀመጡ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k3a3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Kitchen\" in Amharic?",
+        "questionFr": "Comment dit-on « Cuisine » en amharique ?",
+        "correctAnswer": "ወጥ ቤት",
+        "options": [
+          "ጨው",
+          "ይምጡ ይብሉ",
+          "ወጥ ቤት",
+          "እንጨት"
+        ],
+        "explain": "\"ወጥ\" = stew, \"ቤት\" = house: the stew house.",
+        "explainFr": "« ወጥ » = ragoût, « ቤት » = maison : la maison du ragoût."
+      }
+    ]
+  },
+  {
+    "id": "am-k3a-4",
+    "stageId": "amharic-stage-3",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Counting to ten",
+    "titleFr": "Compter jusqu'à dix",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k3a4-q1",
+        "type": "multiple-choice",
+        "question": "What does \"ስድስት\" mean?",
+        "questionFr": "Que veut dire « ስድስት » ?",
+        "correctAnswer": "Six",
+        "options": [
+          "Nine",
+          "Eight",
+          "Six",
+          "Seven"
+        ],
+        "correctAnswerFr": "Six",
+        "optionsFr": [
+          "Neuf",
+          "Huit",
+          "Six",
+          "Sept"
+        ],
+        "explain": "\"ስድስት\" = Six.",
+        "explainFr": "« ስድስት » = Six."
+      },
+      {
+        "id": "am-k3a4-q2",
+        "type": "multiple-choice",
+        "question": "Meron asks: \"ሁለት ሙዝ ይስጡኝ።\" Give the right number.",
+        "questionFr": "Meron demande : « ሁለት ሙዝ ይስጡኝ። » Donne le bon nombre.",
+        "correctAnswer": "2",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "ሁለት ሙዝ = two bananas. The number comes BEFORE the thing.",
+        "explainFr": "ሁለት ሙዝ = deux bananes. Le nombre vient AVANT la chose.",
+        "act": {
+          "scene": "food",
+          "line": "ሁለት ሙዝ ይስጡኝ።",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "am-k3a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ሰባት\" mean?",
+        "questionFr": "Que veut dire « ሰባት » ?",
+        "correctAnswer": "Seven",
+        "options": [
+          "Eight",
+          "Seven",
+          "Ten",
+          "Nine"
+        ],
+        "correctAnswerFr": "Sept",
+        "optionsFr": [
+          "Huit",
+          "Sept",
+          "Dix",
+          "Neuf"
+        ],
+        "explain": "\"ሰባት\" = Seven.",
+        "explainFr": "« ሰባት » = Sept."
+      },
+      {
+        "id": "am-k3a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"ስምንት\" mean?",
+        "questionFr": "Que veut dire « ስምንት » ?",
+        "correctAnswer": "Eight",
+        "options": [
+          "Eight",
+          "Six",
+          "Count (polite)",
+          "Ten"
+        ],
+        "correctAnswerFr": "Huit",
+        "optionsFr": [
+          "Huit",
+          "Six",
+          "Comptez",
+          "Dix"
+        ],
+        "explain": "\"ስምንት\" = Eight.",
+        "explainFr": "« ስምንት » = Huit."
+      },
+      {
+        "id": "am-k3a4-q5",
+        "type": "multiple-choice",
+        "question": "Gash Tesfaye asks: \"ሦስት ሙዝ።\" Give the right number.",
+        "questionFr": "Gash Tesfaye demande : « ሦስት ሙዝ። » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three bananas.",
+        "explainFr": "Trois bananes.",
+        "act": {
+          "scene": "food",
+          "line": "ሦስት ሙዝ።",
+          "npc": "elder",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "am-k3a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ዘጠኝ\" mean?",
+        "questionFr": "Que veut dire « ዘጠኝ » ?",
+        "correctAnswer": "Nine",
+        "options": [
+          "Ten",
+          "Seven",
+          "Nine",
+          "Six"
+        ],
+        "correctAnswerFr": "Neuf",
+        "optionsFr": [
+          "Dix",
+          "Sept",
+          "Neuf",
+          "Six"
+        ],
+        "explain": "\"ዘጠኝ\" = Nine.",
+        "explainFr": "« ዘጠኝ » = Neuf."
+      },
+      {
+        "id": "am-k3a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"አስር\" mean?",
+        "questionFr": "Que veut dire « አስር » ?",
+        "correctAnswer": "Ten",
+        "options": [
+          "Nine",
+          "Ten",
+          "Seven",
+          "Eight"
+        ],
+        "correctAnswerFr": "Dix",
+        "optionsFr": [
+          "Neuf",
+          "Dix",
+          "Sept",
+          "Huit"
+        ],
+        "explain": "\"አስር\" = Ten.",
+        "explainFr": "« አስር » = Dix."
+      },
+      {
+        "id": "am-k3a4-q8",
+        "type": "multiple-choice",
+        "question": "Dawit asks: \"አራት ሙዝ እፈልጋለሁ።\" Give the right number.",
+        "questionFr": "Dawit demande : « አራት ሙዝ እፈልጋለሁ። » Donne le bon nombre.",
+        "correctAnswer": "4",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "explain": "\"አራት\" = four.",
+        "explainFr": "« አራት » = quatre.",
+        "act": {
+          "scene": "food",
+          "line": "አራት ሙዝ እፈልጋለሁ።",
+          "npc": "ugo",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "am-k3a4-q9",
+        "type": "multiple-choice",
+        "question": "What does \"ይቁጠሩ\" mean?",
+        "questionFr": "Que veut dire « ይቁጠሩ » ?",
+        "correctAnswer": "Count (polite)",
+        "options": [
+          "Ten",
+          "Count (polite)",
+          "Seven",
+          "Six"
+        ],
+        "correctAnswerFr": "Comptez",
+        "optionsFr": [
+          "Dix",
+          "Comptez",
+          "Sept",
+          "Six"
+        ],
+        "explain": "\"ይቁጠሩ\" = Count (polite).",
+        "explainFr": "« ይቁጠሩ » = Comptez."
+      },
+      {
+        "id": "am-k3a4-q10",
+        "type": "type-answer",
+        "question": "Type \"Six\" in Amharic",
+        "questionFr": "Écris « Six » en amharique",
+        "correctAnswer": "ስድስት",
+        "explain": "\"ስድስት\" = Six.",
+        "explainFr": "« ስድስት » = Six."
+      },
+      {
+        "id": "am-k3a4-q11",
+        "type": "multiple-choice",
+        "question": "Meron asks: \"አምስት ሳህን ያምጡ።\" Give the right number.",
+        "questionFr": "Meron demande : « አምስት ሳህን ያምጡ። » Donne le bon nombre.",
+        "correctAnswer": "5",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "explain": "Five plates for the family dinner: አምስት ሳህን.",
+        "explainFr": "Cinq assiettes pour le dîner : አምስት ሳህን.",
+        "act": {
+          "scene": "kitchen",
+          "line": "አምስት ሳህን ያምጡ።",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "am-k3a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Count (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Comptez » en amharique ?",
+        "correctAnswer": "ይቁጠሩ",
+        "options": [
+          "ሰባት",
+          "ስድስት",
+          "ስምንት",
+          "ይቁጠሩ"
+        ],
+        "explain": "\"ይቁጠሩ\" = Count (polite).",
+        "explainFr": "« ይቁጠሩ » = Comptez."
+      },
+      {
+        "id": "am-k3a4-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eight\" in Amharic?",
+        "questionFr": "Comment dit-on « Huit » en amharique ?",
+        "correctAnswer": "ስምንት",
+        "options": [
+          "ስድስት",
+          "ዘጠኝ",
+          "ይቁጠሩ",
+          "ስምንት"
+        ],
+        "explain": "\"ስምንት\" = Eight.",
+        "explainFr": "« ስምንት » = Huit."
+      },
+      {
+        "id": "am-k3a4-q14",
+        "type": "multiple-choice",
+        "question": "Gash Tesfaye asks: \"ስድስት ሙዝ ይስጡኝ።\" Give the right number.",
+        "questionFr": "Gash Tesfaye demande : « ስድስት ሙዝ ይስጡኝ። » Donne le bon nombre.",
+        "correctAnswer": "6",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "explain": "\"ስድስት\" = six.",
+        "explainFr": "« ስድስት » = six.",
+        "act": {
+          "scene": "food",
+          "line": "ስድስት ሙዝ ይስጡኝ።",
+          "npc": "elder",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "am-k3a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nine\" in Amharic?",
+        "questionFr": "Comment dit-on « Neuf » en amharique ?",
+        "correctAnswer": "ዘጠኝ",
+        "options": [
+          "ሰባት",
+          "ስድስት",
+          "አስር",
+          "ዘጠኝ"
+        ],
+        "explain": "\"ዘጠኝ\" = Nine.",
+        "explainFr": "« ዘጠኝ » = Neuf."
+      },
+      {
+        "id": "am-k3a4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Six\" in Amharic?",
+        "questionFr": "Comment dit-on « Six » en amharique ?",
+        "correctAnswer": "ስድስት",
+        "options": [
+          "ዘጠኝ",
+          "ስምንት",
+          "ስድስት",
+          "አስር"
+        ],
+        "explain": "\"ስድስት\" = Six.",
+        "explainFr": "« ስድስት » = Six."
+      },
+      {
+        "id": "am-k3a4-q17",
+        "type": "multiple-choice",
+        "question": "Dawit asks: \"ሰባት ሙዝ፣ ልጄ!\" Give the right number.",
+        "questionFr": "Dawit demande : « ሰባት ሙዝ፣ ልጄ! » Donne le bon nombre.",
+        "correctAnswer": "7",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "explain": "\"ሰባት\" = seven.",
+        "explainFr": "« ሰባት » = sept.",
+        "act": {
+          "scene": "food",
+          "line": "ሰባት ሙዝ፣ ልጄ!",
+          "npc": "ugo",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "am-k3a4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Seven\" in Amharic?",
+        "questionFr": "Comment dit-on « Sept » en amharique ?",
+        "correctAnswer": "ሰባት",
+        "options": [
+          "ይቁጠሩ",
+          "ስድስት",
+          "ዘጠኝ",
+          "ሰባት"
+        ],
+        "explain": "\"ሰባት\" = Seven.",
+        "explainFr": "« ሰባት » = Sept."
+      },
+      {
+        "id": "am-k3a4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ten\" in Amharic?",
+        "questionFr": "Comment dit-on « Dix » en amharique ?",
+        "correctAnswer": "አስር",
+        "options": [
+          "ስድስት",
+          "ሰባት",
+          "ስምንት",
+          "አስር"
+        ],
+        "explain": "\"አስር\" = Ten.",
+        "explainFr": "« አስር » = Dix."
+      },
+      {
+        "id": "am-k3a4-q20",
+        "type": "multiple-choice",
+        "question": "Meron asks: \"አስር ሙዝ ይስጡኝ።\" Give the right number.",
+        "questionFr": "Meron demande : « አስር ሙዝ ይስጡኝ። » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "\"አስር\" = ten. You can count to ten!",
+        "explainFr": "« አስር » = dix. Tu sais compter jusqu'à dix !",
+        "act": {
+          "scene": "food",
+          "line": "አስር ሙዝ ይስጡኝ።",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      }
+    ]
+  },
+  {
+    "id": "am-k3a-5",
+    "stageId": "amharic-stage-3",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the school chest",
+    "titleFr": "Révision : le coffre de l'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k3a5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"መምህር\" mean?",
+        "questionFr": "Que veut dire « መምህር » ?",
+        "correctAnswer": "Teacher",
+        "options": [
+          "Bag",
+          "Book",
+          "School",
+          "Teacher"
+        ],
+        "correctAnswerFr": "Enseignant",
+        "optionsFr": [
+          "Sac",
+          "Livre",
+          "École",
+          "Enseignant"
+        ],
+        "explain": "\"መምህር\" = a (man) teacher; a woman teacher is \"መምህርት\".",
+        "explainFr": "« መምህር » = un enseignant ; une enseignante = « መምህርት »."
+      },
+      {
+        "id": "am-k3a5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"ይቁጠሩ\" mean?",
+        "questionFr": "Que veut dire « ይቁጠሩ » ?",
+        "correctAnswer": "Count (polite)",
+        "options": [
+          "Ten",
+          "Count (polite)",
+          "Seven",
+          "Six"
+        ],
+        "correctAnswerFr": "Comptez",
+        "optionsFr": [
+          "Dix",
+          "Comptez",
+          "Sept",
+          "Six"
+        ],
+        "explain": "\"ይቁጠሩ\" = Count (polite).",
+        "explainFr": "« ይቁጠሩ » = Comptez."
+      },
+      {
+        "id": "am-k3a5-q3",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ምግቡ በሰለ። ያምጡት።\"",
+        "questionFr": "Fais ce que demande Meron : « ምግቡ በሰለ። ያምጡት። »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"ምግቡ በሰለ\" = the food is cooked; \"ያምጡት\" = bring it.",
+        "explainFr": "« ምግቡ በሰለ » = le repas est cuit ; « ያምጡት » = apportez-le.",
+        "act": {
+          "scene": "kitchen",
+          "line": "ምግቡ በሰለ። ያምጡት።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k3a5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Food\" in Amharic?",
+        "questionFr": "Comment dit-on « Nourriture » en amharique ?",
+        "correctAnswer": "ምግብ",
+        "options": [
+          "ገንዘብ",
+          "ምግብ",
+          "ቃሪያ",
+          "ሙዝ"
+        ],
+        "explain": "\"ምግብ\" = Food.",
+        "explainFr": "« ምግብ » = Nourriture."
+      },
+      {
+        "id": "am-k3a5-q5",
+        "type": "multiple-choice",
+        "question": "Meron asks: \"አስር ሙዝ ይስጡኝ።\" Give the right number.",
+        "questionFr": "Meron demande : « አስር ሙዝ ይስጡኝ። » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "\"አስር\" = ten. You can count to ten!",
+        "explainFr": "« አስር » = dix. Tu sais compter jusqu'à dix !",
+        "act": {
+          "scene": "food",
+          "line": "አስር ሙዝ ይስጡኝ።",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "am-k3a5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ቦዬ\" mean?",
+        "questionFr": "Que veut dire « ቦዬ » ?",
+        "correctAnswer": "Yam",
+        "options": [
+          "Food",
+          "Money",
+          "Yam",
+          "How much is it?"
+        ],
+        "correctAnswerFr": "Igname",
+        "optionsFr": [
+          "Nourriture",
+          "Argent",
+          "Igname",
+          "Combien ça coûte ?"
+        ],
+        "explain": "\"ቦዬ\" = Yam.",
+        "explainFr": "« ቦዬ » = Igname."
+      },
+      {
+        "id": "am-k3a5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Kitchen\" in Amharic?",
+        "questionFr": "Comment dit-on « Cuisine » en amharique ?",
+        "correctAnswer": "ወጥ ቤት",
+        "options": [
+          "ጨው",
+          "ይምጡ ይብሉ",
+          "ወጥ ቤት",
+          "እንጨት"
+        ],
+        "explain": "\"ወጥ\" = stew, \"ቤት\" = house: the stew house.",
+        "explainFr": "« ወጥ » = ragoût, « ቤት » = maison : la maison du ragoût."
+      },
+      {
+        "id": "am-k3a5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Board, blackboard\" in Amharic?",
+        "questionFr": "Comment dit-on « Tableau » en amharique ?",
+        "correctAnswer": "ሰሌዳ",
+        "options": [
+          "ሰሌዳ",
+          "ጠመኔ",
+          "ቦርሳ",
+          "ተማሪ"
+        ],
+        "explain": "\"ሰሌዳ\" = Board, blackboard.",
+        "explainFr": "« ሰሌዳ » = Tableau."
+      },
+      {
+        "id": "am-k3a5-q9",
+        "type": "multiple-choice",
+        "question": "Do what Dawit asks: \"ቃሪያ ይስጡኝ።\"",
+        "questionFr": "Fais ce que demande Dawit : « ቃሪያ ይስጡኝ። »",
+        "correctAnswer": "Give the pepper",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Donne le piment",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "\"ቃሪያ\" = green chili.",
+        "explainFr": "« ቃሪያ » = piment vert.",
+        "act": {
+          "scene": "food",
+          "line": "ቃሪያ ይስጡኝ።",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "am-k3a5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"ጨው\" mean?",
+        "questionFr": "Que veut dire « ጨው » ?",
+        "correctAnswer": "Salt",
+        "options": [
+          "The food is cooked",
+          "Plate, dish",
+          "Firewood, wood",
+          "Salt"
+        ],
+        "correctAnswerFr": "Sel",
+        "optionsFr": [
+          "Le repas est cuit",
+          "Assiette",
+          "Bois",
+          "Sel"
+        ],
+        "explain": "\"ጨው\" = Salt.",
+        "explainFr": "« ጨው » = Sel."
+      },
+      {
+        "id": "am-k3a5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Salt\" in Amharic?",
+        "questionFr": "Comment dit-on « Sel » en amharique ?",
+        "correctAnswer": "ጨው",
+        "options": [
+          "ይምጡ ይብሉ",
+          "ሳህን",
+          "ጨው",
+          "ወጥ ቤት"
+        ],
+        "explain": "\"ጨው\" = Salt.",
+        "explainFr": "« ጨው » = Sel."
+      },
+      {
+        "id": "am-k3a5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"ሰባት\" mean?",
+        "questionFr": "Que veut dire « ሰባት » ?",
+        "correctAnswer": "Seven",
+        "options": [
+          "Eight",
+          "Seven",
+          "Ten",
+          "Nine"
+        ],
+        "correctAnswerFr": "Sept",
+        "optionsFr": [
+          "Huit",
+          "Sept",
+          "Dix",
+          "Neuf"
+        ],
+        "explain": "\"ሰባት\" = Seven.",
+        "explainFr": "« ሰባት » = Sept."
+      },
+      {
+        "id": "am-k3a5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Plate, dish\" in Amharic?",
+        "questionFr": "Comment dit-on « Assiette » en amharique ?",
+        "correctAnswer": "ሳህን",
+        "options": [
+          "ጨው",
+          "ወጥ ቤት",
+          "ሳህን",
+          "እንጨት"
+        ],
+        "explain": "\"ሳህን\" = a plate; \"ሳህኖቹ\" = the plates.",
+        "explainFr": "« ሳህን » = une assiette ; « ሳህኖቹ » = les assiettes."
+      },
+      {
+        "id": "am-k3a5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Six\" in Amharic?",
+        "questionFr": "Comment dit-on « Six » en amharique ?",
+        "correctAnswer": "ስድስት",
+        "options": [
+          "ዘጠኝ",
+          "ስምንት",
+          "ስድስት",
+          "አስር"
+        ],
+        "explain": "\"ስድስት\" = Six.",
+        "explainFr": "« ስድስት » = Six."
+      },
+      {
+        "id": "am-k3a5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eight\" in Amharic?",
+        "questionFr": "Comment dit-on « Huit » en amharique ?",
+        "correctAnswer": "ስምንት",
+        "options": [
+          "ስድስት",
+          "ዘጠኝ",
+          "ይቁጠሩ",
+          "ስምንት"
+        ],
+        "explain": "\"ስምንት\" = Eight.",
+        "explainFr": "« ስምንት » = Huit."
+      },
+      {
+        "id": "am-k3a5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"ቦርሳ\" mean?",
+        "questionFr": "Que veut dire « ቦርሳ » ?",
+        "correctAnswer": "Bag",
+        "options": [
+          "Board, blackboard",
+          "Bag",
+          "Chalk",
+          "School"
+        ],
+        "correctAnswerFr": "Sac",
+        "optionsFr": [
+          "Tableau",
+          "Sac",
+          "Craie",
+          "École"
+        ],
+        "explain": "\"ቦርሳ\" = Bag.",
+        "explainFr": "« ቦርሳ » = Sac."
+      },
+      {
+        "id": "am-k3a5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Green chili pepper\" in Amharic?",
+        "questionFr": "Comment dit-on « Piment vert » en amharique ?",
+        "correctAnswer": "ቃሪያ",
+        "options": [
+          "ገንዘብ",
+          "በቆሎ",
+          "ቃሪያ",
+          "ሙዝ"
+        ],
+        "explain": "\"ቃሪያ\" = the fresh chili; \"በርበሬ\" = the red spice mix.",
+        "explainFr": "« ቃሪያ » = le piment frais ; « በርበሬ » = le mélange d'épices rouge."
+      },
+      {
+        "id": "am-k3a5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"ትምህርት ቤት\" mean?",
+        "questionFr": "Que veut dire « ትምህርት ቤት » ?",
+        "correctAnswer": "School",
+        "options": [
+          "School",
+          "Chalk",
+          "Teacher",
+          "Board, blackboard"
+        ],
+        "correctAnswerFr": "École",
+        "optionsFr": [
+          "École",
+          "Craie",
+          "Enseignant",
+          "Tableau"
+        ],
+        "explain": "\"ትምህርት\" = learning, lesson; \"ቤት\" = house: the house of learning.",
+        "explainFr": "« ትምህርት » = enseignement, leçon ; « ቤት » = maison : la maison du savoir."
+      },
+      {
+        "id": "am-k3a5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"በቆሎ\" mean?",
+        "questionFr": "Que veut dire « በቆሎ » ?",
+        "correctAnswer": "Corn, maize",
+        "options": [
+          "Green chili pepper",
+          "Corn, maize",
+          "Money",
+          "Yam"
+        ],
+        "correctAnswerFr": "Maïs",
+        "optionsFr": [
+          "Piment vert",
+          "Maïs",
+          "Argent",
+          "Igname"
+        ],
+        "explain": "\"በቆሎ\" = maize; roasted cobs are sold by the road.",
+        "explainFr": "« በቆሎ » = maïs ; on vend des épis grillés au bord de la route."
+      },
+      {
+        "id": "am-k3a5-q20",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"ሰሌዳውን ያሳዩ።\"",
+        "questionFr": "Fais ce que dit l'enseignant : « ሰሌዳውን ያሳዩ። »",
+        "correctAnswer": "Point at the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Montre le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Efface le tableau"
+        ],
+        "explain": "\"ያሳዩ\" = show; \"ሰሌዳውን\" = the board.",
+        "explainFr": "« ያሳዩ » = montrez ; « ሰሌዳውን » = le tableau.",
+        "act": {
+          "scene": "school",
+          "line": "ሰሌዳውን ያሳዩ።"
+        }
+      }
+    ]
+  },
+  {
+    "id": "am-k3a-6",
+    "stageId": "amharic-stage-3",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "School, stall and home: a full day",
+    "titleFr": "L'école, l'étal et la maison : une journée",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k3a6-q1",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"ተነሱ! እንደምን አደሩ!\"",
+        "questionFr": "Fais ce que dit l'enseignant : « ተነሱ! እንደምን አደሩ! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Morning at school: stand up for the teacher.",
+        "explainFr": "Le matin à l'école : lève-toi pour l'enseignant.",
+        "act": {
+          "scene": "school",
+          "line": "ተነሱ! እንደምን አደሩ!"
+        }
+      },
+      {
+        "id": "am-k3a6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bag\" in Amharic?",
+        "questionFr": "Comment dit-on « Sac » en amharique ?",
+        "correctAnswer": "ቦርሳ",
+        "options": [
+          "ቦርሳ",
+          "ጠመኔ",
+          "መጽሐፍ",
+          "መምህር"
+        ],
+        "explain": "\"ቦርሳ\" = Bag.",
+        "explainFr": "« ቦርሳ » = Sac."
+      },
+      {
+        "id": "am-k3a6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ዋጋው ስንት ነው?\" mean?",
+        "questionFr": "Que veut dire « ዋጋው ስንት ነው? » ?",
+        "correctAnswer": "How much is it?",
+        "options": [
+          "Yam",
+          "Corn, maize",
+          "How much is it?",
+          "Food"
+        ],
+        "correctAnswerFr": "Combien ça coûte ?",
+        "optionsFr": [
+          "Igname",
+          "Maïs",
+          "Combien ça coûte ?",
+          "Nourriture"
+        ],
+        "explain": "\"ዋጋው\" = the price, \"ስንት ነው\" = how much is it.",
+        "explainFr": "« ዋጋው » = le prix, « ስንት ነው » = c'est combien."
+      },
+      {
+        "id": "am-k3a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"መጽሐፍዎን ይክፈቱ።\"",
+        "questionFr": "Fais ce que dit l'enseignant : « መጽሐፍዎን ይክፈቱ። »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Open your book.",
+        "explainFr": "Ouvre ton livre.",
+        "act": {
+          "scene": "school",
+          "line": "መጽሐፍዎን ይክፈቱ።"
+        }
+      },
+      {
+        "id": "am-k3a6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Seven\" in Amharic?",
+        "questionFr": "Comment dit-on « Sept » en amharique ?",
+        "correctAnswer": "ሰባት",
+        "options": [
+          "ይቁጠሩ",
+          "ስድስት",
+          "ዘጠኝ",
+          "ሰባት"
+        ],
+        "explain": "\"ሰባት\" = Seven.",
+        "explainFr": "« ሰባት » = Sept."
+      },
+      {
+        "id": "am-k3a6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Firewood, wood\" in Amharic?",
+        "questionFr": "Comment dit-on « Bois » en amharique ?",
+        "correctAnswer": "እንጨት",
+        "options": [
+          "ምግቡ በሰለ",
+          "እንጨት",
+          "ወጥ ቤት",
+          "ጨው"
+        ],
+        "explain": "\"እንጨት\" = Firewood, wood.",
+        "explainFr": "« እንጨት » = Bois."
+      },
+      {
+        "id": "am-k3a6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Dawit asks: \"በቆሎ ይስጡኝ።\"",
+        "questionFr": "Fais ce que demande Dawit : « በቆሎ ይስጡኝ። »",
+        "correctAnswer": "Give the corn",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam"
+        ],
+        "correctAnswerFr": "Donne le maïs",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname"
+        ],
+        "explain": "After school, at Meron's stall.",
+        "explainFr": "Après l'école, à l'étal de Meron.",
+        "act": {
+          "scene": "food",
+          "line": "በቆሎ ይስጡኝ።",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "am-k3a6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Book\" in Amharic?",
+        "questionFr": "Comment dit-on « Livre » en amharique ?",
+        "correctAnswer": "መጽሐፍ",
+        "options": [
+          "ትምህርት ቤት",
+          "ጠመኔ",
+          "መጽሐፍ",
+          "ሰሌዳ"
+        ],
+        "explain": "\"መጽሐፍ\" = Book.",
+        "explainFr": "« መጽሐፍ » = Livre."
+      },
+      {
+        "id": "am-k3a6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Green chili pepper\" in Amharic?",
+        "questionFr": "Comment dit-on « Piment vert » en amharique ?",
+        "correctAnswer": "ቃሪያ",
+        "options": [
+          "ገንዘብ",
+          "በቆሎ",
+          "ቃሪያ",
+          "ሙዝ"
+        ],
+        "explain": "\"ቃሪያ\" = the fresh chili; \"በርበሬ\" = the red spice mix.",
+        "explainFr": "« ቃሪያ » = le piment frais ; « በርበሬ » = le mélange d'épices rouge."
+      },
+      {
+        "id": "am-k3a6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Dawit asks: \"ገንዘቡን ይውሰዱ።\"",
+        "questionFr": "Fais ce que demande Dawit : « ገንዘቡን ይውሰዱ። »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "Take the money.",
+        "explainFr": "Prends l'argent.",
+        "act": {
+          "scene": "food",
+          "line": "ገንዘቡን ይውሰዱ።",
+          "npc": "ugo",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "am-k3a6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"እሳት\" mean?",
+        "questionFr": "Que veut dire « እሳት » ?",
+        "correctAnswer": "Fire",
+        "options": [
+          "The food is cooked",
+          "Kitchen",
+          "Salt",
+          "Fire"
+        ],
+        "correctAnswerFr": "Feu",
+        "optionsFr": [
+          "Le repas est cuit",
+          "Cuisine",
+          "Sel",
+          "Feu"
+        ],
+        "explain": "\"እሳት\" = Fire.",
+        "explainFr": "« እሳት » = Feu."
+      },
+      {
+        "id": "am-k3a6-q12",
+        "type": "multiple-choice",
+        "question": "Gash Tesfaye asks: \"ሦስት ሙዝ ይስጡኝ።\" Give the right number.",
+        "questionFr": "Gash Tesfaye demande : « ሦስት ሙዝ ይስጡኝ። » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three bananas.",
+        "explainFr": "Trois bananes.",
+        "act": {
+          "scene": "food",
+          "line": "ሦስት ሙዝ ይስጡኝ።",
+          "npc": "elder",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "am-k3a6-q13",
+        "type": "multiple-choice",
+        "question": "What does \"መጽሐፍ\" mean?",
+        "questionFr": "Que veut dire « መጽሐፍ » ?",
+        "correctAnswer": "Book",
+        "options": [
+          "Bag",
+          "Teacher",
+          "Book",
+          "Chalk"
+        ],
+        "correctAnswerFr": "Livre",
+        "optionsFr": [
+          "Sac",
+          "Enseignant",
+          "Livre",
+          "Craie"
+        ],
+        "explain": "\"መጽሐፍ\" = Book.",
+        "explainFr": "« መጽሐፍ » = Livre."
+      },
+      {
+        "id": "am-k3a6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"ስድስት\" mean?",
+        "questionFr": "Que veut dire « ስድስት » ?",
+        "correctAnswer": "Six",
+        "options": [
+          "Nine",
+          "Eight",
+          "Six",
+          "Seven"
+        ],
+        "correctAnswerFr": "Six",
+        "optionsFr": [
+          "Neuf",
+          "Huit",
+          "Six",
+          "Sept"
+        ],
+        "explain": "\"ስድስት\" = Six.",
+        "explainFr": "« ስድስት » = Six."
+      },
+      {
+        "id": "am-k3a6-q15",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"እንጨት ያምጡ።\"",
+        "questionFr": "Fais ce que demande Meron : « እንጨት ያምጡ። »",
+        "correctAnswer": "Bring the firewood",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte le bois",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "Home: the fire needs firewood.",
+        "explainFr": "À la maison : le feu a besoin de bois.",
+        "act": {
+          "scene": "kitchen",
+          "line": "እንጨት ያምጡ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k3a6-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Food\" in Amharic?",
+        "questionFr": "Comment dit-on « Nourriture » en amharique ?",
+        "correctAnswer": "ምግብ",
+        "options": [
+          "ገንዘብ",
+          "ምግብ",
+          "ቃሪያ",
+          "ሙዝ"
+        ],
+        "explain": "\"ምግብ\" = Food.",
+        "explainFr": "« ምግብ » = Nourriture."
+      },
+      {
+        "id": "am-k3a6-q17",
+        "type": "multiple-choice",
+        "question": "Meron asks: \"እኛ አራት ነን። አራት ሳህን ያምጡ።\" Give the right number.",
+        "questionFr": "Meron demande : « እኛ አራት ነን። አራት ሳህን ያምጡ። » Donne le bon nombre.",
+        "correctAnswer": "4",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "explain": "\"እኛ አራት ነን\" = we are four.",
+        "explainFr": "« እኛ አራት ነን » = nous sommes quatre.",
+        "act": {
+          "scene": "kitchen",
+          "line": "እኛ አራት ነን። አራት ሳህን ያምጡ።",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "am-k3a6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"ይምጡ ይብሉ\" mean?",
+        "questionFr": "Que veut dire « ይምጡ ይብሉ » ?",
+        "correctAnswer": "Come and eat",
+        "options": [
+          "The food is cooked",
+          "Salt",
+          "Firewood, wood",
+          "Come and eat"
+        ],
+        "correctAnswerFr": "Venez manger",
+        "optionsFr": [
+          "Le repas est cuit",
+          "Sel",
+          "Bois",
+          "Venez manger"
+        ],
+        "explain": "\"ይምጡ\" = come, \"ይብሉ\" = eat (polite).",
+        "explainFr": "« ይምጡ » = venez, « ይብሉ » = mangez."
+      },
+      {
+        "id": "am-k3a6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"How much is it?\" in Amharic?",
+        "questionFr": "Comment dit-on « Combien ça coûte ? » en amharique ?",
+        "correctAnswer": "ዋጋው ስንት ነው?",
+        "options": [
+          "ሙዝ",
+          "ዋጋው ስንት ነው?",
+          "ምግብ",
+          "በቆሎ"
+        ],
+        "explain": "\"ዋጋው\" = the price, \"ስንት ነው\" = how much is it.",
+        "explainFr": "« ዋጋው » = le prix, « ስንት ነው » = c'est combien."
+      },
+      {
+        "id": "am-k3a6-q20",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ይምጡ ይብሉ! ይውሰዱና ይቀመጡ።\"",
+        "questionFr": "Fais ce que demande Meron : « ይምጡ ይብሉ! ይውሰዱና ይቀመጡ። »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Dinner: come and eat!",
+        "explainFr": "Le dîner : viens manger !",
+        "act": {
+          "scene": "kitchen",
+          "line": "ይምጡ ይብሉ! ይውሰዱና ይቀመጡ።",
+          "npc": "woman"
+        }
+      }
+    ]
+  },
+  {
+    "id": "am-k3a-7",
+    "stageId": "amharic-stage-3",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The school test",
+    "titleFr": "L'épreuve de l'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k3a7-q1",
+        "type": "multiple-choice",
+        "question": "The school test. The teacher: \"ከአንድ እስከ አስር ይቁጠሩ።\" What must you do?",
+        "questionFr": "L'épreuve de l'école. L'enseignant : « ከአንድ እስከ አስር ይቁጠሩ። » Que dois-tu faire ?",
+        "correctAnswer": "Count from one to ten",
+        "options": [
+          "Count from one to ten",
+          "Write your name",
+          "Go home",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Compter de un à dix",
+        "optionsFr": [
+          "Compter de un à dix",
+          "Écrire ton nom",
+          "Rentrer",
+          "T'asseoir"
+        ],
+        "explain": "\"ይቁጠሩ\" = count, \"ከአንድ እስከ አስር\" = from one up to ten.",
+        "explainFr": "« ይቁጠሩ » = comptez, « ከአንድ እስከ አስር » = de un jusqu'à dix.",
+        "talk": {
+          "who": "elder",
+          "line": "ከአንድ እስከ አስር ይቁጠሩ።",
+          "reply": "ጎበዝ!"
+        }
+      },
+      {
+        "id": "am-k3a7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"በቆሎ\" mean?",
+        "questionFr": "Que veut dire « በቆሎ » ?",
+        "correctAnswer": "Corn, maize",
+        "options": [
+          "Green chili pepper",
+          "Corn, maize",
+          "Money",
+          "Yam"
+        ],
+        "correctAnswerFr": "Maïs",
+        "optionsFr": [
+          "Piment vert",
+          "Maïs",
+          "Argent",
+          "Igname"
+        ],
+        "explain": "\"በቆሎ\" = maize; roasted cobs are sold by the road.",
+        "explainFr": "« በቆሎ » = maïs ; on vend des épis grillés au bord de la route."
+      },
+      {
+        "id": "am-k3a7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bag\" in Amharic?",
+        "questionFr": "Comment dit-on « Sac » en amharique ?",
+        "correctAnswer": "ቦርሳ",
+        "options": [
+          "ቦርሳ",
+          "ጠመኔ",
+          "መጽሐፍ",
+          "መምህር"
+        ],
+        "explain": "\"ቦርሳ\" = Bag.",
+        "explainFr": "« ቦርሳ » = Sac."
+      },
+      {
+        "id": "am-k3a7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eight\" in Amharic?",
+        "questionFr": "Comment dit-on « Huit » en amharique ?",
+        "correctAnswer": "ስምንት",
+        "options": [
+          "ስድስት",
+          "ዘጠኝ",
+          "ይቁጠሩ",
+          "ስምንት"
+        ],
+        "explain": "\"ስምንት\" = Eight.",
+        "explainFr": "« ስምንት » = Huit."
+      },
+      {
+        "id": "am-k3a7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"ሰባት\" mean?",
+        "questionFr": "Que veut dire « ሰባት » ?",
+        "correctAnswer": "Seven",
+        "options": [
+          "Eight",
+          "Seven",
+          "Ten",
+          "Nine"
+        ],
+        "correctAnswerFr": "Sept",
+        "optionsFr": [
+          "Huit",
+          "Sept",
+          "Dix",
+          "Neuf"
+        ],
+        "explain": "\"ሰባት\" = Seven.",
+        "explainFr": "« ሰባት » = Sept."
+      },
+      {
+        "id": "am-k3a7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"ወጥ ቤት\" mean?",
+        "questionFr": "Que veut dire « ወጥ ቤት » ?",
+        "correctAnswer": "Kitchen",
+        "options": [
+          "Fire",
+          "Plate, dish",
+          "Salt",
+          "Kitchen"
+        ],
+        "correctAnswerFr": "Cuisine",
+        "optionsFr": [
+          "Feu",
+          "Assiette",
+          "Sel",
+          "Cuisine"
+        ],
+        "explain": "\"ወጥ\" = stew, \"ቤት\" = house: the stew house.",
+        "explainFr": "« ወጥ » = ragoût, « ቤት » = maison : la maison du ragoût."
+      },
+      {
+        "id": "am-k3a7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"ገንዘብ\" mean?",
+        "questionFr": "Que veut dire « ገንዘብ » ?",
+        "correctAnswer": "Money",
+        "options": [
+          "Money",
+          "Yam",
+          "Banana, plantain",
+          "Green chili pepper"
+        ],
+        "correctAnswerFr": "Argent",
+        "optionsFr": [
+          "Argent",
+          "Igname",
+          "Banane",
+          "Piment vert"
+        ],
+        "explain": "\"ገንዘብ\" = Money.",
+        "explainFr": "« ገንዘብ » = Argent."
+      },
+      {
+        "id": "am-k3a7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"መምህር\" mean?",
+        "questionFr": "Que veut dire « መምህር » ?",
+        "correctAnswer": "Teacher",
+        "options": [
+          "Bag",
+          "Book",
+          "School",
+          "Teacher"
+        ],
+        "correctAnswerFr": "Enseignant",
+        "optionsFr": [
+          "Sac",
+          "Livre",
+          "École",
+          "Enseignant"
+        ],
+        "explain": "\"መምህር\" = a (man) teacher; a woman teacher is \"መምህርት\".",
+        "explainFr": "« መምህር » = un enseignant ; une enseignante = « መምህርት »."
+      },
+      {
+        "id": "am-k3a7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"ይምጡ ይብሉ\" mean?",
+        "questionFr": "Que veut dire « ይምጡ ይብሉ » ?",
+        "correctAnswer": "Come and eat",
+        "options": [
+          "The food is cooked",
+          "Salt",
+          "Firewood, wood",
+          "Come and eat"
+        ],
+        "correctAnswerFr": "Venez manger",
+        "optionsFr": [
+          "Le repas est cuit",
+          "Sel",
+          "Bois",
+          "Venez manger"
+        ],
+        "explain": "\"ይምጡ\" = come, \"ይብሉ\" = eat (polite).",
+        "explainFr": "« ይምጡ » = venez, « ይብሉ » = mangez."
+      },
+      {
+        "id": "am-k3a7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fire\" in Amharic?",
+        "questionFr": "Comment dit-on « Feu » en amharique ?",
+        "correctAnswer": "እሳት",
+        "options": [
+          "ጨው",
+          "ሳህን",
+          "እሳት",
+          "ወጥ ቤት"
+        ],
+        "explain": "\"እሳት\" = Fire.",
+        "explainFr": "« እሳት » = Feu."
+      },
+      {
+        "id": "am-k3a7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Money\" in Amharic?",
+        "questionFr": "Comment dit-on « Argent » en amharique ?",
+        "correctAnswer": "ገንዘብ",
+        "options": [
+          "ቦዬ",
+          "በቆሎ",
+          "ዋጋው ስንት ነው?",
+          "ገንዘብ"
+        ],
+        "explain": "\"ገንዘብ\" = Money.",
+        "explainFr": "« ገንዘብ » = Argent."
+      },
+      {
+        "id": "am-k3a7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"ቦርሳ\" mean?",
+        "questionFr": "Que veut dire « ቦርሳ » ?",
+        "correctAnswer": "Bag",
+        "options": [
+          "Board, blackboard",
+          "Bag",
+          "Chalk",
+          "School"
+        ],
+        "correctAnswerFr": "Sac",
+        "optionsFr": [
+          "Tableau",
+          "Sac",
+          "Craie",
+          "École"
+        ],
+        "explain": "\"ቦርሳ\" = Bag.",
+        "explainFr": "« ቦርሳ » = Sac."
+      },
+      {
+        "id": "am-k3a7-m12",
+        "type": "multiple-choice",
+        "question": "Do what Dawit asks: \"በቆሎ ይስጡኝ።\"",
+        "questionFr": "Fais ce que demande Dawit : « በቆሎ ይስጡኝ። »",
+        "correctAnswer": "Give the corn",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam"
+        ],
+        "correctAnswerFr": "Donne le maïs",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname"
+        ],
+        "explain": "After school, at Meron's stall.",
+        "explainFr": "Après l'école, à l'étal de Meron.",
+        "act": {
+          "scene": "food",
+          "line": "በቆሎ ይስጡኝ።",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "am-k3a7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Count (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Comptez » en amharique ?",
+        "correctAnswer": "ይቁጠሩ",
+        "options": [
+          "ሰባት",
+          "ስድስት",
+          "ስምንት",
+          "ይቁጠሩ"
+        ],
+        "explain": "\"ይቁጠሩ\" = Count (polite).",
+        "explainFr": "« ይቁጠሩ » = Comptez."
+      },
+      {
+        "id": "am-k3a7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"ጠመኔ\" mean?",
+        "questionFr": "Que veut dire « ጠመኔ » ?",
+        "correctAnswer": "Chalk",
+        "options": [
+          "Book",
+          "School",
+          "Chalk",
+          "Board, blackboard"
+        ],
+        "correctAnswerFr": "Craie",
+        "optionsFr": [
+          "Livre",
+          "École",
+          "Craie",
+          "Tableau"
+        ],
+        "explain": "\"ጠመኔ\" = Chalk.",
+        "explainFr": "« ጠመኔ » = Craie."
+      },
+      {
+        "id": "am-k3a7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"The food is cooked\" in Amharic?",
+        "questionFr": "Comment dit-on « Le repas est cuit » en amharique ?",
+        "correctAnswer": "ምግቡ በሰለ",
+        "options": [
+          "ምግቡ በሰለ",
+          "ወጥ ቤት",
+          "ይምጡ ይብሉ",
+          "ሳህን"
+        ],
+        "explain": "\"በሰለ\" = it is cooked, it is ripe.",
+        "explainFr": "« በሰለ » = c'est cuit, c'est mûr."
+      },
+      {
+        "id": "am-k3a7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"ምግብ\" mean?",
+        "questionFr": "Que veut dire « ምግብ » ?",
+        "correctAnswer": "Food",
+        "options": [
+          "Yam",
+          "Banana, plantain",
+          "Money",
+          "Food"
+        ],
+        "correctAnswerFr": "Nourriture",
+        "optionsFr": [
+          "Igname",
+          "Banane",
+          "Argent",
+          "Nourriture"
+        ],
+        "explain": "\"ምግብ\" = Food.",
+        "explainFr": "« ምግብ » = Nourriture."
+      },
+      {
+        "id": "am-k3a7-m17",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"ተነሱ! እንደምን አደሩ!\"",
+        "questionFr": "Fais ce que dit l'enseignant : « ተነሱ! እንደምን አደሩ! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Morning at school: stand up for the teacher.",
+        "explainFr": "Le matin à l'école : lève-toi pour l'enseignant.",
+        "act": {
+          "scene": "school",
+          "line": "ተነሱ! እንደምን አደሩ!"
+        }
+      },
+      {
+        "id": "am-k3a7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nine\" in Amharic?",
+        "questionFr": "Comment dit-on « Neuf » en amharique ?",
+        "correctAnswer": "ዘጠኝ",
+        "options": [
+          "ሰባት",
+          "ስድስት",
+          "አስር",
+          "ዘጠኝ"
+        ],
+        "explain": "\"ዘጠኝ\" = Nine.",
+        "explainFr": "« ዘጠኝ » = Neuf."
+      },
+      {
+        "id": "am-k3a7-q20",
+        "type": "multiple-choice",
+        "question": "The teacher: \"ጎበዝ ተማሪ ነዎት!\" What are you?",
+        "questionFr": "L'enseignant : « ጎበዝ ተማሪ ነዎት ! » Que es-tu ?",
+        "correctAnswer": "A clever student",
+        "options": [
+          "A clever student",
+          "A late student",
+          "A teacher",
+          "A trader"
+        ],
+        "correctAnswerFr": "Un élève doué",
+        "optionsFr": [
+          "Un élève doué",
+          "Un élève en retard",
+          "Un enseignant",
+          "Un commerçant"
+        ],
+        "explain": "\"ጎበዝ\" = clever, well done; \"ተማሪ\" = student: your title for this stage!",
+        "explainFr": "« ጎበዝ » = doué, bravo ; « ተማሪ » = élève : ton titre !",
+        "talk": {
+          "who": "elder",
+          "line": "ጎበዝ ተማሪ ነዎት!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "am-k3b-1",
+    "stageId": "amharic-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "ማንበብ, መጻፍ: read and write",
+    "titleFr": "ማንበብ, መጻፍ : lire et écrire",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k3b1-q1",
+        "type": "multiple-choice",
+        "question": "The teacher says \"መጽሐፉን ያንብቡ።\" What must you do?",
+        "questionFr": "L'enseignant dit « መጽሐፉን ያንብቡ። » Que dois-tu faire ?",
+        "correctAnswer": "Read the book",
+        "options": [
+          "Read the book",
+          "Close the book",
+          "Write a letter",
+          "Go home"
+        ],
+        "correctAnswerFr": "Lire le livre",
+        "optionsFr": [
+          "Lire le livre",
+          "Fermer le livre",
+          "Écrire une lettre",
+          "Rentrer"
+        ],
+        "explain": "\"ያንብቡ\" = read (polite); \"መጽሐፉን\" = the book.",
+        "explainFr": "« ያንብቡ » = lisez ; « መጽሐፉን » = le livre."
+      },
+      {
+        "id": "am-k3b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"ማንበብ\" mean?",
+        "questionFr": "Que veut dire « ማንበብ » ?",
+        "correctAnswer": "To read",
+        "options": [
+          "Exercise book",
+          "To write",
+          "To read",
+          "Pencil"
+        ],
+        "correctAnswerFr": "Lire",
+        "optionsFr": [
+          "Cahier",
+          "Écrire",
+          "Lire",
+          "Crayon"
+        ],
+        "explain": "\"ማንበብ\" = To read.",
+        "explainFr": "« ማንበብ » = Lire."
+      },
+      {
+        "id": "am-k3b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"መጻፍ\" mean?",
+        "questionFr": "Que veut dire « መጻፍ » ?",
+        "correctAnswer": "To write",
+        "options": [
+          "Exercise book",
+          "To write",
+          "Letter, the alphabet",
+          "To read"
+        ],
+        "correctAnswerFr": "Écrire",
+        "optionsFr": [
+          "Cahier",
+          "Écrire",
+          "Lettre, l'alphabet",
+          "Lire"
+        ],
+        "explain": "\"መጻፍ\" = To write.",
+        "explainFr": "« መጻፍ » = Écrire."
+      },
+      {
+        "id": "am-k3b1-q4",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"መጽሐፍዎን ይክፈቱና ያንብቡ።\"",
+        "questionFr": "Fais ce que dit l'enseignant : « መጽሐፍዎን ይክፈቱና ያንብቡ። »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Open your book and read.",
+        "explainFr": "Ouvre ton livre et lis.",
+        "act": {
+          "scene": "school",
+          "line": "መጽሐፍዎን ይክፈቱና ያንብቡ።"
+        }
+      },
+      {
+        "id": "am-k3b1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"መማር\" mean?",
+        "questionFr": "Que veut dire « መማር » ?",
+        "correctAnswer": "To learn",
+        "options": [
+          "Exercise book",
+          "Letter, the alphabet",
+          "To learn",
+          "To read"
+        ],
+        "correctAnswerFr": "Apprendre",
+        "optionsFr": [
+          "Cahier",
+          "Lettre, l'alphabet",
+          "Apprendre",
+          "Lire"
+        ],
+        "explain": "\"መማር\" = To learn.",
+        "explainFr": "« መማር » = Apprendre."
+      },
+      {
+        "id": "am-k3b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ፊደል\" mean?",
+        "questionFr": "Que veut dire « ፊደል » ?",
+        "correctAnswer": "Letter, the alphabet",
+        "options": [
+          "To read",
+          "Pencil",
+          "Exercise book",
+          "Letter, the alphabet"
+        ],
+        "correctAnswerFr": "Lettre, l'alphabet",
+        "optionsFr": [
+          "Lire",
+          "Crayon",
+          "Cahier",
+          "Lettre, l'alphabet"
+        ],
+        "explain": "\"ፊደል\" = a letter, and the whole Ge'ez alphabet (the fidel).",
+        "explainFr": "« ፊደል » = une lettre, et tout l'alphabet guèze (le fidel)."
+      },
+      {
+        "id": "am-k3b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"እርሳስ\" mean?",
+        "questionFr": "Que veut dire « እርሳስ » ?",
+        "correctAnswer": "Pencil",
+        "options": [
+          "To learn",
+          "To read",
+          "Pencil",
+          "Letter, the alphabet"
+        ],
+        "correctAnswerFr": "Crayon",
+        "optionsFr": [
+          "Apprendre",
+          "Lire",
+          "Crayon",
+          "Lettre, l'alphabet"
+        ],
+        "explain": "\"እርሳስ\" = Pencil.",
+        "explainFr": "« እርሳስ » = Crayon."
+      },
+      {
+        "id": "am-k3b1-q8",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"ስምዎን ይጻፉ።\"",
+        "questionFr": "Fais ce que dit l'enseignant : « ስምዎን ይጻፉ። »",
+        "correctAnswer": "Write your name on the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Wipe the board",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Écris ton nom au tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Efface le tableau",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "\"ስምዎን ይጻፉ\" = write your name.",
+        "explainFr": "« ስምዎን ይጻፉ » = écrivez votre nom.",
+        "act": {
+          "scene": "school",
+          "line": "ስምዎን ይጻፉ።",
+          "start": {
+            "board": "clean"
+          }
+        }
+      },
+      {
+        "id": "am-k3b1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"ደብተር\" mean?",
+        "questionFr": "Que veut dire « ደብተር » ?",
+        "correctAnswer": "Exercise book",
+        "options": [
+          "To read",
+          "To learn",
+          "Pencil",
+          "Exercise book"
+        ],
+        "correctAnswerFr": "Cahier",
+        "optionsFr": [
+          "Lire",
+          "Apprendre",
+          "Crayon",
+          "Cahier"
+        ],
+        "explain": "\"ደብተር\" = Exercise book.",
+        "explainFr": "« ደብተር » = Cahier."
+      },
+      {
+        "id": "am-k3b1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pencil\" in Amharic?",
+        "questionFr": "Comment dit-on « Crayon » en amharique ?",
+        "correctAnswer": "እርሳስ",
+        "options": [
+          "ደብተር",
+          "እርሳስ",
+          "ፊደል",
+          "መማር"
+        ],
+        "explain": "\"እርሳስ\" = Pencil.",
+        "explainFr": "« እርሳስ » = Crayon."
+      },
+      {
+        "id": "am-k3b1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"To learn\" in Amharic?",
+        "questionFr": "Comment dit-on « Apprendre » en amharique ?",
+        "correctAnswer": "መማር",
+        "options": [
+          "ደብተር",
+          "ማንበብ",
+          "መማር",
+          "ፊደል"
+        ],
+        "explain": "\"መማር\" = To learn.",
+        "explainFr": "« መማር » = Apprendre."
+      },
+      {
+        "id": "am-k3b1-q12",
+        "type": "multiple-choice",
+        "question": "Meron: \"አማርኛ እማራለሁ።\" What is she doing?",
+        "questionFr": "Meron : « አማርኛ እማራለሁ። » Que fait-elle ?",
+        "correctAnswer": "Learning Amharic",
+        "options": [
+          "Learning Amharic",
+          "Cooking",
+          "Selling maize",
+          "Sleeping"
+        ],
+        "correctAnswerFr": "Elle apprend l'amharique",
+        "optionsFr": [
+          "Elle apprend l'amharique",
+          "Elle cuisine",
+          "Elle vend du maïs",
+          "Elle dort"
+        ],
+        "explain": "\"እማራለሁ\" = I learn, I am learning (from መማር).",
+        "explainFr": "« እማራለሁ » = j'apprends (de መማር).",
+        "talk": {
+          "who": "ada",
+          "line": "አማርኛ እማራለሁ!",
+          "wave": true
+        }
+      },
+      {
+        "id": "am-k3b1-q13",
+        "type": "type-answer",
+        "question": "Type \"To learn\" in Amharic",
+        "questionFr": "Écris « Apprendre » en amharique",
+        "correctAnswer": "መማር",
+        "explain": "\"መማር\" = To learn.",
+        "explainFr": "« መማር » = Apprendre."
+      },
+      {
+        "id": "am-k3b1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Exercise book\" in Amharic?",
+        "questionFr": "Comment dit-on « Cahier » en amharique ?",
+        "correctAnswer": "ደብተር",
+        "options": [
+          "እርሳስ",
+          "ደብተር",
+          "መማር",
+          "ፊደል"
+        ],
+        "explain": "\"ደብተር\" = Exercise book.",
+        "explainFr": "« ደብተር » = Cahier."
+      },
+      {
+        "id": "am-k3b1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"To read\" in Amharic?",
+        "questionFr": "Comment dit-on « Lire » en amharique ?",
+        "correctAnswer": "ማንበብ",
+        "options": [
+          "ማንበብ",
+          "ደብተር",
+          "ፊደል",
+          "መማር"
+        ],
+        "explain": "\"ማንበብ\" = To read.",
+        "explainFr": "« ማንበብ » = Lire."
+      },
+      {
+        "id": "am-k3b1-q16",
+        "type": "multiple-choice",
+        "question": "You need something to write with. What do you ask for?",
+        "questionFr": "Il te faut de quoi écrire. Que demandes-tu ?",
+        "correctAnswer": "እርሳስ",
+        "options": [
+          "እርሳስ",
+          "ቦዬ",
+          "ሙዝ",
+          "እንጨት"
+        ]
+      },
+      {
+        "id": "am-k3b1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Letter, the alphabet\" in Amharic?",
+        "questionFr": "Comment dit-on « Lettre, l'alphabet » en amharique ?",
+        "correctAnswer": "ፊደል",
+        "options": [
+          "ማንበብ",
+          "ደብተር",
+          "ፊደል",
+          "እርሳስ"
+        ],
+        "explain": "\"ፊደል\" = a letter, and the whole Ge'ez alphabet (the fidel).",
+        "explainFr": "« ፊደል » = une lettre, et tout l'alphabet guèze (le fidel)."
+      },
+      {
+        "id": "am-k3b1-q18",
+        "type": "type-answer",
+        "question": "Type \"To write\" in Amharic",
+        "questionFr": "Écris « Écrire » en amharique",
+        "correctAnswer": "መጻፍ",
+        "explain": "\"መጻፍ\" = To write.",
+        "explainFr": "« መጻፍ » = Écrire."
+      },
+      {
+        "id": "am-k3b1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"To write\" in Amharic?",
+        "questionFr": "Comment dit-on « Écrire » en amharique ?",
+        "correctAnswer": "መጻፍ",
+        "options": [
+          "ደብተር",
+          "መማር",
+          "እርሳስ",
+          "መጻፍ"
+        ],
+        "explain": "\"መጻፍ\" = To write.",
+        "explainFr": "« መጻፍ » = Écrire."
+      },
+      {
+        "id": "am-k3b1-q20",
+        "type": "type-answer",
+        "question": "Type \"To read\" in Amharic",
+        "questionFr": "Écris « Lire » en amharique",
+        "correctAnswer": "ማንበብ",
+        "explain": "\"ማንበብ\" = To read.",
+        "explainFr": "« ማንበብ » = Lire."
+      }
+    ]
+  },
+  {
+    "id": "am-k3b-2",
+    "stageId": "amharic-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "ተነሱ! ዝም በሉ! Class commands",
+    "titleFr": "ተነሱ ! ዝም በሉ ! Les ordres de la classe",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k3b2-q1",
+        "type": "multiple-choice",
+        "question": "The class is noisy. The teacher says \"ዝም በሉ!\" What does he want?",
+        "questionFr": "La classe est bruyante. L'enseignant dit « ዝም በሉ ! » Que veut-il ?",
+        "correctAnswer": "Silence",
+        "options": [
+          "Silence",
+          "Food",
+          "Music",
+          "A story"
+        ],
+        "correctAnswerFr": "Le silence",
+        "optionsFr": [
+          "Le silence",
+          "À manger",
+          "De la musique",
+          "Une histoire"
+        ]
+      },
+      {
+        "id": "am-k3b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"አዳምጡ\" mean?",
+        "questionFr": "Que veut dire « አዳምጡ » ?",
+        "correctAnswer": "Listen (all of you)",
+        "options": [
+          "Students",
+          "Slowly (polite)",
+          "Listen (all of you)",
+          "Stand up (all of you)"
+        ],
+        "correctAnswerFr": "Écoutez",
+        "optionsFr": [
+          "Élèves",
+          "Doucement",
+          "Écoutez",
+          "Levez-vous"
+        ],
+        "explain": "To the whole class: \"አዳምጡ\". To one person, politely: \"ያዳምጡ\".",
+        "explainFr": "À toute la classe : « አዳምጡ ». À une personne, poliment : « ያዳምጡ »."
+      },
+      {
+        "id": "am-k3b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ዝም በሉ\" mean?",
+        "questionFr": "Que veut dire « ዝም በሉ » ?",
+        "correctAnswer": "Be quiet (all of you)",
+        "options": [
+          "Slowly (polite)",
+          "Sit down (all of you)",
+          "Listen (all of you)",
+          "Be quiet (all of you)"
+        ],
+        "correctAnswerFr": "Taisez-vous",
+        "optionsFr": [
+          "Doucement",
+          "Asseyez-vous",
+          "Écoutez",
+          "Taisez-vous"
+        ],
+        "explain": "\"ዝም\" = silent, \"በሉ\" = say, do (all of you).",
+        "explainFr": "« ዝም » = silencieux, « በሉ » = dites, faites (vous tous)."
+      },
+      {
+        "id": "am-k3b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"ተነሱ\" mean?",
+        "questionFr": "Que veut dire « ተነሱ » ?",
+        "correctAnswer": "Stand up (all of you)",
+        "options": [
+          "Slowly (polite)",
+          "Be quiet (all of you)",
+          "Students",
+          "Stand up (all of you)"
+        ],
+        "correctAnswerFr": "Levez-vous",
+        "optionsFr": [
+          "Doucement",
+          "Taisez-vous",
+          "Élèves",
+          "Levez-vous"
+        ],
+        "explain": "\"ተነሱ\" = Stand up (all of you).",
+        "explainFr": "« ተነሱ » = Levez-vous."
+      },
+      {
+        "id": "am-k3b2-q5",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"ተማሪዎች፣ ተነሱ!\"",
+        "questionFr": "Fais ce que dit l'enseignant : « ተማሪዎች፣ ተነሱ! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Stand up, students.",
+        "explainFr": "Levez-vous, les élèves.",
+        "act": {
+          "scene": "school",
+          "line": "ተማሪዎች፣ ተነሱ!"
+        }
+      },
+      {
+        "id": "am-k3b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ተቀመጡ\" mean?",
+        "questionFr": "Que veut dire « ተቀመጡ » ?",
+        "correctAnswer": "Sit down (all of you)",
+        "options": [
+          "Listen (all of you)",
+          "Sit down (all of you)",
+          "Students",
+          "Stand up (all of you)"
+        ],
+        "correctAnswerFr": "Asseyez-vous",
+        "optionsFr": [
+          "Écoutez",
+          "Asseyez-vous",
+          "Élèves",
+          "Levez-vous"
+        ],
+        "explain": "\"ተቀመጡ\" = Sit down (all of you).",
+        "explainFr": "« ተቀመጡ » = Asseyez-vous."
+      },
+      {
+        "id": "am-k3b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ተማሪዎች\" mean?",
+        "questionFr": "Que veut dire « ተማሪዎች » ?",
+        "correctAnswer": "Students",
+        "options": [
+          "Sit down (all of you)",
+          "Slowly (polite)",
+          "Students",
+          "Stand up (all of you)"
+        ],
+        "correctAnswerFr": "Élèves",
+        "optionsFr": [
+          "Asseyez-vous",
+          "Doucement",
+          "Élèves",
+          "Levez-vous"
+        ],
+        "explain": "\"-ዎች\" makes the plural: ተማሪ, ተማሪዎች.",
+        "explainFr": "« -ዎች » fait le pluriel : ተማሪ, ተማሪዎች."
+      },
+      {
+        "id": "am-k3b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ቀስ ብለው\" mean?",
+        "questionFr": "Que veut dire « ቀስ ብለው » ?",
+        "correctAnswer": "Slowly (polite)",
+        "options": [
+          "Be quiet (all of you)",
+          "Slowly (polite)",
+          "Sit down (all of you)",
+          "Listen (all of you)"
+        ],
+        "correctAnswerFr": "Doucement",
+        "optionsFr": [
+          "Taisez-vous",
+          "Doucement",
+          "Asseyez-vous",
+          "Écoutez"
+        ],
+        "explain": "\"ቀስ ብለው\" = Slowly (polite).",
+        "explainFr": "« ቀስ ብለው » = Doucement."
+      },
+      {
+        "id": "am-k3b2-q9",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"ተቀመጡ።\"",
+        "questionFr": "Fais ce que dit l'enseignant : « ተቀመጡ። »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Efface le tableau"
+        ],
+        "explain": "Sit down, everyone.",
+        "explainFr": "Asseyez-vous, tout le monde.",
+        "act": {
+          "scene": "school",
+          "line": "ተቀመጡ።",
+          "start": {
+            "seated": false
+          }
+        }
+      },
+      {
+        "id": "am-k3b2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stand up (all of you)\" in Amharic?",
+        "questionFr": "Comment dit-on « Levez-vous » en amharique ?",
+        "correctAnswer": "ተነሱ",
+        "options": [
+          "ተነሱ",
+          "ዝም በሉ",
+          "ተቀመጡ",
+          "ተማሪዎች"
+        ],
+        "explain": "\"ተነሱ\" = Stand up (all of you).",
+        "explainFr": "« ተነሱ » = Levez-vous."
+      },
+      {
+        "id": "am-k3b2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Listen (all of you)\" in Amharic?",
+        "questionFr": "Comment dit-on « Écoutez » en amharique ?",
+        "correctAnswer": "አዳምጡ",
+        "options": [
+          "ዝም በሉ",
+          "አዳምጡ",
+          "ተቀመጡ",
+          "ተነሱ"
+        ],
+        "explain": "To the whole class: \"አዳምጡ\". To one person, politely: \"ያዳምጡ\".",
+        "explainFr": "À toute la classe : « አዳምጡ ». À une personne, poliment : « ያዳምጡ »."
+      },
+      {
+        "id": "am-k3b2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Slowly (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Doucement » en amharique ?",
+        "correctAnswer": "ቀስ ብለው",
+        "options": [
+          "ተቀመጡ",
+          "ዝም በሉ",
+          "ተነሱ",
+          "ቀስ ብለው"
+        ],
+        "explain": "\"ቀስ ብለው\" = Slowly (polite).",
+        "explainFr": "« ቀስ ብለው » = Doucement."
+      },
+      {
+        "id": "am-k3b2-q13",
+        "type": "multiple-choice",
+        "question": "You answer well. The teacher says \"ጎበዝ!\" What do you answer?",
+        "questionFr": "Tu réponds bien. L'enseignant dit « ጎበዝ ! » Que réponds-tu ?",
+        "correctAnswer": "አመሰግናለሁ፣ መምህር",
+        "options": [
+          "አመሰግናለሁ፣ መምህር",
+          "ዝም በሉ",
+          "ተቀመጡ",
+          "ቦዬ ይስጡኝ"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "ጎበዝ!",
+          "wave": true,
+          "reply": "አመሰግናለሁ፣ መምህር!"
+        }
+      },
+      {
+        "id": "am-k3b2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Students\" in Amharic?",
+        "questionFr": "Comment dit-on « Élèves » en amharique ?",
+        "correctAnswer": "ተማሪዎች",
+        "options": [
+          "አዳምጡ",
+          "ተማሪዎች",
+          "ተቀመጡ",
+          "ተነሱ"
+        ],
+        "explain": "\"-ዎች\" makes the plural: ተማሪ, ተማሪዎች.",
+        "explainFr": "« -ዎች » fait le pluriel : ተማሪ, ተማሪዎች."
+      },
+      {
+        "id": "am-k3b2-q15",
+        "type": "type-answer",
+        "question": "Type \"Listen (all of you)\" in Amharic",
+        "questionFr": "Écris « Écoutez » en amharique",
+        "correctAnswer": "አዳምጡ",
+        "explain": "To the whole class: \"አዳምጡ\". To one person, politely: \"ያዳምጡ\".",
+        "explainFr": "À toute la classe : « አዳምጡ ». À une personne, poliment : « ያዳምጡ »."
+      },
+      {
+        "id": "am-k3b2-q16",
+        "type": "type-answer",
+        "question": "Type \"Stand up (all of you)\" in Amharic",
+        "questionFr": "Écris « Levez-vous » en amharique",
+        "correctAnswer": "ተነሱ",
+        "explain": "\"ተነሱ\" = Stand up (all of you).",
+        "explainFr": "« ተነሱ » = Levez-vous."
+      },
+      {
+        "id": "am-k3b2-q17",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"አዳምጡ! ሰሌዳውን ያሳዩ።\"",
+        "questionFr": "Fais ce que dit l'enseignant : « አዳምጡ! ሰሌዳውን ያሳዩ። »",
+        "correctAnswer": "Point at the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Montre le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Efface le tableau"
+        ],
+        "explain": "Listen, and point at the board.",
+        "explainFr": "Écoutez, et montre le tableau.",
+        "act": {
+          "scene": "school",
+          "line": "አዳምጡ! ሰሌዳውን ያሳዩ።"
+        }
+      },
+      {
+        "id": "am-k3b2-q18",
+        "type": "type-answer",
+        "question": "Type \"Be quiet (all of you)\" in Amharic",
+        "questionFr": "Écris « Taisez-vous » en amharique",
+        "correctAnswer": "ዝም በሉ",
+        "explain": "\"ዝም\" = silent, \"በሉ\" = say, do (all of you).",
+        "explainFr": "« ዝም » = silencieux, « በሉ » = dites, faites (vous tous)."
+      },
+      {
+        "id": "am-k3b2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sit down (all of you)\" in Amharic?",
+        "questionFr": "Comment dit-on « Asseyez-vous » en amharique ?",
+        "correctAnswer": "ተቀመጡ",
+        "options": [
+          "ተቀመጡ",
+          "ተማሪዎች",
+          "ዝም በሉ",
+          "ተነሱ"
+        ],
+        "explain": "\"ተቀመጡ\" = Sit down (all of you).",
+        "explainFr": "« ተቀመጡ » = Asseyez-vous."
+      },
+      {
+        "id": "am-k3b2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Be quiet (all of you)\" in Amharic?",
+        "questionFr": "Comment dit-on « Taisez-vous » en amharique ?",
+        "correctAnswer": "ዝም በሉ",
+        "options": [
+          "አዳምጡ",
+          "ተማሪዎች",
+          "ዝም በሉ",
+          "ተነሱ"
+        ],
+        "explain": "\"ዝም\" = silent, \"በሉ\" = say, do (all of you).",
+        "explainFr": "« ዝም » = silencieux, « በሉ » = dites, faites (vous tous)."
+      }
+    ]
+  },
+  {
+    "id": "am-k3b-3",
+    "stageId": "amharic-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "አላውቅም: when you do not know",
+    "titleFr": "አላውቅም : quand tu ne sais pas",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k3b3-q1",
+        "type": "multiple-choice",
+        "question": "What does \"አላውቅም\" mean?",
+        "questionFr": "Que veut dire « አላውቅም » ?",
+        "correctAnswer": "I don't know",
+        "options": [
+          "I understand, I get it",
+          "Say it again (polite)",
+          "Question",
+          "I don't know"
+        ],
+        "correctAnswerFr": "Je ne sais pas",
+        "optionsFr": [
+          "J'ai compris",
+          "Redites-le",
+          "Question",
+          "Je ne sais pas"
+        ],
+        "explain": "\"አ-…-ም\" around a verb = not: አውቃለሁ = I know, አላውቅም = I don't know.",
+        "explainFr": "« አ-…-ም » autour d'un verbe = ne… pas : አውቃለሁ = je sais, አላውቅም = je ne sais pas."
+      },
+      {
+        "id": "am-k3b3-q2",
+        "type": "multiple-choice",
+        "question": "The teacher asks a hard question. You have no idea. What do you say?",
+        "questionFr": "L'enseignant pose une question difficile. Tu n'en sais rien. Que dis-tu ?",
+        "correctAnswer": "አላውቅም",
+        "options": [
+          "አላውቅም",
+          "አውቃለሁ",
+          "ጎበዝ",
+          "አመሰግናለሁ"
+        ]
+      },
+      {
+        "id": "am-k3b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"አውቃለሁ\" mean?",
+        "questionFr": "Que veut dire « አውቃለሁ » ?",
+        "correctAnswer": "I know",
+        "options": [
+          "I know",
+          "I don't understand",
+          "Question",
+          "I understand, I get it"
+        ],
+        "correctAnswerFr": "Je sais",
+        "optionsFr": [
+          "Je sais",
+          "Je ne comprends pas",
+          "Question",
+          "J'ai compris"
+        ],
+        "explain": "\"አውቃለሁ\" = I know.",
+        "explainFr": "« አውቃለሁ » = Je sais."
+      },
+      {
+        "id": "am-k3b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"አልገባኝም\" mean?",
+        "questionFr": "Que veut dire « አልገባኝም » ?",
+        "correctAnswer": "I don't understand",
+        "options": [
+          "I don't understand",
+          "I understand, I get it",
+          "I don't know",
+          "Say it again (polite)"
+        ],
+        "correctAnswerFr": "Je ne comprends pas",
+        "optionsFr": [
+          "Je ne comprends pas",
+          "J'ai compris",
+          "Je ne sais pas",
+          "Redites-le"
+        ],
+        "explain": "\"ገባኝ\" = it entered me: I understand. \"አልገባኝም\" = it did not enter me.",
+        "explainFr": "« ገባኝ » = c'est entré en moi : je comprends. « አልገባኝም » = ce n'est pas entré."
+      },
+      {
+        "id": "am-k3b3-q5",
+        "type": "multiple-choice",
+        "question": "What does \"ገባኝ\" mean?",
+        "questionFr": "Que veut dire « ገባኝ » ?",
+        "correctAnswer": "I understand, I get it",
+        "options": [
+          "Question",
+          "I don't know",
+          "I understand, I get it",
+          "I don't understand"
+        ],
+        "correctAnswerFr": "J'ai compris",
+        "optionsFr": [
+          "Question",
+          "Je ne sais pas",
+          "J'ai compris",
+          "Je ne comprends pas"
+        ],
+        "explain": "\"ገባኝ\" = I understand, I get it.",
+        "explainFr": "« ገባኝ » = J'ai compris."
+      },
+      {
+        "id": "am-k3b3-q6",
+        "type": "multiple-choice",
+        "question": "The teacher explains. Now you get it. What do you say?",
+        "questionFr": "L'enseignant explique. Maintenant tu comprends. Que dis-tu ?",
+        "correctAnswer": "ገባኝ!",
+        "options": [
+          "ገባኝ!",
+          "አልገባኝም",
+          "ዝም በሉ",
+          "ይቅርታ"
+        ]
+      },
+      {
+        "id": "am-k3b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"እንደገና ይናገሩ\" mean?",
+        "questionFr": "Que veut dire « እንደገና ይናገሩ » ?",
+        "correctAnswer": "Say it again (polite)",
+        "options": [
+          "I understand, I get it",
+          "I know",
+          "Say it again (polite)",
+          "Question"
+        ],
+        "correctAnswerFr": "Redites-le",
+        "optionsFr": [
+          "J'ai compris",
+          "Je sais",
+          "Redites-le",
+          "Question"
+        ],
+        "explain": "\"እንደገና\" = again, \"ይናገሩ\" = speak.",
+        "explainFr": "« እንደገና » = encore, « ይናገሩ » = parlez."
+      },
+      {
+        "id": "am-k3b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ጥያቄ\" mean?",
+        "questionFr": "Que veut dire « ጥያቄ » ?",
+        "correctAnswer": "Question",
+        "options": [
+          "Question",
+          "I know",
+          "I don't know",
+          "I don't understand"
+        ],
+        "correctAnswerFr": "Question",
+        "optionsFr": [
+          "Question",
+          "Je sais",
+          "Je ne sais pas",
+          "Je ne comprends pas"
+        ],
+        "explain": "\"ጥያቄ\" = Question.",
+        "explainFr": "« ጥያቄ » = Question."
+      },
+      {
+        "id": "am-k3b3-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"I understand, I get it\" in Amharic?",
+        "questionFr": "Comment dit-on « J'ai compris » en amharique ?",
+        "correctAnswer": "ገባኝ",
+        "options": [
+          "አልገባኝም",
+          "እንደገና ይናገሩ",
+          "ገባኝ",
+          "ጥያቄ"
+        ],
+        "explain": "\"ገባኝ\" = I understand, I get it.",
+        "explainFr": "« ገባኝ » = J'ai compris."
+      },
+      {
+        "id": "am-k3b3-q10",
+        "type": "multiple-choice",
+        "question": "The teacher speaks too fast. What do you say?",
+        "questionFr": "L'enseignant parle trop vite. Que dis-tu ?",
+        "correctAnswer": "ቀስ ብለው፣ እንደገና ይናገሩ",
+        "options": [
+          "ቀስ ብለው፣ እንደገና ይናገሩ",
+          "አላውቅም",
+          "ጎበዝ",
+          "ዝም በሉ"
+        ]
+      },
+      {
+        "id": "am-k3b3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Question\" in Amharic?",
+        "questionFr": "Comment dit-on « Question » en amharique ?",
+        "correctAnswer": "ጥያቄ",
+        "options": [
+          "ገባኝ",
+          "ጥያቄ",
+          "እንደገና ይናገሩ",
+          "አውቃለሁ"
+        ],
+        "explain": "\"ጥያቄ\" = Question.",
+        "explainFr": "« ጥያቄ » = Question."
+      },
+      {
+        "id": "am-k3b3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't know\" in Amharic?",
+        "questionFr": "Comment dit-on « Je ne sais pas » en amharique ?",
+        "correctAnswer": "አላውቅም",
+        "options": [
+          "ገባኝ",
+          "አላውቅም",
+          "ጥያቄ",
+          "እንደገና ይናገሩ"
+        ],
+        "explain": "\"አ-…-ም\" around a verb = not: አውቃለሁ = I know, አላውቅም = I don't know.",
+        "explainFr": "« አ-…-ም » autour d'un verbe = ne… pas : አውቃለሁ = je sais, አላውቅም = je ne sais pas."
+      },
+      {
+        "id": "am-k3b3-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Say it again (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Redites-le » en amharique ?",
+        "correctAnswer": "እንደገና ይናገሩ",
+        "options": [
+          "እንደገና ይናገሩ",
+          "ጥያቄ",
+          "አልገባኝም",
+          "ገባኝ"
+        ],
+        "explain": "\"እንደገና\" = again, \"ይናገሩ\" = speak.",
+        "explainFr": "« እንደገና » = encore, « ይናገሩ » = parlez."
+      },
+      {
+        "id": "am-k3b3-q14",
+        "type": "type-answer",
+        "question": "Tell the teacher you do not understand.",
+        "questionFr": "Dis à l'enseignant que tu ne comprends pas.",
+        "correctAnswer": "አልገባኝም"
+      },
+      {
+        "id": "am-k3b3-q15",
+        "type": "type-answer",
+        "question": "Type \"I don't know\" in Amharic",
+        "questionFr": "Écris « Je ne sais pas » en amharique",
+        "correctAnswer": "አላውቅም",
+        "explain": "\"አ-…-ም\" around a verb = not: አውቃለሁ = I know, አላውቅም = I don't know.",
+        "explainFr": "« አ-…-ም » autour d'un verbe = ne… pas : አውቃለሁ = je sais, አላውቅም = je ne sais pas."
+      },
+      {
+        "id": "am-k3b3-q16",
+        "type": "type-answer",
+        "question": "Type \"I know\" in Amharic",
+        "questionFr": "Écris « Je sais » en amharique",
+        "correctAnswer": "አውቃለሁ",
+        "explain": "\"አውቃለሁ\" = I know.",
+        "explainFr": "« አውቃለሁ » = Je sais."
+      },
+      {
+        "id": "am-k3b3-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"I know\" in Amharic?",
+        "questionFr": "Comment dit-on « Je sais » en amharique ?",
+        "correctAnswer": "አውቃለሁ",
+        "options": [
+          "አውቃለሁ",
+          "እንደገና ይናገሩ",
+          "አልገባኝም",
+          "ጥያቄ"
+        ],
+        "explain": "\"አውቃለሁ\" = I know.",
+        "explainFr": "« አውቃለሁ » = Je sais."
+      },
+      {
+        "id": "am-k3b3-q18",
+        "type": "multiple-choice",
+        "question": "Now you know the answer. What do you say?",
+        "questionFr": "Maintenant tu connais la réponse. Que dis-tu ?",
+        "correctAnswer": "አውቃለሁ",
+        "options": [
+          "አውቃለሁ",
+          "አላውቅም",
+          "አልገባኝም",
+          "እንደገና ይናገሩ"
+        ]
+      },
+      {
+        "id": "am-k3b3-q19",
+        "type": "type-answer",
+        "question": "Type \"I don't understand\" in Amharic",
+        "questionFr": "Écris « Je ne comprends pas » en amharique",
+        "correctAnswer": "አልገባኝም",
+        "explain": "\"ገባኝ\" = it entered me: I understand. \"አልገባኝም\" = it did not enter me.",
+        "explainFr": "« ገባኝ » = c'est entré en moi : je comprends. « አልገባኝም » = ce n'est pas entré."
+      },
+      {
+        "id": "am-k3b3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't understand\" in Amharic?",
+        "questionFr": "Comment dit-on « Je ne comprends pas » en amharique ?",
+        "correctAnswer": "አልገባኝም",
+        "options": [
+          "እንደገና ይናገሩ",
+          "ገባኝ",
+          "አልገባኝም",
+          "አላውቅም"
+        ],
+        "explain": "\"ገባኝ\" = it entered me: I understand. \"አልገባኝም\" = it did not enter me.",
+        "explainFr": "« ገባኝ » = c'est entré en moi : je comprends. « አልገባኝም » = ce n'est pas entré."
+      }
+    ]
+  },
+  {
+    "id": "am-k3b-4",
+    "stageId": "amharic-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "እርሳስ አለዎት? School things",
+    "titleFr": "እርሳስ አለዎት ? Les affaires d'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k3b4-q1",
+        "type": "multiple-choice",
+        "question": "Dawit: \"እርሳስ አለዎት?\" What does he ask?",
+        "questionFr": "Dawit : « እርሳስ አለዎት ? » Que demande-t-il ?",
+        "correctAnswer": "Do you have a pencil?",
+        "options": [
+          "Do you have a pencil?",
+          "Is this your book?",
+          "Where is the school?",
+          "Are you hungry?"
+        ],
+        "correctAnswerFr": "As-tu un crayon ?",
+        "optionsFr": [
+          "As-tu un crayon ?",
+          "C'est ton livre ?",
+          "Où est l'école ?",
+          "As-tu faim ?"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "እርሳስ አለዎት?",
+          "reply": "አዎ፣ አለኝ!"
+        }
+      },
+      {
+        "id": "am-k3b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"እርሳስ አለዎት?\" mean?",
+        "questionFr": "Que veut dire « እርሳስ አለዎት? » ?",
+        "correctAnswer": "Do you have a pencil? (polite)",
+        "options": [
+          "Do you have a pencil? (polite)",
+          "Yes, I have (one)",
+          "Table, desk",
+          "I don't have (one)"
+        ],
+        "correctAnswerFr": "Avez-vous un crayon ?",
+        "optionsFr": [
+          "Avez-vous un crayon ?",
+          "Oui, j'en ai",
+          "Table, bureau",
+          "Je n'en ai pas"
+        ],
+        "explain": "\"አለዎት\" = you have (polite).",
+        "explainFr": "« አለዎት » = vous avez."
+      },
+      {
+        "id": "am-k3b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"አዎ፣ አለኝ\" mean?",
+        "questionFr": "Que veut dire « አዎ፣ አለኝ » ?",
+        "correctAnswer": "Yes, I have (one)",
+        "options": [
+          "Rest, break",
+          "I don't have (one)",
+          "Yes, I have (one)",
+          "Do you have a pencil? (polite)"
+        ],
+        "correctAnswerFr": "Oui, j'en ai",
+        "optionsFr": [
+          "Repos, récréation",
+          "Je n'en ai pas",
+          "Oui, j'en ai",
+          "Avez-vous un crayon ?"
+        ],
+        "explain": "\"አዎ\" = yes, \"አለኝ\" = I have.",
+        "explainFr": "« አዎ » = oui, « አለኝ » = j'ai."
+      },
+      {
+        "id": "am-k3b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"የለኝም\" mean?",
+        "questionFr": "Que veut dire « የለኝም » ?",
+        "correctAnswer": "I don't have (one)",
+        "options": [
+          "I don't have (one)",
+          "Lend me (polite)",
+          "Rest, break",
+          "Yes, I have (one)"
+        ],
+        "correctAnswerFr": "Je n'en ai pas",
+        "optionsFr": [
+          "Je n'en ai pas",
+          "Prêtez-moi",
+          "Repos, récréation",
+          "Oui, j'en ai"
+        ],
+        "explain": "\"የለኝም\" = I don't have (one).",
+        "explainFr": "« የለኝም » = Je n'en ai pas."
+      },
+      {
+        "id": "am-k3b4-q5",
+        "type": "multiple-choice",
+        "question": "You have no pencil. What do you answer?",
+        "questionFr": "Tu n'as pas de crayon. Que réponds-tu ?",
+        "correctAnswer": "የለኝም",
+        "options": [
+          "የለኝም",
+          "አዎ፣ አለኝ",
+          "አውቃለሁ",
+          "ጎበዝ"
+        ]
+      },
+      {
+        "id": "am-k3b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ያውሱኝ\" mean?",
+        "questionFr": "Que veut dire « ያውሱኝ » ?",
+        "correctAnswer": "Lend me (polite)",
+        "options": [
+          "Table, desk",
+          "Do you have a pencil? (polite)",
+          "Lend me (polite)",
+          "Yes, I have (one)"
+        ],
+        "correctAnswerFr": "Prêtez-moi",
+        "optionsFr": [
+          "Table, bureau",
+          "Avez-vous un crayon ?",
+          "Prêtez-moi",
+          "Oui, j'en ai"
+        ],
+        "explain": "\"ያውሱኝ\" = Lend me (polite).",
+        "explainFr": "« ያውሱኝ » = Prêtez-moi."
+      },
+      {
+        "id": "am-k3b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ጠረጴዛ\" mean?",
+        "questionFr": "Que veut dire « ጠረጴዛ » ?",
+        "correctAnswer": "Table, desk",
+        "options": [
+          "Lend me (polite)",
+          "Yes, I have (one)",
+          "Table, desk",
+          "I don't have (one)"
+        ],
+        "correctAnswerFr": "Table, bureau",
+        "optionsFr": [
+          "Prêtez-moi",
+          "Oui, j'en ai",
+          "Table, bureau",
+          "Je n'en ai pas"
+        ],
+        "explain": "\"ጠረጴዛ\" = Table, desk.",
+        "explainFr": "« ጠረጴዛ » = Table, bureau."
+      },
+      {
+        "id": "am-k3b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"እረፍት\" mean?",
+        "questionFr": "Que veut dire « እረፍት » ?",
+        "correctAnswer": "Rest, break",
+        "options": [
+          "Yes, I have (one)",
+          "I don't have (one)",
+          "Rest, break",
+          "Table, desk"
+        ],
+        "correctAnswerFr": "Repos, récréation",
+        "optionsFr": [
+          "Oui, j'en ai",
+          "Je n'en ai pas",
+          "Repos, récréation",
+          "Table, bureau"
+        ],
+        "explain": "\"እረፍት\" = Rest, break.",
+        "explainFr": "« እረፍት » = Repos, récréation."
+      },
+      {
+        "id": "am-k3b4-q9",
+        "type": "multiple-choice",
+        "question": "Meron: \"እርሳስዎን ያውሱኝ።\" What does she want?",
+        "questionFr": "Meron : « እርሳስዎን ያውሱኝ። » Que veut-elle ?",
+        "correctAnswer": "To borrow your pencil",
+        "options": [
+          "To borrow your pencil",
+          "To buy your book",
+          "To sit at your desk",
+          "To go home"
+        ],
+        "correctAnswerFr": "Emprunter ton crayon",
+        "optionsFr": [
+          "Emprunter ton crayon",
+          "Acheter ton livre",
+          "S'asseoir à ton bureau",
+          "Rentrer"
+        ]
+      },
+      {
+        "id": "am-k3b4-q10",
+        "type": "type-answer",
+        "question": "Type \"I don't have (one)\" in Amharic",
+        "questionFr": "Écris « Je n'en ai pas » en amharique",
+        "correctAnswer": "የለኝም",
+        "explain": "\"የለኝም\" = I don't have (one).",
+        "explainFr": "« የለኝም » = Je n'en ai pas."
+      },
+      {
+        "id": "am-k3b4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't have (one)\" in Amharic?",
+        "questionFr": "Comment dit-on « Je n'en ai pas » en amharique ?",
+        "correctAnswer": "የለኝም",
+        "options": [
+          "ጠረጴዛ",
+          "አዎ፣ አለኝ",
+          "እረፍት",
+          "የለኝም"
+        ],
+        "explain": "\"የለኝም\" = I don't have (one).",
+        "explainFr": "« የለኝም » = Je n'en ai pas."
+      },
+      {
+        "id": "am-k3b4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Do you have a pencil? (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Avez-vous un crayon ? » en amharique ?",
+        "correctAnswer": "እርሳስ አለዎት?",
+        "options": [
+          "የለኝም",
+          "ጠረጴዛ",
+          "ያውሱኝ",
+          "እርሳስ አለዎት?"
+        ],
+        "explain": "\"አለዎት\" = you have (polite).",
+        "explainFr": "« አለዎት » = vous avez."
+      },
+      {
+        "id": "am-k3b4-q13",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"የእረፍት ሰዓት ነው! ቦርሳዎን ይያዙ።\"",
+        "questionFr": "Fais ce que dit l'enseignant : « የእረፍት ሰዓት ነው! ቦርሳዎን ይያዙ። »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Break time: take your bag.",
+        "explainFr": "C'est la récréation : prends ton sac.",
+        "act": {
+          "scene": "school",
+          "line": "የእረፍት ሰዓት ነው! ቦርሳዎን ይያዙ።"
+        }
+      },
+      {
+        "id": "am-k3b4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lend me (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Prêtez-moi » en amharique ?",
+        "correctAnswer": "ያውሱኝ",
+        "options": [
+          "እረፍት",
+          "አዎ፣ አለኝ",
+          "የለኝም",
+          "ያውሱኝ"
+        ],
+        "explain": "\"ያውሱኝ\" = Lend me (polite).",
+        "explainFr": "« ያውሱኝ » = Prêtez-moi."
+      },
+      {
+        "id": "am-k3b4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table, desk\" in Amharic?",
+        "questionFr": "Comment dit-on « Table, bureau » en amharique ?",
+        "correctAnswer": "ጠረጴዛ",
+        "options": [
+          "አዎ፣ አለኝ",
+          "ጠረጴዛ",
+          "ያውሱኝ",
+          "እርሳስ አለዎት?"
+        ],
+        "explain": "\"ጠረጴዛ\" = Table, desk.",
+        "explainFr": "« ጠረጴዛ » = Table, bureau."
+      },
+      {
+        "id": "am-k3b4-q16",
+        "type": "type-answer",
+        "question": "Type \"Yes, I have (one)\" in Amharic",
+        "questionFr": "Écris « Oui, j'en ai » en amharique",
+        "correctAnswer": "አዎ፣ አለኝ",
+        "explain": "\"አዎ\" = yes, \"አለኝ\" = I have.",
+        "explainFr": "« አዎ » = oui, « አለኝ » = j'ai."
+      },
+      {
+        "id": "am-k3b4-q17",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"ሰሌዳውን ያጥፉ፣ ልጄ።\"",
+        "questionFr": "Fais ce que dit l'enseignant : « ሰሌዳውን ያጥፉ፣ ልጄ። »",
+        "correctAnswer": "Wipe the board",
+        "options": [
+          "Sit down",
+          "Take your bag",
+          "Wipe the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Efface le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Prends ton sac",
+          "Efface le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Wipe the board, my child.",
+        "explainFr": "Efface le tableau, mon enfant.",
+        "act": {
+          "scene": "school",
+          "line": "ሰሌዳውን ያጥፉ፣ ልጄ።"
+        }
+      },
+      {
+        "id": "am-k3b4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yes, I have (one)\" in Amharic?",
+        "questionFr": "Comment dit-on « Oui, j'en ai » en amharique ?",
+        "correctAnswer": "አዎ፣ አለኝ",
+        "options": [
+          "እረፍት",
+          "ያውሱኝ",
+          "እርሳስ አለዎት?",
+          "አዎ፣ አለኝ"
+        ],
+        "explain": "\"አዎ\" = yes, \"አለኝ\" = I have.",
+        "explainFr": "« አዎ » = oui, « አለኝ » = j'ai."
+      },
+      {
+        "id": "am-k3b4-q19",
+        "type": "type-answer",
+        "question": "Type \"Do you have a pencil? (polite)\" in Amharic",
+        "questionFr": "Écris « Avez-vous un crayon ? » en amharique",
+        "correctAnswer": "እርሳስ አለዎት",
+        "explain": "\"አለዎት\" = you have (polite).",
+        "explainFr": "« አለዎት » = vous avez."
+      },
+      {
+        "id": "am-k3b4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rest, break\" in Amharic?",
+        "questionFr": "Comment dit-on « Repos, récréation » en amharique ?",
+        "correctAnswer": "እረፍት",
+        "options": [
+          "ያውሱኝ",
+          "የለኝም",
+          "እረፍት",
+          "አዎ፣ አለኝ"
+        ],
+        "explain": "\"እረፍት\" = Rest, break.",
+        "explainFr": "« እረፍት » = Repos, récréation."
+      }
+    ]
+  },
+  {
+    "id": "am-k3b-5",
+    "stageId": "amharic-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the classroom chest",
+    "titleFr": "Révision : le coffre de la classe",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k3b5-q1",
+        "type": "type-answer",
+        "question": "Type \"I know\" in Amharic",
+        "questionFr": "Écris « Je sais » en amharique",
+        "correctAnswer": "አውቃለሁ",
+        "explain": "\"አውቃለሁ\" = I know.",
+        "explainFr": "« አውቃለሁ » = Je sais."
+      },
+      {
+        "id": "am-k3b5-q2",
+        "type": "multiple-choice",
+        "question": "Now you know the answer. What do you say?",
+        "questionFr": "Maintenant tu connais la réponse. Que dis-tu ?",
+        "correctAnswer": "አውቃለሁ",
+        "options": [
+          "አውቃለሁ",
+          "አላውቅም",
+          "አልገባኝም",
+          "እንደገና ይናገሩ"
+        ]
+      },
+      {
+        "id": "am-k3b5-q3",
+        "type": "type-answer",
+        "question": "Type \"Be quiet (all of you)\" in Amharic",
+        "questionFr": "Écris « Taisez-vous » en amharique",
+        "correctAnswer": "ዝም በሉ",
+        "explain": "\"ዝም\" = silent, \"በሉ\" = say, do (all of you).",
+        "explainFr": "« ዝም » = silencieux, « በሉ » = dites, faites (vous tous)."
+      },
+      {
+        "id": "am-k3b5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"ገባኝ\" mean?",
+        "questionFr": "Que veut dire « ገባኝ » ?",
+        "correctAnswer": "I understand, I get it",
+        "options": [
+          "Question",
+          "I don't know",
+          "I understand, I get it",
+          "I don't understand"
+        ],
+        "correctAnswerFr": "J'ai compris",
+        "optionsFr": [
+          "Question",
+          "Je ne sais pas",
+          "J'ai compris",
+          "Je ne comprends pas"
+        ],
+        "explain": "\"ገባኝ\" = I understand, I get it.",
+        "explainFr": "« ገባኝ » = J'ai compris."
+      },
+      {
+        "id": "am-k3b5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"መጻፍ\" mean?",
+        "questionFr": "Que veut dire « መጻፍ » ?",
+        "correctAnswer": "To write",
+        "options": [
+          "Exercise book",
+          "To write",
+          "Letter, the alphabet",
+          "To read"
+        ],
+        "correctAnswerFr": "Écrire",
+        "optionsFr": [
+          "Cahier",
+          "Écrire",
+          "Lettre, l'alphabet",
+          "Lire"
+        ],
+        "explain": "\"መጻፍ\" = To write.",
+        "explainFr": "« መጻፍ » = Écrire."
+      },
+      {
+        "id": "am-k3b5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rest, break\" in Amharic?",
+        "questionFr": "Comment dit-on « Repos, récréation » en amharique ?",
+        "correctAnswer": "እረፍት",
+        "options": [
+          "ያውሱኝ",
+          "የለኝም",
+          "እረፍት",
+          "አዎ፣ አለኝ"
+        ],
+        "explain": "\"እረፍት\" = Rest, break.",
+        "explainFr": "« እረፍት » = Repos, récréation."
+      },
+      {
+        "id": "am-k3b5-q7",
+        "type": "type-answer",
+        "question": "Type \"To read\" in Amharic",
+        "questionFr": "Écris « Lire » en amharique",
+        "correctAnswer": "ማንበብ",
+        "explain": "\"ማንበብ\" = To read.",
+        "explainFr": "« ማንበብ » = Lire."
+      },
+      {
+        "id": "am-k3b5-q8",
+        "type": "multiple-choice",
+        "question": "The teacher says \"መጽሐፉን ያንብቡ።\" What must you do?",
+        "questionFr": "L'enseignant dit « መጽሐፉን ያንብቡ። » Que dois-tu faire ?",
+        "correctAnswer": "Read the book",
+        "options": [
+          "Read the book",
+          "Close the book",
+          "Write a letter",
+          "Go home"
+        ],
+        "correctAnswerFr": "Lire le livre",
+        "optionsFr": [
+          "Lire le livre",
+          "Fermer le livre",
+          "Écrire une lettre",
+          "Rentrer"
+        ],
+        "explain": "\"ያንብቡ\" = read (polite); \"መጽሐፉን\" = the book.",
+        "explainFr": "« ያንብቡ » = lisez ; « መጽሐፉን » = le livre."
+      },
+      {
+        "id": "am-k3b5-q9",
+        "type": "type-answer",
+        "question": "Tell the teacher you do not understand.",
+        "questionFr": "Dis à l'enseignant que tu ne comprends pas.",
+        "correctAnswer": "አልገባኝም"
+      },
+      {
+        "id": "am-k3b5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"To learn\" in Amharic?",
+        "questionFr": "Comment dit-on « Apprendre » en amharique ?",
+        "correctAnswer": "መማር",
+        "options": [
+          "ደብተር",
+          "ማንበብ",
+          "መማር",
+          "ፊደል"
+        ],
+        "explain": "\"መማር\" = To learn.",
+        "explainFr": "« መማር » = Apprendre."
+      },
+      {
+        "id": "am-k3b5-q11",
+        "type": "type-answer",
+        "question": "Type \"Do you have a pencil? (polite)\" in Amharic",
+        "questionFr": "Écris « Avez-vous un crayon ? » en amharique",
+        "correctAnswer": "እርሳስ አለዎት",
+        "explain": "\"አለዎት\" = you have (polite).",
+        "explainFr": "« አለዎት » = vous avez."
+      },
+      {
+        "id": "am-k3b5-q12",
+        "type": "type-answer",
+        "question": "Type \"Stand up (all of you)\" in Amharic",
+        "questionFr": "Écris « Levez-vous » en amharique",
+        "correctAnswer": "ተነሱ",
+        "explain": "\"ተነሱ\" = Stand up (all of you).",
+        "explainFr": "« ተነሱ » = Levez-vous."
+      },
+      {
+        "id": "am-k3b5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lend me (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Prêtez-moi » en amharique ?",
+        "correctAnswer": "ያውሱኝ",
+        "options": [
+          "እረፍት",
+          "አዎ፣ አለኝ",
+          "የለኝም",
+          "ያውሱኝ"
+        ],
+        "explain": "\"ያውሱኝ\" = Lend me (polite).",
+        "explainFr": "« ያውሱኝ » = Prêtez-moi."
+      },
+      {
+        "id": "am-k3b5-q14",
+        "type": "type-answer",
+        "question": "Type \"I don't understand\" in Amharic",
+        "questionFr": "Écris « Je ne comprends pas » en amharique",
+        "correctAnswer": "አልገባኝም",
+        "explain": "\"ገባኝ\" = it entered me: I understand. \"አልገባኝም\" = it did not enter me.",
+        "explainFr": "« ገባኝ » = c'est entré en moi : je comprends. « አልገባኝም » = ce n'est pas entré."
+      },
+      {
+        "id": "am-k3b5-q15",
+        "type": "multiple-choice",
+        "question": "The class is noisy. The teacher says \"ዝም በሉ!\" What does he want?",
+        "questionFr": "La classe est bruyante. L'enseignant dit « ዝም በሉ ! » Que veut-il ?",
+        "correctAnswer": "Silence",
+        "options": [
+          "Silence",
+          "Food",
+          "Music",
+          "A story"
+        ],
+        "correctAnswerFr": "Le silence",
+        "optionsFr": [
+          "Le silence",
+          "À manger",
+          "De la musique",
+          "Une histoire"
+        ]
+      },
+      {
+        "id": "am-k3b5-q16",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"የእረፍት ሰዓት ነው! ቦርሳዎን ይያዙ።\"",
+        "questionFr": "Fais ce que dit l'enseignant : « የእረፍት ሰዓት ነው! ቦርሳዎን ይያዙ። »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Break time: take your bag.",
+        "explainFr": "C'est la récréation : prends ton sac.",
+        "act": {
+          "scene": "school",
+          "line": "የእረፍት ሰዓት ነው! ቦርሳዎን ይያዙ።"
+        }
+      },
+      {
+        "id": "am-k3b5-q17",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"ተቀመጡ።\"",
+        "questionFr": "Fais ce que dit l'enseignant : « ተቀመጡ። »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Efface le tableau"
+        ],
+        "explain": "Sit down, everyone.",
+        "explainFr": "Asseyez-vous, tout le monde.",
+        "act": {
+          "scene": "school",
+          "line": "ተቀመጡ።",
+          "start": {
+            "seated": false
+          }
+        }
+      },
+      {
+        "id": "am-k3b5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"ተማሪዎች\" mean?",
+        "questionFr": "Que veut dire « ተማሪዎች » ?",
+        "correctAnswer": "Students",
+        "options": [
+          "Sit down (all of you)",
+          "Slowly (polite)",
+          "Students",
+          "Stand up (all of you)"
+        ],
+        "correctAnswerFr": "Élèves",
+        "optionsFr": [
+          "Asseyez-vous",
+          "Doucement",
+          "Élèves",
+          "Levez-vous"
+        ],
+        "explain": "\"-ዎች\" makes the plural: ተማሪ, ተማሪዎች.",
+        "explainFr": "« -ዎች » fait le pluriel : ተማሪ, ተማሪዎች."
+      },
+      {
+        "id": "am-k3b5-q19",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"መጽሐፍዎን ይክፈቱና ያንብቡ።\"",
+        "questionFr": "Fais ce que dit l'enseignant : « መጽሐፍዎን ይክፈቱና ያንብቡ። »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Open your book and read.",
+        "explainFr": "Ouvre ton livre et lis.",
+        "act": {
+          "scene": "school",
+          "line": "መጽሐፍዎን ይክፈቱና ያንብቡ።"
+        }
+      },
+      {
+        "id": "am-k3b5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"አዎ፣ አለኝ\" mean?",
+        "questionFr": "Que veut dire « አዎ፣ አለኝ » ?",
+        "correctAnswer": "Yes, I have (one)",
+        "options": [
+          "Rest, break",
+          "I don't have (one)",
+          "Yes, I have (one)",
+          "Do you have a pencil? (polite)"
+        ],
+        "correctAnswerFr": "Oui, j'en ai",
+        "optionsFr": [
+          "Repos, récréation",
+          "Je n'en ai pas",
+          "Oui, j'en ai",
+          "Avez-vous un crayon ?"
+        ],
+        "explain": "\"አዎ\" = yes, \"አለኝ\" = I have.",
+        "explainFr": "« አዎ » = oui, « አለኝ » = j'ai."
+      }
+    ]
+  },
+  {
+    "id": "am-k3b-6",
+    "stageId": "amharic-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A school day",
+    "titleFr": "Une journée d'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k3b6-q1",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"አዳምጡ! ተነሱ!\"",
+        "questionFr": "Fais ce que dit l'enseignant : « አዳምጡ! ተነሱ! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Listen: stand up!",
+        "explainFr": "Écoutez : levez-vous !",
+        "act": {
+          "scene": "school",
+          "line": "አዳምጡ! ተነሱ!"
+        }
+      },
+      {
+        "id": "am-k3b6-q2",
+        "type": "type-answer",
+        "question": "Type \"Listen (all of you)\" in Amharic",
+        "questionFr": "Écris « Écoutez » en amharique",
+        "correctAnswer": "አዳምጡ",
+        "explain": "To the whole class: \"አዳምጡ\". To one person, politely: \"ያዳምጡ\".",
+        "explainFr": "À toute la classe : « አዳምጡ ». À une personne, poliment : « ያዳምጡ »."
+      },
+      {
+        "id": "am-k3b6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lend me (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Prêtez-moi » en amharique ?",
+        "correctAnswer": "ያውሱኝ",
+        "options": [
+          "እረፍት",
+          "አዎ፣ አለኝ",
+          "የለኝም",
+          "ያውሱኝ"
+        ],
+        "explain": "\"ያውሱኝ\" = Lend me (polite).",
+        "explainFr": "« ያውሱኝ » = Prêtez-moi."
+      },
+      {
+        "id": "am-k3b6-q4",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"ተቀመጡ። መጽሐፍዎን ይክፈቱ።\"",
+        "questionFr": "Fais ce que dit l'enseignant : « ተቀመጡ። መጽሐፍዎን ይክፈቱ። »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Sit and open your book.",
+        "explainFr": "Asseyez-vous et ouvre ton livre.",
+        "act": {
+          "scene": "school",
+          "line": "ተቀመጡ። መጽሐፍዎን ይክፈቱ።"
+        }
+      },
+      {
+        "id": "am-k3b6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"I understand, I get it\" in Amharic?",
+        "questionFr": "Comment dit-on « J'ai compris » en amharique ?",
+        "correctAnswer": "ገባኝ",
+        "options": [
+          "አልገባኝም",
+          "እንደገና ይናገሩ",
+          "ገባኝ",
+          "ጥያቄ"
+        ],
+        "explain": "\"ገባኝ\" = I understand, I get it.",
+        "explainFr": "« ገባኝ » = J'ai compris."
+      },
+      {
+        "id": "am-k3b6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ጠረጴዛ\" mean?",
+        "questionFr": "Que veut dire « ጠረጴዛ » ?",
+        "correctAnswer": "Table, desk",
+        "options": [
+          "Lend me (polite)",
+          "Yes, I have (one)",
+          "Table, desk",
+          "I don't have (one)"
+        ],
+        "correctAnswerFr": "Table, bureau",
+        "optionsFr": [
+          "Prêtez-moi",
+          "Oui, j'en ai",
+          "Table, bureau",
+          "Je n'en ai pas"
+        ],
+        "explain": "\"ጠረጴዛ\" = Table, desk.",
+        "explainFr": "« ጠረጴዛ » = Table, bureau."
+      },
+      {
+        "id": "am-k3b6-q7",
+        "type": "multiple-choice",
+        "question": "Meron has no pencil. What does she ask you?",
+        "questionFr": "Meron n'a pas de crayon. Que te demande-t-elle ?",
+        "correctAnswer": "እርሳስ ያውሱኝ",
+        "options": [
+          "እርሳስ ያውሱኝ",
+          "ዝም በሉ",
+          "ጎበዝ",
+          "አላውቅም"
+        ]
+      },
+      {
+        "id": "am-k3b6-q8",
+        "type": "type-answer",
+        "question": "Type \"I know\" in Amharic",
+        "questionFr": "Écris « Je sais » en amharique",
+        "correctAnswer": "አውቃለሁ",
+        "explain": "\"አውቃለሁ\" = I know.",
+        "explainFr": "« አውቃለሁ » = Je sais."
+      },
+      {
+        "id": "am-k3b6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"ጥያቄ\" mean?",
+        "questionFr": "Que veut dire « ጥያቄ » ?",
+        "correctAnswer": "Question",
+        "options": [
+          "Question",
+          "I know",
+          "I don't know",
+          "I don't understand"
+        ],
+        "correctAnswerFr": "Question",
+        "optionsFr": [
+          "Question",
+          "Je sais",
+          "Je ne sais pas",
+          "Je ne comprends pas"
+        ],
+        "explain": "\"ጥያቄ\" = Question.",
+        "explainFr": "« ጥያቄ » = Question."
+      },
+      {
+        "id": "am-k3b6-q10",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"ስምዎን በሰሌዳው ላይ ይጻፉ።\"",
+        "questionFr": "Fais ce que dit l'enseignant : « ስምዎን በሰሌዳው ላይ ይጻፉ። »",
+        "correctAnswer": "Write your name on the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Wipe the board",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Écris ton nom au tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Efface le tableau",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Write your name on the board.",
+        "explainFr": "Écris ton nom au tableau.",
+        "act": {
+          "scene": "school",
+          "line": "ስምዎን በሰሌዳው ላይ ይጻፉ።",
+          "start": {
+            "board": "clean"
+          }
+        }
+      },
+      {
+        "id": "am-k3b6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Exercise book\" in Amharic?",
+        "questionFr": "Comment dit-on « Cahier » en amharique ?",
+        "correctAnswer": "ደብተር",
+        "options": [
+          "እርሳስ",
+          "ደብተር",
+          "መማር",
+          "ፊደል"
+        ],
+        "explain": "\"ደብተር\" = Exercise book.",
+        "explainFr": "« ደብተር » = Cahier."
+      },
+      {
+        "id": "am-k3b6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"አውቃለሁ\" mean?",
+        "questionFr": "Que veut dire « አውቃለሁ » ?",
+        "correctAnswer": "I know",
+        "options": [
+          "I know",
+          "I don't understand",
+          "Question",
+          "I understand, I get it"
+        ],
+        "correctAnswerFr": "Je sais",
+        "optionsFr": [
+          "Je sais",
+          "Je ne comprends pas",
+          "Question",
+          "J'ai compris"
+        ],
+        "explain": "\"አውቃለሁ\" = I know.",
+        "explainFr": "« አውቃለሁ » = Je sais."
+      },
+      {
+        "id": "am-k3b6-q13",
+        "type": "multiple-choice",
+        "question": "The teacher: \"ጎበዝ!\" You answer:",
+        "questionFr": "L'enseignant : « ጎበዝ ! » Tu réponds :",
+        "correctAnswer": "አመሰግናለሁ",
+        "options": [
+          "አመሰግናለሁ",
+          "ጎበዝ",
+          "ይቅርታ",
+          "የለኝም"
+        ]
+      },
+      {
+        "id": "am-k3b6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Be quiet (all of you)\" in Amharic?",
+        "questionFr": "Comment dit-on « Taisez-vous » en amharique ?",
+        "correctAnswer": "ዝም በሉ",
+        "options": [
+          "አዳምጡ",
+          "ተማሪዎች",
+          "ዝም በሉ",
+          "ተነሱ"
+        ],
+        "explain": "\"ዝም\" = silent, \"በሉ\" = say, do (all of you).",
+        "explainFr": "« ዝም » = silencieux, « በሉ » = dites, faites (vous tous)."
+      },
+      {
+        "id": "am-k3b6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"ገባኝ\" mean?",
+        "questionFr": "Que veut dire « ገባኝ » ?",
+        "correctAnswer": "I understand, I get it",
+        "options": [
+          "Question",
+          "I don't know",
+          "I understand, I get it",
+          "I don't understand"
+        ],
+        "correctAnswerFr": "J'ai compris",
+        "optionsFr": [
+          "Question",
+          "Je ne sais pas",
+          "J'ai compris",
+          "Je ne comprends pas"
+        ],
+        "explain": "\"ገባኝ\" = I understand, I get it.",
+        "explainFr": "« ገባኝ » = J'ai compris."
+      },
+      {
+        "id": "am-k3b6-q16",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"የእረፍት ሰዓት ነው! ቦርሳዎን ይያዙ።\"",
+        "questionFr": "Fais ce que dit l'enseignant : « የእረፍት ሰዓት ነው! ቦርሳዎን ይያዙ። »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Break time: take your bag.",
+        "explainFr": "La récré : prends ton sac.",
+        "act": {
+          "scene": "school",
+          "line": "የእረፍት ሰዓት ነው! ቦርሳዎን ይያዙ።"
+        }
+      },
+      {
+        "id": "am-k3b6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rest, break\" in Amharic?",
+        "questionFr": "Comment dit-on « Repos, récréation » en amharique ?",
+        "correctAnswer": "እረፍት",
+        "options": [
+          "ያውሱኝ",
+          "የለኝም",
+          "እረፍት",
+          "አዎ፣ አለኝ"
+        ],
+        "explain": "\"እረፍት\" = Rest, break.",
+        "explainFr": "« እረፍት » = Repos, récréation."
+      },
+      {
+        "id": "am-k3b6-q18",
+        "type": "multiple-choice",
+        "question": "The class is noisy. The teacher says \"ዝም በሉ!\" What does he want?",
+        "questionFr": "La classe est bruyante. L'enseignant dit « ዝም በሉ ! » Que veut-il ?",
+        "correctAnswer": "Silence",
+        "options": [
+          "Silence",
+          "Food",
+          "Music",
+          "A story"
+        ],
+        "correctAnswerFr": "Le silence",
+        "optionsFr": [
+          "Le silence",
+          "À manger",
+          "De la musique",
+          "Une histoire"
+        ]
+      },
+      {
+        "id": "am-k3b6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sit down (all of you)\" in Amharic?",
+        "questionFr": "Comment dit-on « Asseyez-vous » en amharique ?",
+        "correctAnswer": "ተቀመጡ",
+        "options": [
+          "ተቀመጡ",
+          "ተማሪዎች",
+          "ዝም በሉ",
+          "ተነሱ"
+        ],
+        "explain": "\"ተቀመጡ\" = Sit down (all of you).",
+        "explainFr": "« ተቀመጡ » = Asseyez-vous."
+      },
+      {
+        "id": "am-k3b6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"መጻፍ\" mean?",
+        "questionFr": "Que veut dire « መጻፍ » ?",
+        "correctAnswer": "To write",
+        "options": [
+          "Exercise book",
+          "To write",
+          "Letter, the alphabet",
+          "To read"
+        ],
+        "correctAnswerFr": "Écrire",
+        "optionsFr": [
+          "Cahier",
+          "Écrire",
+          "Lettre, l'alphabet",
+          "Lire"
+        ],
+        "explain": "\"መጻፍ\" = To write.",
+        "explainFr": "« መጻፍ » = Écrire."
+      }
+    ]
+  },
+  {
+    "id": "am-k3b-7",
+    "stageId": "amharic-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The classroom test",
+    "titleFr": "L'épreuve de la classe",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k3b7-q1",
+        "type": "multiple-choice",
+        "question": "The classroom test. The teacher asks a word you do not know. Best answer?",
+        "questionFr": "L'épreuve de la classe. L'enseignant demande un mot que tu ne connais pas. Meilleure réponse ?",
+        "correctAnswer": "አላውቅም፣ እንደገና ይናገሩ",
+        "options": [
+          "አላውቅም፣ እንደገና ይናገሩ",
+          "ጎበዝ",
+          "ዝም በሉ",
+          "መልካም ልደት"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "ይህ ቃል ምን ማለት ነው?"
+        }
+      },
+      {
+        "id": "am-k3b7-m1",
+        "type": "type-answer",
+        "question": "Tell the teacher you do not understand.",
+        "questionFr": "Dis à l'enseignant que tu ne comprends pas.",
+        "correctAnswer": "አልገባኝም"
+      },
+      {
+        "id": "am-k3b7-m2",
+        "type": "type-answer",
+        "question": "Type \"Be quiet (all of you)\" in Amharic",
+        "questionFr": "Écris « Taisez-vous » en amharique",
+        "correctAnswer": "ዝም በሉ",
+        "explain": "\"ዝም\" = silent, \"በሉ\" = say, do (all of you).",
+        "explainFr": "« ዝም » = silencieux, « በሉ » = dites, faites (vous tous)."
+      },
+      {
+        "id": "am-k3b7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"እርሳስ አለዎት?\" mean?",
+        "questionFr": "Que veut dire « እርሳስ አለዎት? » ?",
+        "correctAnswer": "Do you have a pencil? (polite)",
+        "options": [
+          "Do you have a pencil? (polite)",
+          "Yes, I have (one)",
+          "Table, desk",
+          "I don't have (one)"
+        ],
+        "correctAnswerFr": "Avez-vous un crayon ?",
+        "optionsFr": [
+          "Avez-vous un crayon ?",
+          "Oui, j'en ai",
+          "Table, bureau",
+          "Je n'en ai pas"
+        ],
+        "explain": "\"አለዎት\" = you have (polite).",
+        "explainFr": "« አለዎት » = vous avez."
+      },
+      {
+        "id": "am-k3b7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"ተነሱ\" mean?",
+        "questionFr": "Que veut dire « ተነሱ » ?",
+        "correctAnswer": "Stand up (all of you)",
+        "options": [
+          "Slowly (polite)",
+          "Be quiet (all of you)",
+          "Students",
+          "Stand up (all of you)"
+        ],
+        "correctAnswerFr": "Levez-vous",
+        "optionsFr": [
+          "Doucement",
+          "Taisez-vous",
+          "Élèves",
+          "Levez-vous"
+        ],
+        "explain": "\"ተነሱ\" = Stand up (all of you).",
+        "explainFr": "« ተነሱ » = Levez-vous."
+      },
+      {
+        "id": "am-k3b7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Slowly (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Doucement » en amharique ?",
+        "correctAnswer": "ቀስ ብለው",
+        "options": [
+          "ተቀመጡ",
+          "ዝም በሉ",
+          "ተነሱ",
+          "ቀስ ብለው"
+        ],
+        "explain": "\"ቀስ ብለው\" = Slowly (polite).",
+        "explainFr": "« ቀስ ብለው » = Doucement."
+      },
+      {
+        "id": "am-k3b7-m6",
+        "type": "multiple-choice",
+        "question": "You have no pencil. What do you answer?",
+        "questionFr": "Tu n'as pas de crayon. Que réponds-tu ?",
+        "correctAnswer": "የለኝም",
+        "options": [
+          "የለኝም",
+          "አዎ፣ አለኝ",
+          "አውቃለሁ",
+          "ጎበዝ"
+        ]
+      },
+      {
+        "id": "am-k3b7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Students\" in Amharic?",
+        "questionFr": "Comment dit-on « Élèves » en amharique ?",
+        "correctAnswer": "ተማሪዎች",
+        "options": [
+          "አዳምጡ",
+          "ተማሪዎች",
+          "ተቀመጡ",
+          "ተነሱ"
+        ],
+        "explain": "\"-ዎች\" makes the plural: ተማሪ, ተማሪዎች.",
+        "explainFr": "« -ዎች » fait le pluriel : ተማሪ, ተማሪዎች."
+      },
+      {
+        "id": "am-k3b7-m8",
+        "type": "multiple-choice",
+        "question": "The teacher asks a hard question. You have no idea. What do you say?",
+        "questionFr": "L'enseignant pose une question difficile. Tu n'en sais rien. Que dis-tu ?",
+        "correctAnswer": "አላውቅም",
+        "options": [
+          "አላውቅም",
+          "አውቃለሁ",
+          "ጎበዝ",
+          "አመሰግናለሁ"
+        ]
+      },
+      {
+        "id": "am-k3b7-m9",
+        "type": "type-answer",
+        "question": "Type \"To learn\" in Amharic",
+        "questionFr": "Écris « Apprendre » en amharique",
+        "correctAnswer": "መማር",
+        "explain": "\"መማር\" = To learn.",
+        "explainFr": "« መማር » = Apprendre."
+      },
+      {
+        "id": "am-k3b7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"የለኝም\" mean?",
+        "questionFr": "Que veut dire « የለኝም » ?",
+        "correctAnswer": "I don't have (one)",
+        "options": [
+          "I don't have (one)",
+          "Lend me (polite)",
+          "Rest, break",
+          "Yes, I have (one)"
+        ],
+        "correctAnswerFr": "Je n'en ai pas",
+        "optionsFr": [
+          "Je n'en ai pas",
+          "Prêtez-moi",
+          "Repos, récréation",
+          "Oui, j'en ai"
+        ],
+        "explain": "\"የለኝም\" = I don't have (one).",
+        "explainFr": "« የለኝም » = Je n'en ai pas."
+      },
+      {
+        "id": "am-k3b7-m11",
+        "type": "type-answer",
+        "question": "Type \"Do you have a pencil? (polite)\" in Amharic",
+        "questionFr": "Écris « Avez-vous un crayon ? » en amharique",
+        "correctAnswer": "እርሳስ አለዎት",
+        "explain": "\"አለዎት\" = you have (polite).",
+        "explainFr": "« አለዎት » = vous avez."
+      },
+      {
+        "id": "am-k3b7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"ጥያቄ\" mean?",
+        "questionFr": "Que veut dire « ጥያቄ » ?",
+        "correctAnswer": "Question",
+        "options": [
+          "Question",
+          "I know",
+          "I don't know",
+          "I don't understand"
+        ],
+        "correctAnswerFr": "Question",
+        "optionsFr": [
+          "Question",
+          "Je sais",
+          "Je ne sais pas",
+          "Je ne comprends pas"
+        ],
+        "explain": "\"ጥያቄ\" = Question.",
+        "explainFr": "« ጥያቄ » = Question."
+      },
+      {
+        "id": "am-k3b7-m13",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"አዳምጡ! ተነሱ!\"",
+        "questionFr": "Fais ce que dit l'enseignant : « አዳምጡ! ተነሱ! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Listen: stand up!",
+        "explainFr": "Écoutez : levez-vous !",
+        "act": {
+          "scene": "school",
+          "line": "አዳምጡ! ተነሱ!"
+        }
+      },
+      {
+        "id": "am-k3b7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Exercise book\" in Amharic?",
+        "questionFr": "Comment dit-on « Cahier » en amharique ?",
+        "correctAnswer": "ደብተር",
+        "options": [
+          "እርሳስ",
+          "ደብተር",
+          "መማር",
+          "ፊደል"
+        ],
+        "explain": "\"ደብተር\" = Exercise book.",
+        "explainFr": "« ደብተር » = Cahier."
+      },
+      {
+        "id": "am-k3b7-m15",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"ስምዎን በሰሌዳው ላይ ይጻፉ።\"",
+        "questionFr": "Fais ce que dit l'enseignant : « ስምዎን በሰሌዳው ላይ ይጻፉ። »",
+        "correctAnswer": "Write your name on the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Wipe the board",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Écris ton nom au tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Efface le tableau",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Write your name on the board.",
+        "explainFr": "Écris ton nom au tableau.",
+        "act": {
+          "scene": "school",
+          "line": "ስምዎን በሰሌዳው ላይ ይጻፉ።",
+          "start": {
+            "board": "clean"
+          }
+        }
+      },
+      {
+        "id": "am-k3b7-m16",
+        "type": "type-answer",
+        "question": "Type \"To write\" in Amharic",
+        "questionFr": "Écris « Écrire » en amharique",
+        "correctAnswer": "መጻፍ",
+        "explain": "\"መጻፍ\" = To write.",
+        "explainFr": "« መጻፍ » = Écrire."
+      },
+      {
+        "id": "am-k3b7-m17",
+        "type": "type-answer",
+        "question": "Type \"To read\" in Amharic",
+        "questionFr": "Écris « Lire » en amharique",
+        "correctAnswer": "ማንበብ",
+        "explain": "\"ማንበብ\" = To read.",
+        "explainFr": "« ማንበብ » = Lire."
+      },
+      {
+        "id": "am-k3b7-m18",
+        "type": "multiple-choice",
+        "question": "Now you know the answer. What do you say?",
+        "questionFr": "Maintenant tu connais la réponse. Que dis-tu ?",
+        "correctAnswer": "አውቃለሁ",
+        "options": [
+          "አውቃለሁ",
+          "አላውቅም",
+          "አልገባኝም",
+          "እንደገና ይናገሩ"
+        ]
+      },
+      {
+        "id": "am-k3b7-q20",
+        "type": "multiple-choice",
+        "question": "The teacher smiles: \"በደንብ ተማሩ!\" What does he say?",
+        "questionFr": "L'enseignant sourit : « በደንብ ተማሩ ! » Que dit-il ?",
+        "correctAnswer": "You learned well!",
+        "options": [
+          "You learned well!",
+          "You are late!",
+          "Go home!",
+          "Be quiet!"
+        ],
+        "correctAnswerFr": "Tu as bien appris !",
+        "optionsFr": [
+          "Tu as bien appris !",
+          "Tu es en retard !",
+          "Rentre !",
+          "Tais-toi !"
+        ],
+        "explain": "\"በደንብ\" = well, \"ተማሩ\" = you learned (polite).",
+        "explainFr": "« በደንብ » = bien, « ተማሩ » = vous avez appris.",
+        "talk": {
+          "who": "elder",
+          "line": "በደንብ ተማሩ!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "am-k3c-1",
+    "stageId": "amharic-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "አስራ አንድ: numbers 8-15",
+    "titleFr": "አስራ አንድ : les nombres 8-15",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k3c1-q1",
+        "type": "multiple-choice",
+        "question": "How is \"eleven\" made in Amharic?",
+        "questionFr": "Comment se forme « onze » en amharique ?",
+        "correctAnswer": "Ten and one",
+        "options": [
+          "Ten and one",
+          "Two fives",
+          "A new word",
+          "Twenty minus nine"
+        ],
+        "correctAnswerFr": "Dix et un",
+        "optionsFr": [
+          "Dix et un",
+          "Deux cinq",
+          "Un mot nouveau",
+          "Vingt moins neuf"
+        ]
+      },
+      {
+        "id": "am-k3c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"አስራ አንድ\" mean?",
+        "questionFr": "Que veut dire « አስራ አንድ » ?",
+        "correctAnswer": "Eleven",
+        "options": [
+          "Thirteen",
+          "Fifteen",
+          "Fourteen",
+          "Eleven"
+        ],
+        "correctAnswerFr": "Onze",
+        "optionsFr": [
+          "Treize",
+          "Quinze",
+          "Quatorze",
+          "Onze"
+        ],
+        "explain": "\"አስራ\" = ten-and: አስራ አንድ = ten and one.",
+        "explainFr": "« አስራ » = dix-et : አስራ አንድ = dix et un."
+      },
+      {
+        "id": "am-k3c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"አስራ ሁለት\" mean?",
+        "questionFr": "Que veut dire « አስራ ሁለት » ?",
+        "correctAnswer": "Twelve",
+        "options": [
+          "Fifteen",
+          "Fourteen",
+          "Nine",
+          "Twelve"
+        ],
+        "correctAnswerFr": "Douze",
+        "optionsFr": [
+          "Quinze",
+          "Quatorze",
+          "Neuf",
+          "Douze"
+        ],
+        "explain": "\"አስራ ሁለት\" = Twelve.",
+        "explainFr": "« አስራ ሁለት » = Douze."
+      },
+      {
+        "id": "am-k3c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"አስራ ሦስት\" mean?",
+        "questionFr": "Que veut dire « አስራ ሦስት » ?",
+        "correctAnswer": "Thirteen",
+        "options": [
+          "Eleven",
+          "Thirteen",
+          "Nine",
+          "Fifteen"
+        ],
+        "correctAnswerFr": "Treize",
+        "optionsFr": [
+          "Onze",
+          "Treize",
+          "Neuf",
+          "Quinze"
+        ],
+        "explain": "\"አስራ ሦስት\" = Thirteen.",
+        "explainFr": "« አስራ ሦስት » = Treize."
+      },
+      {
+        "id": "am-k3c1-q5",
+        "type": "multiple-choice",
+        "question": "Meron asks: \"ስምንት ሙዝ ይስጡኝ።\" Give the right number.",
+        "questionFr": "Meron demande : « ስምንት ሙዝ ይስጡኝ። » Donne le bon nombre.",
+        "correctAnswer": "8",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "\"ስምንት\" = eight.",
+        "explainFr": "« ስምንት » = huit.",
+        "act": {
+          "scene": "food",
+          "line": "ስምንት ሙዝ ይስጡኝ።",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "am-k3c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"አስራ አራት\" mean?",
+        "questionFr": "Que veut dire « አስራ አራት » ?",
+        "correctAnswer": "Fourteen",
+        "options": [
+          "Fifteen",
+          "Twelve",
+          "Fourteen",
+          "Eight"
+        ],
+        "correctAnswerFr": "Quatorze",
+        "optionsFr": [
+          "Quinze",
+          "Douze",
+          "Quatorze",
+          "Huit"
+        ],
+        "explain": "\"አስራ አራት\" = Fourteen.",
+        "explainFr": "« አስራ አራት » = Quatorze."
+      },
+      {
+        "id": "am-k3c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"አስራ አምስት\" mean?",
+        "questionFr": "Que veut dire « አስራ አምስት » ?",
+        "correctAnswer": "Fifteen",
+        "options": [
+          "Eight",
+          "Fifteen",
+          "Thirteen",
+          "Nine"
+        ],
+        "correctAnswerFr": "Quinze",
+        "optionsFr": [
+          "Huit",
+          "Quinze",
+          "Treize",
+          "Neuf"
+        ],
+        "explain": "\"አስራ አምስት\" = Fifteen.",
+        "explainFr": "« አስራ አምስት » = Quinze."
+      },
+      {
+        "id": "am-k3c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ስምንት\" mean?",
+        "questionFr": "Que veut dire « ስምንት » ?",
+        "correctAnswer": "Eight",
+        "options": [
+          "Twelve",
+          "Eight",
+          "Fourteen",
+          "Eleven"
+        ],
+        "correctAnswerFr": "Huit",
+        "optionsFr": [
+          "Douze",
+          "Huit",
+          "Quatorze",
+          "Onze"
+        ],
+        "explain": "\"ስምንት\" = Eight.",
+        "explainFr": "« ስምንት » = Huit."
+      },
+      {
+        "id": "am-k3c1-q9",
+        "type": "multiple-choice",
+        "question": "Gash Tesfaye asks: \"ዘጠኝ ሙዝ።\" Give the right number.",
+        "questionFr": "Gash Tesfaye demande : « ዘጠኝ ሙዝ። » Donne le bon nombre.",
+        "correctAnswer": "9",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "\"ዘጠኝ\" = nine.",
+        "explainFr": "« ዘጠኝ » = neuf.",
+        "act": {
+          "scene": "food",
+          "line": "ዘጠኝ ሙዝ።",
+          "npc": "elder",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "am-k3c1-q10",
+        "type": "multiple-choice",
+        "question": "What does \"ዘጠኝ\" mean?",
+        "questionFr": "Que veut dire « ዘጠኝ » ?",
+        "correctAnswer": "Nine",
+        "options": [
+          "Eight",
+          "Nine",
+          "Twelve",
+          "Fourteen"
+        ],
+        "correctAnswerFr": "Neuf",
+        "optionsFr": [
+          "Huit",
+          "Neuf",
+          "Douze",
+          "Quatorze"
+        ],
+        "explain": "\"ዘጠኝ\" = Nine.",
+        "explainFr": "« ዘጠኝ » = Neuf."
+      },
+      {
+        "id": "am-k3c1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thirteen\" in Amharic?",
+        "questionFr": "Comment dit-on « Treize » en amharique ?",
+        "correctAnswer": "አስራ ሦስት",
+        "options": [
+          "አስራ ሁለት",
+          "አስራ አንድ",
+          "አስራ ሦስት",
+          "አስራ አራት"
+        ],
+        "explain": "\"አስራ ሦስት\" = Thirteen.",
+        "explainFr": "« አስራ ሦስት » = Treize."
+      },
+      {
+        "id": "am-k3c1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nine\" in Amharic?",
+        "questionFr": "Comment dit-on « Neuf » en amharique ?",
+        "correctAnswer": "ዘጠኝ",
+        "options": [
+          "አስራ ሁለት",
+          "ዘጠኝ",
+          "አስራ አራት",
+          "አስራ አንድ"
+        ],
+        "explain": "\"ዘጠኝ\" = Nine.",
+        "explainFr": "« ዘጠኝ » = Neuf."
+      },
+      {
+        "id": "am-k3c1-q13",
+        "type": "multiple-choice",
+        "question": "What is \"አስራ ሁለት\"?",
+        "questionFr": "Que vaut « አስራ ሁለት » ?",
+        "correctAnswer": "12",
+        "options": [
+          "12",
+          "2",
+          "20",
+          "11"
+        ]
+      },
+      {
+        "id": "am-k3c1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fourteen\" in Amharic?",
+        "questionFr": "Comment dit-on « Quatorze » en amharique ?",
+        "correctAnswer": "አስራ አራት",
+        "options": [
+          "ስምንት",
+          "አስራ አንድ",
+          "አስራ አራት",
+          "ዘጠኝ"
+        ],
+        "explain": "\"አስራ አራት\" = Fourteen.",
+        "explainFr": "« አስራ አራት » = Quatorze."
+      },
+      {
+        "id": "am-k3c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eight\" in Amharic?",
+        "questionFr": "Comment dit-on « Huit » en amharique ?",
+        "correctAnswer": "ስምንት",
+        "options": [
+          "አስራ አንድ",
+          "አስራ አራት",
+          "ስምንት",
+          "ዘጠኝ"
+        ],
+        "explain": "\"ስምንት\" = Eight.",
+        "explainFr": "« ስምንት » = Huit."
+      },
+      {
+        "id": "am-k3c1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eleven\" in Amharic?",
+        "questionFr": "Comment dit-on « Onze » en amharique ?",
+        "correctAnswer": "አስራ አንድ",
+        "options": [
+          "አስራ አራት",
+          "ስምንት",
+          "አስራ አንድ",
+          "አስራ ሁለት"
+        ],
+        "explain": "\"አስራ\" = ten-and: አስራ አንድ = ten and one.",
+        "explainFr": "« አስራ » = dix-et : አስራ አንድ = dix et un."
+      },
+      {
+        "id": "am-k3c1-q17",
+        "type": "multiple-choice",
+        "question": "Meron asks: \"አስር ሳህን ያምጡ።\" Give the right number.",
+        "questionFr": "Meron demande : « አስር ሳህን ያምጡ። » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Ten plates: a big family!",
+        "explainFr": "Dix assiettes : une grande famille !",
+        "act": {
+          "scene": "kitchen",
+          "line": "አስር ሳህን ያምጡ።",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "am-k3c1-q18",
+        "type": "type-answer",
+        "question": "Type \"Eleven\" in Amharic",
+        "questionFr": "Écris « Onze » en amharique",
+        "correctAnswer": "አስራ አንድ",
+        "explain": "\"አስራ\" = ten-and: አስራ አንድ = ten and one.",
+        "explainFr": "« አስራ » = dix-et : አስራ አንድ = dix et un."
+      },
+      {
+        "id": "am-k3c1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fifteen\" in Amharic?",
+        "questionFr": "Comment dit-on « Quinze » en amharique ?",
+        "correctAnswer": "አስራ አምስት",
+        "options": [
+          "አስራ ሦስት",
+          "አስራ ሁለት",
+          "አስራ አምስት",
+          "አስራ አንድ"
+        ],
+        "explain": "\"አስራ አምስት\" = Fifteen.",
+        "explainFr": "« አስራ አምስት » = Quinze."
+      },
+      {
+        "id": "am-k3c1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twelve\" in Amharic?",
+        "questionFr": "Comment dit-on « Douze » en amharique ?",
+        "correctAnswer": "አስራ ሁለት",
+        "options": [
+          "ስምንት",
+          "አስራ ሦስት",
+          "አስራ ሁለት",
+          "አስራ አንድ"
+        ],
+        "explain": "\"አስራ ሁለት\" = Twelve.",
+        "explainFr": "« አስራ ሁለት » = Douze."
+      }
+    ]
+  },
+  {
+    "id": "am-k3c-2",
+    "stageId": "amharic-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "ሃያ: numbers to twenty",
+    "titleFr": "ሃያ : les nombres jusqu'à vingt",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k3c2-q1",
+        "type": "multiple-choice",
+        "question": "What does \"አስራ ስድስት\" mean?",
+        "questionFr": "Que veut dire « አስራ ስድስት » ?",
+        "correctAnswer": "Sixteen",
+        "options": [
+          "Sixteen",
+          "Eighteen",
+          "Nineteen",
+          "Number"
+        ],
+        "correctAnswerFr": "Seize",
+        "optionsFr": [
+          "Seize",
+          "Dix-huit",
+          "Dix-neuf",
+          "Nombre"
+        ],
+        "explain": "\"አስራ ስድስት\" = Sixteen.",
+        "explainFr": "« አስራ ስድስት » = Seize."
+      },
+      {
+        "id": "am-k3c2-q2",
+        "type": "multiple-choice",
+        "question": "Which number is \"ሃያ\"?",
+        "questionFr": "Quel nombre est « ሃያ » ?",
+        "correctAnswer": "20",
+        "options": [
+          "20",
+          "12",
+          "2",
+          "10"
+        ]
+      },
+      {
+        "id": "am-k3c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"አስራ ሰባት\" mean?",
+        "questionFr": "Que veut dire « አስራ ሰባት » ?",
+        "correctAnswer": "Seventeen",
+        "options": [
+          "Sixteen",
+          "Twenty",
+          "Nineteen",
+          "Seventeen"
+        ],
+        "correctAnswerFr": "Dix-sept",
+        "optionsFr": [
+          "Seize",
+          "Vingt",
+          "Dix-neuf",
+          "Dix-sept"
+        ],
+        "explain": "\"አስራ ሰባት\" = Seventeen.",
+        "explainFr": "« አስራ ሰባት » = Dix-sept."
+      },
+      {
+        "id": "am-k3c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"አስራ ስምንት\" mean?",
+        "questionFr": "Que veut dire « አስራ ስምንት » ?",
+        "correctAnswer": "Eighteen",
+        "options": [
+          "Number",
+          "Twenty",
+          "Eighteen",
+          "We, us"
+        ],
+        "correctAnswerFr": "Dix-huit",
+        "optionsFr": [
+          "Nombre",
+          "Vingt",
+          "Dix-huit",
+          "Nous"
+        ],
+        "explain": "\"አስራ ስምንት\" = Eighteen.",
+        "explainFr": "« አስራ ስምንት » = Dix-huit."
+      },
+      {
+        "id": "am-k3c2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"አስራ ዘጠኝ\" mean?",
+        "questionFr": "Que veut dire « አስራ ዘጠኝ » ?",
+        "correctAnswer": "Nineteen",
+        "options": [
+          "Seventeen",
+          "Twenty",
+          "Number",
+          "Nineteen"
+        ],
+        "correctAnswerFr": "Dix-neuf",
+        "optionsFr": [
+          "Dix-sept",
+          "Vingt",
+          "Nombre",
+          "Dix-neuf"
+        ],
+        "explain": "\"አስራ ዘጠኝ\" = Nineteen.",
+        "explainFr": "« አስራ ዘጠኝ » = Dix-neuf."
+      },
+      {
+        "id": "am-k3c2-q6",
+        "type": "multiple-choice",
+        "question": "Count on: አስራ አምስት, አስራ ስድስት, ...?",
+        "questionFr": "Continue : አስራ አምስት, አስራ ስድስት, ... ?",
+        "correctAnswer": "አስራ ሰባት",
+        "options": [
+          "አስራ ሰባት",
+          "አስራ አራት",
+          "ሃያ",
+          "አስራ አንድ"
+        ]
+      },
+      {
+        "id": "am-k3c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ሃያ\" mean?",
+        "questionFr": "Que veut dire « ሃያ » ?",
+        "correctAnswer": "Twenty",
+        "options": [
+          "Seventeen",
+          "Nineteen",
+          "We, us",
+          "Twenty"
+        ],
+        "correctAnswerFr": "Vingt",
+        "optionsFr": [
+          "Dix-sept",
+          "Dix-neuf",
+          "Nous",
+          "Vingt"
+        ],
+        "explain": "\"ሃያ\" = Twenty.",
+        "explainFr": "« ሃያ » = Vingt."
+      },
+      {
+        "id": "am-k3c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"እኛ\" mean?",
+        "questionFr": "Que veut dire « እኛ » ?",
+        "correctAnswer": "We, us",
+        "options": [
+          "Number",
+          "Nineteen",
+          "Eighteen",
+          "We, us"
+        ],
+        "correctAnswerFr": "Nous",
+        "optionsFr": [
+          "Nombre",
+          "Dix-neuf",
+          "Dix-huit",
+          "Nous"
+        ],
+        "explain": "\"እኛ\" = We, us.",
+        "explainFr": "« እኛ » = Nous."
+      },
+      {
+        "id": "am-k3c2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"ቁጥር\" mean?",
+        "questionFr": "Que veut dire « ቁጥር » ?",
+        "correctAnswer": "Number",
+        "options": [
+          "We, us",
+          "Nineteen",
+          "Number",
+          "Eighteen"
+        ],
+        "correctAnswerFr": "Nombre",
+        "optionsFr": [
+          "Nous",
+          "Dix-neuf",
+          "Nombre",
+          "Dix-huit"
+        ],
+        "explain": "\"ቁጥር\" = Number.",
+        "explainFr": "« ቁጥር » = Nombre."
+      },
+      {
+        "id": "am-k3c2-q10",
+        "type": "multiple-choice",
+        "question": "Meron has 19 oranges. How does she say 19?",
+        "questionFr": "Meron a 19 oranges. Comment dit-elle 19 ?",
+        "correctAnswer": "አስራ ዘጠኝ",
+        "options": [
+          "አስራ ዘጠኝ",
+          "አስራ ስምንት",
+          "ዘጠኝ",
+          "ሃያ"
+        ]
+      },
+      {
+        "id": "am-k3c2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eighteen\" in Amharic?",
+        "questionFr": "Comment dit-on « Dix-huit » en amharique ?",
+        "correctAnswer": "አስራ ስምንት",
+        "options": [
+          "አስራ ስምንት",
+          "ቁጥር",
+          "አስራ ስድስት",
+          "አስራ ሰባት"
+        ],
+        "explain": "\"አስራ ስምንት\" = Eighteen.",
+        "explainFr": "« አስራ ስምንት » = Dix-huit."
+      },
+      {
+        "id": "am-k3c2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"We, us\" in Amharic?",
+        "questionFr": "Comment dit-on « Nous » en amharique ?",
+        "correctAnswer": "እኛ",
+        "options": [
+          "ቁጥር",
+          "ሃያ",
+          "እኛ",
+          "አስራ ዘጠኝ"
+        ],
+        "explain": "\"እኛ\" = We, us.",
+        "explainFr": "« እኛ » = Nous."
+      },
+      {
+        "id": "am-k3c2-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sixteen\" in Amharic?",
+        "questionFr": "Comment dit-on « Seize » en amharique ?",
+        "correctAnswer": "አስራ ስድስት",
+        "options": [
+          "ሃያ",
+          "አስራ ስድስት",
+          "አስራ ሰባት",
+          "እኛ"
+        ],
+        "explain": "\"አስራ ስድስት\" = Sixteen.",
+        "explainFr": "« አስራ ስድስት » = Seize."
+      },
+      {
+        "id": "am-k3c2-q14",
+        "type": "multiple-choice",
+        "question": "At the stall, Dawit pays \"ሃያ ብር\". How much is that?",
+        "questionFr": "À l'étal, Dawit paie « ሃያ ብር ». C'est combien ?",
+        "correctAnswer": "20 birr",
+        "options": [
+          "20 birr",
+          "12 birr",
+          "2 birr",
+          "200 birr"
+        ],
+        "explain": "\"ብር\" = birr, the Ethiopian money; the number comes first: ሃያ ብር.",
+        "explainFr": "« ብር » = le birr, la monnaie éthiopienne ; le nombre vient d'abord : ሃያ ብር."
+      },
+      {
+        "id": "am-k3c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Seventeen\" in Amharic?",
+        "questionFr": "Comment dit-on « Dix-sept » en amharique ?",
+        "correctAnswer": "አስራ ሰባት",
+        "options": [
+          "አስራ ሰባት",
+          "አስራ ዘጠኝ",
+          "እኛ",
+          "ሃያ"
+        ],
+        "explain": "\"አስራ ሰባት\" = Seventeen.",
+        "explainFr": "« አስራ ሰባት » = Dix-sept."
+      },
+      {
+        "id": "am-k3c2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twenty\" in Amharic?",
+        "questionFr": "Comment dit-on « Vingt » en amharique ?",
+        "correctAnswer": "ሃያ",
+        "options": [
+          "ሃያ",
+          "አስራ ስምንት",
+          "አስራ ስድስት",
+          "አስራ ዘጠኝ"
+        ],
+        "explain": "\"ሃያ\" = Twenty.",
+        "explainFr": "« ሃያ » = Vingt."
+      },
+      {
+        "id": "am-k3c2-q17",
+        "type": "type-answer",
+        "question": "Type \"Sixteen\" in Amharic",
+        "questionFr": "Écris « Seize » en amharique",
+        "correctAnswer": "አስራ ስድስት",
+        "explain": "\"አስራ ስድስት\" = Sixteen.",
+        "explainFr": "« አስራ ስድስት » = Seize."
+      },
+      {
+        "id": "am-k3c2-q18",
+        "type": "multiple-choice",
+        "question": "\"እኛ ሃያ ነን።\" How many are you?",
+        "questionFr": "« እኛ ሃያ ነን። » Combien êtes-vous ?",
+        "correctAnswer": "20",
+        "options": [
+          "20",
+          "12",
+          "10",
+          "2"
+        ],
+        "explain": "\"እኛ\" = we, \"… ነን\" = we are ….",
+        "explainFr": "« እኛ » = nous, « … ነን » = nous sommes …."
+      },
+      {
+        "id": "am-k3c2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Number\" in Amharic?",
+        "questionFr": "Comment dit-on « Nombre » en amharique ?",
+        "correctAnswer": "ቁጥር",
+        "options": [
+          "ቁጥር",
+          "አስራ ስድስት",
+          "አስራ ስምንት",
+          "ሃያ"
+        ],
+        "explain": "\"ቁጥር\" = Number.",
+        "explainFr": "« ቁጥር » = Nombre."
+      },
+      {
+        "id": "am-k3c2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nineteen\" in Amharic?",
+        "questionFr": "Comment dit-on « Dix-neuf » en amharique ?",
+        "correctAnswer": "አስራ ዘጠኝ",
+        "options": [
+          "ቁጥር",
+          "ሃያ",
+          "አስራ ዘጠኝ",
+          "አስራ ሰባት"
+        ],
+        "explain": "\"አስራ ዘጠኝ\" = Nineteen.",
+        "explainFr": "« አስራ ዘጠኝ » = Dix-neuf."
+      }
+    ]
+  },
+  {
+    "id": "am-k3c-3",
+    "stageId": "amharic-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "ዕድሜዎ ስንት ነው? How old are you?",
+    "titleFr": "ዕድሜዎ ስንት ነው ? Quel âge avez-vous ?",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k3c3-q1",
+        "type": "multiple-choice",
+        "question": "Dawit: \"ዕድሜዎ ስንት ነው?\" What does he ask?",
+        "questionFr": "Dawit : « ዕድሜዎ ስንት ነው ? » Que demande-t-il ?",
+        "correctAnswer": "How old are you?",
+        "options": [
+          "How old are you?",
+          "What is your name?",
+          "Where do you live?",
+          "How much is it?"
+        ],
+        "correctAnswerFr": "Quel âge as-tu ?",
+        "optionsFr": [
+          "Quel âge as-tu ?",
+          "Comment tu t'appelles ?",
+          "Où habites-tu ?",
+          "Combien ça coûte ?"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "ዕድሜዎ ስንት ነው?",
+          "reply": "ዕድሜዬ አስራ ሁለት ነው!"
+        }
+      },
+      {
+        "id": "am-k3c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"ዕድሜዎ ስንት ነው?\" mean?",
+        "questionFr": "Que veut dire « ዕድሜዎ ስንት ነው? » ?",
+        "correctAnswer": "How old are you? (polite)",
+        "options": [
+          "How old are you? (polite)",
+          "Older (brother, sister)",
+          "I am … years old",
+          "Small, young"
+        ],
+        "correctAnswerFr": "Quel âge avez-vous ?",
+        "optionsFr": [
+          "Quel âge avez-vous ?",
+          "Aîné",
+          "J'ai … ans",
+          "Petit"
+        ],
+        "explain": "\"ዕድሜ\" = age, \"-ዎ\" = your (polite), \"ስንት ነው\" = how much is it.",
+        "explainFr": "« ዕድሜ » = âge, « -ዎ » = votre, « ስንት ነው » = c'est combien."
+      },
+      {
+        "id": "am-k3c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ዕድሜዬ … ነው\" mean?",
+        "questionFr": "Que veut dire « ዕድሜዬ … ነው » ?",
+        "correctAnswer": "I am … years old",
+        "options": [
+          "Year",
+          "Older (brother, sister)",
+          "Small, young",
+          "I am … years old"
+        ],
+        "correctAnswerFr": "J'ai … ans",
+        "optionsFr": [
+          "Année",
+          "Aîné",
+          "Petit",
+          "J'ai … ans"
+        ],
+        "explain": "\"ዕድሜዬ አስር ነው\" = my age is ten.",
+        "explainFr": "« ዕድሜዬ አስር ነው » = mon âge est dix."
+      },
+      {
+        "id": "am-k3c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"ዓመት\" mean?",
+        "questionFr": "Que veut dire « ዓመት » ?",
+        "correctAnswer": "Year",
+        "options": [
+          "Year",
+          "Younger (brother, sister)",
+          "How old are you? (polite)",
+          "I am … years old"
+        ],
+        "correctAnswerFr": "Année",
+        "optionsFr": [
+          "Année",
+          "Cadet",
+          "Quel âge avez-vous ?",
+          "J'ai … ans"
+        ],
+        "explain": "\"ዓመት\" = Year.",
+        "explainFr": "« ዓመት » = Année."
+      },
+      {
+        "id": "am-k3c3-q5",
+        "type": "multiple-choice",
+        "question": "Dawit: \"ዕድሜዬ አስራ ሁለት ነው።\" How old is he?",
+        "questionFr": "Dawit : « ዕድሜዬ አስራ ሁለት ነው። » Quel âge a-t-il ?",
+        "correctAnswer": "12",
+        "options": [
+          "12",
+          "2",
+          "20",
+          "11"
+        ]
+      },
+      {
+        "id": "am-k3c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ታላቅ\" mean?",
+        "questionFr": "Que veut dire « ታላቅ » ?",
+        "correctAnswer": "Older (brother, sister)",
+        "options": [
+          "How old are you? (polite)",
+          "Older (brother, sister)",
+          "Younger (brother, sister)",
+          "I am … years old"
+        ],
+        "correctAnswerFr": "Aîné",
+        "optionsFr": [
+          "Quel âge avez-vous ?",
+          "Aîné",
+          "Cadet",
+          "J'ai … ans"
+        ],
+        "explain": "\"ታላቅ እህቴ\" = my older sister.",
+        "explainFr": "« ታላቅ እህቴ » = ma grande sœur."
+      },
+      {
+        "id": "am-k3c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ታናሽ\" mean?",
+        "questionFr": "Que veut dire « ታናሽ » ?",
+        "correctAnswer": "Younger (brother, sister)",
+        "options": [
+          "Younger (brother, sister)",
+          "Small, young",
+          "Older (brother, sister)",
+          "Year"
+        ],
+        "correctAnswerFr": "Cadet",
+        "optionsFr": [
+          "Cadet",
+          "Petit",
+          "Aîné",
+          "Année"
+        ],
+        "explain": "\"ታናሽ\" = Younger (brother, sister).",
+        "explainFr": "« ታናሽ » = Cadet."
+      },
+      {
+        "id": "am-k3c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ትንሽ\" mean?",
+        "questionFr": "Que veut dire « ትንሽ » ?",
+        "correctAnswer": "Small, young",
+        "options": [
+          "Small, young",
+          "I am … years old",
+          "Year",
+          "Younger (brother, sister)"
+        ],
+        "correctAnswerFr": "Petit",
+        "optionsFr": [
+          "Petit",
+          "J'ai … ans",
+          "Année",
+          "Cadet"
+        ],
+        "explain": "\"ትንሽ\" = Small, young.",
+        "explainFr": "« ትንሽ » = Petit."
+      },
+      {
+        "id": "am-k3c3-q9",
+        "type": "type-answer",
+        "question": "Say you are ten years old.",
+        "questionFr": "Dis que tu as dix ans.",
+        "correctAnswer": "ዕድሜዬ አስር ነው"
+      },
+      {
+        "id": "am-k3c3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Year\" in Amharic?",
+        "questionFr": "Comment dit-on « Année » en amharique ?",
+        "correctAnswer": "ዓመት",
+        "options": [
+          "ዓመት",
+          "ታላቅ",
+          "ትንሽ",
+          "ዕድሜዬ … ነው"
+        ],
+        "explain": "\"ዓመት\" = Year.",
+        "explainFr": "« ዓመት » = Année."
+      },
+      {
+        "id": "am-k3c3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am … years old\" in Amharic?",
+        "questionFr": "Comment dit-on « J'ai … ans » en amharique ?",
+        "correctAnswer": "ዕድሜዬ … ነው",
+        "options": [
+          "ታላቅ",
+          "ዕድሜዎ ስንት ነው?",
+          "ትንሽ",
+          "ዕድሜዬ … ነው"
+        ],
+        "explain": "\"ዕድሜዬ አስር ነው\" = my age is ten.",
+        "explainFr": "« ዕድሜዬ አስር ነው » = mon âge est dix."
+      },
+      {
+        "id": "am-k3c3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Small, young\" in Amharic?",
+        "questionFr": "Comment dit-on « Petit » en amharique ?",
+        "correctAnswer": "ትንሽ",
+        "options": [
+          "ዓመት",
+          "ዕድሜዎ ስንት ነው?",
+          "ዕድሜዬ … ነው",
+          "ትንሽ"
+        ],
+        "explain": "\"ትንሽ\" = Small, young.",
+        "explainFr": "« ትንሽ » = Petit."
+      },
+      {
+        "id": "am-k3c3-q13",
+        "type": "multiple-choice",
+        "question": "Meron is 14, Dawit 12. What is Meron to Dawit?",
+        "questionFr": "Meron a 14 ans, Dawit 12. Que représente Meron pour Dawit ?",
+        "correctAnswer": "ታላቅ እህቱ",
+        "options": [
+          "ታላቅ እህቱ",
+          "ታናሽ እህቱ",
+          "መምህሩ",
+          "ጎረቤቱ"
+        ],
+        "explain": "\"ታላቅ እህቱ\" = his older sister; Dawit is her \"ታናሽ ወንድም\", her younger brother.",
+        "explainFr": "« ታላቅ እህቱ » = sa grande sœur ; Dawit est son « ታናሽ ወንድም », son petit frère."
+      },
+      {
+        "id": "am-k3c3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Older (brother, sister)\" in Amharic?",
+        "questionFr": "Comment dit-on « Aîné » en amharique ?",
+        "correctAnswer": "ታላቅ",
+        "options": [
+          "ዕድሜዬ … ነው",
+          "ዓመት",
+          "ታላቅ",
+          "ዕድሜዎ ስንት ነው?"
+        ],
+        "explain": "\"ታላቅ እህቴ\" = my older sister.",
+        "explainFr": "« ታላቅ እህቴ » = ma grande sœur."
+      },
+      {
+        "id": "am-k3c3-q15",
+        "type": "type-answer",
+        "question": "Type \"Year\" in Amharic",
+        "questionFr": "Écris « Année » en amharique",
+        "correctAnswer": "ዓመት",
+        "explain": "\"ዓመት\" = Year.",
+        "explainFr": "« ዓመት » = Année."
+      },
+      {
+        "id": "am-k3c3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Younger (brother, sister)\" in Amharic?",
+        "questionFr": "Comment dit-on « Cadet » en amharique ?",
+        "correctAnswer": "ታናሽ",
+        "options": [
+          "ትንሽ",
+          "ዕድሜዎ ስንት ነው?",
+          "ታናሽ",
+          "ዓመት"
+        ],
+        "explain": "\"ታናሽ\" = Younger (brother, sister).",
+        "explainFr": "« ታናሽ » = Cadet."
+      },
+      {
+        "id": "am-k3c3-q17",
+        "type": "multiple-choice",
+        "question": "Gash Tesfaye: \"ዕድሜዬ ስልሳ ነው።\" Is he young?",
+        "questionFr": "Gash Tesfaye : « ዕድሜዬ ስልሳ ነው። » Est-il jeune ?",
+        "correctAnswer": "No, he is 60",
+        "options": [
+          "No, he is 60",
+          "Yes, he is 6",
+          "Yes, he is 16",
+          "No, he is 20"
+        ],
+        "correctAnswerFr": "Non, il a 60 ans",
+        "optionsFr": [
+          "Non, il a 60 ans",
+          "Oui, il a 6 ans",
+          "Oui, il a 16 ans",
+          "Non, il a 20 ans"
+        ],
+        "explain": "\"ስልሳ\" = sixty.",
+        "explainFr": "« ስልሳ » = soixante."
+      },
+      {
+        "id": "am-k3c3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"How old are you? (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Quel âge avez-vous ? » en amharique ?",
+        "correctAnswer": "ዕድሜዎ ስንት ነው?",
+        "options": [
+          "ትንሽ",
+          "ዓመት",
+          "ዕድሜዎ ስንት ነው?",
+          "ታላቅ"
+        ],
+        "explain": "\"ዕድሜ\" = age, \"-ዎ\" = your (polite), \"ስንት ነው\" = how much is it.",
+        "explainFr": "« ዕድሜ » = âge, « -ዎ » = votre, « ስንት ነው » = c'est combien."
+      },
+      {
+        "id": "am-k3c3-q19",
+        "type": "type-answer",
+        "question": "Type \"I am … years old\" in Amharic",
+        "questionFr": "Écris « J'ai … ans » en amharique",
+        "correctAnswer": "ዕድሜዬ … ነው",
+        "explain": "\"ዕድሜዬ አስር ነው\" = my age is ten.",
+        "explainFr": "« ዕድሜዬ አስር ነው » = mon âge est dix."
+      },
+      {
+        "id": "am-k3c3-q20",
+        "type": "type-answer",
+        "question": "Type \"How old are you? (polite)\" in Amharic",
+        "questionFr": "Écris « Quel âge avez-vous ? » en amharique",
+        "correctAnswer": "ዕድሜዎ ስንት ነው",
+        "explain": "\"ዕድሜ\" = age, \"-ዎ\" = your (polite), \"ስንት ነው\" = how much is it.",
+        "explainFr": "« ዕድሜ » = âge, « -ዎ » = votre, « ስንት ነው » = c'est combien."
+      }
+    ]
+  },
+  {
+    "id": "am-k3c-4",
+    "stageId": "amharic-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "መልካም ልደት: birthdays",
+    "titleFr": "መልካም ልደት : les anniversaires",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k3c4-q1",
+        "type": "multiple-choice",
+        "question": "Meron: \"ዛሬ ልደቴ ነው!\" What do you say?",
+        "questionFr": "Meron : « ዛሬ ልደቴ ነው ! » Que dis-tu ?",
+        "correctAnswer": "መልካም ልደት!",
+        "options": [
+          "መልካም ልደት!",
+          "ደህና እደሩ!",
+          "ይቅርታ!",
+          "ዝም በሉ!"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "ዛሬ ልደቴ ነው!",
+          "wave": true,
+          "reply": "አመሰግናለሁ!"
+        }
+      },
+      {
+        "id": "am-k3c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"ልደት\" mean?",
+        "questionFr": "Que veut dire « ልደት » ?",
+        "correctAnswer": "Birthday, birth",
+        "options": [
+          "Today",
+          "Birthday, birth",
+          "Today is my birthday",
+          "Joy, happiness"
+        ],
+        "correctAnswerFr": "Anniversaire, naissance",
+        "optionsFr": [
+          "Aujourd'hui",
+          "Anniversaire, naissance",
+          "Aujourd'hui c'est mon anniversaire",
+          "Joie, bonheur"
+        ],
+        "explain": "\"ልደት\" = birth; it is also Christmas (Genna is its other name).",
+        "explainFr": "« ልደት » = naissance ; c'est aussi Noël (son autre nom est Genna)."
+      },
+      {
+        "id": "am-k3c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"መልካም ልደት\" mean?",
+        "questionFr": "Que veut dire « መልካም ልደት » ?",
+        "correctAnswer": "Happy birthday",
+        "options": [
+          "Joy, happiness",
+          "Today is my birthday",
+          "Gift",
+          "Happy birthday"
+        ],
+        "correctAnswerFr": "Joyeux anniversaire",
+        "optionsFr": [
+          "Joie, bonheur",
+          "Aujourd'hui c'est mon anniversaire",
+          "Cadeau",
+          "Joyeux anniversaire"
+        ],
+        "explain": "\"መልካም\" = good, happy.",
+        "explainFr": "« መልካም » = bon, heureux."
+      },
+      {
+        "id": "am-k3c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"ስጦታ\" mean?",
+        "questionFr": "Que veut dire « ስጦታ » ?",
+        "correctAnswer": "Gift",
+        "options": [
+          "Happy birthday",
+          "Joy, happiness",
+          "Today is my birthday",
+          "Gift"
+        ],
+        "correctAnswerFr": "Cadeau",
+        "optionsFr": [
+          "Joyeux anniversaire",
+          "Joie, bonheur",
+          "Aujourd'hui c'est mon anniversaire",
+          "Cadeau"
+        ],
+        "explain": "\"ስጦታ\" = Gift.",
+        "explainFr": "« ስጦታ » = Cadeau."
+      },
+      {
+        "id": "am-k3c4-q5",
+        "type": "multiple-choice",
+        "question": "You give Meron a present. What is it called?",
+        "questionFr": "Tu offres un cadeau à Meron. Comment ça se dit ?",
+        "correctAnswer": "ስጦታ",
+        "options": [
+          "ስጦታ",
+          "ደስታ",
+          "ዓመት",
+          "ቁጥር"
+        ]
+      },
+      {
+        "id": "am-k3c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ደስታ\" mean?",
+        "questionFr": "Que veut dire « ደስታ » ?",
+        "correctAnswer": "Joy, happiness",
+        "options": [
+          "Birthday, birth",
+          "Joy, happiness",
+          "Gift",
+          "Happy birthday"
+        ],
+        "correctAnswerFr": "Joie, bonheur",
+        "optionsFr": [
+          "Anniversaire, naissance",
+          "Joie, bonheur",
+          "Cadeau",
+          "Joyeux anniversaire"
+        ],
+        "explain": "\"ደስታ\" = Joy, happiness.",
+        "explainFr": "« ደስታ » = Joie, bonheur."
+      },
+      {
+        "id": "am-k3c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ዛሬ ልደቴ ነው\" mean?",
+        "questionFr": "Que veut dire « ዛሬ ልደቴ ነው » ?",
+        "correctAnswer": "Today is my birthday",
+        "options": [
+          "Gift",
+          "Today",
+          "Today is my birthday",
+          "Happy birthday"
+        ],
+        "correctAnswerFr": "Aujourd'hui c'est mon anniversaire",
+        "optionsFr": [
+          "Cadeau",
+          "Aujourd'hui",
+          "Aujourd'hui c'est mon anniversaire",
+          "Joyeux anniversaire"
+        ],
+        "explain": "\"ልደቴ\" = my birthday.",
+        "explainFr": "« ልደቴ » = mon anniversaire."
+      },
+      {
+        "id": "am-k3c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ዛሬ\" mean?",
+        "questionFr": "Que veut dire « ዛሬ » ?",
+        "correctAnswer": "Today",
+        "options": [
+          "Gift",
+          "Happy birthday",
+          "Joy, happiness",
+          "Today"
+        ],
+        "correctAnswerFr": "Aujourd'hui",
+        "optionsFr": [
+          "Cadeau",
+          "Joyeux anniversaire",
+          "Joie, bonheur",
+          "Aujourd'hui"
+        ],
+        "explain": "\"ዛሬ\" = Today.",
+        "explainFr": "« ዛሬ » = Aujourd'hui."
+      },
+      {
+        "id": "am-k3c4-q9",
+        "type": "multiple-choice",
+        "question": "Meron is 13 today. How does she say it?",
+        "questionFr": "Meron a 13 ans aujourd'hui. Comment le dit-elle ?",
+        "correctAnswer": "ዕድሜዬ አስራ ሦስት ነው",
+        "options": [
+          "ዕድሜዬ አስራ ሦስት ነው",
+          "ዕድሜዬ ሦስት ነው",
+          "ዕድሜዬ ሃያ ነው",
+          "ዕድሜዬ አስር ነው"
+        ]
+      },
+      {
+        "id": "am-k3c4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Birthday, birth\" in Amharic?",
+        "questionFr": "Comment dit-on « Anniversaire, naissance » en amharique ?",
+        "correctAnswer": "ልደት",
+        "options": [
+          "ዛሬ",
+          "ዛሬ ልደቴ ነው",
+          "ደስታ",
+          "ልደት"
+        ],
+        "explain": "\"ልደት\" = birth; it is also Christmas (Genna is its other name).",
+        "explainFr": "« ልደት » = naissance ; c'est aussi Noël (son autre nom est Genna)."
+      },
+      {
+        "id": "am-k3c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Today is my birthday\" in Amharic?",
+        "questionFr": "Comment dit-on « Aujourd'hui c'est mon anniversaire » en amharique ?",
+        "correctAnswer": "ዛሬ ልደቴ ነው",
+        "options": [
+          "ደስታ",
+          "ዛሬ ልደቴ ነው",
+          "መልካም ልደት",
+          "ዛሬ"
+        ],
+        "explain": "\"ልደቴ\" = my birthday.",
+        "explainFr": "« ልደቴ » = mon anniversaire."
+      },
+      {
+        "id": "am-k3c4-q12",
+        "type": "type-answer",
+        "question": "Type \"Happy birthday\" in Amharic",
+        "questionFr": "Écris « Joyeux anniversaire » en amharique",
+        "correctAnswer": "መልካም ልደት",
+        "explain": "\"መልካም\" = good, happy.",
+        "explainFr": "« መልካም » = bon, heureux."
+      },
+      {
+        "id": "am-k3c4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ምግቡን ያምጡ፣ ደስታ ነው!\"",
+        "questionFr": "Fais ce que demande Meron : « ምግቡን ያምጡ፣ ደስታ ነው! »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "A birthday meal: bring the food (\"ደስታ ነው\" = it is a joy).",
+        "explainFr": "Un repas d'anniversaire : apporte le repas (« ደስታ ነው » = c'est la joie).",
+        "act": {
+          "scene": "kitchen",
+          "line": "ምግቡን ያምጡ፣ ደስታ ነው!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k3c4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Joy, happiness\" in Amharic?",
+        "questionFr": "Comment dit-on « Joie, bonheur » en amharique ?",
+        "correctAnswer": "ደስታ",
+        "options": [
+          "ዛሬ",
+          "ደስታ",
+          "ዛሬ ልደቴ ነው",
+          "መልካም ልደት"
+        ],
+        "explain": "\"ደስታ\" = Joy, happiness.",
+        "explainFr": "« ደስታ » = Joie, bonheur."
+      },
+      {
+        "id": "am-k3c4-q15",
+        "type": "type-answer",
+        "question": "Type \"Gift\" in Amharic",
+        "questionFr": "Écris « Cadeau » en amharique",
+        "correctAnswer": "ስጦታ",
+        "explain": "\"ስጦታ\" = Gift.",
+        "explainFr": "« ስጦታ » = Cadeau."
+      },
+      {
+        "id": "am-k3c4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Happy birthday\" in Amharic?",
+        "questionFr": "Comment dit-on « Joyeux anniversaire » en amharique ?",
+        "correctAnswer": "መልካም ልደት",
+        "options": [
+          "ደስታ",
+          "ዛሬ ልደቴ ነው",
+          "መልካም ልደት",
+          "ዛሬ"
+        ],
+        "explain": "\"መልካም\" = good, happy.",
+        "explainFr": "« መልካም » = bon, heureux."
+      },
+      {
+        "id": "am-k3c4-q17",
+        "type": "type-answer",
+        "question": "Wish Meron a happy birthday.",
+        "questionFr": "Souhaite un joyeux anniversaire à Meron.",
+        "correctAnswer": "መልካም ልደት"
+      },
+      {
+        "id": "am-k3c4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Gift\" in Amharic?",
+        "questionFr": "Comment dit-on « Cadeau » en amharique ?",
+        "correctAnswer": "ስጦታ",
+        "options": [
+          "ስጦታ",
+          "ደስታ",
+          "ልደት",
+          "መልካም ልደት"
+        ],
+        "explain": "\"ስጦታ\" = Gift.",
+        "explainFr": "« ስጦታ » = Cadeau."
+      },
+      {
+        "id": "am-k3c4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Today\" in Amharic?",
+        "questionFr": "Comment dit-on « Aujourd'hui » en amharique ?",
+        "correctAnswer": "ዛሬ",
+        "options": [
+          "ልደት",
+          "ዛሬ",
+          "መልካም ልደት",
+          "ዛሬ ልደቴ ነው"
+        ],
+        "explain": "\"ዛሬ\" = Today.",
+        "explainFr": "« ዛሬ » = Aujourd'hui."
+      },
+      {
+        "id": "am-k3c4-q20",
+        "type": "type-answer",
+        "question": "Type \"Birthday, birth\" in Amharic",
+        "questionFr": "Écris « Anniversaire, naissance » en amharique",
+        "correctAnswer": "ልደት",
+        "explain": "\"ልደት\" = birth; it is also Christmas (Genna is its other name).",
+        "explainFr": "« ልደት » = naissance ; c'est aussi Noël (son autre nom est Genna)."
+      }
+    ]
+  },
+  {
+    "id": "am-k3c-5",
+    "stageId": "amharic-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the numbers chest",
+    "titleFr": "Révision : le coffre des nombres",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k3c5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twenty\" in Amharic?",
+        "questionFr": "Comment dit-on « Vingt » en amharique ?",
+        "correctAnswer": "ሃያ",
+        "options": [
+          "ሃያ",
+          "አስራ ስምንት",
+          "አስራ ስድስት",
+          "አስራ ዘጠኝ"
+        ],
+        "explain": "\"ሃያ\" = Twenty.",
+        "explainFr": "« ሃያ » = Vingt."
+      },
+      {
+        "id": "am-k3c5-q2",
+        "type": "type-answer",
+        "question": "Type \"I am … years old\" in Amharic",
+        "questionFr": "Écris « J'ai … ans » en amharique",
+        "correctAnswer": "ዕድሜዬ … ነው",
+        "explain": "\"ዕድሜዬ አስር ነው\" = my age is ten.",
+        "explainFr": "« ዕድሜዬ አስር ነው » = mon âge est dix."
+      },
+      {
+        "id": "am-k3c5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ልደት\" mean?",
+        "questionFr": "Que veut dire « ልደት » ?",
+        "correctAnswer": "Birthday, birth",
+        "options": [
+          "Today",
+          "Birthday, birth",
+          "Today is my birthday",
+          "Joy, happiness"
+        ],
+        "correctAnswerFr": "Anniversaire, naissance",
+        "optionsFr": [
+          "Aujourd'hui",
+          "Anniversaire, naissance",
+          "Aujourd'hui c'est mon anniversaire",
+          "Joie, bonheur"
+        ],
+        "explain": "\"ልደት\" = birth; it is also Christmas (Genna is its other name).",
+        "explainFr": "« ልደት » = naissance ; c'est aussi Noël (son autre nom est Genna)."
+      },
+      {
+        "id": "am-k3c5-q4",
+        "type": "type-answer",
+        "question": "Wish Meron a happy birthday.",
+        "questionFr": "Souhaite un joyeux anniversaire à Meron.",
+        "correctAnswer": "መልካም ልደት"
+      },
+      {
+        "id": "am-k3c5-q5",
+        "type": "multiple-choice",
+        "question": "Meron asks: \"ስምንት ሙዝ ይስጡኝ።\" Give the right number.",
+        "questionFr": "Meron demande : « ስምንት ሙዝ ይስጡኝ። » Donne le bon nombre.",
+        "correctAnswer": "8",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "\"ስምንት\" = eight.",
+        "explainFr": "« ስምንት » = huit.",
+        "act": {
+          "scene": "food",
+          "line": "ስምንት ሙዝ ይስጡኝ።",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "am-k3c5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"አስራ ሦስት\" mean?",
+        "questionFr": "Que veut dire « አስራ ሦስት » ?",
+        "correctAnswer": "Thirteen",
+        "options": [
+          "Eleven",
+          "Thirteen",
+          "Nine",
+          "Fifteen"
+        ],
+        "correctAnswerFr": "Treize",
+        "optionsFr": [
+          "Onze",
+          "Treize",
+          "Neuf",
+          "Quinze"
+        ],
+        "explain": "\"አስራ ሦስት\" = Thirteen.",
+        "explainFr": "« አስራ ሦስት » = Treize."
+      },
+      {
+        "id": "am-k3c5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Number\" in Amharic?",
+        "questionFr": "Comment dit-on « Nombre » en amharique ?",
+        "correctAnswer": "ቁጥር",
+        "options": [
+          "ቁጥር",
+          "አስራ ስድስት",
+          "አስራ ስምንት",
+          "ሃያ"
+        ],
+        "explain": "\"ቁጥር\" = Number.",
+        "explainFr": "« ቁጥር » = Nombre."
+      },
+      {
+        "id": "am-k3c5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Joy, happiness\" in Amharic?",
+        "questionFr": "Comment dit-on « Joie, bonheur » en amharique ?",
+        "correctAnswer": "ደስታ",
+        "options": [
+          "ዛሬ",
+          "ደስታ",
+          "ዛሬ ልደቴ ነው",
+          "መልካም ልደት"
+        ],
+        "explain": "\"ደስታ\" = Joy, happiness.",
+        "explainFr": "« ደስታ » = Joie, bonheur."
+      },
+      {
+        "id": "am-k3c5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Gift\" in Amharic?",
+        "questionFr": "Comment dit-on « Cadeau » en amharique ?",
+        "correctAnswer": "ስጦታ",
+        "options": [
+          "ስጦታ",
+          "ደስታ",
+          "ልደት",
+          "መልካም ልደት"
+        ],
+        "explain": "\"ስጦታ\" = Gift.",
+        "explainFr": "« ስጦታ » = Cadeau."
+      },
+      {
+        "id": "am-k3c5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fifteen\" in Amharic?",
+        "questionFr": "Comment dit-on « Quinze » en amharique ?",
+        "correctAnswer": "አስራ አምስት",
+        "options": [
+          "አስራ ሦስት",
+          "አስራ ሁለት",
+          "አስራ አምስት",
+          "አስራ አንድ"
+        ],
+        "explain": "\"አስራ አምስት\" = Fifteen.",
+        "explainFr": "« አስራ አምስት » = Quinze."
+      },
+      {
+        "id": "am-k3c5-q11",
+        "type": "multiple-choice",
+        "question": "\"እኛ ሃያ ነን።\" How many are you?",
+        "questionFr": "« እኛ ሃያ ነን። » Combien êtes-vous ?",
+        "correctAnswer": "20",
+        "options": [
+          "20",
+          "12",
+          "10",
+          "2"
+        ],
+        "explain": "\"እኛ\" = we, \"… ነን\" = we are ….",
+        "explainFr": "« እኛ » = nous, « … ነን » = nous sommes …."
+      },
+      {
+        "id": "am-k3c5-q12",
+        "type": "multiple-choice",
+        "question": "What is \"አስራ ሁለት\"?",
+        "questionFr": "Que vaut « አስራ ሁለት » ?",
+        "correctAnswer": "12",
+        "options": [
+          "12",
+          "2",
+          "20",
+          "11"
+        ]
+      },
+      {
+        "id": "am-k3c5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Small, young\" in Amharic?",
+        "questionFr": "Comment dit-on « Petit » en amharique ?",
+        "correctAnswer": "ትንሽ",
+        "options": [
+          "ዓመት",
+          "ዕድሜዎ ስንት ነው?",
+          "ዕድሜዬ … ነው",
+          "ትንሽ"
+        ],
+        "explain": "\"ትንሽ\" = Small, young.",
+        "explainFr": "« ትንሽ » = Petit."
+      },
+      {
+        "id": "am-k3c5-q14",
+        "type": "multiple-choice",
+        "question": "Which number is \"ሃያ\"?",
+        "questionFr": "Quel nombre est « ሃያ » ?",
+        "correctAnswer": "20",
+        "options": [
+          "20",
+          "12",
+          "2",
+          "10"
+        ]
+      },
+      {
+        "id": "am-k3c5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"ዕድሜዎ ስንት ነው?\" mean?",
+        "questionFr": "Que veut dire « ዕድሜዎ ስንት ነው? » ?",
+        "correctAnswer": "How old are you? (polite)",
+        "options": [
+          "How old are you? (polite)",
+          "Older (brother, sister)",
+          "I am … years old",
+          "Small, young"
+        ],
+        "correctAnswerFr": "Quel âge avez-vous ?",
+        "optionsFr": [
+          "Quel âge avez-vous ?",
+          "Aîné",
+          "J'ai … ans",
+          "Petit"
+        ],
+        "explain": "\"ዕድሜ\" = age, \"-ዎ\" = your (polite), \"ስንት ነው\" = how much is it.",
+        "explainFr": "« ዕድሜ » = âge, « -ዎ » = votre, « ስንት ነው » = c'est combien."
+      },
+      {
+        "id": "am-k3c5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"ሃያ\" mean?",
+        "questionFr": "Que veut dire « ሃያ » ?",
+        "correctAnswer": "Twenty",
+        "options": [
+          "Seventeen",
+          "Nineteen",
+          "We, us",
+          "Twenty"
+        ],
+        "correctAnswerFr": "Vingt",
+        "optionsFr": [
+          "Dix-sept",
+          "Dix-neuf",
+          "Nous",
+          "Vingt"
+        ],
+        "explain": "\"ሃያ\" = Twenty.",
+        "explainFr": "« ሃያ » = Vingt."
+      },
+      {
+        "id": "am-k3c5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"ዕድሜዬ … ነው\" mean?",
+        "questionFr": "Que veut dire « ዕድሜዬ … ነው » ?",
+        "correctAnswer": "I am … years old",
+        "options": [
+          "Year",
+          "Older (brother, sister)",
+          "Small, young",
+          "I am … years old"
+        ],
+        "correctAnswerFr": "J'ai … ans",
+        "optionsFr": [
+          "Année",
+          "Aîné",
+          "Petit",
+          "J'ai … ans"
+        ],
+        "explain": "\"ዕድሜዬ አስር ነው\" = my age is ten.",
+        "explainFr": "« ዕድሜዬ አስር ነው » = mon âge est dix."
+      },
+      {
+        "id": "am-k3c5-q18",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ምግቡን ያምጡ፣ ደስታ ነው!\"",
+        "questionFr": "Fais ce que demande Meron : « ምግቡን ያምጡ፣ ደስታ ነው! »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "A birthday meal: bring the food (\"ደስታ ነው\" = it is a joy).",
+        "explainFr": "Un repas d'anniversaire : apporte le repas (« ደስታ ነው » = c'est la joie).",
+        "act": {
+          "scene": "kitchen",
+          "line": "ምግቡን ያምጡ፣ ደስታ ነው!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k3c5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"ታላቅ\" mean?",
+        "questionFr": "Que veut dire « ታላቅ » ?",
+        "correctAnswer": "Older (brother, sister)",
+        "options": [
+          "How old are you? (polite)",
+          "Older (brother, sister)",
+          "Younger (brother, sister)",
+          "I am … years old"
+        ],
+        "correctAnswerFr": "Aîné",
+        "optionsFr": [
+          "Quel âge avez-vous ?",
+          "Aîné",
+          "Cadet",
+          "J'ai … ans"
+        ],
+        "explain": "\"ታላቅ እህቴ\" = my older sister.",
+        "explainFr": "« ታላቅ እህቴ » = ma grande sœur."
+      },
+      {
+        "id": "am-k3c5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thirteen\" in Amharic?",
+        "questionFr": "Comment dit-on « Treize » en amharique ?",
+        "correctAnswer": "አስራ ሦስት",
+        "options": [
+          "አስራ ሁለት",
+          "አስራ አንድ",
+          "አስራ ሦስት",
+          "አስራ አራት"
+        ],
+        "explain": "\"አስራ ሦስት\" = Thirteen.",
+        "explainFr": "« አስራ ሦስት » = Treize."
+      }
+    ]
+  },
+  {
+    "id": "am-k3c-6",
+    "stageId": "amharic-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Meron's birthday",
+    "titleFr": "L'anniversaire de Meron",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k3c6-q1",
+        "type": "multiple-choice",
+        "question": "Meron's birthday party. Dawit asks her \"ዕድሜሽ ስንት ነው?\" She is 13. What does she say?",
+        "questionFr": "La fête de Meron. Dawit lui demande « ዕድሜሽ ስንት ነው ? » Elle a 13 ans. Que dit-elle ?",
+        "correctAnswer": "ዕድሜዬ አስራ ሦስት ነው",
+        "options": [
+          "ዕድሜዬ አስራ ሦስት ነው",
+          "ዕድሜዬ አስራ ስድስት ነው",
+          "ዕድሜዬ ሃያ ነው",
+          "አላውቅም"
+        ],
+        "explain": "\"ዕድሜሽ\" = your age, said to a girl or woman; \"ዕድሜዎ\" is the polite form.",
+        "explainFr": "« ዕድሜሽ » = ton âge, à une fille ; « ዕድሜዎ » est la forme polie."
+      },
+      {
+        "id": "am-k3c6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Number\" in Amharic?",
+        "questionFr": "Comment dit-on « Nombre » en amharique ?",
+        "correctAnswer": "ቁጥር",
+        "options": [
+          "ቁጥር",
+          "አስራ ስድስት",
+          "አስራ ስምንት",
+          "ሃያ"
+        ],
+        "explain": "\"ቁጥር\" = Number.",
+        "explainFr": "« ቁጥር » = Nombre."
+      },
+      {
+        "id": "am-k3c6-q3",
+        "type": "type-answer",
+        "question": "Type \"Happy birthday\" in Amharic",
+        "questionFr": "Écris « Joyeux anniversaire » en amharique",
+        "correctAnswer": "መልካም ልደት",
+        "explain": "\"መልካም\" = good, happy.",
+        "explainFr": "« መልካም » = bon, heureux."
+      },
+      {
+        "id": "am-k3c6-q4",
+        "type": "multiple-choice",
+        "question": "Count on: አስራ አምስት, አስራ ስድስት, ...?",
+        "questionFr": "Continue : አስራ አምስት, አስራ ስድስት, ... ?",
+        "correctAnswer": "አስራ ሰባት",
+        "options": [
+          "አስራ ሰባት",
+          "አስራ አራት",
+          "ሃያ",
+          "አስራ አንድ"
+        ]
+      },
+      {
+        "id": "am-k3c6-q5",
+        "type": "multiple-choice",
+        "question": "Meron asks: \"አስር ሳህን ያምጡ።\" Give the right number.",
+        "questionFr": "Meron demande : « አስር ሳህን ያምጡ። » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Ten plates for the party.",
+        "explainFr": "Dix assiettes pour la fête.",
+        "act": {
+          "scene": "kitchen",
+          "line": "አስር ሳህን ያምጡ።",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "am-k3c6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"አስራ አራት\" mean?",
+        "questionFr": "Que veut dire « አስራ አራት » ?",
+        "correctAnswer": "Fourteen",
+        "options": [
+          "Fifteen",
+          "Twelve",
+          "Fourteen",
+          "Eight"
+        ],
+        "correctAnswerFr": "Quatorze",
+        "optionsFr": [
+          "Quinze",
+          "Douze",
+          "Quatorze",
+          "Huit"
+        ],
+        "explain": "\"አስራ አራት\" = Fourteen.",
+        "explainFr": "« አስራ አራት » = Quatorze."
+      },
+      {
+        "id": "am-k3c6-q7",
+        "type": "type-answer",
+        "question": "Type \"Gift\" in Amharic",
+        "questionFr": "Écris « Cadeau » en amharique",
+        "correctAnswer": "ስጦታ",
+        "explain": "\"ስጦታ\" = Gift.",
+        "explainFr": "« ስጦታ » = Cadeau."
+      },
+      {
+        "id": "am-k3c6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"መልካም ልደት\" mean?",
+        "questionFr": "Que veut dire « መልካም ልደት » ?",
+        "correctAnswer": "Happy birthday",
+        "options": [
+          "Joy, happiness",
+          "Today is my birthday",
+          "Gift",
+          "Happy birthday"
+        ],
+        "correctAnswerFr": "Joyeux anniversaire",
+        "optionsFr": [
+          "Joie, bonheur",
+          "Aujourd'hui c'est mon anniversaire",
+          "Cadeau",
+          "Joyeux anniversaire"
+        ],
+        "explain": "\"መልካም\" = good, happy.",
+        "explainFr": "« መልካም » = bon, heureux."
+      },
+      {
+        "id": "am-k3c6-q9",
+        "type": "multiple-choice",
+        "question": "Meron asks: \"ስምንት ሙዝ ይስጡኝ።\" Give the right number.",
+        "questionFr": "Meron demande : « ስምንት ሙዝ ይስጡኝ። » Donne le bon nombre.",
+        "correctAnswer": "8",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Eight bananas for the party.",
+        "explainFr": "Huit bananes pour la fête.",
+        "act": {
+          "scene": "food",
+          "line": "ስምንት ሙዝ ይስጡኝ።",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "am-k3c6-q10",
+        "type": "multiple-choice",
+        "question": "What does \"ዕድሜዎ ስንት ነው?\" mean?",
+        "questionFr": "Que veut dire « ዕድሜዎ ስንት ነው? » ?",
+        "correctAnswer": "How old are you? (polite)",
+        "options": [
+          "How old are you? (polite)",
+          "Older (brother, sister)",
+          "I am … years old",
+          "Small, young"
+        ],
+        "correctAnswerFr": "Quel âge avez-vous ?",
+        "optionsFr": [
+          "Quel âge avez-vous ?",
+          "Aîné",
+          "J'ai … ans",
+          "Petit"
+        ],
+        "explain": "\"ዕድሜ\" = age, \"-ዎ\" = your (polite), \"ስንት ነው\" = how much is it.",
+        "explainFr": "« ዕድሜ » = âge, « -ዎ » = votre, « ስንት ነው » = c'est combien."
+      },
+      {
+        "id": "am-k3c6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"ስምንት\" mean?",
+        "questionFr": "Que veut dire « ስምንት » ?",
+        "correctAnswer": "Eight",
+        "options": [
+          "Twelve",
+          "Eight",
+          "Fourteen",
+          "Eleven"
+        ],
+        "correctAnswerFr": "Huit",
+        "optionsFr": [
+          "Douze",
+          "Huit",
+          "Quatorze",
+          "Onze"
+        ],
+        "explain": "\"ስምንት\" = Eight.",
+        "explainFr": "« ስምንት » = Huit."
+      },
+      {
+        "id": "am-k3c6-q12",
+        "type": "type-answer",
+        "question": "Type \"Eleven\" in Amharic",
+        "questionFr": "Écris « Onze » en amharique",
+        "correctAnswer": "አስራ አንድ",
+        "explain": "\"አስራ\" = ten-and: አስራ አንድ = ten and one.",
+        "explainFr": "« አስራ » = dix-et : አስራ አንድ = dix et un."
+      },
+      {
+        "id": "am-k3c6-q13",
+        "type": "multiple-choice",
+        "question": "Everyone wishes Meron well. What do they say?",
+        "questionFr": "Tout le monde souhaite le meilleur à Meron. Que disent-ils ?",
+        "correctAnswer": "መልካም ልደት",
+        "options": [
+          "መልካም ልደት",
+          "ደህና እደሩ",
+          "ይቅርታ",
+          "ዝም በሉ"
+        ]
+      },
+      {
+        "id": "am-k3c6-q14",
+        "type": "multiple-choice",
+        "question": "Which number is \"ሃያ\"?",
+        "questionFr": "Quel nombre est « ሃያ » ?",
+        "correctAnswer": "20",
+        "options": [
+          "20",
+          "12",
+          "2",
+          "10"
+        ]
+      },
+      {
+        "id": "am-k3c6-q15",
+        "type": "type-answer",
+        "question": "Type \"Sixteen\" in Amharic",
+        "questionFr": "Écris « Seize » en amharique",
+        "correctAnswer": "አስራ ስድስት",
+        "explain": "\"አስራ ስድስት\" = Sixteen.",
+        "explainFr": "« አስራ ስድስት » = Seize."
+      },
+      {
+        "id": "am-k3c6-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Today is my birthday\" in Amharic?",
+        "questionFr": "Comment dit-on « Aujourd'hui c'est mon anniversaire » en amharique ?",
+        "correctAnswer": "ዛሬ ልደቴ ነው",
+        "options": [
+          "ደስታ",
+          "ዛሬ ልደቴ ነው",
+          "መልካም ልደት",
+          "ዛሬ"
+        ],
+        "explain": "\"ልደቴ\" = my birthday.",
+        "explainFr": "« ልደቴ » = mon anniversaire."
+      },
+      {
+        "id": "am-k3c6-q17",
+        "type": "multiple-choice",
+        "question": "20 friends come. How many?",
+        "questionFr": "20 amis viennent. Combien ?",
+        "correctAnswer": "ሃያ",
+        "options": [
+          "ሃያ",
+          "አስራ ሁለት",
+          "አስር",
+          "አስራ አምስት"
+        ]
+      },
+      {
+        "id": "am-k3c6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"ዓመት\" mean?",
+        "questionFr": "Que veut dire « ዓመት » ?",
+        "correctAnswer": "Year",
+        "options": [
+          "Year",
+          "Younger (brother, sister)",
+          "How old are you? (polite)",
+          "I am … years old"
+        ],
+        "correctAnswerFr": "Année",
+        "optionsFr": [
+          "Année",
+          "Cadet",
+          "Quel âge avez-vous ?",
+          "J'ai … ans"
+        ],
+        "explain": "\"ዓመት\" = Year.",
+        "explainFr": "« ዓመት » = Année."
+      },
+      {
+        "id": "am-k3c6-q19",
+        "type": "multiple-choice",
+        "question": "How is \"eleven\" made in Amharic?",
+        "questionFr": "Comment se forme « onze » en amharique ?",
+        "correctAnswer": "Ten and one",
+        "options": [
+          "Ten and one",
+          "Two fives",
+          "A new word",
+          "Twenty minus nine"
+        ],
+        "correctAnswerFr": "Dix et un",
+        "optionsFr": [
+          "Dix et un",
+          "Deux cinq",
+          "Un mot nouveau",
+          "Vingt moins neuf"
+        ]
+      },
+      {
+        "id": "am-k3c6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eighteen\" in Amharic?",
+        "questionFr": "Comment dit-on « Dix-huit » en amharique ?",
+        "correctAnswer": "አስራ ስምንት",
+        "options": [
+          "አስራ ስምንት",
+          "ቁጥር",
+          "አስራ ስድስት",
+          "አስራ ሰባት"
+        ],
+        "explain": "\"አስራ ስምንት\" = Eighteen.",
+        "explainFr": "« አስራ ስምንት » = Dix-huit."
+      }
+    ]
+  },
+  {
+    "id": "am-k3c-7",
+    "stageId": "amharic-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The numbers test",
+    "titleFr": "L'épreuve des nombres",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k3c7-q1",
+        "type": "multiple-choice",
+        "question": "The numbers test. The teacher writes 15. What is it?",
+        "questionFr": "L'épreuve des nombres. L'enseignant écrit 15. Qu'est-ce que c'est ?",
+        "correctAnswer": "አስራ አምስት",
+        "options": [
+          "አስራ አምስት",
+          "አስራ አራት",
+          "አምስት",
+          "ሃያ"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "ይህ ቁጥር ስንት ነው?"
+        }
+      },
+      {
+        "id": "am-k3c7-m1",
+        "type": "multiple-choice",
+        "question": "What is \"አስራ ሁለት\"?",
+        "questionFr": "Que vaut « አስራ ሁለት » ?",
+        "correctAnswer": "12",
+        "options": [
+          "12",
+          "2",
+          "20",
+          "11"
+        ]
+      },
+      {
+        "id": "am-k3c7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"ዓመት\" mean?",
+        "questionFr": "Que veut dire « ዓመት » ?",
+        "correctAnswer": "Year",
+        "options": [
+          "Year",
+          "Younger (brother, sister)",
+          "How old are you? (polite)",
+          "I am … years old"
+        ],
+        "correctAnswerFr": "Année",
+        "optionsFr": [
+          "Année",
+          "Cadet",
+          "Quel âge avez-vous ?",
+          "J'ai … ans"
+        ],
+        "explain": "\"ዓመት\" = Year.",
+        "explainFr": "« ዓመት » = Année."
+      },
+      {
+        "id": "am-k3c7-m3",
+        "type": "type-answer",
+        "question": "Type \"Happy birthday\" in Amharic",
+        "questionFr": "Écris « Joyeux anniversaire » en amharique",
+        "correctAnswer": "መልካም ልደት",
+        "explain": "\"መልካም\" = good, happy.",
+        "explainFr": "« መልካም » = bon, heureux."
+      },
+      {
+        "id": "am-k3c7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nineteen\" in Amharic?",
+        "questionFr": "Comment dit-on « Dix-neuf » en amharique ?",
+        "correctAnswer": "አስራ ዘጠኝ",
+        "options": [
+          "ቁጥር",
+          "ሃያ",
+          "አስራ ዘጠኝ",
+          "አስራ ሰባት"
+        ],
+        "explain": "\"አስራ ዘጠኝ\" = Nineteen.",
+        "explainFr": "« አስራ ዘጠኝ » = Dix-neuf."
+      },
+      {
+        "id": "am-k3c7-m5",
+        "type": "multiple-choice",
+        "question": "Meron asks: \"ስምንት ሙዝ ይስጡኝ።\" Give the right number.",
+        "questionFr": "Meron demande : « ስምንት ሙዝ ይስጡኝ። » Donne le bon nombre.",
+        "correctAnswer": "8",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Eight bananas for the party.",
+        "explainFr": "Huit bananes pour la fête.",
+        "act": {
+          "scene": "food",
+          "line": "ስምንት ሙዝ ይስጡኝ።",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "am-k3c7-m6",
+        "type": "multiple-choice",
+        "question": "Gash Tesfaye: \"ዕድሜዬ ስልሳ ነው።\" Is he young?",
+        "questionFr": "Gash Tesfaye : « ዕድሜዬ ስልሳ ነው። » Est-il jeune ?",
+        "correctAnswer": "No, he is 60",
+        "options": [
+          "No, he is 60",
+          "Yes, he is 6",
+          "Yes, he is 16",
+          "No, he is 20"
+        ],
+        "correctAnswerFr": "Non, il a 60 ans",
+        "optionsFr": [
+          "Non, il a 60 ans",
+          "Oui, il a 6 ans",
+          "Oui, il a 16 ans",
+          "Non, il a 20 ans"
+        ],
+        "explain": "\"ስልሳ\" = sixty.",
+        "explainFr": "« ስልሳ » = soixante."
+      },
+      {
+        "id": "am-k3c7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Today is my birthday\" in Amharic?",
+        "questionFr": "Comment dit-on « Aujourd'hui c'est mon anniversaire » en amharique ?",
+        "correctAnswer": "ዛሬ ልደቴ ነው",
+        "options": [
+          "ደስታ",
+          "ዛሬ ልደቴ ነው",
+          "መልካም ልደት",
+          "ዛሬ"
+        ],
+        "explain": "\"ልደቴ\" = my birthday.",
+        "explainFr": "« ልደቴ » = mon anniversaire."
+      },
+      {
+        "id": "am-k3c7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"አስራ ሁለት\" mean?",
+        "questionFr": "Que veut dire « አስራ ሁለት » ?",
+        "correctAnswer": "Twelve",
+        "options": [
+          "Fifteen",
+          "Fourteen",
+          "Nine",
+          "Twelve"
+        ],
+        "correctAnswerFr": "Douze",
+        "optionsFr": [
+          "Quinze",
+          "Quatorze",
+          "Neuf",
+          "Douze"
+        ],
+        "explain": "\"አስራ ሁለት\" = Twelve.",
+        "explainFr": "« አስራ ሁለት » = Douze."
+      },
+      {
+        "id": "am-k3c7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"ስምንት\" mean?",
+        "questionFr": "Que veut dire « ስምንት » ?",
+        "correctAnswer": "Eight",
+        "options": [
+          "Twelve",
+          "Eight",
+          "Fourteen",
+          "Eleven"
+        ],
+        "correctAnswerFr": "Huit",
+        "optionsFr": [
+          "Douze",
+          "Huit",
+          "Quatorze",
+          "Onze"
+        ],
+        "explain": "\"ስምንት\" = Eight.",
+        "explainFr": "« ስምንት » = Huit."
+      },
+      {
+        "id": "am-k3c7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"ታላቅ\" mean?",
+        "questionFr": "Que veut dire « ታላቅ » ?",
+        "correctAnswer": "Older (brother, sister)",
+        "options": [
+          "How old are you? (polite)",
+          "Older (brother, sister)",
+          "Younger (brother, sister)",
+          "I am … years old"
+        ],
+        "correctAnswerFr": "Aîné",
+        "optionsFr": [
+          "Quel âge avez-vous ?",
+          "Aîné",
+          "Cadet",
+          "J'ai … ans"
+        ],
+        "explain": "\"ታላቅ እህቴ\" = my older sister.",
+        "explainFr": "« ታላቅ እህቴ » = ma grande sœur."
+      },
+      {
+        "id": "am-k3c7-m11",
+        "type": "multiple-choice",
+        "question": "Meron asks: \"አስር ሳህን ያምጡ።\" Give the right number.",
+        "questionFr": "Meron demande : « አስር ሳህን ያምጡ። » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Ten plates for the party.",
+        "explainFr": "Dix assiettes pour la fête.",
+        "act": {
+          "scene": "kitchen",
+          "line": "አስር ሳህን ያምጡ።",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "am-k3c7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fifteen\" in Amharic?",
+        "questionFr": "Comment dit-on « Quinze » en amharique ?",
+        "correctAnswer": "አስራ አምስት",
+        "options": [
+          "አስራ ሦስት",
+          "አስራ ሁለት",
+          "አስራ አምስት",
+          "አስራ አንድ"
+        ],
+        "explain": "\"አስራ አምስት\" = Fifteen.",
+        "explainFr": "« አስራ አምስት » = Quinze."
+      },
+      {
+        "id": "am-k3c7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eighteen\" in Amharic?",
+        "questionFr": "Comment dit-on « Dix-huit » en amharique ?",
+        "correctAnswer": "አስራ ስምንት",
+        "options": [
+          "አስራ ስምንት",
+          "ቁጥር",
+          "አስራ ስድስት",
+          "አስራ ሰባት"
+        ],
+        "explain": "\"አስራ ስምንት\" = Eighteen.",
+        "explainFr": "« አስራ ስምንት » = Dix-huit."
+      },
+      {
+        "id": "am-k3c7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Older (brother, sister)\" in Amharic?",
+        "questionFr": "Comment dit-on « Aîné » en amharique ?",
+        "correctAnswer": "ታላቅ",
+        "options": [
+          "ዕድሜዬ … ነው",
+          "ዓመት",
+          "ታላቅ",
+          "ዕድሜዎ ስንት ነው?"
+        ],
+        "explain": "\"ታላቅ እህቴ\" = my older sister.",
+        "explainFr": "« ታላቅ እህቴ » = ma grande sœur."
+      },
+      {
+        "id": "am-k3c7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Gift\" in Amharic?",
+        "questionFr": "Comment dit-on « Cadeau » en amharique ?",
+        "correctAnswer": "ስጦታ",
+        "options": [
+          "ስጦታ",
+          "ደስታ",
+          "ልደት",
+          "መልካም ልደት"
+        ],
+        "explain": "\"ስጦታ\" = Gift.",
+        "explainFr": "« ስጦታ » = Cadeau."
+      },
+      {
+        "id": "am-k3c7-m16",
+        "type": "multiple-choice",
+        "question": "Count on: አስራ አምስት, አስራ ስድስት, ...?",
+        "questionFr": "Continue : አስራ አምስት, አስራ ስድስት, ... ?",
+        "correctAnswer": "አስራ ሰባት",
+        "options": [
+          "አስራ ሰባት",
+          "አስራ አራት",
+          "ሃያ",
+          "አስራ አንድ"
+        ]
+      },
+      {
+        "id": "am-k3c7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Seventeen\" in Amharic?",
+        "questionFr": "Comment dit-on « Dix-sept » en amharique ?",
+        "correctAnswer": "አስራ ሰባት",
+        "options": [
+          "አስራ ሰባት",
+          "አስራ ዘጠኝ",
+          "እኛ",
+          "ሃያ"
+        ],
+        "explain": "\"አስራ ሰባት\" = Seventeen.",
+        "explainFr": "« አስራ ሰባት » = Dix-sept."
+      },
+      {
+        "id": "am-k3c7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Today\" in Amharic?",
+        "questionFr": "Comment dit-on « Aujourd'hui » en amharique ?",
+        "correctAnswer": "ዛሬ",
+        "options": [
+          "ልደት",
+          "ዛሬ",
+          "መልካም ልደት",
+          "ዛሬ ልደቴ ነው"
+        ],
+        "explain": "\"ዛሬ\" = Today.",
+        "explainFr": "« ዛሬ » = Aujourd'hui."
+      },
+      {
+        "id": "am-k3c7-q20",
+        "type": "multiple-choice",
+        "question": "The teacher: \"መቁጠር ያውቃሉ!\" What does he say?",
+        "questionFr": "L'enseignant : « መቁጠር ያውቃሉ ! » Que dit-il ?",
+        "correctAnswer": "You know how to count!",
+        "options": [
+          "You know how to count!",
+          "You are hungry!",
+          "Go home!",
+          "Close the book!"
+        ],
+        "correctAnswerFr": "Tu sais compter !",
+        "optionsFr": [
+          "Tu sais compter !",
+          "Tu as faim !",
+          "Rentre !",
+          "Ferme le livre !"
+        ],
+        "explain": "\"መቁጠር\" = to count, \"ያውቃሉ\" = you know.",
+        "explainFr": "« መቁጠር » = compter, « ያውቃሉ » = vous savez.",
+        "talk": {
+          "who": "elder",
+          "line": "መቁጠር ያውቃሉ!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-3
   // <<< new course end
   // Stage 1, Mission 1: Basic Greetings
   // Stage 1, Mission 2: Common Phrases
