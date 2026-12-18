@@ -8096,6 +8096,7993 @@ export const amharicLessons: Lesson[] = [
     ]
   },
   // <<< stage-1
+  // >>> stage-2 (art/lessons/amharic_stage2.py)
+  {
+    "id": "am-k2a-1",
+    "stageId": "amharic-stage-2",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "እንኳን ደህና መጡ! Arriving at Gash Tesfaye's house",
+    "titleFr": "እንኳን ደህና መጡ ! Arriver chez Gash Tesfaye",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k2a1-q1",
+        "type": "multiple-choice",
+        "question": "You arrive at Gash Tesfaye's house. Meron says \"እንኳን ደህና መጡ! ይግቡ!\" What does she mean?",
+        "questionFr": "Tu arrives chez Gash Tesfaye. Meron dit « እንኳን ደህና መጡ ! ይግቡ ! » Que veut-elle dire ?",
+        "correctAnswer": "Welcome! Come in!",
+        "options": [
+          "Welcome! Come in!",
+          "Goodbye! Go home!",
+          "Sit down! Eat!",
+          "Good night! Sleep!"
+        ],
+        "correctAnswerFr": "Bienvenue ! Entrez !",
+        "optionsFr": [
+          "Bienvenue ! Entrez !",
+          "Au revoir ! Rentrez !",
+          "Asseyez-vous ! Mangez !",
+          "Bonne nuit ! Dormez !"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "እንኳን ደህና መጡ! ይግቡ!",
+          "wave": true,
+          "reply": "አመሰግናለሁ!"
+        }
+      },
+      {
+        "id": "am-k2a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"እንግዳ\" mean?",
+        "questionFr": "Que veut dire « እንግዳ » ?",
+        "correctAnswer": "Guest, stranger",
+        "options": [
+          "Come in (polite)",
+          "Your house (polite)",
+          "Guest, stranger",
+          "Jebena, the clay coffee pot"
+        ],
+        "correctAnswerFr": "Invité, étranger",
+        "optionsFr": [
+          "Entrez",
+          "Votre maison",
+          "Invité, étranger",
+          "Jebena, la cafetière en terre"
+        ],
+        "explain": "\"እንግዳ\" = Guest, stranger.",
+        "explainFr": "« እንግዳ » = Invité, étranger."
+      },
+      {
+        "id": "am-k2a1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ይግቡ\" mean?",
+        "questionFr": "Que veut dire « ይግቡ » ?",
+        "correctAnswer": "Come in (polite)",
+        "options": [
+          "Jebena, the clay coffee pot",
+          "Neighbour",
+          "Come in (polite)",
+          "Your house (polite)"
+        ],
+        "correctAnswerFr": "Entrez",
+        "optionsFr": [
+          "Jebena, la cafetière en terre",
+          "Voisin",
+          "Entrez",
+          "Votre maison"
+        ],
+        "explain": "\"ይግቡ\" = Come in (polite).",
+        "explainFr": "« ይግቡ » = Entrez."
+      },
+      {
+        "id": "am-k2a1-q4",
+        "type": "multiple-choice",
+        "question": "Do what Gash Tesfaye says: \"እንኳን ደህና መጡ። እዚህ ይቀመጡ።\"",
+        "questionFr": "Fais ce que dit Gash Tesfaye : « እንኳን ደህና መጡ። እዚህ ይቀመጡ። »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "The grandfather welcomes you and asks you to sit here.",
+        "explainFr": "Le grand-père t'accueille et te demande de t'asseoir ici.",
+        "act": {
+          "scene": "obi",
+          "line": "እንኳን ደህና መጡ። እዚህ ይቀመጡ።",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "am-k2a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"እዚህ ይቀመጡ\" mean?",
+        "questionFr": "Que veut dire « እዚህ ይቀመጡ » ?",
+        "correctAnswer": "Sit here",
+        "options": [
+          "Your house (polite)",
+          "Jebena, the clay coffee pot",
+          "Come in (polite)",
+          "Sit here"
+        ],
+        "correctAnswerFr": "Asseyez-vous ici",
+        "optionsFr": [
+          "Votre maison",
+          "Jebena, la cafetière en terre",
+          "Entrez",
+          "Asseyez-vous ici"
+        ],
+        "explain": "\"እዚህ\" = here, \"ይቀመጡ\" = sit (polite).",
+        "explainFr": "« እዚህ » = ici, « ይቀመጡ » = asseyez-vous."
+      },
+      {
+        "id": "am-k2a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ጀበና\" mean?",
+        "questionFr": "Que veut dire « ጀበና » ?",
+        "correctAnswer": "Jebena, the clay coffee pot",
+        "options": [
+          "Jebena, the clay coffee pot",
+          "Guest, stranger",
+          "Come in (polite)",
+          "Sit here"
+        ],
+        "correctAnswerFr": "Jebena, la cafetière en terre",
+        "optionsFr": [
+          "Jebena, la cafetière en terre",
+          "Invité, étranger",
+          "Entrez",
+          "Asseyez-vous ici"
+        ],
+        "explain": "\"ጀበና\" = the round clay pot the coffee (ቡና) is brewed in for guests.",
+        "explainFr": "« ጀበና » = la cafetière ronde en terre où l'on fait le café (ቡና) pour les invités."
+      },
+      {
+        "id": "am-k2a1-q7",
+        "type": "multiple-choice",
+        "question": "A guest arrives at an Ethiopian home. What happens?",
+        "questionFr": "Un invité arrive dans une maison éthiopienne. Que se passe-t-il ?",
+        "correctAnswer": "Food or coffee is offered, and it is rude to refuse",
+        "options": [
+          "Food or coffee is offered, and it is rude to refuse",
+          "The guest must bring the food",
+          "Nothing until the guest asks",
+          "The guest waits outside"
+        ],
+        "correctAnswerFr": "On offre à manger ou du café, et refuser est impoli",
+        "optionsFr": [
+          "On offre à manger ou du café, et refuser est impoli",
+          "L'invité doit apporter à manger",
+          "Rien jusqu'à ce que l'invité demande",
+          "L'invité attend dehors"
+        ],
+        "explain": "A guest is always offered something, food, coffee or water, and should accept it. Hands are washed before the meal.",
+        "explainFr": "On offre toujours quelque chose à l'invité, à manger, du café ou de l'eau, et il doit accepter. On se lave les mains avant le repas."
+      },
+      {
+        "id": "am-k2a1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ቤትዎ\" mean?",
+        "questionFr": "Que veut dire « ቤትዎ » ?",
+        "correctAnswer": "Your house (polite)",
+        "options": [
+          "Jebena, the clay coffee pot",
+          "Sit here",
+          "Your house (polite)",
+          "Neighbour"
+        ],
+        "correctAnswerFr": "Votre maison",
+        "optionsFr": [
+          "Jebena, la cafetière en terre",
+          "Asseyez-vous ici",
+          "Votre maison",
+          "Voisin"
+        ],
+        "explain": "\"ቤት\" = house, \"-ዎ\" = your (polite).",
+        "explainFr": "« ቤት » = maison, « -ዎ » = votre (poli)."
+      },
+      {
+        "id": "am-k2a1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"ጎረቤት\" mean?",
+        "questionFr": "Que veut dire « ጎረቤት » ?",
+        "correctAnswer": "Neighbour",
+        "options": [
+          "Neighbour",
+          "Sit here",
+          "Jebena, the clay coffee pot",
+          "Your house (polite)"
+        ],
+        "correctAnswerFr": "Voisin",
+        "optionsFr": [
+          "Voisin",
+          "Asseyez-vous ici",
+          "Jebena, la cafetière en terre",
+          "Votre maison"
+        ],
+        "explain": "\"ጎረቤት\" = Neighbour.",
+        "explainFr": "« ጎረቤት » = Voisin."
+      },
+      {
+        "id": "am-k2a1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Guest, stranger\" in Amharic?",
+        "questionFr": "Comment dit-on « Invité, étranger » en amharique ?",
+        "correctAnswer": "እንግዳ",
+        "options": [
+          "እንግዳ",
+          "ጀበና",
+          "እዚህ ይቀመጡ",
+          "ቤትዎ"
+        ],
+        "explain": "\"እንግዳ\" = Guest, stranger.",
+        "explainFr": "« እንግዳ » = Invité, étranger."
+      },
+      {
+        "id": "am-k2a1-q11",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"ለእንግዳው ውሃ ያምጡ።\"",
+        "questionFr": "Fais ce que dit Meron : « ለእንግዳው ውሃ ያምጡ። »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "\"ለእንግዳው ውሃ ያምጡ\" = bring water for the guest.",
+        "explainFr": "« ለእንግዳው ውሃ ያምጡ » = apportez de l'eau pour l'invité.",
+        "act": {
+          "scene": "obi",
+          "line": "ለእንግዳው ውሃ ያምጡ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k2a1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Your house (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Votre maison » en amharique ?",
+        "correctAnswer": "ቤትዎ",
+        "options": [
+          "እንግዳ",
+          "ቤትዎ",
+          "ይግቡ",
+          "እዚህ ይቀመጡ"
+        ],
+        "explain": "\"ቤት\" = house, \"-ዎ\" = your (polite).",
+        "explainFr": "« ቤት » = maison, « -ዎ » = votre (poli)."
+      },
+      {
+        "id": "am-k2a1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Jebena, the clay coffee pot\" in Amharic?",
+        "questionFr": "Comment dit-on « Jebena, la cafetière en terre » en amharique ?",
+        "correctAnswer": "ጀበና",
+        "options": [
+          "ይግቡ",
+          "ጀበና",
+          "እዚህ ይቀመጡ",
+          "ጎረቤት"
+        ],
+        "explain": "\"ጀበና\" = the round clay pot the coffee (ቡና) is brewed in for guests.",
+        "explainFr": "« ጀበና » = la cafetière ronde en terre où l'on fait le café (ቡና) pour les invités."
+      },
+      {
+        "id": "am-k2a1-q14",
+        "type": "multiple-choice",
+        "question": "Which word means \"guest\"?",
+        "questionFr": "Quel mot veut dire « invité » ?",
+        "correctAnswer": "እንግዳ",
+        "options": [
+          "እንግዳ",
+          "ጋሽ",
+          "ጓደኛ",
+          "ልጅ"
+        ]
+      },
+      {
+        "id": "am-k2a1-q15",
+        "type": "type-answer",
+        "question": "Type \"Guest, stranger\" in Amharic",
+        "questionFr": "Écris « Invité, étranger » en amharique",
+        "correctAnswer": "እንግዳ",
+        "explain": "\"እንግዳ\" = Guest, stranger.",
+        "explainFr": "« እንግዳ » = Invité, étranger."
+      },
+      {
+        "id": "am-k2a1-q16",
+        "type": "type-answer",
+        "question": "Type \"Come in (polite)\" in Amharic",
+        "questionFr": "Écris « Entrez » en amharique",
+        "correctAnswer": "ይግቡ",
+        "explain": "\"ይግቡ\" = Come in (polite).",
+        "explainFr": "« ይግቡ » = Entrez."
+      },
+      {
+        "id": "am-k2a1-q17",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"እንግዳ፣ ወደዚህ ይምጡ።\"",
+        "questionFr": "Fais ce que dit Meron : « እንግዳ፣ ወደዚህ ይምጡ። »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Ramasse le panier"
+        ],
+        "explain": "Meron calls the guest over: you!",
+        "explainFr": "Meron appelle l'invité : toi !",
+        "act": {
+          "scene": "obi",
+          "line": "እንግዳ፣ ወደዚህ ይምጡ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k2a1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sit here\" in Amharic?",
+        "questionFr": "Comment dit-on « Asseyez-vous ici » en amharique ?",
+        "correctAnswer": "እዚህ ይቀመጡ",
+        "options": [
+          "እንግዳ",
+          "ጎረቤት",
+          "እዚህ ይቀመጡ",
+          "ይግቡ"
+        ],
+        "explain": "\"እዚህ\" = here, \"ይቀመጡ\" = sit (polite).",
+        "explainFr": "« እዚህ » = ici, « ይቀመጡ » = asseyez-vous."
+      },
+      {
+        "id": "am-k2a1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come in (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Entrez » en amharique ?",
+        "correctAnswer": "ይግቡ",
+        "options": [
+          "ጎረቤት",
+          "ቤትዎ",
+          "ይግቡ",
+          "እንግዳ"
+        ],
+        "explain": "\"ይግቡ\" = Come in (polite).",
+        "explainFr": "« ይግቡ » = Entrez."
+      },
+      {
+        "id": "am-k2a1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Neighbour\" in Amharic?",
+        "questionFr": "Comment dit-on « Voisin » en amharique ?",
+        "correctAnswer": "ጎረቤት",
+        "options": [
+          "ጎረቤት",
+          "ቤትዎ",
+          "እንግዳ",
+          "እዚህ ይቀመጡ"
+        ],
+        "explain": "\"ጎረቤት\" = Neighbour.",
+        "explainFr": "« ጎረቤት » = Voisin."
+      }
+    ]
+  },
+  {
+    "id": "am-k2a-2",
+    "stageId": "amharic-stage-2",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "በጣም አመሰግናለሁ, ምንም አይደለም: thanks and you are welcome",
+    "titleFr": "በጣም አመሰግናለሁ, ምንም አይደለም : merci et de rien",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k2a2-q1",
+        "type": "multiple-choice",
+        "question": "Do what Gash Tesfaye says: \"እባክዎ ውሃ ይስጡኝ።\"",
+        "questionFr": "Fais ce que dit Gash Tesfaye : « እባክዎ ውሃ ይስጡኝ። »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "\"እባክዎ ውሃ ይስጡኝ\" = please give me water: the grandfather asks.",
+        "explainFr": "« እባክዎ ውሃ ይስጡኝ » = donnez-moi de l'eau, s'il vous plaît : le grand-père demande.",
+        "act": {
+          "scene": "obi",
+          "line": "እባክዎ ውሃ ይስጡኝ።",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "am-k2a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"በጣም አመሰግናለሁ\" mean?",
+        "questionFr": "Que veut dire « በጣም አመሰግናለሁ » ?",
+        "correctAnswer": "Thank you very much",
+        "options": [
+          "Kolo, roasted barley",
+          "Bread",
+          "It is nothing, you're welcome",
+          "Thank you very much"
+        ],
+        "correctAnswerFr": "Merci beaucoup",
+        "optionsFr": [
+          "Kolo, orge grillée",
+          "Pain",
+          "Ce n'est rien, de rien",
+          "Merci beaucoup"
+        ],
+        "explain": "\"በጣም\" = very: thank you very much.",
+        "explainFr": "« በጣም » = très : merci beaucoup."
+      },
+      {
+        "id": "am-k2a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ምንም አይደለም\" mean?",
+        "questionFr": "Que veut dire « ምንም አይደለም » ?",
+        "correctAnswer": "It is nothing, you're welcome",
+        "options": [
+          "Bread",
+          "It is nothing, you're welcome",
+          "Kolo, roasted barley",
+          "Thank you very much"
+        ],
+        "correctAnswerFr": "Ce n'est rien, de rien",
+        "optionsFr": [
+          "Pain",
+          "Ce n'est rien, de rien",
+          "Kolo, orge grillée",
+          "Merci beaucoup"
+        ],
+        "explain": "\"ምንም\" = nothing, \"አይደለም\" = it is not: it is nothing.",
+        "explainFr": "« ምንም » = rien, « አይደለም » = ce n'est pas : ce n'est rien."
+      },
+      {
+        "id": "am-k2a2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"ዳቦ\" mean?",
+        "questionFr": "Que veut dire « ዳቦ » ?",
+        "correctAnswer": "Bread",
+        "options": [
+          "It is nothing, you're welcome",
+          "Kolo, roasted barley",
+          "Thank you very much",
+          "Bread"
+        ],
+        "correctAnswerFr": "Pain",
+        "optionsFr": [
+          "Ce n'est rien, de rien",
+          "Kolo, orge grillée",
+          "Merci beaucoup",
+          "Pain"
+        ],
+        "explain": "\"ዳቦ\" = Bread.",
+        "explainFr": "« ዳቦ » = Pain."
+      },
+      {
+        "id": "am-k2a2-q5",
+        "type": "multiple-choice",
+        "question": "The grandfather thanks you: \"በጣም አመሰግናለሁ!\" What do you answer?",
+        "questionFr": "Le grand-père te remercie : « በጣም አመሰግናለሁ ! » Que réponds-tu ?",
+        "correctAnswer": "ምንም አይደለም",
+        "options": [
+          "ምንም አይደለም",
+          "በጣም አመሰግናለሁ",
+          "እንደምን አደሩ",
+          "ይግቡ"
+        ],
+        "explain": "\"ምንም አይደለም\" = it is nothing, you are welcome.",
+        "explainFr": "« ምንም አይደለም » = ce n'est rien, de rien.",
+        "talk": {
+          "who": "elder",
+          "line": "በጣም አመሰግናለሁ!",
+          "wave": true,
+          "reply": "ምንም አይደለም!"
+        }
+      },
+      {
+        "id": "am-k2a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ይስጡኝ\" mean?",
+        "questionFr": "Que veut dire « ይስጡኝ » ?",
+        "correctAnswer": "Give me (polite)",
+        "options": [
+          "Take (polite)",
+          "Thank you very much",
+          "Give me (polite)",
+          "Bread"
+        ],
+        "correctAnswerFr": "Donnez-moi",
+        "optionsFr": [
+          "Prenez",
+          "Merci beaucoup",
+          "Donnez-moi",
+          "Pain"
+        ],
+        "explain": "\"ይስጡኝ\" = Give me (polite).",
+        "explainFr": "« ይስጡኝ » = Donnez-moi."
+      },
+      {
+        "id": "am-k2a2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ይውሰዱ\" mean?",
+        "questionFr": "Que veut dire « ይውሰዱ » ?",
+        "correctAnswer": "Take (polite)",
+        "options": [
+          "Take (polite)",
+          "Kolo, roasted barley",
+          "Bread",
+          "Give me (polite)"
+        ],
+        "correctAnswerFr": "Prenez",
+        "optionsFr": [
+          "Prenez",
+          "Kolo, orge grillée",
+          "Pain",
+          "Donnez-moi"
+        ],
+        "explain": "\"ይውሰዱ\" = Take (polite).",
+        "explainFr": "« ይውሰዱ » = Prenez."
+      },
+      {
+        "id": "am-k2a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ቆሎ\" mean?",
+        "questionFr": "Que veut dire « ቆሎ » ?",
+        "correctAnswer": "Kolo, roasted barley",
+        "options": [
+          "Kolo, roasted barley",
+          "Bread",
+          "It is nothing, you're welcome",
+          "Take (polite)"
+        ],
+        "correctAnswerFr": "Kolo, orge grillée",
+        "optionsFr": [
+          "Kolo, orge grillée",
+          "Pain",
+          "Ce n'est rien, de rien",
+          "Prenez"
+        ],
+        "explain": "\"ቆሎ\" = roasted barley (and chickpeas), the snack served with coffee.",
+        "explainFr": "« ቆሎ » = orge grillée (et pois chiches), le grignotage servi avec le café."
+      },
+      {
+        "id": "am-k2a2-q9",
+        "type": "multiple-choice",
+        "question": "Meron asks: \"አንድ ዳቦ ይስጡኝ።\" Give the right number.",
+        "questionFr": "Meron demande : « አንድ ዳቦ ይስጡኝ። » Donne le bon nombre.",
+        "correctAnswer": "1",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "\"አንድ ዳቦ ይስጡኝ\" = give me one loaf of bread. \"አንድ\" = one.",
+        "explainFr": "« አንድ ዳቦ ይስጡኝ » = donnez-moi un pain. « አንድ » = un.",
+        "act": {
+          "scene": "obi",
+          "line": "አንድ ዳቦ ይስጡኝ።",
+          "npc": "woman",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "am-k2a2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Kolo, roasted barley\" in Amharic?",
+        "questionFr": "Comment dit-on « Kolo, orge grillée » en amharique ?",
+        "correctAnswer": "ቆሎ",
+        "options": [
+          "ቆሎ",
+          "በጣም አመሰግናለሁ",
+          "ምንም አይደለም",
+          "ይስጡኝ"
+        ],
+        "explain": "\"ቆሎ\" = roasted barley (and chickpeas), the snack served with coffee.",
+        "explainFr": "« ቆሎ » = orge grillée (et pois chiches), le grignotage servi avec le café."
+      },
+      {
+        "id": "am-k2a2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Give me (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Donnez-moi » en amharique ?",
+        "correctAnswer": "ይስጡኝ",
+        "options": [
+          "በጣም አመሰግናለሁ",
+          "ዳቦ",
+          "ምንም አይደለም",
+          "ይስጡኝ"
+        ],
+        "explain": "\"ይስጡኝ\" = Give me (polite).",
+        "explainFr": "« ይስጡኝ » = Donnez-moi."
+      },
+      {
+        "id": "am-k2a2-q12",
+        "type": "type-answer",
+        "question": "Type \"It is nothing, you're welcome\" in Amharic",
+        "questionFr": "Écris « Ce n'est rien, de rien » en amharique",
+        "correctAnswer": "ምንም አይደለም",
+        "explain": "\"ምንም\" = nothing, \"አይደለም\" = it is not: it is nothing.",
+        "explainFr": "« ምንም » = rien, « አይደለም » = ce n'est pas : ce n'est rien."
+      },
+      {
+        "id": "am-k2a2-q13",
+        "type": "multiple-choice",
+        "question": "Dawit holds out a bowl of kolo: \"ቆሎ ይውሰዱ!\" What does he say?",
+        "questionFr": "Dawit tend un bol de kolo : « ቆሎ ይውሰዱ ! » Que dit-il ?",
+        "correctAnswer": "Take some kolo!",
+        "options": [
+          "Take some kolo!",
+          "Give me the kolo!",
+          "The kolo is gone!",
+          "Go home!"
+        ],
+        "correctAnswerFr": "Prenez du kolo !",
+        "optionsFr": [
+          "Prenez du kolo !",
+          "Donnez-moi le kolo !",
+          "Il n'y a plus de kolo !",
+          "Rentrez !"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "ቆሎ ይውሰዱ!",
+          "reply": "አመሰግናለሁ!"
+        }
+      },
+      {
+        "id": "am-k2a2-q14",
+        "type": "type-answer",
+        "question": "Type \"Thank you very much\" in Amharic",
+        "questionFr": "Écris « Merci beaucoup » en amharique",
+        "correctAnswer": "በጣም አመሰግናለሁ",
+        "explain": "\"በጣም\" = very: thank you very much.",
+        "explainFr": "« በጣም » = très : merci beaucoup."
+      },
+      {
+        "id": "am-k2a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bread\" in Amharic?",
+        "questionFr": "Comment dit-on « Pain » en amharique ?",
+        "correctAnswer": "ዳቦ",
+        "options": [
+          "ዳቦ",
+          "በጣም አመሰግናለሁ",
+          "ምንም አይደለም",
+          "ቆሎ"
+        ],
+        "explain": "\"ዳቦ\" = Bread.",
+        "explainFr": "« ዳቦ » = Pain."
+      },
+      {
+        "id": "am-k2a2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is nothing, you're welcome\" in Amharic?",
+        "questionFr": "Comment dit-on « Ce n'est rien, de rien » en amharique ?",
+        "correctAnswer": "ምንም አይደለም",
+        "options": [
+          "ይውሰዱ",
+          "ይስጡኝ",
+          "ቆሎ",
+          "ምንም አይደለም"
+        ],
+        "explain": "\"ምንም\" = nothing, \"አይደለም\" = it is not: it is nothing.",
+        "explainFr": "« ምንም » = rien, « አይደለም » = ce n'est pas : ce n'est rien."
+      },
+      {
+        "id": "am-k2a2-q17",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"ቅርጫቱን ይውሰዱ።\"",
+        "questionFr": "Fais ce que dit Meron : « ቅርጫቱን ይውሰዱ። »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Help her: take the basket.",
+        "explainFr": "Aide-la : prends le panier.",
+        "act": {
+          "scene": "obi",
+          "line": "ቅርጫቱን ይውሰዱ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k2a2-q18",
+        "type": "type-answer",
+        "question": "Type \"Bread\" in Amharic",
+        "questionFr": "Écris « Pain » en amharique",
+        "correctAnswer": "ዳቦ",
+        "explain": "\"ዳቦ\" = Bread.",
+        "explainFr": "« ዳቦ » = Pain."
+      },
+      {
+        "id": "am-k2a2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thank you very much\" in Amharic?",
+        "questionFr": "Comment dit-on « Merci beaucoup » en amharique ?",
+        "correctAnswer": "በጣም አመሰግናለሁ",
+        "options": [
+          "ምንም አይደለም",
+          "ይስጡኝ",
+          "በጣም አመሰግናለሁ",
+          "ይውሰዱ"
+        ],
+        "explain": "\"በጣም\" = very: thank you very much.",
+        "explainFr": "« በጣም » = très : merci beaucoup."
+      },
+      {
+        "id": "am-k2a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Take (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Prenez » en amharique ?",
+        "correctAnswer": "ይውሰዱ",
+        "options": [
+          "በጣም አመሰግናለሁ",
+          "ዳቦ",
+          "ምንም አይደለም",
+          "ይውሰዱ"
+        ],
+        "explain": "\"ይውሰዱ\" = Take (polite).",
+        "explainFr": "« ይውሰዱ » = Prenez."
+      }
+    ]
+  },
+  {
+    "id": "am-k2a-3",
+    "stageId": "amharic-stage-2",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "ይቅርታ! Saying sorry",
+    "titleFr": "ይቅርታ ! Demander pardon",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k2a3-q1",
+        "type": "multiple-choice",
+        "question": "What does \"ተሳሳትኩ\" mean?",
+        "questionFr": "Que veut dire « ተሳሳትኩ » ?",
+        "correctAnswer": "I made a mistake",
+        "options": [
+          "It fell",
+          "Be careful (polite)",
+          "Sorry, forgive me",
+          "I made a mistake"
+        ],
+        "correctAnswerFr": "Je me suis trompé",
+        "optionsFr": [
+          "Il est tombé",
+          "Faites attention",
+          "Pardon, excusez-moi",
+          "Je me suis trompé"
+        ],
+        "explain": "\"ተሳሳትኩ\" = I made a mistake.",
+        "explainFr": "« ተሳሳትኩ » = Je me suis trompé."
+      },
+      {
+        "id": "am-k2a3-q2",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"ቅርጫቱ ወደቀ! ያንሱት።\"",
+        "questionFr": "Fais ce que dit Meron : « ቅርጫቱ ወደቀ! ያንሱት። »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "\"ወደቀ\" = it fell; \"ያንሱት\" = pick it up (polite).",
+        "explainFr": "« ወደቀ » = c'est tombé ; « ያንሱት » = ramassez-le.",
+        "act": {
+          "scene": "obi",
+          "line": "ቅርጫቱ ወደቀ! ያንሱት።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k2a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ወደቀ\" mean?",
+        "questionFr": "Que veut dire « ወደቀ » ?",
+        "correctAnswer": "It fell",
+        "options": [
+          "It fell",
+          "Be careful (polite)",
+          "Sorry, forgive me",
+          "Take heart (to a girl)"
+        ],
+        "correctAnswerFr": "Il est tombé",
+        "optionsFr": [
+          "Il est tombé",
+          "Faites attention",
+          "Pardon, excusez-moi",
+          "Courage (à une fille)"
+        ],
+        "explain": "\"ወደቀ\" = It fell.",
+        "explainFr": "« ወደቀ » = Il est tombé."
+      },
+      {
+        "id": "am-k2a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"ይቅርታ\" mean?",
+        "questionFr": "Que veut dire « ይቅርታ » ?",
+        "correctAnswer": "Sorry, forgive me",
+        "options": [
+          "Sorry, forgive me",
+          "It fell",
+          "No problem",
+          "Take heart (to a girl)"
+        ],
+        "correctAnswerFr": "Pardon, excusez-moi",
+        "optionsFr": [
+          "Pardon, excusez-moi",
+          "Il est tombé",
+          "Pas de problème",
+          "Courage (à une fille)"
+        ],
+        "explain": "\"ይቅርታ\" = Sorry, forgive me.",
+        "explainFr": "« ይቅርታ » = Pardon, excusez-moi."
+      },
+      {
+        "id": "am-k2a3-q5",
+        "type": "multiple-choice",
+        "question": "You give the grandfather salt instead of water. What do you say?",
+        "questionFr": "Tu donnes du sel au grand-père au lieu de l'eau. Que dis-tu ?",
+        "correctAnswer": "ተሳሳትኩ፣ ይቅርታ",
+        "options": [
+          "ተሳሳትኩ፣ ይቅርታ",
+          "ችግር የለም",
+          "በጣም አመሰግናለሁ",
+          "እንኳን ደህና መጡ"
+        ],
+        "explain": "\"ተሳሳትኩ\" = I made a mistake; \"ይቅርታ\" = sorry, forgive me.",
+        "explainFr": "« ተሳሳትኩ » = je me suis trompé ; « ይቅርታ » = pardon."
+      },
+      {
+        "id": "am-k2a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ችግር የለም\" mean?",
+        "questionFr": "Que veut dire « ችግር የለም » ?",
+        "correctAnswer": "No problem",
+        "options": [
+          "Be careful (polite)",
+          "It fell",
+          "Sorry, forgive me",
+          "No problem"
+        ],
+        "correctAnswerFr": "Pas de problème",
+        "optionsFr": [
+          "Faites attention",
+          "Il est tombé",
+          "Pardon, excusez-moi",
+          "Pas de problème"
+        ],
+        "explain": "\"ችግር\" = problem, \"የለም\" = there is not.",
+        "explainFr": "« ችግር » = problème, « የለም » = il n'y a pas."
+      },
+      {
+        "id": "am-k2a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ይጠንቀቁ\" mean?",
+        "questionFr": "Que veut dire « ይጠንቀቁ » ?",
+        "correctAnswer": "Be careful (polite)",
+        "options": [
+          "Sorry, forgive me",
+          "No problem",
+          "Be careful (polite)",
+          "It fell"
+        ],
+        "correctAnswerFr": "Faites attention",
+        "optionsFr": [
+          "Pardon, excusez-moi",
+          "Pas de problème",
+          "Faites attention",
+          "Il est tombé"
+        ],
+        "explain": "\"ይጠንቀቁ\" = Be careful (polite).",
+        "explainFr": "« ይጠንቀቁ » = Faites attention."
+      },
+      {
+        "id": "am-k2a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"አይዞሽ\" mean?",
+        "questionFr": "Que veut dire « አይዞሽ » ?",
+        "correctAnswer": "Take heart (to a girl)",
+        "options": [
+          "Sorry, forgive me",
+          "No problem",
+          "Take heart (to a girl)",
+          "Be careful (polite)"
+        ],
+        "correctAnswerFr": "Courage (à une fille)",
+        "optionsFr": [
+          "Pardon, excusez-moi",
+          "Pas de problème",
+          "Courage (à une fille)",
+          "Faites attention"
+        ],
+        "explain": "\"አይዞሽ\" to a girl, \"አይዞህ\" to a boy: when someone is hurt or sad.",
+        "explainFr": "« አይዞሽ » à une fille, « አይዞህ » à un garçon : quand quelqu'un a mal ou est triste."
+      },
+      {
+        "id": "am-k2a3-q9",
+        "type": "multiple-choice",
+        "question": "The grandfather answers \"ችግር የለም።\" What does he mean?",
+        "questionFr": "Le grand-père répond « ችግር የለም። » Que veut-il dire ?",
+        "correctAnswer": "No problem",
+        "options": [
+          "No problem",
+          "Go away",
+          "Bring more",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Pas de problème",
+        "optionsFr": [
+          "Pas de problème",
+          "Va-t-en",
+          "Apporte encore",
+          "Assieds-toi"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "ችግር የለም።"
+        }
+      },
+      {
+        "id": "am-k2a3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"It fell\" in Amharic?",
+        "questionFr": "Comment dit-on « Il est tombé » en amharique ?",
+        "correctAnswer": "ወደቀ",
+        "options": [
+          "ወደቀ",
+          "ችግር የለም",
+          "ይቅርታ",
+          "ተሳሳትኩ"
+        ],
+        "explain": "\"ወደቀ\" = It fell.",
+        "explainFr": "« ወደቀ » = Il est tombé."
+      },
+      {
+        "id": "am-k2a3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Take heart (to a girl)\" in Amharic?",
+        "questionFr": "Comment dit-on « Courage (à une fille) » en amharique ?",
+        "correctAnswer": "አይዞሽ",
+        "options": [
+          "ወደቀ",
+          "ተሳሳትኩ",
+          "ይቅርታ",
+          "አይዞሽ"
+        ],
+        "explain": "\"አይዞሽ\" to a girl, \"አይዞህ\" to a boy: when someone is hurt or sad.",
+        "explainFr": "« አይዞሽ » à une fille, « አይዞህ » à un garçon : quand quelqu'un a mal ou est triste."
+      },
+      {
+        "id": "am-k2a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sorry, forgive me\" in Amharic?",
+        "questionFr": "Comment dit-on « Pardon, excusez-moi » en amharique ?",
+        "correctAnswer": "ይቅርታ",
+        "options": [
+          "ችግር የለም",
+          "ይቅርታ",
+          "አይዞሽ",
+          "ወደቀ"
+        ],
+        "explain": "\"ይቅርታ\" = Sorry, forgive me.",
+        "explainFr": "« ይቅርታ » = Pardon, excusez-moi."
+      },
+      {
+        "id": "am-k2a3-q13",
+        "type": "multiple-choice",
+        "question": "Meron cuts her hand. What do you say?",
+        "questionFr": "Meron se coupe la main. Que dis-tu ?",
+        "correctAnswer": "አይዞሽ",
+        "options": [
+          "አይዞሽ",
+          "ተሳሳትኩ",
+          "እንኳን ደህና መጡ",
+          "ይውሰዱ"
+        ],
+        "explain": "\"አይዞሽ\" = take heart, to a girl. \"ይቅርታ\" = sorry, for your own mistake.",
+        "explainFr": "« አይዞሽ » = courage, à une fille. « ይቅርታ » = pardon, pour ta propre erreur."
+      },
+      {
+        "id": "am-k2a3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"No problem\" in Amharic?",
+        "questionFr": "Comment dit-on « Pas de problème » en amharique ?",
+        "correctAnswer": "ችግር የለም",
+        "options": [
+          "ችግር የለም",
+          "ይቅርታ",
+          "አይዞሽ",
+          "ወደቀ"
+        ],
+        "explain": "\"ችግር\" = problem, \"የለም\" = there is not.",
+        "explainFr": "« ችግር » = problème, « የለም » = il n'y a pas."
+      },
+      {
+        "id": "am-k2a3-q15",
+        "type": "type-answer",
+        "question": "Type \"It fell\" in Amharic",
+        "questionFr": "Écris « Il est tombé » en amharique",
+        "correctAnswer": "ወደቀ",
+        "explain": "\"ወደቀ\" = It fell.",
+        "explainFr": "« ወደቀ » = Il est tombé."
+      },
+      {
+        "id": "am-k2a3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Be careful (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Faites attention » en amharique ?",
+        "correctAnswer": "ይጠንቀቁ",
+        "options": [
+          "ችግር የለም",
+          "ወደቀ",
+          "ይቅርታ",
+          "ይጠንቀቁ"
+        ],
+        "explain": "\"ይጠንቀቁ\" = Be careful (polite).",
+        "explainFr": "« ይጠንቀቁ » = Faites attention."
+      },
+      {
+        "id": "am-k2a3-q17",
+        "type": "multiple-choice",
+        "question": "The floor is slippery. Dawit says \"ይጠንቀቁ!\" What does he mean?",
+        "questionFr": "Le sol est glissant. Dawit dit « ይጠንቀቁ ! » Que veut-il dire ?",
+        "correctAnswer": "Be careful!",
+        "options": [
+          "Be careful!",
+          "Run!",
+          "Sit down!",
+          "Thank you!"
+        ],
+        "correctAnswerFr": "Faites attention !",
+        "optionsFr": [
+          "Faites attention !",
+          "Courez !",
+          "Asseyez-vous !",
+          "Merci !"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "ይጠንቀቁ!"
+        }
+      },
+      {
+        "id": "am-k2a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"I made a mistake\" in Amharic?",
+        "questionFr": "Comment dit-on « Je me suis trompé » en amharique ?",
+        "correctAnswer": "ተሳሳትኩ",
+        "options": [
+          "ተሳሳትኩ",
+          "ይቅርታ",
+          "ወደቀ",
+          "ይጠንቀቁ"
+        ],
+        "explain": "\"ተሳሳትኩ\" = I made a mistake.",
+        "explainFr": "« ተሳሳትኩ » = Je me suis trompé."
+      },
+      {
+        "id": "am-k2a3-q19",
+        "type": "type-answer",
+        "question": "Type \"Sorry, forgive me\" in Amharic",
+        "questionFr": "Écris « Pardon, excusez-moi » en amharique",
+        "correctAnswer": "ይቅርታ",
+        "explain": "\"ይቅርታ\" = Sorry, forgive me.",
+        "explainFr": "« ይቅርታ » = Pardon, excusez-moi."
+      },
+      {
+        "id": "am-k2a3-q20",
+        "type": "type-answer",
+        "question": "Type \"I made a mistake\" in Amharic",
+        "questionFr": "Écris « Je me suis trompé » en amharique",
+        "correctAnswer": "ተሳሳትኩ",
+        "explain": "\"ተሳሳትኩ\" = I made a mistake.",
+        "explainFr": "« ተሳሳትኩ » = Je me suis trompé."
+      }
+    ]
+  },
+  {
+    "id": "am-k2a-4",
+    "stageId": "amharic-stage-2",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "ይነሱ! ይጨፍሩ! Yonas's kebero and the eskista",
+    "titleFr": "ይነሱ ! ይጨፍሩ ! Le kebero de Yonas et l'eskista",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k2a4-q1",
+        "type": "multiple-choice",
+        "question": "Yonas beats his kebero. What is a kebero?",
+        "questionFr": "Yonas frappe son kebero. Qu'est-ce qu'un kebero ?",
+        "correctAnswer": "A drum",
+        "options": [
+          "A drum",
+          "A flute",
+          "A cooking pot",
+          "A chair"
+        ],
+        "correctAnswerFr": "Un tambour",
+        "optionsFr": [
+          "Un tambour",
+          "Une flûte",
+          "Une marmite",
+          "Une chaise"
+        ]
+      },
+      {
+        "id": "am-k2a4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"ከበሮ\" mean?",
+        "questionFr": "Que veut dire « ከበሮ » ?",
+        "correctAnswer": "Kebero (drum)",
+        "options": [
+          "Go (polite)",
+          "Dance (polite)",
+          "Kebero (drum)",
+          "Eskista (shoulder dance)"
+        ],
+        "correctAnswerFr": "Kebero (tambour)",
+        "optionsFr": [
+          "Allez",
+          "Dansez",
+          "Kebero (tambour)",
+          "Eskista (danse des épaules)"
+        ],
+        "explain": "\"ከበሮ\" = the big two-headed drum, played at church feasts and weddings.",
+        "explainFr": "« ከበሮ » = le grand tambour à deux peaux, joué aux fêtes d'église et aux mariages."
+      },
+      {
+        "id": "am-k2a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"እስክስታ\" mean?",
+        "questionFr": "Que veut dire « እስክስታ » ?",
+        "correctAnswer": "Eskista (shoulder dance)",
+        "options": [
+          "Now",
+          "Eskista (shoulder dance)",
+          "Dance (polite)",
+          "Go (polite)"
+        ],
+        "correctAnswerFr": "Eskista (danse des épaules)",
+        "optionsFr": [
+          "Maintenant",
+          "Eskista (danse des épaules)",
+          "Dansez",
+          "Allez"
+        ],
+        "explain": "\"እስክስታ\" = the Amhara dance where the shoulders shake and bounce.",
+        "explainFr": "« እስክስታ » = la danse amhara où les épaules tremblent et rebondissent."
+      },
+      {
+        "id": "am-k2a4-q4",
+        "type": "multiple-choice",
+        "question": "Do what Yonas says: \"ይነሱ!\"",
+        "questionFr": "Fais ce que dit Yonas : « ይነሱ! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Bring water",
+          "Go left"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Apporte de l'eau",
+          "Va à gauche"
+        ],
+        "explain": "\"ይነሱ\" = stand up.",
+        "explainFr": "« ይነሱ » = levez-vous.",
+        "act": {
+          "scene": "obi",
+          "line": "ይነሱ!",
+          "npc": "obinna",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "am-k2a4-q5",
+        "type": "multiple-choice",
+        "question": "What does \"ጭፈራ\" mean?",
+        "questionFr": "Que veut dire « ጭፈራ » ?",
+        "correctAnswer": "Dancing",
+        "options": [
+          "Dancing",
+          "Eskista (shoulder dance)",
+          "Now",
+          "Song"
+        ],
+        "correctAnswerFr": "La danse",
+        "optionsFr": [
+          "La danse",
+          "Eskista (danse des épaules)",
+          "Maintenant",
+          "Chanson"
+        ],
+        "explain": "\"ጭፈራ\" = Dancing.",
+        "explainFr": "« ጭፈራ » = La danse."
+      },
+      {
+        "id": "am-k2a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ዘፈን\" mean?",
+        "questionFr": "Que veut dire « ዘፈን » ?",
+        "correctAnswer": "Song",
+        "options": [
+          "Eskista (shoulder dance)",
+          "Song",
+          "Now",
+          "Go (polite)"
+        ],
+        "correctAnswerFr": "Chanson",
+        "optionsFr": [
+          "Eskista (danse des épaules)",
+          "Chanson",
+          "Maintenant",
+          "Allez"
+        ],
+        "explain": "\"ዘፈን\" = Song.",
+        "explainFr": "« ዘፈን » = Chanson."
+      },
+      {
+        "id": "am-k2a4-q7",
+        "type": "multiple-choice",
+        "question": "Do what Yonas says: \"ወደዚህ ይምጡ!\"",
+        "questionFr": "Fais ce que dit Yonas : « ወደዚህ ይምጡ! »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Pick up the basket",
+          "Go right"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Ramasse le panier",
+          "Va à droite"
+        ],
+        "explain": "\"ወደዚህ ይምጡ\" = come here.",
+        "explainFr": "« ወደዚህ ይምጡ » = venez ici.",
+        "act": {
+          "scene": "obi",
+          "line": "ወደዚህ ይምጡ!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "am-k2a4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ይጨፍሩ\" mean?",
+        "questionFr": "Que veut dire « ይጨፍሩ » ?",
+        "correctAnswer": "Dance (polite)",
+        "options": [
+          "Dance (polite)",
+          "Song",
+          "Go (polite)",
+          "Dancing"
+        ],
+        "correctAnswerFr": "Dansez",
+        "optionsFr": [
+          "Dansez",
+          "Chanson",
+          "Allez",
+          "La danse"
+        ],
+        "explain": "\"ይጨፍሩ\" = Dance (polite).",
+        "explainFr": "« ይጨፍሩ » = Dansez."
+      },
+      {
+        "id": "am-k2a4-q9",
+        "type": "multiple-choice",
+        "question": "What does \"ይሂዱ\" mean?",
+        "questionFr": "Que veut dire « ይሂዱ » ?",
+        "correctAnswer": "Go (polite)",
+        "options": [
+          "Kebero (drum)",
+          "Dancing",
+          "Go (polite)",
+          "Song"
+        ],
+        "correctAnswerFr": "Allez",
+        "optionsFr": [
+          "Kebero (tambour)",
+          "La danse",
+          "Allez",
+          "Chanson"
+        ],
+        "explain": "\"ይሂዱ\" = Go (polite).",
+        "explainFr": "« ይሂዱ » = Allez."
+      },
+      {
+        "id": "am-k2a4-q10",
+        "type": "multiple-choice",
+        "question": "Do what Yonas says: \"ወደ ቀኝ ይሂዱ!\"",
+        "questionFr": "Fais ce que dit Yonas : « ወደ ቀኝ ይሂዱ! »",
+        "correctAnswer": "Go right",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "\"ወደ ቀኝ ይሂዱ\" = go to the right.",
+        "explainFr": "« ወደ ቀኝ ይሂዱ » = allez à droite.",
+        "act": {
+          "scene": "obi",
+          "line": "ወደ ቀኝ ይሂዱ!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "am-k2a4-q11",
+        "type": "multiple-choice",
+        "question": "What does \"አሁን\" mean?",
+        "questionFr": "Que veut dire « አሁን » ?",
+        "correctAnswer": "Now",
+        "options": [
+          "Dancing",
+          "Now",
+          "Kebero (drum)",
+          "Dance (polite)"
+        ],
+        "correctAnswerFr": "Maintenant",
+        "optionsFr": [
+          "La danse",
+          "Maintenant",
+          "Kebero (tambour)",
+          "Dansez"
+        ],
+        "explain": "\"አሁን\" = Now.",
+        "explainFr": "« አሁን » = Maintenant."
+      },
+      {
+        "id": "am-k2a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dance (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Dansez » en amharique ?",
+        "correctAnswer": "ይጨፍሩ",
+        "options": [
+          "ይጨፍሩ",
+          "ዘፈን",
+          "ከበሮ",
+          "ይሂዱ"
+        ],
+        "explain": "\"ይጨፍሩ\" = Dance (polite).",
+        "explainFr": "« ይጨፍሩ » = Dansez."
+      },
+      {
+        "id": "am-k2a4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Yonas says: \"ወደ ግራ ይሂዱ!\"",
+        "questionFr": "Fais ce que dit Yonas : « ወደ ግራ ይሂዱ! »",
+        "correctAnswer": "Go left",
+        "options": [
+          "Sit down",
+          "Pick up the basket",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Assieds-toi",
+          "Ramasse le panier",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "\"ወደ ግራ ይሂዱ\" = go to the left.",
+        "explainFr": "« ወደ ግራ ይሂዱ » = allez à gauche.",
+        "act": {
+          "scene": "obi",
+          "line": "ወደ ግራ ይሂዱ!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "am-k2a4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Go (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Allez » en amharique ?",
+        "correctAnswer": "ይሂዱ",
+        "options": [
+          "ይጨፍሩ",
+          "ይሂዱ",
+          "ዘፈን",
+          "እስክስታ"
+        ],
+        "explain": "\"ይሂዱ\" = Go (polite).",
+        "explainFr": "« ይሂዱ » = Allez."
+      },
+      {
+        "id": "am-k2a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dancing\" in Amharic?",
+        "questionFr": "Comment dit-on « La danse » en amharique ?",
+        "correctAnswer": "ጭፈራ",
+        "options": [
+          "ዘፈን",
+          "አሁን",
+          "ይጨፍሩ",
+          "ጭፈራ"
+        ],
+        "explain": "\"ጭፈራ\" = Dancing.",
+        "explainFr": "« ጭፈራ » = La danse."
+      },
+      {
+        "id": "am-k2a4-q16",
+        "type": "multiple-choice",
+        "question": "Do what Yonas says: \"እስክስታ ይጨፍሩ!\"",
+        "questionFr": "Fais ce que dit Yonas : « እስክስታ ይጨፍሩ! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "\"ይጨፍሩ\" = dance! Shake your shoulders: eskista.",
+        "explainFr": "« ይጨፍሩ » = dansez ! Les épaules : l'eskista.",
+        "act": {
+          "scene": "obi",
+          "line": "እስክስታ ይጨፍሩ!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "am-k2a4-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eskista (shoulder dance)\" in Amharic?",
+        "questionFr": "Comment dit-on « Eskista (danse des épaules) » en amharique ?",
+        "correctAnswer": "እስክስታ",
+        "options": [
+          "ጭፈራ",
+          "አሁን",
+          "ይሂዱ",
+          "እስክስታ"
+        ],
+        "explain": "\"እስክስታ\" = the Amhara dance where the shoulders shake and bounce.",
+        "explainFr": "« እስክስታ » = la danse amhara où les épaules tremblent et rebondissent."
+      },
+      {
+        "id": "am-k2a4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Song\" in Amharic?",
+        "questionFr": "Comment dit-on « Chanson » en amharique ?",
+        "correctAnswer": "ዘፈን",
+        "options": [
+          "እስክስታ",
+          "ዘፈን",
+          "አሁን",
+          "ከበሮ"
+        ],
+        "explain": "\"ዘፈን\" = Song.",
+        "explainFr": "« ዘፈን » = Chanson."
+      },
+      {
+        "id": "am-k2a4-q19",
+        "type": "multiple-choice",
+        "question": "Do what Yonas says: \"ጎበዝ! አሁን ይቀመጡ።\"",
+        "questionFr": "Fais ce que dit Yonas : « ጎበዝ! አሁን ይቀመጡ። »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Bring water",
+          "Dance"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Apporte de l'eau",
+          "Danse"
+        ],
+        "explain": "\"አሁን\" = now; \"ይቀመጡ\" = sit down.",
+        "explainFr": "« አሁን » = maintenant ; « ይቀመጡ » = asseyez-vous.",
+        "act": {
+          "scene": "obi",
+          "line": "ጎበዝ! አሁን ይቀመጡ።",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "am-k2a4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Kebero (drum)\" in Amharic?",
+        "questionFr": "Comment dit-on « Kebero (tambour) » en amharique ?",
+        "correctAnswer": "ከበሮ",
+        "options": [
+          "ዘፈን",
+          "ከበሮ",
+          "ይሂዱ",
+          "ይጨፍሩ"
+        ],
+        "explain": "\"ከበሮ\" = the big two-headed drum, played at church feasts and weddings.",
+        "explainFr": "« ከበሮ » = le grand tambour à deux peaux, joué aux fêtes d'église et aux mariages."
+      }
+    ]
+  },
+  {
+    "id": "am-k2a-5",
+    "stageId": "amharic-stage-2",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the grandfather's chest",
+    "titleFr": "Révision : le coffre du grand-père",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k2a5-q1",
+        "type": "multiple-choice",
+        "question": "Meron asks: \"አንድ ዳቦ ይስጡኝ።\" Give the right number.",
+        "questionFr": "Meron demande : « አንድ ዳቦ ይስጡኝ። » Donne le bon nombre.",
+        "correctAnswer": "1",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "\"አንድ ዳቦ ይስጡኝ\" = give me one loaf of bread. \"አንድ\" = one.",
+        "explainFr": "« አንድ ዳቦ ይስጡኝ » = donnez-moi un pain. « አንድ » = un.",
+        "act": {
+          "scene": "obi",
+          "line": "አንድ ዳቦ ይስጡኝ።",
+          "npc": "woman",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "am-k2a5-q2",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"እንግዳ፣ ወደዚህ ይምጡ።\"",
+        "questionFr": "Fais ce que dit Meron : « እንግዳ፣ ወደዚህ ይምጡ። »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Ramasse le panier"
+        ],
+        "explain": "Meron calls the guest over: you!",
+        "explainFr": "Meron appelle l'invité : toi !",
+        "act": {
+          "scene": "obi",
+          "line": "እንግዳ፣ ወደዚህ ይምጡ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k2a5-q3",
+        "type": "multiple-choice",
+        "question": "You give the grandfather salt instead of water. What do you say?",
+        "questionFr": "Tu donnes du sel au grand-père au lieu de l'eau. Que dis-tu ?",
+        "correctAnswer": "ተሳሳትኩ፣ ይቅርታ",
+        "options": [
+          "ተሳሳትኩ፣ ይቅርታ",
+          "ችግር የለም",
+          "በጣም አመሰግናለሁ",
+          "እንኳን ደህና መጡ"
+        ],
+        "explain": "\"ተሳሳትኩ\" = I made a mistake; \"ይቅርታ\" = sorry, forgive me.",
+        "explainFr": "« ተሳሳትኩ » = je me suis trompé ; « ይቅርታ » = pardon."
+      },
+      {
+        "id": "am-k2a5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sit here\" in Amharic?",
+        "questionFr": "Comment dit-on « Asseyez-vous ici » en amharique ?",
+        "correctAnswer": "እዚህ ይቀመጡ",
+        "options": [
+          "እንግዳ",
+          "ጎረቤት",
+          "እዚህ ይቀመጡ",
+          "ይግቡ"
+        ],
+        "explain": "\"እዚህ\" = here, \"ይቀመጡ\" = sit (polite).",
+        "explainFr": "« እዚህ » = ici, « ይቀመጡ » = asseyez-vous."
+      },
+      {
+        "id": "am-k2a5-q5",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"ቅርጫቱ ወደቀ! ያንሱት።\"",
+        "questionFr": "Fais ce que dit Meron : « ቅርጫቱ ወደቀ! ያንሱት። »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "\"ወደቀ\" = it fell; \"ያንሱት\" = pick it up (polite).",
+        "explainFr": "« ወደቀ » = c'est tombé ; « ያንሱት » = ramassez-le.",
+        "act": {
+          "scene": "obi",
+          "line": "ቅርጫቱ ወደቀ! ያንሱት።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k2a5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ይጨፍሩ\" mean?",
+        "questionFr": "Que veut dire « ይጨፍሩ » ?",
+        "correctAnswer": "Dance (polite)",
+        "options": [
+          "Dance (polite)",
+          "Song",
+          "Go (polite)",
+          "Dancing"
+        ],
+        "correctAnswerFr": "Dansez",
+        "optionsFr": [
+          "Dansez",
+          "Chanson",
+          "Allez",
+          "La danse"
+        ],
+        "explain": "\"ይጨፍሩ\" = Dance (polite).",
+        "explainFr": "« ይጨፍሩ » = Dansez."
+      },
+      {
+        "id": "am-k2a5-q7",
+        "type": "type-answer",
+        "question": "Type \"Guest, stranger\" in Amharic",
+        "questionFr": "Écris « Invité, étranger » en amharique",
+        "correctAnswer": "እንግዳ",
+        "explain": "\"እንግዳ\" = Guest, stranger.",
+        "explainFr": "« እንግዳ » = Invité, étranger."
+      },
+      {
+        "id": "am-k2a5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ችግር የለም\" mean?",
+        "questionFr": "Que veut dire « ችግር የለም » ?",
+        "correctAnswer": "No problem",
+        "options": [
+          "Be careful (polite)",
+          "It fell",
+          "Sorry, forgive me",
+          "No problem"
+        ],
+        "correctAnswerFr": "Pas de problème",
+        "optionsFr": [
+          "Faites attention",
+          "Il est tombé",
+          "Pardon, excusez-moi",
+          "Pas de problème"
+        ],
+        "explain": "\"ችግር\" = problem, \"የለም\" = there is not.",
+        "explainFr": "« ችግር » = problème, « የለም » = il n'y a pas."
+      },
+      {
+        "id": "am-k2a5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"እዚህ ይቀመጡ\" mean?",
+        "questionFr": "Que veut dire « እዚህ ይቀመጡ » ?",
+        "correctAnswer": "Sit here",
+        "options": [
+          "Your house (polite)",
+          "Jebena, the clay coffee pot",
+          "Come in (polite)",
+          "Sit here"
+        ],
+        "correctAnswerFr": "Asseyez-vous ici",
+        "optionsFr": [
+          "Votre maison",
+          "Jebena, la cafetière en terre",
+          "Entrez",
+          "Asseyez-vous ici"
+        ],
+        "explain": "\"እዚህ\" = here, \"ይቀመጡ\" = sit (polite).",
+        "explainFr": "« እዚህ » = ici, « ይቀመጡ » = asseyez-vous."
+      },
+      {
+        "id": "am-k2a5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sorry, forgive me\" in Amharic?",
+        "questionFr": "Comment dit-on « Pardon, excusez-moi » en amharique ?",
+        "correctAnswer": "ይቅርታ",
+        "options": [
+          "ችግር የለም",
+          "ይቅርታ",
+          "አይዞሽ",
+          "ወደቀ"
+        ],
+        "explain": "\"ይቅርታ\" = Sorry, forgive me.",
+        "explainFr": "« ይቅርታ » = Pardon, excusez-moi."
+      },
+      {
+        "id": "am-k2a5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thank you very much\" in Amharic?",
+        "questionFr": "Comment dit-on « Merci beaucoup » en amharique ?",
+        "correctAnswer": "በጣም አመሰግናለሁ",
+        "options": [
+          "ምንም አይደለም",
+          "ይስጡኝ",
+          "በጣም አመሰግናለሁ",
+          "ይውሰዱ"
+        ],
+        "explain": "\"በጣም\" = very: thank you very much.",
+        "explainFr": "« በጣም » = très : merci beaucoup."
+      },
+      {
+        "id": "am-k2a5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"ቆሎ\" mean?",
+        "questionFr": "Que veut dire « ቆሎ » ?",
+        "correctAnswer": "Kolo, roasted barley",
+        "options": [
+          "Kolo, roasted barley",
+          "Bread",
+          "It is nothing, you're welcome",
+          "Take (polite)"
+        ],
+        "correctAnswerFr": "Kolo, orge grillée",
+        "optionsFr": [
+          "Kolo, orge grillée",
+          "Pain",
+          "Ce n'est rien, de rien",
+          "Prenez"
+        ],
+        "explain": "\"ቆሎ\" = roasted barley (and chickpeas), the snack served with coffee.",
+        "explainFr": "« ቆሎ » = orge grillée (et pois chiches), le grignotage servi avec le café."
+      },
+      {
+        "id": "am-k2a5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Give me (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Donnez-moi » en amharique ?",
+        "correctAnswer": "ይስጡኝ",
+        "options": [
+          "በጣም አመሰግናለሁ",
+          "ዳቦ",
+          "ምንም አይደለም",
+          "ይስጡኝ"
+        ],
+        "explain": "\"ይስጡኝ\" = Give me (polite).",
+        "explainFr": "« ይስጡኝ » = Donnez-moi."
+      },
+      {
+        "id": "am-k2a5-q14",
+        "type": "multiple-choice",
+        "question": "Yonas beats his kebero. What is a kebero?",
+        "questionFr": "Yonas frappe son kebero. Qu'est-ce qu'un kebero ?",
+        "correctAnswer": "A drum",
+        "options": [
+          "A drum",
+          "A flute",
+          "A cooking pot",
+          "A chair"
+        ],
+        "correctAnswerFr": "Un tambour",
+        "optionsFr": [
+          "Un tambour",
+          "Une flûte",
+          "Une marmite",
+          "Une chaise"
+        ]
+      },
+      {
+        "id": "am-k2a5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"ይሂዱ\" mean?",
+        "questionFr": "Que veut dire « ይሂዱ » ?",
+        "correctAnswer": "Go (polite)",
+        "options": [
+          "Kebero (drum)",
+          "Dancing",
+          "Go (polite)",
+          "Song"
+        ],
+        "correctAnswerFr": "Allez",
+        "optionsFr": [
+          "Kebero (tambour)",
+          "La danse",
+          "Allez",
+          "Chanson"
+        ],
+        "explain": "\"ይሂዱ\" = Go (polite).",
+        "explainFr": "« ይሂዱ » = Allez."
+      },
+      {
+        "id": "am-k2a5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Take (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Prenez » en amharique ?",
+        "correctAnswer": "ይውሰዱ",
+        "options": [
+          "በጣም አመሰግናለሁ",
+          "ዳቦ",
+          "ምንም አይደለም",
+          "ይውሰዱ"
+        ],
+        "explain": "\"ይውሰዱ\" = Take (polite).",
+        "explainFr": "« ይውሰዱ » = Prenez."
+      },
+      {
+        "id": "am-k2a5-q17",
+        "type": "multiple-choice",
+        "question": "Do what Yonas says: \"ወደ ግራ ይሂዱ!\"",
+        "questionFr": "Fais ce que dit Yonas : « ወደ ግራ ይሂዱ! »",
+        "correctAnswer": "Go left",
+        "options": [
+          "Sit down",
+          "Pick up the basket",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Assieds-toi",
+          "Ramasse le panier",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "\"ወደ ግራ ይሂዱ\" = go to the left.",
+        "explainFr": "« ወደ ግራ ይሂዱ » = allez à gauche.",
+        "act": {
+          "scene": "obi",
+          "line": "ወደ ግራ ይሂዱ!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "am-k2a5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"ወደቀ\" mean?",
+        "questionFr": "Que veut dire « ወደቀ » ?",
+        "correctAnswer": "It fell",
+        "options": [
+          "It fell",
+          "Be careful (polite)",
+          "Sorry, forgive me",
+          "Take heart (to a girl)"
+        ],
+        "correctAnswerFr": "Il est tombé",
+        "optionsFr": [
+          "Il est tombé",
+          "Faites attention",
+          "Pardon, excusez-moi",
+          "Courage (à une fille)"
+        ],
+        "explain": "\"ወደቀ\" = It fell.",
+        "explainFr": "« ወደቀ » = Il est tombé."
+      },
+      {
+        "id": "am-k2a5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eskista (shoulder dance)\" in Amharic?",
+        "questionFr": "Comment dit-on « Eskista (danse des épaules) » en amharique ?",
+        "correctAnswer": "እስክስታ",
+        "options": [
+          "ጭፈራ",
+          "አሁን",
+          "ይሂዱ",
+          "እስክስታ"
+        ],
+        "explain": "\"እስክስታ\" = the Amhara dance where the shoulders shake and bounce.",
+        "explainFr": "« እስክስታ » = la danse amhara où les épaules tremblent et rebondissent."
+      },
+      {
+        "id": "am-k2a5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"ይግቡ\" mean?",
+        "questionFr": "Que veut dire « ይግቡ » ?",
+        "correctAnswer": "Come in (polite)",
+        "options": [
+          "Jebena, the clay coffee pot",
+          "Neighbour",
+          "Come in (polite)",
+          "Your house (polite)"
+        ],
+        "correctAnswerFr": "Entrez",
+        "optionsFr": [
+          "Jebena, la cafetière en terre",
+          "Voisin",
+          "Entrez",
+          "Votre maison"
+        ],
+        "explain": "\"ይግቡ\" = Come in (polite).",
+        "explainFr": "« ይግቡ » = Entrez."
+      }
+    ]
+  },
+  {
+    "id": "am-k2a-6",
+    "stageId": "amharic-stage-2",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "ቡና: the coffee ceremony",
+    "titleFr": "ቡና : la cérémonie du café",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k2a6-q1",
+        "type": "multiple-choice",
+        "question": "Evening at Gash Tesfaye's house. He asks \"እንደምን አመሹ? ሰላም ነው?\" What do you answer?",
+        "questionFr": "Le soir chez Gash Tesfaye. Il demande « እንደምን አመሹ ? ሰላም ነው ? » Que réponds-tu ?",
+        "correctAnswer": "ደህና ነኝ፣ ጋሽ",
+        "options": [
+          "ደህና ነኝ፣ ጋሽ",
+          "ደህና ነኝ፣ ጓደኛዬ",
+          "ደህና እደሩ",
+          "ይውሰዱ"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "እንደምን አመሹ? ሰላም ነው?",
+          "wave": true,
+          "reply": "ደህና ነኝ፣ ጋሽ!"
+        }
+      },
+      {
+        "id": "am-k2a6-q2",
+        "type": "type-answer",
+        "question": "Type \"Bread\" in Amharic",
+        "questionFr": "Écris « Pain » en amharique",
+        "correctAnswer": "ዳቦ",
+        "explain": "\"ዳቦ\" = Bread.",
+        "explainFr": "« ዳቦ » = Pain."
+      },
+      {
+        "id": "am-k2a6-q3",
+        "type": "multiple-choice",
+        "question": "Meron cuts her hand. What do you say?",
+        "questionFr": "Meron se coupe la main. Que dis-tu ?",
+        "correctAnswer": "አይዞሽ",
+        "options": [
+          "አይዞሽ",
+          "ተሳሳትኩ",
+          "እንኳን ደህና መጡ",
+          "ይውሰዱ"
+        ],
+        "explain": "\"አይዞሽ\" = take heart, to a girl. \"ይቅርታ\" = sorry, for your own mistake.",
+        "explainFr": "« አይዞሽ » = courage, à une fille. « ይቅርታ » = pardon, pour ta propre erreur."
+      },
+      {
+        "id": "am-k2a6-q4",
+        "type": "multiple-choice",
+        "question": "Meron makes coffee (ቡና) for the guests. How many cups does each guest drink?",
+        "questionFr": "Meron fait le café (ቡና) pour les invités. Combien de tasses boit chaque invité ?",
+        "correctAnswer": "Three: abol, tona, bereka",
+        "options": [
+          "Three: abol, tona, bereka",
+          "One, very fast",
+          "None: coffee is only for elders",
+          "Ten"
+        ],
+        "correctAnswerFr": "Trois : abol, tona, bereka",
+        "optionsFr": [
+          "Trois : abol, tona, bereka",
+          "Une, très vite",
+          "Aucune : le café est pour les anciens",
+          "Dix"
+        ],
+        "explain": "The coffee ceremony: the beans are roasted, the smoke is offered to the guests, ground and brewed in the jebena, then poured three times: abol, tona, bereka (the blessing). Kolo is served with it.",
+        "explainFr": "La cérémonie du café : on torréfie les grains, on offre la fumée aux invités, on moud et on infuse dans la jebena, puis on sert trois fois : abol, tona, bereka (la bénédiction). On sert du kolo avec."
+      },
+      {
+        "id": "am-k2a6-q5",
+        "type": "multiple-choice",
+        "question": "Yonas beats his kebero. What is a kebero?",
+        "questionFr": "Yonas frappe son kebero. Qu'est-ce qu'un kebero ?",
+        "correctAnswer": "A drum",
+        "options": [
+          "A drum",
+          "A flute",
+          "A cooking pot",
+          "A chair"
+        ],
+        "correctAnswerFr": "Un tambour",
+        "optionsFr": [
+          "Un tambour",
+          "Une flûte",
+          "Une marmite",
+          "Une chaise"
+        ]
+      },
+      {
+        "id": "am-k2a6-q6",
+        "type": "multiple-choice",
+        "question": "Do what Gash Tesfaye says: \"እዚህ ይቀመጡ።\"",
+        "questionFr": "Fais ce que dit Gash Tesfaye : « እዚህ ይቀመጡ። »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit when you are told.",
+        "explainFr": "Assieds-toi quand on te le dit.",
+        "act": {
+          "scene": "obi",
+          "line": "እዚህ ይቀመጡ።",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "am-k2a6-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ወደቀ\" mean?",
+        "questionFr": "Que veut dire « ወደቀ » ?",
+        "correctAnswer": "It fell",
+        "options": [
+          "It fell",
+          "Be careful (polite)",
+          "Sorry, forgive me",
+          "Take heart (to a girl)"
+        ],
+        "correctAnswerFr": "Il est tombé",
+        "optionsFr": [
+          "Il est tombé",
+          "Faites attention",
+          "Pardon, excusez-moi",
+          "Courage (à une fille)"
+        ],
+        "explain": "\"ወደቀ\" = It fell.",
+        "explainFr": "« ወደቀ » = Il est tombé."
+      },
+      {
+        "id": "am-k2a6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come in (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Entrez » en amharique ?",
+        "correctAnswer": "ይግቡ",
+        "options": [
+          "ጎረቤት",
+          "ቤትዎ",
+          "ይግቡ",
+          "እንግዳ"
+        ],
+        "explain": "\"ይግቡ\" = Come in (polite).",
+        "explainFr": "« ይግቡ » = Entrez."
+      },
+      {
+        "id": "am-k2a6-q9",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"ለእንግዳው ውሃ ያምጡ።\"",
+        "questionFr": "Fais ce que dit Meron : « ለእንግዳው ውሃ ያምጡ። »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Water for the guest first.",
+        "explainFr": "D'abord l'eau pour l'invité.",
+        "act": {
+          "scene": "obi",
+          "line": "ለእንግዳው ውሃ ያምጡ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k2a6-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thank you very much\" in Amharic?",
+        "questionFr": "Comment dit-on « Merci beaucoup » en amharique ?",
+        "correctAnswer": "በጣም አመሰግናለሁ",
+        "options": [
+          "ምንም አይደለም",
+          "ይስጡኝ",
+          "በጣም አመሰግናለሁ",
+          "ይውሰዱ"
+        ],
+        "explain": "\"በጣም\" = very: thank you very much.",
+        "explainFr": "« በጣም » = très : merci beaucoup."
+      },
+      {
+        "id": "am-k2a6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"ቤትዎ\" mean?",
+        "questionFr": "Que veut dire « ቤትዎ » ?",
+        "correctAnswer": "Your house (polite)",
+        "options": [
+          "Jebena, the clay coffee pot",
+          "Sit here",
+          "Your house (polite)",
+          "Neighbour"
+        ],
+        "correctAnswerFr": "Votre maison",
+        "optionsFr": [
+          "Jebena, la cafetière en terre",
+          "Asseyez-vous ici",
+          "Votre maison",
+          "Voisin"
+        ],
+        "explain": "\"ቤት\" = house, \"-ዎ\" = your (polite).",
+        "explainFr": "« ቤት » = maison, « -ዎ » = votre (poli)."
+      },
+      {
+        "id": "am-k2a6-q12",
+        "type": "multiple-choice",
+        "question": "Gash Tesfaye asks: \"አንድ ዳቦ ይስጡኝ።\" Give the right number.",
+        "questionFr": "Gash Tesfaye demande : « አንድ ዳቦ ይስጡኝ። » Donne le bon nombre.",
+        "correctAnswer": "1",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "The grandfather asks for one loaf.",
+        "explainFr": "Le grand-père demande un pain.",
+        "act": {
+          "scene": "obi",
+          "line": "አንድ ዳቦ ይስጡኝ።",
+          "npc": "elder",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "am-k2a6-q13",
+        "type": "type-answer",
+        "question": "Type \"It fell\" in Amharic",
+        "questionFr": "Écris « Il est tombé » en amharique",
+        "correctAnswer": "ወደቀ",
+        "explain": "\"ወደቀ\" = It fell.",
+        "explainFr": "« ወደቀ » = Il est tombé."
+      },
+      {
+        "id": "am-k2a6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"እዚህ ይቀመጡ\" mean?",
+        "questionFr": "Que veut dire « እዚህ ይቀመጡ » ?",
+        "correctAnswer": "Sit here",
+        "options": [
+          "Your house (polite)",
+          "Jebena, the clay coffee pot",
+          "Come in (polite)",
+          "Sit here"
+        ],
+        "correctAnswerFr": "Asseyez-vous ici",
+        "optionsFr": [
+          "Votre maison",
+          "Jebena, la cafetière en terre",
+          "Entrez",
+          "Asseyez-vous ici"
+        ],
+        "explain": "\"እዚህ\" = here, \"ይቀመጡ\" = sit (polite).",
+        "explainFr": "« እዚህ » = ici, « ይቀመጡ » = asseyez-vous."
+      },
+      {
+        "id": "am-k2a6-q15",
+        "type": "multiple-choice",
+        "question": "Do what Yonas says: \"ይነሱ! እስክስታ!\"",
+        "questionFr": "Fais ce que dit Yonas : « ይነሱ! እስክስታ! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Yonas plays the kebero: dance!",
+        "explainFr": "Yonas joue du kebero : danse !",
+        "act": {
+          "scene": "obi",
+          "line": "ይነሱ! እስክስታ!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "am-k2a6-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Neighbour\" in Amharic?",
+        "questionFr": "Comment dit-on « Voisin » en amharique ?",
+        "correctAnswer": "ጎረቤት",
+        "options": [
+          "ጎረቤት",
+          "ቤትዎ",
+          "እንግዳ",
+          "እዚህ ይቀመጡ"
+        ],
+        "explain": "\"ጎረቤት\" = Neighbour.",
+        "explainFr": "« ጎረቤት » = Voisin."
+      },
+      {
+        "id": "am-k2a6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"ይውሰዱ\" mean?",
+        "questionFr": "Que veut dire « ይውሰዱ » ?",
+        "correctAnswer": "Take (polite)",
+        "options": [
+          "Take (polite)",
+          "Kolo, roasted barley",
+          "Bread",
+          "Give me (polite)"
+        ],
+        "correctAnswerFr": "Prenez",
+        "optionsFr": [
+          "Prenez",
+          "Kolo, orge grillée",
+          "Pain",
+          "Donnez-moi"
+        ],
+        "explain": "\"ይውሰዱ\" = Take (polite).",
+        "explainFr": "« ይውሰዱ » = Prenez."
+      },
+      {
+        "id": "am-k2a6-q18",
+        "type": "multiple-choice",
+        "question": "You step on Dawit's foot while dancing. What do you say?",
+        "questionFr": "Tu marches sur le pied de Dawit en dansant. Que dis-tu ?",
+        "correctAnswer": "ይቅርታ",
+        "options": [
+          "ይቅርታ",
+          "እንኳን ደህና መጡ",
+          "ይግቡ",
+          "ይጨፍሩ"
+        ]
+      },
+      {
+        "id": "am-k2a6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Kebero (drum)\" in Amharic?",
+        "questionFr": "Comment dit-on « Kebero (tambour) » en amharique ?",
+        "correctAnswer": "ከበሮ",
+        "options": [
+          "ዘፈን",
+          "ከበሮ",
+          "ይሂዱ",
+          "ይጨፍሩ"
+        ],
+        "explain": "\"ከበሮ\" = the big two-headed drum, played at church feasts and weddings.",
+        "explainFr": "« ከበሮ » = le grand tambour à deux peaux, joué aux fêtes d'église et aux mariages."
+      },
+      {
+        "id": "am-k2a6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"ይጨፍሩ\" mean?",
+        "questionFr": "Que veut dire « ይጨፍሩ » ?",
+        "correctAnswer": "Dance (polite)",
+        "options": [
+          "Dance (polite)",
+          "Song",
+          "Go (polite)",
+          "Dancing"
+        ],
+        "correctAnswerFr": "Dansez",
+        "optionsFr": [
+          "Dansez",
+          "Chanson",
+          "Allez",
+          "La danse"
+        ],
+        "explain": "\"ይጨፍሩ\" = Dance (polite).",
+        "explainFr": "« ይጨፍሩ » = Dansez."
+      }
+    ]
+  },
+  {
+    "id": "am-k2a-7",
+    "stageId": "amharic-stage-2",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The grandfather's test",
+    "titleFr": "L'épreuve du grand-père",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k2a7-q1",
+        "type": "multiple-choice",
+        "question": "The grandfather's test. You arrive while Gash Tesfaye and two old men sit in the shade. What do you do?",
+        "questionFr": "L'épreuve du grand-père. Tu arrives quand Gash Tesfaye et deux vieillards sont assis à l'ombre. Que fais-tu ?",
+        "correctAnswer": "Bow a little and greet them all, the eldest first",
+        "options": [
+          "Bow a little and greet them all, the eldest first",
+          "Greet only the youngest",
+          "Say nothing and sit",
+          "Shout from the street"
+        ],
+        "correctAnswerFr": "T'incliner un peu et les saluer tous, le plus âgé en premier",
+        "optionsFr": [
+          "T'incliner un peu et les saluer tous, le plus âgé en premier",
+          "Saluer seulement le plus jeune",
+          "Ne rien dire et s'asseoir",
+          "Crier depuis la rue"
+        ],
+        "explain": "Come close, bow a little and greet them all, the eldest first: \"ጤና ይስጥልኝ\".",
+        "explainFr": "Approche, incline-toi un peu et salue-les tous, le plus âgé en premier : « ጤና ይስጥልኝ ».",
+        "talk": {
+          "who": "elder",
+          "line": "እንኳን ደህና መጡ!",
+          "wave": true,
+          "reply": "ጤና ይስጥልኝ፣ ጋሽ!"
+        }
+      },
+      {
+        "id": "am-k2a7-m1",
+        "type": "multiple-choice",
+        "question": "Yonas beats his kebero. What is a kebero?",
+        "questionFr": "Yonas frappe son kebero. Qu'est-ce qu'un kebero ?",
+        "correctAnswer": "A drum",
+        "options": [
+          "A drum",
+          "A flute",
+          "A cooking pot",
+          "A chair"
+        ],
+        "correctAnswerFr": "Un tambour",
+        "optionsFr": [
+          "Un tambour",
+          "Une flûte",
+          "Une marmite",
+          "Une chaise"
+        ]
+      },
+      {
+        "id": "am-k2a7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"ወደቀ\" mean?",
+        "questionFr": "Que veut dire « ወደቀ » ?",
+        "correctAnswer": "It fell",
+        "options": [
+          "It fell",
+          "Be careful (polite)",
+          "Sorry, forgive me",
+          "Take heart (to a girl)"
+        ],
+        "correctAnswerFr": "Il est tombé",
+        "optionsFr": [
+          "Il est tombé",
+          "Faites attention",
+          "Pardon, excusez-moi",
+          "Courage (à une fille)"
+        ],
+        "explain": "\"ወደቀ\" = It fell.",
+        "explainFr": "« ወደቀ » = Il est tombé."
+      },
+      {
+        "id": "am-k2a7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"አሁን\" mean?",
+        "questionFr": "Que veut dire « አሁን » ?",
+        "correctAnswer": "Now",
+        "options": [
+          "Dancing",
+          "Now",
+          "Kebero (drum)",
+          "Dance (polite)"
+        ],
+        "correctAnswerFr": "Maintenant",
+        "optionsFr": [
+          "La danse",
+          "Maintenant",
+          "Kebero (tambour)",
+          "Dansez"
+        ],
+        "explain": "\"አሁን\" = Now.",
+        "explainFr": "« አሁን » = Maintenant."
+      },
+      {
+        "id": "am-k2a7-m4",
+        "type": "type-answer",
+        "question": "Type \"Guest, stranger\" in Amharic",
+        "questionFr": "Écris « Invité, étranger » en amharique",
+        "correctAnswer": "እንግዳ",
+        "explain": "\"እንግዳ\" = Guest, stranger.",
+        "explainFr": "« እንግዳ » = Invité, étranger."
+      },
+      {
+        "id": "am-k2a7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"ዘፈን\" mean?",
+        "questionFr": "Que veut dire « ዘፈን » ?",
+        "correctAnswer": "Song",
+        "options": [
+          "Eskista (shoulder dance)",
+          "Song",
+          "Now",
+          "Go (polite)"
+        ],
+        "correctAnswerFr": "Chanson",
+        "optionsFr": [
+          "Eskista (danse des épaules)",
+          "Chanson",
+          "Maintenant",
+          "Allez"
+        ],
+        "explain": "\"ዘፈን\" = Song.",
+        "explainFr": "« ዘፈን » = Chanson."
+      },
+      {
+        "id": "am-k2a7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"በጣም አመሰግናለሁ\" mean?",
+        "questionFr": "Que veut dire « በጣም አመሰግናለሁ » ?",
+        "correctAnswer": "Thank you very much",
+        "options": [
+          "Kolo, roasted barley",
+          "Bread",
+          "It is nothing, you're welcome",
+          "Thank you very much"
+        ],
+        "correctAnswerFr": "Merci beaucoup",
+        "optionsFr": [
+          "Kolo, orge grillée",
+          "Pain",
+          "Ce n'est rien, de rien",
+          "Merci beaucoup"
+        ],
+        "explain": "\"በጣም\" = very: thank you very much.",
+        "explainFr": "« በጣም » = très : merci beaucoup."
+      },
+      {
+        "id": "am-k2a7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"ጭፈራ\" mean?",
+        "questionFr": "Que veut dire « ጭፈራ » ?",
+        "correctAnswer": "Dancing",
+        "options": [
+          "Dancing",
+          "Eskista (shoulder dance)",
+          "Now",
+          "Song"
+        ],
+        "correctAnswerFr": "La danse",
+        "optionsFr": [
+          "La danse",
+          "Eskista (danse des épaules)",
+          "Maintenant",
+          "Chanson"
+        ],
+        "explain": "\"ጭፈራ\" = Dancing.",
+        "explainFr": "« ጭፈራ » = La danse."
+      },
+      {
+        "id": "am-k2a7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"ችግር የለም\" mean?",
+        "questionFr": "Que veut dire « ችግር የለም » ?",
+        "correctAnswer": "No problem",
+        "options": [
+          "Be careful (polite)",
+          "It fell",
+          "Sorry, forgive me",
+          "No problem"
+        ],
+        "correctAnswerFr": "Pas de problème",
+        "optionsFr": [
+          "Faites attention",
+          "Il est tombé",
+          "Pardon, excusez-moi",
+          "Pas de problème"
+        ],
+        "explain": "\"ችግር\" = problem, \"የለም\" = there is not.",
+        "explainFr": "« ችግር » = problème, « የለም » = il n'y a pas."
+      },
+      {
+        "id": "am-k2a7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"እዚህ ይቀመጡ\" mean?",
+        "questionFr": "Que veut dire « እዚህ ይቀመጡ » ?",
+        "correctAnswer": "Sit here",
+        "options": [
+          "Your house (polite)",
+          "Jebena, the clay coffee pot",
+          "Come in (polite)",
+          "Sit here"
+        ],
+        "correctAnswerFr": "Asseyez-vous ici",
+        "optionsFr": [
+          "Votre maison",
+          "Jebena, la cafetière en terre",
+          "Entrez",
+          "Asseyez-vous ici"
+        ],
+        "explain": "\"እዚህ\" = here, \"ይቀመጡ\" = sit (polite).",
+        "explainFr": "« እዚህ » = ici, « ይቀመጡ » = asseyez-vous."
+      },
+      {
+        "id": "am-k2a7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sorry, forgive me\" in Amharic?",
+        "questionFr": "Comment dit-on « Pardon, excusez-moi » en amharique ?",
+        "correctAnswer": "ይቅርታ",
+        "options": [
+          "ችግር የለም",
+          "ይቅርታ",
+          "አይዞሽ",
+          "ወደቀ"
+        ],
+        "explain": "\"ይቅርታ\" = Sorry, forgive me.",
+        "explainFr": "« ይቅርታ » = Pardon, excusez-moi."
+      },
+      {
+        "id": "am-k2a7-m11",
+        "type": "type-answer",
+        "question": "Type \"Thank you very much\" in Amharic",
+        "questionFr": "Écris « Merci beaucoup » en amharique",
+        "correctAnswer": "በጣም አመሰግናለሁ",
+        "explain": "\"በጣም\" = very: thank you very much.",
+        "explainFr": "« በጣም » = très : merci beaucoup."
+      },
+      {
+        "id": "am-k2a7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thank you very much\" in Amharic?",
+        "questionFr": "Comment dit-on « Merci beaucoup » en amharique ?",
+        "correctAnswer": "በጣም አመሰግናለሁ",
+        "options": [
+          "ምንም አይደለም",
+          "ይስጡኝ",
+          "በጣም አመሰግናለሁ",
+          "ይውሰዱ"
+        ],
+        "explain": "\"በጣም\" = very: thank you very much.",
+        "explainFr": "« በጣም » = très : merci beaucoup."
+      },
+      {
+        "id": "am-k2a7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bread\" in Amharic?",
+        "questionFr": "Comment dit-on « Pain » en amharique ?",
+        "correctAnswer": "ዳቦ",
+        "options": [
+          "ዳቦ",
+          "በጣም አመሰግናለሁ",
+          "ምንም አይደለም",
+          "ቆሎ"
+        ],
+        "explain": "\"ዳቦ\" = Bread.",
+        "explainFr": "« ዳቦ » = Pain."
+      },
+      {
+        "id": "am-k2a7-m14",
+        "type": "multiple-choice",
+        "question": "Gash Tesfaye asks: \"አንድ ዳቦ ይስጡኝ።\" Give the right number.",
+        "questionFr": "Gash Tesfaye demande : « አንድ ዳቦ ይስጡኝ። » Donne le bon nombre.",
+        "correctAnswer": "1",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "The grandfather asks for one loaf.",
+        "explainFr": "Le grand-père demande un pain.",
+        "act": {
+          "scene": "obi",
+          "line": "አንድ ዳቦ ይስጡኝ።",
+          "npc": "elder",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "am-k2a7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I made a mistake\" in Amharic?",
+        "questionFr": "Comment dit-on « Je me suis trompé » en amharique ?",
+        "correctAnswer": "ተሳሳትኩ",
+        "options": [
+          "ተሳሳትኩ",
+          "ይቅርታ",
+          "ወደቀ",
+          "ይጠንቀቁ"
+        ],
+        "explain": "\"ተሳሳትኩ\" = I made a mistake.",
+        "explainFr": "« ተሳሳትኩ » = Je me suis trompé."
+      },
+      {
+        "id": "am-k2a7-m16",
+        "type": "multiple-choice",
+        "question": "Which word means \"guest\"?",
+        "questionFr": "Quel mot veut dire « invité » ?",
+        "correctAnswer": "እንግዳ",
+        "options": [
+          "እንግዳ",
+          "ጋሽ",
+          "ጓደኛ",
+          "ልጅ"
+        ]
+      },
+      {
+        "id": "am-k2a7-m17",
+        "type": "multiple-choice",
+        "question": "Do what Gash Tesfaye says: \"እዚህ ይቀመጡ።\"",
+        "questionFr": "Fais ce que dit Gash Tesfaye : « እዚህ ይቀመጡ። »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit when you are told.",
+        "explainFr": "Assieds-toi quand on te le dit.",
+        "act": {
+          "scene": "obi",
+          "line": "እዚህ ይቀመጡ።",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "am-k2a7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"ጀበና\" mean?",
+        "questionFr": "Que veut dire « ጀበና » ?",
+        "correctAnswer": "Jebena, the clay coffee pot",
+        "options": [
+          "Jebena, the clay coffee pot",
+          "Guest, stranger",
+          "Come in (polite)",
+          "Sit here"
+        ],
+        "correctAnswerFr": "Jebena, la cafetière en terre",
+        "optionsFr": [
+          "Jebena, la cafetière en terre",
+          "Invité, étranger",
+          "Entrez",
+          "Asseyez-vous ici"
+        ],
+        "explain": "\"ጀበና\" = the round clay pot the coffee (ቡና) is brewed in for guests.",
+        "explainFr": "« ጀበና » = la cafetière ronde en terre où l'on fait le café (ቡና) pour les invités."
+      },
+      {
+        "id": "am-k2a7-q20",
+        "type": "multiple-choice",
+        "question": "The grandfather: \"ጨዋ ልጅ ነዎት!\" What are you?",
+        "questionFr": "Le grand-père : « ጨዋ ልጅ ነዎት ! » Que es-tu ?",
+        "correctAnswer": "A well-mannered child",
+        "options": [
+          "A well-mannered child",
+          "A hungry child",
+          "A late child",
+          "A lost child"
+        ],
+        "correctAnswerFr": "Un enfant bien élevé",
+        "optionsFr": [
+          "Un enfant bien élevé",
+          "Un enfant affamé",
+          "Un enfant en retard",
+          "Un enfant perdu"
+        ],
+        "explain": "\"ጨዋ ልጅ\" = a polite, well-brought-up child. Your title for this stage!",
+        "explainFr": "« ጨዋ ልጅ » = un enfant poli, bien élevé. Ton titre !",
+        "talk": {
+          "who": "elder",
+          "line": "ጎበዝ! ጨዋ ልጅ ነዎት!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "am-k2b-1",
+    "stageId": "amharic-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "ማን? ምን? Who and what",
+    "titleFr": "ማን ? ምን ? Qui et quoi",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k2b1-q1",
+        "type": "multiple-choice",
+        "question": "Someone knocks. The grandfather asks \"ማን መጣ?\" What does he want to know?",
+        "questionFr": "On frappe. Le grand-père demande « ማን መጣ ? » Que veut-il savoir ?",
+        "correctAnswer": "Who came",
+        "options": [
+          "Who came",
+          "What time it is",
+          "Where you live",
+          "How you are"
+        ],
+        "correctAnswerFr": "Qui est venu",
+        "optionsFr": [
+          "Qui est venu",
+          "Quelle heure il est",
+          "Où tu habites",
+          "Comment tu vas"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "ማን መጣ?",
+          "reply": "እኔ ነኝ!"
+        }
+      },
+      {
+        "id": "am-k2b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"ማን?\" mean?",
+        "questionFr": "Que veut dire « ማን? » ?",
+        "correctAnswer": "Who?",
+        "options": [
+          "It is true",
+          "What?",
+          "Who came?",
+          "Who?"
+        ],
+        "correctAnswerFr": "Qui ?",
+        "optionsFr": [
+          "C'est vrai",
+          "Quoi ?",
+          "Qui est venu ?",
+          "Qui ?"
+        ],
+        "explain": "\"ማን?\" = Who?",
+        "explainFr": "« ማን? » = Qui ?"
+      },
+      {
+        "id": "am-k2b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ምን?\" mean?",
+        "questionFr": "Que veut dire « ምን? » ?",
+        "correctAnswer": "What?",
+        "options": [
+          "It is true",
+          "Who came?",
+          "What?",
+          "What is it?"
+        ],
+        "correctAnswerFr": "Quoi ?",
+        "optionsFr": [
+          "C'est vrai",
+          "Qui est venu ?",
+          "Quoi ?",
+          "Qu'est-ce que c'est ?"
+        ],
+        "explain": "\"ምን?\" = What?",
+        "explainFr": "« ምን? » = Quoi ?"
+      },
+      {
+        "id": "am-k2b1-q4",
+        "type": "multiple-choice",
+        "question": "Dawit holds up a drum. \"ምንድን ነው?\" What is the answer?",
+        "questionFr": "Dawit montre un tambour. « ምንድን ነው ? » Quelle est la réponse ?",
+        "correctAnswer": "ከበሮ ነው",
+        "options": [
+          "ከበሮ ነው",
+          "ዳቦ ነው",
+          "ውሃ ነው",
+          "ወንበር ነው"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "ምንድን ነው?"
+        }
+      },
+      {
+        "id": "am-k2b1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"ምንድን ነው?\" mean?",
+        "questionFr": "Que veut dire « ምንድን ነው? » ?",
+        "correctAnswer": "What is it?",
+        "options": [
+          "It is true",
+          "What is it?",
+          "Who?",
+          "It is me"
+        ],
+        "correctAnswerFr": "Qu'est-ce que c'est ?",
+        "optionsFr": [
+          "C'est vrai",
+          "Qu'est-ce que c'est ?",
+          "Qui ?",
+          "C'est moi"
+        ],
+        "explain": "\"ምንድን\" = what, \"ነው\" = is it.",
+        "explainFr": "« ምንድን » = quoi, « ነው » = est-ce."
+      },
+      {
+        "id": "am-k2b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ማን መጣ?\" mean?",
+        "questionFr": "Que veut dire « ማን መጣ? » ?",
+        "correctAnswer": "Who came?",
+        "options": [
+          "What is it?",
+          "Who came?",
+          "Who?",
+          "What?"
+        ],
+        "correctAnswerFr": "Qui est venu ?",
+        "optionsFr": [
+          "Qu'est-ce que c'est ?",
+          "Qui est venu ?",
+          "Qui ?",
+          "Quoi ?"
+        ],
+        "explain": "\"መጣ\" = he came.",
+        "explainFr": "« መጣ » = il est venu."
+      },
+      {
+        "id": "am-k2b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"እኔ ነኝ\" mean?",
+        "questionFr": "Que veut dire « እኔ ነኝ » ?",
+        "correctAnswer": "It is me",
+        "options": [
+          "It is me",
+          "It is true",
+          "Who came?",
+          "What?"
+        ],
+        "correctAnswerFr": "C'est moi",
+        "optionsFr": [
+          "C'est moi",
+          "C'est vrai",
+          "Qui est venu ?",
+          "Quoi ?"
+        ],
+        "explain": "\"እኔ\" = I, \"ነኝ\" = am.",
+        "explainFr": "« እኔ » = je, « ነኝ » = suis."
+      },
+      {
+        "id": "am-k2b1-q8",
+        "type": "multiple-choice",
+        "question": "Which word asks \"who?\"",
+        "questionFr": "Quel mot demande « qui ? »",
+        "correctAnswer": "ማን",
+        "options": [
+          "ማን",
+          "ምን",
+          "የት",
+          "ስንት"
+        ]
+      },
+      {
+        "id": "am-k2b1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"እውነት ነው\" mean?",
+        "questionFr": "Que veut dire « እውነት ነው » ?",
+        "correctAnswer": "It is true",
+        "options": [
+          "Who came?",
+          "Who?",
+          "What?",
+          "It is true"
+        ],
+        "correctAnswerFr": "C'est vrai",
+        "optionsFr": [
+          "Qui est venu ?",
+          "Qui ?",
+          "Quoi ?",
+          "C'est vrai"
+        ],
+        "explain": "\"እውነት\" = the truth.",
+        "explainFr": "« እውነት » = la vérité."
+      },
+      {
+        "id": "am-k2b1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is true\" in Amharic?",
+        "questionFr": "Comment dit-on « C'est vrai » en amharique ?",
+        "correctAnswer": "እውነት ነው",
+        "options": [
+          "እኔ ነኝ",
+          "ማን?",
+          "ማን መጣ?",
+          "እውነት ነው"
+        ],
+        "explain": "\"እውነት\" = the truth.",
+        "explainFr": "« እውነት » = la vérité."
+      },
+      {
+        "id": "am-k2b1-q11",
+        "type": "multiple-choice",
+        "question": "Meron: \"ዮናስ ከበሮ ይመታል።\" Dawit answers \"እውነት ነው!\" What does he say?",
+        "questionFr": "Meron : « ዮናስ ከበሮ ይመታል። » Dawit répond « እውነት ነው ! » Que dit-il ?",
+        "correctAnswer": "It is true!",
+        "options": [
+          "It is true!",
+          "It is a lie!",
+          "I do not know!",
+          "Who?"
+        ],
+        "correctAnswerFr": "C'est vrai !",
+        "optionsFr": [
+          "C'est vrai !",
+          "C'est faux !",
+          "Je ne sais pas !",
+          "Qui ?"
+        ],
+        "explain": "\"ዮናስ ከበሮ ይመታል\" = Yonas beats the drum. \"እውነት ነው\" = it is true.",
+        "explainFr": "« ዮናስ ከበሮ ይመታል » = Yonas bat le tambour. « እውነት ነው » = c'est vrai."
+      },
+      {
+        "id": "am-k2b1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Who?\" in Amharic?",
+        "questionFr": "Comment dit-on « Qui ? » en amharique ?",
+        "correctAnswer": "ማን?",
+        "options": [
+          "ምን?",
+          "እውነት ነው",
+          "ማን መጣ?",
+          "ማን?"
+        ],
+        "explain": "\"ማን?\" = Who?",
+        "explainFr": "« ማን? » = Qui ?"
+      },
+      {
+        "id": "am-k2b1-q13",
+        "type": "type-answer",
+        "question": "Type \"Who?\" in Amharic",
+        "questionFr": "Écris « Qui ? » en amharique",
+        "correctAnswer": "ማን",
+        "explain": "\"ማን?\" = Who?",
+        "explainFr": "« ማን? » = Qui ?"
+      },
+      {
+        "id": "am-k2b1-q14",
+        "type": "multiple-choice",
+        "question": "Do what Gash Tesfaye says: \"እባክዎ ውሃ ይስጡኝ።\"",
+        "questionFr": "Fais ce que dit Gash Tesfaye : « እባክዎ ውሃ ይስጡኝ። »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "The grandfather is thirsty.",
+        "explainFr": "Le grand-père a soif.",
+        "act": {
+          "scene": "obi",
+          "line": "እባክዎ ውሃ ይስጡኝ።",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "am-k2b1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"What is it?\" in Amharic?",
+        "questionFr": "Comment dit-on « Qu'est-ce que c'est ? » en amharique ?",
+        "correctAnswer": "ምንድን ነው?",
+        "options": [
+          "ማን?",
+          "ምን?",
+          "ምንድን ነው?",
+          "እውነት ነው"
+        ],
+        "explain": "\"ምንድን\" = what, \"ነው\" = is it.",
+        "explainFr": "« ምንድን » = quoi, « ነው » = est-ce."
+      },
+      {
+        "id": "am-k2b1-q16",
+        "type": "type-answer",
+        "question": "Type \"What?\" in Amharic",
+        "questionFr": "Écris « Quoi ? » en amharique",
+        "correctAnswer": "ምን",
+        "explain": "\"ምን?\" = What?",
+        "explainFr": "« ምን? » = Quoi ?"
+      },
+      {
+        "id": "am-k2b1-q17",
+        "type": "type-answer",
+        "question": "Ask \"What is it?\"",
+        "questionFr": "Demande « Qu'est-ce que c'est ? »",
+        "correctAnswer": "ምንድን ነው"
+      },
+      {
+        "id": "am-k2b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"What?\" in Amharic?",
+        "questionFr": "Comment dit-on « Quoi ? » en amharique ?",
+        "correctAnswer": "ምን?",
+        "options": [
+          "እውነት ነው",
+          "እኔ ነኝ",
+          "ምን?",
+          "ምንድን ነው?"
+        ],
+        "explain": "\"ምን?\" = What?",
+        "explainFr": "« ምን? » = Quoi ?"
+      },
+      {
+        "id": "am-k2b1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Who came?\" in Amharic?",
+        "questionFr": "Comment dit-on « Qui est venu ? » en amharique ?",
+        "correctAnswer": "ማን መጣ?",
+        "options": [
+          "እኔ ነኝ",
+          "ማን መጣ?",
+          "ምንድን ነው?",
+          "እውነት ነው"
+        ],
+        "explain": "\"መጣ\" = he came.",
+        "explainFr": "« መጣ » = il est venu."
+      },
+      {
+        "id": "am-k2b1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is me\" in Amharic?",
+        "questionFr": "Comment dit-on « C'est moi » en amharique ?",
+        "correctAnswer": "እኔ ነኝ",
+        "options": [
+          "ማን መጣ?",
+          "ማን?",
+          "እውነት ነው",
+          "እኔ ነኝ"
+        ],
+        "explain": "\"እኔ\" = I, \"ነኝ\" = am.",
+        "explainFr": "« እኔ » = je, « ነኝ » = suis."
+      }
+    ]
+  },
+  {
+    "id": "am-k2b-2",
+    "stageId": "amharic-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "የት? ወዴት? Where",
+    "titleFr": "የት ? ወዴት ? Où",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k2b2-q1",
+        "type": "multiple-choice",
+        "question": "Dawit meets you on the road. What does he ask?",
+        "questionFr": "Dawit te croise sur la route. Que demande-t-il ?",
+        "correctAnswer": "Where are you going?",
+        "options": [
+          "Where are you going?",
+          "What is your name?",
+          "How are you?",
+          "Who came?"
+        ],
+        "correctAnswerFr": "Où vas-tu ?",
+        "optionsFr": [
+          "Où vas-tu ?",
+          "Comment tu t'appelles ?",
+          "Ça va ?",
+          "Qui est venu ?"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "ወዴት ይሄዳሉ?",
+          "reply": "ወደ ቤት እሄዳለሁ!"
+        }
+      },
+      {
+        "id": "am-k2b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"የት?\" mean?",
+        "questionFr": "Que veut dire « የት? » ?",
+        "correctAnswer": "Where?",
+        "options": [
+          "I am going home",
+          "Far",
+          "Near",
+          "Where?"
+        ],
+        "correctAnswerFr": "Où ?",
+        "optionsFr": [
+          "Je rentre à la maison",
+          "Loin",
+          "Près",
+          "Où ?"
+        ],
+        "explain": "\"ገበያው የት ነው?\" = where is the market?",
+        "explainFr": "« ገበያው የት ነው ? » = où est le marché ?"
+      },
+      {
+        "id": "am-k2b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ወዴት?\" mean?",
+        "questionFr": "Que veut dire « ወዴት? » ?",
+        "correctAnswer": "Where to?",
+        "options": [
+          "Where to?",
+          "Where?",
+          "Far",
+          "I am going home"
+        ],
+        "correctAnswerFr": "Vers où ?",
+        "optionsFr": [
+          "Vers où ?",
+          "Où ?",
+          "Loin",
+          "Je rentre à la maison"
+        ],
+        "explain": "\"ወዴት?\" = Where to?",
+        "explainFr": "« ወዴት? » = Vers où ?"
+      },
+      {
+        "id": "am-k2b2-q4",
+        "type": "multiple-choice",
+        "question": "Show Dawit the way. Tap the road.",
+        "questionFr": "Montre le chemin à Dawit. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Where is the market? Go straight.",
+        "explainFr": "Où est le marché ? Allez tout droit.",
+        "place": {
+          "kind": "road",
+          "line": "ገበያው የት ነው? በቀጥታ ይሂዱ!"
+        }
+      },
+      {
+        "id": "am-k2b2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"ወዴት ይሄዳሉ?\" mean?",
+        "questionFr": "Que veut dire « ወዴት ይሄዳሉ? » ?",
+        "correctAnswer": "Where are you going?",
+        "options": [
+          "Far",
+          "Where are you going?",
+          "I am going home",
+          "Near"
+        ],
+        "correctAnswerFr": "Où allez-vous ?",
+        "optionsFr": [
+          "Loin",
+          "Où allez-vous ?",
+          "Je rentre à la maison",
+          "Près"
+        ],
+        "explain": "\"ይሄዳሉ\" = you are going (polite).",
+        "explainFr": "« ይሄዳሉ » = vous allez (poli)."
+      },
+      {
+        "id": "am-k2b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ወደ ቤት እሄዳለሁ\" mean?",
+        "questionFr": "Que veut dire « ወደ ቤት እሄዳለሁ » ?",
+        "correctAnswer": "I am going home",
+        "options": [
+          "Where to?",
+          "Near",
+          "I am going home",
+          "Far"
+        ],
+        "correctAnswerFr": "Je rentre à la maison",
+        "optionsFr": [
+          "Vers où ?",
+          "Près",
+          "Je rentre à la maison",
+          "Loin"
+        ],
+        "explain": "\"እሄዳለሁ\" = I go, I am going.",
+        "explainFr": "« እሄዳለሁ » = je vais."
+      },
+      {
+        "id": "am-k2b2-q7",
+        "type": "multiple-choice",
+        "question": "Show Dawit the way. Tap the road.",
+        "questionFr": "Montre le chemin à Dawit. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Where is the school? Turn right.",
+        "explainFr": "Où est l'école ? Tournez à droite.",
+        "place": {
+          "kind": "road",
+          "line": "ትምህርት ቤቱ የት ነው? ወደ ቀኝ ይታጠፉ!"
+        }
+      },
+      {
+        "id": "am-k2b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ቅርብ\" mean?",
+        "questionFr": "Que veut dire « ቅርብ » ?",
+        "correctAnswer": "Near",
+        "options": [
+          "Where to?",
+          "I am going home",
+          "Near",
+          "Where?"
+        ],
+        "correctAnswerFr": "Près",
+        "optionsFr": [
+          "Vers où ?",
+          "Je rentre à la maison",
+          "Près",
+          "Où ?"
+        ],
+        "explain": "\"ቅርብ\" = Near.",
+        "explainFr": "« ቅርብ » = Près."
+      },
+      {
+        "id": "am-k2b2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"ሩቅ\" mean?",
+        "questionFr": "Que veut dire « ሩቅ » ?",
+        "correctAnswer": "Far",
+        "options": [
+          "Near",
+          "Where to?",
+          "I am going home",
+          "Far"
+        ],
+        "correctAnswerFr": "Loin",
+        "optionsFr": [
+          "Près",
+          "Vers où ?",
+          "Je rentre à la maison",
+          "Loin"
+        ],
+        "explain": "\"ሩቅ\" = Far.",
+        "explainFr": "« ሩቅ » = Loin."
+      },
+      {
+        "id": "am-k2b2-q10",
+        "type": "multiple-choice",
+        "question": "\"ትምህርት ቤቱ ቅርብ ነው።\" Is the school near or far?",
+        "questionFr": "« ትምህርት ቤቱ ቅርብ ነው። » L'école est près ou loin ?",
+        "correctAnswer": "Near",
+        "options": [
+          "Near",
+          "Far",
+          "Closed",
+          "New"
+        ],
+        "correctAnswerFr": "Près",
+        "optionsFr": [
+          "Près",
+          "Loin",
+          "Fermée",
+          "Nouvelle"
+        ]
+      },
+      {
+        "id": "am-k2b2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where are you going?\" in Amharic?",
+        "questionFr": "Comment dit-on « Où allez-vous ? » en amharique ?",
+        "correctAnswer": "ወዴት ይሄዳሉ?",
+        "options": [
+          "ወደ ቤት እሄዳለሁ",
+          "ወዴት?",
+          "ወዴት ይሄዳሉ?",
+          "ቅርብ"
+        ],
+        "explain": "\"ይሄዳሉ\" = you are going (polite).",
+        "explainFr": "« ይሄዳሉ » = vous allez (poli)."
+      },
+      {
+        "id": "am-k2b2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where to?\" in Amharic?",
+        "questionFr": "Comment dit-on « Vers où ? » en amharique ?",
+        "correctAnswer": "ወዴት?",
+        "options": [
+          "የት?",
+          "ወዴት?",
+          "ቅርብ",
+          "ሩቅ"
+        ],
+        "explain": "\"ወዴት?\" = Where to?",
+        "explainFr": "« ወዴት? » = Vers où ?"
+      },
+      {
+        "id": "am-k2b2-q13",
+        "type": "multiple-choice",
+        "question": "Show Dawit the way. Tap the road.",
+        "questionFr": "Montre le chemin à Dawit. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Where is home? Turn left.",
+        "explainFr": "Où est la maison ? Tournez à gauche.",
+        "place": {
+          "kind": "road",
+          "line": "ቤቱ የት ነው? ወደ ግራ ይታጠፉ!"
+        }
+      },
+      {
+        "id": "am-k2b2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am going home\" in Amharic?",
+        "questionFr": "Comment dit-on « Je rentre à la maison » en amharique ?",
+        "correctAnswer": "ወደ ቤት እሄዳለሁ",
+        "options": [
+          "ቅርብ",
+          "ሩቅ",
+          "ወደ ቤት እሄዳለሁ",
+          "ወዴት?"
+        ],
+        "explain": "\"እሄዳለሁ\" = I go, I am going.",
+        "explainFr": "« እሄዳለሁ » = je vais."
+      },
+      {
+        "id": "am-k2b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Near\" in Amharic?",
+        "questionFr": "Comment dit-on « Près » en amharique ?",
+        "correctAnswer": "ቅርብ",
+        "options": [
+          "ወዴት?",
+          "ሩቅ",
+          "ቅርብ",
+          "የት?"
+        ],
+        "explain": "\"ቅርብ\" = Near.",
+        "explainFr": "« ቅርብ » = Près."
+      },
+      {
+        "id": "am-k2b2-q16",
+        "type": "multiple-choice",
+        "question": "Addis Ababa is a day away by bus. Is it near or far?",
+        "questionFr": "Addis-Abeba est à un jour de bus. Près ou loin ?",
+        "correctAnswer": "ሩቅ",
+        "options": [
+          "ሩቅ",
+          "ቅርብ",
+          "እዚህ",
+          "ቤት"
+        ]
+      },
+      {
+        "id": "am-k2b2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where?\" in Amharic?",
+        "questionFr": "Comment dit-on « Où ? » en amharique ?",
+        "correctAnswer": "የት?",
+        "options": [
+          "ሩቅ",
+          "ወዴት?",
+          "የት?",
+          "ቅርብ"
+        ],
+        "explain": "\"ገበያው የት ነው?\" = where is the market?",
+        "explainFr": "« ገበያው የት ነው ? » = où est le marché ?"
+      },
+      {
+        "id": "am-k2b2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Far\" in Amharic?",
+        "questionFr": "Comment dit-on « Loin » en amharique ?",
+        "correctAnswer": "ሩቅ",
+        "options": [
+          "ወደ ቤት እሄዳለሁ",
+          "የት?",
+          "ሩቅ",
+          "ወዴት?"
+        ],
+        "explain": "\"ሩቅ\" = Far.",
+        "explainFr": "« ሩቅ » = Loin."
+      },
+      {
+        "id": "am-k2b2-q19",
+        "type": "multiple-choice",
+        "question": "Show Dawit the way. Tap the road.",
+        "questionFr": "Montre le chemin à Dawit. Touche la route.",
+        "correctAnswer": "Turn back",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Fais demi-tour",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Go back home.",
+        "explainFr": "Rentrez à la maison.",
+        "place": {
+          "kind": "road",
+          "line": "ወደ ቤት ይመለሱ!"
+        }
+      },
+      {
+        "id": "am-k2b2-q20",
+        "type": "type-answer",
+        "question": "Type \"Where?\" in Amharic",
+        "questionFr": "Écris « Où ? » en amharique",
+        "correctAnswer": "የት",
+        "explain": "\"ገበያው የት ነው?\" = where is the market?",
+        "explainFr": "« ገበያው የት ነው ? » = où est le marché ?"
+      }
+    ]
+  },
+  {
+    "id": "am-k2b-3",
+    "stageId": "amharic-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "ስንት? Counting the bread",
+    "titleFr": "ስንት ? Compter les pains",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k2b3-q1",
+        "type": "multiple-choice",
+        "question": "What does \"ስንት?\" mean?",
+        "questionFr": "Que veut dire « ስንት? » ?",
+        "correctAnswer": "How many? How much?",
+        "options": [
+          "Five",
+          "Three",
+          "How many? How much?",
+          "One"
+        ],
+        "correctAnswerFr": "Combien ?",
+        "optionsFr": [
+          "Cinq",
+          "Trois",
+          "Combien ?",
+          "Un"
+        ],
+        "explain": "\"ስንት?\" = How many? How much?",
+        "explainFr": "« ስንት? » = Combien ?"
+      },
+      {
+        "id": "am-k2b3-q2",
+        "type": "multiple-choice",
+        "question": "Gash Tesfaye asks: \"አንድ ዳቦ ይስጡኝ።\" Give the right number.",
+        "questionFr": "Gash Tesfaye demande : « አንድ ዳቦ ይስጡኝ። » Donne le bon nombre.",
+        "correctAnswer": "1",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "\"አንድ ዳቦ\" = one loaf. The number comes BEFORE the thing.",
+        "explainFr": "« አንድ ዳቦ » = un pain. Le nombre vient AVANT la chose.",
+        "act": {
+          "scene": "obi",
+          "line": "አንድ ዳቦ ይስጡኝ።",
+          "npc": "elder",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "am-k2b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"አንድ\" mean?",
+        "questionFr": "Que veut dire « አንድ » ?",
+        "correctAnswer": "One",
+        "options": [
+          "Four",
+          "Three",
+          "One",
+          "Two"
+        ],
+        "correctAnswerFr": "Un",
+        "optionsFr": [
+          "Quatre",
+          "Trois",
+          "Un",
+          "Deux"
+        ],
+        "explain": "\"አንድ ዳቦ\" = one loaf: the number comes BEFORE the thing.",
+        "explainFr": "« አንድ ዳቦ » = un pain : le nombre vient AVANT la chose."
+      },
+      {
+        "id": "am-k2b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"ሁለት\" mean?",
+        "questionFr": "Que veut dire « ሁለት » ?",
+        "correctAnswer": "Two",
+        "options": [
+          "Five",
+          "Four",
+          "One",
+          "Two"
+        ],
+        "correctAnswerFr": "Deux",
+        "optionsFr": [
+          "Cinq",
+          "Quatre",
+          "Un",
+          "Deux"
+        ],
+        "explain": "\"ሁለት ዳቦ\" = two loaves (the thing does not change).",
+        "explainFr": "« ሁለት ዳቦ » = deux pains (la chose ne change pas)."
+      },
+      {
+        "id": "am-k2b3-q5",
+        "type": "multiple-choice",
+        "question": "Meron asks: \"ሁለት ዳቦ ያምጡ።\" Give the right number.",
+        "questionFr": "Meron demande : « ሁለት ዳቦ ያምጡ። » Donne le bon nombre.",
+        "correctAnswer": "2",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "ሁለት ዳቦ = two loaves.",
+        "explainFr": "ሁለት ዳቦ = deux pains.",
+        "act": {
+          "scene": "obi",
+          "line": "ሁለት ዳቦ ያምጡ።",
+          "npc": "woman",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "am-k2b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ሦስት\" mean?",
+        "questionFr": "Que veut dire « ሦስት » ?",
+        "correctAnswer": "Three",
+        "options": [
+          "Five",
+          "Four",
+          "Three",
+          "How many? How much?"
+        ],
+        "correctAnswerFr": "Trois",
+        "optionsFr": [
+          "Cinq",
+          "Quatre",
+          "Trois",
+          "Combien ?"
+        ],
+        "explain": "\"ሦስት\" = Three.",
+        "explainFr": "« ሦስት » = Trois."
+      },
+      {
+        "id": "am-k2b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"አራት\" mean?",
+        "questionFr": "Que veut dire « አራት » ?",
+        "correctAnswer": "Four",
+        "options": [
+          "Two",
+          "Three",
+          "How many? How much?",
+          "Four"
+        ],
+        "correctAnswerFr": "Quatre",
+        "optionsFr": [
+          "Deux",
+          "Trois",
+          "Combien ?",
+          "Quatre"
+        ],
+        "explain": "\"አራት\" = Four.",
+        "explainFr": "« አራት » = Quatre."
+      },
+      {
+        "id": "am-k2b3-q8",
+        "type": "multiple-choice",
+        "question": "Dawit asks: \"ሦስት ዳቦ ይስጡኝ።\" Give the right number.",
+        "questionFr": "Dawit demande : « ሦስት ዳቦ ይስጡኝ። » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "ሦስት ዳቦ = three loaves.",
+        "explainFr": "ሦስት ዳቦ = trois pains.",
+        "act": {
+          "scene": "obi",
+          "line": "ሦስት ዳቦ ይስጡኝ።",
+          "npc": "ugo",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "am-k2b3-q9",
+        "type": "multiple-choice",
+        "question": "What does \"አምስት\" mean?",
+        "questionFr": "Que veut dire « አምስት » ?",
+        "correctAnswer": "Five",
+        "options": [
+          "Three",
+          "How many? How much?",
+          "Five",
+          "Four"
+        ],
+        "correctAnswerFr": "Cinq",
+        "optionsFr": [
+          "Trois",
+          "Combien ?",
+          "Cinq",
+          "Quatre"
+        ],
+        "explain": "\"አምስት\" = Five.",
+        "explainFr": "« አምስት » = Cinq."
+      },
+      {
+        "id": "am-k2b3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Three\" in Amharic?",
+        "questionFr": "Comment dit-on « Trois » en amharique ?",
+        "correctAnswer": "ሦስት",
+        "options": [
+          "ሦስት",
+          "አራት",
+          "ስንት?",
+          "አንድ"
+        ],
+        "explain": "\"ሦስት\" = Three.",
+        "explainFr": "« ሦስት » = Trois."
+      },
+      {
+        "id": "am-k2b3-q11",
+        "type": "multiple-choice",
+        "question": "Count in Amharic: አንድ, ሁለት, … What comes next?",
+        "questionFr": "Compte en amharique : አንድ, ሁለት, … Qu'est-ce qui vient ensuite ?",
+        "correctAnswer": "ሦስት",
+        "options": [
+          "ሦስት",
+          "አራት",
+          "አምስት",
+          "አንድ"
+        ]
+      },
+      {
+        "id": "am-k2b3-q12",
+        "type": "type-answer",
+        "question": "Type \"One\" in Amharic",
+        "questionFr": "Écris « Un » en amharique",
+        "correctAnswer": "አንድ",
+        "explain": "\"አንድ ዳቦ\" = one loaf: the number comes BEFORE the thing.",
+        "explainFr": "« አንድ ዳቦ » = un pain : le nombre vient AVANT la chose."
+      },
+      {
+        "id": "am-k2b3-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Four\" in Amharic?",
+        "questionFr": "Comment dit-on « Quatre » en amharique ?",
+        "correctAnswer": "አራት",
+        "options": [
+          "ሁለት",
+          "አራት",
+          "ሦስት",
+          "አንድ"
+        ],
+        "explain": "\"አራት\" = Four.",
+        "explainFr": "« አራት » = Quatre."
+      },
+      {
+        "id": "am-k2b3-q14",
+        "type": "multiple-choice",
+        "question": "Gash Tesfaye asks: \"አራት ዳቦ እፈልጋለሁ።\" Give the right number.",
+        "questionFr": "Gash Tesfaye demande : « አራት ዳቦ እፈልጋለሁ። » Donne le bon nombre.",
+        "correctAnswer": "4",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "explain": "\"እፈልጋለሁ\" = I want. አራት ዳቦ = four loaves.",
+        "explainFr": "« እፈልጋለሁ » = je veux. አራት ዳቦ = quatre pains.",
+        "act": {
+          "scene": "obi",
+          "line": "አራት ዳቦ እፈልጋለሁ።",
+          "npc": "elder",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "am-k2b3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"How many? How much?\" in Amharic?",
+        "questionFr": "Comment dit-on « Combien ? » en amharique ?",
+        "correctAnswer": "ስንት?",
+        "options": [
+          "ሁለት",
+          "ስንት?",
+          "አንድ",
+          "አራት"
+        ],
+        "explain": "\"ስንት?\" = How many? How much?",
+        "explainFr": "« ስንት? » = Combien ?"
+      },
+      {
+        "id": "am-k2b3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Five\" in Amharic?",
+        "questionFr": "Comment dit-on « Cinq » en amharique ?",
+        "correctAnswer": "አምስት",
+        "options": [
+          "አራት",
+          "አንድ",
+          "ሁለት",
+          "አምስት"
+        ],
+        "explain": "\"አምስት\" = Five.",
+        "explainFr": "« አምስት » = Cinq."
+      },
+      {
+        "id": "am-k2b3-q17",
+        "type": "type-answer",
+        "question": "Type \"How many? How much?\" in Amharic",
+        "questionFr": "Écris « Combien ? » en amharique",
+        "correctAnswer": "ስንት",
+        "explain": "\"ስንት?\" = How many? How much?",
+        "explainFr": "« ስንት? » = Combien ?"
+      },
+      {
+        "id": "am-k2b3-q18",
+        "type": "multiple-choice",
+        "question": "Meron asks: \"አምስት ዳቦ ያምጡ።\" Give the right number.",
+        "questionFr": "Meron demande : « አምስት ዳቦ ያምጡ። » Donne le bon nombre.",
+        "correctAnswer": "5",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "explain": "አምስት ዳቦ = five loaves.",
+        "explainFr": "አምስት ዳቦ = cinq pains.",
+        "act": {
+          "scene": "obi",
+          "line": "አምስት ዳቦ ያምጡ።",
+          "npc": "woman",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "am-k2b3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"One\" in Amharic?",
+        "questionFr": "Comment dit-on « Un » en amharique ?",
+        "correctAnswer": "አንድ",
+        "options": [
+          "አራት",
+          "ሁለት",
+          "ሦስት",
+          "አንድ"
+        ],
+        "explain": "\"አንድ ዳቦ\" = one loaf: the number comes BEFORE the thing.",
+        "explainFr": "« አንድ ዳቦ » = un pain : le nombre vient AVANT la chose."
+      },
+      {
+        "id": "am-k2b3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Two\" in Amharic?",
+        "questionFr": "Comment dit-on « Deux » en amharique ?",
+        "correctAnswer": "ሁለት",
+        "options": [
+          "ሁለት",
+          "አራት",
+          "ሦስት",
+          "አምስት"
+        ],
+        "explain": "\"ሁለት ዳቦ\" = two loaves (the thing does not change).",
+        "explainFr": "« ሁለት ዳቦ » = deux pains (la chose ne change pas)."
+      }
+    ]
+  },
+  {
+    "id": "am-k2b-4",
+    "stageId": "amharic-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "መቼ? ለምን? When and why",
+    "titleFr": "መቼ ? ለምን ? Quand et pourquoi",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k2b4-q1",
+        "type": "multiple-choice",
+        "question": "Dawit asks \"ለምን?\" What does he want to know?",
+        "questionFr": "Dawit demande « ለምን ? » Que veut-il savoir ?",
+        "correctAnswer": "Why",
+        "options": [
+          "Why",
+          "When",
+          "Who",
+          "Where"
+        ],
+        "correctAnswerFr": "Pourquoi",
+        "optionsFr": [
+          "Pourquoi",
+          "Quand",
+          "Qui",
+          "Où"
+        ]
+      },
+      {
+        "id": "am-k2b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"መቼ?\" mean?",
+        "questionFr": "Que veut dire « መቼ? » ?",
+        "correctAnswer": "When?",
+        "options": [
+          "I am hungry",
+          "When?",
+          "Why?",
+          "I am thirsty"
+        ],
+        "correctAnswerFr": "Quand ?",
+        "optionsFr": [
+          "J'ai faim",
+          "Quand ?",
+          "Pourquoi ?",
+          "J'ai soif"
+        ],
+        "explain": "\"መቼ?\" = When?",
+        "explainFr": "« መቼ? » = Quand ?"
+      },
+      {
+        "id": "am-k2b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ለምን?\" mean?",
+        "questionFr": "Que veut dire « ለምን? » ?",
+        "correctAnswer": "Why?",
+        "options": [
+          "Why?",
+          "The rain is coming",
+          "I am hungry",
+          "I am thirsty"
+        ],
+        "correctAnswerFr": "Pourquoi ?",
+        "optionsFr": [
+          "Pourquoi ?",
+          "La pluie arrive",
+          "J'ai faim",
+          "J'ai soif"
+        ],
+        "explain": "\"ለምን?\" = Why?",
+        "explainFr": "« ለምን? » = Pourquoi ?"
+      },
+      {
+        "id": "am-k2b4-q4",
+        "type": "multiple-choice",
+        "question": "\"ገበያ አልሄድም፣ ምክንያቱም ዝናብ ሊመጣ ነው።\" Why does Meron stay home?",
+        "questionFr": "« ገበያ አልሄድም፣ ምክንያቱም ዝናብ ሊመጣ ነው። » Pourquoi Meron reste-t-elle ?",
+        "correctAnswer": "Because the rain is coming",
+        "options": [
+          "Because the rain is coming",
+          "Because she is hungry",
+          "Because it is night",
+          "Because the market is far"
+        ],
+        "correctAnswerFr": "Parce que la pluie arrive",
+        "optionsFr": [
+          "Parce que la pluie arrive",
+          "Parce qu'elle a faim",
+          "Parce qu'il fait nuit",
+          "Parce que le marché est loin"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "ገበያ አልሄድም፣ ምክንያቱም ዝናብ ሊመጣ ነው።"
+        }
+      },
+      {
+        "id": "am-k2b4-q5",
+        "type": "multiple-choice",
+        "question": "What does \"ምክንያቱም\" mean?",
+        "questionFr": "Que veut dire « ምክንያቱም » ?",
+        "correctAnswer": "Because",
+        "options": [
+          "Because",
+          "The rain is coming",
+          "When?",
+          "I am hungry"
+        ],
+        "correctAnswerFr": "Parce que",
+        "optionsFr": [
+          "Parce que",
+          "La pluie arrive",
+          "Quand ?",
+          "J'ai faim"
+        ],
+        "explain": "\"ምክንያቱም\" = Because.",
+        "explainFr": "« ምክንያቱም » = Parce que."
+      },
+      {
+        "id": "am-k2b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ዝናብ ሊመጣ ነው\" mean?",
+        "questionFr": "Que veut dire « ዝናብ ሊመጣ ነው » ?",
+        "correctAnswer": "The rain is coming",
+        "options": [
+          "Because",
+          "I am hungry",
+          "I am thirsty",
+          "The rain is coming"
+        ],
+        "correctAnswerFr": "La pluie arrive",
+        "optionsFr": [
+          "Parce que",
+          "J'ai faim",
+          "J'ai soif",
+          "La pluie arrive"
+        ],
+        "explain": "\"ዝናብ\" = rain, \"ሊመጣ ነው\" = is about to come.",
+        "explainFr": "« ዝናብ » = pluie, « ሊመጣ ነው » = va venir."
+      },
+      {
+        "id": "am-k2b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ርቦኛል\" mean?",
+        "questionFr": "Que veut dire « ርቦኛል » ?",
+        "correctAnswer": "I am hungry",
+        "options": [
+          "The rain is coming",
+          "Why?",
+          "I am hungry",
+          "Because"
+        ],
+        "correctAnswerFr": "J'ai faim",
+        "optionsFr": [
+          "La pluie arrive",
+          "Pourquoi ?",
+          "J'ai faim",
+          "Parce que"
+        ],
+        "explain": "\"ርቦኛል\" = I am hungry.",
+        "explainFr": "« ርቦኛል » = J'ai faim."
+      },
+      {
+        "id": "am-k2b4-q8",
+        "type": "multiple-choice",
+        "question": "Dawit rubs his belly: \"ርቦኛል!\" What is wrong?",
+        "questionFr": "Dawit se frotte le ventre : « ርቦኛል ! » Qu'est-ce qui ne va pas ?",
+        "correctAnswer": "He is hungry",
+        "options": [
+          "He is hungry",
+          "He is thirsty",
+          "He is tired",
+          "He is cold"
+        ],
+        "correctAnswerFr": "Il a faim",
+        "optionsFr": [
+          "Il a faim",
+          "Il a soif",
+          "Il est fatigué",
+          "Il a froid"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "ርቦኛል!"
+        }
+      },
+      {
+        "id": "am-k2b4-q9",
+        "type": "multiple-choice",
+        "question": "What does \"ጠምቶኛል\" mean?",
+        "questionFr": "Que veut dire « ጠምቶኛል » ?",
+        "correctAnswer": "I am thirsty",
+        "options": [
+          "Why?",
+          "Because",
+          "I am thirsty",
+          "I am hungry"
+        ],
+        "correctAnswerFr": "J'ai soif",
+        "optionsFr": [
+          "Pourquoi ?",
+          "Parce que",
+          "J'ai soif",
+          "J'ai faim"
+        ],
+        "explain": "\"ጠምቶኛል\" = I am thirsty.",
+        "explainFr": "« ጠምቶኛል » = J'ai soif."
+      },
+      {
+        "id": "am-k2b4-q10",
+        "type": "type-answer",
+        "question": "Type \"Why?\" in Amharic",
+        "questionFr": "Écris « Pourquoi ? » en amharique",
+        "correctAnswer": "ለምን",
+        "explain": "\"ለምን?\" = Why?",
+        "explainFr": "« ለምን? » = Pourquoi ?"
+      },
+      {
+        "id": "am-k2b4-q11",
+        "type": "multiple-choice",
+        "question": "Which word asks \"when?\"",
+        "questionFr": "Quel mot demande « quand ? »",
+        "correctAnswer": "መቼ",
+        "options": [
+          "መቼ",
+          "ለምን",
+          "ማን",
+          "ስንት"
+        ]
+      },
+      {
+        "id": "am-k2b4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"When?\" in Amharic?",
+        "questionFr": "Comment dit-on « Quand ? » en amharique ?",
+        "correctAnswer": "መቼ?",
+        "options": [
+          "መቼ?",
+          "ለምን?",
+          "ዝናብ ሊመጣ ነው",
+          "ምክንያቱም"
+        ],
+        "explain": "\"መቼ?\" = When?",
+        "explainFr": "« መቼ? » = Quand ?"
+      },
+      {
+        "id": "am-k2b4-q13",
+        "type": "type-answer",
+        "question": "Type \"When?\" in Amharic",
+        "questionFr": "Écris « Quand ? » en amharique",
+        "correctAnswer": "መቼ",
+        "explain": "\"መቼ?\" = When?",
+        "explainFr": "« መቼ? » = Quand ?"
+      },
+      {
+        "id": "am-k2b4-q14",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"ዝናብ ሊመጣ ነው! ቅርጫቱን ይውሰዱ።\"",
+        "questionFr": "Fais ce que dit Meron : « ዝናብ ሊመጣ ነው! ቅርጫቱን ይውሰዱ። »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "The rain is coming: take the basket in.",
+        "explainFr": "La pluie arrive : rentre le panier.",
+        "act": {
+          "scene": "obi",
+          "line": "ዝናብ ሊመጣ ነው! ቅርጫቱን ይውሰዱ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k2b4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Why?\" in Amharic?",
+        "questionFr": "Comment dit-on « Pourquoi ? » en amharique ?",
+        "correctAnswer": "ለምን?",
+        "options": [
+          "ለምን?",
+          "ጠምቶኛል",
+          "መቼ?",
+          "ርቦኛል"
+        ],
+        "explain": "\"ለምን?\" = Why?",
+        "explainFr": "« ለምን? » = Pourquoi ?"
+      },
+      {
+        "id": "am-k2b4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am thirsty\" in Amharic?",
+        "questionFr": "Comment dit-on « J'ai soif » en amharique ?",
+        "correctAnswer": "ጠምቶኛል",
+        "options": [
+          "መቼ?",
+          "ጠምቶኛል",
+          "ርቦኛል",
+          "ለምን?"
+        ],
+        "explain": "\"ጠምቶኛል\" = I am thirsty.",
+        "explainFr": "« ጠምቶኛል » = J'ai soif."
+      },
+      {
+        "id": "am-k2b4-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am hungry\" in Amharic?",
+        "questionFr": "Comment dit-on « J'ai faim » en amharique ?",
+        "correctAnswer": "ርቦኛል",
+        "options": [
+          "ጠምቶኛል",
+          "መቼ?",
+          "ርቦኛል",
+          "ምክንያቱም"
+        ],
+        "explain": "\"ርቦኛል\" = I am hungry.",
+        "explainFr": "« ርቦኛል » = J'ai faim."
+      },
+      {
+        "id": "am-k2b4-q18",
+        "type": "multiple-choice",
+        "question": "You walked far in the sun: \"ጠምቶኛል!\" What do you need?",
+        "questionFr": "Tu as marché loin au soleil : « ጠምቶኛል ! » De quoi as-tu besoin ?",
+        "correctAnswer": "ውሃ",
+        "options": [
+          "ውሃ",
+          "መብራት",
+          "ዝናብ",
+          "ወንበር"
+        ],
+        "explain": "\"ጠምቶኛል\" = I am thirsty: you need ውሃ (water).",
+        "explainFr": "« ጠምቶኛል » = j'ai soif : il te faut de l'ውሃ (eau)."
+      },
+      {
+        "id": "am-k2b4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"The rain is coming\" in Amharic?",
+        "questionFr": "Comment dit-on « La pluie arrive » en amharique ?",
+        "correctAnswer": "ዝናብ ሊመጣ ነው",
+        "options": [
+          "ለምን?",
+          "ዝናብ ሊመጣ ነው",
+          "ርቦኛል",
+          "ጠምቶኛል"
+        ],
+        "explain": "\"ዝናብ\" = rain, \"ሊመጣ ነው\" = is about to come.",
+        "explainFr": "« ዝናብ » = pluie, « ሊመጣ ነው » = va venir."
+      },
+      {
+        "id": "am-k2b4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Because\" in Amharic?",
+        "questionFr": "Comment dit-on « Parce que » en amharique ?",
+        "correctAnswer": "ምክንያቱም",
+        "options": [
+          "መቼ?",
+          "ምክንያቱም",
+          "ጠምቶኛል",
+          "ዝናብ ሊመጣ ነው"
+        ],
+        "explain": "\"ምክንያቱም\" = Because.",
+        "explainFr": "« ምክንያቱም » = Parce que."
+      }
+    ]
+  },
+  {
+    "id": "am-k2b-5",
+    "stageId": "amharic-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the questions chest",
+    "titleFr": "Révision : le coffre des questions",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k2b5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"ሩቅ\" mean?",
+        "questionFr": "Que veut dire « ሩቅ » ?",
+        "correctAnswer": "Far",
+        "options": [
+          "Near",
+          "Where to?",
+          "I am going home",
+          "Far"
+        ],
+        "correctAnswerFr": "Loin",
+        "optionsFr": [
+          "Près",
+          "Vers où ?",
+          "Je rentre à la maison",
+          "Loin"
+        ],
+        "explain": "\"ሩቅ\" = Far.",
+        "explainFr": "« ሩቅ » = Loin."
+      },
+      {
+        "id": "am-k2b5-q2",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"ዝናብ ሊመጣ ነው! ቅርጫቱን ይውሰዱ።\"",
+        "questionFr": "Fais ce que dit Meron : « ዝናብ ሊመጣ ነው! ቅርጫቱን ይውሰዱ። »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "The rain is coming: take the basket in.",
+        "explainFr": "La pluie arrive : rentre le panier.",
+        "act": {
+          "scene": "obi",
+          "line": "ዝናብ ሊመጣ ነው! ቅርጫቱን ይውሰዱ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k2b5-q3",
+        "type": "multiple-choice",
+        "question": "Gash Tesfaye asks: \"አንድ ዳቦ ይስጡኝ።\" Give the right number.",
+        "questionFr": "Gash Tesfaye demande : « አንድ ዳቦ ይስጡኝ። » Donne le bon nombre.",
+        "correctAnswer": "1",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "\"አንድ ዳቦ\" = one loaf. The number comes BEFORE the thing.",
+        "explainFr": "« አንድ ዳቦ » = un pain. Le nombre vient AVANT la chose.",
+        "act": {
+          "scene": "obi",
+          "line": "አንድ ዳቦ ይስጡኝ።",
+          "npc": "elder",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "am-k2b5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"ወዴት?\" mean?",
+        "questionFr": "Que veut dire « ወዴት? » ?",
+        "correctAnswer": "Where to?",
+        "options": [
+          "Where to?",
+          "Where?",
+          "Far",
+          "I am going home"
+        ],
+        "correctAnswerFr": "Vers où ?",
+        "optionsFr": [
+          "Vers où ?",
+          "Où ?",
+          "Loin",
+          "Je rentre à la maison"
+        ],
+        "explain": "\"ወዴት?\" = Where to?",
+        "explainFr": "« ወዴት? » = Vers où ?"
+      },
+      {
+        "id": "am-k2b5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am thirsty\" in Amharic?",
+        "questionFr": "Comment dit-on « J'ai soif » en amharique ?",
+        "correctAnswer": "ጠምቶኛል",
+        "options": [
+          "መቼ?",
+          "ጠምቶኛል",
+          "ርቦኛል",
+          "ለምን?"
+        ],
+        "explain": "\"ጠምቶኛል\" = I am thirsty.",
+        "explainFr": "« ጠምቶኛል » = J'ai soif."
+      },
+      {
+        "id": "am-k2b5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ርቦኛል\" mean?",
+        "questionFr": "Que veut dire « ርቦኛል » ?",
+        "correctAnswer": "I am hungry",
+        "options": [
+          "The rain is coming",
+          "Why?",
+          "I am hungry",
+          "Because"
+        ],
+        "correctAnswerFr": "J'ai faim",
+        "optionsFr": [
+          "La pluie arrive",
+          "Pourquoi ?",
+          "J'ai faim",
+          "Parce que"
+        ],
+        "explain": "\"ርቦኛል\" = I am hungry.",
+        "explainFr": "« ርቦኛል » = J'ai faim."
+      },
+      {
+        "id": "am-k2b5-q7",
+        "type": "type-answer",
+        "question": "Type \"One\" in Amharic",
+        "questionFr": "Écris « Un » en amharique",
+        "correctAnswer": "አንድ",
+        "explain": "\"አንድ ዳቦ\" = one loaf: the number comes BEFORE the thing.",
+        "explainFr": "« አንድ ዳቦ » = un pain : le nombre vient AVANT la chose."
+      },
+      {
+        "id": "am-k2b5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ምክንያቱም\" mean?",
+        "questionFr": "Que veut dire « ምክንያቱም » ?",
+        "correctAnswer": "Because",
+        "options": [
+          "Because",
+          "The rain is coming",
+          "When?",
+          "I am hungry"
+        ],
+        "correctAnswerFr": "Parce que",
+        "optionsFr": [
+          "Parce que",
+          "La pluie arrive",
+          "Quand ?",
+          "J'ai faim"
+        ],
+        "explain": "\"ምክንያቱም\" = Because.",
+        "explainFr": "« ምክንያቱም » = Parce que."
+      },
+      {
+        "id": "am-k2b5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Because\" in Amharic?",
+        "questionFr": "Comment dit-on « Parce que » en amharique ?",
+        "correctAnswer": "ምክንያቱም",
+        "options": [
+          "መቼ?",
+          "ምክንያቱም",
+          "ጠምቶኛል",
+          "ዝናብ ሊመጣ ነው"
+        ],
+        "explain": "\"ምክንያቱም\" = Because.",
+        "explainFr": "« ምክንያቱም » = Parce que."
+      },
+      {
+        "id": "am-k2b5-q10",
+        "type": "multiple-choice",
+        "question": "Do what Gash Tesfaye says: \"እባክዎ ውሃ ይስጡኝ።\"",
+        "questionFr": "Fais ce que dit Gash Tesfaye : « እባክዎ ውሃ ይስጡኝ። »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "The grandfather is thirsty.",
+        "explainFr": "Le grand-père a soif.",
+        "act": {
+          "scene": "obi",
+          "line": "እባክዎ ውሃ ይስጡኝ።",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "am-k2b5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is true\" in Amharic?",
+        "questionFr": "Comment dit-on « C'est vrai » en amharique ?",
+        "correctAnswer": "እውነት ነው",
+        "options": [
+          "እኔ ነኝ",
+          "ማን?",
+          "ማን መጣ?",
+          "እውነት ነው"
+        ],
+        "explain": "\"እውነት\" = the truth.",
+        "explainFr": "« እውነት » = la vérité."
+      },
+      {
+        "id": "am-k2b5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"ሦስት\" mean?",
+        "questionFr": "Que veut dire « ሦስት » ?",
+        "correctAnswer": "Three",
+        "options": [
+          "Five",
+          "Four",
+          "Three",
+          "How many? How much?"
+        ],
+        "correctAnswerFr": "Trois",
+        "optionsFr": [
+          "Cinq",
+          "Quatre",
+          "Trois",
+          "Combien ?"
+        ],
+        "explain": "\"ሦስት\" = Three.",
+        "explainFr": "« ሦስት » = Trois."
+      },
+      {
+        "id": "am-k2b5-q13",
+        "type": "type-answer",
+        "question": "Type \"What?\" in Amharic",
+        "questionFr": "Écris « Quoi ? » en amharique",
+        "correctAnswer": "ምን",
+        "explain": "\"ምን?\" = What?",
+        "explainFr": "« ምን? » = Quoi ?"
+      },
+      {
+        "id": "am-k2b5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"አንድ\" mean?",
+        "questionFr": "Que veut dire « አንድ » ?",
+        "correctAnswer": "One",
+        "options": [
+          "Four",
+          "Three",
+          "One",
+          "Two"
+        ],
+        "correctAnswerFr": "Un",
+        "optionsFr": [
+          "Quatre",
+          "Trois",
+          "Un",
+          "Deux"
+        ],
+        "explain": "\"አንድ ዳቦ\" = one loaf: the number comes BEFORE the thing.",
+        "explainFr": "« አንድ ዳቦ » = un pain : le nombre vient AVANT la chose."
+      },
+      {
+        "id": "am-k2b5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Four\" in Amharic?",
+        "questionFr": "Comment dit-on « Quatre » en amharique ?",
+        "correctAnswer": "አራት",
+        "options": [
+          "ሁለት",
+          "አራት",
+          "ሦስት",
+          "አንድ"
+        ],
+        "explain": "\"አራት\" = Four.",
+        "explainFr": "« አራት » = Quatre."
+      },
+      {
+        "id": "am-k2b5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am going home\" in Amharic?",
+        "questionFr": "Comment dit-on « Je rentre à la maison » en amharique ?",
+        "correctAnswer": "ወደ ቤት እሄዳለሁ",
+        "options": [
+          "ቅርብ",
+          "ሩቅ",
+          "ወደ ቤት እሄዳለሁ",
+          "ወዴት?"
+        ],
+        "explain": "\"እሄዳለሁ\" = I go, I am going.",
+        "explainFr": "« እሄዳለሁ » = je vais."
+      },
+      {
+        "id": "am-k2b5-q17",
+        "type": "multiple-choice",
+        "question": "Show Dawit the way. Tap the road.",
+        "questionFr": "Montre le chemin à Dawit. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Where is the school? Turn right.",
+        "explainFr": "Où est l'école ? Tournez à droite.",
+        "place": {
+          "kind": "road",
+          "line": "ትምህርት ቤቱ የት ነው? ወደ ቀኝ ይታጠፉ!"
+        }
+      },
+      {
+        "id": "am-k2b5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"ወዴት ይሄዳሉ?\" mean?",
+        "questionFr": "Que veut dire « ወዴት ይሄዳሉ? » ?",
+        "correctAnswer": "Where are you going?",
+        "options": [
+          "Far",
+          "Where are you going?",
+          "I am going home",
+          "Near"
+        ],
+        "correctAnswerFr": "Où allez-vous ?",
+        "optionsFr": [
+          "Loin",
+          "Où allez-vous ?",
+          "Je rentre à la maison",
+          "Près"
+        ],
+        "explain": "\"ይሄዳሉ\" = you are going (polite).",
+        "explainFr": "« ይሄዳሉ » = vous allez (poli)."
+      },
+      {
+        "id": "am-k2b5-q19",
+        "type": "type-answer",
+        "question": "Type \"Who?\" in Amharic",
+        "questionFr": "Écris « Qui ? » en amharique",
+        "correctAnswer": "ማን",
+        "explain": "\"ማን?\" = Who?",
+        "explainFr": "« ማን? » = Qui ?"
+      },
+      {
+        "id": "am-k2b5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"ምንድን ነው?\" mean?",
+        "questionFr": "Que veut dire « ምንድን ነው? » ?",
+        "correctAnswer": "What is it?",
+        "options": [
+          "It is true",
+          "What is it?",
+          "Who?",
+          "It is me"
+        ],
+        "correctAnswerFr": "Qu'est-ce que c'est ?",
+        "optionsFr": [
+          "C'est vrai",
+          "Qu'est-ce que c'est ?",
+          "Qui ?",
+          "C'est moi"
+        ],
+        "explain": "\"ምንድን\" = what, \"ነው\" = is it.",
+        "explainFr": "« ምንድን » = quoi, « ነው » = est-ce."
+      }
+    ]
+  },
+  {
+    "id": "am-k2b-6",
+    "stageId": "amharic-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A day of questions",
+    "titleFr": "Une journée de questions",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k2b6-q1",
+        "type": "multiple-choice",
+        "question": "The grandfather asks \"ማን መጣ?\" when you arrive. What do you say?",
+        "questionFr": "Le grand-père demande « ማን መጣ ? » à ton arrivée. Que dis-tu ?",
+        "correctAnswer": "እኔ ነኝ",
+        "options": [
+          "እኔ ነኝ",
+          "ምንድን ነው",
+          "ለምን",
+          "ስንት"
+        ],
+        "explain": "\"እኔ ነኝ\" = it is me.",
+        "explainFr": "« እኔ ነኝ » = c'est moi.",
+        "talk": {
+          "who": "elder",
+          "line": "ማን መጣ?"
+        }
+      },
+      {
+        "id": "am-k2b6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Two\" in Amharic?",
+        "questionFr": "Comment dit-on « Deux » en amharique ?",
+        "correctAnswer": "ሁለት",
+        "options": [
+          "ሁለት",
+          "አራት",
+          "ሦስት",
+          "አምስት"
+        ],
+        "explain": "\"ሁለት ዳቦ\" = two loaves (the thing does not change).",
+        "explainFr": "« ሁለት ዳቦ » = deux pains (la chose ne change pas)."
+      },
+      {
+        "id": "am-k2b6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ሁለት\" mean?",
+        "questionFr": "Que veut dire « ሁለት » ?",
+        "correctAnswer": "Two",
+        "options": [
+          "Five",
+          "Four",
+          "One",
+          "Two"
+        ],
+        "correctAnswerFr": "Deux",
+        "optionsFr": [
+          "Cinq",
+          "Quatre",
+          "Un",
+          "Deux"
+        ],
+        "explain": "\"ሁለት ዳቦ\" = two loaves (the thing does not change).",
+        "explainFr": "« ሁለት ዳቦ » = deux pains (la chose ne change pas)."
+      },
+      {
+        "id": "am-k2b6-q4",
+        "type": "multiple-choice",
+        "question": "Show Dawit the way. Tap the road.",
+        "questionFr": "Montre le chemin à Dawit. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Show Dawit the way to the market.",
+        "explainFr": "Montre à Dawit le chemin du marché.",
+        "place": {
+          "kind": "road",
+          "line": "ገበያው የት ነው? በቀጥታ ይሂዱ!"
+        }
+      },
+      {
+        "id": "am-k2b6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"ስንት?\" mean?",
+        "questionFr": "Que veut dire « ስንት? » ?",
+        "correctAnswer": "How many? How much?",
+        "options": [
+          "Five",
+          "Three",
+          "How many? How much?",
+          "One"
+        ],
+        "correctAnswerFr": "Combien ?",
+        "optionsFr": [
+          "Cinq",
+          "Trois",
+          "Combien ?",
+          "Un"
+        ],
+        "explain": "\"ስንት?\" = How many? How much?",
+        "explainFr": "« ስንት? » = Combien ?"
+      },
+      {
+        "id": "am-k2b6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Far\" in Amharic?",
+        "questionFr": "Comment dit-on « Loin » en amharique ?",
+        "correctAnswer": "ሩቅ",
+        "options": [
+          "ወደ ቤት እሄዳለሁ",
+          "የት?",
+          "ሩቅ",
+          "ወዴት?"
+        ],
+        "explain": "\"ሩቅ\" = Far.",
+        "explainFr": "« ሩቅ » = Loin."
+      },
+      {
+        "id": "am-k2b6-q7",
+        "type": "multiple-choice",
+        "question": "Meron asks: \"ሁለት ዳቦ ይስጡኝ።\" Give the right number.",
+        "questionFr": "Meron demande : « ሁለት ዳቦ ይስጡኝ። » Donne le bon nombre.",
+        "correctAnswer": "2",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "Two loaves.",
+        "explainFr": "Deux pains.",
+        "act": {
+          "scene": "obi",
+          "line": "ሁለት ዳቦ ይስጡኝ።",
+          "npc": "woman",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "am-k2b6-q8",
+        "type": "type-answer",
+        "question": "Type \"One\" in Amharic",
+        "questionFr": "Écris « Un » en amharique",
+        "correctAnswer": "አንድ",
+        "explain": "\"አንድ ዳቦ\" = one loaf: the number comes BEFORE the thing.",
+        "explainFr": "« አንድ ዳቦ » = un pain : le nombre vient AVANT la chose."
+      },
+      {
+        "id": "am-k2b6-q9",
+        "type": "type-answer",
+        "question": "Type \"What?\" in Amharic",
+        "questionFr": "Écris « Quoi ? » en amharique",
+        "correctAnswer": "ምን",
+        "explain": "\"ምን?\" = What?",
+        "explainFr": "« ምን? » = Quoi ?"
+      },
+      {
+        "id": "am-k2b6-q10",
+        "type": "multiple-choice",
+        "question": "Meron asks \"ወዴት ይሄዳሉ?\" What do you answer?",
+        "questionFr": "Meron demande « ወዴት ይሄዳሉ ? » Que réponds-tu ?",
+        "correctAnswer": "ወደ ቤት እሄዳለሁ",
+        "options": [
+          "ወደ ቤት እሄዳለሁ",
+          "እውነት ነው",
+          "ሁለት ዳቦ",
+          "ምክንያቱም"
+        ]
+      },
+      {
+        "id": "am-k2b6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Who came?\" in Amharic?",
+        "questionFr": "Comment dit-on « Qui est venu ? » en amharique ?",
+        "correctAnswer": "ማን መጣ?",
+        "options": [
+          "እኔ ነኝ",
+          "ማን መጣ?",
+          "ምንድን ነው?",
+          "እውነት ነው"
+        ],
+        "explain": "\"መጣ\" = he came.",
+        "explainFr": "« መጣ » = il est venu."
+      },
+      {
+        "id": "am-k2b6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"ምክንያቱም\" mean?",
+        "questionFr": "Que veut dire « ምክንያቱም » ?",
+        "correctAnswer": "Because",
+        "options": [
+          "Because",
+          "The rain is coming",
+          "When?",
+          "I am hungry"
+        ],
+        "correctAnswerFr": "Parce que",
+        "optionsFr": [
+          "Parce que",
+          "La pluie arrive",
+          "Quand ?",
+          "J'ai faim"
+        ],
+        "explain": "\"ምክንያቱም\" = Because.",
+        "explainFr": "« ምክንያቱም » = Parce que."
+      },
+      {
+        "id": "am-k2b6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"ዝናብ ሊመጣ ነው! ቅርጫቱን ይውሰዱ።\"",
+        "questionFr": "Fais ce que dit Meron : « ዝናብ ሊመጣ ነው! ቅርጫቱን ይውሰዱ። »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Help her before the rain.",
+        "explainFr": "Aide-la avant la pluie.",
+        "act": {
+          "scene": "obi",
+          "line": "ዝናብ ሊመጣ ነው! ቅርጫቱን ይውሰዱ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k2b6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"ምን?\" mean?",
+        "questionFr": "Que veut dire « ምን? » ?",
+        "correctAnswer": "What?",
+        "options": [
+          "It is true",
+          "Who came?",
+          "What?",
+          "What is it?"
+        ],
+        "correctAnswerFr": "Quoi ?",
+        "optionsFr": [
+          "C'est vrai",
+          "Qui est venu ?",
+          "Quoi ?",
+          "Qu'est-ce que c'est ?"
+        ],
+        "explain": "\"ምን?\" = What?",
+        "explainFr": "« ምን? » = Quoi ?"
+      },
+      {
+        "id": "am-k2b6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Three\" in Amharic?",
+        "questionFr": "Comment dit-on « Trois » en amharique ?",
+        "correctAnswer": "ሦስት",
+        "options": [
+          "ሦስት",
+          "አራት",
+          "ስንት?",
+          "አንድ"
+        ],
+        "explain": "\"ሦስት\" = Three.",
+        "explainFr": "« ሦስት » = Trois."
+      },
+      {
+        "id": "am-k2b6-q16",
+        "type": "multiple-choice",
+        "question": "Gash Tesfaye asks: \"ሦስት ዳቦ እፈልጋለሁ።\" Give the right number.",
+        "questionFr": "Gash Tesfaye demande : « ሦስት ዳቦ እፈልጋለሁ። » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three loaves for the grandfather.",
+        "explainFr": "Trois pains pour le grand-père.",
+        "act": {
+          "scene": "obi",
+          "line": "ሦስት ዳቦ እፈልጋለሁ።",
+          "npc": "elder",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "am-k2b6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"አራት\" mean?",
+        "questionFr": "Que veut dire « አራት » ?",
+        "correctAnswer": "Four",
+        "options": [
+          "Two",
+          "Three",
+          "How many? How much?",
+          "Four"
+        ],
+        "correctAnswerFr": "Quatre",
+        "optionsFr": [
+          "Deux",
+          "Trois",
+          "Combien ?",
+          "Quatre"
+        ],
+        "explain": "\"አራት\" = Four.",
+        "explainFr": "« አራት » = Quatre."
+      },
+      {
+        "id": "am-k2b6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am hungry\" in Amharic?",
+        "questionFr": "Comment dit-on « J'ai faim » en amharique ?",
+        "correctAnswer": "ርቦኛል",
+        "options": [
+          "ጠምቶኛል",
+          "መቼ?",
+          "ርቦኛል",
+          "ምክንያቱም"
+        ],
+        "explain": "\"ርቦኛል\" = I am hungry.",
+        "explainFr": "« ርቦኛል » = J'ai faim."
+      },
+      {
+        "id": "am-k2b6-q19",
+        "type": "multiple-choice",
+        "question": "The grandfather asks why you are late. You answer \"… ምክንያቱም ዝናብ መጣ።\" What did you say?",
+        "questionFr": "Le grand-père demande pourquoi tu es en retard. Tu réponds « … ምክንያቱም ዝናብ መጣ። » Qu'as-tu dit ?",
+        "correctAnswer": "Because the rain came",
+        "options": [
+          "Because the rain came",
+          "Because I was hungry",
+          "Because it is far",
+          "Because of the drum"
+        ],
+        "correctAnswerFr": "Parce que la pluie est venue",
+        "optionsFr": [
+          "Parce que la pluie est venue",
+          "Parce que j'avais faim",
+          "Parce que c'est loin",
+          "À cause du tambour"
+        ]
+      },
+      {
+        "id": "am-k2b6-q20",
+        "type": "multiple-choice",
+        "question": "Dawit asks \"ለምን?\" What does he want to know?",
+        "questionFr": "Dawit demande « ለምን ? » Que veut-il savoir ?",
+        "correctAnswer": "Why",
+        "options": [
+          "Why",
+          "When",
+          "Who",
+          "Where"
+        ],
+        "correctAnswerFr": "Pourquoi",
+        "optionsFr": [
+          "Pourquoi",
+          "Quand",
+          "Qui",
+          "Où"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "am-k2b-7",
+    "stageId": "amharic-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The grandfather's questions test",
+    "titleFr": "L'épreuve des questions du grand-père",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k2b7-q1",
+        "type": "multiple-choice",
+        "question": "The questions test. The grandfather holds up four coffee cups: \"ስንት ሲኒ?\" What is the answer?",
+        "questionFr": "L'épreuve des questions. Le grand-père montre quatre tasses à café : « ስንት ሲኒ ? » Quelle est la réponse ?",
+        "correctAnswer": "አራት ሲኒ",
+        "options": [
+          "አራት ሲኒ",
+          "ሦስት ሲኒ",
+          "አምስት ሲኒ",
+          "ሁለት ሲኒ"
+        ],
+        "explain": "\"ስንት?\" = how many? Four = አራት; ሲኒ = a little coffee cup: አራት ሲኒ.",
+        "explainFr": "« ስንት ? » = combien ? Quatre = አራት ; ሲኒ = une petite tasse à café : አራት ሲኒ.",
+        "talk": {
+          "who": "elder",
+          "line": "ስንት ሲኒ?"
+        }
+      },
+      {
+        "id": "am-k2b7-m1",
+        "type": "type-answer",
+        "question": "Type \"Why?\" in Amharic",
+        "questionFr": "Écris « Pourquoi ? » en amharique",
+        "correctAnswer": "ለምን",
+        "explain": "\"ለምን?\" = Why?",
+        "explainFr": "« ለምን? » = Pourquoi ?"
+      },
+      {
+        "id": "am-k2b7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"ርቦኛል\" mean?",
+        "questionFr": "Que veut dire « ርቦኛል » ?",
+        "correctAnswer": "I am hungry",
+        "options": [
+          "The rain is coming",
+          "Why?",
+          "I am hungry",
+          "Because"
+        ],
+        "correctAnswerFr": "J'ai faim",
+        "optionsFr": [
+          "La pluie arrive",
+          "Pourquoi ?",
+          "J'ai faim",
+          "Parce que"
+        ],
+        "explain": "\"ርቦኛል\" = I am hungry.",
+        "explainFr": "« ርቦኛል » = J'ai faim."
+      },
+      {
+        "id": "am-k2b7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"አንድ\" mean?",
+        "questionFr": "Que veut dire « አንድ » ?",
+        "correctAnswer": "One",
+        "options": [
+          "Four",
+          "Three",
+          "One",
+          "Two"
+        ],
+        "correctAnswerFr": "Un",
+        "optionsFr": [
+          "Quatre",
+          "Trois",
+          "Un",
+          "Deux"
+        ],
+        "explain": "\"አንድ ዳቦ\" = one loaf: the number comes BEFORE the thing.",
+        "explainFr": "« አንድ ዳቦ » = un pain : le nombre vient AVANT la chose."
+      },
+      {
+        "id": "am-k2b7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"ወዴት ይሄዳሉ?\" mean?",
+        "questionFr": "Que veut dire « ወዴት ይሄዳሉ? » ?",
+        "correctAnswer": "Where are you going?",
+        "options": [
+          "Far",
+          "Where are you going?",
+          "I am going home",
+          "Near"
+        ],
+        "correctAnswerFr": "Où allez-vous ?",
+        "optionsFr": [
+          "Loin",
+          "Où allez-vous ?",
+          "Je rentre à la maison",
+          "Près"
+        ],
+        "explain": "\"ይሄዳሉ\" = you are going (polite).",
+        "explainFr": "« ይሄዳሉ » = vous allez (poli)."
+      },
+      {
+        "id": "am-k2b7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am going home\" in Amharic?",
+        "questionFr": "Comment dit-on « Je rentre à la maison » en amharique ?",
+        "correctAnswer": "ወደ ቤት እሄዳለሁ",
+        "options": [
+          "ቅርብ",
+          "ሩቅ",
+          "ወደ ቤት እሄዳለሁ",
+          "ወዴት?"
+        ],
+        "explain": "\"እሄዳለሁ\" = I go, I am going.",
+        "explainFr": "« እሄዳለሁ » = je vais."
+      },
+      {
+        "id": "am-k2b7-m6",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"ዝናብ ሊመጣ ነው! ቅርጫቱን ይውሰዱ።\"",
+        "questionFr": "Fais ce que dit Meron : « ዝናብ ሊመጣ ነው! ቅርጫቱን ይውሰዱ። »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Help her before the rain.",
+        "explainFr": "Aide-la avant la pluie.",
+        "act": {
+          "scene": "obi",
+          "line": "ዝናብ ሊመጣ ነው! ቅርጫቱን ይውሰዱ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k2b7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"ምን?\" mean?",
+        "questionFr": "Que veut dire « ምን? » ?",
+        "correctAnswer": "What?",
+        "options": [
+          "It is true",
+          "Who came?",
+          "What?",
+          "What is it?"
+        ],
+        "correctAnswerFr": "Quoi ?",
+        "optionsFr": [
+          "C'est vrai",
+          "Qui est venu ?",
+          "Quoi ?",
+          "Qu'est-ce que c'est ?"
+        ],
+        "explain": "\"ምን?\" = What?",
+        "explainFr": "« ምን? » = Quoi ?"
+      },
+      {
+        "id": "am-k2b7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"What?\" in Amharic?",
+        "questionFr": "Comment dit-on « Quoi ? » en amharique ?",
+        "correctAnswer": "ምን?",
+        "options": [
+          "እውነት ነው",
+          "እኔ ነኝ",
+          "ምን?",
+          "ምንድን ነው?"
+        ],
+        "explain": "\"ምን?\" = What?",
+        "explainFr": "« ምን? » = Quoi ?"
+      },
+      {
+        "id": "am-k2b7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"When?\" in Amharic?",
+        "questionFr": "Comment dit-on « Quand ? » en amharique ?",
+        "correctAnswer": "መቼ?",
+        "options": [
+          "መቼ?",
+          "ለምን?",
+          "ዝናብ ሊመጣ ነው",
+          "ምክንያቱም"
+        ],
+        "explain": "\"መቼ?\" = When?",
+        "explainFr": "« መቼ? » = Quand ?"
+      },
+      {
+        "id": "am-k2b7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Two\" in Amharic?",
+        "questionFr": "Comment dit-on « Deux » en amharique ?",
+        "correctAnswer": "ሁለት",
+        "options": [
+          "ሁለት",
+          "አራት",
+          "ሦስት",
+          "አምስት"
+        ],
+        "explain": "\"ሁለት ዳቦ\" = two loaves (the thing does not change).",
+        "explainFr": "« ሁለት ዳቦ » = deux pains (la chose ne change pas)."
+      },
+      {
+        "id": "am-k2b7-m11",
+        "type": "multiple-choice",
+        "question": "Count in Amharic: አንድ, ሁለት, … What comes next?",
+        "questionFr": "Compte en amharique : አንድ, ሁለት, … Qu'est-ce qui vient ensuite ?",
+        "correctAnswer": "ሦስት",
+        "options": [
+          "ሦስት",
+          "አራት",
+          "አምስት",
+          "አንድ"
+        ]
+      },
+      {
+        "id": "am-k2b7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is me\" in Amharic?",
+        "questionFr": "Comment dit-on « C'est moi » en amharique ?",
+        "correctAnswer": "እኔ ነኝ",
+        "options": [
+          "ማን መጣ?",
+          "ማን?",
+          "እውነት ነው",
+          "እኔ ነኝ"
+        ],
+        "explain": "\"እኔ\" = I, \"ነኝ\" = am.",
+        "explainFr": "« እኔ » = je, « ነኝ » = suis."
+      },
+      {
+        "id": "am-k2b7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"What is it?\" in Amharic?",
+        "questionFr": "Comment dit-on « Qu'est-ce que c'est ? » en amharique ?",
+        "correctAnswer": "ምንድን ነው?",
+        "options": [
+          "ማን?",
+          "ምን?",
+          "ምንድን ነው?",
+          "እውነት ነው"
+        ],
+        "explain": "\"ምንድን\" = what, \"ነው\" = is it.",
+        "explainFr": "« ምንድን » = quoi, « ነው » = est-ce."
+      },
+      {
+        "id": "am-k2b7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"ጠምቶኛል\" mean?",
+        "questionFr": "Que veut dire « ጠምቶኛል » ?",
+        "correctAnswer": "I am thirsty",
+        "options": [
+          "Why?",
+          "Because",
+          "I am thirsty",
+          "I am hungry"
+        ],
+        "correctAnswerFr": "J'ai soif",
+        "optionsFr": [
+          "Pourquoi ?",
+          "Parce que",
+          "J'ai soif",
+          "J'ai faim"
+        ],
+        "explain": "\"ጠምቶኛል\" = I am thirsty.",
+        "explainFr": "« ጠምቶኛል » = J'ai soif."
+      },
+      {
+        "id": "am-k2b7-m15",
+        "type": "multiple-choice",
+        "question": "Meron asks: \"ሁለት ዳቦ ይስጡኝ።\" Give the right number.",
+        "questionFr": "Meron demande : « ሁለት ዳቦ ይስጡኝ። » Donne le bon nombre.",
+        "correctAnswer": "2",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "Two loaves.",
+        "explainFr": "Deux pains.",
+        "act": {
+          "scene": "obi",
+          "line": "ሁለት ዳቦ ይስጡኝ።",
+          "npc": "woman",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "am-k2b7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"ሁለት\" mean?",
+        "questionFr": "Que veut dire « ሁለት » ?",
+        "correctAnswer": "Two",
+        "options": [
+          "Five",
+          "Four",
+          "One",
+          "Two"
+        ],
+        "correctAnswerFr": "Deux",
+        "optionsFr": [
+          "Cinq",
+          "Quatre",
+          "Un",
+          "Deux"
+        ],
+        "explain": "\"ሁለት ዳቦ\" = two loaves (the thing does not change).",
+        "explainFr": "« ሁለት ዳቦ » = deux pains (la chose ne change pas)."
+      },
+      {
+        "id": "am-k2b7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where to?\" in Amharic?",
+        "questionFr": "Comment dit-on « Vers où ? » en amharique ?",
+        "correctAnswer": "ወዴት?",
+        "options": [
+          "የት?",
+          "ወዴት?",
+          "ቅርብ",
+          "ሩቅ"
+        ],
+        "explain": "\"ወዴት?\" = Where to?",
+        "explainFr": "« ወዴት? » = Vers où ?"
+      },
+      {
+        "id": "am-k2b7-m18",
+        "type": "multiple-choice",
+        "question": "\"ትምህርት ቤቱ ቅርብ ነው።\" Is the school near or far?",
+        "questionFr": "« ትምህርት ቤቱ ቅርብ ነው። » L'école est près ou loin ?",
+        "correctAnswer": "Near",
+        "options": [
+          "Near",
+          "Far",
+          "Closed",
+          "New"
+        ],
+        "correctAnswerFr": "Près",
+        "optionsFr": [
+          "Près",
+          "Loin",
+          "Fermée",
+          "Nouvelle"
+        ]
+      },
+      {
+        "id": "am-k2b7-q20",
+        "type": "multiple-choice",
+        "question": "The grandfather smiles: \"ያውቃሉ!\" What does he say?",
+        "questionFr": "Le grand-père sourit : « ያውቃሉ ! » Que dit-il ?",
+        "correctAnswer": "You know it!",
+        "options": [
+          "You know it!",
+          "You are wrong!",
+          "Go home!",
+          "Ask again!"
+        ],
+        "correctAnswerFr": "Tu le sais !",
+        "optionsFr": [
+          "Tu le sais !",
+          "Tu te trompes !",
+          "Rentre chez toi !",
+          "Redemande !"
+        ],
+        "explain": "\"ያውቃሉ\" = you know (polite).",
+        "explainFr": "« ያውቃሉ » = vous savez (poli).",
+        "talk": {
+          "who": "elder",
+          "line": "ያውቃሉ!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "am-k2c-1",
+    "stageId": "amharic-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "ምሳሌ: what proverbs are",
+    "titleFr": "ምሳሌ : ce que sont les proverbes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k2c1-q1",
+        "type": "multiple-choice",
+        "question": "The grandfather says \"ምሳሌ ያዳምጡ።\" What is he going to do?",
+        "questionFr": "Le grand-père dit « ምሳሌ ያዳምጡ። » Que va-t-il faire ?",
+        "correctAnswer": "Tell a proverb",
+        "options": [
+          "Tell a proverb",
+          "Go to sleep",
+          "Cook",
+          "Leave"
+        ],
+        "correctAnswerFr": "Dire un proverbe",
+        "optionsFr": [
+          "Dire un proverbe",
+          "Aller dormir",
+          "Cuisiner",
+          "Partir"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "ምሳሌ ያዳምጡ።"
+        }
+      },
+      {
+        "id": "am-k2c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"ምሳሌ\" mean?",
+        "questionFr": "Que veut dire « ምሳሌ » ?",
+        "correctAnswer": "A proverb, saying",
+        "options": [
+          "Elder, old man",
+          "A proverb, saying",
+          "Wisdom",
+          "Word"
+        ],
+        "correctAnswerFr": "Un proverbe",
+        "optionsFr": [
+          "Ancien, vieillard",
+          "Un proverbe",
+          "Sagesse",
+          "Parole, mot"
+        ],
+        "explain": "\"ምሳሌ\" = A proverb, saying.",
+        "explainFr": "« ምሳሌ » = Un proverbe."
+      },
+      {
+        "id": "am-k2c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ያዳምጡ\" mean?",
+        "questionFr": "Que veut dire « ያዳምጡ » ?",
+        "correctAnswer": "Listen (polite)",
+        "options": [
+          "Word",
+          "Listen (polite)",
+          "Elder, old man",
+          "A proverb, saying"
+        ],
+        "correctAnswerFr": "Écoutez",
+        "optionsFr": [
+          "Parole, mot",
+          "Écoutez",
+          "Ancien, vieillard",
+          "Un proverbe"
+        ],
+        "explain": "\"ያዳምጡ\" = Listen (polite).",
+        "explainFr": "« ያዳምጡ » = Écoutez."
+      },
+      {
+        "id": "am-k2c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"ሽማግሌ\" mean?",
+        "questionFr": "Que veut dire « ሽማግሌ » ?",
+        "correctAnswer": "Elder, old man",
+        "options": [
+          "The fathers, the forefathers",
+          "Wisdom",
+          "Elder, old man",
+          "A proverb, saying"
+        ],
+        "correctAnswerFr": "Ancien, vieillard",
+        "optionsFr": [
+          "Les pères, les aïeux",
+          "Sagesse",
+          "Ancien, vieillard",
+          "Un proverbe"
+        ],
+        "explain": "\"ሽማግሌ\" = an elder; elders also settle quarrels.",
+        "explainFr": "« ሽማግሌ » = un ancien ; les anciens règlent aussi les disputes."
+      },
+      {
+        "id": "am-k2c1-q5",
+        "type": "multiple-choice",
+        "question": "Where do the proverbs come from?",
+        "questionFr": "D'où viennent les proverbes ?",
+        "correctAnswer": "From the forefathers",
+        "options": [
+          "From the forefathers",
+          "From the radio",
+          "From the children",
+          "From books only"
+        ],
+        "correctAnswerFr": "Des aïeux",
+        "optionsFr": [
+          "Des aïeux",
+          "De la radio",
+          "Des enfants",
+          "Seulement des livres"
+        ],
+        "explain": "ምሳሌ are the words of the አባቶች (forefathers), passed from elder to child.",
+        "explainFr": "Les ምሳሌ sont les paroles des አባቶች (aïeux), transmises des anciens aux enfants."
+      },
+      {
+        "id": "am-k2c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"አባቶች\" mean?",
+        "questionFr": "Que veut dire « አባቶች » ?",
+        "correctAnswer": "The fathers, the forefathers",
+        "options": [
+          "Word",
+          "A proverb, saying",
+          "Listen (polite)",
+          "The fathers, the forefathers"
+        ],
+        "correctAnswerFr": "Les pères, les aïeux",
+        "optionsFr": [
+          "Parole, mot",
+          "Un proverbe",
+          "Écoutez",
+          "Les pères, les aïeux"
+        ],
+        "explain": "\"አባቶች\" = The fathers, the forefathers.",
+        "explainFr": "« አባቶች » = Les pères, les aïeux."
+      },
+      {
+        "id": "am-k2c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ጥበብ\" mean?",
+        "questionFr": "Que veut dire « ጥበብ » ?",
+        "correctAnswer": "Wisdom",
+        "options": [
+          "Word",
+          "Wisdom",
+          "Elder, old man",
+          "A proverb, saying"
+        ],
+        "correctAnswerFr": "Sagesse",
+        "optionsFr": [
+          "Parole, mot",
+          "Sagesse",
+          "Ancien, vieillard",
+          "Un proverbe"
+        ],
+        "explain": "\"ጥበብ\" = Wisdom.",
+        "explainFr": "« ጥበብ » = Sagesse."
+      },
+      {
+        "id": "am-k2c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ቃል\" mean?",
+        "questionFr": "Que veut dire « ቃል » ?",
+        "correctAnswer": "Word",
+        "options": [
+          "Elder, old man",
+          "The fathers, the forefathers",
+          "Wisdom",
+          "Word"
+        ],
+        "correctAnswerFr": "Parole, mot",
+        "optionsFr": [
+          "Ancien, vieillard",
+          "Les pères, les aïeux",
+          "Sagesse",
+          "Parole, mot"
+        ],
+        "explain": "\"ቃል\" = Word.",
+        "explainFr": "« ቃል » = Parole, mot."
+      },
+      {
+        "id": "am-k2c1-q9",
+        "type": "multiple-choice",
+        "question": "Who usually speaks in proverbs in the town?",
+        "questionFr": "Qui parle souvent en proverbes en ville ?",
+        "correctAnswer": "The elders",
+        "options": [
+          "The elders",
+          "The babies",
+          "Nobody",
+          "Only strangers"
+        ],
+        "correctAnswerFr": "Les anciens",
+        "optionsFr": [
+          "Les anciens",
+          "Les bébés",
+          "Personne",
+          "Seulement les étrangers"
+        ],
+        "explain": "The ሽማግሌ (elders) give advice with proverbs, without pointing at anyone.",
+        "explainFr": "Les ሽማግሌ (anciens) conseillent avec des proverbes, sans viser personne."
+      },
+      {
+        "id": "am-k2c1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Listen (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Écoutez » en amharique ?",
+        "correctAnswer": "ያዳምጡ",
+        "options": [
+          "ምሳሌ",
+          "ያዳምጡ",
+          "ሽማግሌ",
+          "ጥበብ"
+        ],
+        "explain": "\"ያዳምጡ\" = Listen (polite).",
+        "explainFr": "« ያዳምጡ » = Écoutez."
+      },
+      {
+        "id": "am-k2c1-q11",
+        "type": "type-answer",
+        "question": "Type \"Elder, old man\" in Amharic",
+        "questionFr": "Écris « Ancien, vieillard » en amharique",
+        "correctAnswer": "ሽማግሌ",
+        "explain": "\"ሽማግሌ\" = an elder; elders also settle quarrels.",
+        "explainFr": "« ሽማግሌ » = un ancien ; les anciens règlent aussi les disputes."
+      },
+      {
+        "id": "am-k2c1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wisdom\" in Amharic?",
+        "questionFr": "Comment dit-on « Sagesse » en amharique ?",
+        "correctAnswer": "ጥበብ",
+        "options": [
+          "ቃል",
+          "ጥበብ",
+          "ምሳሌ",
+          "ያዳምጡ"
+        ],
+        "explain": "\"ጥበብ\" = Wisdom.",
+        "explainFr": "« ጥበብ » = Sagesse."
+      },
+      {
+        "id": "am-k2c1-q13",
+        "type": "multiple-choice",
+        "question": "Do what Gash Tesfaye says: \"ይቀመጡ፣ ያዳምጡ።\"",
+        "questionFr": "Fais ce que dit Gash Tesfaye : « ይቀመጡ፣ ያዳምጡ። »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "\"ይቀመጡ፣ ያዳምጡ\" = sit and listen.",
+        "explainFr": "« ይቀመጡ፣ ያዳምጡ » = asseyez-vous et écoutez.",
+        "act": {
+          "scene": "obi",
+          "line": "ይቀመጡ፣ ያዳምጡ።",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "am-k2c1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"The fathers, the forefathers\" in Amharic?",
+        "questionFr": "Comment dit-on « Les pères, les aïeux » en amharique ?",
+        "correctAnswer": "አባቶች",
+        "options": [
+          "ምሳሌ",
+          "ያዳምጡ",
+          "አባቶች",
+          "ጥበብ"
+        ],
+        "explain": "\"አባቶች\" = The fathers, the forefathers.",
+        "explainFr": "« አባቶች » = Les pères, les aïeux."
+      },
+      {
+        "id": "am-k2c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"A proverb, saying\" in Amharic?",
+        "questionFr": "Comment dit-on « Un proverbe » en amharique ?",
+        "correctAnswer": "ምሳሌ",
+        "options": [
+          "ምሳሌ",
+          "ጥበብ",
+          "ያዳምጡ",
+          "ሽማግሌ"
+        ],
+        "explain": "\"ምሳሌ\" = A proverb, saying.",
+        "explainFr": "« ምሳሌ » = Un proverbe."
+      },
+      {
+        "id": "am-k2c1-q16",
+        "type": "type-answer",
+        "question": "Type \"A proverb, saying\" in Amharic",
+        "questionFr": "Écris « Un proverbe » en amharique",
+        "correctAnswer": "ምሳሌ",
+        "explain": "\"ምሳሌ\" = A proverb, saying.",
+        "explainFr": "« ምሳሌ » = Un proverbe."
+      },
+      {
+        "id": "am-k2c1-q17",
+        "type": "multiple-choice",
+        "question": "Which word means \"listen\"?",
+        "questionFr": "Quel mot veut dire « écoute » ?",
+        "correctAnswer": "ያዳምጡ",
+        "options": [
+          "ያዳምጡ",
+          "ይሂዱ",
+          "ይግቡ",
+          "ያጥፉ"
+        ]
+      },
+      {
+        "id": "am-k2c1-q18",
+        "type": "type-answer",
+        "question": "Type \"Listen (polite)\" in Amharic",
+        "questionFr": "Écris « Écoutez » en amharique",
+        "correctAnswer": "ያዳምጡ",
+        "explain": "\"ያዳምጡ\" = Listen (polite).",
+        "explainFr": "« ያዳምጡ » = Écoutez."
+      },
+      {
+        "id": "am-k2c1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Elder, old man\" in Amharic?",
+        "questionFr": "Comment dit-on « Ancien, vieillard » en amharique ?",
+        "correctAnswer": "ሽማግሌ",
+        "options": [
+          "ያዳምጡ",
+          "ቃል",
+          "ሽማግሌ",
+          "አባቶች"
+        ],
+        "explain": "\"ሽማግሌ\" = an elder; elders also settle quarrels.",
+        "explainFr": "« ሽማግሌ » = un ancien ; les anciens règlent aussi les disputes."
+      },
+      {
+        "id": "am-k2c1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Word\" in Amharic?",
+        "questionFr": "Comment dit-on « Parole, mot » en amharique ?",
+        "correctAnswer": "ቃል",
+        "options": [
+          "ሽማግሌ",
+          "ያዳምጡ",
+          "ምሳሌ",
+          "ቃል"
+        ],
+        "explain": "\"ቃል\" = Word.",
+        "explainFr": "« ቃል » = Parole, mot."
+      }
+    ]
+  },
+  {
+    "id": "am-k2c-2",
+    "stageId": "amharic-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "አንድ እጅ: helping each other",
+    "titleFr": "አንድ እጅ : l'entraide",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k2c2-q1",
+        "type": "multiple-choice",
+        "question": "The grandfather: \"አንድ እጅ እድፍ አያወጣም።\" What does it teach?",
+        "questionFr": "Le grand-père : « አንድ እጅ እድፍ አያወጣም። » Que veut-il apprendre ?",
+        "correctAnswer": "People need to help each other",
+        "options": [
+          "People need to help each other",
+          "Wash your hands",
+          "Work alone",
+          "Eat slowly"
+        ],
+        "correctAnswerFr": "On a besoin de s'entraider",
+        "optionsFr": [
+          "On a besoin de s'entraider",
+          "Lave-toi les mains",
+          "Travaille seul",
+          "Mange lentement"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "አንድ እጅ እድፍ አያወጣም።"
+        }
+      },
+      {
+        "id": "am-k2c2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"አንድ እጅ እድፍ አያወጣም\" mean?",
+        "questionFr": "Que veut dire « አንድ እጅ እድፍ አያወጣም » ?",
+        "correctAnswer": "One hand cannot wash out dirt",
+        "options": [
+          "Work",
+          "Dirt, stain",
+          "Helping each other",
+          "One hand cannot wash out dirt"
+        ],
+        "correctAnswerFr": "Une seule main ne lave pas la saleté",
+        "optionsFr": [
+          "Travail",
+          "Saleté, tache",
+          "L'entraide",
+          "Une seule main ne lave pas la saleté"
+        ],
+        "explain": "A proverb: one hand alone cannot wash itself clean; people need each other.",
+        "explainFr": "Un proverbe : une main seule ne se lave pas ; on a besoin les uns des autres."
+      },
+      {
+        "id": "am-k2c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"እጅ\" mean?",
+        "questionFr": "Que veut dire « እጅ » ?",
+        "correctAnswer": "Hand",
+        "options": [
+          "Work",
+          "One hand cannot wash out dirt",
+          "Hand",
+          "Help me (polite)"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Travail",
+          "Une seule main ne lave pas la saleté",
+          "Main",
+          "Aidez-moi"
+        ],
+        "explain": "\"እጅ\" = Hand.",
+        "explainFr": "« እጅ » = Main."
+      },
+      {
+        "id": "am-k2c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"እድፍ\" mean?",
+        "questionFr": "Que veut dire « እድፍ » ?",
+        "correctAnswer": "Dirt, stain",
+        "options": [
+          "Helping each other",
+          "Help me (polite)",
+          "Hand",
+          "Dirt, stain"
+        ],
+        "correctAnswerFr": "Saleté, tache",
+        "optionsFr": [
+          "L'entraide",
+          "Aidez-moi",
+          "Main",
+          "Saleté, tache"
+        ],
+        "explain": "\"እድፍ\" = Dirt, stain.",
+        "explainFr": "« እድፍ » = Saleté, tache."
+      },
+      {
+        "id": "am-k2c2-q5",
+        "type": "multiple-choice",
+        "question": "In the proverb, what does \"እጅ\" mean?",
+        "questionFr": "Dans le proverbe, que veut dire « እጅ » ?",
+        "correctAnswer": "Hand",
+        "options": [
+          "Hand",
+          "Work",
+          "Water",
+          "Help"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Main",
+          "Travail",
+          "Eau",
+          "Aide"
+        ]
+      },
+      {
+        "id": "am-k2c2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"መረዳዳት\" mean?",
+        "questionFr": "Que veut dire « መረዳዳት » ?",
+        "correctAnswer": "Helping each other",
+        "options": [
+          "Helping each other",
+          "Hand",
+          "Dirt, stain",
+          "Help me (polite)"
+        ],
+        "correctAnswerFr": "L'entraide",
+        "optionsFr": [
+          "L'entraide",
+          "Main",
+          "Saleté, tache",
+          "Aidez-moi"
+        ],
+        "explain": "\"መረዳዳት\" = Helping each other.",
+        "explainFr": "« መረዳዳት » = L'entraide."
+      },
+      {
+        "id": "am-k2c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ሥራ\" mean?",
+        "questionFr": "Que veut dire « ሥራ » ?",
+        "correctAnswer": "Work",
+        "options": [
+          "One hand cannot wash out dirt",
+          "Help me (polite)",
+          "Dirt, stain",
+          "Work"
+        ],
+        "correctAnswerFr": "Travail",
+        "optionsFr": [
+          "Une seule main ne lave pas la saleté",
+          "Aidez-moi",
+          "Saleté, tache",
+          "Travail"
+        ],
+        "explain": "\"ሥራ\" = Work.",
+        "explainFr": "« ሥራ » = Travail."
+      },
+      {
+        "id": "am-k2c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ይርዱኝ\" mean?",
+        "questionFr": "Que veut dire « ይርዱኝ » ?",
+        "correctAnswer": "Help me (polite)",
+        "options": [
+          "One hand cannot wash out dirt",
+          "Help me (polite)",
+          "Work",
+          "Hand"
+        ],
+        "correctAnswerFr": "Aidez-moi",
+        "optionsFr": [
+          "Une seule main ne lave pas la saleté",
+          "Aidez-moi",
+          "Travail",
+          "Main"
+        ],
+        "explain": "\"ይርዱኝ\" = Help me (polite).",
+        "explainFr": "« ይርዱኝ » = Aidez-moi."
+      },
+      {
+        "id": "am-k2c2-q9",
+        "type": "multiple-choice",
+        "question": "Meron carries a heavy basket alone. Which proverb fits?",
+        "questionFr": "Meron porte seule un lourd panier. Quel proverbe convient ?",
+        "correctAnswer": "አንድ እጅ እድፍ አያወጣም",
+        "options": [
+          "አንድ እጅ እድፍ አያወጣም",
+          "ቀስ በቀስ እንቁላል በእግሩ ይሄዳል",
+          "የአባይ ልጅ ውሃ ጠማው",
+          "ጅብ ከሄደ ውሻ ጮኸ"
+        ]
+      },
+      {
+        "id": "am-k2c2-q10",
+        "type": "type-answer",
+        "question": "Type \"Hand\" in Amharic",
+        "questionFr": "Écris « Main » en amharique",
+        "correctAnswer": "እጅ",
+        "explain": "\"እጅ\" = Hand.",
+        "explainFr": "« እጅ » = Main."
+      },
+      {
+        "id": "am-k2c2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Work\" in Amharic?",
+        "questionFr": "Comment dit-on « Travail » en amharique ?",
+        "correctAnswer": "ሥራ",
+        "options": [
+          "አንድ እጅ እድፍ አያወጣም",
+          "እጅ",
+          "ይርዱኝ",
+          "ሥራ"
+        ],
+        "explain": "\"ሥራ\" = Work.",
+        "explainFr": "« ሥራ » = Travail."
+      },
+      {
+        "id": "am-k2c2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dirt, stain\" in Amharic?",
+        "questionFr": "Comment dit-on « Saleté, tache » en amharique ?",
+        "correctAnswer": "እድፍ",
+        "options": [
+          "እጅ",
+          "ሥራ",
+          "እድፍ",
+          "መረዳዳት"
+        ],
+        "explain": "\"እድፍ\" = Dirt, stain.",
+        "explainFr": "« እድፍ » = Saleté, tache."
+      },
+      {
+        "id": "am-k2c2-q13",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"ይርዱኝ! ቅርጫቱን ይውሰዱ።\"",
+        "questionFr": "Fais ce que dit Meron : « ይርዱኝ! ቅርጫቱን ይውሰዱ። »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "\"ይርዱኝ\" = help me.",
+        "explainFr": "« ይርዱኝ » = aidez-moi.",
+        "act": {
+          "scene": "obi",
+          "line": "ይርዱኝ! ቅርጫቱን ይውሰዱ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k2c2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Helping each other\" in Amharic?",
+        "questionFr": "Comment dit-on « L'entraide » en amharique ?",
+        "correctAnswer": "መረዳዳት",
+        "options": [
+          "አንድ እጅ እድፍ አያወጣም",
+          "እድፍ",
+          "እጅ",
+          "መረዳዳት"
+        ],
+        "explain": "\"መረዳዳት\" = Helping each other.",
+        "explainFr": "« መረዳዳት » = L'entraide."
+      },
+      {
+        "id": "am-k2c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hand\" in Amharic?",
+        "questionFr": "Comment dit-on « Main » en amharique ?",
+        "correctAnswer": "እጅ",
+        "options": [
+          "እጅ",
+          "እድፍ",
+          "አንድ እጅ እድፍ አያወጣም",
+          "ይርዱኝ"
+        ],
+        "explain": "\"እጅ\" = Hand.",
+        "explainFr": "« እጅ » = Main."
+      },
+      {
+        "id": "am-k2c2-q16",
+        "type": "type-answer",
+        "question": "Type \"Dirt, stain\" in Amharic",
+        "questionFr": "Écris « Saleté, tache » en amharique",
+        "correctAnswer": "እድፍ",
+        "explain": "\"እድፍ\" = Dirt, stain.",
+        "explainFr": "« እድፍ » = Saleté, tache."
+      },
+      {
+        "id": "am-k2c2-q17",
+        "type": "multiple-choice",
+        "question": "People greet someone at work with \"በርቱ!\" What does it mean?",
+        "questionFr": "On salue quelqu'un au travail par « በርቱ ! » Qu'est-ce que ça veut dire ?",
+        "correctAnswer": "Keep it up! (be strong)",
+        "options": [
+          "Keep it up! (be strong)",
+          "Stop working!",
+          "Go home!",
+          "Good night!"
+        ],
+        "correctAnswerFr": "Courage ! (tenez bon)",
+        "optionsFr": [
+          "Courage ! (tenez bon)",
+          "Arrêtez de travailler !",
+          "Rentrez !",
+          "Bonne nuit !"
+        ],
+        "explain": "\"በርቱ\" = be strong: said to someone who is working. The answer: \"አመሰግናለሁ\".",
+        "explainFr": "« በርቱ » = soyez forts : dit à quelqu'un qui travaille. La réponse : « አመሰግናለሁ ».",
+        "talk": {
+          "who": "ada",
+          "line": "በርቱ!",
+          "wave": true,
+          "reply": "አመሰግናለሁ!"
+        }
+      },
+      {
+        "id": "am-k2c2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Help me (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Aidez-moi » en amharique ?",
+        "correctAnswer": "ይርዱኝ",
+        "options": [
+          "መረዳዳት",
+          "ይርዱኝ",
+          "እጅ",
+          "እድፍ"
+        ],
+        "explain": "\"ይርዱኝ\" = Help me (polite).",
+        "explainFr": "« ይርዱኝ » = Aidez-moi."
+      },
+      {
+        "id": "am-k2c2-q19",
+        "type": "type-answer",
+        "question": "Type \"Helping each other\" in Amharic",
+        "questionFr": "Écris « L'entraide » en amharique",
+        "correctAnswer": "መረዳዳት",
+        "explain": "\"መረዳዳት\" = Helping each other.",
+        "explainFr": "« መረዳዳት » = L'entraide."
+      },
+      {
+        "id": "am-k2c2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"One hand cannot wash out dirt\" in Amharic?",
+        "questionFr": "Comment dit-on « Une seule main ne lave pas la saleté » en amharique ?",
+        "correctAnswer": "አንድ እጅ እድፍ አያወጣም",
+        "options": [
+          "እጅ",
+          "አንድ እጅ እድፍ አያወጣም",
+          "ይርዱኝ",
+          "ሥራ"
+        ],
+        "explain": "A proverb: one hand alone cannot wash itself clean; people need each other.",
+        "explainFr": "Un proverbe : une main seule ne se lave pas ; on a besoin les uns des autres."
+      }
+    ]
+  },
+  {
+    "id": "am-k2c-3",
+    "stageId": "amharic-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "ቀስ በቀስ: little by little",
+    "titleFr": "ቀስ በቀስ : petit à petit",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k2c3-q1",
+        "type": "multiple-choice",
+        "question": "The grandfather: \"ቀስ በቀስ እንቁላል በእግሩ ይሄዳል።\" What does it teach?",
+        "questionFr": "Le grand-père : « ቀስ በቀስ እንቁላል በእግሩ ይሄዳል። » Que veut-il apprendre ?",
+        "correctAnswer": "Be patient: big things come little by little",
+        "options": [
+          "Be patient: big things come little by little",
+          "Eggs are food",
+          "Walk fast",
+          "Never travel"
+        ],
+        "correctAnswerFr": "Sois patient : les grandes choses viennent petit à petit",
+        "optionsFr": [
+          "Sois patient : les grandes choses viennent petit à petit",
+          "Les œufs se mangent",
+          "Marche vite",
+          "Ne voyage jamais"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "ቀስ በቀስ እንቁላል በእግሩ ይሄዳል።"
+        }
+      },
+      {
+        "id": "am-k2c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"ቀስ በቀስ እንቁላል በእግሩ ይሄዳል\" mean?",
+        "questionFr": "Que veut dire « ቀስ በቀስ እንቁላል በእግሩ ይሄዳል » ?",
+        "correctAnswer": "Slowly, slowly, the egg walks on its own legs",
+        "options": [
+          "Egg",
+          "Road, way",
+          "Slowly, slowly, the egg walks on its own legs",
+          "Little by little"
+        ],
+        "correctAnswerFr": "Petit à petit, l'œuf marche sur ses pattes",
+        "optionsFr": [
+          "Œuf",
+          "Route, chemin",
+          "Petit à petit, l'œuf marche sur ses pattes",
+          "Petit à petit"
+        ],
+        "explain": "A proverb: be patient; an egg becomes a chick that walks. Big things come little by little.",
+        "explainFr": "Un proverbe : sois patient ; l'œuf devient un poussin qui marche. Les grandes choses viennent petit à petit."
+      },
+      {
+        "id": "am-k2c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ቀስ በቀስ\" mean?",
+        "questionFr": "Que veut dire « ቀስ በቀስ » ?",
+        "correctAnswer": "Little by little",
+        "options": [
+          "Leg, foot",
+          "Little by little",
+          "Road, way",
+          "Patience"
+        ],
+        "correctAnswerFr": "Petit à petit",
+        "optionsFr": [
+          "Jambe, pied",
+          "Petit à petit",
+          "Route, chemin",
+          "Patience"
+        ],
+        "explain": "\"ቀስ በቀስ\" = Little by little.",
+        "explainFr": "« ቀስ በቀስ » = Petit à petit."
+      },
+      {
+        "id": "am-k2c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"እንቁላል\" mean?",
+        "questionFr": "Que veut dire « እንቁላል » ?",
+        "correctAnswer": "Egg",
+        "options": [
+          "Road, way",
+          "Slowly, slowly, the egg walks on its own legs",
+          "Little by little",
+          "Egg"
+        ],
+        "correctAnswerFr": "Œuf",
+        "optionsFr": [
+          "Route, chemin",
+          "Petit à petit, l'œuf marche sur ses pattes",
+          "Petit à petit",
+          "Œuf"
+        ],
+        "explain": "\"እንቁላል\" = Egg.",
+        "explainFr": "« እንቁላል » = Œuf."
+      },
+      {
+        "id": "am-k2c3-q5",
+        "type": "multiple-choice",
+        "question": "In the proverb, what does \"እንቁላል\" mean?",
+        "questionFr": "Dans le proverbe, que veut dire « እንቁላል » ?",
+        "correctAnswer": "Egg",
+        "options": [
+          "Egg",
+          "Road",
+          "Leg",
+          "Bread"
+        ],
+        "correctAnswerFr": "Œuf",
+        "optionsFr": [
+          "Œuf",
+          "Route",
+          "Jambe",
+          "Pain"
+        ]
+      },
+      {
+        "id": "am-k2c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"እግር\" mean?",
+        "questionFr": "Que veut dire « እግር » ?",
+        "correctAnswer": "Leg, foot",
+        "options": [
+          "Egg",
+          "Slowly, slowly, the egg walks on its own legs",
+          "Leg, foot",
+          "Little by little"
+        ],
+        "correctAnswerFr": "Jambe, pied",
+        "optionsFr": [
+          "Œuf",
+          "Petit à petit, l'œuf marche sur ses pattes",
+          "Jambe, pied",
+          "Petit à petit"
+        ],
+        "explain": "\"እግር\" = Leg, foot.",
+        "explainFr": "« እግር » = Jambe, pied."
+      },
+      {
+        "id": "am-k2c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ትዕግሥት\" mean?",
+        "questionFr": "Que veut dire « ትዕግሥት » ?",
+        "correctAnswer": "Patience",
+        "options": [
+          "Egg",
+          "Road, way",
+          "Leg, foot",
+          "Patience"
+        ],
+        "correctAnswerFr": "Patience",
+        "optionsFr": [
+          "Œuf",
+          "Route, chemin",
+          "Jambe, pied",
+          "Patience"
+        ],
+        "explain": "\"ትዕግሥት\" = Patience.",
+        "explainFr": "« ትዕግሥት » = Patience."
+      },
+      {
+        "id": "am-k2c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"መንገድ\" mean?",
+        "questionFr": "Que veut dire « መንገድ » ?",
+        "correctAnswer": "Road, way",
+        "options": [
+          "Egg",
+          "Little by little",
+          "Road, way",
+          "Patience"
+        ],
+        "correctAnswerFr": "Route, chemin",
+        "optionsFr": [
+          "Œuf",
+          "Petit à petit",
+          "Route, chemin",
+          "Patience"
+        ],
+        "explain": "\"መንገድ\" = Road, way.",
+        "explainFr": "« መንገድ » = Route, chemin."
+      },
+      {
+        "id": "am-k2c3-q9",
+        "type": "multiple-choice",
+        "question": "Dawit wants to learn all the fidel letters in one day. Which proverb do you tell him?",
+        "questionFr": "Dawit veut apprendre toutes les lettres du fidel en un jour. Quel proverbe lui dis-tu ?",
+        "correctAnswer": "ቀስ በቀስ እንቁላል በእግሩ ይሄዳል",
+        "options": [
+          "ቀስ በቀስ እንቁላል በእግሩ ይሄዳል",
+          "አንድ እጅ እድፍ አያወጣም",
+          "የአባይ ልጅ ውሃ ጠማው",
+          "ጅብ ከሄደ ውሻ ጮኸ"
+        ]
+      },
+      {
+        "id": "am-k2c3-q10",
+        "type": "type-answer",
+        "question": "Type \"Egg\" in Amharic",
+        "questionFr": "Écris « Œuf » en amharique",
+        "correctAnswer": "እንቁላል",
+        "explain": "\"እንቁላል\" = Egg.",
+        "explainFr": "« እንቁላል » = Œuf."
+      },
+      {
+        "id": "am-k2c3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Egg\" in Amharic?",
+        "questionFr": "Comment dit-on « Œuf » en amharique ?",
+        "correctAnswer": "እንቁላል",
+        "options": [
+          "እግር",
+          "መንገድ",
+          "ትዕግሥት",
+          "እንቁላል"
+        ],
+        "explain": "\"እንቁላል\" = Egg.",
+        "explainFr": "« እንቁላል » = Œuf."
+      },
+      {
+        "id": "am-k2c3-q12",
+        "type": "multiple-choice",
+        "question": "Show Dawit the way. Tap the road.",
+        "questionFr": "Montre le chemin à Dawit. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Be careful and go straight.",
+        "explainFr": "Faites attention et allez tout droit.",
+        "place": {
+          "kind": "road",
+          "line": "ይጠንቀቁ! በቀጥታ ይሂዱ።"
+        }
+      },
+      {
+        "id": "am-k2c3-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Slowly, slowly, the egg walks on its own legs\" in Amharic?",
+        "questionFr": "Comment dit-on « Petit à petit, l'œuf marche sur ses pattes » en amharique ?",
+        "correctAnswer": "ቀስ በቀስ እንቁላል በእግሩ ይሄዳል",
+        "options": [
+          "ትዕግሥት",
+          "ቀስ በቀስ",
+          "እግር",
+          "ቀስ በቀስ እንቁላል በእግሩ ይሄዳል"
+        ],
+        "explain": "A proverb: be patient; an egg becomes a chick that walks. Big things come little by little.",
+        "explainFr": "Un proverbe : sois patient ; l'œuf devient un poussin qui marche. Les grandes choses viennent petit à petit."
+      },
+      {
+        "id": "am-k2c3-q14",
+        "type": "type-answer",
+        "question": "Type \"Leg, foot\" in Amharic",
+        "questionFr": "Écris « Jambe, pied » en amharique",
+        "correctAnswer": "እግር",
+        "explain": "\"እግር\" = Leg, foot.",
+        "explainFr": "« እግር » = Jambe, pied."
+      },
+      {
+        "id": "am-k2c3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Patience\" in Amharic?",
+        "questionFr": "Comment dit-on « Patience » en amharique ?",
+        "correctAnswer": "ትዕግሥት",
+        "options": [
+          "ቀስ በቀስ እንቁላል በእግሩ ይሄዳል",
+          "እግር",
+          "ትዕግሥት",
+          "መንገድ"
+        ],
+        "explain": "\"ትዕግሥት\" = Patience.",
+        "explainFr": "« ትዕግሥት » = Patience."
+      },
+      {
+        "id": "am-k2c3-q16",
+        "type": "multiple-choice",
+        "question": "Which word means \"road\"?",
+        "questionFr": "Quel mot veut dire « route » ?",
+        "correctAnswer": "መንገድ",
+        "options": [
+          "መንገድ",
+          "እግር",
+          "እጅ",
+          "ቃል"
+        ]
+      },
+      {
+        "id": "am-k2c3-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Little by little\" in Amharic?",
+        "questionFr": "Comment dit-on « Petit à petit » en amharique ?",
+        "correctAnswer": "ቀስ በቀስ",
+        "options": [
+          "ቀስ በቀስ",
+          "ቀስ በቀስ እንቁላል በእግሩ ይሄዳል",
+          "መንገድ",
+          "እንቁላል"
+        ],
+        "explain": "\"ቀስ በቀስ\" = Little by little.",
+        "explainFr": "« ቀስ በቀስ » = Petit à petit."
+      },
+      {
+        "id": "am-k2c3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Road, way\" in Amharic?",
+        "questionFr": "Comment dit-on « Route, chemin » en amharique ?",
+        "correctAnswer": "መንገድ",
+        "options": [
+          "መንገድ",
+          "ቀስ በቀስ እንቁላል በእግሩ ይሄዳል",
+          "እንቁላል",
+          "እግር"
+        ],
+        "explain": "\"መንገድ\" = Road, way.",
+        "explainFr": "« መንገድ » = Route, chemin."
+      },
+      {
+        "id": "am-k2c3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Leg, foot\" in Amharic?",
+        "questionFr": "Comment dit-on « Jambe, pied » en amharique ?",
+        "correctAnswer": "እግር",
+        "options": [
+          "እግር",
+          "ቀስ በቀስ",
+          "ቀስ በቀስ እንቁላል በእግሩ ይሄዳል",
+          "መንገድ"
+        ],
+        "explain": "\"እግር\" = Leg, foot.",
+        "explainFr": "« እግር » = Jambe, pied."
+      },
+      {
+        "id": "am-k2c3-q20",
+        "type": "type-answer",
+        "question": "Type \"Little by little\" in Amharic",
+        "questionFr": "Écris « Petit à petit » en amharique",
+        "correctAnswer": "ቀስ በቀስ",
+        "explain": "\"ቀስ በቀስ\" = Little by little.",
+        "explainFr": "« ቀስ በቀስ » = Petit à petit."
+      }
+    ]
+  },
+  {
+    "id": "am-k2c-4",
+    "stageId": "amharic-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "The Nile and the hyena",
+    "titleFr": "Le Nil et la hyène",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k2c4-q1",
+        "type": "multiple-choice",
+        "question": "The grandfather: \"የአባይ ልጅ ውሃ ጠማው።\" What does it teach?",
+        "questionFr": "Le grand-père : « የአባይ ልጅ ውሃ ጠማው። » Que veut-il apprendre ?",
+        "correctAnswer": "You can lack what is all around you",
+        "options": [
+          "You can lack what is all around you",
+          "Drink a lot of water",
+          "Rivers are dangerous",
+          "Children are thirsty"
+        ],
+        "correctAnswerFr": "On peut manquer de ce qui est tout autour de soi",
+        "optionsFr": [
+          "On peut manquer de ce qui est tout autour de soi",
+          "Bois beaucoup d'eau",
+          "Les rivières sont dangereuses",
+          "Les enfants ont soif"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "የአባይ ልጅ ውሃ ጠማው።"
+        }
+      },
+      {
+        "id": "am-k2c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"የአባይ ልጅ ውሃ ጠማው\" mean?",
+        "questionFr": "Que veut dire « የአባይ ልጅ ውሃ ጠማው » ?",
+        "correctAnswer": "The Nile's child is thirsty",
+        "options": [
+          "The Nile's child is thirsty",
+          "Dog",
+          "The dog barked after the hyena had gone",
+          "Hyena"
+        ],
+        "correctAnswerFr": "L'enfant du Nil a soif",
+        "optionsFr": [
+          "L'enfant du Nil a soif",
+          "Chien",
+          "Le chien a aboyé après le départ de la hyène",
+          "Hyène"
+        ],
+        "explain": "A proverb: having plenty all around you and still going without it. (አባይ = the Blue Nile, which starts in Ethiopia.)",
+        "explainFr": "Un proverbe : avoir de tout autour de soi et en manquer quand même. (አባይ = le Nil Bleu, qui naît en Éthiopie.)"
+      },
+      {
+        "id": "am-k2c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"አባይ\" mean?",
+        "questionFr": "Que veut dire « አባይ » ?",
+        "correctAnswer": "The Blue Nile",
+        "options": [
+          "Dog",
+          "He was thirsty",
+          "Hyena",
+          "The Blue Nile"
+        ],
+        "correctAnswerFr": "Le Nil Bleu",
+        "optionsFr": [
+          "Chien",
+          "Il avait soif",
+          "Hyène",
+          "Le Nil Bleu"
+        ],
+        "explain": "\"አባይ\" = The Blue Nile.",
+        "explainFr": "« አባይ » = Le Nil Bleu."
+      },
+      {
+        "id": "am-k2c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"ጅብ ከሄደ ውሻ ጮኸ\" mean?",
+        "questionFr": "Que veut dire « ጅብ ከሄደ ውሻ ጮኸ » ?",
+        "correctAnswer": "The dog barked after the hyena had gone",
+        "options": [
+          "He was thirsty",
+          "The Blue Nile",
+          "The dog barked after the hyena had gone",
+          "Hyena"
+        ],
+        "correctAnswerFr": "Le chien a aboyé après le départ de la hyène",
+        "optionsFr": [
+          "Il avait soif",
+          "Le Nil Bleu",
+          "Le chien a aboyé après le départ de la hyène",
+          "Hyène"
+        ],
+        "explain": "A proverb: complaining or acting when it is already too late.",
+        "explainFr": "Un proverbe : se plaindre ou agir quand il est déjà trop tard."
+      },
+      {
+        "id": "am-k2c4-q5",
+        "type": "multiple-choice",
+        "question": "The grandfather: \"ጅብ ከሄደ ውሻ ጮኸ።\" What does it teach?",
+        "questionFr": "Le grand-père : « ጅብ ከሄደ ውሻ ጮኸ። » Que veut-il apprendre ?",
+        "correctAnswer": "Acting when it is too late is no use",
+        "options": [
+          "Acting when it is too late is no use",
+          "Dogs are brave",
+          "Hyenas are fast",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Agir trop tard ne sert à rien",
+        "optionsFr": [
+          "Agir trop tard ne sert à rien",
+          "Les chiens sont courageux",
+          "Les hyènes sont rapides",
+          "Assieds-toi"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "ጅብ ከሄደ ውሻ ጮኸ።"
+        }
+      },
+      {
+        "id": "am-k2c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ጅብ\" mean?",
+        "questionFr": "Que veut dire « ጅብ » ?",
+        "correctAnswer": "Hyena",
+        "options": [
+          "The Blue Nile",
+          "He was thirsty",
+          "Dog",
+          "Hyena"
+        ],
+        "correctAnswerFr": "Hyène",
+        "optionsFr": [
+          "Le Nil Bleu",
+          "Il avait soif",
+          "Chien",
+          "Hyène"
+        ],
+        "explain": "\"ጅብ\" = Hyena.",
+        "explainFr": "« ጅብ » = Hyène."
+      },
+      {
+        "id": "am-k2c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ውሻ\" mean?",
+        "questionFr": "Que veut dire « ውሻ » ?",
+        "correctAnswer": "Dog",
+        "options": [
+          "Dog",
+          "He was thirsty",
+          "The Nile's child is thirsty",
+          "Hyena"
+        ],
+        "correctAnswerFr": "Chien",
+        "optionsFr": [
+          "Chien",
+          "Il avait soif",
+          "L'enfant du Nil a soif",
+          "Hyène"
+        ],
+        "explain": "\"ውሻ\" = Dog.",
+        "explainFr": "« ውሻ » = Chien."
+      },
+      {
+        "id": "am-k2c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ጠማው\" mean?",
+        "questionFr": "Que veut dire « ጠማው » ?",
+        "correctAnswer": "He was thirsty",
+        "options": [
+          "He was thirsty",
+          "The Blue Nile",
+          "Dog",
+          "The dog barked after the hyena had gone"
+        ],
+        "correctAnswerFr": "Il avait soif",
+        "optionsFr": [
+          "Il avait soif",
+          "Le Nil Bleu",
+          "Chien",
+          "Le chien a aboyé après le départ de la hyène"
+        ],
+        "explain": "\"ጠማው\" = He was thirsty.",
+        "explainFr": "« ጠማው » = Il avait soif."
+      },
+      {
+        "id": "am-k2c4-q9",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"ዝናብ ሊመጣ ነው! ቅርጫቱን ይውሰዱ።\"",
+        "questionFr": "Fais ce que dit Meron : « ዝናብ ሊመጣ ነው! ቅርጫቱን ይውሰዱ። »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "The rain is coming: help Meron with her basket.",
+        "explainFr": "La pluie arrive : aide Meron avec son panier.",
+        "act": {
+          "scene": "obi",
+          "line": "ዝናብ ሊመጣ ነው! ቅርጫቱን ይውሰዱ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k2c4-q10",
+        "type": "type-answer",
+        "question": "Type \"The Blue Nile\" in Amharic",
+        "questionFr": "Écris « Le Nil Bleu » en amharique",
+        "correctAnswer": "አባይ",
+        "explain": "\"አባይ\" = The Blue Nile.",
+        "explainFr": "« አባይ » = Le Nil Bleu."
+      },
+      {
+        "id": "am-k2c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"He was thirsty\" in Amharic?",
+        "questionFr": "Comment dit-on « Il avait soif » en amharique ?",
+        "correctAnswer": "ጠማው",
+        "options": [
+          "ውሻ",
+          "ጅብ ከሄደ ውሻ ጮኸ",
+          "ጠማው",
+          "ጅብ"
+        ],
+        "explain": "\"ጠማው\" = He was thirsty.",
+        "explainFr": "« ጠማው » = Il avait soif."
+      },
+      {
+        "id": "am-k2c4-q12",
+        "type": "multiple-choice",
+        "question": "Dawit shouts \"Stop, thief!\" an hour after the thief ran away. Which proverb fits?",
+        "questionFr": "Dawit crie « Au voleur ! » une heure après sa fuite. Quel proverbe convient ?",
+        "correctAnswer": "ጅብ ከሄደ ውሻ ጮኸ",
+        "options": [
+          "ጅብ ከሄደ ውሻ ጮኸ",
+          "ቀስ በቀስ እንቁላል በእግሩ ይሄዳል",
+          "አንድ እጅ እድፍ አያወጣም",
+          "የአባይ ልጅ ውሃ ጠማው"
+        ]
+      },
+      {
+        "id": "am-k2c4-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"The dog barked after the hyena had gone\" in Amharic?",
+        "questionFr": "Comment dit-on « Le chien a aboyé après le départ de la hyène » en amharique ?",
+        "correctAnswer": "ጅብ ከሄደ ውሻ ጮኸ",
+        "options": [
+          "ጅብ ከሄደ ውሻ ጮኸ",
+          "የአባይ ልጅ ውሃ ጠማው",
+          "ጅብ",
+          "አባይ"
+        ],
+        "explain": "A proverb: complaining or acting when it is already too late.",
+        "explainFr": "Un proverbe : se plaindre ou agir quand il est déjà trop tard."
+      },
+      {
+        "id": "am-k2c4-q14",
+        "type": "type-answer",
+        "question": "Type \"Dog\" in Amharic",
+        "questionFr": "Écris « Chien » en amharique",
+        "correctAnswer": "ውሻ",
+        "explain": "\"ውሻ\" = Dog.",
+        "explainFr": "« ውሻ » = Chien."
+      },
+      {
+        "id": "am-k2c4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hyena\" in Amharic?",
+        "questionFr": "Comment dit-on « Hyène » en amharique ?",
+        "correctAnswer": "ጅብ",
+        "options": [
+          "አባይ",
+          "ጠማው",
+          "ውሻ",
+          "ጅብ"
+        ],
+        "explain": "\"ጅብ\" = Hyena.",
+        "explainFr": "« ጅብ » = Hyène."
+      },
+      {
+        "id": "am-k2c4-q16",
+        "type": "multiple-choice",
+        "question": "A family grows coffee but has no coffee to drink at home. Which proverb fits?",
+        "questionFr": "Une famille cultive le café mais n'en a pas à boire. Quel proverbe convient ?",
+        "correctAnswer": "የአባይ ልጅ ውሃ ጠማው",
+        "options": [
+          "የአባይ ልጅ ውሃ ጠማው",
+          "ጅብ ከሄደ ውሻ ጮኸ",
+          "ቀስ በቀስ እንቁላል በእግሩ ይሄዳል",
+          "አንድ እጅ እድፍ አያወጣም"
+        ]
+      },
+      {
+        "id": "am-k2c4-q17",
+        "type": "type-answer",
+        "question": "Type \"Hyena\" in Amharic",
+        "questionFr": "Écris « Hyène » en amharique",
+        "correctAnswer": "ጅብ",
+        "explain": "\"ጅብ\" = Hyena.",
+        "explainFr": "« ጅብ » = Hyène."
+      },
+      {
+        "id": "am-k2c4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"The Blue Nile\" in Amharic?",
+        "questionFr": "Comment dit-on « Le Nil Bleu » en amharique ?",
+        "correctAnswer": "አባይ",
+        "options": [
+          "የአባይ ልጅ ውሃ ጠማው",
+          "ጅብ ከሄደ ውሻ ጮኸ",
+          "አባይ",
+          "ጅብ"
+        ],
+        "explain": "\"አባይ\" = The Blue Nile.",
+        "explainFr": "« አባይ » = Le Nil Bleu."
+      },
+      {
+        "id": "am-k2c4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"The Nile's child is thirsty\" in Amharic?",
+        "questionFr": "Comment dit-on « L'enfant du Nil a soif » en amharique ?",
+        "correctAnswer": "የአባይ ልጅ ውሃ ጠማው",
+        "options": [
+          "ጠማው",
+          "የአባይ ልጅ ውሃ ጠማው",
+          "አባይ",
+          "ጅብ"
+        ],
+        "explain": "A proverb: having plenty all around you and still going without it. (አባይ = the Blue Nile, which starts in Ethiopia.)",
+        "explainFr": "Un proverbe : avoir de tout autour de soi et en manquer quand même. (አባይ = le Nil Bleu, qui naît en Éthiopie.)"
+      },
+      {
+        "id": "am-k2c4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dog\" in Amharic?",
+        "questionFr": "Comment dit-on « Chien » en amharique ?",
+        "correctAnswer": "ውሻ",
+        "options": [
+          "ጅብ ከሄደ ውሻ ጮኸ",
+          "ጠማው",
+          "ውሻ",
+          "ጅብ"
+        ],
+        "explain": "\"ውሻ\" = Dog.",
+        "explainFr": "« ውሻ » = Chien."
+      }
+    ]
+  },
+  {
+    "id": "am-k2c-5",
+    "stageId": "amharic-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the proverbs chest",
+    "titleFr": "Révision : le coffre des proverbes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k2c5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"ይርዱኝ\" mean?",
+        "questionFr": "Que veut dire « ይርዱኝ » ?",
+        "correctAnswer": "Help me (polite)",
+        "options": [
+          "One hand cannot wash out dirt",
+          "Help me (polite)",
+          "Work",
+          "Hand"
+        ],
+        "correctAnswerFr": "Aidez-moi",
+        "optionsFr": [
+          "Une seule main ne lave pas la saleté",
+          "Aidez-moi",
+          "Travail",
+          "Main"
+        ],
+        "explain": "\"ይርዱኝ\" = Help me (polite).",
+        "explainFr": "« ይርዱኝ » = Aidez-moi."
+      },
+      {
+        "id": "am-k2c5-q2",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"ዝናብ ሊመጣ ነው! ቅርጫቱን ይውሰዱ።\"",
+        "questionFr": "Fais ce que dit Meron : « ዝናብ ሊመጣ ነው! ቅርጫቱን ይውሰዱ። »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "The rain is coming: help Meron with her basket.",
+        "explainFr": "La pluie arrive : aide Meron avec son panier.",
+        "act": {
+          "scene": "obi",
+          "line": "ዝናብ ሊመጣ ነው! ቅርጫቱን ይውሰዱ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k2c5-q3",
+        "type": "type-answer",
+        "question": "Type \"Dirt, stain\" in Amharic",
+        "questionFr": "Écris « Saleté, tache » en amharique",
+        "correctAnswer": "እድፍ",
+        "explain": "\"እድፍ\" = Dirt, stain.",
+        "explainFr": "« እድፍ » = Saleté, tache."
+      },
+      {
+        "id": "am-k2c5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Listen (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Écoutez » en amharique ?",
+        "correctAnswer": "ያዳምጡ",
+        "options": [
+          "ምሳሌ",
+          "ያዳምጡ",
+          "ሽማግሌ",
+          "ጥበብ"
+        ],
+        "explain": "\"ያዳምጡ\" = Listen (polite).",
+        "explainFr": "« ያዳምጡ » = Écoutez."
+      },
+      {
+        "id": "am-k2c5-q5",
+        "type": "multiple-choice",
+        "question": "Show Dawit the way. Tap the road.",
+        "questionFr": "Montre le chemin à Dawit. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Be careful and go straight.",
+        "explainFr": "Faites attention et allez tout droit.",
+        "place": {
+          "kind": "road",
+          "line": "ይጠንቀቁ! በቀጥታ ይሂዱ።"
+        }
+      },
+      {
+        "id": "am-k2c5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"The Nile's child is thirsty\" in Amharic?",
+        "questionFr": "Comment dit-on « L'enfant du Nil a soif » en amharique ?",
+        "correctAnswer": "የአባይ ልጅ ውሃ ጠማው",
+        "options": [
+          "ጠማው",
+          "የአባይ ልጅ ውሃ ጠማው",
+          "አባይ",
+          "ጅብ"
+        ],
+        "explain": "A proverb: having plenty all around you and still going without it. (አባይ = the Blue Nile, which starts in Ethiopia.)",
+        "explainFr": "Un proverbe : avoir de tout autour de soi et en manquer quand même. (አባይ = le Nil Bleu, qui naît en Éthiopie.)"
+      },
+      {
+        "id": "am-k2c5-q7",
+        "type": "multiple-choice",
+        "question": "In the proverb, what does \"እንቁላል\" mean?",
+        "questionFr": "Dans le proverbe, que veut dire « እንቁላል » ?",
+        "correctAnswer": "Egg",
+        "options": [
+          "Egg",
+          "Road",
+          "Leg",
+          "Bread"
+        ],
+        "correctAnswerFr": "Œuf",
+        "optionsFr": [
+          "Œuf",
+          "Route",
+          "Jambe",
+          "Pain"
+        ]
+      },
+      {
+        "id": "am-k2c5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"The dog barked after the hyena had gone\" in Amharic?",
+        "questionFr": "Comment dit-on « Le chien a aboyé après le départ de la hyène » en amharique ?",
+        "correctAnswer": "ጅብ ከሄደ ውሻ ጮኸ",
+        "options": [
+          "ጅብ ከሄደ ውሻ ጮኸ",
+          "የአባይ ልጅ ውሃ ጠማው",
+          "ጅብ",
+          "አባይ"
+        ],
+        "explain": "A proverb: complaining or acting when it is already too late.",
+        "explainFr": "Un proverbe : se plaindre ou agir quand il est déjà trop tard."
+      },
+      {
+        "id": "am-k2c5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Word\" in Amharic?",
+        "questionFr": "Comment dit-on « Parole, mot » en amharique ?",
+        "correctAnswer": "ቃል",
+        "options": [
+          "ሽማግሌ",
+          "ያዳምጡ",
+          "ምሳሌ",
+          "ቃል"
+        ],
+        "explain": "\"ቃል\" = Word.",
+        "explainFr": "« ቃል » = Parole, mot."
+      },
+      {
+        "id": "am-k2c5-q10",
+        "type": "type-answer",
+        "question": "Type \"Elder, old man\" in Amharic",
+        "questionFr": "Écris « Ancien, vieillard » en amharique",
+        "correctAnswer": "ሽማግሌ",
+        "explain": "\"ሽማግሌ\" = an elder; elders also settle quarrels.",
+        "explainFr": "« ሽማግሌ » = un ancien ; les anciens règlent aussi les disputes."
+      },
+      {
+        "id": "am-k2c5-q11",
+        "type": "type-answer",
+        "question": "Type \"Egg\" in Amharic",
+        "questionFr": "Écris « Œuf » en amharique",
+        "correctAnswer": "እንቁላል",
+        "explain": "\"እንቁላል\" = Egg.",
+        "explainFr": "« እንቁላል » = Œuf."
+      },
+      {
+        "id": "am-k2c5-q12",
+        "type": "type-answer",
+        "question": "Type \"Hyena\" in Amharic",
+        "questionFr": "Écris « Hyène » en amharique",
+        "correctAnswer": "ጅብ",
+        "explain": "\"ጅብ\" = Hyena.",
+        "explainFr": "« ጅብ » = Hyène."
+      },
+      {
+        "id": "am-k2c5-q13",
+        "type": "multiple-choice",
+        "question": "Do what Gash Tesfaye says: \"ይቀመጡ፣ ያዳምጡ።\"",
+        "questionFr": "Fais ce que dit Gash Tesfaye : « ይቀመጡ፣ ያዳምጡ። »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "\"ይቀመጡ፣ ያዳምጡ\" = sit and listen.",
+        "explainFr": "« ይቀመጡ፣ ያዳምጡ » = asseyez-vous et écoutez.",
+        "act": {
+          "scene": "obi",
+          "line": "ይቀመጡ፣ ያዳምጡ።",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "am-k2c5-q14",
+        "type": "multiple-choice",
+        "question": "Which word means \"road\"?",
+        "questionFr": "Quel mot veut dire « route » ?",
+        "correctAnswer": "መንገድ",
+        "options": [
+          "መንገድ",
+          "እግር",
+          "እጅ",
+          "ቃል"
+        ]
+      },
+      {
+        "id": "am-k2c5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hyena\" in Amharic?",
+        "questionFr": "Comment dit-on « Hyène » en amharique ?",
+        "correctAnswer": "ጅብ",
+        "options": [
+          "አባይ",
+          "ጠማው",
+          "ውሻ",
+          "ጅብ"
+        ],
+        "explain": "\"ጅብ\" = Hyena.",
+        "explainFr": "« ጅብ » = Hyène."
+      },
+      {
+        "id": "am-k2c5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Slowly, slowly, the egg walks on its own legs\" in Amharic?",
+        "questionFr": "Comment dit-on « Petit à petit, l'œuf marche sur ses pattes » en amharique ?",
+        "correctAnswer": "ቀስ በቀስ እንቁላል በእግሩ ይሄዳል",
+        "options": [
+          "ትዕግሥት",
+          "ቀስ በቀስ",
+          "እግር",
+          "ቀስ በቀስ እንቁላል በእግሩ ይሄዳል"
+        ],
+        "explain": "A proverb: be patient; an egg becomes a chick that walks. Big things come little by little.",
+        "explainFr": "Un proverbe : sois patient ; l'œuf devient un poussin qui marche. Les grandes choses viennent petit à petit."
+      },
+      {
+        "id": "am-k2c5-q17",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"ይርዱኝ! ቅርጫቱን ይውሰዱ።\"",
+        "questionFr": "Fais ce que dit Meron : « ይርዱኝ! ቅርጫቱን ይውሰዱ። »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "\"ይርዱኝ\" = help me.",
+        "explainFr": "« ይርዱኝ » = aidez-moi.",
+        "act": {
+          "scene": "obi",
+          "line": "ይርዱኝ! ቅርጫቱን ይውሰዱ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k2c5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"መረዳዳት\" mean?",
+        "questionFr": "Que veut dire « መረዳዳት » ?",
+        "correctAnswer": "Helping each other",
+        "options": [
+          "Helping each other",
+          "Hand",
+          "Dirt, stain",
+          "Help me (polite)"
+        ],
+        "correctAnswerFr": "L'entraide",
+        "optionsFr": [
+          "L'entraide",
+          "Main",
+          "Saleté, tache",
+          "Aidez-moi"
+        ],
+        "explain": "\"መረዳዳት\" = Helping each other.",
+        "explainFr": "« መረዳዳት » = L'entraide."
+      },
+      {
+        "id": "am-k2c5-q19",
+        "type": "type-answer",
+        "question": "Type \"Listen (polite)\" in Amharic",
+        "questionFr": "Écris « Écoutez » en amharique",
+        "correctAnswer": "ያዳምጡ",
+        "explain": "\"ያዳምጡ\" = Listen (polite).",
+        "explainFr": "« ያዳምጡ » = Écoutez."
+      },
+      {
+        "id": "am-k2c5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Helping each other\" in Amharic?",
+        "questionFr": "Comment dit-on « L'entraide » en amharique ?",
+        "correctAnswer": "መረዳዳት",
+        "options": [
+          "አንድ እጅ እድፍ አያወጣም",
+          "እድፍ",
+          "እጅ",
+          "መረዳዳት"
+        ],
+        "explain": "\"መረዳዳት\" = Helping each other.",
+        "explainFr": "« መረዳዳት » = L'entraide."
+      }
+    ]
+  },
+  {
+    "id": "am-k2c-6",
+    "stageId": "amharic-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "An evening of proverbs",
+    "titleFr": "Une soirée de proverbes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k2c6-q1",
+        "type": "multiple-choice",
+        "question": "Evening by the fire. The grandfather says \"ያዳምጡ።\" What do you do?",
+        "questionFr": "Le soir près du feu. Le grand-père dit « ያዳምጡ። » Que fais-tu ?",
+        "correctAnswer": "Listen",
+        "options": [
+          "Listen",
+          "Leave",
+          "Sing",
+          "Sleep"
+        ],
+        "correctAnswerFr": "Écouter",
+        "optionsFr": [
+          "Écouter",
+          "Partir",
+          "Chanter",
+          "Dormir"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "ያዳምጡ።"
+        }
+      },
+      {
+        "id": "am-k2c6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"እግር\" mean?",
+        "questionFr": "Que veut dire « እግር » ?",
+        "correctAnswer": "Leg, foot",
+        "options": [
+          "Egg",
+          "Slowly, slowly, the egg walks on its own legs",
+          "Leg, foot",
+          "Little by little"
+        ],
+        "correctAnswerFr": "Jambe, pied",
+        "optionsFr": [
+          "Œuf",
+          "Petit à petit, l'œuf marche sur ses pattes",
+          "Jambe, pied",
+          "Petit à petit"
+        ],
+        "explain": "\"እግር\" = Leg, foot.",
+        "explainFr": "« እግር » = Jambe, pied."
+      },
+      {
+        "id": "am-k2c6-q3",
+        "type": "type-answer",
+        "question": "Type \"The Blue Nile\" in Amharic",
+        "questionFr": "Écris « Le Nil Bleu » en amharique",
+        "correctAnswer": "አባይ",
+        "explain": "\"አባይ\" = The Blue Nile.",
+        "explainFr": "« አባይ » = Le Nil Bleu."
+      },
+      {
+        "id": "am-k2c6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Gash Tesfaye says: \"ይቀመጡ፣ ያዳምጡ።\"",
+        "questionFr": "Fais ce que dit Gash Tesfaye : « ይቀመጡ፣ ያዳምጡ። »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit and listen.",
+        "explainFr": "Asseyez-vous et écoutez.",
+        "act": {
+          "scene": "obi",
+          "line": "ይቀመጡ፣ ያዳምጡ።",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "am-k2c6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Leg, foot\" in Amharic?",
+        "questionFr": "Comment dit-on « Jambe, pied » en amharique ?",
+        "correctAnswer": "እግር",
+        "options": [
+          "እግር",
+          "ቀስ በቀስ",
+          "ቀስ በቀስ እንቁላል በእግሩ ይሄዳል",
+          "መንገድ"
+        ],
+        "explain": "\"እግር\" = Leg, foot.",
+        "explainFr": "« እግር » = Jambe, pied."
+      },
+      {
+        "id": "am-k2c6-q6",
+        "type": "multiple-choice",
+        "question": "Where do the proverbs come from?",
+        "questionFr": "D'où viennent les proverbes ?",
+        "correctAnswer": "From the forefathers",
+        "options": [
+          "From the forefathers",
+          "From the radio",
+          "From the children",
+          "From books only"
+        ],
+        "correctAnswerFr": "Des aïeux",
+        "optionsFr": [
+          "Des aïeux",
+          "De la radio",
+          "Des enfants",
+          "Seulement des livres"
+        ],
+        "explain": "ምሳሌ are the words of the አባቶች (forefathers), passed from elder to child.",
+        "explainFr": "Les ምሳሌ sont les paroles des አባቶች (aïeux), transmises des anciens aux enfants."
+      },
+      {
+        "id": "am-k2c6-q7",
+        "type": "multiple-choice",
+        "question": "Meron needs help carrying the coffee things. What does she say?",
+        "questionFr": "Meron a besoin d'aide pour porter le café. Que dit-elle ?",
+        "correctAnswer": "ይርዱኝ",
+        "options": [
+          "ይርዱኝ",
+          "ያዳምጡ",
+          "ይጠንቀቁ",
+          "ችግር የለም"
+        ]
+      },
+      {
+        "id": "am-k2c6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Listen (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Écoutez » en amharique ?",
+        "correctAnswer": "ያዳምጡ",
+        "options": [
+          "ምሳሌ",
+          "ያዳምጡ",
+          "ሽማግሌ",
+          "ጥበብ"
+        ],
+        "explain": "\"ያዳምጡ\" = Listen (polite).",
+        "explainFr": "« ያዳምጡ » = Écoutez."
+      },
+      {
+        "id": "am-k2c6-q9",
+        "type": "type-answer",
+        "question": "Type \"Hand\" in Amharic",
+        "questionFr": "Écris « Main » en amharique",
+        "correctAnswer": "እጅ",
+        "explain": "\"እጅ\" = Hand.",
+        "explainFr": "« እጅ » = Main."
+      },
+      {
+        "id": "am-k2c6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Gash Tesfaye says: \"እባክዎ ውሃ ይስጡኝ።\"",
+        "questionFr": "Fais ce que dit Gash Tesfaye : « እባክዎ ውሃ ይስጡኝ። »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Talking makes the grandfather thirsty.",
+        "explainFr": "Parler donne soif au grand-père.",
+        "act": {
+          "scene": "obi",
+          "line": "እባክዎ ውሃ ይስጡኝ።",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "am-k2c6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"እንቁላል\" mean?",
+        "questionFr": "Que veut dire « እንቁላል » ?",
+        "correctAnswer": "Egg",
+        "options": [
+          "Road, way",
+          "Slowly, slowly, the egg walks on its own legs",
+          "Little by little",
+          "Egg"
+        ],
+        "correctAnswerFr": "Œuf",
+        "optionsFr": [
+          "Route, chemin",
+          "Petit à petit, l'œuf marche sur ses pattes",
+          "Petit à petit",
+          "Œuf"
+        ],
+        "explain": "\"እንቁላል\" = Egg.",
+        "explainFr": "« እንቁላል » = Œuf."
+      },
+      {
+        "id": "am-k2c6-q12",
+        "type": "multiple-choice",
+        "question": "Dawit wants to learn all the fidel letters in one day. Which proverb do you tell him?",
+        "questionFr": "Dawit veut apprendre toutes les lettres du fidel en un jour. Quel proverbe lui dis-tu ?",
+        "correctAnswer": "ቀስ በቀስ እንቁላል በእግሩ ይሄዳል",
+        "options": [
+          "ቀስ በቀስ እንቁላል በእግሩ ይሄዳል",
+          "አንድ እጅ እድፍ አያወጣም",
+          "የአባይ ልጅ ውሃ ጠማው",
+          "ጅብ ከሄደ ውሻ ጮኸ"
+        ]
+      },
+      {
+        "id": "am-k2c6-q13",
+        "type": "multiple-choice",
+        "question": "Dawit wants everything at once. What does the grandfather tell him?",
+        "questionFr": "Dawit veut tout, tout de suite. Que lui dit le grand-père ?",
+        "correctAnswer": "ቀስ በቀስ እንቁላል በእግሩ ይሄዳል",
+        "options": [
+          "ቀስ በቀስ እንቁላል በእግሩ ይሄዳል",
+          "አንድ እጅ እድፍ አያወጣም",
+          "የአባይ ልጅ ውሃ ጠማው",
+          "ጅብ ከሄደ ውሻ ጮኸ"
+        ]
+      },
+      {
+        "id": "am-k2c6-q14",
+        "type": "type-answer",
+        "question": "Type \"Leg, foot\" in Amharic",
+        "questionFr": "Écris « Jambe, pied » en amharique",
+        "correctAnswer": "እግር",
+        "explain": "\"እግር\" = Leg, foot.",
+        "explainFr": "« እግር » = Jambe, pied."
+      },
+      {
+        "id": "am-k2c6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"መረዳዳት\" mean?",
+        "questionFr": "Que veut dire « መረዳዳት » ?",
+        "correctAnswer": "Helping each other",
+        "options": [
+          "Helping each other",
+          "Hand",
+          "Dirt, stain",
+          "Help me (polite)"
+        ],
+        "correctAnswerFr": "L'entraide",
+        "optionsFr": [
+          "L'entraide",
+          "Main",
+          "Saleté, tache",
+          "Aidez-moi"
+        ],
+        "explain": "\"መረዳዳት\" = Helping each other.",
+        "explainFr": "« መረዳዳት » = L'entraide."
+      },
+      {
+        "id": "am-k2c6-q16",
+        "type": "multiple-choice",
+        "question": "\"ምሳሌ የአባቶች ቃል ነው።\" What does the grandfather say?",
+        "questionFr": "« ምሳሌ የአባቶች ቃል ነው። » Que dit le grand-père ?",
+        "correctAnswer": "Proverbs are the words of the forefathers",
+        "options": [
+          "Proverbs are the words of the forefathers",
+          "Proverbs are for children",
+          "Proverbs are songs",
+          "Proverbs are new"
+        ],
+        "correctAnswerFr": "Les proverbes sont les paroles des aïeux",
+        "optionsFr": [
+          "Les proverbes sont les paroles des aïeux",
+          "Les proverbes sont pour les enfants",
+          "Les proverbes sont des chansons",
+          "Les proverbes sont nouveaux"
+        ]
+      },
+      {
+        "id": "am-k2c6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"እጅ\" mean?",
+        "questionFr": "Que veut dire « እጅ » ?",
+        "correctAnswer": "Hand",
+        "options": [
+          "Work",
+          "One hand cannot wash out dirt",
+          "Hand",
+          "Help me (polite)"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Travail",
+          "Une seule main ne lave pas la saleté",
+          "Main",
+          "Aidez-moi"
+        ],
+        "explain": "\"እጅ\" = Hand.",
+        "explainFr": "« እጅ » = Main."
+      },
+      {
+        "id": "am-k2c6-q18",
+        "type": "multiple-choice",
+        "question": "Which word means \"road\"?",
+        "questionFr": "Quel mot veut dire « route » ?",
+        "correctAnswer": "መንገድ",
+        "options": [
+          "መንገድ",
+          "እግር",
+          "እጅ",
+          "ቃል"
+        ]
+      },
+      {
+        "id": "am-k2c6-q19",
+        "type": "multiple-choice",
+        "question": "In the proverb, what does \"እጅ\" mean?",
+        "questionFr": "Dans le proverbe, que veut dire « እጅ » ?",
+        "correctAnswer": "Hand",
+        "options": [
+          "Hand",
+          "Work",
+          "Water",
+          "Help"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Main",
+          "Travail",
+          "Eau",
+          "Aide"
+        ]
+      },
+      {
+        "id": "am-k2c6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"ትዕግሥት\" mean?",
+        "questionFr": "Que veut dire « ትዕግሥት » ?",
+        "correctAnswer": "Patience",
+        "options": [
+          "Egg",
+          "Road, way",
+          "Leg, foot",
+          "Patience"
+        ],
+        "correctAnswerFr": "Patience",
+        "optionsFr": [
+          "Œuf",
+          "Route, chemin",
+          "Jambe, pied",
+          "Patience"
+        ],
+        "explain": "\"ትዕግሥት\" = Patience.",
+        "explainFr": "« ትዕግሥት » = Patience."
+      }
+    ]
+  },
+  {
+    "id": "am-k2c-7",
+    "stageId": "amharic-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The grandfather's proverbs test",
+    "titleFr": "L'épreuve des proverbes du grand-père",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k2c7-q1",
+        "type": "multiple-choice",
+        "question": "The proverbs test. Finish the proverb: \"ቀስ በቀስ እንቁላል …\"",
+        "questionFr": "L'épreuve des proverbes. Termine le proverbe : « ቀስ በቀስ እንቁላል … »",
+        "correctAnswer": "በእግሩ ይሄዳል",
+        "options": [
+          "በእግሩ ይሄዳል",
+          "እድፍ አያወጣም",
+          "ውሃ ጠማው",
+          "ውሻ ጮኸ"
+        ],
+        "explain": "\"ቀስ በቀስ እንቁላል በእግሩ ይሄዳል\" = slowly, slowly, the egg walks on its own legs.",
+        "explainFr": "« ቀስ በቀስ እንቁላል በእግሩ ይሄዳል » = petit à petit, l'œuf marche sur ses pattes.",
+        "talk": {
+          "who": "elder",
+          "line": "ቀስ በቀስ እንቁላል …"
+        }
+      },
+      {
+        "id": "am-k2c7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"ሽማግሌ\" mean?",
+        "questionFr": "Que veut dire « ሽማግሌ » ?",
+        "correctAnswer": "Elder, old man",
+        "options": [
+          "The fathers, the forefathers",
+          "Wisdom",
+          "Elder, old man",
+          "A proverb, saying"
+        ],
+        "correctAnswerFr": "Ancien, vieillard",
+        "optionsFr": [
+          "Les pères, les aïeux",
+          "Sagesse",
+          "Ancien, vieillard",
+          "Un proverbe"
+        ],
+        "explain": "\"ሽማግሌ\" = an elder; elders also settle quarrels.",
+        "explainFr": "« ሽማግሌ » = un ancien ; les anciens règlent aussi les disputes."
+      },
+      {
+        "id": "am-k2c7-m2",
+        "type": "type-answer",
+        "question": "Type \"The Blue Nile\" in Amharic",
+        "questionFr": "Écris « Le Nil Bleu » en amharique",
+        "correctAnswer": "አባይ",
+        "explain": "\"አባይ\" = The Blue Nile.",
+        "explainFr": "« አባይ » = Le Nil Bleu."
+      },
+      {
+        "id": "am-k2c7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wisdom\" in Amharic?",
+        "questionFr": "Comment dit-on « Sagesse » en amharique ?",
+        "correctAnswer": "ጥበብ",
+        "options": [
+          "ቃል",
+          "ጥበብ",
+          "ምሳሌ",
+          "ያዳምጡ"
+        ],
+        "explain": "\"ጥበብ\" = Wisdom.",
+        "explainFr": "« ጥበብ » = Sagesse."
+      },
+      {
+        "id": "am-k2c7-m4",
+        "type": "type-answer",
+        "question": "Type \"Listen (polite)\" in Amharic",
+        "questionFr": "Écris « Écoutez » en amharique",
+        "correctAnswer": "ያዳምጡ",
+        "explain": "\"ያዳምጡ\" = Listen (polite).",
+        "explainFr": "« ያዳምጡ » = Écoutez."
+      },
+      {
+        "id": "am-k2c7-m5",
+        "type": "multiple-choice",
+        "question": "Dawit shouts \"Stop, thief!\" an hour after the thief ran away. Which proverb fits?",
+        "questionFr": "Dawit crie « Au voleur ! » une heure après sa fuite. Quel proverbe convient ?",
+        "correctAnswer": "ጅብ ከሄደ ውሻ ጮኸ",
+        "options": [
+          "ጅብ ከሄደ ውሻ ጮኸ",
+          "ቀስ በቀስ እንቁላል በእግሩ ይሄዳል",
+          "አንድ እጅ እድፍ አያወጣም",
+          "የአባይ ልጅ ውሃ ጠማው"
+        ]
+      },
+      {
+        "id": "am-k2c7-m6",
+        "type": "type-answer",
+        "question": "Type \"Hand\" in Amharic",
+        "questionFr": "Écris « Main » en amharique",
+        "correctAnswer": "እጅ",
+        "explain": "\"እጅ\" = Hand.",
+        "explainFr": "« እጅ » = Main."
+      },
+      {
+        "id": "am-k2c7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"ውሻ\" mean?",
+        "questionFr": "Que veut dire « ውሻ » ?",
+        "correctAnswer": "Dog",
+        "options": [
+          "Dog",
+          "He was thirsty",
+          "The Nile's child is thirsty",
+          "Hyena"
+        ],
+        "correctAnswerFr": "Chien",
+        "optionsFr": [
+          "Chien",
+          "Il avait soif",
+          "L'enfant du Nil a soif",
+          "Hyène"
+        ],
+        "explain": "\"ውሻ\" = Dog.",
+        "explainFr": "« ውሻ » = Chien."
+      },
+      {
+        "id": "am-k2c7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Egg\" in Amharic?",
+        "questionFr": "Comment dit-on « Œuf » en amharique ?",
+        "correctAnswer": "እንቁላል",
+        "options": [
+          "እግር",
+          "መንገድ",
+          "ትዕግሥት",
+          "እንቁላል"
+        ],
+        "explain": "\"እንቁላል\" = Egg.",
+        "explainFr": "« እንቁላል » = Œuf."
+      },
+      {
+        "id": "am-k2c7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"ትዕግሥት\" mean?",
+        "questionFr": "Que veut dire « ትዕግሥት » ?",
+        "correctAnswer": "Patience",
+        "options": [
+          "Egg",
+          "Road, way",
+          "Leg, foot",
+          "Patience"
+        ],
+        "correctAnswerFr": "Patience",
+        "optionsFr": [
+          "Œuf",
+          "Route, chemin",
+          "Jambe, pied",
+          "Patience"
+        ],
+        "explain": "\"ትዕግሥት\" = Patience.",
+        "explainFr": "« ትዕግሥት » = Patience."
+      },
+      {
+        "id": "am-k2c7-m10",
+        "type": "type-answer",
+        "question": "Type \"Dirt, stain\" in Amharic",
+        "questionFr": "Écris « Saleté, tache » en amharique",
+        "correctAnswer": "እድፍ",
+        "explain": "\"እድፍ\" = Dirt, stain.",
+        "explainFr": "« እድፍ » = Saleté, tache."
+      },
+      {
+        "id": "am-k2c7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"The Blue Nile\" in Amharic?",
+        "questionFr": "Comment dit-on « Le Nil Bleu » en amharique ?",
+        "correctAnswer": "አባይ",
+        "options": [
+          "የአባይ ልጅ ውሃ ጠማው",
+          "ጅብ ከሄደ ውሻ ጮኸ",
+          "አባይ",
+          "ጅብ"
+        ],
+        "explain": "\"አባይ\" = The Blue Nile.",
+        "explainFr": "« አባይ » = Le Nil Bleu."
+      },
+      {
+        "id": "am-k2c7-m12",
+        "type": "multiple-choice",
+        "question": "Dawit wants to learn all the fidel letters in one day. Which proverb do you tell him?",
+        "questionFr": "Dawit veut apprendre toutes les lettres du fidel en un jour. Quel proverbe lui dis-tu ?",
+        "correctAnswer": "ቀስ በቀስ እንቁላል በእግሩ ይሄዳል",
+        "options": [
+          "ቀስ በቀስ እንቁላል በእግሩ ይሄዳል",
+          "አንድ እጅ እድፍ አያወጣም",
+          "የአባይ ልጅ ውሃ ጠማው",
+          "ጅብ ከሄደ ውሻ ጮኸ"
+        ]
+      },
+      {
+        "id": "am-k2c7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"እግር\" mean?",
+        "questionFr": "Que veut dire « እግር » ?",
+        "correctAnswer": "Leg, foot",
+        "options": [
+          "Egg",
+          "Slowly, slowly, the egg walks on its own legs",
+          "Leg, foot",
+          "Little by little"
+        ],
+        "correctAnswerFr": "Jambe, pied",
+        "optionsFr": [
+          "Œuf",
+          "Petit à petit, l'œuf marche sur ses pattes",
+          "Jambe, pied",
+          "Petit à petit"
+        ],
+        "explain": "\"እግር\" = Leg, foot.",
+        "explainFr": "« እግር » = Jambe, pied."
+      },
+      {
+        "id": "am-k2c7-m14",
+        "type": "multiple-choice",
+        "question": "Do what Gash Tesfaye says: \"እባክዎ ውሃ ይስጡኝ።\"",
+        "questionFr": "Fais ce que dit Gash Tesfaye : « እባክዎ ውሃ ይስጡኝ። »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Talking makes the grandfather thirsty.",
+        "explainFr": "Parler donne soif au grand-père.",
+        "act": {
+          "scene": "obi",
+          "line": "እባክዎ ውሃ ይስጡኝ።",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "am-k2c7-m15",
+        "type": "multiple-choice",
+        "question": "Do what Gash Tesfaye says: \"ይቀመጡ፣ ያዳምጡ።\"",
+        "questionFr": "Fais ce que dit Gash Tesfaye : « ይቀመጡ፣ ያዳምጡ። »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit and listen.",
+        "explainFr": "Asseyez-vous et écoutez.",
+        "act": {
+          "scene": "obi",
+          "line": "ይቀመጡ፣ ያዳምጡ።",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "am-k2c7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Word\" in Amharic?",
+        "questionFr": "Comment dit-on « Parole, mot » en amharique ?",
+        "correctAnswer": "ቃል",
+        "options": [
+          "ሽማግሌ",
+          "ያዳምጡ",
+          "ምሳሌ",
+          "ቃል"
+        ],
+        "explain": "\"ቃል\" = Word.",
+        "explainFr": "« ቃል » = Parole, mot."
+      },
+      {
+        "id": "am-k2c7-m17",
+        "type": "type-answer",
+        "question": "Type \"Helping each other\" in Amharic",
+        "questionFr": "Écris « L'entraide » en amharique",
+        "correctAnswer": "መረዳዳት",
+        "explain": "\"መረዳዳት\" = Helping each other.",
+        "explainFr": "« መረዳዳት » = L'entraide."
+      },
+      {
+        "id": "am-k2c7-m18",
+        "type": "multiple-choice",
+        "question": "In the proverb, what does \"እጅ\" mean?",
+        "questionFr": "Dans le proverbe, que veut dire « እጅ » ?",
+        "correctAnswer": "Hand",
+        "options": [
+          "Hand",
+          "Work",
+          "Water",
+          "Help"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Main",
+          "Travail",
+          "Eau",
+          "Aide"
+        ]
+      },
+      {
+        "id": "am-k2c7-q20",
+        "type": "multiple-choice",
+        "question": "The grandfather: \"ጥበበኛ ነዎት!\" What does he say?",
+        "questionFr": "Le grand-père : « ጥበበኛ ነዎት ! » Que dit-il ?",
+        "correctAnswer": "You are wise!",
+        "options": [
+          "You are wise!",
+          "You are tired!",
+          "You talk too much!",
+          "You are late!"
+        ],
+        "correctAnswerFr": "Tu es sage !",
+        "optionsFr": [
+          "Tu es sage !",
+          "Tu es fatigué !",
+          "Tu parles trop !",
+          "Tu es en retard !"
+        ],
+        "explain": "\"ጥበበኛ\" = a wise person (ጥበብ = wisdom), \"ነዎት\" = you are (polite).",
+        "explainFr": "« ጥበበኛ » = un sage (ጥበብ = sagesse), « ነዎት » = vous êtes.",
+        "talk": {
+          "who": "elder",
+          "line": "ጥበበኛ ነዎት!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-2
   // <<< new course end
   // Stage 1, Mission 1: Basic Greetings
   // Stage 1, Mission 2: Common Phrases

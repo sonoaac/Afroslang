@@ -20,3 +20,11 @@ Sources (all free):
   እርስዎም (እርስዎ HEAD + -ም "too"), ቅርጫቱን / ይውሰዱ (ወሰደ "take", HEAD; FSI wessede), ሁላችሁም (ሁሉ "all", HEAD),
   ይሻልዎታል (ሻለ "get better"), የሰፈር (ሰፈር "neighbourhood", FSI sefer).
 - Not found anywhere free: ቅርጫት (basket), ዳዊት (the name Dawit). Kane / native review.
+
+## Stage 2 (12/17): Gash Tesfaye's house, questions, proverbs
+
+80 new words checked with `amdict.py`: 35 HEAD, 2 FORM, 1 PHRASE, 27 FSI~ (3+ consonants in the FSI course), 5 FSI~2 (2 consonants, a weak match: መጣ, ሲኒ, እዚህ, እድፍ, ጨዋ; each was checked by its meaning in the FSI context), 10 not found as written.
+- Not found as written, but the root is found: these are polite command or 1st-person forms of verbs that are in the sources: እፈልጋለሁ (ፈለገ HEAD), ያዳምጡ (አዳመጠ FSI), ይርዱኝ (ረዳ HEAD), ይጠንቀቁ (ተጠነቀቀ HEAD), ይጨፍሩ (ጨፈረ FSI), ተሳሳትኩ (ተሳሳተ FSI), አይዞሽ (አይዞህ FSI). ለእንግዳው = ለ + እንግዳ (HEAD) + -ው. ቅርጫቱ = ቅርጫት + -ው; ቅርጫት itself is in the ProverbEval corpus.
+- Dropped: መስተንግዶ (hospitality) was in none of the sources, so it was replaced by ጀበና (FSI).
+- **Proverbs** come from ProverbEval (Hugging Face `israel/ProverbEval`, `amh_meaining_generation_english.csv` + `amh_all.csv`, arXiv 2411.05049), which pairs Amharic proverbs with English meanings: ቀስ በቀስ እንቁላል በእግሩ ይሄዳል (approach a goal slowly and steadily), አንድ እጅ እድፍ አያወጣም (amh_all), የአባይ ልጅ ውሃ ጠማው (losing what is abundant), ጅብ ከሄደ ውሻ ጮኸ (complaining after the problem has passed). The word-for-word English is my own; a native speaker should confirm it.
+- Native review: በርቱ as the greeting to someone at work, ጨዋ ልጅ / ጥበበኛ as titles, and ምሳሌ የአባቶች ቃል ነው.
