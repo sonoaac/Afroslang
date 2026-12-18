@@ -83,3 +83,18 @@ Every Mooré word in the new course is checked with `Downloads/Afroslang_tests/m
   sɩmande, gaosgo, goeele, gũndgu, peem-lɛɛga, pilga · bʋʋga, noaaga, baaga, yũuga, naafo (pl. niisi), soaamba · make (try), reeme (play).
 - Pattern-built, native review: "Zaab rɩɩbo" (dinner, by analogy with wĩndg rɩɩbo), "Ko-yũud n tar-m", "Kiis / Kosg fɩtlã",
   "M ka rɩ ye", "M na n gũs", "A bee yɛ?", "A bee taablã zugu / gũndgã pʋgẽ / goeelã tẽngre", "Fo mii dʋgre", "Yi yɩnga n reem".
+
+## Stage 7 (mo7.json: 68 words, 33 phrases)
+- Found: 61 of 68 (55 headwords, 6 in examples). Not found as written: solemdã (solemde + -ã), solm-m (solme + m),
+  noag-nemdo (noaaga + nemdo, like "noag-" compounds), and the personal names Pegdwende, Wẽndyam, Wẽndkũuni, Talato
+  (names are not dictionary entries; each is built from headwords: pẽge "praise" + Wẽnde, yam "wisdom", kũuni "gift",
+  talaato "Tuesday").
+- From the dictionary as they stand: kibsa, tigri, "Rũndã yaa kibs tɩ nebã sũud taaba", "Kẽ n par n wa yi tɩ d loog kibsã",
+  yʋʋm-vẽkre · bendre, warba (Mossi dance), yɩɩlle / yɩɩle, nug-poaka, "A wẽeda bendre", sao (dance) · "Wẽnd na kõ-d vẽer ne
+  laafɩ", "Wẽnd na kõ laafɩ. Amina!" (Amina = the answer to a good wish), "Mam pẽgda Wẽnnaam", pẽgre · yʋʋre, "Fo yʋʋr la
+  bõe?", yʋya, "A pʋda a biigã yʋʋr" · kinkirga (1 bush spirit, 2 twin), kẽema, yao, bi-pɛɛlga, buudu, zu-lukri, lisgu,
+  sãamba · solemde / soalma, solme, "M baaba solemdame tɩ m zĩ n kelgdẽ", katre, soaamba, pʋʋgo, ki, yẽgende / yẽgna, ko,
+  bʋde, yã-beedo, yã-beed soaba, katem, yam, yam-soaba, "goamã saame" · moaaga, moore, bãngda (scholar).
+- Pattern-built, native review: "Moor bãngda" (the final title), "Solemdã saame", "Solm-m solemde", "Wa tɩ d solme",
+  "M na n solme", "Mam data zugu / yẽgna", "Katre yaa yã-beed soaba", "M yʋʋr la", "Wa n sao", "Wa tɩ d yɩɩle".
+- The tale (hare and hyena share a field: tops / roots) is a West African trickster tale type, told here in our words.
