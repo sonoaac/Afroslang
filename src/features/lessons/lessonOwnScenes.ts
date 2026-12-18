@@ -13,7 +13,7 @@ interface Own { after: RegExp; step: Partial<EnrichedExercise> }
 const who = (id: string, find: FindStep, en: string, q: string, qFr: string, explain: string, explainFr: string): Partial<EnrichedExercise> =>
   ({ id: `own-${id}`, type: 'multiple-choice', question: q, questionFr: qFr, correctAnswer: en, correctAnswerFr: en, explain, explainFr, find });
 const act = (id: string, a: NonNullable<EnrichedExercise['act']>, en: string, fr: string, explain: string, explainFr: string): Partial<EnrichedExercise> =>
-  ({ id: `own-${id}`, type: 'multiple-choice', question: 'Do what you hear.', questionFr: 'Fais ce que tu entends.', correctAnswer: en, correctAnswerFr: fr, explain, explainFr, act: a });
+  ({ id: `own-${id}`, type: 'multiple-choice', question: 'Read what they say, then do it.', questionFr: 'Lis ce qu’on te dit, puis fais-le.', correctAnswer: en, correctAnswerFr: fr, explain, explainFr, act: a });
 
 const OWN: Record<string, Own[]> = {
   'ig-lesson-1': [

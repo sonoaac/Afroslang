@@ -43,3 +43,7 @@ Hausa / Yoruba = Nigeria (correct as is). Check every reused render for other co
 ## Progress
 - 12/14: Hausa, Swahili, Zulu, Twi, Lingala and Shona are at full Igbo depth (147 lessons, town map with the right flag,
   backdrops, 4 dishes in stage 6, titles). Next: Chichewa (Malawi flag).
+
+## User notes 12/17 (keep)
+- **No "hear" while voices are off:** a scene step said "Do what you hear." but there is no audio (`VOICE_ON = false`). Fixed in `lessonOwnScenes.ts` ("Read what they say, then do it."). Rule: while voices are off, no prompt may say hear / listen / Écoute; the line is always shown as text.
+- **"Point at the board" is confusing:** the school `point` action (SCHOOL_ACTIONS in `ActScene.tsx`, used by every language's stage 3 school lessons) doesn't read clearly: the character only lifts an arm at the board and nothing changes. TODO: make it visible (an arrow or chalk mark where you point, the teacher nods) or replace it in the lessons with a clearer action. Ask the user which before changing every course.
