@@ -36,3 +36,11 @@ Sources (all free):
 - Not used because no source has them: እስክርቢቶ (pen; እርሳስ pencil instead), ኑ (come, plural).
 - The age question ዕድሜዎ ስንት ነው? / ዕድሜዬ … ነው is built from ዕድሜ + ስንት + ነው; the answer pattern "ዕድሜዬ ___ ነው" is in the Preply Amharic introduction guide. Native review.
 - Polite singular (ይቀመጡ) vs plural (ተቀመጡ) commands: the teacher uses the plural to the class.
+
+## Stage 4 (12/18): Weyzero Almaz's shop, I want / I have, describing
+
+About 90 new words checked with `amdict.py` before writing: shop goods, colours, numbers 30-50, ብር, on / in / under, want / have / buy / sell, describing words. Almost all are HEAD (Wiktionary) or FSI~ (FSI course); ሰላሳ, ጋቢ, ግን, አዎ / አይ are in the Wikivoyage phrasebook (PHRASE).
+- FSI~2 (2 consonants, checked by meaning in FSI): ሸጠ, አለቀ, የእኔ, ይሄ, አለኝ, ወጡ (the wat), ቀስ.
+- Not found as written, root found: ያስቀምጡ (አስቀመጠ FSI), ይመልከቱ (ተመልከት FSI), ይቀንሱ (ቀንሱ FSI, ቀነሰ HEAD), ይጨምሩ (ጨመረ HEAD, ጨምሩ FSI), ሳሙናውን / ዳቦውን (ሳሙና / ዳቦ HEAD + -ውን), በቅርጫቱ / ከወንበሩ (ቅርጫት, ወንበር + በ- / ከ- … -ው), ቦርሳዬ / ጫማዬ (+ -ዬ "my").
+- Changed after the check: headscarf ሻሽ (no source) -> ነጠላ netela shawl (FSI); flag ባንዲራ (no source) -> ሰንደቅ ዓላማ (FSI); "bargain" is taught as ትንሽ ይቀንሱ (lower it a little) because መደራደር has no source.
+- Native review: the polite ይሸጣሉ for an older woman, ረዳኸኝ, ዛሬ ብዙ ሸጥኩ, ሁሉንም መግለጽ ያውቃሉ, ጎበዝ ነጋዴ as the stage title.

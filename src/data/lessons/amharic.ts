@@ -24058,6 +24058,7973 @@ export const amharicLessons: Lesson[] = [
     ]
   },
   // <<< stage-3
+  // >>> stage-4 (art/lessons/amharic_stage4.py)
+  {
+    "id": "am-k4a-1",
+    "stageId": "amharic-stage-4",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Weyzero Almaz's shop: what is for sale",
+    "titleFr": "La boutique de Weyzero Almaz : ce qui est à vendre",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k4a1-q1",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ሳሙና ይስጡኝ።\"",
+        "questionFr": "Fais ce que demande Meron : « ሳሙና ይስጡኝ። »",
+        "correctAnswer": "Give the soap",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le savon",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "\"ሳሙና\" = soap, \"ይስጡኝ\" = give me.",
+        "explainFr": "« ሳሙና » = savon, « ይስጡኝ » = donnez-moi.",
+        "act": {
+          "scene": "shop",
+          "line": "ሳሙና ይስጡኝ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k4a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"ሳሙና\" mean?",
+        "questionFr": "Que veut dire « ሳሙና » ?",
+        "correctAnswer": "Soap",
+        "options": [
+          "Soap",
+          "Oil",
+          "Sugar",
+          "Rice"
+        ],
+        "correctAnswerFr": "Savon",
+        "optionsFr": [
+          "Savon",
+          "Huile",
+          "Sucre",
+          "Riz"
+        ],
+        "explain": "\"ሳሙና\" = Soap.",
+        "explainFr": "« ሳሙና » = Savon."
+      },
+      {
+        "id": "am-k4a1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ዳቦ\" mean?",
+        "questionFr": "Que veut dire « ዳቦ » ?",
+        "correctAnswer": "Bread",
+        "options": [
+          "Soap",
+          "Bread",
+          "Rice",
+          "Oil"
+        ],
+        "correctAnswerFr": "Pain",
+        "optionsFr": [
+          "Savon",
+          "Pain",
+          "Riz",
+          "Huile"
+        ],
+        "explain": "\"ዳቦ\" = bread; a big round festive loaf is also called ዳቦ.",
+        "explainFr": "« ዳቦ » = pain ; le grand pain rond des fêtes s'appelle aussi ዳቦ."
+      },
+      {
+        "id": "am-k4a1-q4",
+        "type": "multiple-choice",
+        "question": "Do what Dawit asks: \"ዳቦ ይስጡኝ።\"",
+        "questionFr": "Fais ce que demande Dawit : « ዳቦ ይስጡኝ። »",
+        "correctAnswer": "Give the bread",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le pain",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"ዳቦ\" = bread.",
+        "explainFr": "« ዳቦ » = pain.",
+        "act": {
+          "scene": "shop",
+          "line": "ዳቦ ይስጡኝ።",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "am-k4a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"እንቁላል\" mean?",
+        "questionFr": "Que veut dire « እንቁላል » ?",
+        "correctAnswer": "Egg",
+        "options": [
+          "Sugar",
+          "Soap",
+          "Bread",
+          "Egg"
+        ],
+        "correctAnswerFr": "Œuf",
+        "optionsFr": [
+          "Sucre",
+          "Savon",
+          "Pain",
+          "Œuf"
+        ],
+        "explain": "\"እንቁላል\" = Egg.",
+        "explainFr": "« እንቁላል » = Œuf."
+      },
+      {
+        "id": "am-k4a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ዘይት\" mean?",
+        "questionFr": "Que veut dire « ዘይት » ?",
+        "correctAnswer": "Oil",
+        "options": [
+          "Egg",
+          "Sugar",
+          "Oil",
+          "Shop"
+        ],
+        "correctAnswerFr": "Huile",
+        "optionsFr": [
+          "Œuf",
+          "Sucre",
+          "Huile",
+          "Boutique"
+        ],
+        "explain": "\"ዘይት\" = Oil.",
+        "explainFr": "« ዘይት » = Huile."
+      },
+      {
+        "id": "am-k4a1-q7",
+        "type": "multiple-choice",
+        "question": "Do what Gash Tesfaye asks: \"እንቁላል እፈልጋለሁ።\"",
+        "questionFr": "Fais ce que demande Gash Tesfaye : « እንቁላል እፈልጋለሁ። »",
+        "correctAnswer": "Give the eggs",
+        "options": [
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil",
+          "Give the rice"
+        ],
+        "correctAnswerFr": "Donne les œufs",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le riz"
+        ],
+        "explain": "\"እንቁላል\" = egg, \"እፈልጋለሁ\" = I want.",
+        "explainFr": "« እንቁላል » = œuf, « እፈልጋለሁ » = je veux.",
+        "act": {
+          "scene": "shop",
+          "line": "እንቁላል እፈልጋለሁ።",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "am-k4a1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ሩዝ\" mean?",
+        "questionFr": "Que veut dire « ሩዝ » ?",
+        "correctAnswer": "Rice",
+        "options": [
+          "Shop",
+          "Egg",
+          "Rice",
+          "Sugar"
+        ],
+        "correctAnswerFr": "Riz",
+        "optionsFr": [
+          "Boutique",
+          "Œuf",
+          "Riz",
+          "Sucre"
+        ],
+        "explain": "\"ሩዝ\" = Rice.",
+        "explainFr": "« ሩዝ » = Riz."
+      },
+      {
+        "id": "am-k4a1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"ስኳር\" mean?",
+        "questionFr": "Que veut dire « ስኳር » ?",
+        "correctAnswer": "Sugar",
+        "options": [
+          "Sugar",
+          "Rice",
+          "Bread",
+          "Shop"
+        ],
+        "correctAnswerFr": "Sucre",
+        "optionsFr": [
+          "Sucre",
+          "Riz",
+          "Pain",
+          "Boutique"
+        ],
+        "explain": "Sugar goes in the coffee (ቡና) at the ceremony.",
+        "explainFr": "Le sucre va dans le café (ቡና) de la cérémonie."
+      },
+      {
+        "id": "am-k4a1-q10",
+        "type": "multiple-choice",
+        "question": "Do what Gash Tesfaye asks: \"ዘይት ይስጡኝ፣ ልጄ።\"",
+        "questionFr": "Fais ce que demande Gash Tesfaye : « ዘይት ይስጡኝ፣ ልጄ። »",
+        "correctAnswer": "Give the oil",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the oil",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne l'huile",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le sucre"
+        ],
+        "explain": "\"ዘይት\" = oil.",
+        "explainFr": "« ዘይት » = huile.",
+        "act": {
+          "scene": "shop",
+          "line": "ዘይት ይስጡኝ፣ ልጄ።",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "am-k4a1-q11",
+        "type": "multiple-choice",
+        "question": "What does \"ሱቅ\" mean?",
+        "questionFr": "Que veut dire « ሱቅ » ?",
+        "correctAnswer": "Shop",
+        "options": [
+          "Bread",
+          "Rice",
+          "Egg",
+          "Shop"
+        ],
+        "correctAnswerFr": "Boutique",
+        "optionsFr": [
+          "Pain",
+          "Riz",
+          "Œuf",
+          "Boutique"
+        ],
+        "explain": "\"ሱቅ\" = Shop.",
+        "explainFr": "« ሱቅ » = Boutique."
+      },
+      {
+        "id": "am-k4a1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rice\" in Amharic?",
+        "questionFr": "Comment dit-on « Riz » en amharique ?",
+        "correctAnswer": "ሩዝ",
+        "options": [
+          "ሳሙና",
+          "እንቁላል",
+          "ስኳር",
+          "ሩዝ"
+        ],
+        "explain": "\"ሩዝ\" = Rice.",
+        "explainFr": "« ሩዝ » = Riz."
+      },
+      {
+        "id": "am-k4a1-q13",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ሩዝ አለ? ይስጡኝ።\"",
+        "questionFr": "Fais ce que demande Meron : « ሩዝ አለ? ይስጡኝ። »",
+        "correctAnswer": "Give the rice",
+        "options": [
+          "Give the bread",
+          "Give the oil",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le riz",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne l'huile",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"ሩዝ አለ?\" = is there rice?",
+        "explainFr": "« ሩዝ አለ ? » = il y a du riz ?",
+        "act": {
+          "scene": "shop",
+          "line": "ሩዝ አለ? ይስጡኝ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k4a1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sugar\" in Amharic?",
+        "questionFr": "Comment dit-on « Sucre » en amharique ?",
+        "correctAnswer": "ስኳር",
+        "options": [
+          "እንቁላል",
+          "ስኳር",
+          "ሳሙና",
+          "ዘይት"
+        ],
+        "explain": "Sugar goes in the coffee (ቡና) at the ceremony.",
+        "explainFr": "Le sucre va dans le café (ቡና) de la cérémonie."
+      },
+      {
+        "id": "am-k4a1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Oil\" in Amharic?",
+        "questionFr": "Comment dit-on « Huile » en amharique ?",
+        "correctAnswer": "ዘይት",
+        "options": [
+          "ሳሙና",
+          "ዘይት",
+          "ሩዝ",
+          "ዳቦ"
+        ],
+        "explain": "\"ዘይት\" = Oil.",
+        "explainFr": "« ዘይት » = Huile."
+      },
+      {
+        "id": "am-k4a1-q16",
+        "type": "multiple-choice",
+        "question": "Do what Dawit asks: \"ትንሽ ስኳር ይስጡኝ።\"",
+        "questionFr": "Fais ce que demande Dawit : « ትንሽ ስኳር ይስጡኝ። »",
+        "correctAnswer": "Give the sugar",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le sucre",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"ትንሽ\" = a little, \"ስኳር\" = sugar.",
+        "explainFr": "« ትንሽ » = un peu, « ስኳር » = sucre.",
+        "act": {
+          "scene": "shop",
+          "line": "ትንሽ ስኳር ይስጡኝ።",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "am-k4a1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Soap\" in Amharic?",
+        "questionFr": "Comment dit-on « Savon » en amharique ?",
+        "correctAnswer": "ሳሙና",
+        "options": [
+          "ዘይት",
+          "ሱቅ",
+          "ሳሙና",
+          "ዳቦ"
+        ],
+        "explain": "\"ሳሙና\" = Soap.",
+        "explainFr": "« ሳሙና » = Savon."
+      },
+      {
+        "id": "am-k4a1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bread\" in Amharic?",
+        "questionFr": "Comment dit-on « Pain » en amharique ?",
+        "correctAnswer": "ዳቦ",
+        "options": [
+          "ሳሙና",
+          "ሩዝ",
+          "ዳቦ",
+          "ዘይት"
+        ],
+        "explain": "\"ዳቦ\" = bread; a big round festive loaf is also called ዳቦ.",
+        "explainFr": "« ዳቦ » = pain ; le grand pain rond des fêtes s'appelle aussi ዳቦ."
+      },
+      {
+        "id": "am-k4a1-q19",
+        "type": "multiple-choice",
+        "question": "Weyzero Almaz says \"አመሰግናለሁ፣ ረዳኸኝ!\" to Dawit. What did he do?",
+        "questionFr": "Weyzero Almaz dit « አመሰግናለሁ፣ ረዳኸኝ ! » à Dawit. Qu'a-t-il fait ?",
+        "correctAnswer": "He helped her",
+        "options": [
+          "He helped her",
+          "He cooked",
+          "He sang",
+          "He went home"
+        ],
+        "correctAnswerFr": "Il l'a aidée",
+        "optionsFr": [
+          "Il l'a aidée",
+          "Il a cuisiné",
+          "Il a chanté",
+          "Il est rentré"
+        ],
+        "explain": "\"ረዳ\" = help; \"ረዳኸኝ\" = you helped me (to a boy).",
+        "explainFr": "« ረዳ » = aider ; « ረዳኸኝ » = tu m'as aidée (à un garçon)."
+      },
+      {
+        "id": "am-k4a1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Egg\" in Amharic?",
+        "questionFr": "Comment dit-on « Œuf » en amharique ?",
+        "correctAnswer": "እንቁላል",
+        "options": [
+          "ዳቦ",
+          "ስኳር",
+          "ሳሙና",
+          "እንቁላል"
+        ],
+        "explain": "\"እንቁላል\" = Egg.",
+        "explainFr": "« እንቁላል » = Œuf."
+      }
+    ]
+  },
+  {
+    "id": "am-k4a-2",
+    "stageId": "amharic-stage-4",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "ቀይ, ነጭ, ጥቁር: colours",
+    "titleFr": "ቀይ, ነጭ, ጥቁር : les couleurs",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k4a2-q1",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ቀይ ብርጭቆ ይስጡኝ።\"",
+        "questionFr": "Fais ce que demande Meron : « ቀይ ብርጭቆ ይስጡኝ። »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"ቀይ ብርጭቆ\" = a red glass: the colour comes first.",
+        "explainFr": "« ቀይ ብርጭቆ » = un verre rouge : la couleur vient d'abord.",
+        "act": {
+          "scene": "shop",
+          "line": "ቀይ ብርጭቆ ይስጡኝ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k4a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"ቀይ\" mean?",
+        "questionFr": "Que veut dire « ቀይ » ?",
+        "correctAnswer": "Red",
+        "options": [
+          "Yellow",
+          "Glass, cup",
+          "Red",
+          "Green"
+        ],
+        "correctAnswerFr": "Rouge",
+        "optionsFr": [
+          "Jaune",
+          "Verre",
+          "Rouge",
+          "Vert"
+        ],
+        "explain": "The colour comes BEFORE the thing: \"ቀይ ብርጭቆ\" = a red glass.",
+        "explainFr": "La couleur vient AVANT la chose : « ቀይ ብርጭቆ » = un verre rouge."
+      },
+      {
+        "id": "am-k4a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ነጭ\" mean?",
+        "questionFr": "Que veut dire « ነጭ » ?",
+        "correctAnswer": "White",
+        "options": [
+          "Red",
+          "Yellow",
+          "Black",
+          "White"
+        ],
+        "correctAnswerFr": "Blanc",
+        "optionsFr": [
+          "Rouge",
+          "Jaune",
+          "Noir",
+          "Blanc"
+        ],
+        "explain": "\"ነጭ\" = White.",
+        "explainFr": "« ነጭ » = Blanc."
+      },
+      {
+        "id": "am-k4a2-q4",
+        "type": "multiple-choice",
+        "question": "Do what Gash Tesfaye asks: \"ነጭ ብርጭቆ እፈልጋለሁ።\"",
+        "questionFr": "Fais ce que demande Gash Tesfaye : « ነጭ ብርጭቆ እፈልጋለሁ። »",
+        "correctAnswer": "Give the white cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse blanche",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"ነጭ\" = white.",
+        "explainFr": "« ነጭ » = blanc.",
+        "act": {
+          "scene": "shop",
+          "line": "ነጭ ብርጭቆ እፈልጋለሁ።",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "am-k4a2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"ጥቁር\" mean?",
+        "questionFr": "Que veut dire « ጥቁር » ?",
+        "correctAnswer": "Black",
+        "options": [
+          "Black",
+          "Red",
+          "Yellow",
+          "Glass, cup"
+        ],
+        "correctAnswerFr": "Noir",
+        "optionsFr": [
+          "Noir",
+          "Rouge",
+          "Jaune",
+          "Verre"
+        ],
+        "explain": "\"ጥቁር\" = Black.",
+        "explainFr": "« ጥቁር » = Noir."
+      },
+      {
+        "id": "am-k4a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ቢጫ\" mean?",
+        "questionFr": "Que veut dire « ቢጫ » ?",
+        "correctAnswer": "Yellow",
+        "options": [
+          "Glass, cup",
+          "Yellow",
+          "Black",
+          "White"
+        ],
+        "correctAnswerFr": "Jaune",
+        "optionsFr": [
+          "Verre",
+          "Jaune",
+          "Noir",
+          "Blanc"
+        ],
+        "explain": "\"ቢጫ\" = Yellow.",
+        "explainFr": "« ቢጫ » = Jaune."
+      },
+      {
+        "id": "am-k4a2-q7",
+        "type": "multiple-choice",
+        "question": "Do what Dawit asks: \"ጥቁር ብርጭቆ ይስጡኝ።\"",
+        "questionFr": "Fais ce que demande Dawit : « ጥቁር ብርጭቆ ይስጡኝ። »",
+        "correctAnswer": "Give the black cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse noire",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"ጥቁር\" = black.",
+        "explainFr": "« ጥቁር » = noir.",
+        "act": {
+          "scene": "shop",
+          "line": "ጥቁር ብርጭቆ ይስጡኝ።",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "am-k4a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"አረንጓዴ\" mean?",
+        "questionFr": "Que veut dire « አረንጓዴ » ?",
+        "correctAnswer": "Green",
+        "options": [
+          "Black",
+          "Green",
+          "Red",
+          "White"
+        ],
+        "correctAnswerFr": "Vert",
+        "optionsFr": [
+          "Noir",
+          "Vert",
+          "Rouge",
+          "Blanc"
+        ],
+        "explain": "\"አረንጓዴ\" = Green.",
+        "explainFr": "« አረንጓዴ » = Vert."
+      },
+      {
+        "id": "am-k4a2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"ብርጭቆ\" mean?",
+        "questionFr": "Que veut dire « ብርጭቆ » ?",
+        "correctAnswer": "Glass, cup",
+        "options": [
+          "Black",
+          "Red",
+          "Glass, cup",
+          "Yellow"
+        ],
+        "correctAnswerFr": "Verre",
+        "optionsFr": [
+          "Noir",
+          "Rouge",
+          "Verre",
+          "Jaune"
+        ],
+        "explain": "\"ብርጭቆ\" = Glass, cup.",
+        "explainFr": "« ብርጭቆ » = Verre."
+      },
+      {
+        "id": "am-k4a2-q10",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ቢጫ ብርጭቆ ይስጡኝ።\"",
+        "questionFr": "Fais ce que demande Meron : « ቢጫ ብርጭቆ ይስጡኝ። »",
+        "correctAnswer": "Give the yellow cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse jaune",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"ቢጫ\" = yellow.",
+        "explainFr": "« ቢጫ » = jaune.",
+        "act": {
+          "scene": "shop",
+          "line": "ቢጫ ብርጭቆ ይስጡኝ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k4a2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Green\" in Amharic?",
+        "questionFr": "Comment dit-on « Vert » en amharique ?",
+        "correctAnswer": "አረንጓዴ",
+        "options": [
+          "ብርጭቆ",
+          "ቢጫ",
+          "ነጭ",
+          "አረንጓዴ"
+        ],
+        "explain": "\"አረንጓዴ\" = Green.",
+        "explainFr": "« አረንጓዴ » = Vert."
+      },
+      {
+        "id": "am-k4a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yellow\" in Amharic?",
+        "questionFr": "Comment dit-on « Jaune » en amharique ?",
+        "correctAnswer": "ቢጫ",
+        "options": [
+          "ቢጫ",
+          "ጥቁር",
+          "ብርጭቆ",
+          "ነጭ"
+        ],
+        "explain": "\"ቢጫ\" = Yellow.",
+        "explainFr": "« ቢጫ » = Jaune."
+      },
+      {
+        "id": "am-k4a2-q13",
+        "type": "multiple-choice",
+        "question": "Ethiopia's flag is green, yellow and red, with a blue disc and a star. Which word is yellow?",
+        "questionFr": "Le drapeau de l'Éthiopie est vert, jaune et rouge, avec un disque bleu et une étoile. Quel mot veut dire jaune ?",
+        "correctAnswer": "ቢጫ",
+        "options": [
+          "ቢጫ",
+          "ቀይ",
+          "አረንጓዴ",
+          "ጥቁር"
+        ],
+        "explain": "\"ሰንደቅ ዓላማ\" = the flag: አረንጓዴ (green), ቢጫ (yellow), ቀይ (red), and a ሰማያዊ (blue) disc.",
+        "explainFr": "« ሰንደቅ ዓላማ » = le drapeau : አረንጓዴ (vert), ቢጫ (jaune), ቀይ (rouge) et un disque ሰማያዊ (bleu)."
+      },
+      {
+        "id": "am-k4a2-q14",
+        "type": "type-answer",
+        "question": "Type \"Red\" in Amharic",
+        "questionFr": "Écris « Rouge » en amharique",
+        "correctAnswer": "ቀይ",
+        "explain": "The colour comes BEFORE the thing: \"ቀይ ብርጭቆ\" = a red glass.",
+        "explainFr": "La couleur vient AVANT la chose : « ቀይ ብርጭቆ » = un verre rouge."
+      },
+      {
+        "id": "am-k4a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"White\" in Amharic?",
+        "questionFr": "Comment dit-on « Blanc » en amharique ?",
+        "correctAnswer": "ነጭ",
+        "options": [
+          "ነጭ",
+          "ቢጫ",
+          "ቀይ",
+          "ጥቁር"
+        ],
+        "explain": "\"ነጭ\" = White.",
+        "explainFr": "« ነጭ » = Blanc."
+      },
+      {
+        "id": "am-k4a2-q16",
+        "type": "multiple-choice",
+        "question": "Do what Gash Tesfaye asks: \"ቀይ ብርጭቆ፣ ነጭ አይደለም።\"",
+        "questionFr": "Fais ce que demande Gash Tesfaye : « ቀይ ብርጭቆ፣ ነጭ አይደለም። »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"አይደለም\" = it is not: the red one, not the white one.",
+        "explainFr": "« አይደለም » = ce n'est pas : le rouge, pas le blanc.",
+        "act": {
+          "scene": "shop",
+          "line": "ቀይ ብርጭቆ፣ ነጭ አይደለም።",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "am-k4a2-q17",
+        "type": "type-answer",
+        "question": "Type \"White\" in Amharic",
+        "questionFr": "Écris « Blanc » en amharique",
+        "correctAnswer": "ነጭ",
+        "explain": "\"ነጭ\" = White.",
+        "explainFr": "« ነጭ » = Blanc."
+      },
+      {
+        "id": "am-k4a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Glass, cup\" in Amharic?",
+        "questionFr": "Comment dit-on « Verre » en amharique ?",
+        "correctAnswer": "ብርጭቆ",
+        "options": [
+          "ጥቁር",
+          "ቀይ",
+          "አረንጓዴ",
+          "ብርጭቆ"
+        ],
+        "explain": "\"ብርጭቆ\" = Glass, cup.",
+        "explainFr": "« ብርጭቆ » = Verre."
+      },
+      {
+        "id": "am-k4a2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Red\" in Amharic?",
+        "questionFr": "Comment dit-on « Rouge » en amharique ?",
+        "correctAnswer": "ቀይ",
+        "options": [
+          "ብርጭቆ",
+          "ነጭ",
+          "ቀይ",
+          "አረንጓዴ"
+        ],
+        "explain": "The colour comes BEFORE the thing: \"ቀይ ብርጭቆ\" = a red glass.",
+        "explainFr": "La couleur vient AVANT la chose : « ቀይ ብርጭቆ » = un verre rouge."
+      },
+      {
+        "id": "am-k4a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Black\" in Amharic?",
+        "questionFr": "Comment dit-on « Noir » en amharique ?",
+        "correctAnswer": "ጥቁር",
+        "options": [
+          "ነጭ",
+          "ቢጫ",
+          "ጥቁር",
+          "ብርጭቆ"
+        ],
+        "explain": "\"ጥቁር\" = Black.",
+        "explainFr": "« ጥቁር » = Noir."
+      }
+    ]
+  },
+  {
+    "id": "am-k4a-3",
+    "stageId": "amharic-stage-4",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "ብር: paying in birr",
+    "titleFr": "ብር : payer en birr",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k4a3-q1",
+        "type": "multiple-choice",
+        "question": "What does \"ብር\" mean?",
+        "questionFr": "Que veut dire « ብር » ?",
+        "correctAnswer": "Birr (money)",
+        "options": [
+          "Birr (money)",
+          "Forty",
+          "Change, answer",
+          "Pay (polite)"
+        ],
+        "correctAnswerFr": "Birr (argent)",
+        "optionsFr": [
+          "Birr (argent)",
+          "Quarante",
+          "La monnaie, réponse",
+          "Payez"
+        ],
+        "explain": "\"ብር\" = the birr, Ethiopia's money; the word also means silver.",
+        "explainFr": "« ብር » = le birr, la monnaie éthiopienne ; le mot veut aussi dire argent (métal)."
+      },
+      {
+        "id": "am-k4a3-q2",
+        "type": "multiple-choice",
+        "question": "Gash Tesfaye brought things for the shop and says: \"ሃያ ብር።\" Pay in 10-birr notes.",
+        "questionFr": "Gash Tesfaye a livré la boutique et dit : « ሃያ ብር። » Paie en billets de 10 birr.",
+        "correctAnswer": "20",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "\"ሃያ ብር\" = twenty birr: two 10-birr notes.",
+        "explainFr": "« ሃያ ብር » = vingt birr : deux billets de 10.",
+        "act": {
+          "scene": "shop",
+          "line": "ሃያ ብር።",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "am-k4a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ሰላሳ\" mean?",
+        "questionFr": "Que veut dire « ሰላሳ » ?",
+        "correctAnswer": "Thirty",
+        "options": [
+          "Pay (polite)",
+          "Birr (money)",
+          "Fifty",
+          "Thirty"
+        ],
+        "correctAnswerFr": "Trente",
+        "optionsFr": [
+          "Payez",
+          "Birr (argent)",
+          "Cinquante",
+          "Trente"
+        ],
+        "explain": "\"ሰላሳ\" = Thirty.",
+        "explainFr": "« ሰላሳ » = Trente."
+      },
+      {
+        "id": "am-k4a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"አርባ\" mean?",
+        "questionFr": "Que veut dire « አርባ » ?",
+        "correctAnswer": "Forty",
+        "options": [
+          "Change, answer",
+          "Pay (polite)",
+          "Thirty",
+          "Forty"
+        ],
+        "correctAnswerFr": "Quarante",
+        "optionsFr": [
+          "La monnaie, réponse",
+          "Payez",
+          "Trente",
+          "Quarante"
+        ],
+        "explain": "\"አርባ\" = Forty.",
+        "explainFr": "« አርባ » = Quarante."
+      },
+      {
+        "id": "am-k4a3-q5",
+        "type": "multiple-choice",
+        "question": "What does \"ሃምሳ\" mean?",
+        "questionFr": "Que veut dire « ሃምሳ » ?",
+        "correctAnswer": "Fifty",
+        "options": [
+          "Fifty",
+          "Pay (polite)",
+          "Forty",
+          "Change, answer"
+        ],
+        "correctAnswerFr": "Cinquante",
+        "optionsFr": [
+          "Cinquante",
+          "Payez",
+          "Quarante",
+          "La monnaie, réponse"
+        ],
+        "explain": "\"ሃምሳ\" = Fifty.",
+        "explainFr": "« ሃምሳ » = Cinquante."
+      },
+      {
+        "id": "am-k4a3-q6",
+        "type": "multiple-choice",
+        "question": "Meron brought things for the shop and says: \"ሰላሳ ብር ይክፈሉ።\" Pay in 10-birr notes.",
+        "questionFr": "Meron a livré la boutique et dit : « ሰላሳ ብር ይክፈሉ። » Paie en billets de 10 birr.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "\"ሰላሳ\" = thirty, \"ይክፈሉ\" = pay.",
+        "explainFr": "« ሰላሳ » = trente, « ይክፈሉ » = payez.",
+        "act": {
+          "scene": "shop",
+          "line": "ሰላሳ ብር ይክፈሉ።",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "am-k4a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ይክፈሉ\" mean?",
+        "questionFr": "Que veut dire « ይክፈሉ » ?",
+        "correctAnswer": "Pay (polite)",
+        "options": [
+          "Fifty",
+          "Pay (polite)",
+          "Thirty",
+          "Forty"
+        ],
+        "correctAnswerFr": "Payez",
+        "optionsFr": [
+          "Cinquante",
+          "Payez",
+          "Trente",
+          "Quarante"
+        ],
+        "explain": "\"ይክፈሉ\" = Pay (polite).",
+        "explainFr": "« ይክፈሉ » = Payez."
+      },
+      {
+        "id": "am-k4a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"መልስ\" mean?",
+        "questionFr": "Que veut dire « መልስ » ?",
+        "correctAnswer": "Change, answer",
+        "options": [
+          "Fifty",
+          "Pay (polite)",
+          "Birr (money)",
+          "Change, answer"
+        ],
+        "correctAnswerFr": "La monnaie, réponse",
+        "optionsFr": [
+          "Cinquante",
+          "Payez",
+          "Birr (argent)",
+          "La monnaie, réponse"
+        ],
+        "explain": "\"መልስ\" = answer, and the change you get back.",
+        "explainFr": "« መልስ » = réponse, et la monnaie qu'on vous rend."
+      },
+      {
+        "id": "am-k4a3-q9",
+        "type": "type-answer",
+        "question": "Type \"Birr (money)\" in Amharic",
+        "questionFr": "Écris « Birr (argent) » en amharique",
+        "correctAnswer": "ብር",
+        "explain": "\"ብር\" = the birr, Ethiopia's money; the word also means silver.",
+        "explainFr": "« ብር » = le birr, la monnaie éthiopienne ; le mot veut aussi dire argent (métal)."
+      },
+      {
+        "id": "am-k4a3-q10",
+        "type": "multiple-choice",
+        "question": "Dawit brought things for the shop and says: \"ሁሉም አርባ ብር።\" Pay in 10-birr notes.",
+        "questionFr": "Dawit a livré la boutique et dit : « ሁሉም አርባ ብር። » Paie en billets de 10 birr.",
+        "correctAnswer": "40",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "\"ሁሉም\" = all of it: forty birr.",
+        "explainFr": "« ሁሉም » = le tout : quarante birr.",
+        "act": {
+          "scene": "shop",
+          "line": "ሁሉም አርባ ብር።",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "am-k4a3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fifty\" in Amharic?",
+        "questionFr": "Comment dit-on « Cinquante » en amharique ?",
+        "correctAnswer": "ሃምሳ",
+        "options": [
+          "ይክፈሉ",
+          "መልስ",
+          "አርባ",
+          "ሃምሳ"
+        ],
+        "explain": "\"ሃምሳ\" = Fifty.",
+        "explainFr": "« ሃምሳ » = Cinquante."
+      },
+      {
+        "id": "am-k4a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thirty\" in Amharic?",
+        "questionFr": "Comment dit-on « Trente » en amharique ?",
+        "correctAnswer": "ሰላሳ",
+        "options": [
+          "ብር",
+          "ሰላሳ",
+          "ሃምሳ",
+          "አርባ"
+        ],
+        "explain": "\"ሰላሳ\" = Thirty.",
+        "explainFr": "« ሰላሳ » = Trente."
+      },
+      {
+        "id": "am-k4a3-q13",
+        "type": "type-answer",
+        "question": "Type \"Thirty\" in Amharic",
+        "questionFr": "Écris « Trente » en amharique",
+        "correctAnswer": "ሰላሳ",
+        "explain": "\"ሰላሳ\" = Thirty.",
+        "explainFr": "« ሰላሳ » = Trente."
+      },
+      {
+        "id": "am-k4a3-q14",
+        "type": "multiple-choice",
+        "question": "Gash Tesfaye brought things for the shop and says: \"ሃምሳ ብር።\" Pay in 10-birr notes.",
+        "questionFr": "Gash Tesfaye a livré la boutique et dit : « ሃምሳ ብር። » Paie en billets de 10 birr.",
+        "correctAnswer": "50",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "\"ሃምሳ\" = fifty.",
+        "explainFr": "« ሃምሳ » = cinquante.",
+        "act": {
+          "scene": "shop",
+          "line": "ሃምሳ ብር።",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "am-k4a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Change, answer\" in Amharic?",
+        "questionFr": "Comment dit-on « La monnaie, réponse » en amharique ?",
+        "correctAnswer": "መልስ",
+        "options": [
+          "ሰላሳ",
+          "ይክፈሉ",
+          "ብር",
+          "መልስ"
+        ],
+        "explain": "\"መልስ\" = answer, and the change you get back.",
+        "explainFr": "« መልስ » = réponse, et la monnaie qu'on vous rend."
+      },
+      {
+        "id": "am-k4a3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Forty\" in Amharic?",
+        "questionFr": "Comment dit-on « Quarante » en amharique ?",
+        "correctAnswer": "አርባ",
+        "options": [
+          "ሃምሳ",
+          "አርባ",
+          "መልስ",
+          "ሰላሳ"
+        ],
+        "explain": "\"አርባ\" = Forty.",
+        "explainFr": "« አርባ » = Quarante."
+      },
+      {
+        "id": "am-k4a3-q17",
+        "type": "multiple-choice",
+        "question": "You paid too much. What do you ask for?",
+        "questionFr": "Tu as trop payé. Que demandes-tu ?",
+        "correctAnswer": "መልሱን ይስጡኝ",
+        "options": [
+          "መልሱን ይስጡኝ",
+          "ሳሙና ይስጡኝ",
+          "ይክፈሉ",
+          "ዋጋው ስንት ነው?"
+        ],
+        "explain": "\"መልሱን\" = the change.",
+        "explainFr": "« መልሱን » = la monnaie."
+      },
+      {
+        "id": "am-k4a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pay (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Payez » en amharique ?",
+        "correctAnswer": "ይክፈሉ",
+        "options": [
+          "ይክፈሉ",
+          "ብር",
+          "ሃምሳ",
+          "አርባ"
+        ],
+        "explain": "\"ይክፈሉ\" = Pay (polite).",
+        "explainFr": "« ይክፈሉ » = Payez."
+      },
+      {
+        "id": "am-k4a3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Birr (money)\" in Amharic?",
+        "questionFr": "Comment dit-on « Birr (argent) » en amharique ?",
+        "correctAnswer": "ብር",
+        "options": [
+          "ብር",
+          "ይክፈሉ",
+          "ሃምሳ",
+          "ሰላሳ"
+        ],
+        "explain": "\"ብር\" = the birr, Ethiopia's money; the word also means silver.",
+        "explainFr": "« ብር » = le birr, la monnaie éthiopienne ; le mot veut aussi dire argent (métal)."
+      },
+      {
+        "id": "am-k4a3-q20",
+        "type": "type-answer",
+        "question": "Type \"Forty\" in Amharic",
+        "questionFr": "Écris « Quarante » en amharique",
+        "correctAnswer": "አርባ",
+        "explain": "\"አርባ\" = Forty.",
+        "explainFr": "« አርባ » = Quarante."
+      }
+    ]
+  },
+  {
+    "id": "am-k4a-4",
+    "stageId": "amharic-stage-4",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "ላይ, ውስጥ, ስር: on, in, under",
+    "titleFr": "ላይ, ውስጥ, ስር : sur, dans, sous",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k4a4-q1",
+        "type": "multiple-choice",
+        "question": "What does \"ያስቀምጡ\" mean?",
+        "questionFr": "Que veut dire « ያስቀምጡ » ?",
+        "correctAnswer": "Put (polite)",
+        "options": [
+          "Put (polite)",
+          "In, inside",
+          "Chair, bench",
+          "Table"
+        ],
+        "correctAnswerFr": "Posez",
+        "optionsFr": [
+          "Posez",
+          "Dans",
+          "Chaise, banc",
+          "Table"
+        ],
+        "explain": "\"ያስቀምጡ\" = Put (polite).",
+        "explainFr": "« ያስቀምጡ » = Posez."
+      },
+      {
+        "id": "am-k4a4-q2",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"ሳሙናውን ጠረጴዛው ላይ ያስቀምጡ።\"",
+        "questionFr": "Fais ce que dit Meron : « ሳሙናውን ጠረጴዛው ላይ ያስቀምጡ። »",
+        "correctAnswer": "Put the soap on the table",
+        "options": [
+          "Put the soap on the table",
+          "Put the soap in the basket",
+          "Put the soap under the bench",
+          "Put the bread on the table"
+        ],
+        "correctAnswerFr": "Mets le savon sur la table",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets le savon dans le panier",
+          "Mets le savon sous le banc",
+          "Mets le pain sur la table"
+        ],
+        "explain": "\"ጠረጴዛው ላይ\" = on the table.",
+        "explainFr": "« ጠረጴዛው ላይ » = sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "ሳሙናውን ጠረጴዛው ላይ ያስቀምጡ።",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "am-k4a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ላይ\" mean?",
+        "questionFr": "Que veut dire « ላይ » ?",
+        "correctAnswer": "On",
+        "options": [
+          "Table",
+          "On",
+          "In, inside",
+          "Put (polite)"
+        ],
+        "correctAnswerFr": "Sur",
+        "optionsFr": [
+          "Table",
+          "Sur",
+          "Dans",
+          "Posez"
+        ],
+        "explain": "\"ጠረጴዛው ላይ\" = on the table: the place word comes AFTER the thing.",
+        "explainFr": "« ጠረጴዛው ላይ » = sur la table : le mot de lieu vient APRÈS la chose."
+      },
+      {
+        "id": "am-k4a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"ውስጥ\" mean?",
+        "questionFr": "Que veut dire « ውስጥ » ?",
+        "correctAnswer": "In, inside",
+        "options": [
+          "Under",
+          "Put (polite)",
+          "Table",
+          "In, inside"
+        ],
+        "correctAnswerFr": "Dans",
+        "optionsFr": [
+          "Sous",
+          "Posez",
+          "Table",
+          "Dans"
+        ],
+        "explain": "\"በቅርጫቱ ውስጥ\" = in the basket.",
+        "explainFr": "« በቅርጫቱ ውስጥ » = dans le panier."
+      },
+      {
+        "id": "am-k4a4-q5",
+        "type": "multiple-choice",
+        "question": "What does \"ስር\" mean?",
+        "questionFr": "Que veut dire « ስር » ?",
+        "correctAnswer": "Under",
+        "options": [
+          "Put (polite)",
+          "Under",
+          "In, inside",
+          "On"
+        ],
+        "correctAnswerFr": "Sous",
+        "optionsFr": [
+          "Posez",
+          "Sous",
+          "Dans",
+          "Sur"
+        ],
+        "explain": "\"ከወንበሩ ስር\" = under the bench.",
+        "explainFr": "« ከወንበሩ ስር » = sous le banc."
+      },
+      {
+        "id": "am-k4a4-q6",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"ዳቦውን በቅርጫቱ ውስጥ ያስቀምጡ።\"",
+        "questionFr": "Fais ce que dit Meron : « ዳቦውን በቅርጫቱ ውስጥ ያስቀምጡ። »",
+        "correctAnswer": "Put the bread in the basket",
+        "options": [
+          "Put the bread on the table",
+          "Put the bread in the basket",
+          "Put the bread under the bench",
+          "Put the eggs in the basket"
+        ],
+        "correctAnswerFr": "Mets le pain dans le panier",
+        "optionsFr": [
+          "Mets le pain sur la table",
+          "Mets le pain dans le panier",
+          "Mets le pain sous le banc",
+          "Mets les œufs dans le panier"
+        ],
+        "explain": "\"በቅርጫቱ ውስጥ\" = in the basket.",
+        "explainFr": "« በቅርጫቱ ውስጥ » = dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "ዳቦውን በቅርጫቱ ውስጥ ያስቀምጡ።",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "am-k4a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ወንበር\" mean?",
+        "questionFr": "Que veut dire « ወንበር » ?",
+        "correctAnswer": "Chair, bench",
+        "options": [
+          "Table",
+          "In, inside",
+          "On",
+          "Chair, bench"
+        ],
+        "correctAnswerFr": "Chaise, banc",
+        "optionsFr": [
+          "Table",
+          "Dans",
+          "Sur",
+          "Chaise, banc"
+        ],
+        "explain": "\"ወንበር\" = Chair, bench.",
+        "explainFr": "« ወንበር » = Chaise, banc."
+      },
+      {
+        "id": "am-k4a4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ጠረጴዛ\" mean?",
+        "questionFr": "Que veut dire « ጠረጴዛ » ?",
+        "correctAnswer": "Table",
+        "options": [
+          "On",
+          "Chair, bench",
+          "In, inside",
+          "Table"
+        ],
+        "correctAnswerFr": "Table",
+        "optionsFr": [
+          "Sur",
+          "Chaise, banc",
+          "Dans",
+          "Table"
+        ],
+        "explain": "\"ጠረጴዛ\" = Table.",
+        "explainFr": "« ጠረጴዛ » = Table."
+      },
+      {
+        "id": "am-k4a4-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"On\" in Amharic?",
+        "questionFr": "Comment dit-on « Sur » en amharique ?",
+        "correctAnswer": "ላይ",
+        "options": [
+          "ላይ",
+          "ውስጥ",
+          "ወንበር",
+          "ያስቀምጡ"
+        ],
+        "explain": "\"ጠረጴዛው ላይ\" = on the table: the place word comes AFTER the thing.",
+        "explainFr": "« ጠረጴዛው ላይ » = sur la table : le mot de lieu vient APRÈS la chose."
+      },
+      {
+        "id": "am-k4a4-q10",
+        "type": "multiple-choice",
+        "question": "Do what Gash Tesfaye says: \"ዘይቱን ከወንበሩ ስር ያስቀምጡ።\"",
+        "questionFr": "Fais ce que dit Gash Tesfaye : « ዘይቱን ከወንበሩ ስር ያስቀምጡ። »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the oil on the table",
+          "Put the oil in the basket",
+          "Put the oil under the bench",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets l'huile sur la table",
+          "Mets l'huile dans le panier",
+          "Mets l'huile sous le banc",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "\"ከወንበሩ ስር\" = under the bench.",
+        "explainFr": "« ከወንበሩ ስር » = sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "ዘይቱን ከወንበሩ ስር ያስቀምጡ።",
+          "npc": "elder",
+          "put": true
+        }
+      },
+      {
+        "id": "am-k4a4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Under\" in Amharic?",
+        "questionFr": "Comment dit-on « Sous » en amharique ?",
+        "correctAnswer": "ስር",
+        "options": [
+          "ላይ",
+          "ስር",
+          "ጠረጴዛ",
+          "ያስቀምጡ"
+        ],
+        "explain": "\"ከወንበሩ ስር\" = under the bench.",
+        "explainFr": "« ከወንበሩ ስር » = sous le banc."
+      },
+      {
+        "id": "am-k4a4-q12",
+        "type": "type-answer",
+        "question": "Type \"In, inside\" in Amharic",
+        "questionFr": "Écris « Dans » en amharique",
+        "correctAnswer": "ውስጥ",
+        "explain": "\"በቅርጫቱ ውስጥ\" = in the basket.",
+        "explainFr": "« በቅርጫቱ ውስጥ » = dans le panier."
+      },
+      {
+        "id": "am-k4a4-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Put (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Posez » en amharique ?",
+        "correctAnswer": "ያስቀምጡ",
+        "options": [
+          "ላይ",
+          "ወንበር",
+          "ያስቀምጡ",
+          "ጠረጴዛ"
+        ],
+        "explain": "\"ያስቀምጡ\" = Put (polite).",
+        "explainFr": "« ያስቀምጡ » = Posez."
+      },
+      {
+        "id": "am-k4a4-q14",
+        "type": "multiple-choice",
+        "question": "Do what Dawit says: \"እንቁላሉን ጠረጴዛው ላይ ያስቀምጡ፣ ቀስ ብለው!\"",
+        "questionFr": "Fais ce que dit Dawit : « እንቁላሉን ጠረጴዛው ላይ ያስቀምጡ፣ ቀስ ብለው! »",
+        "correctAnswer": "Put the eggs on the table",
+        "options": [
+          "Put the eggs on the table",
+          "Put the eggs in the basket",
+          "Put the eggs under the bench",
+          "Put the sugar on the table"
+        ],
+        "correctAnswerFr": "Mets les œufs sur la table",
+        "optionsFr": [
+          "Mets les œufs sur la table",
+          "Mets les œufs dans le panier",
+          "Mets les œufs sous le banc",
+          "Mets le sucre sur la table"
+        ],
+        "explain": "The eggs on the table: slowly (\"ቀስ ብለው\")!",
+        "explainFr": "Les œufs sur la table : doucement (« ቀስ ብለው ») !",
+        "act": {
+          "scene": "shop",
+          "line": "እንቁላሉን ጠረጴዛው ላይ ያስቀምጡ፣ ቀስ ብለው!",
+          "npc": "ugo",
+          "put": true
+        }
+      },
+      {
+        "id": "am-k4a4-q15",
+        "type": "type-answer",
+        "question": "Type \"On\" in Amharic",
+        "questionFr": "Écris « Sur » en amharique",
+        "correctAnswer": "ላይ",
+        "explain": "\"ጠረጴዛው ላይ\" = on the table: the place word comes AFTER the thing.",
+        "explainFr": "« ጠረጴዛው ላይ » = sur la table : le mot de lieu vient APRÈS la chose."
+      },
+      {
+        "id": "am-k4a4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"In, inside\" in Amharic?",
+        "questionFr": "Comment dit-on « Dans » en amharique ?",
+        "correctAnswer": "ውስጥ",
+        "options": [
+          "ወንበር",
+          "ውስጥ",
+          "ስር",
+          "ጠረጴዛ"
+        ],
+        "explain": "\"በቅርጫቱ ውስጥ\" = in the basket.",
+        "explainFr": "« በቅርጫቱ ውስጥ » = dans le panier."
+      },
+      {
+        "id": "am-k4a4-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chair, bench\" in Amharic?",
+        "questionFr": "Comment dit-on « Chaise, banc » en amharique ?",
+        "correctAnswer": "ወንበር",
+        "options": [
+          "ወንበር",
+          "ላይ",
+          "ጠረጴዛ",
+          "ውስጥ"
+        ],
+        "explain": "\"ወንበር\" = Chair, bench.",
+        "explainFr": "« ወንበር » = Chaise, banc."
+      },
+      {
+        "id": "am-k4a4-q18",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"ስኳሩን በቅርጫቱ ውስጥ ያስቀምጡ።\"",
+        "questionFr": "Fais ce que dit Meron : « ስኳሩን በቅርጫቱ ውስጥ ያስቀምጡ። »",
+        "correctAnswer": "Put the sugar in the basket",
+        "options": [
+          "Put the soap in the basket",
+          "Put the sugar on the table",
+          "Put the sugar in the basket",
+          "Put the sugar under the bench"
+        ],
+        "correctAnswerFr": "Mets le sucre dans le panier",
+        "optionsFr": [
+          "Mets le savon dans le panier",
+          "Mets le sucre sur la table",
+          "Mets le sucre dans le panier",
+          "Mets le sucre sous le banc"
+        ],
+        "explain": "Sugar in the basket.",
+        "explainFr": "Le sucre dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "ስኳሩን በቅርጫቱ ውስጥ ያስቀምጡ።",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "am-k4a4-q19",
+        "type": "type-answer",
+        "question": "Type \"Put (polite)\" in Amharic",
+        "questionFr": "Écris « Posez » en amharique",
+        "correctAnswer": "ያስቀምጡ",
+        "explain": "\"ያስቀምጡ\" = Put (polite).",
+        "explainFr": "« ያስቀምጡ » = Posez."
+      },
+      {
+        "id": "am-k4a4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table\" in Amharic?",
+        "questionFr": "Comment dit-on « Table » en amharique ?",
+        "correctAnswer": "ጠረጴዛ",
+        "options": [
+          "ወንበር",
+          "ስር",
+          "ጠረጴዛ",
+          "ላይ"
+        ],
+        "explain": "\"ጠረጴዛ\" = Table.",
+        "explainFr": "« ጠረጴዛ » = Table."
+      }
+    ]
+  },
+  {
+    "id": "am-k4a-5",
+    "stageId": "amharic-stage-4",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the shop chest",
+    "titleFr": "Révision : le coffre de la boutique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k4a5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"ሩዝ\" mean?",
+        "questionFr": "Que veut dire « ሩዝ » ?",
+        "correctAnswer": "Rice",
+        "options": [
+          "Shop",
+          "Egg",
+          "Rice",
+          "Sugar"
+        ],
+        "correctAnswerFr": "Riz",
+        "optionsFr": [
+          "Boutique",
+          "Œuf",
+          "Riz",
+          "Sucre"
+        ],
+        "explain": "\"ሩዝ\" = Rice.",
+        "explainFr": "« ሩዝ » = Riz."
+      },
+      {
+        "id": "am-k4a5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"ስኳር\" mean?",
+        "questionFr": "Que veut dire « ስኳር » ?",
+        "correctAnswer": "Sugar",
+        "options": [
+          "Sugar",
+          "Rice",
+          "Bread",
+          "Shop"
+        ],
+        "correctAnswerFr": "Sucre",
+        "optionsFr": [
+          "Sucre",
+          "Riz",
+          "Pain",
+          "Boutique"
+        ],
+        "explain": "Sugar goes in the coffee (ቡና) at the ceremony.",
+        "explainFr": "Le sucre va dans le café (ቡና) de la cérémonie."
+      },
+      {
+        "id": "am-k4a5-q3",
+        "type": "type-answer",
+        "question": "Type \"White\" in Amharic",
+        "questionFr": "Écris « Blanc » en amharique",
+        "correctAnswer": "ነጭ",
+        "explain": "\"ነጭ\" = White.",
+        "explainFr": "« ነጭ » = Blanc."
+      },
+      {
+        "id": "am-k4a5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"ሰላሳ\" mean?",
+        "questionFr": "Que veut dire « ሰላሳ » ?",
+        "correctAnswer": "Thirty",
+        "options": [
+          "Pay (polite)",
+          "Birr (money)",
+          "Fifty",
+          "Thirty"
+        ],
+        "correctAnswerFr": "Trente",
+        "optionsFr": [
+          "Payez",
+          "Birr (argent)",
+          "Cinquante",
+          "Trente"
+        ],
+        "explain": "\"ሰላሳ\" = Thirty.",
+        "explainFr": "« ሰላሳ » = Trente."
+      },
+      {
+        "id": "am-k4a5-q5",
+        "type": "multiple-choice",
+        "question": "Gash Tesfaye brought things for the shop and says: \"ሃያ ብር።\" Pay in 10-birr notes.",
+        "questionFr": "Gash Tesfaye a livré la boutique et dit : « ሃያ ብር። » Paie en billets de 10 birr.",
+        "correctAnswer": "20",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "\"ሃያ ብር\" = twenty birr: two 10-birr notes.",
+        "explainFr": "« ሃያ ብር » = vingt birr : deux billets de 10.",
+        "act": {
+          "scene": "shop",
+          "line": "ሃያ ብር።",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "am-k4a5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ያስቀምጡ\" mean?",
+        "questionFr": "Que veut dire « ያስቀምጡ » ?",
+        "correctAnswer": "Put (polite)",
+        "options": [
+          "Put (polite)",
+          "In, inside",
+          "Chair, bench",
+          "Table"
+        ],
+        "correctAnswerFr": "Posez",
+        "optionsFr": [
+          "Posez",
+          "Dans",
+          "Chaise, banc",
+          "Table"
+        ],
+        "explain": "\"ያስቀምጡ\" = Put (polite).",
+        "explainFr": "« ያስቀምጡ » = Posez."
+      },
+      {
+        "id": "am-k4a5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ላይ\" mean?",
+        "questionFr": "Que veut dire « ላይ » ?",
+        "correctAnswer": "On",
+        "options": [
+          "Table",
+          "On",
+          "In, inside",
+          "Put (polite)"
+        ],
+        "correctAnswerFr": "Sur",
+        "optionsFr": [
+          "Table",
+          "Sur",
+          "Dans",
+          "Posez"
+        ],
+        "explain": "\"ጠረጴዛው ላይ\" = on the table: the place word comes AFTER the thing.",
+        "explainFr": "« ጠረጴዛው ላይ » = sur la table : le mot de lieu vient APRÈS la chose."
+      },
+      {
+        "id": "am-k4a5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ዘይት\" mean?",
+        "questionFr": "Que veut dire « ዘይት » ?",
+        "correctAnswer": "Oil",
+        "options": [
+          "Egg",
+          "Sugar",
+          "Oil",
+          "Shop"
+        ],
+        "correctAnswerFr": "Huile",
+        "optionsFr": [
+          "Œuf",
+          "Sucre",
+          "Huile",
+          "Boutique"
+        ],
+        "explain": "\"ዘይት\" = Oil.",
+        "explainFr": "« ዘይት » = Huile."
+      },
+      {
+        "id": "am-k4a5-q9",
+        "type": "multiple-choice",
+        "question": "Do what Gash Tesfaye asks: \"ነጭ ብርጭቆ እፈልጋለሁ።\"",
+        "questionFr": "Fais ce que demande Gash Tesfaye : « ነጭ ብርጭቆ እፈልጋለሁ። »",
+        "correctAnswer": "Give the white cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse blanche",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"ነጭ\" = white.",
+        "explainFr": "« ነጭ » = blanc.",
+        "act": {
+          "scene": "shop",
+          "line": "ነጭ ብርጭቆ እፈልጋለሁ።",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "am-k4a5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"ብርጭቆ\" mean?",
+        "questionFr": "Que veut dire « ብርጭቆ » ?",
+        "correctAnswer": "Glass, cup",
+        "options": [
+          "Black",
+          "Red",
+          "Glass, cup",
+          "Yellow"
+        ],
+        "correctAnswerFr": "Verre",
+        "optionsFr": [
+          "Noir",
+          "Rouge",
+          "Verre",
+          "Jaune"
+        ],
+        "explain": "\"ብርጭቆ\" = Glass, cup.",
+        "explainFr": "« ብርጭቆ » = Verre."
+      },
+      {
+        "id": "am-k4a5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"ቢጫ\" mean?",
+        "questionFr": "Que veut dire « ቢጫ » ?",
+        "correctAnswer": "Yellow",
+        "options": [
+          "Glass, cup",
+          "Yellow",
+          "Black",
+          "White"
+        ],
+        "correctAnswerFr": "Jaune",
+        "optionsFr": [
+          "Verre",
+          "Jaune",
+          "Noir",
+          "Blanc"
+        ],
+        "explain": "\"ቢጫ\" = Yellow.",
+        "explainFr": "« ቢጫ » = Jaune."
+      },
+      {
+        "id": "am-k4a5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"ይክፈሉ\" mean?",
+        "questionFr": "Que veut dire « ይክፈሉ » ?",
+        "correctAnswer": "Pay (polite)",
+        "options": [
+          "Fifty",
+          "Pay (polite)",
+          "Thirty",
+          "Forty"
+        ],
+        "correctAnswerFr": "Payez",
+        "optionsFr": [
+          "Cinquante",
+          "Payez",
+          "Trente",
+          "Quarante"
+        ],
+        "explain": "\"ይክፈሉ\" = Pay (polite).",
+        "explainFr": "« ይክፈሉ » = Payez."
+      },
+      {
+        "id": "am-k4a5-q13",
+        "type": "type-answer",
+        "question": "Type \"In, inside\" in Amharic",
+        "questionFr": "Écris « Dans » en amharique",
+        "correctAnswer": "ውስጥ",
+        "explain": "\"በቅርጫቱ ውስጥ\" = in the basket.",
+        "explainFr": "« በቅርጫቱ ውስጥ » = dans le panier."
+      },
+      {
+        "id": "am-k4a5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"ውስጥ\" mean?",
+        "questionFr": "Que veut dire « ውስጥ » ?",
+        "correctAnswer": "In, inside",
+        "options": [
+          "Under",
+          "Put (polite)",
+          "Table",
+          "In, inside"
+        ],
+        "correctAnswerFr": "Dans",
+        "optionsFr": [
+          "Sous",
+          "Posez",
+          "Table",
+          "Dans"
+        ],
+        "explain": "\"በቅርጫቱ ውስጥ\" = in the basket.",
+        "explainFr": "« በቅርጫቱ ውስጥ » = dans le panier."
+      },
+      {
+        "id": "am-k4a5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"መልስ\" mean?",
+        "questionFr": "Que veut dire « መልስ » ?",
+        "correctAnswer": "Change, answer",
+        "options": [
+          "Fifty",
+          "Pay (polite)",
+          "Birr (money)",
+          "Change, answer"
+        ],
+        "correctAnswerFr": "La monnaie, réponse",
+        "optionsFr": [
+          "Cinquante",
+          "Payez",
+          "Birr (argent)",
+          "La monnaie, réponse"
+        ],
+        "explain": "\"መልስ\" = answer, and the change you get back.",
+        "explainFr": "« መልስ » = réponse, et la monnaie qu'on vous rend."
+      },
+      {
+        "id": "am-k4a5-q16",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"ዳቦውን በቅርጫቱ ውስጥ ያስቀምጡ።\"",
+        "questionFr": "Fais ce que dit Meron : « ዳቦውን በቅርጫቱ ውስጥ ያስቀምጡ። »",
+        "correctAnswer": "Put the bread in the basket",
+        "options": [
+          "Put the bread on the table",
+          "Put the bread in the basket",
+          "Put the bread under the bench",
+          "Put the eggs in the basket"
+        ],
+        "correctAnswerFr": "Mets le pain dans le panier",
+        "optionsFr": [
+          "Mets le pain sur la table",
+          "Mets le pain dans le panier",
+          "Mets le pain sous le banc",
+          "Mets les œufs dans le panier"
+        ],
+        "explain": "\"በቅርጫቱ ውስጥ\" = in the basket.",
+        "explainFr": "« በቅርጫቱ ውስጥ » = dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "ዳቦውን በቅርጫቱ ውስጥ ያስቀምጡ።",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "am-k4a5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"ሱቅ\" mean?",
+        "questionFr": "Que veut dire « ሱቅ » ?",
+        "correctAnswer": "Shop",
+        "options": [
+          "Bread",
+          "Rice",
+          "Egg",
+          "Shop"
+        ],
+        "correctAnswerFr": "Boutique",
+        "optionsFr": [
+          "Pain",
+          "Riz",
+          "Œuf",
+          "Boutique"
+        ],
+        "explain": "\"ሱቅ\" = Shop.",
+        "explainFr": "« ሱቅ » = Boutique."
+      },
+      {
+        "id": "am-k4a5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"ነጭ\" mean?",
+        "questionFr": "Que veut dire « ነጭ » ?",
+        "correctAnswer": "White",
+        "options": [
+          "Red",
+          "Yellow",
+          "Black",
+          "White"
+        ],
+        "correctAnswerFr": "Blanc",
+        "optionsFr": [
+          "Rouge",
+          "Jaune",
+          "Noir",
+          "Blanc"
+        ],
+        "explain": "\"ነጭ\" = White.",
+        "explainFr": "« ነጭ » = Blanc."
+      },
+      {
+        "id": "am-k4a5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Forty\" in Amharic?",
+        "questionFr": "Comment dit-on « Quarante » en amharique ?",
+        "correctAnswer": "አርባ",
+        "options": [
+          "ሃምሳ",
+          "አርባ",
+          "መልስ",
+          "ሰላሳ"
+        ],
+        "explain": "\"አርባ\" = Forty.",
+        "explainFr": "« አርባ » = Quarante."
+      },
+      {
+        "id": "am-k4a5-q20",
+        "type": "multiple-choice",
+        "question": "Do what Gash Tesfaye asks: \"ዘይት ይስጡኝ፣ ልጄ።\"",
+        "questionFr": "Fais ce que demande Gash Tesfaye : « ዘይት ይስጡኝ፣ ልጄ። »",
+        "correctAnswer": "Give the oil",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the oil",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne l'huile",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le sucre"
+        ],
+        "explain": "\"ዘይት\" = oil.",
+        "explainFr": "« ዘይት » = huile.",
+        "act": {
+          "scene": "shop",
+          "line": "ዘይት ይስጡኝ፣ ልጄ።",
+          "npc": "elder"
+        }
+      }
+    ]
+  },
+  {
+    "id": "am-k4a-6",
+    "stageId": "amharic-stage-4",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A day at the shop",
+    "titleFr": "Une journée à la boutique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k4a6-q1",
+        "type": "multiple-choice",
+        "question": "Meron opens Weyzero Almaz's shop: \"እንደምን አደሩ! ይርዱኝ።\" What does she want?",
+        "questionFr": "Meron ouvre la boutique de Weyzero Almaz : « እንደምን አደሩ ! ይርዱኝ። » Que veut-elle ?",
+        "correctAnswer": "Help",
+        "options": [
+          "Help",
+          "Money",
+          "Water",
+          "A song"
+        ],
+        "correctAnswerFr": "De l'aide",
+        "optionsFr": [
+          "De l'aide",
+          "De l'argent",
+          "De l'eau",
+          "Une chanson"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "እንደምን አደሩ! ይርዱኝ።",
+          "wave": true
+        }
+      },
+      {
+        "id": "am-k4a6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"ሰላሳ\" mean?",
+        "questionFr": "Que veut dire « ሰላሳ » ?",
+        "correctAnswer": "Thirty",
+        "options": [
+          "Pay (polite)",
+          "Birr (money)",
+          "Fifty",
+          "Thirty"
+        ],
+        "correctAnswerFr": "Trente",
+        "optionsFr": [
+          "Payez",
+          "Birr (argent)",
+          "Cinquante",
+          "Trente"
+        ],
+        "explain": "\"ሰላሳ\" = Thirty.",
+        "explainFr": "« ሰላሳ » = Trente."
+      },
+      {
+        "id": "am-k4a6-q3",
+        "type": "multiple-choice",
+        "question": "Ethiopia's flag is green, yellow and red, with a blue disc and a star. Which word is yellow?",
+        "questionFr": "Le drapeau de l'Éthiopie est vert, jaune et rouge, avec un disque bleu et une étoile. Quel mot veut dire jaune ?",
+        "correctAnswer": "ቢጫ",
+        "options": [
+          "ቢጫ",
+          "ቀይ",
+          "አረንጓዴ",
+          "ጥቁር"
+        ],
+        "explain": "\"ሰንደቅ ዓላማ\" = the flag: አረንጓዴ (green), ቢጫ (yellow), ቀይ (red), and a ሰማያዊ (blue) disc.",
+        "explainFr": "« ሰንደቅ ዓላማ » = le drapeau : አረንጓዴ (vert), ቢጫ (jaune), ቀይ (rouge) et un disque ሰማያዊ (bleu)."
+      },
+      {
+        "id": "am-k4a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Dawit asks: \"ዳቦ እና እንቁላል… መጀመሪያ ዳቦ።\"",
+        "questionFr": "Fais ce que demande Dawit : « ዳቦ እና እንቁላል… መጀመሪያ ዳቦ። »",
+        "correctAnswer": "Give the bread",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le pain",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "Bread first (\"መጀመሪያ\" = first).",
+        "explainFr": "Le pain d'abord (« መጀመሪያ » = d'abord).",
+        "act": {
+          "scene": "shop",
+          "line": "ዳቦ እና እንቁላል… መጀመሪያ ዳቦ።",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "am-k4a6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"አርባ\" mean?",
+        "questionFr": "Que veut dire « አርባ » ?",
+        "correctAnswer": "Forty",
+        "options": [
+          "Change, answer",
+          "Pay (polite)",
+          "Thirty",
+          "Forty"
+        ],
+        "correctAnswerFr": "Quarante",
+        "optionsFr": [
+          "La monnaie, réponse",
+          "Payez",
+          "Trente",
+          "Quarante"
+        ],
+        "explain": "\"አርባ\" = Forty.",
+        "explainFr": "« አርባ » = Quarante."
+      },
+      {
+        "id": "am-k4a6-q6",
+        "type": "type-answer",
+        "question": "Type \"Put (polite)\" in Amharic",
+        "questionFr": "Écris « Posez » en amharique",
+        "correctAnswer": "ያስቀምጡ",
+        "explain": "\"ያስቀምጡ\" = Put (polite).",
+        "explainFr": "« ያስቀምጡ » = Posez."
+      },
+      {
+        "id": "am-k4a6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Gash Tesfaye asks: \"ቢጫ ብርጭቆ።\"",
+        "questionFr": "Fais ce que demande Gash Tesfaye : « ቢጫ ብርጭቆ። »",
+        "correctAnswer": "Give the yellow cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse jaune",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "The yellow glass.",
+        "explainFr": "Le verre jaune.",
+        "act": {
+          "scene": "shop",
+          "line": "ቢጫ ብርጭቆ።",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "am-k4a6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bread\" in Amharic?",
+        "questionFr": "Comment dit-on « Pain » en amharique ?",
+        "correctAnswer": "ዳቦ",
+        "options": [
+          "ሳሙና",
+          "ሩዝ",
+          "ዳቦ",
+          "ዘይት"
+        ],
+        "explain": "\"ዳቦ\" = bread; a big round festive loaf is also called ዳቦ.",
+        "explainFr": "« ዳቦ » = pain ; le grand pain rond des fêtes s'appelle aussi ዳቦ."
+      },
+      {
+        "id": "am-k4a6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"ስር\" mean?",
+        "questionFr": "Que veut dire « ስር » ?",
+        "correctAnswer": "Under",
+        "options": [
+          "Put (polite)",
+          "Under",
+          "In, inside",
+          "On"
+        ],
+        "correctAnswerFr": "Sous",
+        "optionsFr": [
+          "Posez",
+          "Sous",
+          "Dans",
+          "Sur"
+        ],
+        "explain": "\"ከወንበሩ ስር\" = under the bench.",
+        "explainFr": "« ከወንበሩ ስር » = sous le banc."
+      },
+      {
+        "id": "am-k4a6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"ሩዙን በቅርጫቱ ውስጥ ያስቀምጡ።\"",
+        "questionFr": "Fais ce que dit Meron : « ሩዙን በቅርጫቱ ውስጥ ያስቀምጡ። »",
+        "correctAnswer": "Put the rice in the basket",
+        "options": [
+          "Put the soap in the basket",
+          "Put the rice on the table",
+          "Put the rice in the basket",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets le riz dans le panier",
+        "optionsFr": [
+          "Mets le savon dans le panier",
+          "Mets le riz sur la table",
+          "Mets le riz dans le panier",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Rice in the basket.",
+        "explainFr": "Le riz dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "ሩዙን በቅርጫቱ ውስጥ ያስቀምጡ።",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "am-k4a6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Green\" in Amharic?",
+        "questionFr": "Comment dit-on « Vert » en amharique ?",
+        "correctAnswer": "አረንጓዴ",
+        "options": [
+          "ብርጭቆ",
+          "ቢጫ",
+          "ነጭ",
+          "አረንጓዴ"
+        ],
+        "explain": "\"አረንጓዴ\" = Green.",
+        "explainFr": "« አረንጓዴ » = Vert."
+      },
+      {
+        "id": "am-k4a6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"አረንጓዴ\" mean?",
+        "questionFr": "Que veut dire « አረንጓዴ » ?",
+        "correctAnswer": "Green",
+        "options": [
+          "Black",
+          "Green",
+          "Red",
+          "White"
+        ],
+        "correctAnswerFr": "Vert",
+        "optionsFr": [
+          "Noir",
+          "Vert",
+          "Rouge",
+          "Blanc"
+        ],
+        "explain": "\"አረንጓዴ\" = Green.",
+        "explainFr": "« አረንጓዴ » = Vert."
+      },
+      {
+        "id": "am-k4a6-q13",
+        "type": "multiple-choice",
+        "question": "Gash Tesfaye brought things for the shop and says: \"ሰላሳ ብር።\" Pay in 10-birr notes.",
+        "questionFr": "Gash Tesfaye a livré la boutique et dit : « ሰላሳ ብር። » Paie en billets de 10 birr.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "30 birr for the delivery.",
+        "explainFr": "30 birr pour la livraison.",
+        "act": {
+          "scene": "shop",
+          "line": "ሰላሳ ብር።",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "am-k4a6-q14",
+        "type": "type-answer",
+        "question": "Type \"Thirty\" in Amharic",
+        "questionFr": "Écris « Trente » en amharique",
+        "correctAnswer": "ሰላሳ",
+        "explain": "\"ሰላሳ\" = Thirty.",
+        "explainFr": "« ሰላሳ » = Trente."
+      },
+      {
+        "id": "am-k4a6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"On\" in Amharic?",
+        "questionFr": "Comment dit-on « Sur » en amharique ?",
+        "correctAnswer": "ላይ",
+        "options": [
+          "ላይ",
+          "ውስጥ",
+          "ወንበር",
+          "ያስቀምጡ"
+        ],
+        "explain": "\"ጠረጴዛው ላይ\" = on the table: the place word comes AFTER the thing.",
+        "explainFr": "« ጠረጴዛው ላይ » = sur la table : le mot de lieu vient APRÈS la chose."
+      },
+      {
+        "id": "am-k4a6-q16",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ዘይት ይስጡኝ።\"",
+        "questionFr": "Fais ce que demande Meron : « ዘይት ይስጡኝ። »",
+        "correctAnswer": "Give the oil",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the oil",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne l'huile",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le sucre"
+        ],
+        "explain": "Oil for the cooking.",
+        "explainFr": "De l'huile pour la cuisine.",
+        "act": {
+          "scene": "shop",
+          "line": "ዘይት ይስጡኝ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k4a6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"ቢጫ\" mean?",
+        "questionFr": "Que veut dire « ቢጫ » ?",
+        "correctAnswer": "Yellow",
+        "options": [
+          "Glass, cup",
+          "Yellow",
+          "Black",
+          "White"
+        ],
+        "correctAnswerFr": "Jaune",
+        "optionsFr": [
+          "Verre",
+          "Jaune",
+          "Noir",
+          "Blanc"
+        ],
+        "explain": "\"ቢጫ\" = Yellow.",
+        "explainFr": "« ቢጫ » = Jaune."
+      },
+      {
+        "id": "am-k4a6-q18",
+        "type": "type-answer",
+        "question": "Type \"On\" in Amharic",
+        "questionFr": "Écris « Sur » en amharique",
+        "correctAnswer": "ላይ",
+        "explain": "\"ጠረጴዛው ላይ\" = on the table: the place word comes AFTER the thing.",
+        "explainFr": "« ጠረጴዛው ላይ » = sur la table : le mot de lieu vient APRÈS la chose."
+      },
+      {
+        "id": "am-k4a6-q19",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ምግቡን ያምጡ፣ ይምጡ ይብሉ!\"",
+        "questionFr": "Fais ce que demande Meron : « ምግቡን ያምጡ፣ ይምጡ ይብሉ! »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "Lunch at the shop: bring the food and eat.",
+        "explainFr": "Le déjeuner à la boutique : apporte le repas et mange.",
+        "act": {
+          "scene": "kitchen",
+          "line": "ምግቡን ያምጡ፣ ይምጡ ይብሉ!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k4a6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"ይክፈሉ\" mean?",
+        "questionFr": "Que veut dire « ይክፈሉ » ?",
+        "correctAnswer": "Pay (polite)",
+        "options": [
+          "Fifty",
+          "Pay (polite)",
+          "Thirty",
+          "Forty"
+        ],
+        "correctAnswerFr": "Payez",
+        "optionsFr": [
+          "Cinquante",
+          "Payez",
+          "Trente",
+          "Quarante"
+        ],
+        "explain": "\"ይክፈሉ\" = Pay (polite).",
+        "explainFr": "« ይክፈሉ » = Payez."
+      }
+    ]
+  },
+  {
+    "id": "am-k4a-7",
+    "stageId": "amharic-stage-4",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The shop test",
+    "titleFr": "L'épreuve de la boutique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k4a7-q1",
+        "type": "multiple-choice",
+        "question": "The shop test. A woman wants the white glass and some soap. What does she say?",
+        "questionFr": "L'épreuve de la boutique. Une femme veut le verre blanc et du savon. Que dit-elle ?",
+        "correctAnswer": "ነጭ ብርጭቆ እና ሳሙና ይስጡኝ",
+        "options": [
+          "ነጭ ብርጭቆ እና ሳሙና ይስጡኝ",
+          "ጥቁር ብርጭቆ እና ዳቦ ይስጡኝ",
+          "ሩዝ እና ዘይት ይስጡኝ",
+          "እንቁላል ይስጡኝ"
+        ],
+        "explain": "\"እና\" between two things = and: ነጭ ብርጭቆ እና ሳሙና.",
+        "explainFr": "« እና » entre deux choses = et : ነጭ ብርጭቆ እና ሳሙና.",
+        "talk": {
+          "who": "ada",
+          "line": "እንደምን ዋሉ…"
+        }
+      },
+      {
+        "id": "am-k4a7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Soap\" in Amharic?",
+        "questionFr": "Comment dit-on « Savon » en amharique ?",
+        "correctAnswer": "ሳሙና",
+        "options": [
+          "ዘይት",
+          "ሱቅ",
+          "ሳሙና",
+          "ዳቦ"
+        ],
+        "explain": "\"ሳሙና\" = Soap.",
+        "explainFr": "« ሳሙና » = Savon."
+      },
+      {
+        "id": "am-k4a7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Egg\" in Amharic?",
+        "questionFr": "Comment dit-on « Œuf » en amharique ?",
+        "correctAnswer": "እንቁላል",
+        "options": [
+          "ዳቦ",
+          "ስኳር",
+          "ሳሙና",
+          "እንቁላል"
+        ],
+        "explain": "\"እንቁላል\" = Egg.",
+        "explainFr": "« እንቁላል » = Œuf."
+      },
+      {
+        "id": "am-k4a7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Red\" in Amharic?",
+        "questionFr": "Comment dit-on « Rouge » en amharique ?",
+        "correctAnswer": "ቀይ",
+        "options": [
+          "ብርጭቆ",
+          "ነጭ",
+          "ቀይ",
+          "አረንጓዴ"
+        ],
+        "explain": "The colour comes BEFORE the thing: \"ቀይ ብርጭቆ\" = a red glass.",
+        "explainFr": "La couleur vient AVANT la chose : « ቀይ ብርጭቆ » = un verre rouge."
+      },
+      {
+        "id": "am-k4a7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"ያስቀምጡ\" mean?",
+        "questionFr": "Que veut dire « ያስቀምጡ » ?",
+        "correctAnswer": "Put (polite)",
+        "options": [
+          "Put (polite)",
+          "In, inside",
+          "Chair, bench",
+          "Table"
+        ],
+        "correctAnswerFr": "Posez",
+        "optionsFr": [
+          "Posez",
+          "Dans",
+          "Chaise, banc",
+          "Table"
+        ],
+        "explain": "\"ያስቀምጡ\" = Put (polite).",
+        "explainFr": "« ያስቀምጡ » = Posez."
+      },
+      {
+        "id": "am-k4a7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rice\" in Amharic?",
+        "questionFr": "Comment dit-on « Riz » en amharique ?",
+        "correctAnswer": "ሩዝ",
+        "options": [
+          "ሳሙና",
+          "እንቁላል",
+          "ስኳር",
+          "ሩዝ"
+        ],
+        "explain": "\"ሩዝ\" = Rice.",
+        "explainFr": "« ሩዝ » = Riz."
+      },
+      {
+        "id": "am-k4a7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"ብር\" mean?",
+        "questionFr": "Que veut dire « ብር » ?",
+        "correctAnswer": "Birr (money)",
+        "options": [
+          "Birr (money)",
+          "Forty",
+          "Change, answer",
+          "Pay (polite)"
+        ],
+        "correctAnswerFr": "Birr (argent)",
+        "optionsFr": [
+          "Birr (argent)",
+          "Quarante",
+          "La monnaie, réponse",
+          "Payez"
+        ],
+        "explain": "\"ብር\" = the birr, Ethiopia's money; the word also means silver.",
+        "explainFr": "« ብር » = le birr, la monnaie éthiopienne ; le mot veut aussi dire argent (métal)."
+      },
+      {
+        "id": "am-k4a7-m7",
+        "type": "multiple-choice",
+        "question": "Gash Tesfaye brought things for the shop and says: \"ሰላሳ ብር።\" Pay in 10-birr notes.",
+        "questionFr": "Gash Tesfaye a livré la boutique et dit : « ሰላሳ ብር። » Paie en billets de 10 birr.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "30 birr for the delivery.",
+        "explainFr": "30 birr pour la livraison.",
+        "act": {
+          "scene": "shop",
+          "line": "ሰላሳ ብር።",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "am-k4a7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"መልስ\" mean?",
+        "questionFr": "Que veut dire « መልስ » ?",
+        "correctAnswer": "Change, answer",
+        "options": [
+          "Fifty",
+          "Pay (polite)",
+          "Birr (money)",
+          "Change, answer"
+        ],
+        "correctAnswerFr": "La monnaie, réponse",
+        "optionsFr": [
+          "Cinquante",
+          "Payez",
+          "Birr (argent)",
+          "La monnaie, réponse"
+        ],
+        "explain": "\"መልስ\" = answer, and the change you get back.",
+        "explainFr": "« መልስ » = réponse, et la monnaie qu'on vous rend."
+      },
+      {
+        "id": "am-k4a7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Green\" in Amharic?",
+        "questionFr": "Comment dit-on « Vert » en amharique ?",
+        "correctAnswer": "አረንጓዴ",
+        "options": [
+          "ብርጭቆ",
+          "ቢጫ",
+          "ነጭ",
+          "አረንጓዴ"
+        ],
+        "explain": "\"አረንጓዴ\" = Green.",
+        "explainFr": "« አረንጓዴ » = Vert."
+      },
+      {
+        "id": "am-k4a7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chair, bench\" in Amharic?",
+        "questionFr": "Comment dit-on « Chaise, banc » en amharique ?",
+        "correctAnswer": "ወንበር",
+        "options": [
+          "ወንበር",
+          "ላይ",
+          "ጠረጴዛ",
+          "ውስጥ"
+        ],
+        "explain": "\"ወንበር\" = Chair, bench.",
+        "explainFr": "« ወንበር » = Chaise, banc."
+      },
+      {
+        "id": "am-k4a7-m11",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"ሩዙን በቅርጫቱ ውስጥ ያስቀምጡ።\"",
+        "questionFr": "Fais ce que dit Meron : « ሩዙን በቅርጫቱ ውስጥ ያስቀምጡ። »",
+        "correctAnswer": "Put the rice in the basket",
+        "options": [
+          "Put the soap in the basket",
+          "Put the rice on the table",
+          "Put the rice in the basket",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets le riz dans le panier",
+        "optionsFr": [
+          "Mets le savon dans le panier",
+          "Mets le riz sur la table",
+          "Mets le riz dans le panier",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Rice in the basket.",
+        "explainFr": "Le riz dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "ሩዙን በቅርጫቱ ውስጥ ያስቀምጡ።",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "am-k4a7-m12",
+        "type": "type-answer",
+        "question": "Type \"Thirty\" in Amharic",
+        "questionFr": "Écris « Trente » en amharique",
+        "correctAnswer": "ሰላሳ",
+        "explain": "\"ሰላሳ\" = Thirty.",
+        "explainFr": "« ሰላሳ » = Trente."
+      },
+      {
+        "id": "am-k4a7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"In, inside\" in Amharic?",
+        "questionFr": "Comment dit-on « Dans » en amharique ?",
+        "correctAnswer": "ውስጥ",
+        "options": [
+          "ወንበር",
+          "ውስጥ",
+          "ስር",
+          "ጠረጴዛ"
+        ],
+        "explain": "\"በቅርጫቱ ውስጥ\" = in the basket.",
+        "explainFr": "« በቅርጫቱ ውስጥ » = dans le panier."
+      },
+      {
+        "id": "am-k4a7-m14",
+        "type": "multiple-choice",
+        "question": "Ethiopia's flag is green, yellow and red, with a blue disc and a star. Which word is yellow?",
+        "questionFr": "Le drapeau de l'Éthiopie est vert, jaune et rouge, avec un disque bleu et une étoile. Quel mot veut dire jaune ?",
+        "correctAnswer": "ቢጫ",
+        "options": [
+          "ቢጫ",
+          "ቀይ",
+          "አረንጓዴ",
+          "ጥቁር"
+        ],
+        "explain": "\"ሰንደቅ ዓላማ\" = the flag: አረንጓዴ (green), ቢጫ (yellow), ቀይ (red), and a ሰማያዊ (blue) disc.",
+        "explainFr": "« ሰንደቅ ዓላማ » = le drapeau : አረንጓዴ (vert), ቢጫ (jaune), ቀይ (rouge) et un disque ሰማያዊ (bleu)."
+      },
+      {
+        "id": "am-k4a7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"ሱቅ\" mean?",
+        "questionFr": "Que veut dire « ሱቅ » ?",
+        "correctAnswer": "Shop",
+        "options": [
+          "Bread",
+          "Rice",
+          "Egg",
+          "Shop"
+        ],
+        "correctAnswerFr": "Boutique",
+        "optionsFr": [
+          "Pain",
+          "Riz",
+          "Œuf",
+          "Boutique"
+        ],
+        "explain": "\"ሱቅ\" = Shop.",
+        "explainFr": "« ሱቅ » = Boutique."
+      },
+      {
+        "id": "am-k4a7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pay (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Payez » en amharique ?",
+        "correctAnswer": "ይክፈሉ",
+        "options": [
+          "ይክፈሉ",
+          "ብር",
+          "ሃምሳ",
+          "አርባ"
+        ],
+        "explain": "\"ይክፈሉ\" = Pay (polite).",
+        "explainFr": "« ይክፈሉ » = Payez."
+      },
+      {
+        "id": "am-k4a7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yellow\" in Amharic?",
+        "questionFr": "Comment dit-on « Jaune » en amharique ?",
+        "correctAnswer": "ቢጫ",
+        "options": [
+          "ቢጫ",
+          "ጥቁር",
+          "ብርጭቆ",
+          "ነጭ"
+        ],
+        "explain": "\"ቢጫ\" = Yellow.",
+        "explainFr": "« ቢጫ » = Jaune."
+      },
+      {
+        "id": "am-k4a7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"ወንበር\" mean?",
+        "questionFr": "Que veut dire « ወንበር » ?",
+        "correctAnswer": "Chair, bench",
+        "options": [
+          "Table",
+          "In, inside",
+          "On",
+          "Chair, bench"
+        ],
+        "correctAnswerFr": "Chaise, banc",
+        "optionsFr": [
+          "Table",
+          "Dans",
+          "Sur",
+          "Chaise, banc"
+        ],
+        "explain": "\"ወንበር\" = Chair, bench.",
+        "explainFr": "« ወንበር » = Chaise, banc."
+      },
+      {
+        "id": "am-k4a7-q20",
+        "type": "multiple-choice",
+        "question": "Weyzero Almaz: \"ጎበዝ ነጋዴ ነዎት!\" What does she say?",
+        "questionFr": "Weyzero Almaz : « ጎበዝ ነጋዴ ነዎት ! » Que dit-elle ?",
+        "correctAnswer": "You are a good trader!",
+        "options": [
+          "You are a good trader!",
+          "You are late!",
+          "Go home!",
+          "Buy bread!"
+        ],
+        "correctAnswerFr": "Tu es un bon commerçant !",
+        "optionsFr": [
+          "Tu es un bon commerçant !",
+          "Tu es en retard !",
+          "Rentre !",
+          "Achète du pain !"
+        ],
+        "explain": "\"ነጋዴ\" = a trader, \"ጎበዝ\" = clever, good: your title for this stage!",
+        "explainFr": "« ነጋዴ » = un commerçant, « ጎበዝ » = doué : ton titre !",
+        "talk": {
+          "who": "ada",
+          "line": "በጣም ጥሩ! ጎበዝ ነጋዴ ነዎት!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "am-k4b-1",
+    "stageId": "amharic-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "እፈልጋለሁ: I want",
+    "titleFr": "እፈልጋለሁ : je veux",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k4b1-q1",
+        "type": "multiple-choice",
+        "question": "Meron asks a customer \"ምን ይፈልጋሉ?\" What does she ask?",
+        "questionFr": "Meron demande à un client « ምን ይፈልጋሉ ? » Que demande-t-elle ?",
+        "correctAnswer": "What do you want?",
+        "options": [
+          "What do you want?",
+          "Where do you live?",
+          "How old are you?",
+          "Who are you?"
+        ],
+        "correctAnswerFr": "Que voulez-vous ?",
+        "optionsFr": [
+          "Que voulez-vous ?",
+          "Où habitez-vous ?",
+          "Quel âge avez-vous ?",
+          "Qui êtes-vous ?"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "ምን ይፈልጋሉ?",
+          "reply": "ዳቦ እፈልጋለሁ!"
+        }
+      },
+      {
+        "id": "am-k4b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"እፈልጋለሁ\" mean?",
+        "questionFr": "Que veut dire « እፈልጋለሁ » ?",
+        "correctAnswer": "I want",
+        "options": [
+          "I don't want",
+          "I want",
+          "A lot, many",
+          "Add (more)"
+        ],
+        "correctAnswerFr": "Je veux",
+        "optionsFr": [
+          "Je ne veux pas",
+          "Je veux",
+          "Beaucoup",
+          "Ajoutez"
+        ],
+        "explain": "\"እፈልጋለሁ\" = I want.",
+        "explainFr": "« እፈልጋለሁ » = Je veux."
+      },
+      {
+        "id": "am-k4b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"አልፈልግም\" mean?",
+        "questionFr": "Que veut dire « አልፈልግም » ?",
+        "correctAnswer": "I don't want",
+        "options": [
+          "I want",
+          "Add (more)",
+          "A little",
+          "I don't want"
+        ],
+        "correctAnswerFr": "Je ne veux pas",
+        "optionsFr": [
+          "Je veux",
+          "Ajoutez",
+          "Un peu",
+          "Je ne veux pas"
+        ],
+        "explain": "\"አል-…-ም\" around a verb = not: እፈልጋለሁ (I want), አልፈልግም (I do not want).",
+        "explainFr": "« አል-…-ም » autour d'un verbe = ne … pas : እፈልጋለሁ (je veux), አልፈልግም (je ne veux pas)."
+      },
+      {
+        "id": "am-k4b1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"ምን ይፈልጋሉ?\" mean?",
+        "questionFr": "Que veut dire « ምን ይፈልጋሉ? » ?",
+        "correctAnswer": "What do you want? (polite)",
+        "options": [
+          "What do you want? (polite)",
+          "I want",
+          "Add (more)",
+          "I don't want"
+        ],
+        "correctAnswerFr": "Que voulez-vous ?",
+        "optionsFr": [
+          "Que voulez-vous ?",
+          "Je veux",
+          "Ajoutez",
+          "Je ne veux pas"
+        ],
+        "explain": "\"ምን\" = what, \"ይፈልጋሉ\" = you want (polite).",
+        "explainFr": "« ምን » = quoi, « ይፈልጋሉ » = vous voulez."
+      },
+      {
+        "id": "am-k4b1-q5",
+        "type": "multiple-choice",
+        "question": "Do what Dawit asks: \"ትንሽ ስኳር እፈልጋለሁ።\"",
+        "questionFr": "Fais ce que demande Dawit : « ትንሽ ስኳር እፈልጋለሁ። »",
+        "correctAnswer": "Give the sugar",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le sucre",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"ትንሽ\" = a little.",
+        "explainFr": "« ትንሽ » = un peu.",
+        "act": {
+          "scene": "shop",
+          "line": "ትንሽ ስኳር እፈልጋለሁ።",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "am-k4b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ይጨምሩ\" mean?",
+        "questionFr": "Que veut dire « ይጨምሩ » ?",
+        "correctAnswer": "Add (more)",
+        "options": [
+          "Add (more)",
+          "What do you want? (polite)",
+          "I want",
+          "A lot, many"
+        ],
+        "correctAnswerFr": "Ajoutez",
+        "optionsFr": [
+          "Ajoutez",
+          "Que voulez-vous ?",
+          "Je veux",
+          "Beaucoup"
+        ],
+        "explain": "\"ይጨምሩ\" = Add (more).",
+        "explainFr": "« ይጨምሩ » = Ajoutez."
+      },
+      {
+        "id": "am-k4b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ትንሽ\" mean?",
+        "questionFr": "Que veut dire « ትንሽ » ?",
+        "correctAnswer": "A little",
+        "options": [
+          "I don't want",
+          "Add (more)",
+          "A little",
+          "I want"
+        ],
+        "correctAnswerFr": "Un peu",
+        "optionsFr": [
+          "Je ne veux pas",
+          "Ajoutez",
+          "Un peu",
+          "Je veux"
+        ],
+        "explain": "\"ትንሽ\" = A little.",
+        "explainFr": "« ትንሽ » = Un peu."
+      },
+      {
+        "id": "am-k4b1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ብዙ\" mean?",
+        "questionFr": "Que veut dire « ብዙ » ?",
+        "correctAnswer": "A lot, many",
+        "options": [
+          "I want",
+          "Add (more)",
+          "A little",
+          "A lot, many"
+        ],
+        "correctAnswerFr": "Beaucoup",
+        "optionsFr": [
+          "Je veux",
+          "Ajoutez",
+          "Un peu",
+          "Beaucoup"
+        ],
+        "explain": "\"ብዙ\" = A lot, many.",
+        "explainFr": "« ብዙ » = Beaucoup."
+      },
+      {
+        "id": "am-k4b1-q9",
+        "type": "multiple-choice",
+        "question": "You are offered very hot ቃሪያ, but you do not want it. What do you say?",
+        "questionFr": "On te propose du ቃሪያ très fort, mais tu n'en veux pas. Que dis-tu ?",
+        "correctAnswer": "አይ፣ አመሰግናለሁ",
+        "options": [
+          "አይ፣ አመሰግናለሁ",
+          "አዎ፣ እፈልጋለሁ",
+          "ይጨምሩ",
+          "ይቅርታ"
+        ],
+        "explain": "\"አይ\" = no; add \"አመሰግናለሁ\" to be kind.",
+        "explainFr": "« አይ » = non ; ajoute « አመሰግናለሁ » pour être gentil."
+      },
+      {
+        "id": "am-k4b1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Add (more)\" in Amharic?",
+        "questionFr": "Comment dit-on « Ajoutez » en amharique ?",
+        "correctAnswer": "ይጨምሩ",
+        "options": [
+          "አልፈልግም",
+          "ይጨምሩ",
+          "እፈልጋለሁ",
+          "ምን ይፈልጋሉ?"
+        ],
+        "explain": "\"ይጨምሩ\" = Add (more).",
+        "explainFr": "« ይጨምሩ » = Ajoutez."
+      },
+      {
+        "id": "am-k4b1-q11",
+        "type": "type-answer",
+        "question": "Type \"I want\" in Amharic",
+        "questionFr": "Écris « Je veux » en amharique",
+        "correctAnswer": "እፈልጋለሁ",
+        "explain": "\"እፈልጋለሁ\" = I want.",
+        "explainFr": "« እፈልጋለሁ » = Je veux."
+      },
+      {
+        "id": "am-k4b1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't want\" in Amharic?",
+        "questionFr": "Comment dit-on « Je ne veux pas » en amharique ?",
+        "correctAnswer": "አልፈልግም",
+        "options": [
+          "እፈልጋለሁ",
+          "ብዙ",
+          "ይጨምሩ",
+          "አልፈልግም"
+        ],
+        "explain": "\"አል-…-ም\" around a verb = not: እፈልጋለሁ (I want), አልፈልግም (I do not want).",
+        "explainFr": "« አል-…-ም » autour d'un verbe = ne … pas : እፈልጋለሁ (je veux), አልፈልግም (je ne veux pas)."
+      },
+      {
+        "id": "am-k4b1-q13",
+        "type": "multiple-choice",
+        "question": "Do what Gash Tesfaye asks: \"ብዙ እንቁላል እፈልጋለሁ!\"",
+        "questionFr": "Fais ce que demande Gash Tesfaye : « ብዙ እንቁላል እፈልጋለሁ! »",
+        "correctAnswer": "Give the eggs",
+        "options": [
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil",
+          "Give the rice"
+        ],
+        "correctAnswerFr": "Donne les œufs",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le riz"
+        ],
+        "explain": "\"ብዙ\" = a lot.",
+        "explainFr": "« ብዙ » = beaucoup.",
+        "act": {
+          "scene": "shop",
+          "line": "ብዙ እንቁላል እፈልጋለሁ!",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "am-k4b1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"A little\" in Amharic?",
+        "questionFr": "Comment dit-on « Un peu » en amharique ?",
+        "correctAnswer": "ትንሽ",
+        "options": [
+          "ትንሽ",
+          "ምን ይፈልጋሉ?",
+          "እፈልጋለሁ",
+          "ብዙ"
+        ],
+        "explain": "\"ትንሽ\" = A little.",
+        "explainFr": "« ትንሽ » = Un peu."
+      },
+      {
+        "id": "am-k4b1-q15",
+        "type": "type-answer",
+        "question": "Type \"What do you want? (polite)\" in Amharic",
+        "questionFr": "Écris « Que voulez-vous ? » en amharique",
+        "correctAnswer": "ምን ይፈልጋሉ",
+        "explain": "\"ምን\" = what, \"ይፈልጋሉ\" = you want (polite).",
+        "explainFr": "« ምን » = quoi, « ይፈልጋሉ » = vous voulez."
+      },
+      {
+        "id": "am-k4b1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"What do you want? (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Que voulez-vous ? » en amharique ?",
+        "correctAnswer": "ምን ይፈልጋሉ?",
+        "options": [
+          "አልፈልግም",
+          "ትንሽ",
+          "ይጨምሩ",
+          "ምን ይፈልጋሉ?"
+        ],
+        "explain": "\"ምን\" = what, \"ይፈልጋሉ\" = you want (polite).",
+        "explainFr": "« ምን » = quoi, « ይፈልጋሉ » = vous voulez."
+      },
+      {
+        "id": "am-k4b1-q17",
+        "type": "type-answer",
+        "question": "Say you want rice.",
+        "questionFr": "Dis que tu veux du riz.",
+        "correctAnswer": "ሩዝ እፈልጋለሁ"
+      },
+      {
+        "id": "am-k4b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"A lot, many\" in Amharic?",
+        "questionFr": "Comment dit-on « Beaucoup » en amharique ?",
+        "correctAnswer": "ብዙ",
+        "options": [
+          "ብዙ",
+          "እፈልጋለሁ",
+          "ትንሽ",
+          "አልፈልግም"
+        ],
+        "explain": "\"ብዙ\" = A lot, many.",
+        "explainFr": "« ብዙ » = Beaucoup."
+      },
+      {
+        "id": "am-k4b1-q19",
+        "type": "type-answer",
+        "question": "Type \"I don't want\" in Amharic",
+        "questionFr": "Écris « Je ne veux pas » en amharique",
+        "correctAnswer": "አልፈልግም",
+        "explain": "\"አል-…-ም\" around a verb = not: እፈልጋለሁ (I want), አልፈልግም (I do not want).",
+        "explainFr": "« አል-…-ም » autour d'un verbe = ne … pas : እፈልጋለሁ (je veux), አልፈልግም (je ne veux pas)."
+      },
+      {
+        "id": "am-k4b1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"I want\" in Amharic?",
+        "questionFr": "Comment dit-on « Je veux » en amharique ?",
+        "correctAnswer": "እፈልጋለሁ",
+        "options": [
+          "ብዙ",
+          "እፈልጋለሁ",
+          "አልፈልግም",
+          "ትንሽ"
+        ],
+        "explain": "\"እፈልጋለሁ\" = I want.",
+        "explainFr": "« እፈልጋለሁ » = Je veux."
+      }
+    ]
+  },
+  {
+    "id": "am-k4b-2",
+    "stageId": "amharic-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "ገንዘብ አለኝ: having, buying, selling",
+    "titleFr": "ገንዘብ አለኝ : avoir, acheter, vendre",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k4b2-q1",
+        "type": "multiple-choice",
+        "question": "Dawit wants bread but says \"ገንዘብ የለኝም።\" What is his problem?",
+        "questionFr": "Dawit veut du pain mais dit « ገንዘብ የለኝም። » Quel est son problème ?",
+        "correctAnswer": "He has no money",
+        "options": [
+          "He has no money",
+          "He is not hungry",
+          "He is lost",
+          "He is tired"
+        ],
+        "correctAnswerFr": "Il n'a pas d'argent",
+        "optionsFr": [
+          "Il n'a pas d'argent",
+          "Il n'a pas faim",
+          "Il est perdu",
+          "Il est fatigué"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "ገንዘብ የለኝም…"
+        }
+      },
+      {
+        "id": "am-k4b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"ገንዘብ አለኝ\" mean?",
+        "questionFr": "Que veut dire « ገንዘብ አለኝ » ?",
+        "correctAnswer": "I have money",
+        "options": [
+          "He sells",
+          "He buys",
+          "Trader, merchant",
+          "I have money"
+        ],
+        "correctAnswerFr": "J'ai de l'argent",
+        "optionsFr": [
+          "Il vend",
+          "Il achète",
+          "Commerçant",
+          "J'ai de l'argent"
+        ],
+        "explain": "\"አለኝ\" = I have (word for word: there is to me).",
+        "explainFr": "« አለኝ » = j'ai (mot à mot : il y a à moi)."
+      },
+      {
+        "id": "am-k4b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ገንዘብ የለኝም\" mean?",
+        "questionFr": "Que veut dire « ገንዘብ የለኝም » ?",
+        "correctAnswer": "I don't have money",
+        "options": [
+          "I don't have money",
+          "Buy, he bought",
+          "He sells",
+          "He buys"
+        ],
+        "correctAnswerFr": "Je n'ai pas d'argent",
+        "optionsFr": [
+          "Je n'ai pas d'argent",
+          "Acheter, il a acheté",
+          "Il vend",
+          "Il achète"
+        ],
+        "explain": "\"የለኝም\" = I do not have.",
+        "explainFr": "« የለኝም » = je n'ai pas."
+      },
+      {
+        "id": "am-k4b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"ገዛ\" mean?",
+        "questionFr": "Que veut dire « ገዛ » ?",
+        "correctAnswer": "Buy, he bought",
+        "options": [
+          "I don't have money",
+          "He sells",
+          "He buys",
+          "Buy, he bought"
+        ],
+        "correctAnswerFr": "Acheter, il a acheté",
+        "optionsFr": [
+          "Je n'ai pas d'argent",
+          "Il vend",
+          "Il achète",
+          "Acheter, il a acheté"
+        ],
+        "explain": "\"ገዛ\" = Buy, he bought.",
+        "explainFr": "« ገዛ » = Acheter, il a acheté."
+      },
+      {
+        "id": "am-k4b2-q5",
+        "type": "multiple-choice",
+        "question": "Which word means \"he sells\"?",
+        "questionFr": "Quel mot veut dire « il vend » ?",
+        "correctAnswer": "ይሸጣል",
+        "options": [
+          "ይሸጣል",
+          "ይገዛል",
+          "ይክፈሉ",
+          "ያስቀምጡ"
+        ]
+      },
+      {
+        "id": "am-k4b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ነጋዴ\" mean?",
+        "questionFr": "Que veut dire « ነጋዴ » ?",
+        "correctAnswer": "Trader, merchant",
+        "options": [
+          "I have money",
+          "He buys",
+          "Trader, merchant",
+          "Buy, he bought"
+        ],
+        "correctAnswerFr": "Commerçant",
+        "optionsFr": [
+          "J'ai de l'argent",
+          "Il achète",
+          "Commerçant",
+          "Acheter, il a acheté"
+        ],
+        "explain": "\"ነጋዴ\" = Trader, merchant.",
+        "explainFr": "« ነጋዴ » = Commerçant."
+      },
+      {
+        "id": "am-k4b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ይሸጣል\" mean?",
+        "questionFr": "Que veut dire « ይሸጣል » ?",
+        "correctAnswer": "He sells",
+        "options": [
+          "He sells",
+          "He buys",
+          "I have money",
+          "Buy, he bought"
+        ],
+        "correctAnswerFr": "Il vend",
+        "optionsFr": [
+          "Il vend",
+          "Il achète",
+          "J'ai de l'argent",
+          "Acheter, il a acheté"
+        ],
+        "explain": "\"ይሸጣል\" = He sells.",
+        "explainFr": "« ይሸጣል » = Il vend."
+      },
+      {
+        "id": "am-k4b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ይገዛል\" mean?",
+        "questionFr": "Que veut dire « ይገዛል » ?",
+        "correctAnswer": "He buys",
+        "options": [
+          "He buys",
+          "I have money",
+          "He sells",
+          "I don't have money"
+        ],
+        "correctAnswerFr": "Il achète",
+        "optionsFr": [
+          "Il achète",
+          "J'ai de l'argent",
+          "Il vend",
+          "Je n'ai pas d'argent"
+        ],
+        "explain": "\"ይገዛል\" = He buys.",
+        "explainFr": "« ይገዛል » = Il achète."
+      },
+      {
+        "id": "am-k4b2-q9",
+        "type": "multiple-choice",
+        "question": "\"ወይዘሮ አልማዝ ዳቦ ይሸጣሉ።\" What does she do?",
+        "questionFr": "« ወይዘሮ አልማዝ ዳቦ ይሸጣሉ። » Que fait-elle ?",
+        "correctAnswer": "She sells bread",
+        "options": [
+          "She sells bread",
+          "She buys bread",
+          "She eats bread",
+          "She bakes bread"
+        ],
+        "correctAnswerFr": "Elle vend du pain",
+        "optionsFr": [
+          "Elle vend du pain",
+          "Elle achète du pain",
+          "Elle mange du pain",
+          "Elle fait du pain"
+        ],
+        "explain": "\"ይሸጣሉ\" = she sells, the polite form for an older woman (\"ይሸጣል\" for a man).",
+        "explainFr": "« ይሸጣሉ » = elle vend, forme polie pour une femme plus âgée."
+      },
+      {
+        "id": "am-k4b2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"He sells\" in Amharic?",
+        "questionFr": "Comment dit-on « Il vend » en amharique ?",
+        "correctAnswer": "ይሸጣል",
+        "options": [
+          "ይገዛል",
+          "ገንዘብ አለኝ",
+          "ገንዘብ የለኝም",
+          "ይሸጣል"
+        ],
+        "explain": "\"ይሸጣል\" = He sells.",
+        "explainFr": "« ይሸጣል » = Il vend."
+      },
+      {
+        "id": "am-k4b2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Trader, merchant\" in Amharic?",
+        "questionFr": "Comment dit-on « Commerçant » en amharique ?",
+        "correctAnswer": "ነጋዴ",
+        "options": [
+          "ገንዘብ የለኝም",
+          "ገንዘብ አለኝ",
+          "ይገዛል",
+          "ነጋዴ"
+        ],
+        "explain": "\"ነጋዴ\" = Trader, merchant.",
+        "explainFr": "« ነጋዴ » = Commerçant."
+      },
+      {
+        "id": "am-k4b2-q12",
+        "type": "type-answer",
+        "question": "Type \"I don't have money\" in Amharic",
+        "questionFr": "Écris « Je n'ai pas d'argent » en amharique",
+        "correctAnswer": "ገንዘብ የለኝም",
+        "explain": "\"የለኝም\" = I do not have.",
+        "explainFr": "« የለኝም » = je n'ai pas."
+      },
+      {
+        "id": "am-k4b2-q13",
+        "type": "multiple-choice",
+        "question": "Meron brought things for the shop and says: \"ገንዘብ አለዎት? ሃያ ብር።\" Pay in 10-birr notes.",
+        "questionFr": "Meron a livré la boutique et dit : « ገንዘብ አለዎት? ሃያ ብር። » Paie en billets de 10 birr.",
+        "correctAnswer": "20",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "\"ገንዘብ አለዎት?\" = do you have money? Twenty birr.",
+        "explainFr": "« ገንዘብ አለዎት ? » = vous avez de l'argent ? Vingt birr.",
+        "act": {
+          "scene": "shop",
+          "line": "ገንዘብ አለዎት? ሃያ ብር።",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "am-k4b2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"He buys\" in Amharic?",
+        "questionFr": "Comment dit-on « Il achète » en amharique ?",
+        "correctAnswer": "ይገዛል",
+        "options": [
+          "ገንዘብ የለኝም",
+          "ገዛ",
+          "ገንዘብ አለኝ",
+          "ይገዛል"
+        ],
+        "explain": "\"ይገዛል\" = He buys.",
+        "explainFr": "« ይገዛል » = Il achète."
+      },
+      {
+        "id": "am-k4b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have money\" in Amharic?",
+        "questionFr": "Comment dit-on « J'ai de l'argent » en amharique ?",
+        "correctAnswer": "ገንዘብ አለኝ",
+        "options": [
+          "ገንዘብ አለኝ",
+          "ይሸጣል",
+          "ገዛ",
+          "ነጋዴ"
+        ],
+        "explain": "\"አለኝ\" = I have (word for word: there is to me).",
+        "explainFr": "« አለኝ » = j'ai (mot à mot : il y a à moi)."
+      },
+      {
+        "id": "am-k4b2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't have money\" in Amharic?",
+        "questionFr": "Comment dit-on « Je n'ai pas d'argent » en amharique ?",
+        "correctAnswer": "ገንዘብ የለኝም",
+        "options": [
+          "ገዛ",
+          "ይሸጣል",
+          "ነጋዴ",
+          "ገንዘብ የለኝም"
+        ],
+        "explain": "\"የለኝም\" = I do not have.",
+        "explainFr": "« የለኝም » = je n'ai pas."
+      },
+      {
+        "id": "am-k4b2-q17",
+        "type": "type-answer",
+        "question": "Say you have money.",
+        "questionFr": "Dis que tu as de l'argent.",
+        "correctAnswer": "ገንዘብ አለኝ"
+      },
+      {
+        "id": "am-k4b2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Buy, he bought\" in Amharic?",
+        "questionFr": "Comment dit-on « Acheter, il a acheté » en amharique ?",
+        "correctAnswer": "ገዛ",
+        "options": [
+          "ገዛ",
+          "ይሸጣል",
+          "ይገዛል",
+          "ገንዘብ የለኝም"
+        ],
+        "explain": "\"ገዛ\" = Buy, he bought.",
+        "explainFr": "« ገዛ » = Acheter, il a acheté."
+      },
+      {
+        "id": "am-k4b2-q19",
+        "type": "type-answer",
+        "question": "Type \"Buy, he bought\" in Amharic",
+        "questionFr": "Écris « Acheter, il a acheté » en amharique",
+        "correctAnswer": "ገዛ",
+        "explain": "\"ገዛ\" = Buy, he bought.",
+        "explainFr": "« ገዛ » = Acheter, il a acheté."
+      },
+      {
+        "id": "am-k4b2-q20",
+        "type": "type-answer",
+        "question": "Type \"I have money\" in Amharic",
+        "questionFr": "Écris « J'ai de l'argent » en amharique",
+        "correctAnswer": "ገንዘብ አለኝ",
+        "explain": "\"አለኝ\" = I have (word for word: there is to me).",
+        "explainFr": "« አለኝ » = j'ai (mot à mot : il y a à moi)."
+      }
+    ]
+  },
+  {
+    "id": "am-k4b-3",
+    "stageId": "amharic-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "አለ, አለቀ: there is, sold out",
+    "titleFr": "አለ, አለቀ : il y en a, épuisé",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k4b3-q1",
+        "type": "multiple-choice",
+        "question": "Gash Tesfaye asks \"እንቁላል አለ?\" There are eggs. What do you answer?",
+        "questionFr": "Gash Tesfaye demande « እንቁላል አለ ? » Il y a des œufs. Que réponds-tu ?",
+        "correctAnswer": "አዎ፣ አለ",
+        "options": [
+          "አዎ፣ አለ",
+          "አይ፣ የለም",
+          "አለቀ",
+          "አይ፣ አመሰግናለሁ"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "እንቁላል አለ?"
+        }
+      },
+      {
+        "id": "am-k4b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"አለ\" mean?",
+        "questionFr": "Que veut dire « አለ » ?",
+        "correctAnswer": "There is (some)",
+        "options": [
+          "There is (some)",
+          "There is none, no",
+          "Come tomorrow",
+          "It is finished, sold out"
+        ],
+        "correctAnswerFr": "Il y en a",
+        "optionsFr": [
+          "Il y en a",
+          "Il n'y en a pas, non",
+          "Venez demain",
+          "C'est fini, épuisé"
+        ],
+        "explain": "\"አለ\" = There is (some).",
+        "explainFr": "« አለ » = Il y en a."
+      },
+      {
+        "id": "am-k4b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"የለም\" mean?",
+        "questionFr": "Que veut dire « የለም » ?",
+        "correctAnswer": "There is none, no",
+        "options": [
+          "Tomorrow",
+          "Come tomorrow",
+          "There is none, no",
+          "It is finished, sold out"
+        ],
+        "correctAnswerFr": "Il n'y en a pas, non",
+        "optionsFr": [
+          "Demain",
+          "Venez demain",
+          "Il n'y en a pas, non",
+          "C'est fini, épuisé"
+        ],
+        "explain": "\"የለም\" = There is none, no.",
+        "explainFr": "« የለም » = Il n'y en a pas, non."
+      },
+      {
+        "id": "am-k4b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"አለቀ\" mean?",
+        "questionFr": "Que veut dire « አለቀ » ?",
+        "correctAnswer": "It is finished, sold out",
+        "options": [
+          "Come tomorrow",
+          "Tomorrow",
+          "It is finished, sold out",
+          "There is none, no"
+        ],
+        "correctAnswerFr": "C'est fini, épuisé",
+        "optionsFr": [
+          "Venez demain",
+          "Demain",
+          "C'est fini, épuisé",
+          "Il n'y en a pas, non"
+        ],
+        "explain": "\"አለቀ\" = It is finished, sold out.",
+        "explainFr": "« አለቀ » = C'est fini, épuisé."
+      },
+      {
+        "id": "am-k4b3-q5",
+        "type": "multiple-choice",
+        "question": "All the bread is sold. What does Meron say?",
+        "questionFr": "Tout le pain est vendu. Que dit Meron ?",
+        "correctAnswer": "ዳቦ አለቀ",
+        "options": [
+          "ዳቦ አለቀ",
+          "ዳቦ አለ",
+          "ዳቦ እፈልጋለሁ",
+          "ዳቦ ይገዛል"
+        ]
+      },
+      {
+        "id": "am-k4b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ነገ ይምጡ\" mean?",
+        "questionFr": "Que veut dire « ነገ ይምጡ » ?",
+        "correctAnswer": "Come tomorrow",
+        "options": [
+          "Come tomorrow",
+          "It is finished, sold out",
+          "There is none, no",
+          "There is (some)"
+        ],
+        "correctAnswerFr": "Venez demain",
+        "optionsFr": [
+          "Venez demain",
+          "C'est fini, épuisé",
+          "Il n'y en a pas, non",
+          "Il y en a"
+        ],
+        "explain": "\"ነገ ይምጡ\" = Come tomorrow.",
+        "explainFr": "« ነገ ይምጡ » = Venez demain."
+      },
+      {
+        "id": "am-k4b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ነገ\" mean?",
+        "questionFr": "Que veut dire « ነገ » ?",
+        "correctAnswer": "Tomorrow",
+        "options": [
+          "Come tomorrow",
+          "Tomorrow",
+          "It is finished, sold out",
+          "Today"
+        ],
+        "correctAnswerFr": "Demain",
+        "optionsFr": [
+          "Venez demain",
+          "Demain",
+          "C'est fini, épuisé",
+          "Aujourd'hui"
+        ],
+        "explain": "\"ነገ\" = Tomorrow.",
+        "explainFr": "« ነገ » = Demain."
+      },
+      {
+        "id": "am-k4b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ዛሬ\" mean?",
+        "questionFr": "Que veut dire « ዛሬ » ?",
+        "correctAnswer": "Today",
+        "options": [
+          "Tomorrow",
+          "Come tomorrow",
+          "It is finished, sold out",
+          "Today"
+        ],
+        "correctAnswerFr": "Aujourd'hui",
+        "optionsFr": [
+          "Demain",
+          "Venez demain",
+          "C'est fini, épuisé",
+          "Aujourd'hui"
+        ],
+        "explain": "\"ዛሬ\" = Today.",
+        "explainFr": "« ዛሬ » = Aujourd'hui."
+      },
+      {
+        "id": "am-k4b3-q9",
+        "type": "multiple-choice",
+        "question": "\"ሩዝ የለም። ነገ ይምጡ።\" What should the customer do?",
+        "questionFr": "« ሩዝ የለም። ነገ ይምጡ። » Que doit faire le client ?",
+        "correctAnswer": "Come back tomorrow",
+        "options": [
+          "Come back tomorrow",
+          "Pay now",
+          "Take the rice",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Revenir demain",
+        "optionsFr": [
+          "Revenir demain",
+          "Payer maintenant",
+          "Prendre le riz",
+          "S'asseoir"
+        ]
+      },
+      {
+        "id": "am-k4b3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is finished, sold out\" in Amharic?",
+        "questionFr": "Comment dit-on « C'est fini, épuisé » en amharique ?",
+        "correctAnswer": "አለቀ",
+        "options": [
+          "አለቀ",
+          "ነገ",
+          "የለም",
+          "ዛሬ"
+        ],
+        "explain": "\"አለቀ\" = It is finished, sold out.",
+        "explainFr": "« አለቀ » = C'est fini, épuisé."
+      },
+      {
+        "id": "am-k4b3-q11",
+        "type": "type-answer",
+        "question": "Type \"There is none, no\" in Amharic",
+        "questionFr": "Écris « Il n'y en a pas, non » en amharique",
+        "correctAnswer": "የለም",
+        "explain": "\"የለም\" = There is none, no.",
+        "explainFr": "« የለም » = Il n'y en a pas, non."
+      },
+      {
+        "id": "am-k4b3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Today\" in Amharic?",
+        "questionFr": "Comment dit-on « Aujourd'hui » en amharique ?",
+        "correctAnswer": "ዛሬ",
+        "options": [
+          "ነገ",
+          "ዛሬ",
+          "የለም",
+          "ነገ ይምጡ"
+        ],
+        "explain": "\"ዛሬ\" = Today.",
+        "explainFr": "« ዛሬ » = Aujourd'hui."
+      },
+      {
+        "id": "am-k4b3-q13",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ሳሙና አለ? አንድ ይስጡኝ።\"",
+        "questionFr": "Fais ce que demande Meron : « ሳሙና አለ? አንድ ይስጡኝ። »",
+        "correctAnswer": "Give the soap",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le savon",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "There is soap: give her one (\"አንድ\" = one).",
+        "explainFr": "Il y a du savon : donne-lui en un (« አንድ » = un).",
+        "act": {
+          "scene": "shop",
+          "line": "ሳሙና አለ? አንድ ይስጡኝ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k4b3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"There is none, no\" in Amharic?",
+        "questionFr": "Comment dit-on « Il n'y en a pas, non » en amharique ?",
+        "correctAnswer": "የለም",
+        "options": [
+          "ዛሬ",
+          "የለም",
+          "አለቀ",
+          "ነገ ይምጡ"
+        ],
+        "explain": "\"የለም\" = There is none, no.",
+        "explainFr": "« የለም » = Il n'y en a pas, non."
+      },
+      {
+        "id": "am-k4b3-q15",
+        "type": "type-answer",
+        "question": "Type \"It is finished, sold out\" in Amharic",
+        "questionFr": "Écris « C'est fini, épuisé » en amharique",
+        "correctAnswer": "አለቀ",
+        "explain": "\"አለቀ\" = It is finished, sold out.",
+        "explainFr": "« አለቀ » = C'est fini, épuisé."
+      },
+      {
+        "id": "am-k4b3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tomorrow\" in Amharic?",
+        "questionFr": "Comment dit-on « Demain » en amharique ?",
+        "correctAnswer": "ነገ",
+        "options": [
+          "ነገ ይምጡ",
+          "ነገ",
+          "የለም",
+          "አለቀ"
+        ],
+        "explain": "\"ነገ\" = Tomorrow.",
+        "explainFr": "« ነገ » = Demain."
+      },
+      {
+        "id": "am-k4b3-q17",
+        "type": "type-answer",
+        "question": "Say \"it is sold out\".",
+        "questionFr": "Dis « c'est épuisé ».",
+        "correctAnswer": "አለቀ"
+      },
+      {
+        "id": "am-k4b3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"There is (some)\" in Amharic?",
+        "questionFr": "Comment dit-on « Il y en a » en amharique ?",
+        "correctAnswer": "አለ",
+        "options": [
+          "ነገ ይምጡ",
+          "አለ",
+          "አለቀ",
+          "የለም"
+        ],
+        "explain": "\"አለ\" = There is (some).",
+        "explainFr": "« አለ » = Il y en a."
+      },
+      {
+        "id": "am-k4b3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come tomorrow\" in Amharic?",
+        "questionFr": "Comment dit-on « Venez demain » en amharique ?",
+        "correctAnswer": "ነገ ይምጡ",
+        "options": [
+          "ነገ ይምጡ",
+          "አለ",
+          "የለም",
+          "ዛሬ"
+        ],
+        "explain": "\"ነገ ይምጡ\" = Come tomorrow.",
+        "explainFr": "« ነገ ይምጡ » = Venez demain."
+      },
+      {
+        "id": "am-k4b3-q20",
+        "type": "type-answer",
+        "question": "Type \"There is (some)\" in Amharic",
+        "questionFr": "Écris « Il y en a » en amharique",
+        "correctAnswer": "አለ",
+        "explain": "\"አለ\" = There is (some).",
+        "explainFr": "« አለ » = Il y en a."
+      }
+    ]
+  },
+  {
+    "id": "am-k4b-4",
+    "stageId": "amharic-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "የእኔ, የእርስዎ: mine and yours",
+    "titleFr": "የእኔ, የእርስዎ : à moi et à vous",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k4b4-q1",
+        "type": "multiple-choice",
+        "question": "A bag is left in the shop. Meron asks \"ይህ የማን ነው?\" What does she ask?",
+        "questionFr": "Un sac est oublié à la boutique. Meron demande « ይህ የማን ነው ? » Que demande-t-elle ?",
+        "correctAnswer": "Whose is this?",
+        "options": [
+          "Whose is this?",
+          "What is this?",
+          "How much is this?",
+          "Where is this?"
+        ],
+        "correctAnswerFr": "À qui est-ce ?",
+        "optionsFr": [
+          "À qui est-ce ?",
+          "Qu'est-ce que c'est ?",
+          "Combien ça coûte ?",
+          "Où est-ce ?"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "ይህ የማን ነው?",
+          "reply": "ቦርሳዬ ነው!"
+        }
+      },
+      {
+        "id": "am-k4b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"የእኔ\" mean?",
+        "questionFr": "Que veut dire « የእኔ » ?",
+        "correctAnswer": "Mine",
+        "options": [
+          "My bag",
+          "Mine",
+          "Whose is this?",
+          "Yours (polite)"
+        ],
+        "correctAnswerFr": "À moi",
+        "optionsFr": [
+          "Mon sac",
+          "À moi",
+          "C'est à qui ?",
+          "À vous"
+        ],
+        "explain": "\"የ-\" = of: የእኔ = of me, mine; የእርስዎ = yours (polite).",
+        "explainFr": "« የ- » = de : የእኔ = de moi, à moi ; የእርስዎ = à vous."
+      },
+      {
+        "id": "am-k4b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"የእርስዎ\" mean?",
+        "questionFr": "Que veut dire « የእርስዎ » ?",
+        "correctAnswer": "Yours (polite)",
+        "options": [
+          "My bag",
+          "This",
+          "Yours (polite)",
+          "Mine"
+        ],
+        "correctAnswerFr": "À vous",
+        "optionsFr": [
+          "Mon sac",
+          "Ceci",
+          "À vous",
+          "À moi"
+        ],
+        "explain": "\"የእርስዎ\" = Yours (polite).",
+        "explainFr": "« የእርስዎ » = À vous."
+      },
+      {
+        "id": "am-k4b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"ይህ የማን ነው?\" mean?",
+        "questionFr": "Que veut dire « ይህ የማን ነው? » ?",
+        "correctAnswer": "Whose is this?",
+        "options": [
+          "Whose is this?",
+          "My bag",
+          "Yours (polite)",
+          "Mine"
+        ],
+        "correctAnswerFr": "C'est à qui ?",
+        "optionsFr": [
+          "C'est à qui ?",
+          "Mon sac",
+          "À vous",
+          "À moi"
+        ],
+        "explain": "\"ይህ\" = this, \"የማን\" = whose, \"ነው\" = is.",
+        "explainFr": "« ይህ » = ceci, « የማን » = à qui, « ነው » = est."
+      },
+      {
+        "id": "am-k4b4-q5",
+        "type": "multiple-choice",
+        "question": "The bag is yours. What do you say?",
+        "questionFr": "Le sac est à toi. Que dis-tu ?",
+        "correctAnswer": "ቦርሳዬ ነው",
+        "options": [
+          "ቦርሳዬ ነው",
+          "የእርስዎ ነው",
+          "አለቀ",
+          "አይ፣ አመሰግናለሁ"
+        ]
+      },
+      {
+        "id": "am-k4b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ይህ\" mean?",
+        "questionFr": "Que veut dire « ይህ » ?",
+        "correctAnswer": "This",
+        "options": [
+          "This",
+          "Mine",
+          "My bag",
+          "It is my bag"
+        ],
+        "correctAnswerFr": "Ceci",
+        "optionsFr": [
+          "Ceci",
+          "À moi",
+          "Mon sac",
+          "C'est mon sac"
+        ],
+        "explain": "\"ይህ\" = This.",
+        "explainFr": "« ይህ » = Ceci."
+      },
+      {
+        "id": "am-k4b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ቦርሳዬ\" mean?",
+        "questionFr": "Que veut dire « ቦርሳዬ » ?",
+        "correctAnswer": "My bag",
+        "options": [
+          "Whose is this?",
+          "This",
+          "My bag",
+          "It is my bag"
+        ],
+        "correctAnswerFr": "Mon sac",
+        "optionsFr": [
+          "C'est à qui ?",
+          "Ceci",
+          "Mon sac",
+          "C'est mon sac"
+        ],
+        "explain": "\"-ዬ\" at the end = my: ቦርሳ (bag), ቦርሳዬ (my bag).",
+        "explainFr": "« -ዬ » à la fin = mon : ቦርሳ (sac), ቦርሳዬ (mon sac)."
+      },
+      {
+        "id": "am-k4b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ቦርሳዬ ነው\" mean?",
+        "questionFr": "Que veut dire « ቦርሳዬ ነው » ?",
+        "correctAnswer": "It is my bag",
+        "options": [
+          "This",
+          "It is my bag",
+          "My bag",
+          "Yours (polite)"
+        ],
+        "correctAnswerFr": "C'est mon sac",
+        "optionsFr": [
+          "Ceci",
+          "C'est mon sac",
+          "Mon sac",
+          "À vous"
+        ],
+        "explain": "\"ቦርሳዬ ነው\" = It is my bag.",
+        "explainFr": "« ቦርሳዬ ነው » = C'est mon sac."
+      },
+      {
+        "id": "am-k4b4-q9",
+        "type": "multiple-choice",
+        "question": "Do what Dawit asks: \"ቀይ ብርጭቆ የእኔ ነው። ይስጡኝ።\"",
+        "questionFr": "Fais ce que demande Dawit : « ቀይ ብርጭቆ የእኔ ነው። ይስጡኝ። »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"የእኔ ነው\" = it is mine: the red glass.",
+        "explainFr": "« የእኔ ነው » = c'est à moi : le verre rouge.",
+        "act": {
+          "scene": "shop",
+          "line": "ቀይ ብርጭቆ የእኔ ነው። ይስጡኝ።",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "am-k4b4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mine\" in Amharic?",
+        "questionFr": "Comment dit-on « À moi » en amharique ?",
+        "correctAnswer": "የእኔ",
+        "options": [
+          "የእኔ",
+          "ቦርሳዬ ነው",
+          "ይህ",
+          "ቦርሳዬ"
+        ],
+        "explain": "\"የ-\" = of: የእኔ = of me, mine; የእርስዎ = yours (polite).",
+        "explainFr": "« የ- » = de : የእኔ = de moi, à moi ; የእርስዎ = à vous."
+      },
+      {
+        "id": "am-k4b4-q11",
+        "type": "type-answer",
+        "question": "Type \"Whose is this?\" in Amharic",
+        "questionFr": "Écris « C'est à qui ? » en amharique",
+        "correctAnswer": "ይህ የማን ነው",
+        "explain": "\"ይህ\" = this, \"የማን\" = whose, \"ነው\" = is.",
+        "explainFr": "« ይህ » = ceci, « የማን » = à qui, « ነው » = est."
+      },
+      {
+        "id": "am-k4b4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is my bag\" in Amharic?",
+        "questionFr": "Comment dit-on « C'est mon sac » en amharique ?",
+        "correctAnswer": "ቦርሳዬ ነው",
+        "options": [
+          "የእርስዎ",
+          "ይህ",
+          "ቦርሳዬ ነው",
+          "የእኔ"
+        ],
+        "explain": "\"ቦርሳዬ ነው\" = It is my bag.",
+        "explainFr": "« ቦርሳዬ ነው » = C'est mon sac."
+      },
+      {
+        "id": "am-k4b4-q13",
+        "type": "multiple-choice",
+        "question": "\"ዳቦው የእርስዎ ነው።\" Whose bread?",
+        "questionFr": "« ዳቦው የእርስዎ ነው። » À qui est le pain ?",
+        "correctAnswer": "Yours",
+        "options": [
+          "Yours",
+          "Mine",
+          "Nobody's",
+          "Gash Tesfaye's"
+        ],
+        "correctAnswerFr": "À vous",
+        "optionsFr": [
+          "À vous",
+          "À moi",
+          "À personne",
+          "À Gash Tesfaye"
+        ]
+      },
+      {
+        "id": "am-k4b4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Whose is this?\" in Amharic?",
+        "questionFr": "Comment dit-on « C'est à qui ? » en amharique ?",
+        "correctAnswer": "ይህ የማን ነው?",
+        "options": [
+          "የእርስዎ",
+          "ቦርሳዬ",
+          "ይህ የማን ነው?",
+          "ይህ"
+        ],
+        "explain": "\"ይህ\" = this, \"የማን\" = whose, \"ነው\" = is.",
+        "explainFr": "« ይህ » = ceci, « የማን » = à qui, « ነው » = est."
+      },
+      {
+        "id": "am-k4b4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"My bag\" in Amharic?",
+        "questionFr": "Comment dit-on « Mon sac » en amharique ?",
+        "correctAnswer": "ቦርሳዬ",
+        "options": [
+          "የእኔ",
+          "የእርስዎ",
+          "ቦርሳዬ",
+          "ይህ"
+        ],
+        "explain": "\"-ዬ\" at the end = my: ቦርሳ (bag), ቦርሳዬ (my bag).",
+        "explainFr": "« -ዬ » à la fin = mon : ቦርሳ (sac), ቦርሳዬ (mon sac)."
+      },
+      {
+        "id": "am-k4b4-q16",
+        "type": "type-answer",
+        "question": "Type \"Yours (polite)\" in Amharic",
+        "questionFr": "Écris « À vous » en amharique",
+        "correctAnswer": "የእርስዎ",
+        "explain": "\"የእርስዎ\" = Yours (polite).",
+        "explainFr": "« የእርስዎ » = À vous."
+      },
+      {
+        "id": "am-k4b4-q17",
+        "type": "type-answer",
+        "question": "Say \"it is my bag\".",
+        "questionFr": "Dis « c'est mon sac ».",
+        "correctAnswer": "ቦርሳዬ ነው"
+      },
+      {
+        "id": "am-k4b4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yours (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « À vous » en amharique ?",
+        "correctAnswer": "የእርስዎ",
+        "options": [
+          "የእኔ",
+          "ቦርሳዬ",
+          "የእርስዎ",
+          "ቦርሳዬ ነው"
+        ],
+        "explain": "\"የእርስዎ\" = Yours (polite).",
+        "explainFr": "« የእርስዎ » = À vous."
+      },
+      {
+        "id": "am-k4b4-q19",
+        "type": "type-answer",
+        "question": "Type \"Mine\" in Amharic",
+        "questionFr": "Écris « À moi » en amharique",
+        "correctAnswer": "የእኔ",
+        "explain": "\"የ-\" = of: የእኔ = of me, mine; የእርስዎ = yours (polite).",
+        "explainFr": "« የ- » = de : የእኔ = de moi, à moi ; የእርስዎ = à vous."
+      },
+      {
+        "id": "am-k4b4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"This\" in Amharic?",
+        "questionFr": "Comment dit-on « Ceci » en amharique ?",
+        "correctAnswer": "ይህ",
+        "options": [
+          "ይህ የማን ነው?",
+          "የእርስዎ",
+          "ይህ",
+          "ቦርሳዬ ነው"
+        ],
+        "explain": "\"ይህ\" = This.",
+        "explainFr": "« ይህ » = Ceci."
+      }
+    ]
+  },
+  {
+    "id": "am-k4b-5",
+    "stageId": "amharic-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the wants chest",
+    "titleFr": "Révision : le coffre des envies",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k4b5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"የእርስዎ\" mean?",
+        "questionFr": "Que veut dire « የእርስዎ » ?",
+        "correctAnswer": "Yours (polite)",
+        "options": [
+          "My bag",
+          "This",
+          "Yours (polite)",
+          "Mine"
+        ],
+        "correctAnswerFr": "À vous",
+        "optionsFr": [
+          "Mon sac",
+          "Ceci",
+          "À vous",
+          "À moi"
+        ],
+        "explain": "\"የእርስዎ\" = Yours (polite).",
+        "explainFr": "« የእርስዎ » = À vous."
+      },
+      {
+        "id": "am-k4b5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"ይጨምሩ\" mean?",
+        "questionFr": "Que veut dire « ይጨምሩ » ?",
+        "correctAnswer": "Add (more)",
+        "options": [
+          "Add (more)",
+          "What do you want? (polite)",
+          "I want",
+          "A lot, many"
+        ],
+        "correctAnswerFr": "Ajoutez",
+        "optionsFr": [
+          "Ajoutez",
+          "Que voulez-vous ?",
+          "Je veux",
+          "Beaucoup"
+        ],
+        "explain": "\"ይጨምሩ\" = Add (more).",
+        "explainFr": "« ይጨምሩ » = Ajoutez."
+      },
+      {
+        "id": "am-k4b5-q3",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ሳሙና አለ? አንድ ይስጡኝ።\"",
+        "questionFr": "Fais ce que demande Meron : « ሳሙና አለ? አንድ ይስጡኝ። »",
+        "correctAnswer": "Give the soap",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le savon",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "There is soap: give her one (\"አንድ\" = one).",
+        "explainFr": "Il y a du savon : donne-lui en un (« አንድ » = un).",
+        "act": {
+          "scene": "shop",
+          "line": "ሳሙና አለ? አንድ ይስጡኝ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k4b5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have money\" in Amharic?",
+        "questionFr": "Comment dit-on « J'ai de l'argent » en amharique ?",
+        "correctAnswer": "ገንዘብ አለኝ",
+        "options": [
+          "ገንዘብ አለኝ",
+          "ይሸጣል",
+          "ገዛ",
+          "ነጋዴ"
+        ],
+        "explain": "\"አለኝ\" = I have (word for word: there is to me).",
+        "explainFr": "« አለኝ » = j'ai (mot à mot : il y a à moi)."
+      },
+      {
+        "id": "am-k4b5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yours (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « À vous » en amharique ?",
+        "correctAnswer": "የእርስዎ",
+        "options": [
+          "የእኔ",
+          "ቦርሳዬ",
+          "የእርስዎ",
+          "ቦርሳዬ ነው"
+        ],
+        "explain": "\"የእርስዎ\" = Yours (polite).",
+        "explainFr": "« የእርስዎ » = À vous."
+      },
+      {
+        "id": "am-k4b5-q6",
+        "type": "multiple-choice",
+        "question": "Which word means \"he sells\"?",
+        "questionFr": "Quel mot veut dire « il vend » ?",
+        "correctAnswer": "ይሸጣል",
+        "options": [
+          "ይሸጣል",
+          "ይገዛል",
+          "ይክፈሉ",
+          "ያስቀምጡ"
+        ]
+      },
+      {
+        "id": "am-k4b5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"He buys\" in Amharic?",
+        "questionFr": "Comment dit-on « Il achète » en amharique ?",
+        "correctAnswer": "ይገዛል",
+        "options": [
+          "ገንዘብ የለኝም",
+          "ገዛ",
+          "ገንዘብ አለኝ",
+          "ይገዛል"
+        ],
+        "explain": "\"ይገዛል\" = He buys.",
+        "explainFr": "« ይገዛል » = Il achète."
+      },
+      {
+        "id": "am-k4b5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is finished, sold out\" in Amharic?",
+        "questionFr": "Comment dit-on « C'est fini, épuisé » en amharique ?",
+        "correctAnswer": "አለቀ",
+        "options": [
+          "አለቀ",
+          "ነገ",
+          "የለም",
+          "ዛሬ"
+        ],
+        "explain": "\"አለቀ\" = It is finished, sold out.",
+        "explainFr": "« አለቀ » = C'est fini, épuisé."
+      },
+      {
+        "id": "am-k4b5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"ብዙ\" mean?",
+        "questionFr": "Que veut dire « ብዙ » ?",
+        "correctAnswer": "A lot, many",
+        "options": [
+          "I want",
+          "Add (more)",
+          "A little",
+          "A lot, many"
+        ],
+        "correctAnswerFr": "Beaucoup",
+        "optionsFr": [
+          "Je veux",
+          "Ajoutez",
+          "Un peu",
+          "Beaucoup"
+        ],
+        "explain": "\"ብዙ\" = A lot, many.",
+        "explainFr": "« ብዙ » = Beaucoup."
+      },
+      {
+        "id": "am-k4b5-q10",
+        "type": "multiple-choice",
+        "question": "Do what Dawit asks: \"ትንሽ ስኳር እፈልጋለሁ።\"",
+        "questionFr": "Fais ce que demande Dawit : « ትንሽ ስኳር እፈልጋለሁ። »",
+        "correctAnswer": "Give the sugar",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le sucre",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"ትንሽ\" = a little.",
+        "explainFr": "« ትንሽ » = un peu.",
+        "act": {
+          "scene": "shop",
+          "line": "ትንሽ ስኳር እፈልጋለሁ።",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "am-k4b5-q11",
+        "type": "multiple-choice",
+        "question": "Do what Dawit asks: \"ቀይ ብርጭቆ የእኔ ነው። ይስጡኝ።\"",
+        "questionFr": "Fais ce que demande Dawit : « ቀይ ብርጭቆ የእኔ ነው። ይስጡኝ። »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"የእኔ ነው\" = it is mine: the red glass.",
+        "explainFr": "« የእኔ ነው » = c'est à moi : le verre rouge.",
+        "act": {
+          "scene": "shop",
+          "line": "ቀይ ብርጭቆ የእኔ ነው። ይስጡኝ።",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "am-k4b5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"ነገ ይምጡ\" mean?",
+        "questionFr": "Que veut dire « ነገ ይምጡ » ?",
+        "correctAnswer": "Come tomorrow",
+        "options": [
+          "Come tomorrow",
+          "It is finished, sold out",
+          "There is none, no",
+          "There is (some)"
+        ],
+        "correctAnswerFr": "Venez demain",
+        "optionsFr": [
+          "Venez demain",
+          "C'est fini, épuisé",
+          "Il n'y en a pas, non",
+          "Il y en a"
+        ],
+        "explain": "\"ነገ ይምጡ\" = Come tomorrow.",
+        "explainFr": "« ነገ ይምጡ » = Venez demain."
+      },
+      {
+        "id": "am-k4b5-q13",
+        "type": "multiple-choice",
+        "question": "Meron brought things for the shop and says: \"ገንዘብ አለዎት? ሃያ ብር።\" Pay in 10-birr notes.",
+        "questionFr": "Meron a livré la boutique et dit : « ገንዘብ አለዎት? ሃያ ብር። » Paie en billets de 10 birr.",
+        "correctAnswer": "20",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "\"ገንዘብ አለዎት?\" = do you have money? Twenty birr.",
+        "explainFr": "« ገንዘብ አለዎት ? » = vous avez de l'argent ? Vingt birr.",
+        "act": {
+          "scene": "shop",
+          "line": "ገንዘብ አለዎት? ሃያ ብር።",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "am-k4b5-q14",
+        "type": "type-answer",
+        "question": "Type \"I want\" in Amharic",
+        "questionFr": "Écris « Je veux » en amharique",
+        "correctAnswer": "እፈልጋለሁ",
+        "explain": "\"እፈልጋለሁ\" = I want.",
+        "explainFr": "« እፈልጋለሁ » = Je veux."
+      },
+      {
+        "id": "am-k4b5-q15",
+        "type": "multiple-choice",
+        "question": "The bag is yours. What do you say?",
+        "questionFr": "Le sac est à toi. Que dis-tu ?",
+        "correctAnswer": "ቦርሳዬ ነው",
+        "options": [
+          "ቦርሳዬ ነው",
+          "የእርስዎ ነው",
+          "አለቀ",
+          "አይ፣ አመሰግናለሁ"
+        ]
+      },
+      {
+        "id": "am-k4b5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is my bag\" in Amharic?",
+        "questionFr": "Comment dit-on « C'est mon sac » en amharique ?",
+        "correctAnswer": "ቦርሳዬ ነው",
+        "options": [
+          "የእርስዎ",
+          "ይህ",
+          "ቦርሳዬ ነው",
+          "የእኔ"
+        ],
+        "explain": "\"ቦርሳዬ ነው\" = It is my bag.",
+        "explainFr": "« ቦርሳዬ ነው » = C'est mon sac."
+      },
+      {
+        "id": "am-k4b5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Today\" in Amharic?",
+        "questionFr": "Comment dit-on « Aujourd'hui » en amharique ?",
+        "correctAnswer": "ዛሬ",
+        "options": [
+          "ነገ",
+          "ዛሬ",
+          "የለም",
+          "ነገ ይምጡ"
+        ],
+        "explain": "\"ዛሬ\" = Today.",
+        "explainFr": "« ዛሬ » = Aujourd'hui."
+      },
+      {
+        "id": "am-k4b5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"There is none, no\" in Amharic?",
+        "questionFr": "Comment dit-on « Il n'y en a pas, non » en amharique ?",
+        "correctAnswer": "የለም",
+        "options": [
+          "ዛሬ",
+          "የለም",
+          "አለቀ",
+          "ነገ ይምጡ"
+        ],
+        "explain": "\"የለም\" = There is none, no.",
+        "explainFr": "« የለም » = Il n'y en a pas, non."
+      },
+      {
+        "id": "am-k4b5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Add (more)\" in Amharic?",
+        "questionFr": "Comment dit-on « Ajoutez » en amharique ?",
+        "correctAnswer": "ይጨምሩ",
+        "options": [
+          "አልፈልግም",
+          "ይጨምሩ",
+          "እፈልጋለሁ",
+          "ምን ይፈልጋሉ?"
+        ],
+        "explain": "\"ይጨምሩ\" = Add (more).",
+        "explainFr": "« ይጨምሩ » = Ajoutez."
+      },
+      {
+        "id": "am-k4b5-q20",
+        "type": "type-answer",
+        "question": "Say you have money.",
+        "questionFr": "Dis que tu as de l'argent.",
+        "correctAnswer": "ገንዘብ አለኝ"
+      }
+    ]
+  },
+  {
+    "id": "am-k4b-6",
+    "stageId": "amharic-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A busy afternoon at the shop",
+    "titleFr": "Un après-midi chargé à la boutique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k4b6-q1",
+        "type": "multiple-choice",
+        "question": "A child comes in: \"ዳቦ እፈልጋለሁ፣ ግን ገንዘብ የለኝም።\" What does it mean?",
+        "questionFr": "Un enfant entre : « ዳቦ እፈልጋለሁ፣ ግን ገንዘብ የለኝም። » Que veut-il dire ?",
+        "correctAnswer": "I want bread, but I have no money",
+        "options": [
+          "I want bread, but I have no money",
+          "I have bread and money",
+          "I sell bread",
+          "I do not want bread"
+        ],
+        "correctAnswerFr": "Je veux du pain, mais je n'ai pas d'argent",
+        "optionsFr": [
+          "Je veux du pain, mais je n'ai pas d'argent",
+          "J'ai du pain et de l'argent",
+          "Je vends du pain",
+          "Je ne veux pas de pain"
+        ],
+        "explain": "\"ግን\" = but.",
+        "explainFr": "« ግን » = mais."
+      },
+      {
+        "id": "am-k4b6-q2",
+        "type": "multiple-choice",
+        "question": "\"ዳቦው የእርስዎ ነው።\" Whose bread?",
+        "questionFr": "« ዳቦው የእርስዎ ነው። » À qui est le pain ?",
+        "correctAnswer": "Yours",
+        "options": [
+          "Yours",
+          "Mine",
+          "Nobody's",
+          "Gash Tesfaye's"
+        ],
+        "correctAnswerFr": "À vous",
+        "optionsFr": [
+          "À vous",
+          "À moi",
+          "À personne",
+          "À Gash Tesfaye"
+        ]
+      },
+      {
+        "id": "am-k4b6-q3",
+        "type": "multiple-choice",
+        "question": "The bag is yours. What do you say?",
+        "questionFr": "Le sac est à toi. Que dis-tu ?",
+        "correctAnswer": "ቦርሳዬ ነው",
+        "options": [
+          "ቦርሳዬ ነው",
+          "የእርስዎ ነው",
+          "አለቀ",
+          "አይ፣ አመሰግናለሁ"
+        ]
+      },
+      {
+        "id": "am-k4b6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ዳቦውን ይስጡት፣ ስጦታ ነው።\"",
+        "questionFr": "Fais ce que demande Meron : « ዳቦውን ይስጡት፣ ስጦታ ነው። »",
+        "correctAnswer": "Give the bread",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le pain",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "Meron gives it as a gift (\"ስጦታ ነው\" = it is a gift): hand him the bread.",
+        "explainFr": "Meron l'offre (« ስጦታ ነው » = c'est un cadeau) : donne-lui le pain.",
+        "act": {
+          "scene": "shop",
+          "line": "ዳቦውን ይስጡት፣ ስጦታ ነው።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k4b6-q5",
+        "type": "type-answer",
+        "question": "Type \"I don't want\" in Amharic",
+        "questionFr": "Écris « Je ne veux pas » en amharique",
+        "correctAnswer": "አልፈልግም",
+        "explain": "\"አል-…-ም\" around a verb = not: እፈልጋለሁ (I want), አልፈልግም (I do not want).",
+        "explainFr": "« አል-…-ም » autour d'un verbe = ne … pas : እፈልጋለሁ (je veux), አልፈልግም (je ne veux pas)."
+      },
+      {
+        "id": "am-k4b6-q6",
+        "type": "multiple-choice",
+        "question": "\"ወይዘሮ አልማዝ ዳቦ ይሸጣሉ።\" What does she do?",
+        "questionFr": "« ወይዘሮ አልማዝ ዳቦ ይሸጣሉ። » Que fait-elle ?",
+        "correctAnswer": "She sells bread",
+        "options": [
+          "She sells bread",
+          "She buys bread",
+          "She eats bread",
+          "She bakes bread"
+        ],
+        "correctAnswerFr": "Elle vend du pain",
+        "optionsFr": [
+          "Elle vend du pain",
+          "Elle achète du pain",
+          "Elle mange du pain",
+          "Elle fait du pain"
+        ],
+        "explain": "\"ይሸጣሉ\" = she sells, the polite form for an older woman (\"ይሸጣል\" for a man).",
+        "explainFr": "« ይሸጣሉ » = elle vend, forme polie pour une femme plus âgée."
+      },
+      {
+        "id": "am-k4b6-q7",
+        "type": "multiple-choice",
+        "question": "Gash Tesfaye asks for sugar. It is sold out. What do you say?",
+        "questionFr": "Gash Tesfaye demande du sucre. Il n'y en a plus. Que dis-tu ?",
+        "correctAnswer": "ስኳር አለቀ፣ ጋሽ",
+        "options": [
+          "ስኳር አለቀ፣ ጋሽ",
+          "ስኳር አለ፣ ጋሽ",
+          "ስኳር እፈልጋለሁ፣ ጋሽ",
+          "የእኔ ስኳር ነው፣ ጋሽ"
+        ]
+      },
+      {
+        "id": "am-k4b6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ትንሽ\" mean?",
+        "questionFr": "Que veut dire « ትንሽ » ?",
+        "correctAnswer": "A little",
+        "options": [
+          "I don't want",
+          "Add (more)",
+          "A little",
+          "I want"
+        ],
+        "correctAnswerFr": "Un peu",
+        "optionsFr": [
+          "Je ne veux pas",
+          "Ajoutez",
+          "Un peu",
+          "Je veux"
+        ],
+        "explain": "\"ትንሽ\" = A little.",
+        "explainFr": "« ትንሽ » = Un peu."
+      },
+      {
+        "id": "am-k4b6-q9",
+        "type": "type-answer",
+        "question": "Type \"I have money\" in Amharic",
+        "questionFr": "Écris « J'ai de l'argent » en amharique",
+        "correctAnswer": "ገንዘብ አለኝ",
+        "explain": "\"አለኝ\" = I have (word for word: there is to me).",
+        "explainFr": "« አለኝ » = j'ai (mot à mot : il y a à moi)."
+      },
+      {
+        "id": "am-k4b6-q10",
+        "type": "multiple-choice",
+        "question": "Gash Tesfaye brought things for the shop and says: \"ገንዘብ አለዎት? አርባ ብር።\" Pay in 10-birr notes.",
+        "questionFr": "Gash Tesfaye a livré la boutique et dit : « ገንዘብ አለዎት? አርባ ብር። » Paie en billets de 10 birr.",
+        "correctAnswer": "40",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "40 birr.",
+        "explainFr": "40 birr.",
+        "act": {
+          "scene": "shop",
+          "line": "ገንዘብ አለዎት? አርባ ብር።",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "am-k4b6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"ይህ የማን ነው?\" mean?",
+        "questionFr": "Que veut dire « ይህ የማን ነው? » ?",
+        "correctAnswer": "Whose is this?",
+        "options": [
+          "Whose is this?",
+          "My bag",
+          "Yours (polite)",
+          "Mine"
+        ],
+        "correctAnswerFr": "C'est à qui ?",
+        "optionsFr": [
+          "C'est à qui ?",
+          "Mon sac",
+          "À vous",
+          "À moi"
+        ],
+        "explain": "\"ይህ\" = this, \"የማን\" = whose, \"ነው\" = is.",
+        "explainFr": "« ይህ » = ceci, « የማን » = à qui, « ነው » = est."
+      },
+      {
+        "id": "am-k4b6-q12",
+        "type": "type-answer",
+        "question": "Type \"There is (some)\" in Amharic",
+        "questionFr": "Écris « Il y en a » en amharique",
+        "correctAnswer": "አለ",
+        "explain": "\"አለ\" = There is (some).",
+        "explainFr": "« አለ » = Il y en a."
+      },
+      {
+        "id": "am-k4b6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"ሳሙናውን ከወንበሩ ስር ያስቀምጡ።\"",
+        "questionFr": "Fais ce que dit Meron : « ሳሙናውን ከወንበሩ ስር ያስቀምጡ። »",
+        "correctAnswer": "Put the soap under the bench",
+        "options": [
+          "Put the soap on the table",
+          "Put the soap in the basket",
+          "Put the soap under the bench",
+          "Put the bread under the bench"
+        ],
+        "correctAnswerFr": "Mets le savon sous le banc",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets le savon dans le panier",
+          "Mets le savon sous le banc",
+          "Mets le pain sous le banc"
+        ],
+        "explain": "Soap under the bench.",
+        "explainFr": "Le savon sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "ሳሙናውን ከወንበሩ ስር ያስቀምጡ።",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "am-k4b6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have money\" in Amharic?",
+        "questionFr": "Comment dit-on « J'ai de l'argent » en amharique ?",
+        "correctAnswer": "ገንዘብ አለኝ",
+        "options": [
+          "ገንዘብ አለኝ",
+          "ይሸጣል",
+          "ገዛ",
+          "ነጋዴ"
+        ],
+        "explain": "\"አለኝ\" = I have (word for word: there is to me).",
+        "explainFr": "« አለኝ » = j'ai (mot à mot : il y a à moi)."
+      },
+      {
+        "id": "am-k4b6-q15",
+        "type": "type-answer",
+        "question": "Type \"There is none, no\" in Amharic",
+        "questionFr": "Écris « Il n'y en a pas, non » en amharique",
+        "correctAnswer": "የለም",
+        "explain": "\"የለም\" = There is none, no.",
+        "explainFr": "« የለም » = Il n'y en a pas, non."
+      },
+      {
+        "id": "am-k4b6-q16",
+        "type": "multiple-choice",
+        "question": "Closing time. Meron: \"ዛሬ ብዙ ሸጥኩ!\" How was the day?",
+        "questionFr": "La fermeture. Meron : « ዛሬ ብዙ ሸጥኩ ! » Comment était la journée ?",
+        "correctAnswer": "She sold a lot",
+        "options": [
+          "She sold a lot",
+          "She bought a lot",
+          "She slept a lot",
+          "She sold nothing"
+        ],
+        "correctAnswerFr": "Elle a beaucoup vendu",
+        "optionsFr": [
+          "Elle a beaucoup vendu",
+          "Elle a beaucoup acheté",
+          "Elle a beaucoup dormi",
+          "Elle n'a rien vendu"
+        ]
+      },
+      {
+        "id": "am-k4b6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"He sells\" in Amharic?",
+        "questionFr": "Comment dit-on « Il vend » en amharique ?",
+        "correctAnswer": "ይሸጣል",
+        "options": [
+          "ይገዛል",
+          "ገንዘብ አለኝ",
+          "ገንዘብ የለኝም",
+          "ይሸጣል"
+        ],
+        "explain": "\"ይሸጣል\" = He sells.",
+        "explainFr": "« ይሸጣል » = Il vend."
+      },
+      {
+        "id": "am-k4b6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Buy, he bought\" in Amharic?",
+        "questionFr": "Comment dit-on « Acheter, il a acheté » en amharique ?",
+        "correctAnswer": "ገዛ",
+        "options": [
+          "ገዛ",
+          "ይሸጣል",
+          "ይገዛል",
+          "ገንዘብ የለኝም"
+        ],
+        "explain": "\"ገዛ\" = Buy, he bought.",
+        "explainFr": "« ገዛ » = Acheter, il a acheté."
+      },
+      {
+        "id": "am-k4b6-q19",
+        "type": "type-answer",
+        "question": "Say you want rice.",
+        "questionFr": "Dis que tu veux du riz.",
+        "correctAnswer": "ሩዝ እፈልጋለሁ"
+      },
+      {
+        "id": "am-k4b6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is my bag\" in Amharic?",
+        "questionFr": "Comment dit-on « C'est mon sac » en amharique ?",
+        "correctAnswer": "ቦርሳዬ ነው",
+        "options": [
+          "የእርስዎ",
+          "ይህ",
+          "ቦርሳዬ ነው",
+          "የእኔ"
+        ],
+        "explain": "\"ቦርሳዬ ነው\" = It is my bag.",
+        "explainFr": "« ቦርሳዬ ነው » = C'est mon sac."
+      }
+    ]
+  },
+  {
+    "id": "am-k4b-7",
+    "stageId": "amharic-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The trader test",
+    "titleFr": "L'épreuve du commerçant",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k4b7-q1",
+        "type": "multiple-choice",
+        "question": "The trader test. A customer: \"ሩዝ አለ?\" There is none. Best answer?",
+        "questionFr": "L'épreuve du commerçant. Un client : « ሩዝ አለ ? » Il n'y en a pas. Meilleure réponse ?",
+        "correctAnswer": "አይ፣ የለም። ነገ ይምጡ",
+        "options": [
+          "አይ፣ የለም። ነገ ይምጡ",
+          "አዎ፣ አለ",
+          "ሩዝ እፈልጋለሁ",
+          "የእኔ ሩዝ ነው"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "ሩዝ አለ?"
+        }
+      },
+      {
+        "id": "am-k4b7-m1",
+        "type": "multiple-choice",
+        "question": "All the bread is sold. What does Meron say?",
+        "questionFr": "Tout le pain est vendu. Que dit Meron ?",
+        "correctAnswer": "ዳቦ አለቀ",
+        "options": [
+          "ዳቦ አለቀ",
+          "ዳቦ አለ",
+          "ዳቦ እፈልጋለሁ",
+          "ዳቦ ይገዛል"
+        ]
+      },
+      {
+        "id": "am-k4b7-m2",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"ሳሙናውን ከወንበሩ ስር ያስቀምጡ።\"",
+        "questionFr": "Fais ce que dit Meron : « ሳሙናውን ከወንበሩ ስር ያስቀምጡ። »",
+        "correctAnswer": "Put the soap under the bench",
+        "options": [
+          "Put the soap on the table",
+          "Put the soap in the basket",
+          "Put the soap under the bench",
+          "Put the bread under the bench"
+        ],
+        "correctAnswerFr": "Mets le savon sous le banc",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets le savon dans le panier",
+          "Mets le savon sous le banc",
+          "Mets le pain sous le banc"
+        ],
+        "explain": "Soap under the bench.",
+        "explainFr": "Le savon sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "ሳሙናውን ከወንበሩ ስር ያስቀምጡ።",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "am-k4b7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"አልፈልግም\" mean?",
+        "questionFr": "Que veut dire « አልፈልግም » ?",
+        "correctAnswer": "I don't want",
+        "options": [
+          "I want",
+          "Add (more)",
+          "A little",
+          "I don't want"
+        ],
+        "correctAnswerFr": "Je ne veux pas",
+        "optionsFr": [
+          "Je veux",
+          "Ajoutez",
+          "Un peu",
+          "Je ne veux pas"
+        ],
+        "explain": "\"አል-…-ም\" around a verb = not: እፈልጋለሁ (I want), አልፈልግም (I do not want).",
+        "explainFr": "« አል-…-ም » autour d'un verbe = ne … pas : እፈልጋለሁ (je veux), አልፈልግም (je ne veux pas)."
+      },
+      {
+        "id": "am-k4b7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't have money\" in Amharic?",
+        "questionFr": "Comment dit-on « Je n'ai pas d'argent » en amharique ?",
+        "correctAnswer": "ገንዘብ የለኝም",
+        "options": [
+          "ገዛ",
+          "ይሸጣል",
+          "ነጋዴ",
+          "ገንዘብ የለኝም"
+        ],
+        "explain": "\"የለኝም\" = I do not have.",
+        "explainFr": "« የለኝም » = je n'ai pas."
+      },
+      {
+        "id": "am-k4b7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"My bag\" in Amharic?",
+        "questionFr": "Comment dit-on « Mon sac » en amharique ?",
+        "correctAnswer": "ቦርሳዬ",
+        "options": [
+          "የእኔ",
+          "የእርስዎ",
+          "ቦርሳዬ",
+          "ይህ"
+        ],
+        "explain": "\"-ዬ\" at the end = my: ቦርሳ (bag), ቦርሳዬ (my bag).",
+        "explainFr": "« -ዬ » à la fin = mon : ቦርሳ (sac), ቦርሳዬ (mon sac)."
+      },
+      {
+        "id": "am-k4b7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"ይጨምሩ\" mean?",
+        "questionFr": "Que veut dire « ይጨምሩ » ?",
+        "correctAnswer": "Add (more)",
+        "options": [
+          "Add (more)",
+          "What do you want? (polite)",
+          "I want",
+          "A lot, many"
+        ],
+        "correctAnswerFr": "Ajoutez",
+        "optionsFr": [
+          "Ajoutez",
+          "Que voulez-vous ?",
+          "Je veux",
+          "Beaucoup"
+        ],
+        "explain": "\"ይጨምሩ\" = Add (more).",
+        "explainFr": "« ይጨምሩ » = Ajoutez."
+      },
+      {
+        "id": "am-k4b7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"የለም\" mean?",
+        "questionFr": "Que veut dire « የለም » ?",
+        "correctAnswer": "There is none, no",
+        "options": [
+          "Tomorrow",
+          "Come tomorrow",
+          "There is none, no",
+          "It is finished, sold out"
+        ],
+        "correctAnswerFr": "Il n'y en a pas, non",
+        "optionsFr": [
+          "Demain",
+          "Venez demain",
+          "Il n'y en a pas, non",
+          "C'est fini, épuisé"
+        ],
+        "explain": "\"የለም\" = There is none, no.",
+        "explainFr": "« የለም » = Il n'y en a pas, non."
+      },
+      {
+        "id": "am-k4b7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"ነገ ይምጡ\" mean?",
+        "questionFr": "Que veut dire « ነገ ይምጡ » ?",
+        "correctAnswer": "Come tomorrow",
+        "options": [
+          "Come tomorrow",
+          "It is finished, sold out",
+          "There is none, no",
+          "There is (some)"
+        ],
+        "correctAnswerFr": "Venez demain",
+        "optionsFr": [
+          "Venez demain",
+          "C'est fini, épuisé",
+          "Il n'y en a pas, non",
+          "Il y en a"
+        ],
+        "explain": "\"ነገ ይምጡ\" = Come tomorrow.",
+        "explainFr": "« ነገ ይምጡ » = Venez demain."
+      },
+      {
+        "id": "am-k4b7-m9",
+        "type": "type-answer",
+        "question": "Type \"Mine\" in Amharic",
+        "questionFr": "Écris « À moi » en amharique",
+        "correctAnswer": "የእኔ",
+        "explain": "\"የ-\" = of: የእኔ = of me, mine; የእርስዎ = yours (polite).",
+        "explainFr": "« የ- » = de : የእኔ = de moi, à moi ; የእርስዎ = à vous."
+      },
+      {
+        "id": "am-k4b7-m10",
+        "type": "multiple-choice",
+        "question": "\"ዳቦው የእርስዎ ነው።\" Whose bread?",
+        "questionFr": "« ዳቦው የእርስዎ ነው። » À qui est le pain ?",
+        "correctAnswer": "Yours",
+        "options": [
+          "Yours",
+          "Mine",
+          "Nobody's",
+          "Gash Tesfaye's"
+        ],
+        "correctAnswerFr": "À vous",
+        "optionsFr": [
+          "À vous",
+          "À moi",
+          "À personne",
+          "À Gash Tesfaye"
+        ]
+      },
+      {
+        "id": "am-k4b7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't want\" in Amharic?",
+        "questionFr": "Comment dit-on « Je ne veux pas » en amharique ?",
+        "correctAnswer": "አልፈልግም",
+        "options": [
+          "እፈልጋለሁ",
+          "ብዙ",
+          "ይጨምሩ",
+          "አልፈልግም"
+        ],
+        "explain": "\"አል-…-ም\" around a verb = not: እፈልጋለሁ (I want), አልፈልግም (I do not want).",
+        "explainFr": "« አል-…-ም » autour d'un verbe = ne … pas : እፈልጋለሁ (je veux), አልፈልግም (je ne veux pas)."
+      },
+      {
+        "id": "am-k4b7-m12",
+        "type": "type-answer",
+        "question": "Say you want rice.",
+        "questionFr": "Dis que tu veux du riz.",
+        "correctAnswer": "ሩዝ እፈልጋለሁ"
+      },
+      {
+        "id": "am-k4b7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"He sells\" in Amharic?",
+        "questionFr": "Comment dit-on « Il vend » en amharique ?",
+        "correctAnswer": "ይሸጣል",
+        "options": [
+          "ይገዛል",
+          "ገንዘብ አለኝ",
+          "ገንዘብ የለኝም",
+          "ይሸጣል"
+        ],
+        "explain": "\"ይሸጣል\" = He sells.",
+        "explainFr": "« ይሸጣል » = Il vend."
+      },
+      {
+        "id": "am-k4b7-m14",
+        "type": "type-answer",
+        "question": "Type \"There is none, no\" in Amharic",
+        "questionFr": "Écris « Il n'y en a pas, non » en amharique",
+        "correctAnswer": "የለም",
+        "explain": "\"የለም\" = There is none, no.",
+        "explainFr": "« የለም » = Il n'y en a pas, non."
+      },
+      {
+        "id": "am-k4b7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"ነጋዴ\" mean?",
+        "questionFr": "Que veut dire « ነጋዴ » ?",
+        "correctAnswer": "Trader, merchant",
+        "options": [
+          "I have money",
+          "He buys",
+          "Trader, merchant",
+          "Buy, he bought"
+        ],
+        "correctAnswerFr": "Commerçant",
+        "optionsFr": [
+          "J'ai de l'argent",
+          "Il achète",
+          "Commerçant",
+          "Acheter, il a acheté"
+        ],
+        "explain": "\"ነጋዴ\" = Trader, merchant.",
+        "explainFr": "« ነጋዴ » = Commerçant."
+      },
+      {
+        "id": "am-k4b7-m16",
+        "type": "multiple-choice",
+        "question": "Gash Tesfaye brought things for the shop and says: \"ገንዘብ አለዎት? አርባ ብር።\" Pay in 10-birr notes.",
+        "questionFr": "Gash Tesfaye a livré la boutique et dit : « ገንዘብ አለዎት? አርባ ብር። » Paie en billets de 10 birr.",
+        "correctAnswer": "40",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "40 birr.",
+        "explainFr": "40 birr.",
+        "act": {
+          "scene": "shop",
+          "line": "ገንዘብ አለዎት? አርባ ብር።",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "am-k4b7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"ቦርሳዬ\" mean?",
+        "questionFr": "Que veut dire « ቦርሳዬ » ?",
+        "correctAnswer": "My bag",
+        "options": [
+          "Whose is this?",
+          "This",
+          "My bag",
+          "It is my bag"
+        ],
+        "correctAnswerFr": "Mon sac",
+        "optionsFr": [
+          "C'est à qui ?",
+          "Ceci",
+          "Mon sac",
+          "C'est mon sac"
+        ],
+        "explain": "\"-ዬ\" at the end = my: ቦርሳ (bag), ቦርሳዬ (my bag).",
+        "explainFr": "« -ዬ » à la fin = mon : ቦርሳ (sac), ቦርሳዬ (mon sac)."
+      },
+      {
+        "id": "am-k4b7-m18",
+        "type": "type-answer",
+        "question": "Type \"Buy, he bought\" in Amharic",
+        "questionFr": "Écris « Acheter, il a acheté » en amharique",
+        "correctAnswer": "ገዛ",
+        "explain": "\"ገዛ\" = Buy, he bought.",
+        "explainFr": "« ገዛ » = Acheter, il a acheté."
+      },
+      {
+        "id": "am-k4b7-q20",
+        "type": "multiple-choice",
+        "question": "Weyzero Almaz: \"መሸጥ ያውቃሉ!\" What does she say?",
+        "questionFr": "Weyzero Almaz : « መሸጥ ያውቃሉ ! » Que dit-elle ?",
+        "correctAnswer": "You know how to sell!",
+        "options": [
+          "You know how to sell!",
+          "You are late!",
+          "Go home!",
+          "Buy bread!"
+        ],
+        "correctAnswerFr": "Tu sais vendre !",
+        "optionsFr": [
+          "Tu sais vendre !",
+          "Tu es en retard !",
+          "Rentre !",
+          "Achète du pain !"
+        ],
+        "explain": "\"መሸጥ\" = to sell, \"ያውቃሉ\" = you know.",
+        "explainFr": "« መሸጥ » = vendre, « ያውቃሉ » = vous savez.",
+        "talk": {
+          "who": "ada",
+          "line": "መሸጥ ያውቃሉ!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "am-k4c-1",
+    "stageId": "amharic-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "ትልቅ, ትንሽ: big and small",
+    "titleFr": "ትልቅ, ትንሽ : grand et petit",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k4c1-q1",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ትልቁን ጨርቅ ይስጡኝ።\"",
+        "questionFr": "Fais ce que demande Meron : « ትልቁን ጨርቅ ይስጡኝ። »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "\"ትልቁን\" = the big one: the big cloth.",
+        "explainFr": "« ትልቁን » = le grand : le grand tissu.",
+        "act": {
+          "scene": "cloth",
+          "line": "ትልቁን ጨርቅ ይስጡኝ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k4c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"ትልቅ\" mean?",
+        "questionFr": "Que veut dire « ትልቅ » ?",
+        "correctAnswer": "Big",
+        "options": [
+          "Shirt",
+          "Cap, hat",
+          "Big",
+          "Small, a little"
+        ],
+        "correctAnswerFr": "Grand",
+        "optionsFr": [
+          "Chemise",
+          "Bonnet, chapeau",
+          "Grand",
+          "Petit, un peu"
+        ],
+        "explain": "\"ትልቅ\" = Big.",
+        "explainFr": "« ትልቅ » = Grand."
+      },
+      {
+        "id": "am-k4c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ትንሽ\" mean?",
+        "questionFr": "Que veut dire « ትንሽ » ?",
+        "correctAnswer": "Small, a little",
+        "options": [
+          "Small, a little",
+          "Clothes",
+          "Shirt",
+          "Cap, hat"
+        ],
+        "correctAnswerFr": "Petit, un peu",
+        "optionsFr": [
+          "Petit, un peu",
+          "Vêtements",
+          "Chemise",
+          "Bonnet, chapeau"
+        ],
+        "explain": "\"ትንሽ\" = Small, a little.",
+        "explainFr": "« ትንሽ » = Petit, un peu."
+      },
+      {
+        "id": "am-k4c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"ጨርቅ\" mean?",
+        "questionFr": "Que veut dire « ጨርቅ » ?",
+        "correctAnswer": "Cloth",
+        "options": [
+          "Cloth",
+          "Big",
+          "Shirt",
+          "Cap, hat"
+        ],
+        "correctAnswerFr": "Tissu",
+        "optionsFr": [
+          "Tissu",
+          "Grand",
+          "Chemise",
+          "Bonnet, chapeau"
+        ],
+        "explain": "\"ጨርቅ\" = cloth; Ethiopian white cotton is woven on the loom by the ሸማኔ (weaver).",
+        "explainFr": "« ጨርቅ » = tissu ; le coton blanc éthiopien est tissé au métier."
+      },
+      {
+        "id": "am-k4c1-q5",
+        "type": "multiple-choice",
+        "question": "Do what Dawit asks: \"ትንሽ ኮፍያ እፈልጋለሁ።\"",
+        "questionFr": "Fais ce que demande Dawit : « ትንሽ ኮፍያ እፈልጋለሁ። »",
+        "correctAnswer": "Give the cap",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals"
+        ],
+        "correctAnswerFr": "Donne le bonnet",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales"
+        ],
+        "explain": "\"ኮፍያ\" = cap, \"ትንሽ\" = small.",
+        "explainFr": "« ኮፍያ » = bonnet, « ትንሽ » = petit.",
+        "act": {
+          "scene": "cloth",
+          "line": "ትንሽ ኮፍያ እፈልጋለሁ።",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "am-k4c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ልብስ\" mean?",
+        "questionFr": "Que veut dire « ልብስ » ?",
+        "correctAnswer": "Clothes",
+        "options": [
+          "Small, a little",
+          "Clothes",
+          "Shirt",
+          "Cap, hat"
+        ],
+        "correctAnswerFr": "Vêtements",
+        "optionsFr": [
+          "Petit, un peu",
+          "Vêtements",
+          "Chemise",
+          "Bonnet, chapeau"
+        ],
+        "explain": "\"ልብስ\" = Clothes.",
+        "explainFr": "« ልብስ » = Vêtements."
+      },
+      {
+        "id": "am-k4c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ሸሚዝ\" mean?",
+        "questionFr": "Que veut dire « ሸሚዝ » ?",
+        "correctAnswer": "Shirt",
+        "options": [
+          "Shirt",
+          "Small, a little",
+          "Cap, hat",
+          "Big"
+        ],
+        "correctAnswerFr": "Chemise",
+        "optionsFr": [
+          "Chemise",
+          "Petit, un peu",
+          "Bonnet, chapeau",
+          "Grand"
+        ],
+        "explain": "\"ሸሚዝ\" = Shirt.",
+        "explainFr": "« ሸሚዝ » = Chemise."
+      },
+      {
+        "id": "am-k4c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ኮፍያ\" mean?",
+        "questionFr": "Que veut dire « ኮፍያ » ?",
+        "correctAnswer": "Cap, hat",
+        "options": [
+          "Cloth",
+          "Small, a little",
+          "Cap, hat",
+          "Clothes"
+        ],
+        "correctAnswerFr": "Bonnet, chapeau",
+        "optionsFr": [
+          "Tissu",
+          "Petit, un peu",
+          "Bonnet, chapeau",
+          "Vêtements"
+        ],
+        "explain": "\"ኮፍያ\" = Cap, hat.",
+        "explainFr": "« ኮፍያ » = Bonnet, chapeau."
+      },
+      {
+        "id": "am-k4c1-q9",
+        "type": "multiple-choice",
+        "question": "Which word means clothes?",
+        "questionFr": "Quel mot veut dire vêtements ?",
+        "correctAnswer": "ልብስ",
+        "options": [
+          "ልብስ",
+          "ሳሙና",
+          "ዳቦ",
+          "ብርጭቆ"
+        ]
+      },
+      {
+        "id": "am-k4c1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Big\" in Amharic?",
+        "questionFr": "Comment dit-on « Grand » en amharique ?",
+        "correctAnswer": "ትልቅ",
+        "options": [
+          "ልብስ",
+          "ጨርቅ",
+          "ትልቅ",
+          "ኮፍያ"
+        ],
+        "explain": "\"ትልቅ\" = Big.",
+        "explainFr": "« ትልቅ » = Grand."
+      },
+      {
+        "id": "am-k4c1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shirt\" in Amharic?",
+        "questionFr": "Comment dit-on « Chemise » en amharique ?",
+        "correctAnswer": "ሸሚዝ",
+        "options": [
+          "ሸሚዝ",
+          "ጨርቅ",
+          "ትልቅ",
+          "ኮፍያ"
+        ],
+        "explain": "\"ሸሚዝ\" = Shirt.",
+        "explainFr": "« ሸሚዝ » = Chemise."
+      },
+      {
+        "id": "am-k4c1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cap, hat\" in Amharic?",
+        "questionFr": "Comment dit-on « Bonnet, chapeau » en amharique ?",
+        "correctAnswer": "ኮፍያ",
+        "options": [
+          "ትንሽ",
+          "ሸሚዝ",
+          "ጨርቅ",
+          "ኮፍያ"
+        ],
+        "explain": "\"ኮፍያ\" = Cap, hat.",
+        "explainFr": "« ኮፍያ » = Bonnet, chapeau."
+      },
+      {
+        "id": "am-k4c1-q13",
+        "type": "multiple-choice",
+        "question": "Do what Gash Tesfaye asks: \"ሸሚዙን ይስጡኝ።\"",
+        "questionFr": "Fais ce que demande Gash Tesfaye : « ሸሚዙን ይስጡኝ። »",
+        "correctAnswer": "Give the shirt",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne la chemise",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "\"ሸሚዝ\" = shirt.",
+        "explainFr": "« ሸሚዝ » = chemise.",
+        "act": {
+          "scene": "cloth",
+          "line": "ሸሚዙን ይስጡኝ።",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "am-k4c1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Small, a little\" in Amharic?",
+        "questionFr": "Comment dit-on « Petit, un peu » en amharique ?",
+        "correctAnswer": "ትንሽ",
+        "options": [
+          "ጨርቅ",
+          "ትንሽ",
+          "ትልቅ",
+          "ኮፍያ"
+        ],
+        "explain": "\"ትንሽ\" = Small, a little.",
+        "explainFr": "« ትንሽ » = Petit, un peu."
+      },
+      {
+        "id": "am-k4c1-q15",
+        "type": "type-answer",
+        "question": "Type \"Big\" in Amharic",
+        "questionFr": "Écris « Grand » en amharique",
+        "correctAnswer": "ትልቅ",
+        "explain": "\"ትልቅ\" = Big.",
+        "explainFr": "« ትልቅ » = Grand."
+      },
+      {
+        "id": "am-k4c1-q16",
+        "type": "type-answer",
+        "question": "Type \"Cloth\" in Amharic",
+        "questionFr": "Écris « Tissu » en amharique",
+        "correctAnswer": "ጨርቅ",
+        "explain": "\"ጨርቅ\" = cloth; Ethiopian white cotton is woven on the loom by the ሸማኔ (weaver).",
+        "explainFr": "« ጨርቅ » = tissu ; le coton blanc éthiopien est tissé au métier."
+      },
+      {
+        "id": "am-k4c1-q17",
+        "type": "multiple-choice",
+        "question": "Meron's cloth is very big. Which word fits?",
+        "questionFr": "Le tissu de Meron est très grand. Quel mot convient ?",
+        "correctAnswer": "ትልቅ",
+        "options": [
+          "ትልቅ",
+          "ትንሽ",
+          "አለቀ",
+          "የለም"
+        ]
+      },
+      {
+        "id": "am-k4c1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cloth\" in Amharic?",
+        "questionFr": "Comment dit-on « Tissu » en amharique ?",
+        "correctAnswer": "ጨርቅ",
+        "options": [
+          "ጨርቅ",
+          "ኮፍያ",
+          "ትልቅ",
+          "ትንሽ"
+        ],
+        "explain": "\"ጨርቅ\" = cloth; Ethiopian white cotton is woven on the loom by the ሸማኔ (weaver).",
+        "explainFr": "« ጨርቅ » = tissu ; le coton blanc éthiopien est tissé au métier."
+      },
+      {
+        "id": "am-k4c1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Clothes\" in Amharic?",
+        "questionFr": "Comment dit-on « Vêtements » en amharique ?",
+        "correctAnswer": "ልብስ",
+        "options": [
+          "ጨርቅ",
+          "ልብስ",
+          "ሸሚዝ",
+          "ኮፍያ"
+        ],
+        "explain": "\"ልብስ\" = Clothes.",
+        "explainFr": "« ልብስ » = Vêtements."
+      },
+      {
+        "id": "am-k4c1-q20",
+        "type": "type-answer",
+        "question": "Type \"Small, a little\" in Amharic",
+        "questionFr": "Écris « Petit, un peu » en amharique",
+        "correctAnswer": "ትንሽ",
+        "explain": "\"ትንሽ\" = Small, a little.",
+        "explainFr": "« ትንሽ » = Petit, un peu."
+      }
+    ]
+  },
+  {
+    "id": "am-k4c-2",
+    "stageId": "amharic-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "አዲስ, አሮጌ: new and old at the cloth stall",
+    "titleFr": "አዲስ, አሮጌ : neuf et vieux au stand de tissus",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k4c2-q1",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"አዲስ ጫማ እፈልጋለሁ።\"",
+        "questionFr": "Fais ce que demande Meron : « አዲስ ጫማ እፈልጋለሁ። »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cloth",
+          "Give the sandals",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne les sandales",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "\"ጫማ\" = shoes, \"አዲስ\" = new.",
+        "explainFr": "« ጫማ » = chaussures, « አዲስ » = neuves.",
+        "act": {
+          "scene": "cloth",
+          "line": "አዲስ ጫማ እፈልጋለሁ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k4c2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"አዲስ\" mean?",
+        "questionFr": "Que veut dire « አዲስ » ?",
+        "correctAnswer": "New",
+        "options": [
+          "Shoes",
+          "Old (things)",
+          "New",
+          "It is beautiful"
+        ],
+        "correctAnswerFr": "Neuf",
+        "optionsFr": [
+          "Chaussures",
+          "Vieux (choses)",
+          "Neuf",
+          "C'est beau"
+        ],
+        "explain": "\"አዲስ\" = new: አዲስ አበባ, the capital, is \"new flower\".",
+        "explainFr": "« አዲስ » = neuf : አዲስ አበባ, la capitale, c'est « nouvelle fleur »."
+      },
+      {
+        "id": "am-k4c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"አሮጌ\" mean?",
+        "questionFr": "Que veut dire « አሮጌ » ?",
+        "correctAnswer": "Old (things)",
+        "options": [
+          "New",
+          "Shoes",
+          "Netela (white shawl)",
+          "Old (things)"
+        ],
+        "correctAnswerFr": "Vieux (choses)",
+        "optionsFr": [
+          "Neuf",
+          "Chaussures",
+          "Netela (châle blanc)",
+          "Vieux (choses)"
+        ],
+        "explain": "\"አሮጌ\" = Old (things).",
+        "explainFr": "« አሮጌ » = Vieux (choses)."
+      },
+      {
+        "id": "am-k4c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"ጫማ\" mean?",
+        "questionFr": "Que veut dire « ጫማ » ?",
+        "correctAnswer": "Shoes",
+        "options": [
+          "Shoes",
+          "New",
+          "It is beautiful",
+          "Old (things)"
+        ],
+        "correctAnswerFr": "Chaussures",
+        "optionsFr": [
+          "Chaussures",
+          "Neuf",
+          "C'est beau",
+          "Vieux (choses)"
+        ],
+        "explain": "\"ጫማ\" = Shoes.",
+        "explainFr": "« ጫማ » = Chaussures."
+      },
+      {
+        "id": "am-k4c2-q5",
+        "type": "multiple-choice",
+        "question": "Do what Gash Tesfaye asks: \"ነጠላውን ይስጡኝ።\"",
+        "questionFr": "Fais ce que demande Gash Tesfaye : « ነጠላውን ይስጡኝ። »",
+        "correctAnswer": "Give the head-tie",
+        "options": [
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals",
+          "Give the head-tie"
+        ],
+        "correctAnswerFr": "Donne le foulard",
+        "optionsFr": [
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le foulard"
+        ],
+        "explain": "\"ነጠላ\" = the white shawl.",
+        "explainFr": "« ነጠላ » = le châle blanc.",
+        "act": {
+          "scene": "cloth",
+          "line": "ነጠላውን ይስጡኝ።",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "am-k4c2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ነጠላ\" mean?",
+        "questionFr": "Que veut dire « ነጠላ » ?",
+        "correctAnswer": "Netela (white shawl)",
+        "options": [
+          "Netela (white shawl)",
+          "New",
+          "Look (polite)",
+          "Old (things)"
+        ],
+        "correctAnswerFr": "Netela (châle blanc)",
+        "optionsFr": [
+          "Netela (châle blanc)",
+          "Neuf",
+          "Regardez",
+          "Vieux (choses)"
+        ],
+        "explain": "\"ነጠላ\" = the thin white cotton shawl worn over the head and shoulders.",
+        "explainFr": "« ነጠላ » = le fin châle de coton blanc porté sur la tête et les épaules."
+      },
+      {
+        "id": "am-k4c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ቆንጆ ነው\" mean?",
+        "questionFr": "Que veut dire « ቆንጆ ነው » ?",
+        "correctAnswer": "It is beautiful",
+        "options": [
+          "Netela (white shawl)",
+          "Shoes",
+          "It is beautiful",
+          "Look (polite)"
+        ],
+        "correctAnswerFr": "C'est beau",
+        "optionsFr": [
+          "Netela (châle blanc)",
+          "Chaussures",
+          "C'est beau",
+          "Regardez"
+        ],
+        "explain": "\"ቆንጆ ነው\" = It is beautiful.",
+        "explainFr": "« ቆንጆ ነው » = C'est beau."
+      },
+      {
+        "id": "am-k4c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ይመልከቱ\" mean?",
+        "questionFr": "Que veut dire « ይመልከቱ » ?",
+        "correctAnswer": "Look (polite)",
+        "options": [
+          "Old (things)",
+          "New",
+          "Shoes",
+          "Look (polite)"
+        ],
+        "correctAnswerFr": "Regardez",
+        "optionsFr": [
+          "Vieux (choses)",
+          "Neuf",
+          "Chaussures",
+          "Regardez"
+        ],
+        "explain": "\"ይመልከቱ\" = Look (polite).",
+        "explainFr": "« ይመልከቱ » = Regardez."
+      },
+      {
+        "id": "am-k4c2-q9",
+        "type": "multiple-choice",
+        "question": "\"ጫማዬ አሮጌ ነው።\" What are her shoes like?",
+        "questionFr": "« ጫማዬ አሮጌ ነው። » Comment sont ses chaussures ?",
+        "correctAnswer": "Old",
+        "options": [
+          "Old",
+          "New",
+          "Big",
+          "Red"
+        ],
+        "correctAnswerFr": "Vieilles",
+        "optionsFr": [
+          "Vieilles",
+          "Neuves",
+          "Grandes",
+          "Rouges"
+        ],
+        "explain": "\"ጫማዬ\" = my shoes, \"አሮጌ\" = old.",
+        "explainFr": "« ጫማዬ » = mes chaussures, « አሮጌ » = vieilles."
+      },
+      {
+        "id": "am-k4c2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"New\" in Amharic?",
+        "questionFr": "Comment dit-on « Neuf » en amharique ?",
+        "correctAnswer": "አዲስ",
+        "options": [
+          "አሮጌ",
+          "ጫማ",
+          "አዲስ",
+          "ነጠላ"
+        ],
+        "explain": "\"አዲስ\" = new: አዲስ አበባ, the capital, is \"new flower\".",
+        "explainFr": "« አዲስ » = neuf : አዲስ አበባ, la capitale, c'est « nouvelle fleur »."
+      },
+      {
+        "id": "am-k4c2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Old (things)\" in Amharic?",
+        "questionFr": "Comment dit-on « Vieux (choses) » en amharique ?",
+        "correctAnswer": "አሮጌ",
+        "options": [
+          "ጫማ",
+          "ይመልከቱ",
+          "አሮጌ",
+          "አዲስ"
+        ],
+        "explain": "\"አሮጌ\" = Old (things).",
+        "explainFr": "« አሮጌ » = Vieux (choses)."
+      },
+      {
+        "id": "am-k4c2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is beautiful\" in Amharic?",
+        "questionFr": "Comment dit-on « C'est beau » en amharique ?",
+        "correctAnswer": "ቆንጆ ነው",
+        "options": [
+          "ጫማ",
+          "ቆንጆ ነው",
+          "አሮጌ",
+          "ነጠላ"
+        ],
+        "explain": "\"ቆንጆ ነው\" = It is beautiful.",
+        "explainFr": "« ቆንጆ ነው » = C'est beau."
+      },
+      {
+        "id": "am-k4c2-q13",
+        "type": "multiple-choice",
+        "question": "Meron holds up a netela: \"ይመልከቱ! ቆንጆ ነው!\" What does she say?",
+        "questionFr": "Meron montre un netela : « ይመልከቱ ! ቆንጆ ነው ! » Que dit-elle ?",
+        "correctAnswer": "Look! It is beautiful!",
+        "options": [
+          "Look! It is beautiful!",
+          "Look! It is old!",
+          "Buy it now!",
+          "It is finished!"
+        ],
+        "correctAnswerFr": "Regardez ! C'est beau !",
+        "optionsFr": [
+          "Regardez ! C'est beau !",
+          "Regardez ! C'est vieux !",
+          "Achetez-le !",
+          "C'est fini !"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "ይመልከቱ! ቆንጆ ነው!",
+          "wave": true
+        }
+      },
+      {
+        "id": "am-k4c2-q14",
+        "type": "type-answer",
+        "question": "Type \"New\" in Amharic",
+        "questionFr": "Écris « Neuf » en amharique",
+        "correctAnswer": "አዲስ",
+        "explain": "\"አዲስ\" = new: አዲስ አበባ, the capital, is \"new flower\".",
+        "explainFr": "« አዲስ » = neuf : አዲስ አበባ, la capitale, c'est « nouvelle fleur »."
+      },
+      {
+        "id": "am-k4c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Look (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Regardez » en amharique ?",
+        "correctAnswer": "ይመልከቱ",
+        "options": [
+          "አዲስ",
+          "ቆንጆ ነው",
+          "ይመልከቱ",
+          "ነጠላ"
+        ],
+        "explain": "\"ይመልከቱ\" = Look (polite).",
+        "explainFr": "« ይመልከቱ » = Regardez."
+      },
+      {
+        "id": "am-k4c2-q16",
+        "type": "type-answer",
+        "question": "Type \"Shoes\" in Amharic",
+        "questionFr": "Écris « Chaussures » en amharique",
+        "correctAnswer": "ጫማ",
+        "explain": "\"ጫማ\" = Shoes.",
+        "explainFr": "« ጫማ » = Chaussures."
+      },
+      {
+        "id": "am-k4c2-q17",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ገንዘቡን ይውሰዱ።\"",
+        "questionFr": "Fais ce que demande Meron : « ገንዘቡን ይውሰዱ። »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "Sold: take the money.",
+        "explainFr": "Vendu : prends l'argent.",
+        "act": {
+          "scene": "cloth",
+          "line": "ገንዘቡን ይውሰዱ።",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "am-k4c2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Netela (white shawl)\" in Amharic?",
+        "questionFr": "Comment dit-on « Netela (châle blanc) » en amharique ?",
+        "correctAnswer": "ነጠላ",
+        "options": [
+          "ይመልከቱ",
+          "ጫማ",
+          "ቆንጆ ነው",
+          "ነጠላ"
+        ],
+        "explain": "\"ነጠላ\" = the thin white cotton shawl worn over the head and shoulders.",
+        "explainFr": "« ነጠላ » = le fin châle de coton blanc porté sur la tête et les épaules."
+      },
+      {
+        "id": "am-k4c2-q19",
+        "type": "type-answer",
+        "question": "Type \"Old (things)\" in Amharic",
+        "questionFr": "Écris « Vieux (choses) » en amharique",
+        "correctAnswer": "አሮጌ",
+        "explain": "\"አሮጌ\" = Old (things).",
+        "explainFr": "« አሮጌ » = Vieux (choses)."
+      },
+      {
+        "id": "am-k4c2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shoes\" in Amharic?",
+        "questionFr": "Comment dit-on « Chaussures » en amharique ?",
+        "correctAnswer": "ጫማ",
+        "options": [
+          "አዲስ",
+          "ጫማ",
+          "ይመልከቱ",
+          "አሮጌ"
+        ],
+        "explain": "\"ጫማ\" = Shoes.",
+        "explainFr": "« ጫማ » = Chaussures."
+      }
+    ]
+  },
+  {
+    "id": "am-k4c-3",
+    "stageId": "amharic-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "ትኩስ, ቀዝቃዛ: hot and cold",
+    "titleFr": "ትኩስ, ቀዝቃዛ : chaud et froid",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k4c3-q1",
+        "type": "multiple-choice",
+        "question": "Dawit tastes the wat too fast: \"ትኩስ ነው!\" What happened?",
+        "questionFr": "Dawit goûte le wat trop vite : « ትኩስ ነው ! » Que se passe-t-il ?",
+        "correctAnswer": "It is hot",
+        "options": [
+          "It is hot",
+          "It is cold",
+          "It is old",
+          "It is finished"
+        ],
+        "correctAnswerFr": "C'est chaud",
+        "optionsFr": [
+          "C'est chaud",
+          "C'est froid",
+          "C'est vieux",
+          "C'est fini"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "ትኩስ ነው!"
+        }
+      },
+      {
+        "id": "am-k4c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"ትኩስ\" mean?",
+        "questionFr": "Que veut dire « ትኩስ » ?",
+        "correctAnswer": "Hot (food), fresh",
+        "options": [
+          "Cold water",
+          "Hot (food), fresh",
+          "Wat (stew)",
+          "Cold, cool"
+        ],
+        "correctAnswerFr": "Chaud (plat), frais",
+        "optionsFr": [
+          "Eau fraîche",
+          "Chaud (plat), frais",
+          "Wat (ragoût)",
+          "Froid, frais"
+        ],
+        "explain": "\"ትኩስ\" = hot from the fire, or fresh: ትኩስ ቡና = hot coffee.",
+        "explainFr": "« ትኩስ » = chaud du feu, ou frais : ትኩስ ቡና = café chaud."
+      },
+      {
+        "id": "am-k4c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ቀዝቃዛ\" mean?",
+        "questionFr": "Que veut dire « ቀዝቃዛ » ?",
+        "correctAnswer": "Cold, cool",
+        "options": [
+          "Meat",
+          "Cold, cool",
+          "Cold water",
+          "It is hot (weather)"
+        ],
+        "correctAnswerFr": "Froid, frais",
+        "optionsFr": [
+          "Viande",
+          "Froid, frais",
+          "Eau fraîche",
+          "Il fait chaud"
+        ],
+        "explain": "\"ቀዝቃዛ\" = Cold, cool.",
+        "explainFr": "« ቀዝቃዛ » = Froid, frais."
+      },
+      {
+        "id": "am-k4c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"ወጥ\" mean?",
+        "questionFr": "Que veut dire « ወጥ » ?",
+        "correctAnswer": "Wat (stew)",
+        "options": [
+          "Wat (stew)",
+          "It is hot (weather)",
+          "Hot (food), fresh",
+          "Cold, cool"
+        ],
+        "correctAnswerFr": "Wat (ragoût)",
+        "optionsFr": [
+          "Wat (ragoût)",
+          "Il fait chaud",
+          "Chaud (plat), frais",
+          "Froid, frais"
+        ],
+        "explain": "\"ወጥ\" = Wat (stew).",
+        "explainFr": "« ወጥ » = Wat (ragoût)."
+      },
+      {
+        "id": "am-k4c3-q5",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ወጡ ቀዘቀዘ። እንጨት ያምጡ።\"",
+        "questionFr": "Fais ce que demande Meron : « ወጡ ቀዘቀዘ። እንጨት ያምጡ። »",
+        "correctAnswer": "Bring the firewood",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte le bois",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "The wat has gone cold (\"ቀዘቀዘ\"): bring firewood to warm it.",
+        "explainFr": "Le wat a refroidi (« ቀዘቀዘ ») : apporte du bois pour le réchauffer.",
+        "act": {
+          "scene": "kitchen",
+          "line": "ወጡ ቀዘቀዘ። እንጨት ያምጡ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k4c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ሥጋ\" mean?",
+        "questionFr": "Que veut dire « ሥጋ » ?",
+        "correctAnswer": "Meat",
+        "options": [
+          "Hot (food), fresh",
+          "Meat",
+          "Cold, cool",
+          "Wat (stew)"
+        ],
+        "correctAnswerFr": "Viande",
+        "optionsFr": [
+          "Chaud (plat), frais",
+          "Viande",
+          "Froid, frais",
+          "Wat (ragoût)"
+        ],
+        "explain": "\"ሥጋ\" = Meat.",
+        "explainFr": "« ሥጋ » = Viande."
+      },
+      {
+        "id": "am-k4c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ቀዝቃዛ ውሃ\" mean?",
+        "questionFr": "Que veut dire « ቀዝቃዛ ውሃ » ?",
+        "correctAnswer": "Cold water",
+        "options": [
+          "It is hot (weather)",
+          "Wat (stew)",
+          "Hot (food), fresh",
+          "Cold water"
+        ],
+        "correctAnswerFr": "Eau fraîche",
+        "optionsFr": [
+          "Il fait chaud",
+          "Wat (ragoût)",
+          "Chaud (plat), frais",
+          "Eau fraîche"
+        ],
+        "explain": "\"ቀዝቃዛ ውሃ\" = Cold water.",
+        "explainFr": "« ቀዝቃዛ ውሃ » = Eau fraîche."
+      },
+      {
+        "id": "am-k4c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ሞቃት ነው\" mean?",
+        "questionFr": "Que veut dire « ሞቃት ነው » ?",
+        "correctAnswer": "It is hot (weather)",
+        "options": [
+          "Wat (stew)",
+          "It is hot (weather)",
+          "Cold, cool",
+          "Cold water"
+        ],
+        "correctAnswerFr": "Il fait chaud",
+        "optionsFr": [
+          "Wat (ragoût)",
+          "Il fait chaud",
+          "Froid, frais",
+          "Eau fraîche"
+        ],
+        "explain": "\"ሞቃት ነው\" = It is hot (weather).",
+        "explainFr": "« ሞቃት ነው » = Il fait chaud."
+      },
+      {
+        "id": "am-k4c3-q9",
+        "type": "multiple-choice",
+        "question": "A hot day. What do you ask for?",
+        "questionFr": "Une journée chaude. Que demandes-tu ?",
+        "correctAnswer": "ቀዝቃዛ ውሃ",
+        "options": [
+          "ቀዝቃዛ ውሃ",
+          "ወጥ",
+          "እንጨት",
+          "ጨርቅ"
+        ]
+      },
+      {
+        "id": "am-k4c3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wat (stew)\" in Amharic?",
+        "questionFr": "Comment dit-on « Wat (ragoût) » en amharique ?",
+        "correctAnswer": "ወጥ",
+        "options": [
+          "ሞቃት ነው",
+          "ትኩስ",
+          "ቀዝቃዛ ውሃ",
+          "ወጥ"
+        ],
+        "explain": "\"ወጥ\" = Wat (stew).",
+        "explainFr": "« ወጥ » = Wat (ragoût)."
+      },
+      {
+        "id": "am-k4c3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is hot (weather)\" in Amharic?",
+        "questionFr": "Comment dit-on « Il fait chaud » en amharique ?",
+        "correctAnswer": "ሞቃት ነው",
+        "options": [
+          "ሞቃት ነው",
+          "ቀዝቃዛ",
+          "ወጥ",
+          "ቀዝቃዛ ውሃ"
+        ],
+        "explain": "\"ሞቃት ነው\" = It is hot (weather).",
+        "explainFr": "« ሞቃት ነው » = Il fait chaud."
+      },
+      {
+        "id": "am-k4c3-q12",
+        "type": "type-answer",
+        "question": "Type \"Wat (stew)\" in Amharic",
+        "questionFr": "Écris « Wat (ragoût) » en amharique",
+        "correctAnswer": "ወጥ",
+        "explain": "\"ወጥ\" = Wat (stew).",
+        "explainFr": "« ወጥ » = Wat (ragoût)."
+      },
+      {
+        "id": "am-k4c3-q13",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ምግቡን ያምጡ፣ ወጡ እና ሥጋው።\"",
+        "questionFr": "Fais ce que demande Meron : « ምግቡን ያምጡ፣ ወጡ እና ሥጋው። »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "Bring the food: the wat and the meat.",
+        "explainFr": "Apporte le repas : le wat et la viande.",
+        "act": {
+          "scene": "kitchen",
+          "line": "ምግቡን ያምጡ፣ ወጡ እና ሥጋው።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k4c3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cold water\" in Amharic?",
+        "questionFr": "Comment dit-on « Eau fraîche » en amharique ?",
+        "correctAnswer": "ቀዝቃዛ ውሃ",
+        "options": [
+          "ወጥ",
+          "ቀዝቃዛ ውሃ",
+          "ሞቃት ነው",
+          "ትኩስ"
+        ],
+        "explain": "\"ቀዝቃዛ ውሃ\" = Cold water.",
+        "explainFr": "« ቀዝቃዛ ውሃ » = Eau fraîche."
+      },
+      {
+        "id": "am-k4c3-q15",
+        "type": "type-answer",
+        "question": "Type \"Cold, cool\" in Amharic",
+        "questionFr": "Écris « Froid, frais » en amharique",
+        "correctAnswer": "ቀዝቃዛ",
+        "explain": "\"ቀዝቃዛ\" = Cold, cool.",
+        "explainFr": "« ቀዝቃዛ » = Froid, frais."
+      },
+      {
+        "id": "am-k4c3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hot (food), fresh\" in Amharic?",
+        "questionFr": "Comment dit-on « Chaud (plat), frais » en amharique ?",
+        "correctAnswer": "ትኩስ",
+        "options": [
+          "ሥጋ",
+          "ቀዝቃዛ",
+          "ትኩስ",
+          "ወጥ"
+        ],
+        "explain": "\"ትኩስ\" = hot from the fire, or fresh: ትኩስ ቡና = hot coffee.",
+        "explainFr": "« ትኩስ » = chaud du feu, ou frais : ትኩስ ቡና = café chaud."
+      },
+      {
+        "id": "am-k4c3-q17",
+        "type": "type-answer",
+        "question": "Say \"cold, cool\".",
+        "questionFr": "Dis « froid, frais ».",
+        "correctAnswer": "ቀዝቃዛ"
+      },
+      {
+        "id": "am-k4c3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cold, cool\" in Amharic?",
+        "questionFr": "Comment dit-on « Froid, frais » en amharique ?",
+        "correctAnswer": "ቀዝቃዛ",
+        "options": [
+          "ቀዝቃዛ",
+          "ቀዝቃዛ ውሃ",
+          "ሞቃት ነው",
+          "ወጥ"
+        ],
+        "explain": "\"ቀዝቃዛ\" = Cold, cool.",
+        "explainFr": "« ቀዝቃዛ » = Froid, frais."
+      },
+      {
+        "id": "am-k4c3-q19",
+        "type": "type-answer",
+        "question": "Type \"Hot (food), fresh\" in Amharic",
+        "questionFr": "Écris « Chaud (plat), frais » en amharique",
+        "correctAnswer": "ትኩስ",
+        "explain": "\"ትኩስ\" = hot from the fire, or fresh: ትኩስ ቡና = hot coffee.",
+        "explainFr": "« ትኩስ » = chaud du feu, ou frais : ትኩስ ቡና = café chaud."
+      },
+      {
+        "id": "am-k4c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Meat\" in Amharic?",
+        "questionFr": "Comment dit-on « Viande » en amharique ?",
+        "correctAnswer": "ሥጋ",
+        "options": [
+          "ቀዝቃዛ ውሃ",
+          "ሞቃት ነው",
+          "ቀዝቃዛ",
+          "ሥጋ"
+        ],
+        "explain": "\"ሥጋ\" = Meat.",
+        "explainFr": "« ሥጋ » = Viande."
+      }
+    ]
+  },
+  {
+    "id": "am-k4c-4",
+    "stageId": "amharic-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "ውድ ነው: dear, cheap, heavy, light",
+    "titleFr": "ውድ ነው : cher, bon marché, lourd, léger",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k4c4-q1",
+        "type": "multiple-choice",
+        "question": "The netela is 2,000 birr. Meron gasps: \"ውድ ነው!\" What does she mean?",
+        "questionFr": "Le netela coûte 2 000 birr. Meron s'exclame : « ውድ ነው ! » Que veut-elle dire ?",
+        "correctAnswer": "It is expensive",
+        "options": [
+          "It is expensive",
+          "It is cheap",
+          "It is heavy",
+          "It is beautiful"
+        ],
+        "correctAnswerFr": "C'est cher",
+        "optionsFr": [
+          "C'est cher",
+          "C'est bon marché",
+          "C'est lourd",
+          "C'est beau"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "ውድ ነው!"
+        }
+      },
+      {
+        "id": "am-k4c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"ውድ ነው\" mean?",
+        "questionFr": "Que veut dire « ውድ ነው » ?",
+        "correctAnswer": "It is expensive",
+        "options": [
+          "It is expensive",
+          "Light, easy",
+          "Lower it a little",
+          "Price"
+        ],
+        "correctAnswerFr": "C'est cher",
+        "optionsFr": [
+          "C'est cher",
+          "Léger, facile",
+          "Baissez un peu",
+          "Prix"
+        ],
+        "explain": "\"ውድ\" = dear: expensive, and also beloved.",
+        "explainFr": "« ውድ » = cher : coûteux, et aussi bien-aimé."
+      },
+      {
+        "id": "am-k4c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ርካሽ ነው\" mean?",
+        "questionFr": "Que veut dire « ርካሽ ነው » ?",
+        "correctAnswer": "It is cheap",
+        "options": [
+          "It is expensive",
+          "It is cheap",
+          "Light, easy",
+          "Heavy, hard"
+        ],
+        "correctAnswerFr": "C'est bon marché",
+        "optionsFr": [
+          "C'est cher",
+          "C'est bon marché",
+          "Léger, facile",
+          "Lourd, difficile"
+        ],
+        "explain": "\"ርካሽ ነው\" = It is cheap.",
+        "explainFr": "« ርካሽ ነው » = C'est bon marché."
+      },
+      {
+        "id": "am-k4c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"ትንሽ ይቀንሱ\" mean?",
+        "questionFr": "Que veut dire « ትንሽ ይቀንሱ » ?",
+        "correctAnswer": "Lower it a little",
+        "options": [
+          "Lower it a little",
+          "Price",
+          "Light, easy",
+          "Heavy, hard"
+        ],
+        "correctAnswerFr": "Baissez un peu",
+        "optionsFr": [
+          "Baissez un peu",
+          "Prix",
+          "Léger, facile",
+          "Lourd, difficile"
+        ],
+        "explain": "\"ይቀንሱ\" = reduce, lower (polite): what you say when you bargain.",
+        "explainFr": "« ይቀንሱ » = réduisez (poli) : ce qu'on dit en marchandant."
+      },
+      {
+        "id": "am-k4c4-q5",
+        "type": "multiple-choice",
+        "question": "Meron wants a lower price. What does she say?",
+        "questionFr": "Meron veut un prix plus bas. Que dit-elle ?",
+        "correctAnswer": "ትንሽ ይቀንሱ",
+        "options": [
+          "ትንሽ ይቀንሱ",
+          "ርካሽ ነው",
+          "መልሱን ይስጡኝ",
+          "ቆንጆ ነው"
+        ]
+      },
+      {
+        "id": "am-k4c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ከባድ\" mean?",
+        "questionFr": "Que veut dire « ከባድ » ?",
+        "correctAnswer": "Heavy, hard",
+        "options": [
+          "Lower it a little",
+          "Light, easy",
+          "It is expensive",
+          "Heavy, hard"
+        ],
+        "correctAnswerFr": "Lourd, difficile",
+        "optionsFr": [
+          "Baissez un peu",
+          "Léger, facile",
+          "C'est cher",
+          "Lourd, difficile"
+        ],
+        "explain": "\"ከባድ\" = Heavy, hard.",
+        "explainFr": "« ከባድ » = Lourd, difficile."
+      },
+      {
+        "id": "am-k4c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ቀላል\" mean?",
+        "questionFr": "Que veut dire « ቀላል » ?",
+        "correctAnswer": "Light, easy",
+        "options": [
+          "It is cheap",
+          "Light, easy",
+          "Heavy, hard",
+          "Lower it a little"
+        ],
+        "correctAnswerFr": "Léger, facile",
+        "optionsFr": [
+          "C'est bon marché",
+          "Léger, facile",
+          "Lourd, difficile",
+          "Baissez un peu"
+        ],
+        "explain": "\"ቀላል\" = Light, easy.",
+        "explainFr": "« ቀላል » = Léger, facile."
+      },
+      {
+        "id": "am-k4c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ዋጋ\" mean?",
+        "questionFr": "Que veut dire « ዋጋ » ?",
+        "correctAnswer": "Price",
+        "options": [
+          "It is expensive",
+          "Price",
+          "Lower it a little",
+          "Heavy, hard"
+        ],
+        "correctAnswerFr": "Prix",
+        "optionsFr": [
+          "C'est cher",
+          "Prix",
+          "Baissez un peu",
+          "Lourd, difficile"
+        ],
+        "explain": "\"ዋጋ\" = Price.",
+        "explainFr": "« ዋጋ » = Prix."
+      },
+      {
+        "id": "am-k4c4-q9",
+        "type": "multiple-choice",
+        "question": "Dawit lifts the sack of rice: \"ከባድ ነው!\" How is it?",
+        "questionFr": "Dawit soulève le sac de riz : « ከባድ ነው ! » Comment est-il ?",
+        "correctAnswer": "Heavy",
+        "options": [
+          "Heavy",
+          "Light",
+          "Cheap",
+          "Cold"
+        ],
+        "correctAnswerFr": "Lourd",
+        "optionsFr": [
+          "Lourd",
+          "Léger",
+          "Bon marché",
+          "Froid"
+        ]
+      },
+      {
+        "id": "am-k4c4-q10",
+        "type": "type-answer",
+        "question": "Type \"It is expensive\" in Amharic",
+        "questionFr": "Écris « C'est cher » en amharique",
+        "correctAnswer": "ውድ ነው",
+        "explain": "\"ውድ\" = dear: expensive, and also beloved.",
+        "explainFr": "« ውድ » = cher : coûteux, et aussi bien-aimé."
+      },
+      {
+        "id": "am-k4c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is expensive\" in Amharic?",
+        "questionFr": "Comment dit-on « C'est cher » en amharique ?",
+        "correctAnswer": "ውድ ነው",
+        "options": [
+          "ውድ ነው",
+          "ቀላል",
+          "ርካሽ ነው",
+          "ከባድ"
+        ],
+        "explain": "\"ውድ\" = dear: expensive, and also beloved.",
+        "explainFr": "« ውድ » = cher : coûteux, et aussi bien-aimé."
+      },
+      {
+        "id": "am-k4c4-q12",
+        "type": "type-answer",
+        "question": "Type \"It is cheap\" in Amharic",
+        "questionFr": "Écris « C'est bon marché » en amharique",
+        "correctAnswer": "ርካሽ ነው",
+        "explain": "\"ርካሽ ነው\" = It is cheap.",
+        "explainFr": "« ርካሽ ነው » = C'est bon marché."
+      },
+      {
+        "id": "am-k4c4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Gash Tesfaye asks: \"ርካሽ ነው! ጨርቁን ይስጡኝ።\"",
+        "questionFr": "Fais ce que demande Gash Tesfaye : « ርካሽ ነው! ጨርቁን ይስጡኝ። »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales"
+        ],
+        "explain": "A cheap price: he buys the cloth.",
+        "explainFr": "Un bon prix : il achète le tissu.",
+        "act": {
+          "scene": "cloth",
+          "line": "ርካሽ ነው! ጨርቁን ይስጡኝ።",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "am-k4c4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Price\" in Amharic?",
+        "questionFr": "Comment dit-on « Prix » en amharique ?",
+        "correctAnswer": "ዋጋ",
+        "options": [
+          "ዋጋ",
+          "ትንሽ ይቀንሱ",
+          "ውድ ነው",
+          "ቀላል"
+        ],
+        "explain": "\"ዋጋ\" = Price.",
+        "explainFr": "« ዋጋ » = Prix."
+      },
+      {
+        "id": "am-k4c4-q15",
+        "type": "type-answer",
+        "question": "Type \"Lower it a little\" in Amharic",
+        "questionFr": "Écris « Baissez un peu » en amharique",
+        "correctAnswer": "ትንሽ ይቀንሱ",
+        "explain": "\"ይቀንሱ\" = reduce, lower (polite): what you say when you bargain.",
+        "explainFr": "« ይቀንሱ » = réduisez (poli) : ce qu'on dit en marchandant."
+      },
+      {
+        "id": "am-k4c4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lower it a little\" in Amharic?",
+        "questionFr": "Comment dit-on « Baissez un peu » en amharique ?",
+        "correctAnswer": "ትንሽ ይቀንሱ",
+        "options": [
+          "ከባድ",
+          "ዋጋ",
+          "ውድ ነው",
+          "ትንሽ ይቀንሱ"
+        ],
+        "explain": "\"ይቀንሱ\" = reduce, lower (polite): what you say when you bargain.",
+        "explainFr": "« ይቀንሱ » = réduisez (poli) : ce qu'on dit en marchandant."
+      },
+      {
+        "id": "am-k4c4-q17",
+        "type": "multiple-choice",
+        "question": "A feather is … ?",
+        "questionFr": "Une plume est … ?",
+        "correctAnswer": "ቀላል",
+        "options": [
+          "ቀላል",
+          "ከባድ",
+          "ውድ ነው",
+          "ትኩስ ነው"
+        ]
+      },
+      {
+        "id": "am-k4c4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Light, easy\" in Amharic?",
+        "questionFr": "Comment dit-on « Léger, facile » en amharique ?",
+        "correctAnswer": "ቀላል",
+        "options": [
+          "ዋጋ",
+          "ቀላል",
+          "ከባድ",
+          "ርካሽ ነው"
+        ],
+        "explain": "\"ቀላል\" = Light, easy.",
+        "explainFr": "« ቀላል » = Léger, facile."
+      },
+      {
+        "id": "am-k4c4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Heavy, hard\" in Amharic?",
+        "questionFr": "Comment dit-on « Lourd, difficile » en amharique ?",
+        "correctAnswer": "ከባድ",
+        "options": [
+          "ቀላል",
+          "ትንሽ ይቀንሱ",
+          "ከባድ",
+          "ውድ ነው"
+        ],
+        "explain": "\"ከባድ\" = Heavy, hard.",
+        "explainFr": "« ከባድ » = Lourd, difficile."
+      },
+      {
+        "id": "am-k4c4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is cheap\" in Amharic?",
+        "questionFr": "Comment dit-on « C'est bon marché » en amharique ?",
+        "correctAnswer": "ርካሽ ነው",
+        "options": [
+          "ከባድ",
+          "ዋጋ",
+          "ውድ ነው",
+          "ርካሽ ነው"
+        ],
+        "explain": "\"ርካሽ ነው\" = It is cheap.",
+        "explainFr": "« ርካሽ ነው » = C'est bon marché."
+      }
+    ]
+  },
+  {
+    "id": "am-k4c-5",
+    "stageId": "amharic-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the describing chest",
+    "titleFr": "Révision : le coffre des descriptions",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k4c5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hot (food), fresh\" in Amharic?",
+        "questionFr": "Comment dit-on « Chaud (plat), frais » en amharique ?",
+        "correctAnswer": "ትኩስ",
+        "options": [
+          "ሥጋ",
+          "ቀዝቃዛ",
+          "ትኩስ",
+          "ወጥ"
+        ],
+        "explain": "\"ትኩስ\" = hot from the fire, or fresh: ትኩስ ቡና = hot coffee.",
+        "explainFr": "« ትኩስ » = chaud du feu, ou frais : ትኩስ ቡና = café chaud."
+      },
+      {
+        "id": "am-k4c5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cold water\" in Amharic?",
+        "questionFr": "Comment dit-on « Eau fraîche » en amharique ?",
+        "correctAnswer": "ቀዝቃዛ ውሃ",
+        "options": [
+          "ወጥ",
+          "ቀዝቃዛ ውሃ",
+          "ሞቃት ነው",
+          "ትኩስ"
+        ],
+        "explain": "\"ቀዝቃዛ ውሃ\" = Cold water.",
+        "explainFr": "« ቀዝቃዛ ውሃ » = Eau fraîche."
+      },
+      {
+        "id": "am-k4c5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ቆንጆ ነው\" mean?",
+        "questionFr": "Que veut dire « ቆንጆ ነው » ?",
+        "correctAnswer": "It is beautiful",
+        "options": [
+          "Netela (white shawl)",
+          "Shoes",
+          "It is beautiful",
+          "Look (polite)"
+        ],
+        "correctAnswerFr": "C'est beau",
+        "optionsFr": [
+          "Netela (châle blanc)",
+          "Chaussures",
+          "C'est beau",
+          "Regardez"
+        ],
+        "explain": "\"ቆንጆ ነው\" = It is beautiful.",
+        "explainFr": "« ቆንጆ ነው » = C'est beau."
+      },
+      {
+        "id": "am-k4c5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"ልብስ\" mean?",
+        "questionFr": "Que veut dire « ልብስ » ?",
+        "correctAnswer": "Clothes",
+        "options": [
+          "Small, a little",
+          "Clothes",
+          "Shirt",
+          "Cap, hat"
+        ],
+        "correctAnswerFr": "Vêtements",
+        "optionsFr": [
+          "Petit, un peu",
+          "Vêtements",
+          "Chemise",
+          "Bonnet, chapeau"
+        ],
+        "explain": "\"ልብስ\" = Clothes.",
+        "explainFr": "« ልብስ » = Vêtements."
+      },
+      {
+        "id": "am-k4c5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"ሞቃት ነው\" mean?",
+        "questionFr": "Que veut dire « ሞቃት ነው » ?",
+        "correctAnswer": "It is hot (weather)",
+        "options": [
+          "Wat (stew)",
+          "It is hot (weather)",
+          "Cold, cool",
+          "Cold water"
+        ],
+        "correctAnswerFr": "Il fait chaud",
+        "optionsFr": [
+          "Wat (ragoût)",
+          "Il fait chaud",
+          "Froid, frais",
+          "Eau fraîche"
+        ],
+        "explain": "\"ሞቃት ነው\" = It is hot (weather).",
+        "explainFr": "« ሞቃት ነው » = Il fait chaud."
+      },
+      {
+        "id": "am-k4c5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Price\" in Amharic?",
+        "questionFr": "Comment dit-on « Prix » en amharique ?",
+        "correctAnswer": "ዋጋ",
+        "options": [
+          "ዋጋ",
+          "ትንሽ ይቀንሱ",
+          "ውድ ነው",
+          "ቀላል"
+        ],
+        "explain": "\"ዋጋ\" = Price.",
+        "explainFr": "« ዋጋ » = Prix."
+      },
+      {
+        "id": "am-k4c5-q7",
+        "type": "multiple-choice",
+        "question": "A feather is … ?",
+        "questionFr": "Une plume est … ?",
+        "correctAnswer": "ቀላል",
+        "options": [
+          "ቀላል",
+          "ከባድ",
+          "ውድ ነው",
+          "ትኩስ ነው"
+        ]
+      },
+      {
+        "id": "am-k4c5-q8",
+        "type": "type-answer",
+        "question": "Type \"Cloth\" in Amharic",
+        "questionFr": "Écris « Tissu » en amharique",
+        "correctAnswer": "ጨርቅ",
+        "explain": "\"ጨርቅ\" = cloth; Ethiopian white cotton is woven on the loom by the ሸማኔ (weaver).",
+        "explainFr": "« ጨርቅ » = tissu ; le coton blanc éthiopien est tissé au métier."
+      },
+      {
+        "id": "am-k4c5-q9",
+        "type": "type-answer",
+        "question": "Say \"cold, cool\".",
+        "questionFr": "Dis « froid, frais ».",
+        "correctAnswer": "ቀዝቃዛ"
+      },
+      {
+        "id": "am-k4c5-q10",
+        "type": "multiple-choice",
+        "question": "\"ጫማዬ አሮጌ ነው።\" What are her shoes like?",
+        "questionFr": "« ጫማዬ አሮጌ ነው። » Comment sont ses chaussures ?",
+        "correctAnswer": "Old",
+        "options": [
+          "Old",
+          "New",
+          "Big",
+          "Red"
+        ],
+        "correctAnswerFr": "Vieilles",
+        "optionsFr": [
+          "Vieilles",
+          "Neuves",
+          "Grandes",
+          "Rouges"
+        ],
+        "explain": "\"ጫማዬ\" = my shoes, \"አሮጌ\" = old.",
+        "explainFr": "« ጫማዬ » = mes chaussures, « አሮጌ » = vieilles."
+      },
+      {
+        "id": "am-k4c5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Netela (white shawl)\" in Amharic?",
+        "questionFr": "Comment dit-on « Netela (châle blanc) » en amharique ?",
+        "correctAnswer": "ነጠላ",
+        "options": [
+          "ይመልከቱ",
+          "ጫማ",
+          "ቆንጆ ነው",
+          "ነጠላ"
+        ],
+        "explain": "\"ነጠላ\" = the thin white cotton shawl worn over the head and shoulders.",
+        "explainFr": "« ነጠላ » = le fin châle de coton blanc porté sur la tête et les épaules."
+      },
+      {
+        "id": "am-k4c5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shirt\" in Amharic?",
+        "questionFr": "Comment dit-on « Chemise » en amharique ?",
+        "correctAnswer": "ሸሚዝ",
+        "options": [
+          "ሸሚዝ",
+          "ጨርቅ",
+          "ትልቅ",
+          "ኮፍያ"
+        ],
+        "explain": "\"ሸሚዝ\" = Shirt.",
+        "explainFr": "« ሸሚዝ » = Chemise."
+      },
+      {
+        "id": "am-k4c5-q13",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ምግቡን ያምጡ፣ ወጡ እና ሥጋው።\"",
+        "questionFr": "Fais ce que demande Meron : « ምግቡን ያምጡ፣ ወጡ እና ሥጋው። »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "Bring the food: the wat and the meat.",
+        "explainFr": "Apporte le repas : le wat et la viande.",
+        "act": {
+          "scene": "kitchen",
+          "line": "ምግቡን ያምጡ፣ ወጡ እና ሥጋው።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k4c5-q14",
+        "type": "multiple-choice",
+        "question": "Meron wants a lower price. What does she say?",
+        "questionFr": "Meron veut un prix plus bas. Que dit-elle ?",
+        "correctAnswer": "ትንሽ ይቀንሱ",
+        "options": [
+          "ትንሽ ይቀንሱ",
+          "ርካሽ ነው",
+          "መልሱን ይስጡኝ",
+          "ቆንጆ ነው"
+        ]
+      },
+      {
+        "id": "am-k4c5-q15",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ትልቁን ጨርቅ ይስጡኝ።\"",
+        "questionFr": "Fais ce que demande Meron : « ትልቁን ጨርቅ ይስጡኝ። »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "\"ትልቁን\" = the big one: the big cloth.",
+        "explainFr": "« ትልቁን » = le grand : le grand tissu.",
+        "act": {
+          "scene": "cloth",
+          "line": "ትልቁን ጨርቅ ይስጡኝ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k4c5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Light, easy\" in Amharic?",
+        "questionFr": "Comment dit-on « Léger, facile » en amharique ?",
+        "correctAnswer": "ቀላል",
+        "options": [
+          "ዋጋ",
+          "ቀላል",
+          "ከባድ",
+          "ርካሽ ነው"
+        ],
+        "explain": "\"ቀላል\" = Light, easy.",
+        "explainFr": "« ቀላል » = Léger, facile."
+      },
+      {
+        "id": "am-k4c5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"ይመልከቱ\" mean?",
+        "questionFr": "Que veut dire « ይመልከቱ » ?",
+        "correctAnswer": "Look (polite)",
+        "options": [
+          "Old (things)",
+          "New",
+          "Shoes",
+          "Look (polite)"
+        ],
+        "correctAnswerFr": "Regardez",
+        "optionsFr": [
+          "Vieux (choses)",
+          "Neuf",
+          "Chaussures",
+          "Regardez"
+        ],
+        "explain": "\"ይመልከቱ\" = Look (polite).",
+        "explainFr": "« ይመልከቱ » = Regardez."
+      },
+      {
+        "id": "am-k4c5-q18",
+        "type": "multiple-choice",
+        "question": "Do what Gash Tesfaye asks: \"ርካሽ ነው! ጨርቁን ይስጡኝ።\"",
+        "questionFr": "Fais ce que demande Gash Tesfaye : « ርካሽ ነው! ጨርቁን ይስጡኝ። »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales"
+        ],
+        "explain": "A cheap price: he buys the cloth.",
+        "explainFr": "Un bon prix : il achète le tissu.",
+        "act": {
+          "scene": "cloth",
+          "line": "ርካሽ ነው! ጨርቁን ይስጡኝ።",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "am-k4c5-q19",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ገንዘቡን ይውሰዱ።\"",
+        "questionFr": "Fais ce que demande Meron : « ገንዘቡን ይውሰዱ። »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "Sold: take the money.",
+        "explainFr": "Vendu : prends l'argent.",
+        "act": {
+          "scene": "cloth",
+          "line": "ገንዘቡን ይውሰዱ።",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "am-k4c5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"ትልቅ\" mean?",
+        "questionFr": "Que veut dire « ትልቅ » ?",
+        "correctAnswer": "Big",
+        "options": [
+          "Shirt",
+          "Cap, hat",
+          "Big",
+          "Small, a little"
+        ],
+        "correctAnswerFr": "Grand",
+        "optionsFr": [
+          "Chemise",
+          "Bonnet, chapeau",
+          "Grand",
+          "Petit, un peu"
+        ],
+        "explain": "\"ትልቅ\" = Big.",
+        "explainFr": "« ትልቅ » = Grand."
+      }
+    ]
+  },
+  {
+    "id": "am-k4c-6",
+    "stageId": "amharic-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Shopping at the cloth stall",
+    "titleFr": "Les courses au stand de tissus",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k4c6-q1",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ትልቁን ጨርቅ ይስጡኝ።\"",
+        "questionFr": "Fais ce que demande Meron : « ትልቁን ጨርቅ ይስጡኝ። »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "The big cloth.",
+        "explainFr": "Le grand tissu.",
+        "act": {
+          "scene": "cloth",
+          "line": "ትልቁን ጨርቅ ይስጡኝ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k4c6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"ሥጋ\" mean?",
+        "questionFr": "Que veut dire « ሥጋ » ?",
+        "correctAnswer": "Meat",
+        "options": [
+          "Hot (food), fresh",
+          "Meat",
+          "Cold, cool",
+          "Wat (stew)"
+        ],
+        "correctAnswerFr": "Viande",
+        "optionsFr": [
+          "Chaud (plat), frais",
+          "Viande",
+          "Froid, frais",
+          "Wat (ragoût)"
+        ],
+        "explain": "\"ሥጋ\" = Meat.",
+        "explainFr": "« ሥጋ » = Viande."
+      },
+      {
+        "id": "am-k4c6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Netela (white shawl)\" in Amharic?",
+        "questionFr": "Comment dit-on « Netela (châle blanc) » en amharique ?",
+        "correctAnswer": "ነጠላ",
+        "options": [
+          "ይመልከቱ",
+          "ጫማ",
+          "ቆንጆ ነው",
+          "ነጠላ"
+        ],
+        "explain": "\"ነጠላ\" = the thin white cotton shawl worn over the head and shoulders.",
+        "explainFr": "« ነጠላ » = le fin châle de coton blanc porté sur la tête et les épaules."
+      },
+      {
+        "id": "am-k4c6-q4",
+        "type": "multiple-choice",
+        "question": "Meron: \"ውድ ነው። ትንሽ ይቀንሱ።\" What is she doing?",
+        "questionFr": "Meron : « ውድ ነው። ትንሽ ይቀንሱ። » Que fait-elle ?",
+        "correctAnswer": "Bargaining",
+        "options": [
+          "Bargaining",
+          "Singing",
+          "Cooking",
+          "Sleeping"
+        ],
+        "correctAnswerFr": "Elle marchande",
+        "optionsFr": [
+          "Elle marchande",
+          "Elle chante",
+          "Elle cuisine",
+          "Elle dort"
+        ]
+      },
+      {
+        "id": "am-k4c6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"ሞቃት ነው\" mean?",
+        "questionFr": "Que veut dire « ሞቃት ነው » ?",
+        "correctAnswer": "It is hot (weather)",
+        "options": [
+          "Wat (stew)",
+          "It is hot (weather)",
+          "Cold, cool",
+          "Cold water"
+        ],
+        "correctAnswerFr": "Il fait chaud",
+        "optionsFr": [
+          "Wat (ragoût)",
+          "Il fait chaud",
+          "Froid, frais",
+          "Eau fraîche"
+        ],
+        "explain": "\"ሞቃት ነው\" = It is hot (weather).",
+        "explainFr": "« ሞቃት ነው » = Il fait chaud."
+      },
+      {
+        "id": "am-k4c6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shirt\" in Amharic?",
+        "questionFr": "Comment dit-on « Chemise » en amharique ?",
+        "correctAnswer": "ሸሚዝ",
+        "options": [
+          "ሸሚዝ",
+          "ጨርቅ",
+          "ትልቅ",
+          "ኮፍያ"
+        ],
+        "explain": "\"ሸሚዝ\" = Shirt.",
+        "explainFr": "« ሸሚዝ » = Chemise."
+      },
+      {
+        "id": "am-k4c6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Dawit asks: \"አዲስ ጫማ እፈልጋለሁ።\"",
+        "questionFr": "Fais ce que demande Dawit : « አዲስ ጫማ እፈልጋለሁ። »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cloth",
+          "Give the sandals",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne les sandales",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "New shoes.",
+        "explainFr": "Des chaussures neuves.",
+        "act": {
+          "scene": "cloth",
+          "line": "አዲስ ጫማ እፈልጋለሁ።",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "am-k4c6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ትኩስ\" mean?",
+        "questionFr": "Que veut dire « ትኩስ » ?",
+        "correctAnswer": "Hot (food), fresh",
+        "options": [
+          "Cold water",
+          "Hot (food), fresh",
+          "Wat (stew)",
+          "Cold, cool"
+        ],
+        "correctAnswerFr": "Chaud (plat), frais",
+        "optionsFr": [
+          "Eau fraîche",
+          "Chaud (plat), frais",
+          "Wat (ragoût)",
+          "Froid, frais"
+        ],
+        "explain": "\"ትኩስ\" = hot from the fire, or fresh: ትኩስ ቡና = hot coffee.",
+        "explainFr": "« ትኩስ » = chaud du feu, ou frais : ትኩስ ቡና = café chaud."
+      },
+      {
+        "id": "am-k4c6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"ሸሚዝ\" mean?",
+        "questionFr": "Que veut dire « ሸሚዝ » ?",
+        "correctAnswer": "Shirt",
+        "options": [
+          "Shirt",
+          "Small, a little",
+          "Cap, hat",
+          "Big"
+        ],
+        "correctAnswerFr": "Chemise",
+        "optionsFr": [
+          "Chemise",
+          "Petit, un peu",
+          "Bonnet, chapeau",
+          "Grand"
+        ],
+        "explain": "\"ሸሚዝ\" = Shirt.",
+        "explainFr": "« ሸሚዝ » = Chemise."
+      },
+      {
+        "id": "am-k4c6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ገንዘቡን ይውሰዱ።\"",
+        "questionFr": "Fais ce que demande Meron : « ገንዘቡን ይውሰዱ። »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "Take the money.",
+        "explainFr": "Prends l'argent.",
+        "act": {
+          "scene": "cloth",
+          "line": "ገንዘቡን ይውሰዱ።",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "am-k4c6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"ጨርቅ\" mean?",
+        "questionFr": "Que veut dire « ጨርቅ » ?",
+        "correctAnswer": "Cloth",
+        "options": [
+          "Cloth",
+          "Big",
+          "Shirt",
+          "Cap, hat"
+        ],
+        "correctAnswerFr": "Tissu",
+        "optionsFr": [
+          "Tissu",
+          "Grand",
+          "Chemise",
+          "Bonnet, chapeau"
+        ],
+        "explain": "\"ጨርቅ\" = cloth; Ethiopian white cotton is woven on the loom by the ሸማኔ (weaver).",
+        "explainFr": "« ጨርቅ » = tissu ; le coton blanc éthiopien est tissé au métier."
+      },
+      {
+        "id": "am-k4c6-q12",
+        "type": "multiple-choice",
+        "question": "Which word means clothes?",
+        "questionFr": "Quel mot veut dire vêtements ?",
+        "correctAnswer": "ልብስ",
+        "options": [
+          "ልብስ",
+          "ሳሙና",
+          "ዳቦ",
+          "ብርጭቆ"
+        ]
+      },
+      {
+        "id": "am-k4c6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ዛሬ ሞቃት ነው። ውሃ ያምጡ።\"",
+        "questionFr": "Fais ce que demande Meron : « ዛሬ ሞቃት ነው። ውሃ ያምጡ። »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "A hot day: bring water.",
+        "explainFr": "Une journée chaude : apporte de l'eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "ዛሬ ሞቃት ነው። ውሃ ያምጡ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k4c6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Look (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Regardez » en amharique ?",
+        "correctAnswer": "ይመልከቱ",
+        "options": [
+          "አዲስ",
+          "ቆንጆ ነው",
+          "ይመልከቱ",
+          "ነጠላ"
+        ],
+        "explain": "\"ይመልከቱ\" = Look (polite).",
+        "explainFr": "« ይመልከቱ » = Regardez."
+      },
+      {
+        "id": "am-k4c6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"ኮፍያ\" mean?",
+        "questionFr": "Que veut dire « ኮፍያ » ?",
+        "correctAnswer": "Cap, hat",
+        "options": [
+          "Cloth",
+          "Small, a little",
+          "Cap, hat",
+          "Clothes"
+        ],
+        "correctAnswerFr": "Bonnet, chapeau",
+        "optionsFr": [
+          "Tissu",
+          "Petit, un peu",
+          "Bonnet, chapeau",
+          "Vêtements"
+        ],
+        "explain": "\"ኮፍያ\" = Cap, hat.",
+        "explainFr": "« ኮፍያ » = Bonnet, chapeau."
+      },
+      {
+        "id": "am-k4c6-q16",
+        "type": "multiple-choice",
+        "question": "The sack of rice is \"ከባድ\". Who helps Dawit carry it?",
+        "questionFr": "Le sac de riz est « ከባድ ». Qui aide Dawit à le porter ?",
+        "correctAnswer": "You",
+        "options": [
+          "You",
+          "Nobody",
+          "The goat",
+          "The wind"
+        ],
+        "correctAnswerFr": "Toi",
+        "optionsFr": [
+          "Toi",
+          "Personne",
+          "La chèvre",
+          "Le vent"
+        ]
+      },
+      {
+        "id": "am-k4c6-q17",
+        "type": "type-answer",
+        "question": "Say \"cold, cool\".",
+        "questionFr": "Dis « froid, frais ».",
+        "correctAnswer": "ቀዝቃዛ"
+      },
+      {
+        "id": "am-k4c6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"ቀዝቃዛ\" mean?",
+        "questionFr": "Que veut dire « ቀዝቃዛ » ?",
+        "correctAnswer": "Cold, cool",
+        "options": [
+          "Meat",
+          "Cold, cool",
+          "Cold water",
+          "It is hot (weather)"
+        ],
+        "correctAnswerFr": "Froid, frais",
+        "optionsFr": [
+          "Viande",
+          "Froid, frais",
+          "Eau fraîche",
+          "Il fait chaud"
+        ],
+        "explain": "\"ቀዝቃዛ\" = Cold, cool.",
+        "explainFr": "« ቀዝቃዛ » = Froid, frais."
+      },
+      {
+        "id": "am-k4c6-q19",
+        "type": "multiple-choice",
+        "question": "What does \"ርካሽ ነው\" mean?",
+        "questionFr": "Que veut dire « ርካሽ ነው » ?",
+        "correctAnswer": "It is cheap",
+        "options": [
+          "It is expensive",
+          "It is cheap",
+          "Light, easy",
+          "Heavy, hard"
+        ],
+        "correctAnswerFr": "C'est bon marché",
+        "optionsFr": [
+          "C'est cher",
+          "C'est bon marché",
+          "Léger, facile",
+          "Lourd, difficile"
+        ],
+        "explain": "\"ርካሽ ነው\" = It is cheap.",
+        "explainFr": "« ርካሽ ነው » = C'est bon marché."
+      },
+      {
+        "id": "am-k4c6-q20",
+        "type": "type-answer",
+        "question": "Type \"Cloth\" in Amharic",
+        "questionFr": "Écris « Tissu » en amharique",
+        "correctAnswer": "ጨርቅ",
+        "explain": "\"ጨርቅ\" = cloth; Ethiopian white cotton is woven on the loom by the ሸማኔ (weaver).",
+        "explainFr": "« ጨርቅ » = tissu ; le coton blanc éthiopien est tissé au métier."
+      }
+    ]
+  },
+  {
+    "id": "am-k4c-7",
+    "stageId": "amharic-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The describing test",
+    "titleFr": "L'épreuve des descriptions",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k4c7-q1",
+        "type": "multiple-choice",
+        "question": "The describing test. A big, new, beautiful cloth. Which is right?",
+        "questionFr": "L'épreuve des descriptions. Un grand tissu neuf et beau. Lequel est juste ?",
+        "correctAnswer": "ትልቅ አዲስ ጨርቅ፣ ቆንጆ ነው",
+        "options": [
+          "ትልቅ አዲስ ጨርቅ፣ ቆንጆ ነው",
+          "ትንሽ አሮጌ ጨርቅ",
+          "ጨርቁ ትኩስ ነው",
+          "ጨርቅ አለቀ"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "ጨርቁን ይመልከቱ!",
+          "wave": true
+        }
+      },
+      {
+        "id": "am-k4c7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"ዋጋ\" mean?",
+        "questionFr": "Que veut dire « ዋጋ » ?",
+        "correctAnswer": "Price",
+        "options": [
+          "It is expensive",
+          "Price",
+          "Lower it a little",
+          "Heavy, hard"
+        ],
+        "correctAnswerFr": "Prix",
+        "optionsFr": [
+          "C'est cher",
+          "Prix",
+          "Baissez un peu",
+          "Lourd, difficile"
+        ],
+        "explain": "\"ዋጋ\" = Price.",
+        "explainFr": "« ዋጋ » = Prix."
+      },
+      {
+        "id": "am-k4c7-m2",
+        "type": "type-answer",
+        "question": "Type \"Cloth\" in Amharic",
+        "questionFr": "Écris « Tissu » en amharique",
+        "correctAnswer": "ጨርቅ",
+        "explain": "\"ጨርቅ\" = cloth; Ethiopian white cotton is woven on the loom by the ሸማኔ (weaver).",
+        "explainFr": "« ጨርቅ » = tissu ; le coton blanc éthiopien est tissé au métier."
+      },
+      {
+        "id": "am-k4c7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"አሮጌ\" mean?",
+        "questionFr": "Que veut dire « አሮጌ » ?",
+        "correctAnswer": "Old (things)",
+        "options": [
+          "New",
+          "Shoes",
+          "Netela (white shawl)",
+          "Old (things)"
+        ],
+        "correctAnswerFr": "Vieux (choses)",
+        "optionsFr": [
+          "Neuf",
+          "Chaussures",
+          "Netela (châle blanc)",
+          "Vieux (choses)"
+        ],
+        "explain": "\"አሮጌ\" = Old (things).",
+        "explainFr": "« አሮጌ » = Vieux (choses)."
+      },
+      {
+        "id": "am-k4c7-m4",
+        "type": "type-answer",
+        "question": "Type \"Big\" in Amharic",
+        "questionFr": "Écris « Grand » en amharique",
+        "correctAnswer": "ትልቅ",
+        "explain": "\"ትልቅ\" = Big.",
+        "explainFr": "« ትልቅ » = Grand."
+      },
+      {
+        "id": "am-k4c7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"ቆንጆ ነው\" mean?",
+        "questionFr": "Que veut dire « ቆንጆ ነው » ?",
+        "correctAnswer": "It is beautiful",
+        "options": [
+          "Netela (white shawl)",
+          "Shoes",
+          "It is beautiful",
+          "Look (polite)"
+        ],
+        "correctAnswerFr": "C'est beau",
+        "optionsFr": [
+          "Netela (châle blanc)",
+          "Chaussures",
+          "C'est beau",
+          "Regardez"
+        ],
+        "explain": "\"ቆንጆ ነው\" = It is beautiful.",
+        "explainFr": "« ቆንጆ ነው » = C'est beau."
+      },
+      {
+        "id": "am-k4c7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"ትልቅ\" mean?",
+        "questionFr": "Que veut dire « ትልቅ » ?",
+        "correctAnswer": "Big",
+        "options": [
+          "Shirt",
+          "Cap, hat",
+          "Big",
+          "Small, a little"
+        ],
+        "correctAnswerFr": "Grand",
+        "optionsFr": [
+          "Chemise",
+          "Bonnet, chapeau",
+          "Grand",
+          "Petit, un peu"
+        ],
+        "explain": "\"ትልቅ\" = Big.",
+        "explainFr": "« ትልቅ » = Grand."
+      },
+      {
+        "id": "am-k4c7-m7",
+        "type": "multiple-choice",
+        "question": "Dawit lifts the sack of rice: \"ከባድ ነው!\" How is it?",
+        "questionFr": "Dawit soulève le sac de riz : « ከባድ ነው ! » Comment est-il ?",
+        "correctAnswer": "Heavy",
+        "options": [
+          "Heavy",
+          "Light",
+          "Cheap",
+          "Cold"
+        ],
+        "correctAnswerFr": "Lourd",
+        "optionsFr": [
+          "Lourd",
+          "Léger",
+          "Bon marché",
+          "Froid"
+        ]
+      },
+      {
+        "id": "am-k4c7-m8",
+        "type": "multiple-choice",
+        "question": "Meron wants a lower price. What does she say?",
+        "questionFr": "Meron veut un prix plus bas. Que dit-elle ?",
+        "correctAnswer": "ትንሽ ይቀንሱ",
+        "options": [
+          "ትንሽ ይቀንሱ",
+          "ርካሽ ነው",
+          "መልሱን ይስጡኝ",
+          "ቆንጆ ነው"
+        ]
+      },
+      {
+        "id": "am-k4c7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wat (stew)\" in Amharic?",
+        "questionFr": "Comment dit-on « Wat (ragoût) » en amharique ?",
+        "correctAnswer": "ወጥ",
+        "options": [
+          "ሞቃት ነው",
+          "ትኩስ",
+          "ቀዝቃዛ ውሃ",
+          "ወጥ"
+        ],
+        "explain": "\"ወጥ\" = Wat (stew).",
+        "explainFr": "« ወጥ » = Wat (ragoût)."
+      },
+      {
+        "id": "am-k4c7-m10",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ትልቁን ጨርቅ ይስጡኝ።\"",
+        "questionFr": "Fais ce que demande Meron : « ትልቁን ጨርቅ ይስጡኝ። »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "The big cloth.",
+        "explainFr": "Le grand tissu.",
+        "act": {
+          "scene": "cloth",
+          "line": "ትልቁን ጨርቅ ይስጡኝ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k4c7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cold water\" in Amharic?",
+        "questionFr": "Comment dit-on « Eau fraîche » en amharique ?",
+        "correctAnswer": "ቀዝቃዛ ውሃ",
+        "options": [
+          "ወጥ",
+          "ቀዝቃዛ ውሃ",
+          "ሞቃት ነው",
+          "ትኩስ"
+        ],
+        "explain": "\"ቀዝቃዛ ውሃ\" = Cold water.",
+        "explainFr": "« ቀዝቃዛ ውሃ » = Eau fraîche."
+      },
+      {
+        "id": "am-k4c7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cloth\" in Amharic?",
+        "questionFr": "Comment dit-on « Tissu » en amharique ?",
+        "correctAnswer": "ጨርቅ",
+        "options": [
+          "ጨርቅ",
+          "ኮፍያ",
+          "ትልቅ",
+          "ትንሽ"
+        ],
+        "explain": "\"ጨርቅ\" = cloth; Ethiopian white cotton is woven on the loom by the ሸማኔ (weaver).",
+        "explainFr": "« ጨርቅ » = tissu ; le coton blanc éthiopien est tissé au métier."
+      },
+      {
+        "id": "am-k4c7-m13",
+        "type": "type-answer",
+        "question": "Type \"Old (things)\" in Amharic",
+        "questionFr": "Écris « Vieux (choses) » en amharique",
+        "correctAnswer": "አሮጌ",
+        "explain": "\"አሮጌ\" = Old (things).",
+        "explainFr": "« አሮጌ » = Vieux (choses)."
+      },
+      {
+        "id": "am-k4c7-m14",
+        "type": "type-answer",
+        "question": "Type \"It is cheap\" in Amharic",
+        "questionFr": "Écris « C'est bon marché » en amharique",
+        "correctAnswer": "ርካሽ ነው",
+        "explain": "\"ርካሽ ነው\" = It is cheap.",
+        "explainFr": "« ርካሽ ነው » = C'est bon marché."
+      },
+      {
+        "id": "am-k4c7-m15",
+        "type": "type-answer",
+        "question": "Say \"cold, cool\".",
+        "questionFr": "Dis « froid, frais ».",
+        "correctAnswer": "ቀዝቃዛ"
+      },
+      {
+        "id": "am-k4c7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"ነጠላ\" mean?",
+        "questionFr": "Que veut dire « ነጠላ » ?",
+        "correctAnswer": "Netela (white shawl)",
+        "options": [
+          "Netela (white shawl)",
+          "New",
+          "Look (polite)",
+          "Old (things)"
+        ],
+        "correctAnswerFr": "Netela (châle blanc)",
+        "optionsFr": [
+          "Netela (châle blanc)",
+          "Neuf",
+          "Regardez",
+          "Vieux (choses)"
+        ],
+        "explain": "\"ነጠላ\" = the thin white cotton shawl worn over the head and shoulders.",
+        "explainFr": "« ነጠላ » = le fin châle de coton blanc porté sur la tête et les épaules."
+      },
+      {
+        "id": "am-k4c7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is hot (weather)\" in Amharic?",
+        "questionFr": "Comment dit-on « Il fait chaud » en amharique ?",
+        "correctAnswer": "ሞቃት ነው",
+        "options": [
+          "ሞቃት ነው",
+          "ቀዝቃዛ",
+          "ወጥ",
+          "ቀዝቃዛ ውሃ"
+        ],
+        "explain": "\"ሞቃት ነው\" = It is hot (weather).",
+        "explainFr": "« ሞቃት ነው » = Il fait chaud."
+      },
+      {
+        "id": "am-k4c7-m18",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ዛሬ ሞቃት ነው። ውሃ ያምጡ።\"",
+        "questionFr": "Fais ce que demande Meron : « ዛሬ ሞቃት ነው። ውሃ ያምጡ። »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "A hot day: bring water.",
+        "explainFr": "Une journée chaude : apporte de l'eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "ዛሬ ሞቃት ነው። ውሃ ያምጡ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k4c7-q20",
+        "type": "multiple-choice",
+        "question": "Weyzero Almaz: \"ሁሉንም መግለጽ ያውቃሉ!\" What does she say?",
+        "questionFr": "Weyzero Almaz : « ሁሉንም መግለጽ ያውቃሉ ! » Que dit-elle ?",
+        "correctAnswer": "You can describe everything!",
+        "options": [
+          "You can describe everything!",
+          "You are late!",
+          "Go home!",
+          "Buy the cloth!"
+        ],
+        "correctAnswerFr": "Tu sais tout décrire !",
+        "optionsFr": [
+          "Tu sais tout décrire !",
+          "Tu es en retard !",
+          "Rentre !",
+          "Achète le tissu !"
+        ],
+        "explain": "\"ሁሉንም\" = everything, \"መግለጽ\" = to describe.",
+        "explainFr": "« ሁሉንም » = tout, « መግለጽ » = décrire.",
+        "talk": {
+          "who": "ada",
+          "line": "ሁሉንም መግለጽ ያውቃሉ!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-4
   // <<< new course end
   // Stage 1, Mission 1: Basic Greetings
   // Stage 1, Mission 2: Common Phrases
