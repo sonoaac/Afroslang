@@ -63,7 +63,7 @@ export function GuideFeedback({ guideBase, languageId, exercise, correct, answer
             {words.map((w, i) => (
               <button key={i} type="button" className="ls-gfb-word" onClick={() => speakIgbo(w.word, w.say)}
                 title={VOICE_ON ? (english ? 'Hear it' : 'Écouter') : undefined}>
-                <b>{gz(w.word)}</b>
+                <b>{w.word}</b>
                 <span className="ls-gfb-word-mean">{w.mean}</span>
                 <span className="ls-gfb-word-say">{VOICE_ON ? '🔊 ' : ''}{w.say}</span>
               </button>
