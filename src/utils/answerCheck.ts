@@ -24,7 +24,7 @@ export function normalizeAnswer(text: string): string {
     .replace(/[ɛɔƙɗɓʋŋƴıøæß]/g, ch => SPECIAL_LETTERS[ch] ?? ch)
     .replace(/[‘’ʼ'`´]/g, '')                     // apostrophes / glottal marks
     .replace(/[-–—_/]/g, ' ')                      // hyphens and slashes → space
-    .replace(/[.,!?¿¡;:"“”«»…()[\]]/g, ' ')       // punctuation
+    .replace(/[.,!?¿¡;:"“”«»…()[\]።፣፤፧፡]/g, ' ') // punctuation (also Ge'ez ። ፣ ፤ ፧ ፡)
     .replace(/\s+/g, ' ')
     .trim();
 }

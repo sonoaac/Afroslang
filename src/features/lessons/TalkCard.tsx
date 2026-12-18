@@ -27,7 +27,8 @@ export function nameFrom(answer: string, prefix?: string): string {
   const last = prefix.trim().split(/\s+/).pop() ?? '';
   const join = /^(ngu|ndi)$/i.exec(last);
   if (join && words.length === n && new RegExp(`^${join[1]}-?.`, 'i').test(words[n - 1])) return words[n - 1].replace(new RegExp(`^${join[1]}-?`, 'i'), '').replace(/[.!?]+$/, '');
-  return words.slice(n).join(' ').replace(/[.!?]+$/, '');
+  // Amharic "ስሜ Mark ነው" / typed "sime Mark new": the name sits before ነው (is)
+  return words.slice(n).join(' ').replace(/[.!?።]+$/, '').replace(/\s+(ነው|new|newu)$/i, '');
 }
 
 interface Props {

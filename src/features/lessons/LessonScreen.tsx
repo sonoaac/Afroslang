@@ -36,6 +36,7 @@ import { languageSide } from './praise';
 import { wordsOf } from '../../data/langWords';
 import { Ico } from '@/components/ui/Ico';
 import { gz } from '@/components/ui/Geez';
+import { hasEthiopic, toLatin } from '@/utils/ethiopic';
 
 // ── Phase type ────────────────────────────────────────────────────────────────
 
@@ -276,8 +277,11 @@ export function LessonScreen({
     // (accents, case, punctuation) against the answer and its accepted variants.
     const picked = (currentExercise?.options?.length ?? 0) > 0;
     const prefix = currentExercise?.acceptPrefix ? normalizeAnswer(currentExercise.acceptPrefix) : '';
+    // Amharic (12/17): the prefix is Ge'ez (ስሜ), the learner types Latin (sime Mark new)
+    const latinPrefix = prefix && hasEthiopic(prefix) ? normalizeAnswer(toLatin(prefix)) : '';
     const correct = prefix                                   // "Aha m bụ" + the learner's own name
       ? (normalizeAnswer(answer).startsWith(prefix + ' ') && normalizeAnswer(answer).length > prefix.length + 1)
+        || (!!latinPrefix && normalizeAnswer(answer).startsWith(latinPrefix + ' ') && normalizeAnswer(answer).length > latinPrefix.length + 1)
         // Zulu / Shona write the name joined on: Igama lami nguSipho, Zita rangu ndiRufaro (also with a space or a hyphen)
         || (/(ngu|ndi)$/.test(prefix) && normalizeAnswer(answer).replace(/-/g, '').startsWith(prefix) && normalizeAnswer(answer).replace(/-/g, '').length > prefix.length + 1)
       : picked
