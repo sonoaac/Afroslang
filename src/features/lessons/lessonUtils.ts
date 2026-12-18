@@ -334,7 +334,7 @@ function withMeaningTiles(queue: EnrichedExercise[], seed: number): EnrichedExer
 // ── Talk dressing (12/17 user: "make it 50 % visual") ────────────────────────
 // A plain "What does X mean?" becomes a villager saying X to you in the village (TalkCard), the same question below.
 // Nothing new is written: the line is X itself. Only for languages with a pack of talking characters.
-const TALK_LANGS = new Set(['igbo', 'yoruba', 'hausa', 'swahili', 'zulu', 'twi', 'lingala', 'shona', 'chichewa', 'wolof', 'somali', 'moore']);
+const TALK_LANGS = new Set(['igbo', 'yoruba', 'hausa', 'swahili', 'zulu', 'twi', 'lingala', 'shona', 'chichewa', 'wolof', 'somali', 'moore', 'amharic']);
 function withTalkDress(queue: EnrichedExercise[], seed: number, languageId: string): EnrichedExercise[] {
   if (!VISUAL_LANGS.has(languageId)) return queue;
   const who = ['ada', 'ugo', 'elder'] as const;

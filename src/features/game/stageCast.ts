@@ -291,6 +291,7 @@ export const TIMES: Record<string, [string, string, string, string]> = {
   chichewa: ['Mwadzuka bwanji', 'Mwaswera bwanji', 'Madzulo abwino', 'Gonani bwino'],
   wolof: ['Jàmm nga fanaane', 'Jàmm nga yendoo', 'Naka ngoon si', 'Fanaanal jàmm'],
   somali: ['Subax wanaagsan', 'Galab wanaagsan', 'Fiid wanaagsan', 'Habeen wanaagsan'],
+  amharic: ['እንደምን አደሩ', 'እንደምን ዋሉ', 'እንደምን አመሹ', 'ደህና እደሩ'],
   moore: ['Ne y yibeoogo', 'Ne y wĩndga', 'Ne y zaabre', 'Wẽnd na kõ-d yʋ-sõngo'],
 };
 
