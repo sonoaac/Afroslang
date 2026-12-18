@@ -273,8 +273,9 @@ export function buildEnrichedQueue(
         type: 'flashcard',
         question: ex.correctAnswer,        // native word shown on front
         questionFr: ex.correctAnswerFr ?? ex.correctAnswer,
-        correctAnswer: ex.question,         // English context on back
-        correctAnswerFr: ex.questionFr ?? ex.question,
+        // back = the meaning: "How do you say "Meat" in …?" -> Meat (12/17: the back showed the whole question)
+        correctAnswer: ex.question.match(/^How do you say ["“](.+?)["”] in /)?.[1] ?? ex.question,
+        correctAnswerFr: (ex.questionFr ?? ex.question).match(/^Comment dit-on « (.+?) » en /)?.[1] ?? ex.questionFr ?? ex.question,
         isEnriched: true,
       });
       queue.push({ ...ex });
