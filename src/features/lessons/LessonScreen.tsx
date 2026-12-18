@@ -35,6 +35,7 @@ import { sfxCombo, sfxRight, sfxWrong } from '../game/sfx';
 import { languageSide } from './praise';
 import { wordsOf } from '../../data/langWords';
 import { Ico } from '@/components/ui/Ico';
+import { gz } from '@/components/ui/Geez';
 
 // ── Phase type ────────────────────────────────────────────────────────────────
 
@@ -692,7 +693,7 @@ export function LessonScreen({
           </div>
           <div className="ls-question-box ls-question-box--guide">
           {renderGuide()}
-            <p className="ls-question-text">{isEnglish ? currentExercise.question : currentExercise.questionFr}</p>
+            <p className="ls-question-text">{gz(isEnglish ? currentExercise.question : currentExercise.questionFr)}</p>
           </div>
           <WordOrderExercise
             key={currentExercise.id + (currentExercise.wasWrong ? ':again' : '')}
@@ -764,7 +765,7 @@ export function LessonScreen({
         <div className="ls-question-box ls-question-box--guide">
           {renderGuide()}
           <p className="ls-question-text">
-            {isEnglish ? currentExercise.question : currentExercise.questionFr}
+            {gz(isEnglish ? currentExercise.question : currentExercise.questionFr)}
           </p>
         </div>
         )}
@@ -784,7 +785,7 @@ export function LessonScreen({
                   disabled={showFeedback}
                   className={`ls-option-btn${showCorr ? ' ls-option-btn--correct' : showInco ? ' ls-option-btn--wrong' : isSelected ? ' ls-option-btn--selected' : ''}`}
                 >
-                  <span>{option}</span>
+                  <span>{gz(option)}</span>
                   {showCorr && <CheckCircle2 style={{ width: 18, height: 18, flexShrink: 0 }} />}
                   {showInco && <XCircle      style={{ width: 18, height: 18, flexShrink: 0 }} />}
                 </button>

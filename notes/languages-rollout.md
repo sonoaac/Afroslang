@@ -29,6 +29,7 @@ user's decisions: ask when we get there.
 
 ## Decisions (user 12/13)
 - Arabic = **Egyptian Arabic**, set in a Cairo neighbourhood; Arabic script + Latin say-it guide.
+- Amharic = **Ge'ez script + Latin under it** (user 12/17): ሰላም with 'selam' below; 'type it' steps accept Latin letters (or tiles), no Amharic keyboard needed.
 - Berber = **Latin letters** (Kabyle / Amazigh Latin spelling with ɛ ɣ ḥ ṛ ...).
 - User 12/13: "i need you not stopping until all languages are at igbo stage" -> go language to language, commit each stage locally.
 
