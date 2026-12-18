@@ -51,3 +51,10 @@ About 90 new words checked: days ሰኞ..እሁድ (HEAD; እሁድ PHRASE), bod
 - Not found as written, root found: ዓይንዎን / አፍንጫዎን / ጆሮዎን / ሆድዎን (+ -ዎን "your"), ያምዎታል (ያመኛል FSI), ይጠብቁኝ (ጠበቀ HEAD, ይጠብቁ FSI), ይፍጠኑ (ፍጠን FSI), ጨምሩልኝ (ጨምሩ FSI + -ልኝ), አልቀንስም (ቀነሰ HEAD), እረዳዎታለሁ (ረዳ HEAD), ጤናዎን (ጤና HEAD), ቆንጆውን / ቦርሳውን (+ -ውን).
 - Changed after the check: "I am sick" ታምሜአለሁ (no source) -> አሞኛል (FSI); fever ትኩሳት (no source) -> ሙቀት "heat" (HEAD); bicycle ብስክሌት (no source) -> ጋሪ horse cart (HEAD); bus station መናኸሪያ (no source) left out; ኑ (no source) left out.
 - Native review: ወራጅ አለ as the minibus call, ጤናዎን በደንብ ይጠብቃሉ, የገበያ ልጅ as the stage title, ይማርሽ / ይማርዎ.
+
+## Stage 6 (12/18): Emama's kitchen, daily routine, around the house
+
+About 75 new words checked: kitchen and food (እሳት, ድስት, ጨው, በርበሬ, ጤፍ, ዶሮ, ቆሎ, ጉርሻ, ቁርስ HEAD; ምጣድ, ማብሰል, ያማስሉ, ርቦኛል, ጠምቶኛል, ጠግቤአለሁ, እንብላ FSI; ምሳ PHRASE; ሽሮ, እራት FSI~2 checked by meaning), routine (ጥርስ, ሕልም, ሌሊት, አልጋ HEAD; ተነሺ, ይታጠቡ, ይልበሱ, በላህ, በላሁ, አልበላሁም, እተኛለሁ, እንቅልፍ FSI), house + animals (ግቢ, ውጭ, ክፍል, መስኮት, ፍየል, ውሻ, ድመት, ላም, ጥንቸል HEAD; ሳሎን, ምንጣፍ, መደብ, በረንዳ FSI).
+- Not found as written, root found: እንጨቱን / እሳቱ / ግቢውን / ፊትዎን (+ -ኑን / -ዎን), ይጥረጉ / እጠርጋለሁ (ጠረገ HEAD), ይሞክሩ (ሞከረ FSI), እናብስል / እናበስላለን (ማብሰል FSI), እማማ (እናት HEAD; used as the cook's name, "mother").
+- "Have you eaten?" is taught to a boy (በላህ?, FSI) because the polite በልተዋል? has no source.
+- Native review: ጉርሻ / እንብላ culture notes, ሁሉንም በደንብ ይሠራሉ, ማብሰል as the stage title, እንደምን አደርሽ / እደሪ (Wikivoyage forms).

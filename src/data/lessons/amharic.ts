@@ -39852,6 +39852,7663 @@ export const amharicLessons: Lesson[] = [
     ]
   },
   // <<< stage-5
+  // >>> stage-6 (art/lessons/amharic_stage6.py)
+  {
+    "id": "am-k6a-1",
+    "stageId": "amharic-stage-6",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "ምግብ እናብስል! Cooking with Emama",
+    "titleFr": "ምግብ እናብስል ! Cuisiner avec Emama",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k6a1-q1",
+        "type": "multiple-choice",
+        "question": "Meron is in Emama's kitchen: \"ምግብ እናብስል!\" What does she say?",
+        "questionFr": "Meron est dans la cuisine d'Emama : « ምግብ እናብስል ! » Que dit-elle ?",
+        "correctAnswer": "Come, let's cook!",
+        "options": [
+          "Come, let's cook!",
+          "Come, let's go to school!",
+          "Come, let's dance!",
+          "Come, let's sleep!"
+        ],
+        "correctAnswerFr": "Viens, cuisinons !",
+        "optionsFr": [
+          "Viens, cuisinons !",
+          "Viens, allons à l'école !",
+          "Viens, dansons !",
+          "Viens, dormons !"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "ምግብ እናብስል!",
+          "wave": true,
+          "reply": "እሺ!"
+        }
+      },
+      {
+        "id": "am-k6a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"ማብሰል\" mean?",
+        "questionFr": "Que veut dire « ማብሰል » ?",
+        "correctAnswer": "To cook",
+        "options": [
+          "Salt",
+          "To cook",
+          "Berbere (red spice)",
+          "Fire"
+        ],
+        "correctAnswerFr": "Cuisiner",
+        "optionsFr": [
+          "Sel",
+          "Cuisiner",
+          "Berbéré (épice rouge)",
+          "Feu"
+        ],
+        "explain": "\"ማብሰል\" = To cook.",
+        "explainFr": "« ማብሰል » = Cuisiner."
+      },
+      {
+        "id": "am-k6a1-q3",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"እንጨቱን እሳቱ ውስጥ ያድርጉ።\"",
+        "questionFr": "Fais ce que dit Meron : « እንጨቱን እሳቱ ውስጥ ያድርጉ። »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the firewood in the fire",
+          "Put the salt in the fire",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le bois dans le feu",
+          "Mets le sel dans le feu",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "\"እሳቱ ውስጥ\" = in the fire; \"ያድርጉ\" = put, do.",
+        "explainFr": "« እሳቱ ውስጥ » = dans le feu ; « ያድርጉ » = mettez.",
+        "act": {
+          "scene": "kitchen",
+          "line": "እንጨቱን እሳቱ ውስጥ ያድርጉ።",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "am-k6a1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"እሳት\" mean?",
+        "questionFr": "Que veut dire « እሳት » ?",
+        "correctAnswer": "Fire",
+        "options": [
+          "Cooking pot",
+          "Fire",
+          "Salt",
+          "Berbere (red spice)"
+        ],
+        "correctAnswerFr": "Feu",
+        "optionsFr": [
+          "Marmite",
+          "Feu",
+          "Sel",
+          "Berbéré (épice rouge)"
+        ],
+        "explain": "\"እሳት\" = Fire.",
+        "explainFr": "« እሳት » = Feu."
+      },
+      {
+        "id": "am-k6a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"ድስት\" mean?",
+        "questionFr": "Que veut dire « ድስት » ?",
+        "correctAnswer": "Cooking pot",
+        "options": [
+          "Fire",
+          "To cook",
+          "Cooking pot",
+          "Salt"
+        ],
+        "correctAnswerFr": "Marmite",
+        "optionsFr": [
+          "Feu",
+          "Cuisiner",
+          "Marmite",
+          "Sel"
+        ],
+        "explain": "\"ድስት\" = Cooking pot.",
+        "explainFr": "« ድስት » = Marmite."
+      },
+      {
+        "id": "am-k6a1-q6",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"ጨው ወጡ ውስጥ ያድርጉ።\"",
+        "questionFr": "Fais ce que dit Meron : « ጨው ወጡ ውስጥ ያድርጉ። »",
+        "correctAnswer": "Put the salt in the soup",
+        "options": [
+          "Put the salt in the soup",
+          "Put the salt in the fire",
+          "Put the salt on the table",
+          "Put the pepper in the soup"
+        ],
+        "correctAnswerFr": "Mets le sel dans la soupe",
+        "optionsFr": [
+          "Mets le sel dans la soupe",
+          "Mets le sel dans le feu",
+          "Mets le sel sur la table",
+          "Mets le piment dans la soupe"
+        ],
+        "explain": "Salt into the wat.",
+        "explainFr": "Le sel dans le wat.",
+        "act": {
+          "scene": "kitchen",
+          "line": "ጨው ወጡ ውስጥ ያድርጉ።",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "am-k6a1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ያማስሉ\" mean?",
+        "questionFr": "Que veut dire « ያማስሉ » ?",
+        "correctAnswer": "Stir (polite)",
+        "options": [
+          "Berbere (red spice)",
+          "Stir (polite)",
+          "To cook",
+          "Salt"
+        ],
+        "correctAnswerFr": "Remuez",
+        "optionsFr": [
+          "Berbéré (épice rouge)",
+          "Remuez",
+          "Cuisiner",
+          "Sel"
+        ],
+        "explain": "\"ማማሰል\" = to stir: the wat is stirred for a long time with a wooden spoon.",
+        "explainFr": "« ማማሰል » = remuer : on remue longtemps le wat avec une cuillère en bois."
+      },
+      {
+        "id": "am-k6a1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"በርበሬ\" mean?",
+        "questionFr": "Que veut dire « በርበሬ » ?",
+        "correctAnswer": "Berbere (red spice)",
+        "options": [
+          "Salt",
+          "Fire",
+          "Berbere (red spice)",
+          "To cook"
+        ],
+        "correctAnswerFr": "Berbéré (épice rouge)",
+        "optionsFr": [
+          "Sel",
+          "Feu",
+          "Berbéré (épice rouge)",
+          "Cuisiner"
+        ],
+        "explain": "\"በርበሬ\" = the red chili spice mix that gives wat its colour.",
+        "explainFr": "« በርበሬ » = le mélange d'épices rouge qui donne au wat sa couleur."
+      },
+      {
+        "id": "am-k6a1-q9",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"በርበሬ ወጡ ውስጥ ያድርጉ።\"",
+        "questionFr": "Fais ce que dit Meron : « በርበሬ ወጡ ውስጥ ያድርጉ። »",
+        "correctAnswer": "Put the pepper in the soup",
+        "options": [
+          "Put the firewood in the fire",
+          "Put the salt in the soup",
+          "Put the pepper in the soup",
+          "Put the pepper in the fire"
+        ],
+        "correctAnswerFr": "Mets le piment dans la soupe",
+        "optionsFr": [
+          "Mets le bois dans le feu",
+          "Mets le sel dans la soupe",
+          "Mets le piment dans la soupe",
+          "Mets le piment dans le feu"
+        ],
+        "explain": "Berbere into the wat.",
+        "explainFr": "Le berbéré dans le wat.",
+        "act": {
+          "scene": "kitchen",
+          "line": "በርበሬ ወጡ ውስጥ ያድርጉ።",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "am-k6a1-q10",
+        "type": "multiple-choice",
+        "question": "What does \"ጨው\" mean?",
+        "questionFr": "Que veut dire « ጨው » ?",
+        "correctAnswer": "Salt",
+        "options": [
+          "Fire",
+          "To cook",
+          "Berbere (red spice)",
+          "Salt"
+        ],
+        "correctAnswerFr": "Sel",
+        "optionsFr": [
+          "Feu",
+          "Cuisiner",
+          "Berbéré (épice rouge)",
+          "Sel"
+        ],
+        "explain": "\"ጨው\" = Salt.",
+        "explainFr": "« ጨው » = Sel."
+      },
+      {
+        "id": "am-k6a1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fire\" in Amharic?",
+        "questionFr": "Comment dit-on « Feu » en amharique ?",
+        "correctAnswer": "እሳት",
+        "options": [
+          "ጨው",
+          "ያማስሉ",
+          "እሳት",
+          "በርበሬ"
+        ],
+        "explain": "\"እሳት\" = Fire.",
+        "explainFr": "« እሳት » = Feu."
+      },
+      {
+        "id": "am-k6a1-q12",
+        "type": "multiple-choice",
+        "question": "Emama says \"ወጡን ያማስሉ።\" What do you do?",
+        "questionFr": "Emama dit « ወጡን ያማስሉ። » Que fais-tu ?",
+        "correctAnswer": "Stir the stew",
+        "options": [
+          "Stir the stew",
+          "Drink the stew",
+          "Throw the stew",
+          "Sell the stew"
+        ],
+        "correctAnswerFr": "Remuer le ragoût",
+        "optionsFr": [
+          "Remuer le ragoût",
+          "Boire le ragoût",
+          "Jeter le ragoût",
+          "Vendre le ragoût"
+        ]
+      },
+      {
+        "id": "am-k6a1-q13",
+        "type": "type-answer",
+        "question": "Type \"To cook\" in Amharic",
+        "questionFr": "Écris « Cuisiner » en amharique",
+        "correctAnswer": "ማብሰል",
+        "explain": "\"ማብሰል\" = To cook.",
+        "explainFr": "« ማብሰል » = Cuisiner."
+      },
+      {
+        "id": "am-k6a1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Salt\" in Amharic?",
+        "questionFr": "Comment dit-on « Sel » en amharique ?",
+        "correctAnswer": "ጨው",
+        "options": [
+          "ያማስሉ",
+          "በርበሬ",
+          "እሳት",
+          "ጨው"
+        ],
+        "explain": "\"ጨው\" = Salt.",
+        "explainFr": "« ጨው » = Sel."
+      },
+      {
+        "id": "am-k6a1-q15",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"ሳህኖቹን ጠረጴዛው ላይ ያስቀምጡ።\"",
+        "questionFr": "Fais ce que dit Meron : « ሳህኖቹን ጠረጴዛው ላይ ያስቀምጡ። »",
+        "correctAnswer": "Put the plates on the table",
+        "options": [
+          "Put the salt on the table",
+          "Put the pepper on the table",
+          "Put the plates in the fire",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets les assiettes sur la table",
+        "optionsFr": [
+          "Mets le sel sur la table",
+          "Mets le piment sur la table",
+          "Mets les assiettes dans le feu",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "Plates on the table.",
+        "explainFr": "Les assiettes sur la table.",
+        "act": {
+          "scene": "kitchen",
+          "line": "ሳህኖቹን ጠረጴዛው ላይ ያስቀምጡ።",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "am-k6a1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stir (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Remuez » en amharique ?",
+        "correctAnswer": "ያማስሉ",
+        "options": [
+          "እሳት",
+          "ድስት",
+          "ጨው",
+          "ያማስሉ"
+        ],
+        "explain": "\"ማማሰል\" = to stir: the wat is stirred for a long time with a wooden spoon.",
+        "explainFr": "« ማማሰል » = remuer : on remue longtemps le wat avec une cuillère en bois."
+      },
+      {
+        "id": "am-k6a1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Berbere (red spice)\" in Amharic?",
+        "questionFr": "Comment dit-on « Berbéré (épice rouge) » en amharique ?",
+        "correctAnswer": "በርበሬ",
+        "options": [
+          "በርበሬ",
+          "ድስት",
+          "ማብሰል",
+          "ያማስሉ"
+        ],
+        "explain": "\"በርበሬ\" = the red chili spice mix that gives wat its colour.",
+        "explainFr": "« በርበሬ » = le mélange d'épices rouge qui donne au wat sa couleur."
+      },
+      {
+        "id": "am-k6a1-q18",
+        "type": "multiple-choice",
+        "question": "Meron asks: \"ሦስት ነን። ሦስት ሳህን ያምጡ።\" Give the right number.",
+        "questionFr": "Meron demande : « ሦስት ነን። ሦስት ሳህን ያምጡ። » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three people, three plates (\"ሦስት ሳህን\").",
+        "explainFr": "Trois personnes, trois assiettes (« ሦስት ሳህን »).",
+        "act": {
+          "scene": "kitchen",
+          "line": "ሦስት ነን። ሦስት ሳህን ያምጡ።",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "am-k6a1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"To cook\" in Amharic?",
+        "questionFr": "Comment dit-on « Cuisiner » en amharique ?",
+        "correctAnswer": "ማብሰል",
+        "options": [
+          "እሳት",
+          "ያማስሉ",
+          "ጨው",
+          "ማብሰል"
+        ],
+        "explain": "\"ማብሰል\" = To cook.",
+        "explainFr": "« ማብሰል » = Cuisiner."
+      },
+      {
+        "id": "am-k6a1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cooking pot\" in Amharic?",
+        "questionFr": "Comment dit-on « Marmite » en amharique ?",
+        "correctAnswer": "ድስት",
+        "options": [
+          "ድስት",
+          "ያማስሉ",
+          "ጨው",
+          "ማብሰል"
+        ],
+        "explain": "\"ድስት\" = Cooking pot.",
+        "explainFr": "« ድስት » = Marmite."
+      }
+    ]
+  },
+  {
+    "id": "am-k6a-2",
+    "stageId": "amharic-stage-6",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "ርቦኛል: hungry, thirsty, full",
+    "titleFr": "ርቦኛል : faim, soif, rassasié",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k6a2-q1",
+        "type": "multiple-choice",
+        "question": "Dawit holds his belly: \"ርቦኛል!\" What does he need?",
+        "questionFr": "Dawit se tient le ventre : « ርቦኛል ! » De quoi a-t-il besoin ?",
+        "correctAnswer": "Food",
+        "options": [
+          "Food",
+          "Water",
+          "Sleep",
+          "Money"
+        ],
+        "correctAnswerFr": "De la nourriture",
+        "optionsFr": [
+          "De la nourriture",
+          "De l'eau",
+          "Dormir",
+          "De l'argent"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "ርቦኛል!"
+        }
+      },
+      {
+        "id": "am-k6a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"ርቦኛል\" mean?",
+        "questionFr": "Que veut dire « ርቦኛል » ?",
+        "correctAnswer": "I am hungry",
+        "options": [
+          "Eat, he ate",
+          "I am thirsty",
+          "I am hungry",
+          "I am full"
+        ],
+        "correctAnswerFr": "J'ai faim",
+        "optionsFr": [
+          "Manger, il a mangé",
+          "J'ai soif",
+          "J'ai faim",
+          "Je suis rassasié"
+        ],
+        "explain": "\"ርቦኛል\" = I am hungry (word for word: hunger has got me).",
+        "explainFr": "« ርቦኛል » = j'ai faim (mot à mot : la faim m'a pris)."
+      },
+      {
+        "id": "am-k6a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ጠምቶኛል\" mean?",
+        "questionFr": "Que veut dire « ጠምቶኛል » ?",
+        "correctAnswer": "I am thirsty",
+        "options": [
+          "Eat, he ate",
+          "I am hungry",
+          "I am full",
+          "I am thirsty"
+        ],
+        "correctAnswerFr": "J'ai soif",
+        "optionsFr": [
+          "Manger, il a mangé",
+          "J'ai faim",
+          "Je suis rassasié",
+          "J'ai soif"
+        ],
+        "explain": "\"ጠምቶኛል\" = I am thirsty.",
+        "explainFr": "« ጠምቶኛል » = J'ai soif."
+      },
+      {
+        "id": "am-k6a2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"ጠግቤአለሁ\" mean?",
+        "questionFr": "Que veut dire « ጠግቤአለሁ » ?",
+        "correctAnswer": "I am full",
+        "options": [
+          "I am thirsty",
+          "Drink, he drank",
+          "I am full",
+          "Water"
+        ],
+        "correctAnswerFr": "Je suis rassasié",
+        "optionsFr": [
+          "J'ai soif",
+          "Boire, il a bu",
+          "Je suis rassasié",
+          "Eau"
+        ],
+        "explain": "\"ጠግቤአለሁ\" = I am full.",
+        "explainFr": "« ጠግቤአለሁ » = Je suis rassasié."
+      },
+      {
+        "id": "am-k6a2-q5",
+        "type": "multiple-choice",
+        "question": "Do what Dawit asks: \"ጠምቶኛል። ውሃ ያምጡ።\"",
+        "questionFr": "Fais ce que demande Dawit : « ጠምቶኛል። ውሃ ያምጡ። »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "\"ጠምቶኛል\" = I am thirsty.",
+        "explainFr": "« ጠምቶኛል » = j'ai soif.",
+        "act": {
+          "scene": "kitchen",
+          "line": "ጠምቶኛል። ውሃ ያምጡ።",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "am-k6a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"በላ\" mean?",
+        "questionFr": "Que veut dire « በላ » ?",
+        "correctAnswer": "Eat, he ate",
+        "options": [
+          "Eat, he ate",
+          "I am thirsty",
+          "Drink, he drank",
+          "Water"
+        ],
+        "correctAnswerFr": "Manger, il a mangé",
+        "optionsFr": [
+          "Manger, il a mangé",
+          "J'ai soif",
+          "Boire, il a bu",
+          "Eau"
+        ],
+        "explain": "\"በላ\" = Eat, he ate.",
+        "explainFr": "« በላ » = Manger, il a mangé."
+      },
+      {
+        "id": "am-k6a2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ጠጣ\" mean?",
+        "questionFr": "Que veut dire « ጠጣ » ?",
+        "correctAnswer": "Drink, he drank",
+        "options": [
+          "Eat, he ate",
+          "I am hungry",
+          "Drink, he drank",
+          "Water"
+        ],
+        "correctAnswerFr": "Boire, il a bu",
+        "optionsFr": [
+          "Manger, il a mangé",
+          "J'ai faim",
+          "Boire, il a bu",
+          "Eau"
+        ],
+        "explain": "\"ጠጣ\" = Drink, he drank.",
+        "explainFr": "« ጠጣ » = Boire, il a bu."
+      },
+      {
+        "id": "am-k6a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ውሃ\" mean?",
+        "questionFr": "Que veut dire « ውሃ » ?",
+        "correctAnswer": "Water",
+        "options": [
+          "Drink, he drank",
+          "Water",
+          "I am hungry",
+          "Eat, he ate"
+        ],
+        "correctAnswerFr": "Eau",
+        "optionsFr": [
+          "Boire, il a bu",
+          "Eau",
+          "J'ai faim",
+          "Manger, il a mangé"
+        ],
+        "explain": "\"ውሃ\" = Water.",
+        "explainFr": "« ውሃ » = Eau."
+      },
+      {
+        "id": "am-k6a2-q9",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"ጠገቡ? ሆድዎን ያሳዩኝ።\"",
+        "questionFr": "Fais ce que dit Meron : « ጠገቡ? ሆድዎን ያሳዩኝ። »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "\"ጠገቡ?\" = are you full? Show your belly.",
+        "explainFr": "« ጠገቡ ? » = vous êtes rassasié ? Montrez votre ventre.",
+        "act": {
+          "scene": "body",
+          "line": "ጠገቡ? ሆድዎን ያሳዩኝ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k6a2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Water\" in Amharic?",
+        "questionFr": "Comment dit-on « Eau » en amharique ?",
+        "correctAnswer": "ውሃ",
+        "options": [
+          "ጠግቤአለሁ",
+          "ርቦኛል",
+          "ጠጣ",
+          "ውሃ"
+        ],
+        "explain": "\"ውሃ\" = Water.",
+        "explainFr": "« ውሃ » = Eau."
+      },
+      {
+        "id": "am-k6a2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eat, he ate\" in Amharic?",
+        "questionFr": "Comment dit-on « Manger, il a mangé » en amharique ?",
+        "correctAnswer": "በላ",
+        "options": [
+          "ጠግቤአለሁ",
+          "በላ",
+          "ውሃ",
+          "ጠምቶኛል"
+        ],
+        "explain": "\"በላ\" = Eat, he ate.",
+        "explainFr": "« በላ » = Manger, il a mangé."
+      },
+      {
+        "id": "am-k6a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am full\" in Amharic?",
+        "questionFr": "Comment dit-on « Je suis rassasié » en amharique ?",
+        "correctAnswer": "ጠግቤአለሁ",
+        "options": [
+          "ጠምቶኛል",
+          "ጠግቤአለሁ",
+          "በላ",
+          "ርቦኛል"
+        ],
+        "explain": "\"ጠግቤአለሁ\" = I am full.",
+        "explainFr": "« ጠግቤአለሁ » = Je suis rassasié."
+      },
+      {
+        "id": "am-k6a2-q13",
+        "type": "multiple-choice",
+        "question": "Emama offers more injera. You are full. What do you say?",
+        "questionFr": "Emama propose encore de l'injera. Tu es rassasié. Que dis-tu ?",
+        "correctAnswer": "ጠግቤአለሁ፣ አመሰግናለሁ",
+        "options": [
+          "ጠግቤአለሁ፣ አመሰግናለሁ",
+          "አዎ፣ ርቦኛል",
+          "ጠምቶኛል",
+          "ደክሞኛል"
+        ],
+        "explain": "Ethiopian hosts offer again and again: say it twice and smile.",
+        "explainFr": "Les hôtes éthiopiens proposent encore et encore : dis-le deux fois en souriant."
+      },
+      {
+        "id": "am-k6a2-q14",
+        "type": "type-answer",
+        "question": "Type \"I am full\" in Amharic",
+        "questionFr": "Écris « Je suis rassasié » en amharique",
+        "correctAnswer": "ጠግቤአለሁ",
+        "explain": "\"ጠግቤአለሁ\" = I am full.",
+        "explainFr": "« ጠግቤአለሁ » = Je suis rassasié."
+      },
+      {
+        "id": "am-k6a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am hungry\" in Amharic?",
+        "questionFr": "Comment dit-on « J'ai faim » en amharique ?",
+        "correctAnswer": "ርቦኛል",
+        "options": [
+          "ጠጣ",
+          "ውሃ",
+          "በላ",
+          "ርቦኛል"
+        ],
+        "explain": "\"ርቦኛል\" = I am hungry (word for word: hunger has got me).",
+        "explainFr": "« ርቦኛል » = j'ai faim (mot à mot : la faim m'a pris)."
+      },
+      {
+        "id": "am-k6a2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am thirsty\" in Amharic?",
+        "questionFr": "Comment dit-on « J'ai soif » en amharique ?",
+        "correctAnswer": "ጠምቶኛል",
+        "options": [
+          "ጠምቶኛል",
+          "ርቦኛል",
+          "ጠግቤአለሁ",
+          "ጠጣ"
+        ],
+        "explain": "\"ጠምቶኛል\" = I am thirsty.",
+        "explainFr": "« ጠምቶኛል » = J'ai soif."
+      },
+      {
+        "id": "am-k6a2-q17",
+        "type": "type-answer",
+        "question": "Say you are hungry.",
+        "questionFr": "Dis que tu as faim.",
+        "correctAnswer": "ርቦኛል"
+      },
+      {
+        "id": "am-k6a2-q18",
+        "type": "type-answer",
+        "question": "Type \"I am thirsty\" in Amharic",
+        "questionFr": "Écris « J'ai soif » en amharique",
+        "correctAnswer": "ጠምቶኛል",
+        "explain": "\"ጠምቶኛል\" = I am thirsty.",
+        "explainFr": "« ጠምቶኛል » = J'ai soif."
+      },
+      {
+        "id": "am-k6a2-q19",
+        "type": "type-answer",
+        "question": "Type \"I am hungry\" in Amharic",
+        "questionFr": "Écris « J'ai faim » en amharique",
+        "correctAnswer": "ርቦኛል",
+        "explain": "\"ርቦኛል\" = I am hungry (word for word: hunger has got me).",
+        "explainFr": "« ርቦኛል » = j'ai faim (mot à mot : la faim m'a pris)."
+      },
+      {
+        "id": "am-k6a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Drink, he drank\" in Amharic?",
+        "questionFr": "Comment dit-on « Boire, il a bu » en amharique ?",
+        "correctAnswer": "ጠጣ",
+        "options": [
+          "ጠጣ",
+          "ውሃ",
+          "ጠግቤአለሁ",
+          "ርቦኛል"
+        ],
+        "explain": "\"ጠጣ\" = Drink, he drank.",
+        "explainFr": "« ጠጣ » = Boire, il a bu."
+      }
+    ]
+  },
+  {
+    "id": "am-k6a-3",
+    "stageId": "amharic-stage-6",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "እንጀራ, ሽሮ, ጉርሻ: Ethiopian food",
+    "titleFr": "እንጀራ, ሽሮ, ጉርሻ : la cuisine éthiopienne",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k6a3-q1",
+        "type": "multiple-choice",
+        "question": "Emama pours batter on the big hot griddle. Soft, sour flatbread comes out, and you eat everything with it. Which one?",
+        "questionFr": "Emama verse la pâte sur la grande plaque chaude. Il en sort une galette souple et aigre avec laquelle on mange tout. Laquelle ?",
+        "correctAnswer": "እንጀራ",
+        "options": [
+          "እንጀራ",
+          "ሽሮ",
+          "ቆሎ",
+          "ቡና"
+        ],
+        "explain": "\"እንጀራ\" is made from ጤፍ and baked on the ምጣድ.",
+        "explainFr": "« እንጀራ » est faite de ጤፍ et cuite sur le ምጣድ."
+      },
+      {
+        "id": "am-k6a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"እንጀራ\" mean?",
+        "questionFr": "Que veut dire « እንጀራ » ?",
+        "correctAnswer": "Injera",
+        "options": [
+          "Chicken wat",
+          "Mitad (griddle)",
+          "Gursha (a mouthful fed by hand)",
+          "Injera"
+        ],
+        "correctAnswerFr": "Injera",
+        "optionsFr": [
+          "Wat de poulet",
+          "Mitad (plaque)",
+          "Gursha (bouchée donnée à la main)",
+          "Injera"
+        ],
+        "explain": "\"እንጀራ\" = the big soft sour flatbread, baked on the ምጣድ: you eat everything with it.",
+        "explainFr": "« እንጀራ » = la grande galette souple et aigre, cuite sur le ምጣድ : on mange tout avec."
+      },
+      {
+        "id": "am-k6a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ጤፍ\" mean?",
+        "questionFr": "Que veut dire « ጤፍ » ?",
+        "correctAnswer": "Teff (grain)",
+        "options": [
+          "Injera",
+          "Mitad (griddle)",
+          "Gursha (a mouthful fed by hand)",
+          "Teff (grain)"
+        ],
+        "correctAnswerFr": "Teff (céréale)",
+        "optionsFr": [
+          "Injera",
+          "Mitad (plaque)",
+          "Gursha (bouchée donnée à la main)",
+          "Teff (céréale)"
+        ],
+        "explain": "\"ጤፍ\" = the tiny grain injera is made from; it grows in the highlands.",
+        "explainFr": "« ጤፍ » = la minuscule céréale de l'injera ; elle pousse sur les hauts plateaux."
+      },
+      {
+        "id": "am-k6a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"ሽሮ\" mean?",
+        "questionFr": "Que veut dire « ሽሮ » ?",
+        "correctAnswer": "Shiro (chickpea stew)",
+        "options": [
+          "Gursha (a mouthful fed by hand)",
+          "Mitad (griddle)",
+          "Chicken wat",
+          "Shiro (chickpea stew)"
+        ],
+        "correctAnswerFr": "Shiro (ragoût de pois chiches)",
+        "optionsFr": [
+          "Gursha (bouchée donnée à la main)",
+          "Mitad (plaque)",
+          "Wat de poulet",
+          "Shiro (ragoût de pois chiches)"
+        ],
+        "explain": "\"ሽሮ\" = a smooth stew of chickpea flour: the everyday and fasting-day dish.",
+        "explainFr": "« ሽሮ » = un ragoût lisse de farine de pois chiches : le plat de tous les jours et des jours de jeûne."
+      },
+      {
+        "id": "am-k6a3-q5",
+        "type": "multiple-choice",
+        "question": "Wednesday is a fasting day: no meat. Which stew does Emama cook?",
+        "questionFr": "Le mercredi est un jour de jeûne : pas de viande. Quel ragoût Emama prépare-t-elle ?",
+        "correctAnswer": "ሽሮ",
+        "options": [
+          "ሽሮ",
+          "ዶሮ ወጥ",
+          "ሥጋ",
+          "እንቁላል"
+        ]
+      },
+      {
+        "id": "am-k6a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ዶሮ ወጥ\" mean?",
+        "questionFr": "Que veut dire « ዶሮ ወጥ » ?",
+        "correctAnswer": "Chicken wat",
+        "options": [
+          "Chicken wat",
+          "Shiro (chickpea stew)",
+          "Gursha (a mouthful fed by hand)",
+          "Teff (grain)"
+        ],
+        "correctAnswerFr": "Wat de poulet",
+        "optionsFr": [
+          "Wat de poulet",
+          "Shiro (ragoût de pois chiches)",
+          "Gursha (bouchée donnée à la main)",
+          "Teff (céréale)"
+        ],
+        "explain": "\"ዶሮ ወጥ\" = chicken stew with eggs, red with berbere: the feast dish.",
+        "explainFr": "« ዶሮ ወጥ » = ragoût de poulet aux œufs, rouge de berbéré : le plat des fêtes."
+      },
+      {
+        "id": "am-k6a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ምጣድ\" mean?",
+        "questionFr": "Que veut dire « ምጣድ » ?",
+        "correctAnswer": "Mitad (griddle)",
+        "options": [
+          "Mitad (griddle)",
+          "Chicken wat",
+          "Gursha (a mouthful fed by hand)",
+          "Injera"
+        ],
+        "correctAnswerFr": "Mitad (plaque)",
+        "optionsFr": [
+          "Mitad (plaque)",
+          "Wat de poulet",
+          "Gursha (bouchée donnée à la main)",
+          "Injera"
+        ],
+        "explain": "\"ምጣድ\" = Mitad (griddle).",
+        "explainFr": "« ምጣድ » = Mitad (plaque)."
+      },
+      {
+        "id": "am-k6a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ጉርሻ\" mean?",
+        "questionFr": "Que veut dire « ጉርሻ » ?",
+        "correctAnswer": "Gursha (a mouthful fed by hand)",
+        "options": [
+          "Shiro (chickpea stew)",
+          "Mitad (griddle)",
+          "Gursha (a mouthful fed by hand)",
+          "Teff (grain)"
+        ],
+        "correctAnswerFr": "Gursha (bouchée donnée à la main)",
+        "optionsFr": [
+          "Shiro (ragoût de pois chiches)",
+          "Mitad (plaque)",
+          "Gursha (bouchée donnée à la main)",
+          "Teff (céréale)"
+        ],
+        "explain": "\"ጉርሻ\" = rolling a bite of injera and feeding it to a friend: a sign of love.",
+        "explainFr": "« ጉርሻ » = rouler une bouchée d'injera et la donner à un ami : un signe d'affection."
+      },
+      {
+        "id": "am-k6a3-q9",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ምግቡ በሰለ። ያምጡ።\"",
+        "questionFr": "Fais ce que demande Meron : « ምግቡ በሰለ። ያምጡ። »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "The food is cooked: bring it.",
+        "explainFr": "Le repas est cuit : apporte-le.",
+        "act": {
+          "scene": "kitchen",
+          "line": "ምግቡ በሰለ። ያምጡ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k6a3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shiro (chickpea stew)\" in Amharic?",
+        "questionFr": "Comment dit-on « Shiro (ragoût de pois chiches) » en amharique ?",
+        "correctAnswer": "ሽሮ",
+        "options": [
+          "ሽሮ",
+          "ጤፍ",
+          "እንጀራ",
+          "ምጣድ"
+        ],
+        "explain": "\"ሽሮ\" = a smooth stew of chickpea flour: the everyday and fasting-day dish.",
+        "explainFr": "« ሽሮ » = un ragoût lisse de farine de pois chiches : le plat de tous les jours et des jours de jeûne."
+      },
+      {
+        "id": "am-k6a3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mitad (griddle)\" in Amharic?",
+        "questionFr": "Comment dit-on « Mitad (plaque) » en amharique ?",
+        "correctAnswer": "ምጣድ",
+        "options": [
+          "ምጣድ",
+          "ጤፍ",
+          "ጉርሻ",
+          "ዶሮ ወጥ"
+        ],
+        "explain": "\"ምጣድ\" = Mitad (griddle).",
+        "explainFr": "« ምጣድ » = Mitad (plaque)."
+      },
+      {
+        "id": "am-k6a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chicken wat\" in Amharic?",
+        "questionFr": "Comment dit-on « Wat de poulet » en amharique ?",
+        "correctAnswer": "ዶሮ ወጥ",
+        "options": [
+          "ዶሮ ወጥ",
+          "እንጀራ",
+          "ምጣድ",
+          "ሽሮ"
+        ],
+        "explain": "\"ዶሮ ወጥ\" = chicken stew with eggs, red with berbere: the feast dish.",
+        "explainFr": "« ዶሮ ወጥ » = ragoût de poulet aux œufs, rouge de berbéré : le plat des fêtes."
+      },
+      {
+        "id": "am-k6a3-q13",
+        "type": "multiple-choice",
+        "question": "Meron rolls a bite of injera and feeds it to you by hand. What is it called?",
+        "questionFr": "Meron roule une bouchée d'injera et te la donne à la main. Comment ça s'appelle ?",
+        "correctAnswer": "ጉርሻ",
+        "options": [
+          "ጉርሻ",
+          "ምጣድ",
+          "ጤፍ",
+          "ሽሮ"
+        ]
+      },
+      {
+        "id": "am-k6a3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Teff (grain)\" in Amharic?",
+        "questionFr": "Comment dit-on « Teff (céréale) » en amharique ?",
+        "correctAnswer": "ጤፍ",
+        "options": [
+          "ጉርሻ",
+          "ሽሮ",
+          "ጤፍ",
+          "ምጣድ"
+        ],
+        "explain": "\"ጤፍ\" = the tiny grain injera is made from; it grows in the highlands.",
+        "explainFr": "« ጤፍ » = la minuscule céréale de l'injera ; elle pousse sur les hauts plateaux."
+      },
+      {
+        "id": "am-k6a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Gursha (a mouthful fed by hand)\" in Amharic?",
+        "questionFr": "Comment dit-on « Gursha (bouchée donnée à la main) » en amharique ?",
+        "correctAnswer": "ጉርሻ",
+        "options": [
+          "ጉርሻ",
+          "ምጣድ",
+          "ሽሮ",
+          "ጤፍ"
+        ],
+        "explain": "\"ጉርሻ\" = rolling a bite of injera and feeding it to a friend: a sign of love.",
+        "explainFr": "« ጉርሻ » = rouler une bouchée d'injera et la donner à un ami : un signe d'affection."
+      },
+      {
+        "id": "am-k6a3-q16",
+        "type": "type-answer",
+        "question": "Type \"Shiro (chickpea stew)\" in Amharic",
+        "questionFr": "Écris « Shiro (ragoût de pois chiches) » en amharique",
+        "correctAnswer": "ሽሮ",
+        "explain": "\"ሽሮ\" = a smooth stew of chickpea flour: the everyday and fasting-day dish.",
+        "explainFr": "« ሽሮ » = un ragoût lisse de farine de pois chiches : le plat de tous les jours et des jours de jeûne."
+      },
+      {
+        "id": "am-k6a3-q17",
+        "type": "multiple-choice",
+        "question": "\"ዶሮ ወጥ\" is made with …?",
+        "questionFr": "« ዶሮ ወጥ » est fait avec … ?",
+        "correctAnswer": "Chicken",
+        "options": [
+          "Chicken",
+          "Beans",
+          "Fish",
+          "Teff"
+        ],
+        "correctAnswerFr": "Du poulet",
+        "optionsFr": [
+          "Du poulet",
+          "Des haricots",
+          "Du poisson",
+          "Du teff"
+        ]
+      },
+      {
+        "id": "am-k6a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Injera\" in Amharic?",
+        "questionFr": "Comment dit-on « Injera » en amharique ?",
+        "correctAnswer": "እንጀራ",
+        "options": [
+          "ጉርሻ",
+          "ዶሮ ወጥ",
+          "ጤፍ",
+          "እንጀራ"
+        ],
+        "explain": "\"እንጀራ\" = the big soft sour flatbread, baked on the ምጣድ: you eat everything with it.",
+        "explainFr": "« እንጀራ » = la grande galette souple et aigre, cuite sur le ምጣድ : on mange tout avec."
+      },
+      {
+        "id": "am-k6a3-q19",
+        "type": "type-answer",
+        "question": "Type \"Injera\" in Amharic",
+        "questionFr": "Écris « Injera » en amharique",
+        "correctAnswer": "እንጀራ",
+        "explain": "\"እንጀራ\" = the big soft sour flatbread, baked on the ምጣድ: you eat everything with it.",
+        "explainFr": "« እንጀራ » = la grande galette souple et aigre, cuite sur le ምጣድ : on mange tout avec."
+      },
+      {
+        "id": "am-k6a3-q20",
+        "type": "type-answer",
+        "question": "Type \"Teff (grain)\" in Amharic",
+        "questionFr": "Écris « Teff (céréale) » en amharique",
+        "correctAnswer": "ጤፍ",
+        "explain": "\"ጤፍ\" = the tiny grain injera is made from; it grows in the highlands.",
+        "explainFr": "« ጤፍ » = la minuscule céréale de l'injera ; elle pousse sur les hauts plateaux."
+      }
+    ]
+  },
+  {
+    "id": "am-k6a-4",
+    "stageId": "amharic-stage-6",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "ቁርስ to እራት: meals",
+    "titleFr": "Du ቁርስ au እራት : les repas",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k6a4-q1",
+        "type": "multiple-choice",
+        "question": "Early morning, Meron eats bread before school. Which meal is it?",
+        "questionFr": "Tôt le matin, Meron mange du pain avant l'école. Quel repas ?",
+        "correctAnswer": "ቁርስ",
+        "options": [
+          "ቁርስ",
+          "ምሳ",
+          "እራት",
+          "ቡና"
+        ]
+      },
+      {
+        "id": "am-k6a4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"ቁርስ\" mean?",
+        "questionFr": "Que veut dire « ቁርስ » ?",
+        "correctAnswer": "Breakfast",
+        "options": [
+          "Let's eat",
+          "Dinner",
+          "Food",
+          "Breakfast"
+        ],
+        "correctAnswerFr": "Petit-déjeuner",
+        "optionsFr": [
+          "Mangeons",
+          "Dîner",
+          "Nourriture",
+          "Petit-déjeuner"
+        ],
+        "explain": "\"ቁርስ\" = Breakfast.",
+        "explainFr": "« ቁርስ » = Petit-déjeuner."
+      },
+      {
+        "id": "am-k6a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ምሳ\" mean?",
+        "questionFr": "Que veut dire « ምሳ » ?",
+        "correctAnswer": "Lunch",
+        "options": [
+          "Lunch",
+          "Food",
+          "Breakfast",
+          "Kolo (roasted grain)"
+        ],
+        "correctAnswerFr": "Déjeuner",
+        "optionsFr": [
+          "Déjeuner",
+          "Nourriture",
+          "Petit-déjeuner",
+          "Kolo (grains grillés)"
+        ],
+        "explain": "\"ምሳ\" = Lunch.",
+        "explainFr": "« ምሳ » = Déjeuner."
+      },
+      {
+        "id": "am-k6a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"እራት\" mean?",
+        "questionFr": "Que veut dire « እራት » ?",
+        "correctAnswer": "Dinner",
+        "options": [
+          "Lunch",
+          "Breakfast",
+          "Dinner",
+          "Kolo (roasted grain)"
+        ],
+        "correctAnswerFr": "Dîner",
+        "optionsFr": [
+          "Déjeuner",
+          "Petit-déjeuner",
+          "Dîner",
+          "Kolo (grains grillés)"
+        ],
+        "explain": "\"እራት\" = Dinner.",
+        "explainFr": "« እራት » = Dîner."
+      },
+      {
+        "id": "am-k6a4-q5",
+        "type": "multiple-choice",
+        "question": "Meron asks: \"ምሳ ደርሷል! አምስት ነን።\" Give the right number.",
+        "questionFr": "Meron demande : « ምሳ ደርሷል! አምስት ነን። » Donne le bon nombre.",
+        "correctAnswer": "5",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "explain": "Lunch is ready! Five plates.",
+        "explainFr": "Le déjeuner est prêt ! Cinq assiettes.",
+        "act": {
+          "scene": "kitchen",
+          "line": "ምሳ ደርሷል! አምስት ነን።",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "am-k6a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ምግብ\" mean?",
+        "questionFr": "Que veut dire « ምግብ » ?",
+        "correctAnswer": "Food",
+        "options": [
+          "Breakfast",
+          "Food",
+          "Kolo (roasted grain)",
+          "Let's eat"
+        ],
+        "correctAnswerFr": "Nourriture",
+        "optionsFr": [
+          "Petit-déjeuner",
+          "Nourriture",
+          "Kolo (grains grillés)",
+          "Mangeons"
+        ],
+        "explain": "\"ምግብ\" = Food.",
+        "explainFr": "« ምግብ » = Nourriture."
+      },
+      {
+        "id": "am-k6a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"እንብላ\" mean?",
+        "questionFr": "Que veut dire « እንብላ » ?",
+        "correctAnswer": "Let's eat",
+        "options": [
+          "Let's eat",
+          "Kolo (roasted grain)",
+          "Lunch",
+          "Dinner"
+        ],
+        "correctAnswerFr": "Mangeons",
+        "optionsFr": [
+          "Mangeons",
+          "Kolo (grains grillés)",
+          "Déjeuner",
+          "Dîner"
+        ],
+        "explain": "\"እንብላ\" = let us eat: you say it to anyone who passes while you eat.",
+        "explainFr": "« እንብላ » = mangeons : on le dit à quiconque passe pendant qu'on mange."
+      },
+      {
+        "id": "am-k6a4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ቆሎ\" mean?",
+        "questionFr": "Que veut dire « ቆሎ » ?",
+        "correctAnswer": "Kolo (roasted grain)",
+        "options": [
+          "Dinner",
+          "Let's eat",
+          "Lunch",
+          "Kolo (roasted grain)"
+        ],
+        "correctAnswerFr": "Kolo (grains grillés)",
+        "optionsFr": [
+          "Dîner",
+          "Mangeons",
+          "Déjeuner",
+          "Kolo (grains grillés)"
+        ],
+        "explain": "\"ቆሎ\" = Kolo (roasted grain).",
+        "explainFr": "« ቆሎ » = Kolo (grains grillés)."
+      },
+      {
+        "id": "am-k6a4-q9",
+        "type": "multiple-choice",
+        "question": "Someone walks past while you eat. Ethiopian custom: what do you say?",
+        "questionFr": "Quelqu'un passe pendant que tu manges. La coutume éthiopienne : que dis-tu ?",
+        "correctAnswer": "እንብላ",
+        "options": [
+          "እንብላ",
+          "ቻው",
+          "ጠግቤአለሁ",
+          "መልካም ጉዞ"
+        ],
+        "explain": "You invite a passer-by to share the food; a guest is always welcome at the ማዕድ (shared tray).",
+        "explainFr": "On invite un passant à partager le repas ; un invité est toujours le bienvenu au ማዕድ (plateau commun)."
+      },
+      {
+        "id": "am-k6a4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Kolo (roasted grain)\" in Amharic?",
+        "questionFr": "Comment dit-on « Kolo (grains grillés) » en amharique ?",
+        "correctAnswer": "ቆሎ",
+        "options": [
+          "ምግብ",
+          "እንብላ",
+          "ቆሎ",
+          "ቁርስ"
+        ],
+        "explain": "\"ቆሎ\" = Kolo (roasted grain).",
+        "explainFr": "« ቆሎ » = Kolo (grains grillés)."
+      },
+      {
+        "id": "am-k6a4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Let's eat\" in Amharic?",
+        "questionFr": "Comment dit-on « Mangeons » en amharique ?",
+        "correctAnswer": "እንብላ",
+        "options": [
+          "ምሳ",
+          "እራት",
+          "ቁርስ",
+          "እንብላ"
+        ],
+        "explain": "\"እንብላ\" = let us eat: you say it to anyone who passes while you eat.",
+        "explainFr": "« እንብላ » = mangeons : on le dit à quiconque passe pendant qu'on mange."
+      },
+      {
+        "id": "am-k6a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dinner\" in Amharic?",
+        "questionFr": "Comment dit-on « Dîner » en amharique ?",
+        "correctAnswer": "እራት",
+        "options": [
+          "ቁርስ",
+          "እንብላ",
+          "እራት",
+          "ምግብ"
+        ],
+        "explain": "\"እራት\" = Dinner.",
+        "explainFr": "« እራት » = Dîner."
+      },
+      {
+        "id": "am-k6a4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"እራቱ ደርሷል። ይምጡ ይብሉ!\"",
+        "questionFr": "Fais ce que demande Meron : « እራቱ ደርሷል። ይምጡ ይብሉ! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Dinner is ready: take it and sit.",
+        "explainFr": "Le dîner est prêt : prends-le et assieds-toi.",
+        "act": {
+          "scene": "kitchen",
+          "line": "እራቱ ደርሷል። ይምጡ ይብሉ!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k6a4-q14",
+        "type": "type-answer",
+        "question": "Type \"Dinner\" in Amharic",
+        "questionFr": "Écris « Dîner » en amharique",
+        "correctAnswer": "እራት",
+        "explain": "\"እራት\" = Dinner.",
+        "explainFr": "« እራት » = Dîner."
+      },
+      {
+        "id": "am-k6a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Breakfast\" in Amharic?",
+        "questionFr": "Comment dit-on « Petit-déjeuner » en amharique ?",
+        "correctAnswer": "ቁርስ",
+        "options": [
+          "እራት",
+          "እንብላ",
+          "ቆሎ",
+          "ቁርስ"
+        ],
+        "explain": "\"ቁርስ\" = Breakfast.",
+        "explainFr": "« ቁርስ » = Petit-déjeuner."
+      },
+      {
+        "id": "am-k6a4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lunch\" in Amharic?",
+        "questionFr": "Comment dit-on « Déjeuner » en amharique ?",
+        "correctAnswer": "ምሳ",
+        "options": [
+          "ምሳ",
+          "ቁርስ",
+          "ቆሎ",
+          "እራት"
+        ],
+        "explain": "\"ምሳ\" = Lunch.",
+        "explainFr": "« ምሳ » = Déjeuner."
+      },
+      {
+        "id": "am-k6a4-q17",
+        "type": "type-answer",
+        "question": "Say \"let's eat\".",
+        "questionFr": "Dis « mangeons ».",
+        "correctAnswer": "እንብላ"
+      },
+      {
+        "id": "am-k6a4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Food\" in Amharic?",
+        "questionFr": "Comment dit-on « Nourriture » en amharique ?",
+        "correctAnswer": "ምግብ",
+        "options": [
+          "ምግብ",
+          "እንብላ",
+          "ምሳ",
+          "ቁርስ"
+        ],
+        "explain": "\"ምግብ\" = Food.",
+        "explainFr": "« ምግብ » = Nourriture."
+      },
+      {
+        "id": "am-k6a4-q19",
+        "type": "type-answer",
+        "question": "Type \"Lunch\" in Amharic",
+        "questionFr": "Écris « Déjeuner » en amharique",
+        "correctAnswer": "ምሳ",
+        "explain": "\"ምሳ\" = Lunch.",
+        "explainFr": "« ምሳ » = Déjeuner."
+      },
+      {
+        "id": "am-k6a4-q20",
+        "type": "type-answer",
+        "question": "Type \"Breakfast\" in Amharic",
+        "questionFr": "Écris « Petit-déjeuner » en amharique",
+        "correctAnswer": "ቁርስ",
+        "explain": "\"ቁርስ\" = Breakfast.",
+        "explainFr": "« ቁርስ » = Petit-déjeuner."
+      }
+    ]
+  },
+  {
+    "id": "am-k6a-5",
+    "stageId": "amharic-stage-6",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the kitchen chest",
+    "titleFr": "Révision : le coffre de la cuisine",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k6a5-q1",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"እንጨቱን እሳቱ ውስጥ ያድርጉ።\"",
+        "questionFr": "Fais ce que dit Meron : « እንጨቱን እሳቱ ውስጥ ያድርጉ። »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the firewood in the fire",
+          "Put the salt in the fire",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le bois dans le feu",
+          "Mets le sel dans le feu",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "\"እሳቱ ውስጥ\" = in the fire; \"ያድርጉ\" = put, do.",
+        "explainFr": "« እሳቱ ውስጥ » = dans le feu ; « ያድርጉ » = mettez.",
+        "act": {
+          "scene": "kitchen",
+          "line": "እንጨቱን እሳቱ ውስጥ ያድርጉ።",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "am-k6a5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stir (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Remuez » en amharique ?",
+        "correctAnswer": "ያማስሉ",
+        "options": [
+          "እሳት",
+          "ድስት",
+          "ጨው",
+          "ያማስሉ"
+        ],
+        "explain": "\"ማማሰል\" = to stir: the wat is stirred for a long time with a wooden spoon.",
+        "explainFr": "« ማማሰል » = remuer : on remue longtemps le wat avec une cuillère en bois."
+      },
+      {
+        "id": "am-k6a5-q3",
+        "type": "type-answer",
+        "question": "Type \"Teff (grain)\" in Amharic",
+        "questionFr": "Écris « Teff (céréale) » en amharique",
+        "correctAnswer": "ጤፍ",
+        "explain": "\"ጤፍ\" = the tiny grain injera is made from; it grows in the highlands.",
+        "explainFr": "« ጤፍ » = la minuscule céréale de l'injera ; elle pousse sur les hauts plateaux."
+      },
+      {
+        "id": "am-k6a5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"ምግብ\" mean?",
+        "questionFr": "Que veut dire « ምግብ » ?",
+        "correctAnswer": "Food",
+        "options": [
+          "Breakfast",
+          "Food",
+          "Kolo (roasted grain)",
+          "Let's eat"
+        ],
+        "correctAnswerFr": "Nourriture",
+        "optionsFr": [
+          "Petit-déjeuner",
+          "Nourriture",
+          "Kolo (grains grillés)",
+          "Mangeons"
+        ],
+        "explain": "\"ምግብ\" = Food.",
+        "explainFr": "« ምግብ » = Nourriture."
+      },
+      {
+        "id": "am-k6a5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"እሳት\" mean?",
+        "questionFr": "Que veut dire « እሳት » ?",
+        "correctAnswer": "Fire",
+        "options": [
+          "Cooking pot",
+          "Fire",
+          "Salt",
+          "Berbere (red spice)"
+        ],
+        "correctAnswerFr": "Feu",
+        "optionsFr": [
+          "Marmite",
+          "Feu",
+          "Sel",
+          "Berbéré (épice rouge)"
+        ],
+        "explain": "\"እሳት\" = Fire.",
+        "explainFr": "« እሳት » = Feu."
+      },
+      {
+        "id": "am-k6a5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ርቦኛል\" mean?",
+        "questionFr": "Que veut dire « ርቦኛል » ?",
+        "correctAnswer": "I am hungry",
+        "options": [
+          "Eat, he ate",
+          "I am thirsty",
+          "I am hungry",
+          "I am full"
+        ],
+        "correctAnswerFr": "J'ai faim",
+        "optionsFr": [
+          "Manger, il a mangé",
+          "J'ai soif",
+          "J'ai faim",
+          "Je suis rassasié"
+        ],
+        "explain": "\"ርቦኛል\" = I am hungry (word for word: hunger has got me).",
+        "explainFr": "« ርቦኛል » = j'ai faim (mot à mot : la faim m'a pris)."
+      },
+      {
+        "id": "am-k6a5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am thirsty\" in Amharic?",
+        "questionFr": "Comment dit-on « J'ai soif » en amharique ?",
+        "correctAnswer": "ጠምቶኛል",
+        "options": [
+          "ጠምቶኛል",
+          "ርቦኛል",
+          "ጠግቤአለሁ",
+          "ጠጣ"
+        ],
+        "explain": "\"ጠምቶኛል\" = I am thirsty.",
+        "explainFr": "« ጠምቶኛል » = J'ai soif."
+      },
+      {
+        "id": "am-k6a5-q8",
+        "type": "multiple-choice",
+        "question": "Someone walks past while you eat. Ethiopian custom: what do you say?",
+        "questionFr": "Quelqu'un passe pendant que tu manges. La coutume éthiopienne : que dis-tu ?",
+        "correctAnswer": "እንብላ",
+        "options": [
+          "እንብላ",
+          "ቻው",
+          "ጠግቤአለሁ",
+          "መልካም ጉዞ"
+        ],
+        "explain": "You invite a passer-by to share the food; a guest is always welcome at the ማዕድ (shared tray).",
+        "explainFr": "On invite un passant à partager le repas ; un invité est toujours le bienvenu au ማዕድ (plateau commun)."
+      },
+      {
+        "id": "am-k6a5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"በላ\" mean?",
+        "questionFr": "Que veut dire « በላ » ?",
+        "correctAnswer": "Eat, he ate",
+        "options": [
+          "Eat, he ate",
+          "I am thirsty",
+          "Drink, he drank",
+          "Water"
+        ],
+        "correctAnswerFr": "Manger, il a mangé",
+        "optionsFr": [
+          "Manger, il a mangé",
+          "J'ai soif",
+          "Boire, il a bu",
+          "Eau"
+        ],
+        "explain": "\"በላ\" = Eat, he ate.",
+        "explainFr": "« በላ » = Manger, il a mangé."
+      },
+      {
+        "id": "am-k6a5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"ምጣድ\" mean?",
+        "questionFr": "Que veut dire « ምጣድ » ?",
+        "correctAnswer": "Mitad (griddle)",
+        "options": [
+          "Mitad (griddle)",
+          "Chicken wat",
+          "Gursha (a mouthful fed by hand)",
+          "Injera"
+        ],
+        "correctAnswerFr": "Mitad (plaque)",
+        "optionsFr": [
+          "Mitad (plaque)",
+          "Wat de poulet",
+          "Gursha (bouchée donnée à la main)",
+          "Injera"
+        ],
+        "explain": "\"ምጣድ\" = Mitad (griddle).",
+        "explainFr": "« ምጣድ » = Mitad (plaque)."
+      },
+      {
+        "id": "am-k6a5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"ድስት\" mean?",
+        "questionFr": "Que veut dire « ድስት » ?",
+        "correctAnswer": "Cooking pot",
+        "options": [
+          "Fire",
+          "To cook",
+          "Cooking pot",
+          "Salt"
+        ],
+        "correctAnswerFr": "Marmite",
+        "optionsFr": [
+          "Feu",
+          "Cuisiner",
+          "Marmite",
+          "Sel"
+        ],
+        "explain": "\"ድስት\" = Cooking pot.",
+        "explainFr": "« ድስት » = Marmite."
+      },
+      {
+        "id": "am-k6a5-q12",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ምግቡ በሰለ። ያምጡ።\"",
+        "questionFr": "Fais ce que demande Meron : « ምግቡ በሰለ። ያምጡ። »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "The food is cooked: bring it.",
+        "explainFr": "Le repas est cuit : apporte-le.",
+        "act": {
+          "scene": "kitchen",
+          "line": "ምግቡ በሰለ። ያምጡ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k6a5-q13",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"ጠገቡ? ሆድዎን ያሳዩኝ።\"",
+        "questionFr": "Fais ce que dit Meron : « ጠገቡ? ሆድዎን ያሳዩኝ። »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "\"ጠገቡ?\" = are you full? Show your belly.",
+        "explainFr": "« ጠገቡ ? » = vous êtes rassasié ? Montrez votre ventre.",
+        "act": {
+          "scene": "body",
+          "line": "ጠገቡ? ሆድዎን ያሳዩኝ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k6a5-q14",
+        "type": "type-answer",
+        "question": "Type \"Lunch\" in Amharic",
+        "questionFr": "Écris « Déjeuner » en amharique",
+        "correctAnswer": "ምሳ",
+        "explain": "\"ምሳ\" = Lunch.",
+        "explainFr": "« ምሳ » = Déjeuner."
+      },
+      {
+        "id": "am-k6a5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Gursha (a mouthful fed by hand)\" in Amharic?",
+        "questionFr": "Comment dit-on « Gursha (bouchée donnée à la main) » en amharique ?",
+        "correctAnswer": "ጉርሻ",
+        "options": [
+          "ጉርሻ",
+          "ምጣድ",
+          "ሽሮ",
+          "ጤፍ"
+        ],
+        "explain": "\"ጉርሻ\" = rolling a bite of injera and feeding it to a friend: a sign of love.",
+        "explainFr": "« ጉርሻ » = rouler une bouchée d'injera et la donner à un ami : un signe d'affection."
+      },
+      {
+        "id": "am-k6a5-q16",
+        "type": "type-answer",
+        "question": "Type \"Shiro (chickpea stew)\" in Amharic",
+        "questionFr": "Écris « Shiro (ragoût de pois chiches) » en amharique",
+        "correctAnswer": "ሽሮ",
+        "explain": "\"ሽሮ\" = a smooth stew of chickpea flour: the everyday and fasting-day dish.",
+        "explainFr": "« ሽሮ » = un ragoût lisse de farine de pois chiches : le plat de tous les jours et des jours de jeûne."
+      },
+      {
+        "id": "am-k6a5-q17",
+        "type": "multiple-choice",
+        "question": "Meron asks: \"ምሳ ደርሷል! አምስት ነን።\" Give the right number.",
+        "questionFr": "Meron demande : « ምሳ ደርሷል! አምስት ነን። » Donne le bon nombre.",
+        "correctAnswer": "5",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "explain": "Lunch is ready! Five plates.",
+        "explainFr": "Le déjeuner est prêt ! Cinq assiettes.",
+        "act": {
+          "scene": "kitchen",
+          "line": "ምሳ ደርሷል! አምስት ነን።",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "am-k6a5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"እራት\" mean?",
+        "questionFr": "Que veut dire « እራት » ?",
+        "correctAnswer": "Dinner",
+        "options": [
+          "Lunch",
+          "Breakfast",
+          "Dinner",
+          "Kolo (roasted grain)"
+        ],
+        "correctAnswerFr": "Dîner",
+        "optionsFr": [
+          "Déjeuner",
+          "Petit-déjeuner",
+          "Dîner",
+          "Kolo (grains grillés)"
+        ],
+        "explain": "\"እራት\" = Dinner.",
+        "explainFr": "« እራት » = Dîner."
+      },
+      {
+        "id": "am-k6a5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Berbere (red spice)\" in Amharic?",
+        "questionFr": "Comment dit-on « Berbéré (épice rouge) » en amharique ?",
+        "correctAnswer": "በርበሬ",
+        "options": [
+          "በርበሬ",
+          "ድስት",
+          "ማብሰል",
+          "ያማስሉ"
+        ],
+        "explain": "\"በርበሬ\" = the red chili spice mix that gives wat its colour.",
+        "explainFr": "« በርበሬ » = le mélange d'épices rouge qui donne au wat sa couleur."
+      },
+      {
+        "id": "am-k6a5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Drink, he drank\" in Amharic?",
+        "questionFr": "Comment dit-on « Boire, il a bu » en amharique ?",
+        "correctAnswer": "ጠጣ",
+        "options": [
+          "ጠጣ",
+          "ውሃ",
+          "ጠግቤአለሁ",
+          "ርቦኛል"
+        ],
+        "explain": "\"ጠጣ\" = Drink, he drank.",
+        "explainFr": "« ጠጣ » = Boire, il a bu."
+      }
+    ]
+  },
+  {
+    "id": "am-k6a-6",
+    "stageId": "amharic-stage-6",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Sunday family dinner",
+    "titleFr": "Le dîner du dimanche",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k6a6-q1",
+        "type": "multiple-choice",
+        "question": "Sunday: the whole family comes. Emama: \"ዛሬ ዶሮ ወጥ እና እንጀራ እናበስላለን!\" What will you cook?",
+        "questionFr": "Dimanche : toute la famille vient. Emama : « ዛሬ ዶሮ ወጥ እና እንጀራ እናበስላለን ! » Que vas-tu cuisiner ?",
+        "correctAnswer": "Chicken stew and injera",
+        "options": [
+          "Chicken stew and injera",
+          "Bread and tea",
+          "Only shiro",
+          "Roasted grain"
+        ],
+        "correctAnswerFr": "Du ragoût de poulet et de l'injera",
+        "optionsFr": [
+          "Du ragoût de poulet et de l'injera",
+          "Du pain et du thé",
+          "Seulement du shiro",
+          "Des grains grillés"
+        ]
+      },
+      {
+        "id": "am-k6a6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"ምግብ\" mean?",
+        "questionFr": "Que veut dire « ምግብ » ?",
+        "correctAnswer": "Food",
+        "options": [
+          "Breakfast",
+          "Food",
+          "Kolo (roasted grain)",
+          "Let's eat"
+        ],
+        "correctAnswerFr": "Nourriture",
+        "optionsFr": [
+          "Petit-déjeuner",
+          "Nourriture",
+          "Kolo (grains grillés)",
+          "Mangeons"
+        ],
+        "explain": "\"ምግብ\" = Food.",
+        "explainFr": "« ምግብ » = Nourriture."
+      },
+      {
+        "id": "am-k6a6-q3",
+        "type": "type-answer",
+        "question": "Type \"Shiro (chickpea stew)\" in Amharic",
+        "questionFr": "Écris « Shiro (ragoût de pois chiches) » en amharique",
+        "correctAnswer": "ሽሮ",
+        "explain": "\"ሽሮ\" = a smooth stew of chickpea flour: the everyday and fasting-day dish.",
+        "explainFr": "« ሽሮ » = un ragoût lisse de farine de pois chiches : le plat de tous les jours et des jours de jeûne."
+      },
+      {
+        "id": "am-k6a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"እንጨቱን እሳቱ ውስጥ ያድርጉ።\"",
+        "questionFr": "Fais ce que dit Meron : « እንጨቱን እሳቱ ውስጥ ያድርጉ። »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the fire",
+          "Put the firewood on the table",
+          "Put the pepper in the fire",
+          "Put the plates in the soup"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans le feu",
+          "Mets le bois sur la table",
+          "Mets le piment dans le feu",
+          "Mets les assiettes dans la soupe"
+        ],
+        "explain": "Wood in the fire.",
+        "explainFr": "Du bois dans le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "እንጨቱን እሳቱ ውስጥ ያድርጉ።",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "am-k6a6-q5",
+        "type": "multiple-choice",
+        "question": "Someone walks past while you eat. Ethiopian custom: what do you say?",
+        "questionFr": "Quelqu'un passe pendant que tu manges. La coutume éthiopienne : que dis-tu ?",
+        "correctAnswer": "እንብላ",
+        "options": [
+          "እንብላ",
+          "ቻው",
+          "ጠግቤአለሁ",
+          "መልካም ጉዞ"
+        ],
+        "explain": "You invite a passer-by to share the food; a guest is always welcome at the ማዕድ (shared tray).",
+        "explainFr": "On invite un passant à partager le repas ; un invité est toujours le bienvenu au ማዕድ (plateau commun)."
+      },
+      {
+        "id": "am-k6a6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ጨው\" mean?",
+        "questionFr": "Que veut dire « ጨው » ?",
+        "correctAnswer": "Salt",
+        "options": [
+          "Fire",
+          "To cook",
+          "Berbere (red spice)",
+          "Salt"
+        ],
+        "correctAnswerFr": "Sel",
+        "optionsFr": [
+          "Feu",
+          "Cuisiner",
+          "Berbéré (épice rouge)",
+          "Sel"
+        ],
+        "explain": "\"ጨው\" = Salt.",
+        "explainFr": "« ጨው » = Sel."
+      },
+      {
+        "id": "am-k6a6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"በርበሬ ወጡ ውስጥ ያድርጉ።\"",
+        "questionFr": "Fais ce que dit Meron : « በርበሬ ወጡ ውስጥ ያድርጉ። »",
+        "correctAnswer": "Put the pepper in the soup",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the salt in the fire",
+          "Put the pepper in the soup",
+          "Put the pepper on the table"
+        ],
+        "correctAnswerFr": "Mets le piment dans la soupe",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le sel dans le feu",
+          "Mets le piment dans la soupe",
+          "Mets le piment sur la table"
+        ],
+        "explain": "Berbere into the wat.",
+        "explainFr": "Le berbéré dans le wat.",
+        "act": {
+          "scene": "kitchen",
+          "line": "በርበሬ ወጡ ውስጥ ያድርጉ።",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "am-k6a6-q8",
+        "type": "type-answer",
+        "question": "Type \"I am thirsty\" in Amharic",
+        "questionFr": "Écris « J'ai soif » en amharique",
+        "correctAnswer": "ጠምቶኛል",
+        "explain": "\"ጠምቶኛል\" = I am thirsty.",
+        "explainFr": "« ጠምቶኛል » = J'ai soif."
+      },
+      {
+        "id": "am-k6a6-q9",
+        "type": "type-answer",
+        "question": "Say \"let's eat\".",
+        "questionFr": "Dis « mangeons ».",
+        "correctAnswer": "እንብላ"
+      },
+      {
+        "id": "am-k6a6-q10",
+        "type": "multiple-choice",
+        "question": "Meron asks: \"ስድስት ነን። ስድስት ሳህን ያምጡ።\" Give the right number.",
+        "questionFr": "Meron demande : « ስድስት ነን። ስድስት ሳህን ያምጡ። » Donne le bon nombre.",
+        "correctAnswer": "6",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "explain": "Six of us.",
+        "explainFr": "Nous sommes six.",
+        "act": {
+          "scene": "kitchen",
+          "line": "ስድስት ነን። ስድስት ሳህን ያምጡ።",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "am-k6a6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"ጤፍ\" mean?",
+        "questionFr": "Que veut dire « ጤፍ » ?",
+        "correctAnswer": "Teff (grain)",
+        "options": [
+          "Injera",
+          "Mitad (griddle)",
+          "Gursha (a mouthful fed by hand)",
+          "Teff (grain)"
+        ],
+        "correctAnswerFr": "Teff (céréale)",
+        "optionsFr": [
+          "Injera",
+          "Mitad (plaque)",
+          "Gursha (bouchée donnée à la main)",
+          "Teff (céréale)"
+        ],
+        "explain": "\"ጤፍ\" = the tiny grain injera is made from; it grows in the highlands.",
+        "explainFr": "« ጤፍ » = la minuscule céréale de l'injera ; elle pousse sur les hauts plateaux."
+      },
+      {
+        "id": "am-k6a6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"ጠግቤአለሁ\" mean?",
+        "questionFr": "Que veut dire « ጠግቤአለሁ » ?",
+        "correctAnswer": "I am full",
+        "options": [
+          "I am thirsty",
+          "Drink, he drank",
+          "I am full",
+          "Water"
+        ],
+        "correctAnswerFr": "Je suis rassasié",
+        "optionsFr": [
+          "J'ai soif",
+          "Boire, il a bu",
+          "Je suis rassasié",
+          "Eau"
+        ],
+        "explain": "\"ጠግቤአለሁ\" = I am full.",
+        "explainFr": "« ጠግቤአለሁ » = Je suis rassasié."
+      },
+      {
+        "id": "am-k6a6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ምግቡ በሰለ። ያምጡ።\"",
+        "questionFr": "Fais ce que demande Meron : « ምግቡ በሰለ። ያምጡ። »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "Bring the food.",
+        "explainFr": "Apporte le repas.",
+        "act": {
+          "scene": "kitchen",
+          "line": "ምግቡ በሰለ። ያምጡ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k6a6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"ጠምቶኛል\" mean?",
+        "questionFr": "Que veut dire « ጠምቶኛል » ?",
+        "correctAnswer": "I am thirsty",
+        "options": [
+          "Eat, he ate",
+          "I am hungry",
+          "I am full",
+          "I am thirsty"
+        ],
+        "correctAnswerFr": "J'ai soif",
+        "optionsFr": [
+          "Manger, il a mangé",
+          "J'ai faim",
+          "Je suis rassasié",
+          "J'ai soif"
+        ],
+        "explain": "\"ጠምቶኛል\" = I am thirsty.",
+        "explainFr": "« ጠምቶኛል » = J'ai soif."
+      },
+      {
+        "id": "am-k6a6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"እራት\" mean?",
+        "questionFr": "Que veut dire « እራት » ?",
+        "correctAnswer": "Dinner",
+        "options": [
+          "Lunch",
+          "Breakfast",
+          "Dinner",
+          "Kolo (roasted grain)"
+        ],
+        "correctAnswerFr": "Dîner",
+        "optionsFr": [
+          "Déjeuner",
+          "Petit-déjeuner",
+          "Dîner",
+          "Kolo (grains grillés)"
+        ],
+        "explain": "\"እራት\" = Dinner.",
+        "explainFr": "« እራት » = Dîner."
+      },
+      {
+        "id": "am-k6a6-q16",
+        "type": "multiple-choice",
+        "question": "After the meal Gash Tesfaye says \"ጠግቤአለሁ፣ እግዚአብሔር ይመስገን!\" What does it mean?",
+        "questionFr": "Après le repas Gash Tesfaye dit « ጠግቤአለሁ፣ እግዚአብሔር ይመስገን ! » Que veut-il dire ?",
+        "correctAnswer": "I am full, thank God",
+        "options": [
+          "I am full, thank God",
+          "I am hungry",
+          "I am tired",
+          "I am ill"
+        ],
+        "correctAnswerFr": "J'ai assez mangé, Dieu merci",
+        "optionsFr": [
+          "J'ai assez mangé, Dieu merci",
+          "J'ai faim",
+          "Je suis fatigué",
+          "Je suis malade"
+        ]
+      },
+      {
+        "id": "am-k6a6-q17",
+        "type": "type-answer",
+        "question": "Type \"To cook\" in Amharic",
+        "questionFr": "Écris « Cuisiner » en amharique",
+        "correctAnswer": "ማብሰል",
+        "explain": "\"ማብሰል\" = To cook.",
+        "explainFr": "« ማብሰል » = Cuisiner."
+      },
+      {
+        "id": "am-k6a6-q18",
+        "type": "type-answer",
+        "question": "Type \"I am hungry\" in Amharic",
+        "questionFr": "Écris « J'ai faim » en amharique",
+        "correctAnswer": "ርቦኛል",
+        "explain": "\"ርቦኛል\" = I am hungry (word for word: hunger has got me).",
+        "explainFr": "« ርቦኛል » = j'ai faim (mot à mot : la faim m'a pris)."
+      },
+      {
+        "id": "am-k6a6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Breakfast\" in Amharic?",
+        "questionFr": "Comment dit-on « Petit-déjeuner » en amharique ?",
+        "correctAnswer": "ቁርስ",
+        "options": [
+          "እራት",
+          "እንብላ",
+          "ቆሎ",
+          "ቁርስ"
+        ],
+        "explain": "\"ቁርስ\" = Breakfast.",
+        "explainFr": "« ቁርስ » = Petit-déjeuner."
+      },
+      {
+        "id": "am-k6a6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dinner\" in Amharic?",
+        "questionFr": "Comment dit-on « Dîner » en amharique ?",
+        "correctAnswer": "እራት",
+        "options": [
+          "ቁርስ",
+          "እንብላ",
+          "እራት",
+          "ምግብ"
+        ],
+        "explain": "\"እራት\" = Dinner.",
+        "explainFr": "« እራት » = Dîner."
+      }
+    ]
+  },
+  {
+    "id": "am-k6a-7",
+    "stageId": "amharic-stage-6",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Emama's cooking test",
+    "titleFr": "L'épreuve de cuisine d'Emama",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k6a7-q1",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"ይሞክሩ! ጨው ወጡ ውስጥ ያድርጉ።\"",
+        "questionFr": "Fais ce que dit Meron : « ይሞክሩ! ጨው ወጡ ውስጥ ያድርጉ። »",
+        "correctAnswer": "Put the salt in the soup",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the salt in the soup",
+          "Put the salt on the table",
+          "Put the pepper in the fire"
+        ],
+        "correctAnswerFr": "Mets le sel dans la soupe",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le sel dans la soupe",
+          "Mets le sel sur la table",
+          "Mets le piment dans le feu"
+        ],
+        "explain": "Emama's test (ይሞክሩ = try): salt into the wat.",
+        "explainFr": "L'épreuve d'Emama (ይሞክሩ = essayez) : le sel dans le wat.",
+        "act": {
+          "scene": "kitchen",
+          "line": "ይሞክሩ! ጨው ወጡ ውስጥ ያድርጉ።",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "am-k6a7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"ቆሎ\" mean?",
+        "questionFr": "Que veut dire « ቆሎ » ?",
+        "correctAnswer": "Kolo (roasted grain)",
+        "options": [
+          "Dinner",
+          "Let's eat",
+          "Lunch",
+          "Kolo (roasted grain)"
+        ],
+        "correctAnswerFr": "Kolo (grains grillés)",
+        "optionsFr": [
+          "Dîner",
+          "Mangeons",
+          "Déjeuner",
+          "Kolo (grains grillés)"
+        ],
+        "explain": "\"ቆሎ\" = Kolo (roasted grain).",
+        "explainFr": "« ቆሎ » = Kolo (grains grillés)."
+      },
+      {
+        "id": "am-k6a7-m2",
+        "type": "multiple-choice",
+        "question": "Emama pours batter on the big hot griddle. Soft, sour flatbread comes out, and you eat everything with it. Which one?",
+        "questionFr": "Emama verse la pâte sur la grande plaque chaude. Il en sort une galette souple et aigre avec laquelle on mange tout. Laquelle ?",
+        "correctAnswer": "እንጀራ",
+        "options": [
+          "እንጀራ",
+          "ሽሮ",
+          "ቆሎ",
+          "ቡና"
+        ],
+        "explain": "\"እንጀራ\" is made from ጤፍ and baked on the ምጣድ.",
+        "explainFr": "« እንጀራ » est faite de ጤፍ et cuite sur le ምጣድ."
+      },
+      {
+        "id": "am-k6a7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am hungry\" in Amharic?",
+        "questionFr": "Comment dit-on « J'ai faim » en amharique ?",
+        "correctAnswer": "ርቦኛል",
+        "options": [
+          "ጠጣ",
+          "ውሃ",
+          "በላ",
+          "ርቦኛል"
+        ],
+        "explain": "\"ርቦኛል\" = I am hungry (word for word: hunger has got me).",
+        "explainFr": "« ርቦኛል » = j'ai faim (mot à mot : la faim m'a pris)."
+      },
+      {
+        "id": "am-k6a7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Salt\" in Amharic?",
+        "questionFr": "Comment dit-on « Sel » en amharique ?",
+        "correctAnswer": "ጨው",
+        "options": [
+          "ያማስሉ",
+          "በርበሬ",
+          "እሳት",
+          "ጨው"
+        ],
+        "explain": "\"ጨው\" = Salt.",
+        "explainFr": "« ጨው » = Sel."
+      },
+      {
+        "id": "am-k6a7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dinner\" in Amharic?",
+        "questionFr": "Comment dit-on « Dîner » en amharique ?",
+        "correctAnswer": "እራት",
+        "options": [
+          "ቁርስ",
+          "እንብላ",
+          "እራት",
+          "ምግብ"
+        ],
+        "explain": "\"እራት\" = Dinner.",
+        "explainFr": "« እራት » = Dîner."
+      },
+      {
+        "id": "am-k6a7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"ያማስሉ\" mean?",
+        "questionFr": "Que veut dire « ያማስሉ » ?",
+        "correctAnswer": "Stir (polite)",
+        "options": [
+          "Berbere (red spice)",
+          "Stir (polite)",
+          "To cook",
+          "Salt"
+        ],
+        "correctAnswerFr": "Remuez",
+        "optionsFr": [
+          "Berbéré (épice rouge)",
+          "Remuez",
+          "Cuisiner",
+          "Sel"
+        ],
+        "explain": "\"ማማሰል\" = to stir: the wat is stirred for a long time with a wooden spoon.",
+        "explainFr": "« ማማሰል » = remuer : on remue longtemps le wat avec une cuillère en bois."
+      },
+      {
+        "id": "am-k6a7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"በላ\" mean?",
+        "questionFr": "Que veut dire « በላ » ?",
+        "correctAnswer": "Eat, he ate",
+        "options": [
+          "Eat, he ate",
+          "I am thirsty",
+          "Drink, he drank",
+          "Water"
+        ],
+        "correctAnswerFr": "Manger, il a mangé",
+        "optionsFr": [
+          "Manger, il a mangé",
+          "J'ai soif",
+          "Boire, il a bu",
+          "Eau"
+        ],
+        "explain": "\"በላ\" = Eat, he ate.",
+        "explainFr": "« በላ » = Manger, il a mangé."
+      },
+      {
+        "id": "am-k6a7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"ምግብ\" mean?",
+        "questionFr": "Que veut dire « ምግብ » ?",
+        "correctAnswer": "Food",
+        "options": [
+          "Breakfast",
+          "Food",
+          "Kolo (roasted grain)",
+          "Let's eat"
+        ],
+        "correctAnswerFr": "Nourriture",
+        "optionsFr": [
+          "Petit-déjeuner",
+          "Nourriture",
+          "Kolo (grains grillés)",
+          "Mangeons"
+        ],
+        "explain": "\"ምግብ\" = Food.",
+        "explainFr": "« ምግብ » = Nourriture."
+      },
+      {
+        "id": "am-k6a7-m9",
+        "type": "type-answer",
+        "question": "Type \"I am full\" in Amharic",
+        "questionFr": "Écris « Je suis rassasié » en amharique",
+        "correctAnswer": "ጠግቤአለሁ",
+        "explain": "\"ጠግቤአለሁ\" = I am full.",
+        "explainFr": "« ጠግቤአለሁ » = Je suis rassasié."
+      },
+      {
+        "id": "am-k6a7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fire\" in Amharic?",
+        "questionFr": "Comment dit-on « Feu » en amharique ?",
+        "correctAnswer": "እሳት",
+        "options": [
+          "ጨው",
+          "ያማስሉ",
+          "እሳት",
+          "በርበሬ"
+        ],
+        "explain": "\"እሳት\" = Fire.",
+        "explainFr": "« እሳት » = Feu."
+      },
+      {
+        "id": "am-k6a7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Gursha (a mouthful fed by hand)\" in Amharic?",
+        "questionFr": "Comment dit-on « Gursha (bouchée donnée à la main) » en amharique ?",
+        "correctAnswer": "ጉርሻ",
+        "options": [
+          "ጉርሻ",
+          "ምጣድ",
+          "ሽሮ",
+          "ጤፍ"
+        ],
+        "explain": "\"ጉርሻ\" = rolling a bite of injera and feeding it to a friend: a sign of love.",
+        "explainFr": "« ጉርሻ » = rouler une bouchée d'injera et la donner à un ami : un signe d'affection."
+      },
+      {
+        "id": "am-k6a7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Water\" in Amharic?",
+        "questionFr": "Comment dit-on « Eau » en amharique ?",
+        "correctAnswer": "ውሃ",
+        "options": [
+          "ጠግቤአለሁ",
+          "ርቦኛል",
+          "ጠጣ",
+          "ውሃ"
+        ],
+        "explain": "\"ውሃ\" = Water.",
+        "explainFr": "« ውሃ » = Eau."
+      },
+      {
+        "id": "am-k6a7-m13",
+        "type": "multiple-choice",
+        "question": "Meron asks: \"ስድስት ነን። ስድስት ሳህን ያምጡ።\" Give the right number.",
+        "questionFr": "Meron demande : « ስድስት ነን። ስድስት ሳህን ያምጡ። » Donne le bon nombre.",
+        "correctAnswer": "6",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "explain": "Six of us.",
+        "explainFr": "Nous sommes six.",
+        "act": {
+          "scene": "kitchen",
+          "line": "ስድስት ነን። ስድስት ሳህን ያምጡ።",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "am-k6a7-m14",
+        "type": "type-answer",
+        "question": "Type \"To cook\" in Amharic",
+        "questionFr": "Écris « Cuisiner » en amharique",
+        "correctAnswer": "ማብሰል",
+        "explain": "\"ማብሰል\" = To cook.",
+        "explainFr": "« ማብሰል » = Cuisiner."
+      },
+      {
+        "id": "am-k6a7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mitad (griddle)\" in Amharic?",
+        "questionFr": "Comment dit-on « Mitad (plaque) » en amharique ?",
+        "correctAnswer": "ምጣድ",
+        "options": [
+          "ምጣድ",
+          "ጤፍ",
+          "ጉርሻ",
+          "ዶሮ ወጥ"
+        ],
+        "explain": "\"ምጣድ\" = Mitad (griddle).",
+        "explainFr": "« ምጣድ » = Mitad (plaque)."
+      },
+      {
+        "id": "am-k6a7-m16",
+        "type": "multiple-choice",
+        "question": "Early morning, Meron eats bread before school. Which meal is it?",
+        "questionFr": "Tôt le matin, Meron mange du pain avant l'école. Quel repas ?",
+        "correctAnswer": "ቁርስ",
+        "options": [
+          "ቁርስ",
+          "ምሳ",
+          "እራት",
+          "ቡና"
+        ]
+      },
+      {
+        "id": "am-k6a7-m17",
+        "type": "type-answer",
+        "question": "Type \"Shiro (chickpea stew)\" in Amharic",
+        "questionFr": "Écris « Shiro (ragoût de pois chiches) » en amharique",
+        "correctAnswer": "ሽሮ",
+        "explain": "\"ሽሮ\" = a smooth stew of chickpea flour: the everyday and fasting-day dish.",
+        "explainFr": "« ሽሮ » = un ragoût lisse de farine de pois chiches : le plat de tous les jours et des jours de jeûne."
+      },
+      {
+        "id": "am-k6a7-m18",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"እንጨቱን እሳቱ ውስጥ ያድርጉ።\"",
+        "questionFr": "Fais ce que dit Meron : « እንጨቱን እሳቱ ውስጥ ያድርጉ። »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the fire",
+          "Put the firewood on the table",
+          "Put the pepper in the fire",
+          "Put the plates in the soup"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans le feu",
+          "Mets le bois sur la table",
+          "Mets le piment dans le feu",
+          "Mets les assiettes dans la soupe"
+        ],
+        "explain": "Wood in the fire.",
+        "explainFr": "Du bois dans le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "እንጨቱን እሳቱ ውስጥ ያድርጉ።",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "am-k6a7-q20",
+        "type": "multiple-choice",
+        "question": "Emama tastes: \"ማብሰል ያውቃሉ!\" What does she say?",
+        "questionFr": "Emama goûte : « ማብሰል ያውቃሉ ! » Que dit-elle ?",
+        "correctAnswer": "You know how to cook!",
+        "options": [
+          "You know how to cook!",
+          "You know how to trade!",
+          "You know how to drum!",
+          "You are a guest!"
+        ],
+        "correctAnswerFr": "Tu sais cuisiner !",
+        "optionsFr": [
+          "Tu sais cuisiner !",
+          "Tu sais faire du commerce !",
+          "Tu sais jouer du tambour !",
+          "Tu es un invité !"
+        ],
+        "explain": "\"ማብሰል\" = cooking: your title for this stage!",
+        "explainFr": "« ማብሰል » = la cuisine : ton titre !",
+        "talk": {
+          "who": "ada",
+          "line": "ማብሰል ያውቃሉ!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "am-k6b-1",
+    "stageId": "amharic-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "ተነሺ! እንደምን አደርሽ: waking up",
+    "titleFr": "ተነሺ ! እንደምን አደርሽ : le réveil",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k6b1-q1",
+        "type": "multiple-choice",
+        "question": "Emama knocks: \"ሜሮን፣ ተነሺ!\" What does she want?",
+        "questionFr": "Emama frappe : « ሜሮን፣ ተነሺ ! » Que veut-elle ?",
+        "correctAnswer": "Meron to get up",
+        "options": [
+          "Meron to get up",
+          "Meron to sleep",
+          "Meron to cook",
+          "Meron to leave"
+        ],
+        "correctAnswerFr": "Que Meron se lève",
+        "optionsFr": [
+          "Que Meron se lève",
+          "Que Meron dorme",
+          "Que Meron cuisine",
+          "Que Meron parte"
+        ]
+      },
+      {
+        "id": "am-k6b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"ተነሺ\" mean?",
+        "questionFr": "Que veut dire « ተነሺ » ?",
+        "correctAnswer": "Get up (to a girl)",
+        "options": [
+          "Light, lamp",
+          "Door",
+          "Morning",
+          "Get up (to a girl)"
+        ],
+        "correctAnswerFr": "Lève-toi (à une fille)",
+        "optionsFr": [
+          "Lumière, lampe",
+          "Porte",
+          "Matin",
+          "Lève-toi (à une fille)"
+        ],
+        "explain": "\"ተነሺ\" to a girl, \"ተነሳ\" to a boy, \"ይነሱ\" polite.",
+        "explainFr": "« ተነሺ » à une fille, « ተነሳ » à un garçon, « ይነሱ » poli."
+      },
+      {
+        "id": "am-k6b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ጠዋት\" mean?",
+        "questionFr": "Que veut dire « ጠዋት » ?",
+        "correctAnswer": "Morning",
+        "options": [
+          "Get up (to a girl)",
+          "Light, lamp",
+          "Door",
+          "Morning"
+        ],
+        "correctAnswerFr": "Matin",
+        "optionsFr": [
+          "Lève-toi (à une fille)",
+          "Lumière, lampe",
+          "Porte",
+          "Matin"
+        ],
+        "explain": "\"ጠዋት\" = Morning.",
+        "explainFr": "« ጠዋት » = Matin."
+      },
+      {
+        "id": "am-k6b1-q4",
+        "type": "multiple-choice",
+        "question": "Meron asks you to do something. Tap it in her room.",
+        "questionFr": "Meron te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Good morning: switch off the light.",
+        "explainFr": "Bonjour : éteins la lumière.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "እንደምን አደሩ! መብራቱን ያጥፉ።"
+        }
+      },
+      {
+        "id": "am-k6b1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"መብራት\" mean?",
+        "questionFr": "Que veut dire « መብራት » ?",
+        "correctAnswer": "Light, lamp",
+        "options": [
+          "Open the door",
+          "Switch off the light",
+          "Door",
+          "Light, lamp"
+        ],
+        "correctAnswerFr": "Lumière, lampe",
+        "optionsFr": [
+          "Ouvrez la porte",
+          "Éteignez la lumière",
+          "Porte",
+          "Lumière, lampe"
+        ],
+        "explain": "\"መብራት\" = Light, lamp.",
+        "explainFr": "« መብራት » = Lumière, lampe."
+      },
+      {
+        "id": "am-k6b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"መብራቱን ያጥፉ\" mean?",
+        "questionFr": "Que veut dire « መብራቱን ያጥፉ » ?",
+        "correctAnswer": "Switch off the light",
+        "options": [
+          "Door",
+          "Morning",
+          "Switch off the light",
+          "Light, lamp"
+        ],
+        "correctAnswerFr": "Éteignez la lumière",
+        "optionsFr": [
+          "Porte",
+          "Matin",
+          "Éteignez la lumière",
+          "Lumière, lampe"
+        ],
+        "explain": "\"መብራቱን ያጥፉ\" = Switch off the light.",
+        "explainFr": "« መብራቱን ያጥፉ » = Éteignez la lumière."
+      },
+      {
+        "id": "am-k6b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"በሩን ይክፈቱ\" mean?",
+        "questionFr": "Que veut dire « በሩን ይክፈቱ » ?",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Get up (to a girl)",
+          "Light, lamp",
+          "Door"
+        ],
+        "correctAnswerFr": "Ouvrez la porte",
+        "optionsFr": [
+          "Ouvrez la porte",
+          "Lève-toi (à une fille)",
+          "Lumière, lampe",
+          "Porte"
+        ],
+        "explain": "\"በሩን ይክፈቱ\" = Open the door.",
+        "explainFr": "« በሩን ይክፈቱ » = Ouvrez la porte."
+      },
+      {
+        "id": "am-k6b1-q8",
+        "type": "multiple-choice",
+        "question": "Meron asks you to do something. Tap it in her room.",
+        "questionFr": "Meron te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "Open the door for the morning air.",
+        "explainFr": "Ouvre la porte pour l'air du matin.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "off"
+          },
+          "line": "በሩን ይክፈቱ።"
+        }
+      },
+      {
+        "id": "am-k6b1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"በር\" mean?",
+        "questionFr": "Que veut dire « በር » ?",
+        "correctAnswer": "Door",
+        "options": [
+          "Light, lamp",
+          "Get up (to a girl)",
+          "Door",
+          "Open the door"
+        ],
+        "correctAnswerFr": "Porte",
+        "optionsFr": [
+          "Lumière, lampe",
+          "Lève-toi (à une fille)",
+          "Porte",
+          "Ouvrez la porte"
+        ],
+        "explain": "\"በር\" = Door.",
+        "explainFr": "« በር » = Porte."
+      },
+      {
+        "id": "am-k6b1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Get up (to a girl)\" in Amharic?",
+        "questionFr": "Comment dit-on « Lève-toi (à une fille) » en amharique ?",
+        "correctAnswer": "ተነሺ",
+        "options": [
+          "መብራት",
+          "ተነሺ",
+          "ጠዋት",
+          "መብራቱን ያጥፉ"
+        ],
+        "explain": "\"ተነሺ\" to a girl, \"ተነሳ\" to a boy, \"ይነሱ\" polite.",
+        "explainFr": "« ተነሺ » à une fille, « ተነሳ » à un garçon, « ይነሱ » poli."
+      },
+      {
+        "id": "am-k6b1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Switch off the light\" in Amharic?",
+        "questionFr": "Comment dit-on « Éteignez la lumière » en amharique ?",
+        "correctAnswer": "መብራቱን ያጥፉ",
+        "options": [
+          "መብራት",
+          "መብራቱን ያጥፉ",
+          "በሩን ይክፈቱ",
+          "በር"
+        ],
+        "explain": "\"መብራቱን ያጥፉ\" = Switch off the light.",
+        "explainFr": "« መብራቱን ያጥፉ » = Éteignez la lumière."
+      },
+      {
+        "id": "am-k6b1-q12",
+        "type": "multiple-choice",
+        "question": "Meron greets Emama in the morning. Which greeting?",
+        "questionFr": "Meron salue Emama le matin. Quelle salutation ?",
+        "correctAnswer": "እንደምን አደርሽ፣ እማማ",
+        "options": [
+          "እንደምን አደርሽ፣ እማማ",
+          "ደህና እደሪ፣ እማማ",
+          "መልካም ጉዞ፣ እማማ",
+          "እንደምን አመሸሽ፣ እማማ"
+        ],
+        "explain": "\"እንደምን አደርሽ\" = how did you spend the night, to a woman: the morning greeting.",
+        "explainFr": "« እንደምን አደርሽ » = comment as-tu passé la nuit, à une femme : la salutation du matin."
+      },
+      {
+        "id": "am-k6b1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Door\" in Amharic?",
+        "questionFr": "Comment dit-on « Porte » en amharique ?",
+        "correctAnswer": "በር",
+        "options": [
+          "መብራት",
+          "ተነሺ",
+          "በር",
+          "መብራቱን ያጥፉ"
+        ],
+        "explain": "\"በር\" = Door.",
+        "explainFr": "« በር » = Porte."
+      },
+      {
+        "id": "am-k6b1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Light, lamp\" in Amharic?",
+        "questionFr": "Comment dit-on « Lumière, lampe » en amharique ?",
+        "correctAnswer": "መብራት",
+        "options": [
+          "ተነሺ",
+          "መብራት",
+          "በሩን ይክፈቱ",
+          "መብራቱን ያጥፉ"
+        ],
+        "explain": "\"መብራት\" = Light, lamp.",
+        "explainFr": "« መብራት » = Lumière, lampe."
+      },
+      {
+        "id": "am-k6b1-q15",
+        "type": "type-answer",
+        "question": "Type \"Get up (to a girl)\" in Amharic",
+        "questionFr": "Écris « Lève-toi (à une fille) » en amharique",
+        "correctAnswer": "ተነሺ",
+        "explain": "\"ተነሺ\" to a girl, \"ተነሳ\" to a boy, \"ይነሱ\" polite.",
+        "explainFr": "« ተነሺ » à une fille, « ተነሳ » à un garçon, « ይነሱ » poli."
+      },
+      {
+        "id": "am-k6b1-q16",
+        "type": "type-answer",
+        "question": "Say \"get up\" to a girl.",
+        "questionFr": "Dis « lève-toi » à une fille.",
+        "correctAnswer": "ተነሺ"
+      },
+      {
+        "id": "am-k6b1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Morning\" in Amharic?",
+        "questionFr": "Comment dit-on « Matin » en amharique ?",
+        "correctAnswer": "ጠዋት",
+        "options": [
+          "ጠዋት",
+          "በሩን ይክፈቱ",
+          "መብራት",
+          "በር"
+        ],
+        "explain": "\"ጠዋት\" = Morning.",
+        "explainFr": "« ጠዋት » = Matin."
+      },
+      {
+        "id": "am-k6b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Open the door\" in Amharic?",
+        "questionFr": "Comment dit-on « Ouvrez la porte » en amharique ?",
+        "correctAnswer": "በሩን ይክፈቱ",
+        "options": [
+          "ጠዋት",
+          "በር",
+          "ተነሺ",
+          "በሩን ይክፈቱ"
+        ],
+        "explain": "\"በሩን ይክፈቱ\" = Open the door.",
+        "explainFr": "« በሩን ይክፈቱ » = Ouvrez la porte."
+      },
+      {
+        "id": "am-k6b1-q19",
+        "type": "type-answer",
+        "question": "Type \"Light, lamp\" in Amharic",
+        "questionFr": "Écris « Lumière, lampe » en amharique",
+        "correctAnswer": "መብራት",
+        "explain": "\"መብራት\" = Light, lamp.",
+        "explainFr": "« መብራት » = Lumière, lampe."
+      },
+      {
+        "id": "am-k6b1-q20",
+        "type": "type-answer",
+        "question": "Type \"Morning\" in Amharic",
+        "questionFr": "Écris « Matin » en amharique",
+        "correctAnswer": "ጠዋት",
+        "explain": "\"ጠዋት\" = Morning.",
+        "explainFr": "« ጠዋት » = Matin."
+      }
+    ]
+  },
+  {
+    "id": "am-k6b-2",
+    "stageId": "amharic-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "ይታጠቡ, ይጥረጉ: morning chores",
+    "titleFr": "ይታጠቡ, ይጥረጉ : les corvées du matin",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k6b2-q1",
+        "type": "multiple-choice",
+        "question": "First thing in the morning, Dawit takes the broom: \"ግቢውን እጠርጋለሁ።\" What is he doing?",
+        "questionFr": "Tôt le matin, Dawit prend le balai : « ግቢውን እጠርጋለሁ። » Que fait-il ?",
+        "correctAnswer": "Sweeping the yard",
+        "options": [
+          "Sweeping the yard",
+          "Bathing",
+          "Eating",
+          "Sleeping"
+        ],
+        "correctAnswerFr": "Il balaie la cour",
+        "optionsFr": [
+          "Il balaie la cour",
+          "Il se lave",
+          "Il mange",
+          "Il dort"
+        ],
+        "explain": "Children sweep the compound (ግቢ) before school.",
+        "explainFr": "Les enfants balaient la cour (ግቢ) avant l'école."
+      },
+      {
+        "id": "am-k6b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"ይታጠቡ\" mean?",
+        "questionFr": "Que veut dire « ይታጠቡ » ?",
+        "correctAnswer": "Wash (polite)",
+        "options": [
+          "Wash (polite)",
+          "Put on your clothes",
+          "Sweep (polite)",
+          "Tooth, teeth"
+        ],
+        "correctAnswerFr": "Lavez-vous",
+        "optionsFr": [
+          "Lavez-vous",
+          "Mettez vos habits",
+          "Balayez",
+          "Dent, dents"
+        ],
+        "explain": "\"ይታጠቡ\" = Wash (polite).",
+        "explainFr": "« ይታጠቡ » = Lavez-vous."
+      },
+      {
+        "id": "am-k6b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ፊት\" mean?",
+        "questionFr": "Que veut dire « ፊት » ?",
+        "correctAnswer": "Face",
+        "options": [
+          "Face",
+          "Tooth, teeth",
+          "Wash (polite)",
+          "Put on your clothes"
+        ],
+        "correctAnswerFr": "Visage",
+        "optionsFr": [
+          "Visage",
+          "Dent, dents",
+          "Lavez-vous",
+          "Mettez vos habits"
+        ],
+        "explain": "\"ፊት\" = Face.",
+        "explainFr": "« ፊት » = Visage."
+      },
+      {
+        "id": "am-k6b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"ጥርስ\" mean?",
+        "questionFr": "Que veut dire « ጥርስ » ?",
+        "correctAnswer": "Tooth, teeth",
+        "options": [
+          "Tooth, teeth",
+          "Sweep (polite)",
+          "Wash (polite)",
+          "Face"
+        ],
+        "correctAnswerFr": "Dent, dents",
+        "optionsFr": [
+          "Dent, dents",
+          "Balayez",
+          "Lavez-vous",
+          "Visage"
+        ],
+        "explain": "\"ጥርስ\" = teeth: many still clean them with a መፋቂያ, a chewing stick.",
+        "explainFr": "« ጥርስ » = les dents : beaucoup les nettoient encore avec un መፋቂያ, un bâtonnet."
+      },
+      {
+        "id": "am-k6b2-q5",
+        "type": "multiple-choice",
+        "question": "Emama: \"ፊትዎን ይታጠቡ!\" What should you do?",
+        "questionFr": "Emama : « ፊትዎን ይታጠቡ ! » Que dois-tu faire ?",
+        "correctAnswer": "Wash your face",
+        "options": [
+          "Wash your face",
+          "Go to sleep",
+          "Go to school",
+          "Go and eat"
+        ],
+        "correctAnswerFr": "Te laver le visage",
+        "optionsFr": [
+          "Te laver le visage",
+          "Aller dormir",
+          "Aller à l'école",
+          "Aller manger"
+        ]
+      },
+      {
+        "id": "am-k6b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ይጥረጉ\" mean?",
+        "questionFr": "Que veut dire « ይጥረጉ » ?",
+        "correctAnswer": "Sweep (polite)",
+        "options": [
+          "Sweep (polite)",
+          "Work, chore",
+          "Tooth, teeth",
+          "Put on your clothes"
+        ],
+        "correctAnswerFr": "Balayez",
+        "optionsFr": [
+          "Balayez",
+          "Travail, corvée",
+          "Dent, dents",
+          "Mettez vos habits"
+        ],
+        "explain": "\"ይጥረጉ\" = Sweep (polite).",
+        "explainFr": "« ይጥረጉ » = Balayez."
+      },
+      {
+        "id": "am-k6b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ልብስዎን ይልበሱ\" mean?",
+        "questionFr": "Que veut dire « ልብስዎን ይልበሱ » ?",
+        "correctAnswer": "Put on your clothes",
+        "options": [
+          "Wash (polite)",
+          "Put on your clothes",
+          "Tooth, teeth",
+          "Sweep (polite)"
+        ],
+        "correctAnswerFr": "Mettez vos habits",
+        "optionsFr": [
+          "Lavez-vous",
+          "Mettez vos habits",
+          "Dent, dents",
+          "Balayez"
+        ],
+        "explain": "\"ልብስዎን ይልበሱ\" = Put on your clothes.",
+        "explainFr": "« ልብስዎን ይልበሱ » = Mettez vos habits."
+      },
+      {
+        "id": "am-k6b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ሥራ\" mean?",
+        "questionFr": "Que veut dire « ሥራ » ?",
+        "correctAnswer": "Work, chore",
+        "options": [
+          "Face",
+          "Sweep (polite)",
+          "Put on your clothes",
+          "Work, chore"
+        ],
+        "correctAnswerFr": "Travail, corvée",
+        "optionsFr": [
+          "Visage",
+          "Balayez",
+          "Mettez vos habits",
+          "Travail, corvée"
+        ],
+        "explain": "\"ሥራ\" = Work, chore.",
+        "explainFr": "« ሥራ » = Travail, corvée."
+      },
+      {
+        "id": "am-k6b2-q9",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ውሃ ያምጡ።\"",
+        "questionFr": "Fais ce que demande Meron : « ውሃ ያምጡ። »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "Fetch water: bring the water.",
+        "explainFr": "Va chercher de l'eau : apporte l'eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "ውሃ ያምጡ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k6b2-q10",
+        "type": "type-answer",
+        "question": "Type \"Face\" in Amharic",
+        "questionFr": "Écris « Visage » en amharique",
+        "correctAnswer": "ፊት",
+        "explain": "\"ፊት\" = Face.",
+        "explainFr": "« ፊት » = Visage."
+      },
+      {
+        "id": "am-k6b2-q11",
+        "type": "type-answer",
+        "question": "Type \"Wash (polite)\" in Amharic",
+        "questionFr": "Écris « Lavez-vous » en amharique",
+        "correctAnswer": "ይታጠቡ",
+        "explain": "\"ይታጠቡ\" = Wash (polite).",
+        "explainFr": "« ይታጠቡ » = Lavez-vous."
+      },
+      {
+        "id": "am-k6b2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sweep (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Balayez » en amharique ?",
+        "correctAnswer": "ይጥረጉ",
+        "options": [
+          "ልብስዎን ይልበሱ",
+          "ጥርስ",
+          "ይጥረጉ",
+          "ፊት"
+        ],
+        "explain": "\"ይጥረጉ\" = Sweep (polite).",
+        "explainFr": "« ይጥረጉ » = Balayez."
+      },
+      {
+        "id": "am-k6b2-q13",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"ጥርስዎን ያሳዩኝ።\"",
+        "questionFr": "Fais ce que dit Meron : « ጥርስዎን ያሳዩኝ። »",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Clean teeth? Show me your teeth: the mouth.",
+        "explainFr": "Dents propres ? Montre-moi tes dents : la bouche.",
+        "act": {
+          "scene": "body",
+          "line": "ጥርስዎን ያሳዩኝ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k6b2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Work, chore\" in Amharic?",
+        "questionFr": "Comment dit-on « Travail, corvée » en amharique ?",
+        "correctAnswer": "ሥራ",
+        "options": [
+          "ይታጠቡ",
+          "ልብስዎን ይልበሱ",
+          "ጥርስ",
+          "ሥራ"
+        ],
+        "explain": "\"ሥራ\" = Work, chore.",
+        "explainFr": "« ሥራ » = Travail, corvée."
+      },
+      {
+        "id": "am-k6b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tooth, teeth\" in Amharic?",
+        "questionFr": "Comment dit-on « Dent, dents » en amharique ?",
+        "correctAnswer": "ጥርስ",
+        "options": [
+          "ይጥረጉ",
+          "ፊት",
+          "ልብስዎን ይልበሱ",
+          "ጥርስ"
+        ],
+        "explain": "\"ጥርስ\" = teeth: many still clean them with a መፋቂያ, a chewing stick.",
+        "explainFr": "« ጥርስ » = les dents : beaucoup les nettoient encore avec un መፋቂያ, un bâtonnet."
+      },
+      {
+        "id": "am-k6b2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Put on your clothes\" in Amharic?",
+        "questionFr": "Comment dit-on « Mettez vos habits » en amharique ?",
+        "correctAnswer": "ልብስዎን ይልበሱ",
+        "options": [
+          "ልብስዎን ይልበሱ",
+          "ፊት",
+          "ይታጠቡ",
+          "ሥራ"
+        ],
+        "explain": "\"ልብስዎን ይልበሱ\" = Put on your clothes.",
+        "explainFr": "« ልብስዎን ይልበሱ » = Mettez vos habits."
+      },
+      {
+        "id": "am-k6b2-q17",
+        "type": "multiple-choice",
+        "question": "Before school you put on your uniform. Which words?",
+        "questionFr": "Avant l'école tu mets ton uniforme. Quels mots ?",
+        "correctAnswer": "ልብስዎን ይልበሱ",
+        "options": [
+          "ልብስዎን ይልበሱ",
+          "ይጥረጉ",
+          "ይታጠቡ",
+          "ተነሺ"
+        ]
+      },
+      {
+        "id": "am-k6b2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wash (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Lavez-vous » en amharique ?",
+        "correctAnswer": "ይታጠቡ",
+        "options": [
+          "ልብስዎን ይልበሱ",
+          "ይታጠቡ",
+          "ጥርስ",
+          "ይጥረጉ"
+        ],
+        "explain": "\"ይታጠቡ\" = Wash (polite).",
+        "explainFr": "« ይታጠቡ » = Lavez-vous."
+      },
+      {
+        "id": "am-k6b2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Face\" in Amharic?",
+        "questionFr": "Comment dit-on « Visage » en amharique ?",
+        "correctAnswer": "ፊት",
+        "options": [
+          "ፊት",
+          "ሥራ",
+          "ልብስዎን ይልበሱ",
+          "ጥርስ"
+        ],
+        "explain": "\"ፊት\" = Face.",
+        "explainFr": "« ፊት » = Visage."
+      },
+      {
+        "id": "am-k6b2-q20",
+        "type": "type-answer",
+        "question": "Type \"Tooth, teeth\" in Amharic",
+        "questionFr": "Écris « Dent, dents » en amharique",
+        "correctAnswer": "ጥርስ",
+        "explain": "\"ጥርስ\" = teeth: many still clean them with a መፋቂያ, a chewing stick.",
+        "explainFr": "« ጥርስ » = les dents : beaucoup les nettoient encore avec un መፋቂያ, un bâtonnet."
+      }
+    ]
+  },
+  {
+    "id": "am-k6b-3",
+    "stageId": "amharic-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "በላህ? After school",
+    "titleFr": "በላህ ? Après l'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k6b3-q1",
+        "type": "multiple-choice",
+        "question": "Dawit comes home from school. Emama asks \"በላህ?\" What does she want to know?",
+        "questionFr": "Dawit rentre de l'école. Emama demande « በላህ ? » Que veut-elle savoir ?",
+        "correctAnswer": "If he has eaten",
+        "options": [
+          "If he has eaten",
+          "If he has slept",
+          "If he has money",
+          "If he is ill"
+        ],
+        "correctAnswerFr": "S'il a mangé",
+        "optionsFr": [
+          "S'il a mangé",
+          "S'il a dormi",
+          "S'il a de l'argent",
+          "S'il est malade"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "በላህ?",
+          "reply": "አይ፣ አልበላሁም!"
+        }
+      },
+      {
+        "id": "am-k6b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"በላህ?\" mean?",
+        "questionFr": "Que veut dire « በላህ? » ?",
+        "correctAnswer": "Have you eaten? (to a boy)",
+        "options": [
+          "I have eaten",
+          "Sleep",
+          "Have you eaten? (to a boy)",
+          "I have not eaten"
+        ],
+        "correctAnswerFr": "As-tu mangé ? (à un garçon)",
+        "optionsFr": [
+          "J'ai mangé",
+          "Sommeil",
+          "As-tu mangé ? (à un garçon)",
+          "Je n'ai pas mangé"
+        ],
+        "explain": "\"በላህ?\" = have you eaten? An everyday sign of care.",
+        "explainFr": "« በላህ ? » = as-tu mangé ? Un signe d'attention de tous les jours."
+      },
+      {
+        "id": "am-k6b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"በላሁ\" mean?",
+        "questionFr": "Que veut dire « በላሁ » ?",
+        "correctAnswer": "I have eaten",
+        "options": [
+          "I am going to sleep",
+          "I have not eaten",
+          "I have eaten",
+          "Sleep"
+        ],
+        "correctAnswerFr": "J'ai mangé",
+        "optionsFr": [
+          "Je vais dormir",
+          "Je n'ai pas mangé",
+          "J'ai mangé",
+          "Sommeil"
+        ],
+        "explain": "\"በላሁ\" = I have eaten.",
+        "explainFr": "« በላሁ » = J'ai mangé."
+      },
+      {
+        "id": "am-k6b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"አልበላሁም\" mean?",
+        "questionFr": "Que veut dire « አልበላሁም » ?",
+        "correctAnswer": "I have not eaten",
+        "options": [
+          "Dream",
+          "I have not eaten",
+          "Sleep",
+          "Have you eaten? (to a boy)"
+        ],
+        "correctAnswerFr": "Je n'ai pas mangé",
+        "optionsFr": [
+          "Rêve",
+          "Je n'ai pas mangé",
+          "Sommeil",
+          "As-tu mangé ? (à un garçon)"
+        ],
+        "explain": "\"አል-…-ም\" = not.",
+        "explainFr": "« አል-…-ም » = ne … pas."
+      },
+      {
+        "id": "am-k6b3-q5",
+        "type": "multiple-choice",
+        "question": "You ate at school. What do you answer?",
+        "questionFr": "Tu as mangé à l'école. Que réponds-tu ?",
+        "correctAnswer": "አዎ፣ በላሁ",
+        "options": [
+          "አዎ፣ በላሁ",
+          "አይ፣ አልበላሁም",
+          "እተኛለሁ",
+          "ርቦኛል"
+        ]
+      },
+      {
+        "id": "am-k6b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"እተኛለሁ\" mean?",
+        "questionFr": "Que veut dire « እተኛለሁ » ?",
+        "correctAnswer": "I am going to sleep",
+        "options": [
+          "I have eaten",
+          "I have not eaten",
+          "I am going to sleep",
+          "Have you eaten? (to a boy)"
+        ],
+        "correctAnswerFr": "Je vais dormir",
+        "optionsFr": [
+          "J'ai mangé",
+          "Je n'ai pas mangé",
+          "Je vais dormir",
+          "As-tu mangé ? (à un garçon)"
+        ],
+        "explain": "\"እተኛለሁ\" = I am going to sleep.",
+        "explainFr": "« እተኛለሁ » = Je vais dormir."
+      },
+      {
+        "id": "am-k6b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"እንቅልፍ\" mean?",
+        "questionFr": "Que veut dire « እንቅልፍ » ?",
+        "correctAnswer": "Sleep",
+        "options": [
+          "Dream",
+          "Have you eaten? (to a boy)",
+          "I have not eaten",
+          "Sleep"
+        ],
+        "correctAnswerFr": "Sommeil",
+        "optionsFr": [
+          "Rêve",
+          "As-tu mangé ? (à un garçon)",
+          "Je n'ai pas mangé",
+          "Sommeil"
+        ],
+        "explain": "\"እንቅልፍ\" = Sleep.",
+        "explainFr": "« እንቅልፍ » = Sommeil."
+      },
+      {
+        "id": "am-k6b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ሕልም\" mean?",
+        "questionFr": "Que veut dire « ሕልም » ?",
+        "correctAnswer": "Dream",
+        "options": [
+          "Sleep",
+          "Have you eaten? (to a boy)",
+          "I have eaten",
+          "Dream"
+        ],
+        "correctAnswerFr": "Rêve",
+        "optionsFr": [
+          "Sommeil",
+          "As-tu mangé ? (à un garçon)",
+          "J'ai mangé",
+          "Rêve"
+        ],
+        "explain": "\"ሕልም\" = Dream.",
+        "explainFr": "« ሕልም » = Rêve."
+      },
+      {
+        "id": "am-k6b3-q9",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"አልበላህም? ይምጡ ይብሉ!\"",
+        "questionFr": "Fais ce que demande Meron : « አልበላህም? ይምጡ ይብሉ! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Not eaten? Come and eat!",
+        "explainFr": "Pas mangé ? Viens manger !",
+        "act": {
+          "scene": "kitchen",
+          "line": "አልበላህም? ይምጡ ይብሉ!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k6b3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dream\" in Amharic?",
+        "questionFr": "Comment dit-on « Rêve » en amharique ?",
+        "correctAnswer": "ሕልም",
+        "options": [
+          "በላህ?",
+          "ሕልም",
+          "እንቅልፍ",
+          "አልበላሁም"
+        ],
+        "explain": "\"ሕልም\" = Dream.",
+        "explainFr": "« ሕልም » = Rêve."
+      },
+      {
+        "id": "am-k6b3-q11",
+        "type": "type-answer",
+        "question": "Type \"I have eaten\" in Amharic",
+        "questionFr": "Écris « J'ai mangé » en amharique",
+        "correctAnswer": "በላሁ",
+        "explain": "\"በላሁ\" = I have eaten.",
+        "explainFr": "« በላሁ » = J'ai mangé."
+      },
+      {
+        "id": "am-k6b3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Have you eaten? (to a boy)\" in Amharic?",
+        "questionFr": "Comment dit-on « As-tu mangé ? (à un garçon) » en amharique ?",
+        "correctAnswer": "በላህ?",
+        "options": [
+          "አልበላሁም",
+          "ሕልም",
+          "በላህ?",
+          "እተኛለሁ"
+        ],
+        "explain": "\"በላህ?\" = have you eaten? An everyday sign of care.",
+        "explainFr": "« በላህ ? » = as-tu mangé ? Un signe d'attention de tous les jours."
+      },
+      {
+        "id": "am-k6b3-q13",
+        "type": "multiple-choice",
+        "question": "Meron yawns: \"ደክሞኛል፣ እተኛለሁ።\" What does she want?",
+        "questionFr": "Meron bâille : « ደክሞኛል፣ እተኛለሁ። » Que veut-elle ?",
+        "correctAnswer": "To sleep",
+        "options": [
+          "To sleep",
+          "To eat",
+          "To dance",
+          "To shop"
+        ],
+        "correctAnswerFr": "Dormir",
+        "optionsFr": [
+          "Dormir",
+          "Manger",
+          "Danser",
+          "Faire des courses"
+        ]
+      },
+      {
+        "id": "am-k6b3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have not eaten\" in Amharic?",
+        "questionFr": "Comment dit-on « Je n'ai pas mangé » en amharique ?",
+        "correctAnswer": "አልበላሁም",
+        "options": [
+          "ሕልም",
+          "እንቅልፍ",
+          "እተኛለሁ",
+          "አልበላሁም"
+        ],
+        "explain": "\"አል-…-ም\" = not.",
+        "explainFr": "« አል-…-ም » = ne … pas."
+      },
+      {
+        "id": "am-k6b3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have eaten\" in Amharic?",
+        "questionFr": "Comment dit-on « J'ai mangé » en amharique ?",
+        "correctAnswer": "በላሁ",
+        "options": [
+          "እተኛለሁ",
+          "በላህ?",
+          "በላሁ",
+          "አልበላሁም"
+        ],
+        "explain": "\"በላሁ\" = I have eaten.",
+        "explainFr": "« በላሁ » = J'ai mangé."
+      },
+      {
+        "id": "am-k6b3-q16",
+        "type": "type-answer",
+        "question": "Type \"I have not eaten\" in Amharic",
+        "questionFr": "Écris « Je n'ai pas mangé » en amharique",
+        "correctAnswer": "አልበላሁም",
+        "explain": "\"አል-…-ም\" = not.",
+        "explainFr": "« አል-…-ም » = ne … pas."
+      },
+      {
+        "id": "am-k6b3-q17",
+        "type": "type-answer",
+        "question": "Say you have eaten.",
+        "questionFr": "Dis que tu as mangé.",
+        "correctAnswer": "በላሁ"
+      },
+      {
+        "id": "am-k6b3-q18",
+        "type": "type-answer",
+        "question": "Type \"Have you eaten? (to a boy)\" in Amharic",
+        "questionFr": "Écris « As-tu mangé ? (à un garçon) » en amharique",
+        "correctAnswer": "በላህ",
+        "explain": "\"በላህ?\" = have you eaten? An everyday sign of care.",
+        "explainFr": "« በላህ ? » = as-tu mangé ? Un signe d'attention de tous les jours."
+      },
+      {
+        "id": "am-k6b3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am going to sleep\" in Amharic?",
+        "questionFr": "Comment dit-on « Je vais dormir » en amharique ?",
+        "correctAnswer": "እተኛለሁ",
+        "options": [
+          "አልበላሁም",
+          "ሕልም",
+          "እተኛለሁ",
+          "እንቅልፍ"
+        ],
+        "explain": "\"እተኛለሁ\" = I am going to sleep.",
+        "explainFr": "« እተኛለሁ » = Je vais dormir."
+      },
+      {
+        "id": "am-k6b3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sleep\" in Amharic?",
+        "questionFr": "Comment dit-on « Sommeil » en amharique ?",
+        "correctAnswer": "እንቅልፍ",
+        "options": [
+          "በላሁ",
+          "ሕልም",
+          "አልበላሁም",
+          "እንቅልፍ"
+        ],
+        "explain": "\"እንቅልፍ\" = Sleep.",
+        "explainFr": "« እንቅልፍ » = Sommeil."
+      }
+    ]
+  },
+  {
+    "id": "am-k6b-4",
+    "stageId": "amharic-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "ደህና እደሩ: bedtime",
+    "titleFr": "ደህና እደሩ : le coucher",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k6b4-q1",
+        "type": "multiple-choice",
+        "question": "Meron asks you to do something. Tap it in her room.",
+        "questionFr": "Meron te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Light the lantern",
+        "options": [
+          "Close the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Allumer la lanterne",
+        "optionsFr": [
+          "Fermer la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "Night is coming: switch on the light.",
+        "explainFr": "La nuit arrive : allume la lumière.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "off"
+          },
+          "line": "ሌሊት ሆነ። መብራቱን ያብሩ።"
+        }
+      },
+      {
+        "id": "am-k6b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"ደህና እደሩ\" mean?",
+        "questionFr": "Que veut dire « ደህና እደሩ » ?",
+        "correctAnswer": "Good night (polite)",
+        "options": [
+          "Good night (polite)",
+          "Close the door",
+          "Switch on the light",
+          "Bed"
+        ],
+        "correctAnswerFr": "Bonne nuit",
+        "optionsFr": [
+          "Bonne nuit",
+          "Fermez la porte",
+          "Allumez la lumière",
+          "Lit"
+        ],
+        "explain": "\"ደህና እደሩ\" = Good night (polite).",
+        "explainFr": "« ደህና እደሩ » = Bonne nuit."
+      },
+      {
+        "id": "am-k6b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"መብራቱን ያብሩ\" mean?",
+        "questionFr": "Que veut dire « መብራቱን ያብሩ » ?",
+        "correctAnswer": "Switch on the light",
+        "options": [
+          "Bed",
+          "Night",
+          "Sleep, he slept",
+          "Switch on the light"
+        ],
+        "correctAnswerFr": "Allumez la lumière",
+        "optionsFr": [
+          "Lit",
+          "Nuit",
+          "Dormir, il a dormi",
+          "Allumez la lumière"
+        ],
+        "explain": "\"መብራቱን ያብሩ\" = Switch on the light.",
+        "explainFr": "« መብራቱን ያብሩ » = Allumez la lumière."
+      },
+      {
+        "id": "am-k6b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"በሩን ይዝጉ\" mean?",
+        "questionFr": "Que veut dire « በሩን ይዝጉ » ?",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Bed",
+          "Close the door",
+          "Sleep, he slept",
+          "Switch on the light"
+        ],
+        "correctAnswerFr": "Fermez la porte",
+        "optionsFr": [
+          "Lit",
+          "Fermez la porte",
+          "Dormir, il a dormi",
+          "Allumez la lumière"
+        ],
+        "explain": "\"በሩን ይዝጉ\" = Close the door.",
+        "explainFr": "« በሩን ይዝጉ » = Fermez la porte."
+      },
+      {
+        "id": "am-k6b4-q5",
+        "type": "multiple-choice",
+        "question": "Meron asks you to do something. Tap it in her room.",
+        "questionFr": "Meron te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Fermer la porte",
+        "optionsFr": [
+          "Fermer la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Close the door for the night.",
+        "explainFr": "Ferme la porte pour la nuit.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "on"
+          },
+          "line": "በሩን ይዝጉ።"
+        }
+      },
+      {
+        "id": "am-k6b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ሌሊት\" mean?",
+        "questionFr": "Que veut dire « ሌሊት » ?",
+        "correctAnswer": "Night",
+        "options": [
+          "Bed",
+          "Night",
+          "Close the door",
+          "Switch on the light"
+        ],
+        "correctAnswerFr": "Nuit",
+        "optionsFr": [
+          "Lit",
+          "Nuit",
+          "Fermez la porte",
+          "Allumez la lumière"
+        ],
+        "explain": "\"ሌሊት\" = Night.",
+        "explainFr": "« ሌሊት » = Nuit."
+      },
+      {
+        "id": "am-k6b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"አልጋ\" mean?",
+        "questionFr": "Que veut dire « አልጋ » ?",
+        "correctAnswer": "Bed",
+        "options": [
+          "Bed",
+          "Good night (polite)",
+          "Close the door",
+          "Night"
+        ],
+        "correctAnswerFr": "Lit",
+        "optionsFr": [
+          "Lit",
+          "Bonne nuit",
+          "Fermez la porte",
+          "Nuit"
+        ],
+        "explain": "\"አልጋ\" = Bed.",
+        "explainFr": "« አልጋ » = Lit."
+      },
+      {
+        "id": "am-k6b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ተኛ\" mean?",
+        "questionFr": "Que veut dire « ተኛ » ?",
+        "correctAnswer": "Sleep, he slept",
+        "options": [
+          "Night",
+          "Sleep, he slept",
+          "Close the door",
+          "Good night (polite)"
+        ],
+        "correctAnswerFr": "Dormir, il a dormi",
+        "optionsFr": [
+          "Nuit",
+          "Dormir, il a dormi",
+          "Fermez la porte",
+          "Bonne nuit"
+        ],
+        "explain": "\"ተኛ\" = Sleep, he slept.",
+        "explainFr": "« ተኛ » = Dormir, il a dormi."
+      },
+      {
+        "id": "am-k6b4-q9",
+        "type": "multiple-choice",
+        "question": "Emama goes to bed. What do you say?",
+        "questionFr": "Emama va se coucher. Que dis-tu ?",
+        "correctAnswer": "ደህና እደሩ",
+        "options": [
+          "ደህና እደሩ",
+          "እንደምን አደሩ",
+          "መልካም ጉዞ",
+          "እንብላ"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "እተኛለሁ።",
+          "reply": "ደህና እደሩ!"
+        }
+      },
+      {
+        "id": "am-k6b4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Good night (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Bonne nuit » en amharique ?",
+        "correctAnswer": "ደህና እደሩ",
+        "options": [
+          "ደህና እደሩ",
+          "አልጋ",
+          "ሌሊት",
+          "በሩን ይዝጉ"
+        ],
+        "explain": "\"ደህና እደሩ\" = Good night (polite).",
+        "explainFr": "« ደህና እደሩ » = Bonne nuit."
+      },
+      {
+        "id": "am-k6b4-q11",
+        "type": "type-answer",
+        "question": "Type \"Switch on the light\" in Amharic",
+        "questionFr": "Écris « Allumez la lumière » en amharique",
+        "correctAnswer": "መብራቱን ያብሩ",
+        "explain": "\"መብራቱን ያብሩ\" = Switch on the light.",
+        "explainFr": "« መብራቱን ያብሩ » = Allumez la lumière."
+      },
+      {
+        "id": "am-k6b4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Night\" in Amharic?",
+        "questionFr": "Comment dit-on « Nuit » en amharique ?",
+        "correctAnswer": "ሌሊት",
+        "options": [
+          "በሩን ይዝጉ",
+          "ደህና እደሩ",
+          "አልጋ",
+          "ሌሊት"
+        ],
+        "explain": "\"ሌሊት\" = Night.",
+        "explainFr": "« ሌሊት » = Nuit."
+      },
+      {
+        "id": "am-k6b4-q13",
+        "type": "multiple-choice",
+        "question": "Meron asks you to do something. Tap it in her room.",
+        "questionFr": "Meron te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Light off and sleep.",
+        "explainFr": "Éteins la lumière et dors.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "መብራቱን ያጥፉ፣ ይተኙ።"
+        }
+      },
+      {
+        "id": "am-k6b4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Close the door\" in Amharic?",
+        "questionFr": "Comment dit-on « Fermez la porte » en amharique ?",
+        "correctAnswer": "በሩን ይዝጉ",
+        "options": [
+          "አልጋ",
+          "መብራቱን ያብሩ",
+          "ደህና እደሩ",
+          "በሩን ይዝጉ"
+        ],
+        "explain": "\"በሩን ይዝጉ\" = Close the door.",
+        "explainFr": "« በሩን ይዝጉ » = Fermez la porte."
+      },
+      {
+        "id": "am-k6b4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Switch on the light\" in Amharic?",
+        "questionFr": "Comment dit-on « Allumez la lumière » en amharique ?",
+        "correctAnswer": "መብራቱን ያብሩ",
+        "options": [
+          "መብራቱን ያብሩ",
+          "በሩን ይዝጉ",
+          "ተኛ",
+          "ሌሊት"
+        ],
+        "explain": "\"መብራቱን ያብሩ\" = Switch on the light.",
+        "explainFr": "« መብራቱን ያብሩ » = Allumez la lumière."
+      },
+      {
+        "id": "am-k6b4-q16",
+        "type": "type-answer",
+        "question": "Type \"Good night (polite)\" in Amharic",
+        "questionFr": "Écris « Bonne nuit » en amharique",
+        "correctAnswer": "ደህና እደሩ",
+        "explain": "\"ደህና እደሩ\" = Good night (polite).",
+        "explainFr": "« ደህና እደሩ » = Bonne nuit."
+      },
+      {
+        "id": "am-k6b4-q17",
+        "type": "multiple-choice",
+        "question": "Where do you sleep?",
+        "questionFr": "Où dors-tu ?",
+        "correctAnswer": "አልጋ",
+        "options": [
+          "አልጋ",
+          "ድስት",
+          "ገበያ",
+          "እሳት"
+        ]
+      },
+      {
+        "id": "am-k6b4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sleep, he slept\" in Amharic?",
+        "questionFr": "Comment dit-on « Dormir, il a dormi » en amharique ?",
+        "correctAnswer": "ተኛ",
+        "options": [
+          "አልጋ",
+          "ደህና እደሩ",
+          "ተኛ",
+          "በሩን ይዝጉ"
+        ],
+        "explain": "\"ተኛ\" = Sleep, he slept.",
+        "explainFr": "« ተኛ » = Dormir, il a dormi."
+      },
+      {
+        "id": "am-k6b4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bed\" in Amharic?",
+        "questionFr": "Comment dit-on « Lit » en amharique ?",
+        "correctAnswer": "አልጋ",
+        "options": [
+          "አልጋ",
+          "በሩን ይዝጉ",
+          "ሌሊት",
+          "መብራቱን ያብሩ"
+        ],
+        "explain": "\"አልጋ\" = Bed.",
+        "explainFr": "« አልጋ » = Lit."
+      },
+      {
+        "id": "am-k6b4-q20",
+        "type": "type-answer",
+        "question": "Type \"Close the door\" in Amharic",
+        "questionFr": "Écris « Fermez la porte » en amharique",
+        "correctAnswer": "በሩን ይዝጉ",
+        "explain": "\"በሩን ይዝጉ\" = Close the door.",
+        "explainFr": "« በሩን ይዝጉ » = Fermez la porte."
+      }
+    ]
+  },
+  {
+    "id": "am-k6b-5",
+    "stageId": "amharic-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the routine chest",
+    "titleFr": "Révision : le coffre de la routine",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k6b5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Morning\" in Amharic?",
+        "questionFr": "Comment dit-on « Matin » en amharique ?",
+        "correctAnswer": "ጠዋት",
+        "options": [
+          "ጠዋት",
+          "በሩን ይክፈቱ",
+          "መብራት",
+          "በር"
+        ],
+        "explain": "\"ጠዋት\" = Morning.",
+        "explainFr": "« ጠዋት » = Matin."
+      },
+      {
+        "id": "am-k6b5-q2",
+        "type": "type-answer",
+        "question": "Type \"Have you eaten? (to a boy)\" in Amharic",
+        "questionFr": "Écris « As-tu mangé ? (à un garçon) » en amharique",
+        "correctAnswer": "በላህ",
+        "explain": "\"በላህ?\" = have you eaten? An everyday sign of care.",
+        "explainFr": "« በላህ ? » = as-tu mangé ? Un signe d'attention de tous les jours."
+      },
+      {
+        "id": "am-k6b5-q3",
+        "type": "type-answer",
+        "question": "Say you have eaten.",
+        "questionFr": "Dis que tu as mangé.",
+        "correctAnswer": "በላሁ"
+      },
+      {
+        "id": "am-k6b5-q4",
+        "type": "multiple-choice",
+        "question": "Emama knocks: \"ሜሮን፣ ተነሺ!\" What does she want?",
+        "questionFr": "Emama frappe : « ሜሮን፣ ተነሺ ! » Que veut-elle ?",
+        "correctAnswer": "Meron to get up",
+        "options": [
+          "Meron to get up",
+          "Meron to sleep",
+          "Meron to cook",
+          "Meron to leave"
+        ],
+        "correctAnswerFr": "Que Meron se lève",
+        "optionsFr": [
+          "Que Meron se lève",
+          "Que Meron dorme",
+          "Que Meron cuisine",
+          "Que Meron parte"
+        ]
+      },
+      {
+        "id": "am-k6b5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Work, chore\" in Amharic?",
+        "questionFr": "Comment dit-on « Travail, corvée » en amharique ?",
+        "correctAnswer": "ሥራ",
+        "options": [
+          "ይታጠቡ",
+          "ልብስዎን ይልበሱ",
+          "ጥርስ",
+          "ሥራ"
+        ],
+        "explain": "\"ሥራ\" = Work, chore.",
+        "explainFr": "« ሥራ » = Travail, corvée."
+      },
+      {
+        "id": "am-k6b5-q6",
+        "type": "type-answer",
+        "question": "Type \"Tooth, teeth\" in Amharic",
+        "questionFr": "Écris « Dent, dents » en amharique",
+        "correctAnswer": "ጥርስ",
+        "explain": "\"ጥርስ\" = teeth: many still clean them with a መፋቂያ, a chewing stick.",
+        "explainFr": "« ጥርስ » = les dents : beaucoup les nettoient encore avec un መፋቂያ, un bâtonnet."
+      },
+      {
+        "id": "am-k6b5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"በላሁ\" mean?",
+        "questionFr": "Que veut dire « በላሁ » ?",
+        "correctAnswer": "I have eaten",
+        "options": [
+          "I am going to sleep",
+          "I have not eaten",
+          "I have eaten",
+          "Sleep"
+        ],
+        "correctAnswerFr": "J'ai mangé",
+        "optionsFr": [
+          "Je vais dormir",
+          "Je n'ai pas mangé",
+          "J'ai mangé",
+          "Sommeil"
+        ],
+        "explain": "\"በላሁ\" = I have eaten.",
+        "explainFr": "« በላሁ » = J'ai mangé."
+      },
+      {
+        "id": "am-k6b5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have eaten\" in Amharic?",
+        "questionFr": "Comment dit-on « J'ai mangé » en amharique ?",
+        "correctAnswer": "በላሁ",
+        "options": [
+          "እተኛለሁ",
+          "በላህ?",
+          "በላሁ",
+          "አልበላሁም"
+        ],
+        "explain": "\"በላሁ\" = I have eaten.",
+        "explainFr": "« በላሁ » = J'ai mangé."
+      },
+      {
+        "id": "am-k6b5-q9",
+        "type": "multiple-choice",
+        "question": "Meron asks you to do something. Tap it in her room.",
+        "questionFr": "Meron te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Light off and sleep.",
+        "explainFr": "Éteins la lumière et dors.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "መብራቱን ያጥፉ፣ ይተኙ።"
+        }
+      },
+      {
+        "id": "am-k6b5-q10",
+        "type": "type-answer",
+        "question": "Type \"Good night (polite)\" in Amharic",
+        "questionFr": "Écris « Bonne nuit » en amharique",
+        "correctAnswer": "ደህና እደሩ",
+        "explain": "\"ደህና እደሩ\" = Good night (polite).",
+        "explainFr": "« ደህና እደሩ » = Bonne nuit."
+      },
+      {
+        "id": "am-k6b5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Switch off the light\" in Amharic?",
+        "questionFr": "Comment dit-on « Éteignez la lumière » en amharique ?",
+        "correctAnswer": "መብራቱን ያጥፉ",
+        "options": [
+          "መብራት",
+          "መብራቱን ያጥፉ",
+          "በሩን ይክፈቱ",
+          "በር"
+        ],
+        "explain": "\"መብራቱን ያጥፉ\" = Switch off the light.",
+        "explainFr": "« መብራቱን ያጥፉ » = Éteignez la lumière."
+      },
+      {
+        "id": "am-k6b5-q12",
+        "type": "type-answer",
+        "question": "Type \"Light, lamp\" in Amharic",
+        "questionFr": "Écris « Lumière, lampe » en amharique",
+        "correctAnswer": "መብራት",
+        "explain": "\"መብራት\" = Light, lamp.",
+        "explainFr": "« መብራት » = Lumière, lampe."
+      },
+      {
+        "id": "am-k6b5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Night\" in Amharic?",
+        "questionFr": "Comment dit-on « Nuit » en amharique ?",
+        "correctAnswer": "ሌሊት",
+        "options": [
+          "በሩን ይዝጉ",
+          "ደህና እደሩ",
+          "አልጋ",
+          "ሌሊት"
+        ],
+        "explain": "\"ሌሊት\" = Night.",
+        "explainFr": "« ሌሊት » = Nuit."
+      },
+      {
+        "id": "am-k6b5-q14",
+        "type": "type-answer",
+        "question": "Type \"Close the door\" in Amharic",
+        "questionFr": "Écris « Fermez la porte » en amharique",
+        "correctAnswer": "በሩን ይዝጉ",
+        "explain": "\"በሩን ይዝጉ\" = Close the door.",
+        "explainFr": "« በሩን ይዝጉ » = Fermez la porte."
+      },
+      {
+        "id": "am-k6b5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sweep (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Balayez » en amharique ?",
+        "correctAnswer": "ይጥረጉ",
+        "options": [
+          "ልብስዎን ይልበሱ",
+          "ጥርስ",
+          "ይጥረጉ",
+          "ፊት"
+        ],
+        "explain": "\"ይጥረጉ\" = Sweep (polite).",
+        "explainFr": "« ይጥረጉ » = Balayez."
+      },
+      {
+        "id": "am-k6b5-q16",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ውሃ ያምጡ።\"",
+        "questionFr": "Fais ce que demande Meron : « ውሃ ያምጡ። »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "Fetch water: bring the water.",
+        "explainFr": "Va chercher de l'eau : apporte l'eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "ውሃ ያምጡ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k6b5-q17",
+        "type": "multiple-choice",
+        "question": "Meron asks you to do something. Tap it in her room.",
+        "questionFr": "Meron te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "Open the door for the morning air.",
+        "explainFr": "Ouvre la porte pour l'air du matin.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "off"
+          },
+          "line": "በሩን ይክፈቱ።"
+        }
+      },
+      {
+        "id": "am-k6b5-q18",
+        "type": "multiple-choice",
+        "question": "Before school you put on your uniform. Which words?",
+        "questionFr": "Avant l'école tu mets ton uniforme. Quels mots ?",
+        "correctAnswer": "ልብስዎን ይልበሱ",
+        "options": [
+          "ልብስዎን ይልበሱ",
+          "ይጥረጉ",
+          "ይታጠቡ",
+          "ተነሺ"
+        ]
+      },
+      {
+        "id": "am-k6b5-q19",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"አልበላህም? ይምጡ ይብሉ!\"",
+        "questionFr": "Fais ce que demande Meron : « አልበላህም? ይምጡ ይብሉ! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Not eaten? Come and eat!",
+        "explainFr": "Pas mangé ? Viens manger !",
+        "act": {
+          "scene": "kitchen",
+          "line": "አልበላህም? ይምጡ ይብሉ!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k6b5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"መብራቱን ያብሩ\" mean?",
+        "questionFr": "Que veut dire « መብራቱን ያብሩ » ?",
+        "correctAnswer": "Switch on the light",
+        "options": [
+          "Bed",
+          "Night",
+          "Sleep, he slept",
+          "Switch on the light"
+        ],
+        "correctAnswerFr": "Allumez la lumière",
+        "optionsFr": [
+          "Lit",
+          "Nuit",
+          "Dormir, il a dormi",
+          "Allumez la lumière"
+        ],
+        "explain": "\"መብራቱን ያብሩ\" = Switch on the light.",
+        "explainFr": "« መብራቱን ያብሩ » = Allumez la lumière."
+      }
+    ]
+  },
+  {
+    "id": "am-k6b-6",
+    "stageId": "amharic-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A day in Meron's house",
+    "titleFr": "Une journée chez Meron",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k6b6-q1",
+        "type": "multiple-choice",
+        "question": "Meron asks you to do something. Tap it in her room.",
+        "questionFr": "Meron te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Morning: light off.",
+        "explainFr": "Le matin : éteins la lumière.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "ሜሮን፣ ተነሺ! መብራቱን ያጥፉ።"
+        }
+      },
+      {
+        "id": "am-k6b6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"ሥራ\" mean?",
+        "questionFr": "Que veut dire « ሥራ » ?",
+        "correctAnswer": "Work, chore",
+        "options": [
+          "Face",
+          "Sweep (polite)",
+          "Put on your clothes",
+          "Work, chore"
+        ],
+        "correctAnswerFr": "Travail, corvée",
+        "optionsFr": [
+          "Visage",
+          "Balayez",
+          "Mettez vos habits",
+          "Travail, corvée"
+        ],
+        "explain": "\"ሥራ\" = Work, chore.",
+        "explainFr": "« ሥራ » = Travail, corvée."
+      },
+      {
+        "id": "am-k6b6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ፊት\" mean?",
+        "questionFr": "Que veut dire « ፊት » ?",
+        "correctAnswer": "Face",
+        "options": [
+          "Face",
+          "Tooth, teeth",
+          "Wash (polite)",
+          "Put on your clothes"
+        ],
+        "correctAnswerFr": "Visage",
+        "optionsFr": [
+          "Visage",
+          "Dent, dents",
+          "Lavez-vous",
+          "Mettez vos habits"
+        ],
+        "explain": "\"ፊት\" = Face.",
+        "explainFr": "« ፊት » = Visage."
+      },
+      {
+        "id": "am-k6b6-q4",
+        "type": "multiple-choice",
+        "question": "Meron asks you to do something. Tap it in her room.",
+        "questionFr": "Meron te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "Open the door.",
+        "explainFr": "Ouvre la porte.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "off"
+          },
+          "line": "በሩን ይክፈቱ።"
+        }
+      },
+      {
+        "id": "am-k6b6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Get up (to a girl)\" in Amharic?",
+        "questionFr": "Comment dit-on « Lève-toi (à une fille) » en amharique ?",
+        "correctAnswer": "ተነሺ",
+        "options": [
+          "መብራት",
+          "ተነሺ",
+          "ጠዋት",
+          "መብራቱን ያጥፉ"
+        ],
+        "explain": "\"ተነሺ\" to a girl, \"ተነሳ\" to a boy, \"ይነሱ\" polite.",
+        "explainFr": "« ተነሺ » à une fille, « ተነሳ » à un garçon, « ይነሱ » poli."
+      },
+      {
+        "id": "am-k6b6-q6",
+        "type": "multiple-choice",
+        "question": "Meron greets Emama in the morning. Which greeting?",
+        "questionFr": "Meron salue Emama le matin. Quelle salutation ?",
+        "correctAnswer": "እንደምን አደርሽ፣ እማማ",
+        "options": [
+          "እንደምን አደርሽ፣ እማማ",
+          "ደህና እደሪ፣ እማማ",
+          "መልካም ጉዞ፣ እማማ",
+          "እንደምን አመሸሽ፣ እማማ"
+        ],
+        "explain": "\"እንደምን አደርሽ\" = how did you spend the night, to a woman: the morning greeting.",
+        "explainFr": "« እንደምን አደርሽ » = comment as-tu passé la nuit, à une femme : la salutation du matin."
+      },
+      {
+        "id": "am-k6b6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ውሃ ያምጡ።\"",
+        "questionFr": "Fais ce que demande Meron : « ውሃ ያምጡ። »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "Fetch water.",
+        "explainFr": "Va chercher de l'eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "ውሃ ያምጡ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k6b6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tooth, teeth\" in Amharic?",
+        "questionFr": "Comment dit-on « Dent, dents » en amharique ?",
+        "correctAnswer": "ጥርስ",
+        "options": [
+          "ይጥረጉ",
+          "ፊት",
+          "ልብስዎን ይልበሱ",
+          "ጥርስ"
+        ],
+        "explain": "\"ጥርስ\" = teeth: many still clean them with a መፋቂያ, a chewing stick.",
+        "explainFr": "« ጥርስ » = les dents : beaucoup les nettoient encore avec un መፋቂያ, un bâtonnet."
+      },
+      {
+        "id": "am-k6b6-q9",
+        "type": "type-answer",
+        "question": "Type \"Wash (polite)\" in Amharic",
+        "questionFr": "Écris « Lavez-vous » en amharique",
+        "correctAnswer": "ይታጠቡ",
+        "explain": "\"ይታጠቡ\" = Wash (polite).",
+        "explainFr": "« ይታጠቡ » = Lavez-vous."
+      },
+      {
+        "id": "am-k6b6-q10",
+        "type": "multiple-choice",
+        "question": "After school: \"በላህ?\" You have not eaten. You say:",
+        "questionFr": "Après l'école : « በላህ ? » Tu n'as pas mangé. Tu dis :",
+        "correctAnswer": "አይ፣ አልበላሁም",
+        "options": [
+          "አይ፣ አልበላሁም",
+          "አዎ፣ በላሁ",
+          "ጠግቤአለሁ",
+          "ደህና እደሩ"
+        ]
+      },
+      {
+        "id": "am-k6b6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"በሩን ይዝጉ\" mean?",
+        "questionFr": "Que veut dire « በሩን ይዝጉ » ?",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Bed",
+          "Close the door",
+          "Sleep, he slept",
+          "Switch on the light"
+        ],
+        "correctAnswerFr": "Fermez la porte",
+        "optionsFr": [
+          "Lit",
+          "Fermez la porte",
+          "Dormir, il a dormi",
+          "Allumez la lumière"
+        ],
+        "explain": "\"በሩን ይዝጉ\" = Close the door.",
+        "explainFr": "« በሩን ይዝጉ » = Fermez la porte."
+      },
+      {
+        "id": "am-k6b6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"ጥርስ\" mean?",
+        "questionFr": "Que veut dire « ጥርስ » ?",
+        "correctAnswer": "Tooth, teeth",
+        "options": [
+          "Tooth, teeth",
+          "Sweep (polite)",
+          "Wash (polite)",
+          "Face"
+        ],
+        "correctAnswerFr": "Dent, dents",
+        "optionsFr": [
+          "Dent, dents",
+          "Balayez",
+          "Lavez-vous",
+          "Visage"
+        ],
+        "explain": "\"ጥርስ\" = teeth: many still clean them with a መፋቂያ, a chewing stick.",
+        "explainFr": "« ጥርስ » = les dents : beaucoup les nettoient encore avec un መፋቂያ, un bâtonnet."
+      },
+      {
+        "id": "am-k6b6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ይምጡ ይብሉ!\"",
+        "questionFr": "Fais ce que demande Meron : « ይምጡ ይብሉ! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Come and eat.",
+        "explainFr": "Viens manger.",
+        "act": {
+          "scene": "kitchen",
+          "line": "ይምጡ ይብሉ!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k6b6-q14",
+        "type": "type-answer",
+        "question": "Type \"Get up (to a girl)\" in Amharic",
+        "questionFr": "Écris « Lève-toi (à une fille) » en amharique",
+        "correctAnswer": "ተነሺ",
+        "explain": "\"ተነሺ\" to a girl, \"ተነሳ\" to a boy, \"ይነሱ\" polite.",
+        "explainFr": "« ተነሺ » à une fille, « ተነሳ » à un garçon, « ይነሱ » poli."
+      },
+      {
+        "id": "am-k6b6-q15",
+        "type": "multiple-choice",
+        "question": "You ate at school. What do you answer?",
+        "questionFr": "Tu as mangé à l'école. Que réponds-tu ?",
+        "correctAnswer": "አዎ፣ በላሁ",
+        "options": [
+          "አዎ፣ በላሁ",
+          "አይ፣ አልበላሁም",
+          "እተኛለሁ",
+          "ርቦኛል"
+        ]
+      },
+      {
+        "id": "am-k6b6-q16",
+        "type": "multiple-choice",
+        "question": "Meron asks you to do something. Tap it in her room.",
+        "questionFr": "Meron te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Fermer la porte",
+        "optionsFr": [
+          "Fermer la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Night: close the door.",
+        "explainFr": "La nuit : ferme la porte.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "on"
+          },
+          "line": "ሌሊት ሆነ። በሩን ይዝጉ።"
+        }
+      },
+      {
+        "id": "am-k6b6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"ተኛ\" mean?",
+        "questionFr": "Que veut dire « ተኛ » ?",
+        "correctAnswer": "Sleep, he slept",
+        "options": [
+          "Night",
+          "Sleep, he slept",
+          "Close the door",
+          "Good night (polite)"
+        ],
+        "correctAnswerFr": "Dormir, il a dormi",
+        "optionsFr": [
+          "Nuit",
+          "Dormir, il a dormi",
+          "Fermez la porte",
+          "Bonne nuit"
+        ],
+        "explain": "\"ተኛ\" = Sleep, he slept.",
+        "explainFr": "« ተኛ » = Dormir, il a dormi."
+      },
+      {
+        "id": "am-k6b6-q18",
+        "type": "multiple-choice",
+        "question": "First thing in the morning, Dawit takes the broom: \"ግቢውን እጠርጋለሁ።\" What is he doing?",
+        "questionFr": "Tôt le matin, Dawit prend le balai : « ግቢውን እጠርጋለሁ። » Que fait-il ?",
+        "correctAnswer": "Sweeping the yard",
+        "options": [
+          "Sweeping the yard",
+          "Bathing",
+          "Eating",
+          "Sleeping"
+        ],
+        "correctAnswerFr": "Il balaie la cour",
+        "optionsFr": [
+          "Il balaie la cour",
+          "Il se lave",
+          "Il mange",
+          "Il dort"
+        ],
+        "explain": "Children sweep the compound (ግቢ) before school.",
+        "explainFr": "Les enfants balaient la cour (ግቢ) avant l'école."
+      },
+      {
+        "id": "am-k6b6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Door\" in Amharic?",
+        "questionFr": "Comment dit-on « Porte » en amharique ?",
+        "correctAnswer": "በር",
+        "options": [
+          "መብራት",
+          "ተነሺ",
+          "በር",
+          "መብራቱን ያጥፉ"
+        ],
+        "explain": "\"በር\" = Door.",
+        "explainFr": "« በር » = Porte."
+      },
+      {
+        "id": "am-k6b6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"ሕልም\" mean?",
+        "questionFr": "Que veut dire « ሕልም » ?",
+        "correctAnswer": "Dream",
+        "options": [
+          "Sleep",
+          "Have you eaten? (to a boy)",
+          "I have eaten",
+          "Dream"
+        ],
+        "correctAnswerFr": "Rêve",
+        "optionsFr": [
+          "Sommeil",
+          "As-tu mangé ? (à un garçon)",
+          "J'ai mangé",
+          "Rêve"
+        ],
+        "explain": "\"ሕልም\" = Dream.",
+        "explainFr": "« ሕልም » = Rêve."
+      }
+    ]
+  },
+  {
+    "id": "am-k6b-7",
+    "stageId": "amharic-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The routine test",
+    "titleFr": "L'épreuve de la routine",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k6b7-q1",
+        "type": "multiple-choice",
+        "question": "The routine test. Put the day in order: get up, wash, eat, sleep.",
+        "questionFr": "L'épreuve de la routine. Mets la journée dans l'ordre : lever, toilette, repas, sommeil.",
+        "correctAnswer": "ተነሺ፣ ይታጠቡ፣ ይብሉ፣ ይተኙ",
+        "options": [
+          "ተነሺ፣ ይታጠቡ፣ ይብሉ፣ ይተኙ",
+          "ይተኙ፣ ይብሉ፣ ይታጠቡ፣ ተነሺ",
+          "ይብሉ፣ ይተኙ፣ ተነሺ፣ ይታጠቡ",
+          "ይታጠቡ፣ ይተኙ፣ ተነሺ፣ ይብሉ"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "ያሳዩኝ!"
+        }
+      },
+      {
+        "id": "am-k6b7-m1",
+        "type": "type-answer",
+        "question": "Type \"Face\" in Amharic",
+        "questionFr": "Écris « Visage » en amharique",
+        "correctAnswer": "ፊት",
+        "explain": "\"ፊት\" = Face.",
+        "explainFr": "« ፊት » = Visage."
+      },
+      {
+        "id": "am-k6b7-m2",
+        "type": "multiple-choice",
+        "question": "Do what Meron asks: \"ውሃ ያምጡ።\"",
+        "questionFr": "Fais ce que demande Meron : « ውሃ ያምጡ። »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "Fetch water.",
+        "explainFr": "Va chercher de l'eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "ውሃ ያምጡ።",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "am-k6b7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"በር\" mean?",
+        "questionFr": "Que veut dire « በር » ?",
+        "correctAnswer": "Door",
+        "options": [
+          "Light, lamp",
+          "Get up (to a girl)",
+          "Door",
+          "Open the door"
+        ],
+        "correctAnswerFr": "Porte",
+        "optionsFr": [
+          "Lumière, lampe",
+          "Lève-toi (à une fille)",
+          "Porte",
+          "Ouvrez la porte"
+        ],
+        "explain": "\"በር\" = Door.",
+        "explainFr": "« በር » = Porte."
+      },
+      {
+        "id": "am-k6b7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"አልጋ\" mean?",
+        "questionFr": "Que veut dire « አልጋ » ?",
+        "correctAnswer": "Bed",
+        "options": [
+          "Bed",
+          "Good night (polite)",
+          "Close the door",
+          "Night"
+        ],
+        "correctAnswerFr": "Lit",
+        "optionsFr": [
+          "Lit",
+          "Bonne nuit",
+          "Fermez la porte",
+          "Nuit"
+        ],
+        "explain": "\"አልጋ\" = Bed.",
+        "explainFr": "« አልጋ » = Lit."
+      },
+      {
+        "id": "am-k6b7-m5",
+        "type": "type-answer",
+        "question": "Type \"Wash (polite)\" in Amharic",
+        "questionFr": "Écris « Lavez-vous » en amharique",
+        "correctAnswer": "ይታጠቡ",
+        "explain": "\"ይታጠቡ\" = Wash (polite).",
+        "explainFr": "« ይታጠቡ » = Lavez-vous."
+      },
+      {
+        "id": "am-k6b7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Put on your clothes\" in Amharic?",
+        "questionFr": "Comment dit-on « Mettez vos habits » en amharique ?",
+        "correctAnswer": "ልብስዎን ይልበሱ",
+        "options": [
+          "ልብስዎን ይልበሱ",
+          "ፊት",
+          "ይታጠቡ",
+          "ሥራ"
+        ],
+        "explain": "\"ልብስዎን ይልበሱ\" = Put on your clothes.",
+        "explainFr": "« ልብስዎን ይልበሱ » = Mettez vos habits."
+      },
+      {
+        "id": "am-k6b7-m7",
+        "type": "multiple-choice",
+        "question": "Meron asks you to do something. Tap it in her room.",
+        "questionFr": "Meron te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "Open the door.",
+        "explainFr": "Ouvre la porte.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "off"
+          },
+          "line": "በሩን ይክፈቱ።"
+        }
+      },
+      {
+        "id": "am-k6b7-m8",
+        "type": "multiple-choice",
+        "question": "Meron greets Emama in the morning. Which greeting?",
+        "questionFr": "Meron salue Emama le matin. Quelle salutation ?",
+        "correctAnswer": "እንደምን አደርሽ፣ እማማ",
+        "options": [
+          "እንደምን አደርሽ፣ እማማ",
+          "ደህና እደሪ፣ እማማ",
+          "መልካም ጉዞ፣ እማማ",
+          "እንደምን አመሸሽ፣ እማማ"
+        ],
+        "explain": "\"እንደምን አደርሽ\" = how did you spend the night, to a woman: the morning greeting.",
+        "explainFr": "« እንደምን አደርሽ » = comment as-tu passé la nuit, à une femme : la salutation du matin."
+      },
+      {
+        "id": "am-k6b7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"ተነሺ\" mean?",
+        "questionFr": "Que veut dire « ተነሺ » ?",
+        "correctAnswer": "Get up (to a girl)",
+        "options": [
+          "Light, lamp",
+          "Door",
+          "Morning",
+          "Get up (to a girl)"
+        ],
+        "correctAnswerFr": "Lève-toi (à une fille)",
+        "optionsFr": [
+          "Lumière, lampe",
+          "Porte",
+          "Matin",
+          "Lève-toi (à une fille)"
+        ],
+        "explain": "\"ተነሺ\" to a girl, \"ተነሳ\" to a boy, \"ይነሱ\" polite.",
+        "explainFr": "« ተነሺ » à une fille, « ተነሳ » à un garçon, « ይነሱ » poli."
+      },
+      {
+        "id": "am-k6b7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"ደህና እደሩ\" mean?",
+        "questionFr": "Que veut dire « ደህና እደሩ » ?",
+        "correctAnswer": "Good night (polite)",
+        "options": [
+          "Good night (polite)",
+          "Close the door",
+          "Switch on the light",
+          "Bed"
+        ],
+        "correctAnswerFr": "Bonne nuit",
+        "optionsFr": [
+          "Bonne nuit",
+          "Fermez la porte",
+          "Allumez la lumière",
+          "Lit"
+        ],
+        "explain": "\"ደህና እደሩ\" = Good night (polite).",
+        "explainFr": "« ደህና እደሩ » = Bonne nuit."
+      },
+      {
+        "id": "am-k6b7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"በሩን ይዝጉ\" mean?",
+        "questionFr": "Que veut dire « በሩን ይዝጉ » ?",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Bed",
+          "Close the door",
+          "Sleep, he slept",
+          "Switch on the light"
+        ],
+        "correctAnswerFr": "Fermez la porte",
+        "optionsFr": [
+          "Lit",
+          "Fermez la porte",
+          "Dormir, il a dormi",
+          "Allumez la lumière"
+        ],
+        "explain": "\"በሩን ይዝጉ\" = Close the door.",
+        "explainFr": "« በሩን ይዝጉ » = Fermez la porte."
+      },
+      {
+        "id": "am-k6b7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Morning\" in Amharic?",
+        "questionFr": "Comment dit-on « Matin » en amharique ?",
+        "correctAnswer": "ጠዋት",
+        "options": [
+          "ጠዋት",
+          "በሩን ይክፈቱ",
+          "መብራት",
+          "በር"
+        ],
+        "explain": "\"ጠዋት\" = Morning.",
+        "explainFr": "« ጠዋት » = Matin."
+      },
+      {
+        "id": "am-k6b7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have eaten\" in Amharic?",
+        "questionFr": "Comment dit-on « J'ai mangé » en amharique ?",
+        "correctAnswer": "በላሁ",
+        "options": [
+          "እተኛለሁ",
+          "በላህ?",
+          "በላሁ",
+          "አልበላሁም"
+        ],
+        "explain": "\"በላሁ\" = I have eaten.",
+        "explainFr": "« በላሁ » = J'ai mangé."
+      },
+      {
+        "id": "am-k6b7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"ጥርስ\" mean?",
+        "questionFr": "Que veut dire « ጥርስ » ?",
+        "correctAnswer": "Tooth, teeth",
+        "options": [
+          "Tooth, teeth",
+          "Sweep (polite)",
+          "Wash (polite)",
+          "Face"
+        ],
+        "correctAnswerFr": "Dent, dents",
+        "optionsFr": [
+          "Dent, dents",
+          "Balayez",
+          "Lavez-vous",
+          "Visage"
+        ],
+        "explain": "\"ጥርስ\" = teeth: many still clean them with a መፋቂያ, a chewing stick.",
+        "explainFr": "« ጥርስ » = les dents : beaucoup les nettoient encore avec un መፋቂያ, un bâtonnet."
+      },
+      {
+        "id": "am-k6b7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Good night (polite)\" in Amharic?",
+        "questionFr": "Comment dit-on « Bonne nuit » en amharique ?",
+        "correctAnswer": "ደህና እደሩ",
+        "options": [
+          "ደህና እደሩ",
+          "አልጋ",
+          "ሌሊት",
+          "በሩን ይዝጉ"
+        ],
+        "explain": "\"ደህና እደሩ\" = Good night (polite).",
+        "explainFr": "« ደህና እደሩ » = Bonne nuit."
+      },
+      {
+        "id": "am-k6b7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sleep\" in Amharic?",
+        "questionFr": "Comment dit-on « Sommeil » en amharique ?",
+        "correctAnswer": "እንቅልፍ",
+        "options": [
+          "በላሁ",
+          "ሕልም",
+          "አልበላሁም",
+          "እንቅልፍ"
+        ],
+        "explain": "\"እንቅልፍ\" = Sleep.",
+        "explainFr": "« እንቅልፍ » = Sommeil."
+      },
+      {
+        "id": "am-k6b7-m17",
+        "type": "type-answer",
+        "question": "Say you have eaten.",
+        "questionFr": "Dis que tu as mangé.",
+        "correctAnswer": "በላሁ"
+      },
+      {
+        "id": "am-k6b7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dream\" in Amharic?",
+        "questionFr": "Comment dit-on « Rêve » en amharique ?",
+        "correctAnswer": "ሕልም",
+        "options": [
+          "በላህ?",
+          "ሕልም",
+          "እንቅልፍ",
+          "አልበላሁም"
+        ],
+        "explain": "\"ሕልም\" = Dream.",
+        "explainFr": "« ሕልም » = Rêve."
+      },
+      {
+        "id": "am-k6b7-q20",
+        "type": "multiple-choice",
+        "question": "Emama: \"ሁሉንም በደንብ ይሠራሉ!\" What does she say?",
+        "questionFr": "Emama : « ሁሉንም በደንብ ይሠራሉ ! » Que dit-elle ?",
+        "correctAnswer": "You do everything well!",
+        "options": [
+          "You do everything well!",
+          "You are dirty!",
+          "You are late!",
+          "Go to sleep!"
+        ],
+        "correctAnswerFr": "Vous faites tout bien !",
+        "optionsFr": [
+          "Vous faites tout bien !",
+          "Vous êtes sale !",
+          "Vous êtes en retard !",
+          "Allez dormir !"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "ሁሉንም በደንብ ይሠራሉ!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "am-k6c-1",
+    "stageId": "amharic-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "ቤት ውስጥ, ውጭ: inside and outside",
+    "titleFr": "ቤት ውስጥ, ውጭ : dedans et dehors",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k6c1-q1",
+        "type": "multiple-choice",
+        "question": "Houses stand around one yard, inside a fence. What is it called?",
+        "questionFr": "Des maisons autour d'une cour, dans une clôture. Comment ça se dit ?",
+        "correctAnswer": "ግቢ",
+        "options": [
+          "ግቢ",
+          "አልጋ",
+          "በር",
+          "መብራት"
+        ]
+      },
+      {
+        "id": "am-k6c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"ግቢ\" mean?",
+        "questionFr": "Que veut dire « ግቢ » ?",
+        "correctAnswer": "Compound, yard",
+        "options": [
+          "Living room",
+          "Room",
+          "Inside the house",
+          "Compound, yard"
+        ],
+        "correctAnswerFr": "Concession, cour",
+        "optionsFr": [
+          "Salon",
+          "Pièce, chambre",
+          "Dans la maison",
+          "Concession, cour"
+        ],
+        "explain": "\"ግቢ\" = the family compound: houses around one yard, inside a fence or wall.",
+        "explainFr": "« ግቢ » = la concession familiale : des maisons autour d'une cour, dans une clôture."
+      },
+      {
+        "id": "am-k6c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ቤት ውስጥ\" mean?",
+        "questionFr": "Que veut dire « ቤት ውስጥ » ?",
+        "correctAnswer": "Inside the house",
+        "options": [
+          "Inside the house",
+          "Compound, yard",
+          "Living room",
+          "Veranda, porch"
+        ],
+        "correctAnswerFr": "Dans la maison",
+        "optionsFr": [
+          "Dans la maison",
+          "Concession, cour",
+          "Salon",
+          "Véranda"
+        ],
+        "explain": "\"ቤት ውስጥ\" = Inside the house.",
+        "explainFr": "« ቤት ውስጥ » = Dans la maison."
+      },
+      {
+        "id": "am-k6c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"ውጭ\" mean?",
+        "questionFr": "Que veut dire « ውጭ » ?",
+        "correctAnswer": "Outside",
+        "options": [
+          "Veranda, porch",
+          "Compound, yard",
+          "Outside",
+          "Inside the house"
+        ],
+        "correctAnswerFr": "Dehors",
+        "optionsFr": [
+          "Véranda",
+          "Concession, cour",
+          "Dehors",
+          "Dans la maison"
+        ],
+        "explain": "\"ውጭ\" = Outside.",
+        "explainFr": "« ውጭ » = Dehors."
+      },
+      {
+        "id": "am-k6c1-q5",
+        "type": "multiple-choice",
+        "question": "It is raining. Emama: \"ቤት ውስጥ ይግቡ!\" Where should you go?",
+        "questionFr": "Il pleut. Emama : « ቤት ውስጥ ይግቡ ! » Où dois-tu aller ?",
+        "correctAnswer": "Inside",
+        "options": [
+          "Inside",
+          "Outside",
+          "To the market",
+          "To school"
+        ],
+        "correctAnswerFr": "Dedans",
+        "optionsFr": [
+          "Dedans",
+          "Dehors",
+          "Au marché",
+          "À l'école"
+        ]
+      },
+      {
+        "id": "am-k6c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"በረንዳ\" mean?",
+        "questionFr": "Que veut dire « በረንዳ » ?",
+        "correctAnswer": "Veranda, porch",
+        "options": [
+          "Veranda, porch",
+          "Living room",
+          "Compound, yard",
+          "Room"
+        ],
+        "correctAnswerFr": "Véranda",
+        "optionsFr": [
+          "Véranda",
+          "Salon",
+          "Concession, cour",
+          "Pièce, chambre"
+        ],
+        "explain": "\"በረንዳ\" = the porch in front of the house, where people sit in the evening.",
+        "explainFr": "« በረንዳ » = la véranda devant la maison, où l'on s'assoit le soir."
+      },
+      {
+        "id": "am-k6c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ክፍል\" mean?",
+        "questionFr": "Que veut dire « ክፍል » ?",
+        "correctAnswer": "Room",
+        "options": [
+          "Compound, yard",
+          "Room",
+          "Living room",
+          "Veranda, porch"
+        ],
+        "correctAnswerFr": "Pièce, chambre",
+        "optionsFr": [
+          "Concession, cour",
+          "Pièce, chambre",
+          "Salon",
+          "Véranda"
+        ],
+        "explain": "\"ክፍል\" = Room.",
+        "explainFr": "« ክፍል » = Pièce, chambre."
+      },
+      {
+        "id": "am-k6c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ሳሎን\" mean?",
+        "questionFr": "Que veut dire « ሳሎን » ?",
+        "correctAnswer": "Living room",
+        "options": [
+          "Living room",
+          "Outside",
+          "Compound, yard",
+          "Room"
+        ],
+        "correctAnswerFr": "Salon",
+        "optionsFr": [
+          "Salon",
+          "Dehors",
+          "Concession, cour",
+          "Pièce, chambre"
+        ],
+        "explain": "\"ሳሎን\" = Living room.",
+        "explainFr": "« ሳሎን » = Salon."
+      },
+      {
+        "id": "am-k6c1-q9",
+        "type": "multiple-choice",
+        "question": "The children play … (outside)",
+        "questionFr": "Les enfants jouent … (dehors)",
+        "correctAnswer": "ውጭ",
+        "options": [
+          "ውጭ",
+          "ቤት ውስጥ",
+          "አልጋ",
+          "ድስት"
+        ]
+      },
+      {
+        "id": "am-k6c1-q10",
+        "type": "type-answer",
+        "question": "Type \"Compound, yard\" in Amharic",
+        "questionFr": "Écris « Concession, cour » en amharique",
+        "correctAnswer": "ግቢ",
+        "explain": "\"ግቢ\" = the family compound: houses around one yard, inside a fence or wall.",
+        "explainFr": "« ግቢ » = la concession familiale : des maisons autour d'une cour, dans une clôture."
+      },
+      {
+        "id": "am-k6c1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Inside the house\" in Amharic?",
+        "questionFr": "Comment dit-on « Dans la maison » en amharique ?",
+        "correctAnswer": "ቤት ውስጥ",
+        "options": [
+          "ሳሎን",
+          "ግቢ",
+          "ክፍል",
+          "ቤት ውስጥ"
+        ],
+        "explain": "\"ቤት ውስጥ\" = Inside the house.",
+        "explainFr": "« ቤት ውስጥ » = Dans la maison."
+      },
+      {
+        "id": "am-k6c1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Outside\" in Amharic?",
+        "questionFr": "Comment dit-on « Dehors » en amharique ?",
+        "correctAnswer": "ውጭ",
+        "options": [
+          "ግቢ",
+          "በረንዳ",
+          "ውጭ",
+          "ክፍል"
+        ],
+        "explain": "\"ውጭ\" = Outside.",
+        "explainFr": "« ውጭ » = Dehors."
+      },
+      {
+        "id": "am-k6c1-q13",
+        "type": "multiple-choice",
+        "question": "Meron asks you to do something. Tap it in her room.",
+        "questionFr": "Meron te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "\"ውጭ ይጫወቱ\" = play outside: open the door.",
+        "explainFr": "« ውጭ ይጫወቱ » = jouez dehors : ouvre la porte.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "ውጭ ይጫወቱ። በሩን ይክፈቱ።"
+        }
+      },
+      {
+        "id": "am-k6c1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Veranda, porch\" in Amharic?",
+        "questionFr": "Comment dit-on « Véranda » en amharique ?",
+        "correctAnswer": "በረንዳ",
+        "options": [
+          "ቤት ውስጥ",
+          "ክፍል",
+          "በረንዳ",
+          "ውጭ"
+        ],
+        "explain": "\"በረንዳ\" = the porch in front of the house, where people sit in the evening.",
+        "explainFr": "« በረንዳ » = la véranda devant la maison, où l'on s'assoit le soir."
+      },
+      {
+        "id": "am-k6c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Living room\" in Amharic?",
+        "questionFr": "Comment dit-on « Salon » en amharique ?",
+        "correctAnswer": "ሳሎን",
+        "options": [
+          "ግቢ",
+          "ቤት ውስጥ",
+          "ሳሎን",
+          "ክፍል"
+        ],
+        "explain": "\"ሳሎን\" = Living room.",
+        "explainFr": "« ሳሎን » = Salon."
+      },
+      {
+        "id": "am-k6c1-q16",
+        "type": "type-answer",
+        "question": "Type \"Outside\" in Amharic",
+        "questionFr": "Écris « Dehors » en amharique",
+        "correctAnswer": "ውጭ",
+        "explain": "\"ውጭ\" = Outside.",
+        "explainFr": "« ውጭ » = Dehors."
+      },
+      {
+        "id": "am-k6c1-q17",
+        "type": "multiple-choice",
+        "question": "In the evening the family sits in front of the house. Where?",
+        "questionFr": "Le soir la famille s'assoit devant la maison. Où ?",
+        "correctAnswer": "በረንዳ",
+        "options": [
+          "በረንዳ",
+          "ድስት",
+          "ገበያ",
+          "እሳት"
+        ]
+      },
+      {
+        "id": "am-k6c1-q18",
+        "type": "type-answer",
+        "question": "Type \"Inside the house\" in Amharic",
+        "questionFr": "Écris « Dans la maison » en amharique",
+        "correctAnswer": "ቤት ውስጥ",
+        "explain": "\"ቤት ውስጥ\" = Inside the house.",
+        "explainFr": "« ቤት ውስጥ » = Dans la maison."
+      },
+      {
+        "id": "am-k6c1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Compound, yard\" in Amharic?",
+        "questionFr": "Comment dit-on « Concession, cour » en amharique ?",
+        "correctAnswer": "ግቢ",
+        "options": [
+          "ውጭ",
+          "ግቢ",
+          "ክፍል",
+          "ቤት ውስጥ"
+        ],
+        "explain": "\"ግቢ\" = the family compound: houses around one yard, inside a fence or wall.",
+        "explainFr": "« ግቢ » = la concession familiale : des maisons autour d'une cour, dans une clôture."
+      },
+      {
+        "id": "am-k6c1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Room\" in Amharic?",
+        "questionFr": "Comment dit-on « Pièce, chambre » en amharique ?",
+        "correctAnswer": "ክፍል",
+        "options": [
+          "በረንዳ",
+          "ክፍል",
+          "ግቢ",
+          "ውጭ"
+        ],
+        "explain": "\"ክፍል\" = Room.",
+        "explainFr": "« ክፍል » = Pièce, chambre."
+      }
+    ]
+  },
+  {
+    "id": "am-k6c-2",
+    "stageId": "amharic-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "ወንበር, ጠረጴዛ: furniture",
+    "titleFr": "ወንበር, ጠረጴዛ : les meubles",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k6c2-q1",
+        "type": "multiple-choice",
+        "question": "What does \"ወንበር\" mean?",
+        "questionFr": "Que veut dire « ወንበር » ?",
+        "correctAnswer": "Chair, bench",
+        "options": [
+          "Medeb (built-in mud bench)",
+          "Chair, bench",
+          "Table",
+          "Mat, carpet"
+        ],
+        "correctAnswerFr": "Chaise, banc",
+        "optionsFr": [
+          "Medeb (banc de terre)",
+          "Chaise, banc",
+          "Table",
+          "Natte, tapis"
+        ],
+        "explain": "\"ወንበር\" = Chair, bench.",
+        "explainFr": "« ወንበር » = Chaise, banc."
+      },
+      {
+        "id": "am-k6c2-q2",
+        "type": "multiple-choice",
+        "question": "Gash Tesfaye comes in. The best seat is free. Who sits there?",
+        "questionFr": "Gash Tesfaye entre. Le meilleur siège est libre. Qui s'y assoit ?",
+        "correctAnswer": "Gash Tesfaye, the elder",
+        "options": [
+          "Gash Tesfaye, the elder",
+          "The youngest child",
+          "Nobody ever",
+          "The goat"
+        ],
+        "correctAnswerFr": "Gash Tesfaye, l'ancien",
+        "optionsFr": [
+          "Gash Tesfaye, l'ancien",
+          "Le plus jeune",
+          "Jamais personne",
+          "La chèvre"
+        ]
+      },
+      {
+        "id": "am-k6c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ጠረጴዛ\" mean?",
+        "questionFr": "Que veut dire « ጠረጴዛ » ?",
+        "correctAnswer": "Table",
+        "options": [
+          "Basket",
+          "Table",
+          "Mat, carpet",
+          "Chair, bench"
+        ],
+        "correctAnswerFr": "Table",
+        "optionsFr": [
+          "Panier",
+          "Table",
+          "Natte, tapis",
+          "Chaise, banc"
+        ],
+        "explain": "\"ጠረጴዛ\" = Table.",
+        "explainFr": "« ጠረጴዛ » = Table."
+      },
+      {
+        "id": "am-k6c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"ቅርጫት\" mean?",
+        "questionFr": "Que veut dire « ቅርጫት » ?",
+        "correctAnswer": "Basket",
+        "options": [
+          "Basket",
+          "Mat, carpet",
+          "Table",
+          "Chair, bench"
+        ],
+        "correctAnswerFr": "Panier",
+        "optionsFr": [
+          "Panier",
+          "Natte, tapis",
+          "Table",
+          "Chaise, banc"
+        ],
+        "explain": "\"ቅርጫት\" = Basket.",
+        "explainFr": "« ቅርጫት » = Panier."
+      },
+      {
+        "id": "am-k6c2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"መስኮት\" mean?",
+        "questionFr": "Que veut dire « መስኮት » ?",
+        "correctAnswer": "Window",
+        "options": [
+          "Window",
+          "Chair, bench",
+          "Basket",
+          "Medeb (built-in mud bench)"
+        ],
+        "correctAnswerFr": "Fenêtre",
+        "optionsFr": [
+          "Fenêtre",
+          "Chaise, banc",
+          "Panier",
+          "Medeb (banc de terre)"
+        ],
+        "explain": "\"መስኮት\" = Window.",
+        "explainFr": "« መስኮት » = Fenêtre."
+      },
+      {
+        "id": "am-k6c2-q6",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"ሳሙናውን ጠረጴዛው ላይ ያስቀምጡ።\"",
+        "questionFr": "Fais ce que dit Meron : « ሳሙናውን ጠረጴዛው ላይ ያስቀምጡ። »",
+        "correctAnswer": "Put the soap on the table",
+        "options": [
+          "Put the soap on the table",
+          "Put the soap in the basket",
+          "Put the soap under the bench",
+          "Put the bread on the table"
+        ],
+        "correctAnswerFr": "Mets le savon sur la table",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets le savon dans le panier",
+          "Mets le savon sous le banc",
+          "Mets le pain sur la table"
+        ],
+        "explain": "Soap on the table.",
+        "explainFr": "Le savon sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "ሳሙናውን ጠረጴዛው ላይ ያስቀምጡ።",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "am-k6c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ምንጣፍ\" mean?",
+        "questionFr": "Que veut dire « ምንጣፍ » ?",
+        "correctAnswer": "Mat, carpet",
+        "options": [
+          "Table",
+          "Mat, carpet",
+          "Medeb (built-in mud bench)",
+          "Basket"
+        ],
+        "correctAnswerFr": "Natte, tapis",
+        "optionsFr": [
+          "Table",
+          "Natte, tapis",
+          "Medeb (banc de terre)",
+          "Panier"
+        ],
+        "explain": "\"ምንጣፍ\" = Mat, carpet.",
+        "explainFr": "« ምንጣፍ » = Natte, tapis."
+      },
+      {
+        "id": "am-k6c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"መደብ\" mean?",
+        "questionFr": "Que veut dire « መደብ » ?",
+        "correctAnswer": "Medeb (built-in mud bench)",
+        "options": [
+          "Window",
+          "Chair, bench",
+          "Medeb (built-in mud bench)",
+          "Basket"
+        ],
+        "correctAnswerFr": "Medeb (banc de terre)",
+        "optionsFr": [
+          "Fenêtre",
+          "Chaise, banc",
+          "Medeb (banc de terre)",
+          "Panier"
+        ],
+        "explain": "\"መደብ\" = the bench built of mud along the wall, covered with a mat.",
+        "explainFr": "« መደብ » = le banc de terre bâti le long du mur, couvert d'une natte."
+      },
+      {
+        "id": "am-k6c2-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Basket\" in Amharic?",
+        "questionFr": "Comment dit-on « Panier » en amharique ?",
+        "correctAnswer": "ቅርጫት",
+        "options": [
+          "ወንበር",
+          "መስኮት",
+          "ምንጣፍ",
+          "ቅርጫት"
+        ],
+        "explain": "\"ቅርጫት\" = Basket.",
+        "explainFr": "« ቅርጫት » = Panier."
+      },
+      {
+        "id": "am-k6c2-q10",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"ዳቦውን በቅርጫቱ ውስጥ ያስቀምጡ።\"",
+        "questionFr": "Fais ce que dit Meron : « ዳቦውን በቅርጫቱ ውስጥ ያስቀምጡ። »",
+        "correctAnswer": "Put the bread in the basket",
+        "options": [
+          "Put the bread on the table",
+          "Put the bread in the basket",
+          "Put the bread under the bench",
+          "Put the eggs in the basket"
+        ],
+        "correctAnswerFr": "Mets le pain dans le panier",
+        "optionsFr": [
+          "Mets le pain sur la table",
+          "Mets le pain dans le panier",
+          "Mets le pain sous le banc",
+          "Mets les œufs dans le panier"
+        ],
+        "explain": "Bread in the basket.",
+        "explainFr": "Le pain dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "ዳቦውን በቅርጫቱ ውስጥ ያስቀምጡ።",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "am-k6c2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Window\" in Amharic?",
+        "questionFr": "Comment dit-on « Fenêtre » en amharique ?",
+        "correctAnswer": "መስኮት",
+        "options": [
+          "መደብ",
+          "መስኮት",
+          "ጠረጴዛ",
+          "ምንጣፍ"
+        ],
+        "explain": "\"መስኮት\" = Window.",
+        "explainFr": "« መስኮት » = Fenêtre."
+      },
+      {
+        "id": "am-k6c2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mat, carpet\" in Amharic?",
+        "questionFr": "Comment dit-on « Natte, tapis » en amharique ?",
+        "correctAnswer": "ምንጣፍ",
+        "options": [
+          "መደብ",
+          "ምንጣፍ",
+          "ቅርጫት",
+          "ወንበር"
+        ],
+        "explain": "\"ምንጣፍ\" = Mat, carpet.",
+        "explainFr": "« ምንጣፍ » = Natte, tapis."
+      },
+      {
+        "id": "am-k6c2-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Medeb (built-in mud bench)\" in Amharic?",
+        "questionFr": "Comment dit-on « Medeb (banc de terre) » en amharique ?",
+        "correctAnswer": "መደብ",
+        "options": [
+          "ቅርጫት",
+          "መስኮት",
+          "ጠረጴዛ",
+          "መደብ"
+        ],
+        "explain": "\"መደብ\" = the bench built of mud along the wall, covered with a mat.",
+        "explainFr": "« መደብ » = le banc de terre bâti le long du mur, couvert d'une natte."
+      },
+      {
+        "id": "am-k6c2-q14",
+        "type": "multiple-choice",
+        "question": "Meron looks out at the rain. What does she open?",
+        "questionFr": "Meron regarde la pluie dehors. Qu'ouvre-t-elle ?",
+        "correctAnswer": "መስኮት",
+        "options": [
+          "መስኮት",
+          "ድስት",
+          "አልጋ",
+          "ወንበር"
+        ]
+      },
+      {
+        "id": "am-k6c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chair, bench\" in Amharic?",
+        "questionFr": "Comment dit-on « Chaise, banc » en amharique ?",
+        "correctAnswer": "ወንበር",
+        "options": [
+          "ቅርጫት",
+          "ወንበር",
+          "መደብ",
+          "ጠረጴዛ"
+        ],
+        "explain": "\"ወንበር\" = Chair, bench.",
+        "explainFr": "« ወንበር » = Chaise, banc."
+      },
+      {
+        "id": "am-k6c2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table\" in Amharic?",
+        "questionFr": "Comment dit-on « Table » en amharique ?",
+        "correctAnswer": "ጠረጴዛ",
+        "options": [
+          "ጠረጴዛ",
+          "መስኮት",
+          "ወንበር",
+          "መደብ"
+        ],
+        "explain": "\"ጠረጴዛ\" = Table.",
+        "explainFr": "« ጠረጴዛ » = Table."
+      },
+      {
+        "id": "am-k6c2-q17",
+        "type": "type-answer",
+        "question": "Type \"Chair, bench\" in Amharic",
+        "questionFr": "Écris « Chaise, banc » en amharique",
+        "correctAnswer": "ወንበር",
+        "explain": "\"ወንበር\" = Chair, bench.",
+        "explainFr": "« ወንበር » = Chaise, banc."
+      },
+      {
+        "id": "am-k6c2-q18",
+        "type": "multiple-choice",
+        "question": "Do what Gash Tesfaye says: \"ዘይቱን ከወንበሩ ስር ያስቀምጡ።\"",
+        "questionFr": "Fais ce que dit Gash Tesfaye : « ዘይቱን ከወንበሩ ስር ያስቀምጡ። »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the oil on the table",
+          "Put the oil in the basket",
+          "Put the oil under the bench",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets l'huile sur la table",
+          "Mets l'huile dans le panier",
+          "Mets l'huile sous le banc",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Oil under the bench.",
+        "explainFr": "L'huile sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "ዘይቱን ከወንበሩ ስር ያስቀምጡ።",
+          "npc": "elder",
+          "put": true
+        }
+      },
+      {
+        "id": "am-k6c2-q19",
+        "type": "type-answer",
+        "question": "Type \"Table\" in Amharic",
+        "questionFr": "Écris « Table » en amharique",
+        "correctAnswer": "ጠረጴዛ",
+        "explain": "\"ጠረጴዛ\" = Table.",
+        "explainFr": "« ጠረጴዛ » = Table."
+      },
+      {
+        "id": "am-k6c2-q20",
+        "type": "type-answer",
+        "question": "Type \"Basket\" in Amharic",
+        "questionFr": "Écris « Panier » en amharique",
+        "correctAnswer": "ቅርጫት",
+        "explain": "\"ቅርጫት\" = Basket.",
+        "explainFr": "« ቅርጫት » = Panier."
+      }
+    ]
+  },
+  {
+    "id": "am-k6c-3",
+    "stageId": "amharic-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "ፍየል, ላም, ጥንቸል: animals",
+    "titleFr": "ፍየል, ላም, ጥንቸል : les animaux",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k6c3-q1",
+        "type": "multiple-choice",
+        "question": "Which animal says \"meh\" in the yard?",
+        "questionFr": "Quel animal fait « mêê » dans la cour ?",
+        "correctAnswer": "ፍየል",
+        "options": [
+          "ፍየል",
+          "ዶሮ",
+          "ውሻ",
+          "ድመት"
+        ]
+      },
+      {
+        "id": "am-k6c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"ፍየል\" mean?",
+        "questionFr": "Que veut dire « ፍየል » ?",
+        "correctAnswer": "Goat",
+        "options": [
+          "Chicken",
+          "Dog",
+          "Cow",
+          "Goat"
+        ],
+        "correctAnswerFr": "Chèvre",
+        "optionsFr": [
+          "Poule",
+          "Chien",
+          "Vache",
+          "Chèvre"
+        ],
+        "explain": "\"ፍየል\" = Goat.",
+        "explainFr": "« ፍየል » = Chèvre."
+      },
+      {
+        "id": "am-k6c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ዶሮ\" mean?",
+        "questionFr": "Que veut dire « ዶሮ » ?",
+        "correctAnswer": "Chicken",
+        "options": [
+          "Rabbit, hare",
+          "Chicken",
+          "Cow",
+          "Goat"
+        ],
+        "correctAnswerFr": "Poule",
+        "optionsFr": [
+          "Lapin, lièvre",
+          "Poule",
+          "Vache",
+          "Chèvre"
+        ],
+        "explain": "\"ዶሮ\" = Chicken.",
+        "explainFr": "« ዶሮ » = Poule."
+      },
+      {
+        "id": "am-k6c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"ውሻ\" mean?",
+        "questionFr": "Que veut dire « ውሻ » ?",
+        "correctAnswer": "Dog",
+        "options": [
+          "Cow",
+          "Cat",
+          "Dog",
+          "Goat"
+        ],
+        "correctAnswerFr": "Chien",
+        "optionsFr": [
+          "Vache",
+          "Chat",
+          "Chien",
+          "Chèvre"
+        ],
+        "explain": "\"ውሻ\" = Dog.",
+        "explainFr": "« ውሻ » = Chien."
+      },
+      {
+        "id": "am-k6c3-q5",
+        "type": "multiple-choice",
+        "question": "Farmers plough the highland fields with oxen and get milk from the ላም. What is a ላም?",
+        "questionFr": "Les paysans labourent avec des bœufs et ont du lait de la ላም. Qu'est-ce qu'une ላም ?",
+        "correctAnswer": "A cow",
+        "options": [
+          "A cow",
+          "A goat",
+          "A cat",
+          "A chicken"
+        ],
+        "correctAnswerFr": "Une vache",
+        "optionsFr": [
+          "Une vache",
+          "Une chèvre",
+          "Un chat",
+          "Une poule"
+        ]
+      },
+      {
+        "id": "am-k6c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ድመት\" mean?",
+        "questionFr": "Que veut dire « ድመት » ?",
+        "correctAnswer": "Cat",
+        "options": [
+          "Chicken",
+          "Goat",
+          "Cow",
+          "Cat"
+        ],
+        "correctAnswerFr": "Chat",
+        "optionsFr": [
+          "Poule",
+          "Chèvre",
+          "Vache",
+          "Chat"
+        ],
+        "explain": "\"ድመት\" = Cat.",
+        "explainFr": "« ድመት » = Chat."
+      },
+      {
+        "id": "am-k6c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ላም\" mean?",
+        "questionFr": "Que veut dire « ላም » ?",
+        "correctAnswer": "Cow",
+        "options": [
+          "Rabbit, hare",
+          "Cat",
+          "Cow",
+          "Goat"
+        ],
+        "correctAnswerFr": "Vache",
+        "optionsFr": [
+          "Lapin, lièvre",
+          "Chat",
+          "Vache",
+          "Chèvre"
+        ],
+        "explain": "\"ላም\" = Cow.",
+        "explainFr": "« ላም » = Vache."
+      },
+      {
+        "id": "am-k6c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ጥንቸል\" mean?",
+        "questionFr": "Que veut dire « ጥንቸል » ?",
+        "correctAnswer": "Rabbit, hare",
+        "options": [
+          "Chicken",
+          "Rabbit, hare",
+          "Dog",
+          "Cow"
+        ],
+        "correctAnswerFr": "Lapin, lièvre",
+        "optionsFr": [
+          "Poule",
+          "Lapin, lièvre",
+          "Chien",
+          "Vache"
+        ],
+        "explain": "\"ጥንቸል\" = Rabbit, hare.",
+        "explainFr": "« ጥንቸል » = Lapin, lièvre."
+      },
+      {
+        "id": "am-k6c3-q9",
+        "type": "multiple-choice",
+        "question": "The ዶሮ goes into the feast stew, ዶሮ ወጥ. What is it?",
+        "questionFr": "La ዶሮ va dans le ragoût des fêtes, le ዶሮ ወጥ. Qu'est-ce que c'est ?",
+        "correctAnswer": "A chicken",
+        "options": [
+          "A chicken",
+          "A dog",
+          "A cow",
+          "A goat"
+        ],
+        "correctAnswerFr": "Une poule",
+        "optionsFr": [
+          "Une poule",
+          "Un chien",
+          "Une vache",
+          "Une chèvre"
+        ]
+      },
+      {
+        "id": "am-k6c3-q10",
+        "type": "type-answer",
+        "question": "Type \"Dog\" in Amharic",
+        "questionFr": "Écris « Chien » en amharique",
+        "correctAnswer": "ውሻ",
+        "explain": "\"ውሻ\" = Dog.",
+        "explainFr": "« ውሻ » = Chien."
+      },
+      {
+        "id": "am-k6c3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Goat\" in Amharic?",
+        "questionFr": "Comment dit-on « Chèvre » en amharique ?",
+        "correctAnswer": "ፍየል",
+        "options": [
+          "ውሻ",
+          "ፍየል",
+          "ላም",
+          "ዶሮ"
+        ],
+        "explain": "\"ፍየል\" = Goat.",
+        "explainFr": "« ፍየል » = Chèvre."
+      },
+      {
+        "id": "am-k6c3-q12",
+        "type": "type-answer",
+        "question": "Type \"Chicken\" in Amharic",
+        "questionFr": "Écris « Poule » en amharique",
+        "correctAnswer": "ዶሮ",
+        "explain": "\"ዶሮ\" = Chicken.",
+        "explainFr": "« ዶሮ » = Poule."
+      },
+      {
+        "id": "am-k6c3-q13",
+        "type": "multiple-choice",
+        "question": "The ውሻ guards the house. What is it?",
+        "questionFr": "Le ውሻ garde la maison. Qu'est-ce que c'est ?",
+        "correctAnswer": "Dog",
+        "options": [
+          "Dog",
+          "Cat",
+          "Hare",
+          "Goat"
+        ],
+        "correctAnswerFr": "Chien",
+        "optionsFr": [
+          "Chien",
+          "Chat",
+          "Lièvre",
+          "Chèvre"
+        ]
+      },
+      {
+        "id": "am-k6c3-q14",
+        "type": "type-answer",
+        "question": "Type \"Goat\" in Amharic",
+        "questionFr": "Écris « Chèvre » en amharique",
+        "correctAnswer": "ፍየል",
+        "explain": "\"ፍየል\" = Goat.",
+        "explainFr": "« ፍየል » = Chèvre."
+      },
+      {
+        "id": "am-k6c3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chicken\" in Amharic?",
+        "questionFr": "Comment dit-on « Poule » en amharique ?",
+        "correctAnswer": "ዶሮ",
+        "options": [
+          "ጥንቸል",
+          "ድመት",
+          "ዶሮ",
+          "ፍየል"
+        ],
+        "explain": "\"ዶሮ\" = Chicken.",
+        "explainFr": "« ዶሮ » = Poule."
+      },
+      {
+        "id": "am-k6c3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rabbit, hare\" in Amharic?",
+        "questionFr": "Comment dit-on « Lapin, lièvre » en amharique ?",
+        "correctAnswer": "ጥንቸል",
+        "options": [
+          "ውሻ",
+          "ዶሮ",
+          "ላም",
+          "ጥንቸል"
+        ],
+        "explain": "\"ጥንቸል\" = Rabbit, hare.",
+        "explainFr": "« ጥንቸል » = Lapin, lièvre."
+      },
+      {
+        "id": "am-k6c3-q17",
+        "type": "type-answer",
+        "question": "Type \"cat\" in Amharic.",
+        "questionFr": "Écris « chat » en amharique.",
+        "correctAnswer": "ድመት"
+      },
+      {
+        "id": "am-k6c3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cow\" in Amharic?",
+        "questionFr": "Comment dit-on « Vache » en amharique ?",
+        "correctAnswer": "ላም",
+        "options": [
+          "ጥንቸል",
+          "ፍየል",
+          "ድመት",
+          "ላም"
+        ],
+        "explain": "\"ላም\" = Cow.",
+        "explainFr": "« ላም » = Vache."
+      },
+      {
+        "id": "am-k6c3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dog\" in Amharic?",
+        "questionFr": "Comment dit-on « Chien » en amharique ?",
+        "correctAnswer": "ውሻ",
+        "options": [
+          "ውሻ",
+          "ድመት",
+          "ዶሮ",
+          "ፍየል"
+        ],
+        "explain": "\"ውሻ\" = Dog.",
+        "explainFr": "« ውሻ » = Chien."
+      },
+      {
+        "id": "am-k6c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cat\" in Amharic?",
+        "questionFr": "Comment dit-on « Chat » en amharique ?",
+        "correctAnswer": "ድመት",
+        "options": [
+          "ድመት",
+          "ፍየል",
+          "ዶሮ",
+          "ላም"
+        ],
+        "explain": "\"ድመት\" = Cat.",
+        "explainFr": "« ድመት » = Chat."
+      }
+    ]
+  },
+  {
+    "id": "am-k6c-4",
+    "stageId": "amharic-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "የት ነው? Where things are",
+    "titleFr": "የት ነው ? Où sont les choses",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k6c4-q1",
+        "type": "multiple-choice",
+        "question": "Emama: \"መብራቱ የት ነው?\" It is on the table. What do you say?",
+        "questionFr": "Emama : « መብራቱ የት ነው ? » Elle est sur la table. Que dis-tu ?",
+        "correctAnswer": "ጠረጴዛው ላይ ነው",
+        "options": [
+          "ጠረጴዛው ላይ ነው",
+          "በቅርጫቱ ውስጥ ነው",
+          "ከወንበሩ ስር ነው",
+          "ሩቅ ነው"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "መብራቱ የት ነው?"
+        }
+      },
+      {
+        "id": "am-k6c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"የት ነው?\" mean?",
+        "questionFr": "Que veut dire « የት ነው? » ?",
+        "correctAnswer": "Where is it?",
+        "options": [
+          "It is on the table",
+          "It is under the chair",
+          "Where is it?",
+          "Where"
+        ],
+        "correctAnswerFr": "Où est-ce ?",
+        "optionsFr": [
+          "C'est sur la table",
+          "C'est sous la chaise",
+          "Où est-ce ?",
+          "Où"
+        ],
+        "explain": "\"የት\" = where, \"ነው\" = is.",
+        "explainFr": "« የት » = où, « ነው » = est."
+      },
+      {
+        "id": "am-k6c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ጠረጴዛው ላይ ነው\" mean?",
+        "questionFr": "Que veut dire « ጠረጴዛው ላይ ነው » ?",
+        "correctAnswer": "It is on the table",
+        "options": [
+          "It is on the table",
+          "It is in the basket",
+          "Where is it?",
+          "Under"
+        ],
+        "correctAnswerFr": "C'est sur la table",
+        "optionsFr": [
+          "C'est sur la table",
+          "C'est dans le panier",
+          "Où est-ce ?",
+          "Sous"
+        ],
+        "explain": "\"ጠረጴዛው ላይ ነው\" = It is on the table.",
+        "explainFr": "« ጠረጴዛው ላይ ነው » = C'est sur la table."
+      },
+      {
+        "id": "am-k6c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"በቅርጫቱ ውስጥ ነው\" mean?",
+        "questionFr": "Que veut dire « በቅርጫቱ ውስጥ ነው » ?",
+        "correctAnswer": "It is in the basket",
+        "options": [
+          "It is under the chair",
+          "Under",
+          "It is on the table",
+          "It is in the basket"
+        ],
+        "correctAnswerFr": "C'est dans le panier",
+        "optionsFr": [
+          "C'est sous la chaise",
+          "Sous",
+          "C'est sur la table",
+          "C'est dans le panier"
+        ],
+        "explain": "\"በቅርጫቱ ውስጥ ነው\" = It is in the basket.",
+        "explainFr": "« በቅርጫቱ ውስጥ ነው » = C'est dans le panier."
+      },
+      {
+        "id": "am-k6c4-q5",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"እንቁላሉን በቅርጫቱ ውስጥ ያስቀምጡ።\"",
+        "questionFr": "Fais ce que dit Meron : « እንቁላሉን በቅርጫቱ ውስጥ ያስቀምጡ። »",
+        "correctAnswer": "Put the eggs in the basket",
+        "options": [
+          "Put the eggs on the table",
+          "Put the eggs in the basket",
+          "Put the eggs under the bench",
+          "Put the sugar in the basket"
+        ],
+        "correctAnswerFr": "Mets les œufs dans le panier",
+        "optionsFr": [
+          "Mets les œufs sur la table",
+          "Mets les œufs dans le panier",
+          "Mets les œufs sous le banc",
+          "Mets le sucre dans le panier"
+        ],
+        "explain": "Eggs in the basket.",
+        "explainFr": "Les œufs dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "እንቁላሉን በቅርጫቱ ውስጥ ያስቀምጡ።",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "am-k6c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ከወንበሩ ስር ነው\" mean?",
+        "questionFr": "Que veut dire « ከወንበሩ ስር ነው » ?",
+        "correctAnswer": "It is under the chair",
+        "options": [
+          "Under",
+          "It is on the table",
+          "It is in the basket",
+          "It is under the chair"
+        ],
+        "correctAnswerFr": "C'est sous la chaise",
+        "optionsFr": [
+          "Sous",
+          "C'est sur la table",
+          "C'est dans le panier",
+          "C'est sous la chaise"
+        ],
+        "explain": "\"ከወንበሩ ስር ነው\" = It is under the chair.",
+        "explainFr": "« ከወንበሩ ስር ነው » = C'est sous la chaise."
+      },
+      {
+        "id": "am-k6c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ስር\" mean?",
+        "questionFr": "Que veut dire « ስር » ?",
+        "correctAnswer": "Under",
+        "options": [
+          "Where is it?",
+          "It is under the chair",
+          "It is on the table",
+          "Under"
+        ],
+        "correctAnswerFr": "Sous",
+        "optionsFr": [
+          "Où est-ce ?",
+          "C'est sous la chaise",
+          "C'est sur la table",
+          "Sous"
+        ],
+        "explain": "\"ስር\" = Under.",
+        "explainFr": "« ስር » = Sous."
+      },
+      {
+        "id": "am-k6c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"የት\" mean?",
+        "questionFr": "Que veut dire « የት » ?",
+        "correctAnswer": "Where",
+        "options": [
+          "It is under the chair",
+          "It is on the table",
+          "It is in the basket",
+          "Where"
+        ],
+        "correctAnswerFr": "Où",
+        "optionsFr": [
+          "C'est sous la chaise",
+          "C'est sur la table",
+          "C'est dans le panier",
+          "Où"
+        ],
+        "explain": "\"የት\" = Where.",
+        "explainFr": "« የት » = Où."
+      },
+      {
+        "id": "am-k6c4-q9",
+        "type": "multiple-choice",
+        "question": "The cat sleeps under the chair. Which is right?",
+        "questionFr": "Le chat dort sous la chaise. Lequel est juste ?",
+        "correctAnswer": "ድመቱ ከወንበሩ ስር ይተኛል",
+        "options": [
+          "ድመቱ ከወንበሩ ስር ይተኛል",
+          "ድመቱ ጠረጴዛው ላይ ይተኛል",
+          "ድመቱ በቅርጫቱ ውስጥ ይተኛል",
+          "ድመቱ ገበያ ነው"
+        ]
+      },
+      {
+        "id": "am-k6c4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is in the basket\" in Amharic?",
+        "questionFr": "Comment dit-on « C'est dans le panier » en amharique ?",
+        "correctAnswer": "በቅርጫቱ ውስጥ ነው",
+        "options": [
+          "ስር",
+          "ከወንበሩ ስር ነው",
+          "በቅርጫቱ ውስጥ ነው",
+          "የት ነው?"
+        ],
+        "explain": "\"በቅርጫቱ ውስጥ ነው\" = It is in the basket.",
+        "explainFr": "« በቅርጫቱ ውስጥ ነው » = C'est dans le panier."
+      },
+      {
+        "id": "am-k6c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is on the table\" in Amharic?",
+        "questionFr": "Comment dit-on « C'est sur la table » en amharique ?",
+        "correctAnswer": "ጠረጴዛው ላይ ነው",
+        "options": [
+          "በቅርጫቱ ውስጥ ነው",
+          "ከወንበሩ ስር ነው",
+          "የት ነው?",
+          "ጠረጴዛው ላይ ነው"
+        ],
+        "explain": "\"ጠረጴዛው ላይ ነው\" = It is on the table.",
+        "explainFr": "« ጠረጴዛው ላይ ነው » = C'est sur la table."
+      },
+      {
+        "id": "am-k6c4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where\" in Amharic?",
+        "questionFr": "Comment dit-on « Où » en amharique ?",
+        "correctAnswer": "የት",
+        "options": [
+          "ከወንበሩ ስር ነው",
+          "ስር",
+          "የት",
+          "የት ነው?"
+        ],
+        "explain": "\"የት\" = Where.",
+        "explainFr": "« የት » = Où."
+      },
+      {
+        "id": "am-k6c4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"ስኳሩን ከወንበሩ ስር ያስቀምጡ።\"",
+        "questionFr": "Fais ce que dit Meron : « ስኳሩን ከወንበሩ ስር ያስቀምጡ። »",
+        "correctAnswer": "Put the sugar under the bench",
+        "options": [
+          "Put the soap under the bench",
+          "Put the sugar on the table",
+          "Put the sugar in the basket",
+          "Put the sugar under the bench"
+        ],
+        "correctAnswerFr": "Mets le sucre sous le banc",
+        "optionsFr": [
+          "Mets le savon sous le banc",
+          "Mets le sucre sur la table",
+          "Mets le sucre dans le panier",
+          "Mets le sucre sous le banc"
+        ],
+        "explain": "Sugar under the bench.",
+        "explainFr": "Le sucre sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "ስኳሩን ከወንበሩ ስር ያስቀምጡ።",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "am-k6c4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where is it?\" in Amharic?",
+        "questionFr": "Comment dit-on « Où est-ce ? » en amharique ?",
+        "correctAnswer": "የት ነው?",
+        "options": [
+          "ስር",
+          "የት",
+          "የት ነው?",
+          "ጠረጴዛው ላይ ነው"
+        ],
+        "explain": "\"የት\" = where, \"ነው\" = is.",
+        "explainFr": "« የት » = où, « ነው » = est."
+      },
+      {
+        "id": "am-k6c4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is under the chair\" in Amharic?",
+        "questionFr": "Comment dit-on « C'est sous la chaise » en amharique ?",
+        "correctAnswer": "ከወንበሩ ስር ነው",
+        "options": [
+          "ከወንበሩ ስር ነው",
+          "በቅርጫቱ ውስጥ ነው",
+          "የት",
+          "የት ነው?"
+        ],
+        "explain": "\"ከወንበሩ ስር ነው\" = It is under the chair.",
+        "explainFr": "« ከወንበሩ ስር ነው » = C'est sous la chaise."
+      },
+      {
+        "id": "am-k6c4-q16",
+        "type": "type-answer",
+        "question": "Type \"It is in the basket\" in Amharic",
+        "questionFr": "Écris « C'est dans le panier » en amharique",
+        "correctAnswer": "በቅርጫቱ ውስጥ ነው",
+        "explain": "\"በቅርጫቱ ውስጥ ነው\" = It is in the basket.",
+        "explainFr": "« በቅርጫቱ ውስጥ ነው » = C'est dans le panier."
+      },
+      {
+        "id": "am-k6c4-q17",
+        "type": "multiple-choice",
+        "question": "Emama cannot find the soap. It is in the basket. Tell her.",
+        "questionFr": "Emama ne trouve pas le savon. Il est dans le panier. Dis-le-lui.",
+        "correctAnswer": "በቅርጫቱ ውስጥ ነው",
+        "options": [
+          "በቅርጫቱ ውስጥ ነው",
+          "ጠረጴዛው ላይ ነው",
+          "ከወንበሩ ስር ነው",
+          "አለቀ"
+        ]
+      },
+      {
+        "id": "am-k6c4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Under\" in Amharic?",
+        "questionFr": "Comment dit-on « Sous » en amharique ?",
+        "correctAnswer": "ስር",
+        "options": [
+          "ስር",
+          "ከወንበሩ ስር ነው",
+          "በቅርጫቱ ውስጥ ነው",
+          "የት ነው?"
+        ],
+        "explain": "\"ስር\" = Under.",
+        "explainFr": "« ስር » = Sous."
+      },
+      {
+        "id": "am-k6c4-q19",
+        "type": "type-answer",
+        "question": "Type \"It is on the table\" in Amharic",
+        "questionFr": "Écris « C'est sur la table » en amharique",
+        "correctAnswer": "ጠረጴዛው ላይ ነው",
+        "explain": "\"ጠረጴዛው ላይ ነው\" = It is on the table.",
+        "explainFr": "« ጠረጴዛው ላይ ነው » = C'est sur la table."
+      },
+      {
+        "id": "am-k6c4-q20",
+        "type": "type-answer",
+        "question": "Type \"Where is it?\" in Amharic",
+        "questionFr": "Écris « Où est-ce ? » en amharique",
+        "correctAnswer": "የት ነው",
+        "explain": "\"የት\" = where, \"ነው\" = is.",
+        "explainFr": "« የት » = où, « ነው » = est."
+      }
+    ]
+  },
+  {
+    "id": "am-k6c-5",
+    "stageId": "amharic-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the house chest",
+    "titleFr": "Révision : le coffre de la maison",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k6c5-q1",
+        "type": "multiple-choice",
+        "question": "Meron asks you to do something. Tap it in her room.",
+        "questionFr": "Meron te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "\"ውጭ ይጫወቱ\" = play outside: open the door.",
+        "explainFr": "« ውጭ ይጫወቱ » = jouez dehors : ouvre la porte.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "ውጭ ይጫወቱ። በሩን ይክፈቱ።"
+        }
+      },
+      {
+        "id": "am-k6c5-q2",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"ስኳሩን ከወንበሩ ስር ያስቀምጡ።\"",
+        "questionFr": "Fais ce que dit Meron : « ስኳሩን ከወንበሩ ስር ያስቀምጡ። »",
+        "correctAnswer": "Put the sugar under the bench",
+        "options": [
+          "Put the soap under the bench",
+          "Put the sugar on the table",
+          "Put the sugar in the basket",
+          "Put the sugar under the bench"
+        ],
+        "correctAnswerFr": "Mets le sucre sous le banc",
+        "optionsFr": [
+          "Mets le savon sous le banc",
+          "Mets le sucre sur la table",
+          "Mets le sucre dans le panier",
+          "Mets le sucre sous le banc"
+        ],
+        "explain": "Sugar under the bench.",
+        "explainFr": "Le sucre sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "ስኳሩን ከወንበሩ ስር ያስቀምጡ።",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "am-k6c5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cat\" in Amharic?",
+        "questionFr": "Comment dit-on « Chat » en amharique ?",
+        "correctAnswer": "ድመት",
+        "options": [
+          "ድመት",
+          "ፍየል",
+          "ዶሮ",
+          "ላም"
+        ],
+        "explain": "\"ድመት\" = Cat.",
+        "explainFr": "« ድመት » = Chat."
+      },
+      {
+        "id": "am-k6c5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Compound, yard\" in Amharic?",
+        "questionFr": "Comment dit-on « Concession, cour » en amharique ?",
+        "correctAnswer": "ግቢ",
+        "options": [
+          "ውጭ",
+          "ግቢ",
+          "ክፍል",
+          "ቤት ውስጥ"
+        ],
+        "explain": "\"ግቢ\" = the family compound: houses around one yard, inside a fence or wall.",
+        "explainFr": "« ግቢ » = la concession familiale : des maisons autour d'une cour, dans une clôture."
+      },
+      {
+        "id": "am-k6c5-q5",
+        "type": "multiple-choice",
+        "question": "Emama cannot find the soap. It is in the basket. Tell her.",
+        "questionFr": "Emama ne trouve pas le savon. Il est dans le panier. Dis-le-lui.",
+        "correctAnswer": "በቅርጫቱ ውስጥ ነው",
+        "options": [
+          "በቅርጫቱ ውስጥ ነው",
+          "ጠረጴዛው ላይ ነው",
+          "ከወንበሩ ስር ነው",
+          "አለቀ"
+        ]
+      },
+      {
+        "id": "am-k6c5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ምንጣፍ\" mean?",
+        "questionFr": "Que veut dire « ምንጣፍ » ?",
+        "correctAnswer": "Mat, carpet",
+        "options": [
+          "Table",
+          "Mat, carpet",
+          "Medeb (built-in mud bench)",
+          "Basket"
+        ],
+        "correctAnswerFr": "Natte, tapis",
+        "optionsFr": [
+          "Table",
+          "Natte, tapis",
+          "Medeb (banc de terre)",
+          "Panier"
+        ],
+        "explain": "\"ምንጣፍ\" = Mat, carpet.",
+        "explainFr": "« ምንጣፍ » = Natte, tapis."
+      },
+      {
+        "id": "am-k6c5-q7",
+        "type": "type-answer",
+        "question": "Type \"Chair, bench\" in Amharic",
+        "questionFr": "Écris « Chaise, banc » en amharique",
+        "correctAnswer": "ወንበር",
+        "explain": "\"ወንበር\" = Chair, bench.",
+        "explainFr": "« ወንበር » = Chaise, banc."
+      },
+      {
+        "id": "am-k6c5-q8",
+        "type": "type-answer",
+        "question": "Type \"cat\" in Amharic.",
+        "questionFr": "Écris « chat » en amharique.",
+        "correctAnswer": "ድመት"
+      },
+      {
+        "id": "am-k6c5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is in the basket\" in Amharic?",
+        "questionFr": "Comment dit-on « C'est dans le panier » en amharique ?",
+        "correctAnswer": "በቅርጫቱ ውስጥ ነው",
+        "options": [
+          "ስር",
+          "ከወንበሩ ስር ነው",
+          "በቅርጫቱ ውስጥ ነው",
+          "የት ነው?"
+        ],
+        "explain": "\"በቅርጫቱ ውስጥ ነው\" = It is in the basket.",
+        "explainFr": "« በቅርጫቱ ውስጥ ነው » = C'est dans le panier."
+      },
+      {
+        "id": "am-k6c5-q10",
+        "type": "multiple-choice",
+        "question": "The ውሻ guards the house. What is it?",
+        "questionFr": "Le ውሻ garde la maison. Qu'est-ce que c'est ?",
+        "correctAnswer": "Dog",
+        "options": [
+          "Dog",
+          "Cat",
+          "Hare",
+          "Goat"
+        ],
+        "correctAnswerFr": "Chien",
+        "optionsFr": [
+          "Chien",
+          "Chat",
+          "Lièvre",
+          "Chèvre"
+        ]
+      },
+      {
+        "id": "am-k6c5-q11",
+        "type": "multiple-choice",
+        "question": "Do what Gash Tesfaye says: \"ዘይቱን ከወንበሩ ስር ያስቀምጡ።\"",
+        "questionFr": "Fais ce que dit Gash Tesfaye : « ዘይቱን ከወንበሩ ስር ያስቀምጡ። »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the oil on the table",
+          "Put the oil in the basket",
+          "Put the oil under the bench",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets l'huile sur la table",
+          "Mets l'huile dans le panier",
+          "Mets l'huile sous le banc",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Oil under the bench.",
+        "explainFr": "L'huile sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "ዘይቱን ከወንበሩ ስር ያስቀምጡ።",
+          "npc": "elder",
+          "put": true
+        }
+      },
+      {
+        "id": "am-k6c5-q12",
+        "type": "type-answer",
+        "question": "Type \"Inside the house\" in Amharic",
+        "questionFr": "Écris « Dans la maison » en amharique",
+        "correctAnswer": "ቤት ውስጥ",
+        "explain": "\"ቤት ውስጥ\" = Inside the house.",
+        "explainFr": "« ቤት ውስጥ » = Dans la maison."
+      },
+      {
+        "id": "am-k6c5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cow\" in Amharic?",
+        "questionFr": "Comment dit-on « Vache » en amharique ?",
+        "correctAnswer": "ላም",
+        "options": [
+          "ጥንቸል",
+          "ፍየል",
+          "ድመት",
+          "ላም"
+        ],
+        "explain": "\"ላም\" = Cow.",
+        "explainFr": "« ላም » = Vache."
+      },
+      {
+        "id": "am-k6c5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"መስኮት\" mean?",
+        "questionFr": "Que veut dire « መስኮት » ?",
+        "correctAnswer": "Window",
+        "options": [
+          "Window",
+          "Chair, bench",
+          "Basket",
+          "Medeb (built-in mud bench)"
+        ],
+        "correctAnswerFr": "Fenêtre",
+        "optionsFr": [
+          "Fenêtre",
+          "Chaise, banc",
+          "Panier",
+          "Medeb (banc de terre)"
+        ],
+        "explain": "\"መስኮት\" = Window.",
+        "explainFr": "« መስኮት » = Fenêtre."
+      },
+      {
+        "id": "am-k6c5-q15",
+        "type": "type-answer",
+        "question": "Type \"It is on the table\" in Amharic",
+        "questionFr": "Écris « C'est sur la table » en amharique",
+        "correctAnswer": "ጠረጴዛው ላይ ነው",
+        "explain": "\"ጠረጴዛው ላይ ነው\" = It is on the table.",
+        "explainFr": "« ጠረጴዛው ላይ ነው » = C'est sur la table."
+      },
+      {
+        "id": "am-k6c5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Veranda, porch\" in Amharic?",
+        "questionFr": "Comment dit-on « Véranda » en amharique ?",
+        "correctAnswer": "በረንዳ",
+        "options": [
+          "ቤት ውስጥ",
+          "ክፍል",
+          "በረንዳ",
+          "ውጭ"
+        ],
+        "explain": "\"በረንዳ\" = the porch in front of the house, where people sit in the evening.",
+        "explainFr": "« በረንዳ » = la véranda devant la maison, où l'on s'assoit le soir."
+      },
+      {
+        "id": "am-k6c5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"መደብ\" mean?",
+        "questionFr": "Que veut dire « መደብ » ?",
+        "correctAnswer": "Medeb (built-in mud bench)",
+        "options": [
+          "Window",
+          "Chair, bench",
+          "Medeb (built-in mud bench)",
+          "Basket"
+        ],
+        "correctAnswerFr": "Medeb (banc de terre)",
+        "optionsFr": [
+          "Fenêtre",
+          "Chaise, banc",
+          "Medeb (banc de terre)",
+          "Panier"
+        ],
+        "explain": "\"መደብ\" = the bench built of mud along the wall, covered with a mat.",
+        "explainFr": "« መደብ » = le banc de terre bâti le long du mur, couvert d'une natte."
+      },
+      {
+        "id": "am-k6c5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Inside the house\" in Amharic?",
+        "questionFr": "Comment dit-on « Dans la maison » en amharique ?",
+        "correctAnswer": "ቤት ውስጥ",
+        "options": [
+          "ሳሎን",
+          "ግቢ",
+          "ክፍል",
+          "ቤት ውስጥ"
+        ],
+        "explain": "\"ቤት ውስጥ\" = Inside the house.",
+        "explainFr": "« ቤት ውስጥ » = Dans la maison."
+      },
+      {
+        "id": "am-k6c5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is on the table\" in Amharic?",
+        "questionFr": "Comment dit-on « C'est sur la table » en amharique ?",
+        "correctAnswer": "ጠረጴዛው ላይ ነው",
+        "options": [
+          "በቅርጫቱ ውስጥ ነው",
+          "ከወንበሩ ስር ነው",
+          "የት ነው?",
+          "ጠረጴዛው ላይ ነው"
+        ],
+        "explain": "\"ጠረጴዛው ላይ ነው\" = It is on the table.",
+        "explainFr": "« ጠረጴዛው ላይ ነው » = C'est sur la table."
+      },
+      {
+        "id": "am-k6c5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"ጥንቸል\" mean?",
+        "questionFr": "Que veut dire « ጥንቸል » ?",
+        "correctAnswer": "Rabbit, hare",
+        "options": [
+          "Chicken",
+          "Rabbit, hare",
+          "Dog",
+          "Cow"
+        ],
+        "correctAnswerFr": "Lapin, lièvre",
+        "optionsFr": [
+          "Poule",
+          "Lapin, lièvre",
+          "Chien",
+          "Vache"
+        ],
+        "explain": "\"ጥንቸል\" = Rabbit, hare.",
+        "explainFr": "« ጥንቸል » = Lapin, lièvre."
+      }
+    ]
+  },
+  {
+    "id": "am-k6c-6",
+    "stageId": "amharic-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Saturday cleaning",
+    "titleFr": "Le ménage du samedi",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k6c6-q1",
+        "type": "multiple-choice",
+        "question": "Saturday cleaning! Emama: \"ግቢውን ይጥረጉ።\" Where do you sweep?",
+        "questionFr": "Ménage du samedi ! Emama : « ግቢውን ይጥረጉ። » Où balaies-tu ?",
+        "correctAnswer": "The yard",
+        "options": [
+          "The yard",
+          "The road",
+          "The market",
+          "The school"
+        ],
+        "correctAnswerFr": "La cour",
+        "optionsFr": [
+          "La cour",
+          "La route",
+          "Le marché",
+          "L'école"
+        ]
+      },
+      {
+        "id": "am-k6c6-q2",
+        "type": "type-answer",
+        "question": "Type \"Table\" in Amharic",
+        "questionFr": "Écris « Table » en amharique",
+        "correctAnswer": "ጠረጴዛ",
+        "explain": "\"ጠረጴዛ\" = Table.",
+        "explainFr": "« ጠረጴዛ » = Table."
+      },
+      {
+        "id": "am-k6c6-q3",
+        "type": "type-answer",
+        "question": "Type \"Chair, bench\" in Amharic",
+        "questionFr": "Écris « Chaise, banc » en amharique",
+        "correctAnswer": "ወንበር",
+        "explain": "\"ወንበር\" = Chair, bench.",
+        "explainFr": "« ወንበር » = Chaise, banc."
+      },
+      {
+        "id": "am-k6c6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"ዳቦውን ጠረጴዛው ላይ ያስቀምጡ።\"",
+        "questionFr": "Fais ce que dit Meron : « ዳቦውን ጠረጴዛው ላይ ያስቀምጡ። »",
+        "correctAnswer": "Put the bread on the table",
+        "options": [
+          "Put the bread on the table",
+          "Put the bread in the basket",
+          "Put the bread under the bench",
+          "Put the eggs on the table"
+        ],
+        "correctAnswerFr": "Mets le pain sur la table",
+        "optionsFr": [
+          "Mets le pain sur la table",
+          "Mets le pain dans le panier",
+          "Mets le pain sous le banc",
+          "Mets les œufs sur la table"
+        ],
+        "explain": "Bread on the table.",
+        "explainFr": "Le pain sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "ዳቦውን ጠረጴዛው ላይ ያስቀምጡ።",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "am-k6c6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chair, bench\" in Amharic?",
+        "questionFr": "Comment dit-on « Chaise, banc » en amharique ?",
+        "correctAnswer": "ወንበር",
+        "options": [
+          "ቅርጫት",
+          "ወንበር",
+          "መደብ",
+          "ጠረጴዛ"
+        ],
+        "explain": "\"ወንበር\" = Chair, bench.",
+        "explainFr": "« ወንበር » = Chaise, banc."
+      },
+      {
+        "id": "am-k6c6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Outside\" in Amharic?",
+        "questionFr": "Comment dit-on « Dehors » en amharique ?",
+        "correctAnswer": "ውጭ",
+        "options": [
+          "ግቢ",
+          "በረንዳ",
+          "ውጭ",
+          "ክፍል"
+        ],
+        "explain": "\"ውጭ\" = Outside.",
+        "explainFr": "« ውጭ » = Dehors."
+      },
+      {
+        "id": "am-k6c6-q7",
+        "type": "multiple-choice",
+        "question": "The goat came into the house! Where must it go?",
+        "questionFr": "La chèvre est entrée dans la maison ! Où doit-elle aller ?",
+        "correctAnswer": "ውጭ",
+        "options": [
+          "ውጭ",
+          "ቤት ውስጥ",
+          "አልጋ",
+          "ድስት"
+        ]
+      },
+      {
+        "id": "am-k6c6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"ቤት ውስጥ\" mean?",
+        "questionFr": "Que veut dire « ቤት ውስጥ » ?",
+        "correctAnswer": "Inside the house",
+        "options": [
+          "Inside the house",
+          "Compound, yard",
+          "Living room",
+          "Veranda, porch"
+        ],
+        "correctAnswerFr": "Dans la maison",
+        "optionsFr": [
+          "Dans la maison",
+          "Concession, cour",
+          "Salon",
+          "Véranda"
+        ],
+        "explain": "\"ቤት ውስጥ\" = Inside the house.",
+        "explainFr": "« ቤት ውስጥ » = Dans la maison."
+      },
+      {
+        "id": "am-k6c6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where is it?\" in Amharic?",
+        "questionFr": "Comment dit-on « Où est-ce ? » en amharique ?",
+        "correctAnswer": "የት ነው?",
+        "options": [
+          "ስር",
+          "የት",
+          "የት ነው?",
+          "ጠረጴዛው ላይ ነው"
+        ],
+        "explain": "\"የት\" = where, \"ነው\" = is.",
+        "explainFr": "« የት » = où, « ነው » = est."
+      },
+      {
+        "id": "am-k6c6-q10",
+        "type": "multiple-choice",
+        "question": "Meron asks you to do something. Tap it in her room.",
+        "questionFr": "Meron te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Open the door so the goat goes out (\"ይውጣ\" = let it go out).",
+        "explainFr": "Ouvre la porte pour que la chèvre sorte (« ይውጣ » = qu'elle sorte).",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "በሩን ይክፈቱ፣ ፍየሉ ይውጣ።"
+        }
+      },
+      {
+        "id": "am-k6c6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table\" in Amharic?",
+        "questionFr": "Comment dit-on « Table » en amharique ?",
+        "correctAnswer": "ጠረጴዛ",
+        "options": [
+          "ጠረጴዛ",
+          "መስኮት",
+          "ወንበር",
+          "መደብ"
+        ],
+        "explain": "\"ጠረጴዛ\" = Table.",
+        "explainFr": "« ጠረጴዛ » = Table."
+      },
+      {
+        "id": "am-k6c6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"ፍየል\" mean?",
+        "questionFr": "Que veut dire « ፍየል » ?",
+        "correctAnswer": "Goat",
+        "options": [
+          "Chicken",
+          "Dog",
+          "Cow",
+          "Goat"
+        ],
+        "correctAnswerFr": "Chèvre",
+        "optionsFr": [
+          "Poule",
+          "Chien",
+          "Vache",
+          "Chèvre"
+        ],
+        "explain": "\"ፍየል\" = Goat.",
+        "explainFr": "« ፍየል » = Chèvre."
+      },
+      {
+        "id": "am-k6c6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"ዘይቱን ከወንበሩ ስር ያስቀምጡ።\"",
+        "questionFr": "Fais ce que dit Meron : « ዘይቱን ከወንበሩ ስር ያስቀምጡ። »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the oil on the table",
+          "Put the oil in the basket",
+          "Put the oil under the bench",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets l'huile sur la table",
+          "Mets l'huile dans le panier",
+          "Mets l'huile sous le banc",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Oil under the bench.",
+        "explainFr": "L'huile sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "ዘይቱን ከወንበሩ ስር ያስቀምጡ።",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "am-k6c6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Under\" in Amharic?",
+        "questionFr": "Comment dit-on « Sous » en amharique ?",
+        "correctAnswer": "ስር",
+        "options": [
+          "ስር",
+          "ከወንበሩ ስር ነው",
+          "በቅርጫቱ ውስጥ ነው",
+          "የት ነው?"
+        ],
+        "explain": "\"ስር\" = Under.",
+        "explainFr": "« ስር » = Sous."
+      },
+      {
+        "id": "am-k6c6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"ቅርጫት\" mean?",
+        "questionFr": "Que veut dire « ቅርጫት » ?",
+        "correctAnswer": "Basket",
+        "options": [
+          "Basket",
+          "Mat, carpet",
+          "Table",
+          "Chair, bench"
+        ],
+        "correctAnswerFr": "Panier",
+        "optionsFr": [
+          "Panier",
+          "Natte, tapis",
+          "Table",
+          "Chaise, banc"
+        ],
+        "explain": "\"ቅርጫት\" = Basket.",
+        "explainFr": "« ቅርጫት » = Panier."
+      },
+      {
+        "id": "am-k6c6-q16",
+        "type": "multiple-choice",
+        "question": "Clean house! Emama: \"በጣም ጥሩ!\" You answer:",
+        "questionFr": "Maison propre ! Emama : « በጣም ጥሩ ! » Tu réponds :",
+        "correctAnswer": "አመሰግናለሁ",
+        "options": [
+          "አመሰግናለሁ",
+          "የት ነው?",
+          "ርቦኛል",
+          "እተኛለሁ"
+        ]
+      },
+      {
+        "id": "am-k6c6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Room\" in Amharic?",
+        "questionFr": "Comment dit-on « Pièce, chambre » en amharique ?",
+        "correctAnswer": "ክፍል",
+        "options": [
+          "በረንዳ",
+          "ክፍል",
+          "ግቢ",
+          "ውጭ"
+        ],
+        "explain": "\"ክፍል\" = Room.",
+        "explainFr": "« ክፍል » = Pièce, chambre."
+      },
+      {
+        "id": "am-k6c6-q18",
+        "type": "type-answer",
+        "question": "Type \"Where is it?\" in Amharic",
+        "questionFr": "Écris « Où est-ce ? » en amharique",
+        "correctAnswer": "የት ነው",
+        "explain": "\"የት\" = where, \"ነው\" = is.",
+        "explainFr": "« የት » = où, « ነው » = est."
+      },
+      {
+        "id": "am-k6c6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Basket\" in Amharic?",
+        "questionFr": "Comment dit-on « Panier » en amharique ?",
+        "correctAnswer": "ቅርጫት",
+        "options": [
+          "ወንበር",
+          "መስኮት",
+          "ምንጣፍ",
+          "ቅርጫት"
+        ],
+        "explain": "\"ቅርጫት\" = Basket.",
+        "explainFr": "« ቅርጫት » = Panier."
+      },
+      {
+        "id": "am-k6c6-q20",
+        "type": "multiple-choice",
+        "question": "Houses stand around one yard, inside a fence. What is it called?",
+        "questionFr": "Des maisons autour d'une cour, dans une clôture. Comment ça se dit ?",
+        "correctAnswer": "ግቢ",
+        "options": [
+          "ግቢ",
+          "አልጋ",
+          "በር",
+          "መብራት"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "am-k6c-7",
+    "stageId": "amharic-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The house test",
+    "titleFr": "L'épreuve de la maison",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "am-k6c7-q1",
+        "type": "multiple-choice",
+        "question": "The house test. Emama cannot find the salt. It is in the basket. Tell her.",
+        "questionFr": "L'épreuve de la maison. Emama ne trouve pas le sel. Il est dans le panier. Dis-le-lui.",
+        "correctAnswer": "በቅርጫቱ ውስጥ ነው",
+        "options": [
+          "በቅርጫቱ ውስጥ ነው",
+          "ጠረጴዛው ላይ ነው",
+          "ከወንበሩ ስር ነው",
+          "ውጭ ነው"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "ጨው የት ነው?"
+        }
+      },
+      {
+        "id": "am-k6c7-m1",
+        "type": "type-answer",
+        "question": "Type \"cat\" in Amharic.",
+        "questionFr": "Écris « chat » en amharique.",
+        "correctAnswer": "ድመት"
+      },
+      {
+        "id": "am-k6c7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"ክፍል\" mean?",
+        "questionFr": "Que veut dire « ክፍል » ?",
+        "correctAnswer": "Room",
+        "options": [
+          "Compound, yard",
+          "Room",
+          "Living room",
+          "Veranda, porch"
+        ],
+        "correctAnswerFr": "Pièce, chambre",
+        "optionsFr": [
+          "Concession, cour",
+          "Pièce, chambre",
+          "Salon",
+          "Véranda"
+        ],
+        "explain": "\"ክፍል\" = Room.",
+        "explainFr": "« ክፍል » = Pièce, chambre."
+      },
+      {
+        "id": "am-k6c7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"ከወንበሩ ስር ነው\" mean?",
+        "questionFr": "Que veut dire « ከወንበሩ ስር ነው » ?",
+        "correctAnswer": "It is under the chair",
+        "options": [
+          "Under",
+          "It is on the table",
+          "It is in the basket",
+          "It is under the chair"
+        ],
+        "correctAnswerFr": "C'est sous la chaise",
+        "optionsFr": [
+          "Sous",
+          "C'est sur la table",
+          "C'est dans le panier",
+          "C'est sous la chaise"
+        ],
+        "explain": "\"ከወንበሩ ስር ነው\" = It is under the chair.",
+        "explainFr": "« ከወንበሩ ስር ነው » = C'est sous la chaise."
+      },
+      {
+        "id": "am-k6c7-m4",
+        "type": "type-answer",
+        "question": "Type \"Table\" in Amharic",
+        "questionFr": "Écris « Table » en amharique",
+        "correctAnswer": "ጠረጴዛ",
+        "explain": "\"ጠረጴዛ\" = Table.",
+        "explainFr": "« ጠረጴዛ » = Table."
+      },
+      {
+        "id": "am-k6c7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"የት\" mean?",
+        "questionFr": "Que veut dire « የት » ?",
+        "correctAnswer": "Where",
+        "options": [
+          "It is under the chair",
+          "It is on the table",
+          "It is in the basket",
+          "Where"
+        ],
+        "correctAnswerFr": "Où",
+        "optionsFr": [
+          "C'est sous la chaise",
+          "C'est sur la table",
+          "C'est dans le panier",
+          "Où"
+        ],
+        "explain": "\"የት\" = Where.",
+        "explainFr": "« የት » = Où."
+      },
+      {
+        "id": "am-k6c7-m6",
+        "type": "multiple-choice",
+        "question": "Which animal says \"meh\" in the yard?",
+        "questionFr": "Quel animal fait « mêê » dans la cour ?",
+        "correctAnswer": "ፍየል",
+        "options": [
+          "ፍየል",
+          "ዶሮ",
+          "ውሻ",
+          "ድመት"
+        ]
+      },
+      {
+        "id": "am-k6c7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"ቤት ውስጥ\" mean?",
+        "questionFr": "Que veut dire « ቤት ውስጥ » ?",
+        "correctAnswer": "Inside the house",
+        "options": [
+          "Inside the house",
+          "Compound, yard",
+          "Living room",
+          "Veranda, porch"
+        ],
+        "correctAnswerFr": "Dans la maison",
+        "optionsFr": [
+          "Dans la maison",
+          "Concession, cour",
+          "Salon",
+          "Véranda"
+        ],
+        "explain": "\"ቤት ውስጥ\" = Inside the house.",
+        "explainFr": "« ቤት ውስጥ » = Dans la maison."
+      },
+      {
+        "id": "am-k6c7-m8",
+        "type": "multiple-choice",
+        "question": "Meron asks you to do something. Tap it in her room.",
+        "questionFr": "Meron te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Open the door so the goat goes out (\"ይውጣ\" = let it go out).",
+        "explainFr": "Ouvre la porte pour que la chèvre sorte (« ይውጣ » = qu'elle sorte).",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "በሩን ይክፈቱ፣ ፍየሉ ይውጣ።"
+        }
+      },
+      {
+        "id": "am-k6c7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Outside\" in Amharic?",
+        "questionFr": "Comment dit-on « Dehors » en amharique ?",
+        "correctAnswer": "ውጭ",
+        "options": [
+          "ግቢ",
+          "በረንዳ",
+          "ውጭ",
+          "ክፍል"
+        ],
+        "explain": "\"ውጭ\" = Outside.",
+        "explainFr": "« ውጭ » = Dehors."
+      },
+      {
+        "id": "am-k6c7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"ግቢ\" mean?",
+        "questionFr": "Que veut dire « ግቢ » ?",
+        "correctAnswer": "Compound, yard",
+        "options": [
+          "Living room",
+          "Room",
+          "Inside the house",
+          "Compound, yard"
+        ],
+        "correctAnswerFr": "Concession, cour",
+        "optionsFr": [
+          "Salon",
+          "Pièce, chambre",
+          "Dans la maison",
+          "Concession, cour"
+        ],
+        "explain": "\"ግቢ\" = the family compound: houses around one yard, inside a fence or wall.",
+        "explainFr": "« ግቢ » = la concession familiale : des maisons autour d'une cour, dans une clôture."
+      },
+      {
+        "id": "am-k6c7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"ወንበር\" mean?",
+        "questionFr": "Que veut dire « ወንበር » ?",
+        "correctAnswer": "Chair, bench",
+        "options": [
+          "Medeb (built-in mud bench)",
+          "Chair, bench",
+          "Table",
+          "Mat, carpet"
+        ],
+        "correctAnswerFr": "Chaise, banc",
+        "optionsFr": [
+          "Medeb (banc de terre)",
+          "Chaise, banc",
+          "Table",
+          "Natte, tapis"
+        ],
+        "explain": "\"ወንበር\" = Chair, bench.",
+        "explainFr": "« ወንበር » = Chaise, banc."
+      },
+      {
+        "id": "am-k6c7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"የት ነው?\" mean?",
+        "questionFr": "Que veut dire « የት ነው? » ?",
+        "correctAnswer": "Where is it?",
+        "options": [
+          "It is on the table",
+          "It is under the chair",
+          "Where is it?",
+          "Where"
+        ],
+        "correctAnswerFr": "Où est-ce ?",
+        "optionsFr": [
+          "C'est sur la table",
+          "C'est sous la chaise",
+          "Où est-ce ?",
+          "Où"
+        ],
+        "explain": "\"የት\" = where, \"ነው\" = is.",
+        "explainFr": "« የት » = où, « ነው » = est."
+      },
+      {
+        "id": "am-k6c7-m13",
+        "type": "type-answer",
+        "question": "Type \"Goat\" in Amharic",
+        "questionFr": "Écris « Chèvre » en amharique",
+        "correctAnswer": "ፍየል",
+        "explain": "\"ፍየል\" = Goat.",
+        "explainFr": "« ፍየል » = Chèvre."
+      },
+      {
+        "id": "am-k6c7-m14",
+        "type": "multiple-choice",
+        "question": "Gash Tesfaye comes in. The best seat is free. Who sits there?",
+        "questionFr": "Gash Tesfaye entre. Le meilleur siège est libre. Qui s'y assoit ?",
+        "correctAnswer": "Gash Tesfaye, the elder",
+        "options": [
+          "Gash Tesfaye, the elder",
+          "The youngest child",
+          "Nobody ever",
+          "The goat"
+        ],
+        "correctAnswerFr": "Gash Tesfaye, l'ancien",
+        "optionsFr": [
+          "Gash Tesfaye, l'ancien",
+          "Le plus jeune",
+          "Jamais personne",
+          "La chèvre"
+        ]
+      },
+      {
+        "id": "am-k6c7-m15",
+        "type": "multiple-choice",
+        "question": "Do what Meron says: \"ዘይቱን ከወንበሩ ስር ያስቀምጡ።\"",
+        "questionFr": "Fais ce que dit Meron : « ዘይቱን ከወንበሩ ስር ያስቀምጡ። »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the oil on the table",
+          "Put the oil in the basket",
+          "Put the oil under the bench",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets l'huile sur la table",
+          "Mets l'huile dans le panier",
+          "Mets l'huile sous le banc",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Oil under the bench.",
+        "explainFr": "L'huile sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "ዘይቱን ከወንበሩ ስር ያስቀምጡ።",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "am-k6c7-m16",
+        "type": "type-answer",
+        "question": "Type \"Basket\" in Amharic",
+        "questionFr": "Écris « Panier » en amharique",
+        "correctAnswer": "ቅርጫት",
+        "explain": "\"ቅርጫት\" = Basket.",
+        "explainFr": "« ቅርጫት » = Panier."
+      },
+      {
+        "id": "am-k6c7-m17",
+        "type": "type-answer",
+        "question": "Type \"It is on the table\" in Amharic",
+        "questionFr": "Écris « C'est sur la table » en amharique",
+        "correctAnswer": "ጠረጴዛው ላይ ነው",
+        "explain": "\"ጠረጴዛው ላይ ነው\" = It is on the table.",
+        "explainFr": "« ጠረጴዛው ላይ ነው » = C'est sur la table."
+      },
+      {
+        "id": "am-k6c7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"ውሻ\" mean?",
+        "questionFr": "Que veut dire « ውሻ » ?",
+        "correctAnswer": "Dog",
+        "options": [
+          "Cow",
+          "Cat",
+          "Dog",
+          "Goat"
+        ],
+        "correctAnswerFr": "Chien",
+        "optionsFr": [
+          "Vache",
+          "Chat",
+          "Chien",
+          "Chèvre"
+        ],
+        "explain": "\"ውሻ\" = Dog.",
+        "explainFr": "« ውሻ » = Chien."
+      },
+      {
+        "id": "am-k6c7-q20",
+        "type": "multiple-choice",
+        "question": "Emama: \"ቤቱን በደንብ ያውቃሉ!\" What does she say?",
+        "questionFr": "Emama : « ቤቱን በደንብ ያውቃሉ ! » Que dit-elle ?",
+        "correctAnswer": "You know this house well!",
+        "options": [
+          "You know this house well!",
+          "You are lost!",
+          "Go outside!",
+          "Feed the goat!"
+        ],
+        "correctAnswerFr": "Vous connaissez bien cette maison !",
+        "optionsFr": [
+          "Vous connaissez bien cette maison !",
+          "Vous êtes perdu !",
+          "Allez dehors !",
+          "Nourrissez la chèvre !"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "ቤቱን በደንብ ያውቃሉ!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-6
   // <<< new course end
   // Stage 1, Mission 1: Basic Greetings
   // Stage 1, Mission 2: Common Phrases
