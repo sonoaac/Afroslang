@@ -72,3 +72,14 @@ Every Mooré word in the new course is checked with `Downloads/Afroslang_tests/m
   "loay yalsgo zĩiga" (bus station) · "logtor yiri" (hospital) · Waogdgo, Kʋdgo (Koudougou) · "raag biiga" (market trader).
 - Pattern-built, native review: "M zugã / pʋgã zabdame", "Bõe n zabda fo?", "Wẽnd na kõ-f laafɩ", "Kẽng ne laafɩ",
   "Kẽng ne naoore", "M tadgame", "Paas-m bilfu", "Boog ligdã", "M pa tõe n boog ye", "Yaas ka", "Kaarã yiime".
+
+## Stage 6 (mo6.json: 82 words, 37 phrases)
+- Found: 79 of 82 (67 headwords, 12 in examples). Not found as written: kʋlengã, gũndgã (definite -ã of kʋlenga, gũndgu),
+  tɩgame (tɩge + -ame, like bẽedame).
+- From the dictionary as they stand: "A ninga zẽedã yamsem" (salt in the sauce) · "Pibl rʋkã" (cooking pot) · "A rɩɩme n tɩge" ·
+  "Kiis bugmã" (put out the fire) · kosge (light), pake / page (open / close), kʋlenga (door), fɩtla (oil lamp) · "A gũsame n neke" ·
+  "A pɩɩgda roogã" · "so koom" (bathe) · "yẽn sẽsdga" (toothbrush) · "ning fuugu" (dress) · "wẽnd na kõ-d yʋ-sõngo" (good night) ·
+  no-soaka, "wĩndg rɩɩbo", "soke noore" · sagbo, "zom koom" (welcome drink), samsa, bɛnga, nanguri, alkam · "A kẽe zakã pʋga" ·
+  sɩmande, gaosgo, goeele, gũndgu, peem-lɛɛga, pilga · bʋʋga, noaaga, baaga, yũuga, naafo (pl. niisi), soaamba · make (try), reeme (play).
+- Pattern-built, native review: "Zaab rɩɩbo" (dinner, by analogy with wĩndg rɩɩbo), "Ko-yũud n tar-m", "Kiis / Kosg fɩtlã",
+  "M ka rɩ ye", "M na n gũs", "A bee yɛ?", "A bee taablã zugu / gũndgã pʋgẽ / goeelã tẽngre", "Fo mii dʋgre", "Yi yɩnga n reem".

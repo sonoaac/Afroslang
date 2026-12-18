@@ -39869,6 +39869,7721 @@ export const mooreLessons: Lesson[] = [
     ]
   },
   // <<< stage-5
+  // >>> stage-6 (art/lessons/moore_stage6.py)
+  {
+    "id": "mo-k6a-1",
+    "stageId": "moore-stage-6",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Wa tɩ d dʋg! Cooking with Ma",
+    "titleFr": "Wa tɩ d dʋg ! Cuisiner avec Ma",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k6a1-q1",
+        "type": "multiple-choice",
+        "question": "Rasmata is in Ma's kitchen: \"Wa tɩ d dʋg rɩɩbo!\" What does she say?",
+        "questionFr": "Rasmata est dans la cuisine de Ma : « Wa tɩ d dʋg rɩɩbo ! » Que dit-elle ?",
+        "correctAnswer": "Come, let's cook!",
+        "options": [
+          "Come, let's cook!",
+          "Come, let's go to school!",
+          "Come, let's dance!",
+          "Come, let's sleep!"
+        ],
+        "correctAnswerFr": "Viens, cuisinons !",
+        "optionsFr": [
+          "Viens, cuisinons !",
+          "Viens, allons à l'école !",
+          "Viens, dansons !",
+          "Viens, dormons !"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Wa tɩ d dʋg rɩɩbo!",
+          "wave": true,
+          "reply": "N-ye!"
+        }
+      },
+      {
+        "id": "mo-k6a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Dʋge\" mean?",
+        "questionFr": "Que veut dire « Dʋge » ?",
+        "correctAnswer": "Cook",
+        "options": [
+          "Stir",
+          "Cooking pot",
+          "On the table",
+          "Cook"
+        ],
+        "correctAnswerFr": "Cuisiner",
+        "optionsFr": [
+          "Remuer",
+          "Marmite",
+          "Sur la table",
+          "Cuisiner"
+        ],
+        "explain": "\"Dʋge\" = cook, boil: the dictionary has \"n na n dʋg zẽedo\" = to cook a sauce.",
+        "explainFr": "« Dʋge » = cuire, bouillir : le dictionnaire a « n na n dʋg zẽedo » = pour préparer une sauce."
+      },
+      {
+        "id": "mo-k6a1-q3",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Ning raado bugmã pʋgẽ.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Ning raado bugmã pʋgẽ. »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the firewood in the fire",
+          "Put the salt in the fire",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le bois dans le feu",
+          "Mets le sel dans le feu",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "\"Bugmã pʋgẽ\" = in the fire.",
+        "explainFr": "« Bugmã pʋgẽ » = dans le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ning raado bugmã pʋgẽ.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "mo-k6a1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Bugum\" mean?",
+        "questionFr": "Que veut dire « Bugum » ?",
+        "correctAnswer": "Fire, light",
+        "options": [
+          "Fire, light",
+          "On the table",
+          "Cook",
+          "Cooking pot"
+        ],
+        "correctAnswerFr": "Feu, lumière",
+        "optionsFr": [
+          "Feu, lumière",
+          "Sur la table",
+          "Cuisiner",
+          "Marmite"
+        ],
+        "explain": "\"Bugum\" = Fire, light.",
+        "explainFr": "« Bugum » = Feu, lumière."
+      },
+      {
+        "id": "mo-k6a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Rʋko\" mean?",
+        "questionFr": "Que veut dire « Rʋko » ?",
+        "correctAnswer": "Cooking pot",
+        "options": [
+          "Fire, light",
+          "Stir",
+          "Sauce",
+          "Cooking pot"
+        ],
+        "correctAnswerFr": "Marmite",
+        "optionsFr": [
+          "Feu, lumière",
+          "Remuer",
+          "Sauce",
+          "Marmite"
+        ],
+        "explain": "The dictionary: \"Pibl rʋkã\" = cover the cooking pot.",
+        "explainFr": "Le dictionnaire : « Pibl rʋkã » = couvre la marmite."
+      },
+      {
+        "id": "mo-k6a1-q6",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Ning yamsem zẽedã pʋgẽ.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Ning yamsem zẽedã pʋgẽ. »",
+        "correctAnswer": "Put the salt in the soup",
+        "options": [
+          "Put the salt in the soup",
+          "Put the salt in the fire",
+          "Put the salt on the table",
+          "Put the pepper in the soup"
+        ],
+        "correctAnswerFr": "Mets le sel dans la soupe",
+        "optionsFr": [
+          "Mets le sel dans la soupe",
+          "Mets le sel dans le feu",
+          "Mets le sel sur la table",
+          "Mets le piment dans la soupe"
+        ],
+        "explain": "The dictionary: \"A ninga zẽedã yamsem\" = she put salt in the sauce.",
+        "explainFr": "Le dictionnaire : « A ninga zẽedã yamsem » = elle a mis du sel dans la sauce.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ning yamsem zẽedã pʋgẽ.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "mo-k6a1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Lenge\" mean?",
+        "questionFr": "Que veut dire « Lenge » ?",
+        "correctAnswer": "Stir",
+        "options": [
+          "On the table",
+          "Cook",
+          "Stir",
+          "Fire, light"
+        ],
+        "correctAnswerFr": "Remuer",
+        "optionsFr": [
+          "Sur la table",
+          "Cuisiner",
+          "Remuer",
+          "Feu, lumière"
+        ],
+        "explain": "\"Lenge\" = Stir.",
+        "explainFr": "« Lenge » = Remuer."
+      },
+      {
+        "id": "mo-k6a1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Zẽedo\" mean?",
+        "questionFr": "Que veut dire « Zẽedo » ?",
+        "correctAnswer": "Sauce",
+        "options": [
+          "Sauce",
+          "Cooking pot",
+          "Stir",
+          "Cook"
+        ],
+        "correctAnswerFr": "Sauce",
+        "optionsFr": [
+          "Sauce",
+          "Marmite",
+          "Remuer",
+          "Cuisiner"
+        ],
+        "explain": "\"Zẽedo\" = the sauce eaten with sagbo: baobab leaf, okra, groundnut.",
+        "explainFr": "« Zẽedo » = la sauce qu'on mange avec le sagbo : feuilles de baobab, gombo, arachide."
+      },
+      {
+        "id": "mo-k6a1-q9",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Ning kipare zẽedã pʋgẽ.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Ning kipare zẽedã pʋgẽ. »",
+        "correctAnswer": "Put the pepper in the soup",
+        "options": [
+          "Put the firewood in the fire",
+          "Put the salt in the soup",
+          "Put the pepper in the soup",
+          "Put the pepper in the fire"
+        ],
+        "correctAnswerFr": "Mets le piment dans la soupe",
+        "optionsFr": [
+          "Mets le bois dans le feu",
+          "Mets le sel dans la soupe",
+          "Mets le piment dans la soupe",
+          "Mets le piment dans le feu"
+        ],
+        "explain": "Pepper into the sauce.",
+        "explainFr": "Le piment dans la sauce.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ning kipare zẽedã pʋgẽ.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "mo-k6a1-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Taablã zugu\" mean?",
+        "questionFr": "Que veut dire « Taablã zugu » ?",
+        "correctAnswer": "On the table",
+        "options": [
+          "Stir",
+          "Cooking pot",
+          "On the table",
+          "Fire, light"
+        ],
+        "correctAnswerFr": "Sur la table",
+        "optionsFr": [
+          "Remuer",
+          "Marmite",
+          "Sur la table",
+          "Feu, lumière"
+        ],
+        "explain": "\"Taablã zugu\" = On the table.",
+        "explainFr": "« Taablã zugu » = Sur la table."
+      },
+      {
+        "id": "mo-k6a1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cook\" in Mooré?",
+        "questionFr": "Comment dit-on « Cuisiner » en mooré ?",
+        "correctAnswer": "Dʋge",
+        "options": [
+          "Lenge",
+          "Dʋge",
+          "Bugum",
+          "Zẽedo"
+        ],
+        "explain": "\"Dʋge\" = cook, boil: the dictionary has \"n na n dʋg zẽedo\" = to cook a sauce.",
+        "explainFr": "« Dʋge » = cuire, bouillir : le dictionnaire a « n na n dʋg zẽedo » = pour préparer une sauce."
+      },
+      {
+        "id": "mo-k6a1-q12",
+        "type": "multiple-choice",
+        "question": "Ma says \"Leng zẽedã.\" What do you do?",
+        "questionFr": "Ma dit « Leng zẽedã. » Que fais-tu ?",
+        "correctAnswer": "Stir the sauce",
+        "options": [
+          "Stir the sauce",
+          "Drink the sauce",
+          "Throw the sauce",
+          "Sell the sauce"
+        ],
+        "correctAnswerFr": "Remuer la sauce",
+        "optionsFr": [
+          "Remuer la sauce",
+          "Boire la sauce",
+          "Jeter la sauce",
+          "Vendre la sauce"
+        ]
+      },
+      {
+        "id": "mo-k6a1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cooking pot\" in Mooré?",
+        "questionFr": "Comment dit-on « Marmite » en mooré ?",
+        "correctAnswer": "Rʋko",
+        "options": [
+          "Zẽedo",
+          "Lenge",
+          "Rʋko",
+          "Taablã zugu"
+        ],
+        "explain": "The dictionary: \"Pibl rʋkã\" = cover the cooking pot.",
+        "explainFr": "Le dictionnaire : « Pibl rʋkã » = couvre la marmite."
+      },
+      {
+        "id": "mo-k6a1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fire, light\" in Mooré?",
+        "questionFr": "Comment dit-on « Feu, lumière » en mooré ?",
+        "correctAnswer": "Bugum",
+        "options": [
+          "Bugum",
+          "Dʋge",
+          "Lenge",
+          "Taablã zugu"
+        ],
+        "explain": "\"Bugum\" = Fire, light.",
+        "explainFr": "« Bugum » = Feu, lumière."
+      },
+      {
+        "id": "mo-k6a1-q15",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Ning laasã taablã zugu.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Ning laasã taablã zugu. »",
+        "correctAnswer": "Put the plates on the table",
+        "options": [
+          "Put the salt on the table",
+          "Put the pepper on the table",
+          "Put the plates in the fire",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets les assiettes sur la table",
+        "optionsFr": [
+          "Mets le sel sur la table",
+          "Mets le piment sur la table",
+          "Mets les assiettes dans le feu",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "Plates on the table.",
+        "explainFr": "Les assiettes sur la table.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ning laasã taablã zugu.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "mo-k6a1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stir\" in Mooré?",
+        "questionFr": "Comment dit-on « Remuer » en mooré ?",
+        "correctAnswer": "Lenge",
+        "options": [
+          "Lenge",
+          "Taablã zugu",
+          "Bugum",
+          "Rʋko"
+        ],
+        "explain": "\"Lenge\" = Stir.",
+        "explainFr": "« Lenge » = Remuer."
+      },
+      {
+        "id": "mo-k6a1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"On the table\" in Mooré?",
+        "questionFr": "Comment dit-on « Sur la table » en mooré ?",
+        "correctAnswer": "Taablã zugu",
+        "options": [
+          "Dʋge",
+          "Zẽedo",
+          "Lenge",
+          "Taablã zugu"
+        ],
+        "explain": "\"Taablã zugu\" = On the table.",
+        "explainFr": "« Taablã zugu » = Sur la table."
+      },
+      {
+        "id": "mo-k6a1-q18",
+        "type": "multiple-choice",
+        "question": "Rasmata asks: \"Tõnd yaa a tãabo. Wa ne laas a tãabo.\" Give the right number.",
+        "questionFr": "Rasmata demande : « Tõnd yaa a tãabo. Wa ne laas a tãabo. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three people, three plates (\"laas a tãabo\").",
+        "explainFr": "Trois personnes, trois assiettes (« laas a tãabo »).",
+        "act": {
+          "scene": "kitchen",
+          "line": "Tõnd yaa a tãabo. Wa ne laas a tãabo.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "mo-k6a1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sauce\" in Mooré?",
+        "questionFr": "Comment dit-on « Sauce » en mooré ?",
+        "correctAnswer": "Zẽedo",
+        "options": [
+          "Rʋko",
+          "Dʋge",
+          "Lenge",
+          "Zẽedo"
+        ],
+        "explain": "\"Zẽedo\" = the sauce eaten with sagbo: baobab leaf, okra, groundnut.",
+        "explainFr": "« Zẽedo » = la sauce qu'on mange avec le sagbo : feuilles de baobab, gombo, arachide."
+      },
+      {
+        "id": "mo-k6a1-q20",
+        "type": "type-answer",
+        "question": "Type \"Cook\" in Mooré",
+        "questionFr": "Écris « Cuisiner » en mooré",
+        "correctAnswer": "Dʋge",
+        "explain": "\"Dʋge\" = cook, boil: the dictionary has \"n na n dʋg zẽedo\" = to cook a sauce.",
+        "explainFr": "« Dʋge » = cuire, bouillir : le dictionnaire a « n na n dʋg zẽedo » = pour préparer une sauce."
+      }
+    ]
+  },
+  {
+    "id": "mo-k6a-2",
+    "stageId": "moore-stage-6",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Kom n tar-m: hungry, thirsty, full",
+    "titleFr": "Kom n tar-m : faim, soif, rassasié",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k6a2-q1",
+        "type": "multiple-choice",
+        "question": "Noaga holds his belly: \"Kom n tar-m!\" What does he need?",
+        "questionFr": "Noaga se tient le ventre : « Kom n tar-m ! » De quoi a-t-il besoin ?",
+        "correctAnswer": "Food",
+        "options": [
+          "Food",
+          "Water",
+          "Sleep",
+          "Money"
+        ],
+        "correctAnswerFr": "De la nourriture",
+        "optionsFr": [
+          "De la nourriture",
+          "De l'eau",
+          "Dormir",
+          "De l'argent"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Kom n tar-m!"
+        }
+      },
+      {
+        "id": "mo-k6a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ko-yũud n tar-m\" mean?",
+        "questionFr": "Que veut dire « Ko-yũud n tar-m » ?",
+        "correctAnswer": "I am thirsty",
+        "options": [
+          "I am thirsty",
+          "Drink",
+          "Hunger",
+          "Eat"
+        ],
+        "correctAnswerFr": "J'ai soif",
+        "optionsFr": [
+          "J'ai soif",
+          "Boire",
+          "Faim",
+          "Manger"
+        ],
+        "explain": "\"Ko-yũudu\" = thirst (stage 2): thirst has me, like \"Kom n tar-m\".",
+        "explainFr": "« Ko-yũudu » = la soif (étape 2) : la soif me tient, comme « Kom n tar-m »."
+      },
+      {
+        "id": "mo-k6a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"M rɩɩme n tɩge\" mean?",
+        "questionFr": "Que veut dire « M rɩɩme n tɩge » ?",
+        "correctAnswer": "I ate and I am full",
+        "options": [
+          "Hunger",
+          "Be full",
+          "I ate and I am full",
+          "Eat"
+        ],
+        "correctAnswerFr": "J'ai mangé, je suis rassasié",
+        "optionsFr": [
+          "Faim",
+          "Être rassasié",
+          "J'ai mangé, je suis rassasié",
+          "Manger"
+        ],
+        "explain": "The dictionary: \"A rɩɩme n tɩge\" = he ate and is full.",
+        "explainFr": "Le dictionnaire : « A rɩɩme n tɩge » = il a mangé et il est rassasié."
+      },
+      {
+        "id": "mo-k6a2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Tɩge\" mean?",
+        "questionFr": "Que veut dire « Tɩge » ?",
+        "correctAnswer": "Be full",
+        "options": [
+          "I am thirsty",
+          "Drink",
+          "Be full",
+          "Eat"
+        ],
+        "correctAnswerFr": "Être rassasié",
+        "optionsFr": [
+          "J'ai soif",
+          "Boire",
+          "Être rassasié",
+          "Manger"
+        ],
+        "explain": "\"Tɩge\" = Be full.",
+        "explainFr": "« Tɩge » = Être rassasié."
+      },
+      {
+        "id": "mo-k6a2-q5",
+        "type": "multiple-choice",
+        "question": "Do what Noaga asks: \"Ko-yũud n tar-m. Wa ne koom.\"",
+        "questionFr": "Fais ce que demande Noaga : « Ko-yũud n tar-m. Wa ne koom. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "\"Ko-yũud n tar-m\" = I am thirsty.",
+        "explainFr": "« Ko-yũud n tar-m » = j'ai soif.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ko-yũud n tar-m. Wa ne koom.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "mo-k6a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kom\" mean?",
+        "questionFr": "Que veut dire « Kom » ?",
+        "correctAnswer": "Hunger",
+        "options": [
+          "Drink",
+          "Be full",
+          "Hunger",
+          "Eat"
+        ],
+        "correctAnswerFr": "Faim",
+        "optionsFr": [
+          "Boire",
+          "Être rassasié",
+          "Faim",
+          "Manger"
+        ],
+        "explain": "\"Kom\" = Hunger.",
+        "explainFr": "« Kom » = Faim."
+      },
+      {
+        "id": "mo-k6a2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Rɩ\" mean?",
+        "questionFr": "Que veut dire « Rɩ » ?",
+        "correctAnswer": "Eat",
+        "options": [
+          "Drink",
+          "Eat",
+          "Hunger",
+          "I ate and I am full"
+        ],
+        "correctAnswerFr": "Manger",
+        "optionsFr": [
+          "Boire",
+          "Manger",
+          "Faim",
+          "J'ai mangé, je suis rassasié"
+        ],
+        "explain": "\"Rɩ\" = Eat.",
+        "explainFr": "« Rɩ » = Manger."
+      },
+      {
+        "id": "mo-k6a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Yũ\" mean?",
+        "questionFr": "Que veut dire « Yũ » ?",
+        "correctAnswer": "Drink",
+        "options": [
+          "Be full",
+          "Hunger",
+          "Eat",
+          "Drink"
+        ],
+        "correctAnswerFr": "Boire",
+        "optionsFr": [
+          "Être rassasié",
+          "Faim",
+          "Manger",
+          "Boire"
+        ],
+        "explain": "\"Yũ\" = Drink.",
+        "explainFr": "« Yũ » = Boire."
+      },
+      {
+        "id": "mo-k6a2-q9",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Fo tɩgame? Wilg-m f pʋga.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Fo tɩgame? Wilg-m f pʋga. »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "\"Fo tɩgame?\" = are you full? Show your belly.",
+        "explainFr": "« Fo tɩgame ? » = tu es rassasié ? Montre ton ventre.",
+        "act": {
+          "scene": "body",
+          "line": "Fo tɩgame? Wilg-m f pʋga.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k6a2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eat\" in Mooré?",
+        "questionFr": "Comment dit-on « Manger » en mooré ?",
+        "correctAnswer": "Rɩ",
+        "options": [
+          "M rɩɩme n tɩge",
+          "Ko-yũud n tar-m",
+          "Kom",
+          "Rɩ"
+        ],
+        "explain": "\"Rɩ\" = Eat.",
+        "explainFr": "« Rɩ » = Manger."
+      },
+      {
+        "id": "mo-k6a2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Drink\" in Mooré?",
+        "questionFr": "Comment dit-on « Boire » en mooré ?",
+        "correctAnswer": "Yũ",
+        "options": [
+          "Rɩ",
+          "Yũ",
+          "M rɩɩme n tɩge",
+          "Ko-yũud n tar-m"
+        ],
+        "explain": "\"Yũ\" = Drink.",
+        "explainFr": "« Yũ » = Boire."
+      },
+      {
+        "id": "mo-k6a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am thirsty\" in Mooré?",
+        "questionFr": "Comment dit-on « J'ai soif » en mooré ?",
+        "correctAnswer": "Ko-yũud n tar-m",
+        "options": [
+          "Ko-yũud n tar-m",
+          "M rɩɩme n tɩge",
+          "Rɩ",
+          "Tɩge"
+        ],
+        "explain": "\"Ko-yũudu\" = thirst (stage 2): thirst has me, like \"Kom n tar-m\".",
+        "explainFr": "« Ko-yũudu » = la soif (étape 2) : la soif me tient, comme « Kom n tar-m »."
+      },
+      {
+        "id": "mo-k6a2-q13",
+        "type": "multiple-choice",
+        "question": "Ma offers more sagbo. You are full. What do you say?",
+        "questionFr": "Ma propose encore du sagbo. Tu es rassasié. Que dis-tu ?",
+        "correctAnswer": "Ayo, m rɩɩme n tɩge, barka",
+        "options": [
+          "Ayo, m rɩɩme n tɩge, barka",
+          "N-ye, kom n tar-m",
+          "Ko-yũud n tar-m",
+          "M tadgame"
+        ]
+      },
+      {
+        "id": "mo-k6a2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Be full\" in Mooré?",
+        "questionFr": "Comment dit-on « Être rassasié » en mooré ?",
+        "correctAnswer": "Tɩge",
+        "options": [
+          "Yũ",
+          "M rɩɩme n tɩge",
+          "Tɩge",
+          "Ko-yũud n tar-m"
+        ],
+        "explain": "\"Tɩge\" = Be full.",
+        "explainFr": "« Tɩge » = Être rassasié."
+      },
+      {
+        "id": "mo-k6a2-q15",
+        "type": "type-answer",
+        "question": "Type \"Hunger\" in Mooré",
+        "questionFr": "Écris « Faim » en mooré",
+        "correctAnswer": "Kom",
+        "explain": "\"Kom\" = Hunger.",
+        "explainFr": "« Kom » = Faim."
+      },
+      {
+        "id": "mo-k6a2-q16",
+        "type": "type-answer",
+        "question": "Type \"Be full\" in Mooré",
+        "questionFr": "Écris « Être rassasié » en mooré",
+        "correctAnswer": "Tɩge",
+        "explain": "\"Tɩge\" = Be full.",
+        "explainFr": "« Tɩge » = Être rassasié."
+      },
+      {
+        "id": "mo-k6a2-q17",
+        "type": "type-answer",
+        "question": "Say you are hungry.",
+        "questionFr": "Dis que tu as faim.",
+        "correctAnswer": "Kom n tar-m"
+      },
+      {
+        "id": "mo-k6a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hunger\" in Mooré?",
+        "questionFr": "Comment dit-on « Faim » en mooré ?",
+        "correctAnswer": "Kom",
+        "options": [
+          "M rɩɩme n tɩge",
+          "Rɩ",
+          "Yũ",
+          "Kom"
+        ],
+        "explain": "\"Kom\" = Hunger.",
+        "explainFr": "« Kom » = Faim."
+      },
+      {
+        "id": "mo-k6a2-q19",
+        "type": "type-answer",
+        "question": "Type \"I am thirsty\" in Mooré",
+        "questionFr": "Écris « J'ai soif » en mooré",
+        "correctAnswer": "Ko-yũud n tar-m",
+        "explain": "\"Ko-yũudu\" = thirst (stage 2): thirst has me, like \"Kom n tar-m\".",
+        "explainFr": "« Ko-yũudu » = la soif (étape 2) : la soif me tient, comme « Kom n tar-m »."
+      },
+      {
+        "id": "mo-k6a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"I ate and I am full\" in Mooré?",
+        "questionFr": "Comment dit-on « J'ai mangé, je suis rassasié » en mooré ?",
+        "correctAnswer": "M rɩɩme n tɩge",
+        "options": [
+          "Kom",
+          "Rɩ",
+          "M rɩɩme n tɩge",
+          "Tɩge"
+        ],
+        "explain": "The dictionary: \"A rɩɩme n tɩge\" = he ate and is full.",
+        "explainFr": "Le dictionnaire : « A rɩɩme n tɩge » = il a mangé et il est rassasié."
+      }
+    ]
+  },
+  {
+    "id": "mo-k6a-3",
+    "stageId": "moore-stage-6",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Sagbo, zom koom, samsa: Burkina food",
+    "titleFr": "Sagbo, zom koom, samsa : la cuisine du Burkina",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k6a3-q1",
+        "type": "multiple-choice",
+        "question": "Ma stirs millet flour into boiling water until it is a firm paste, eaten with sauce every day. Which dish is it?",
+        "questionFr": "Ma remue la farine de mil dans l'eau bouillante jusqu'à une pâte ferme, mangée chaque jour avec la sauce. Quel plat ?",
+        "correctAnswer": "Sagbo",
+        "options": [
+          "Sagbo",
+          "Samsa",
+          "Zom koom",
+          "Alkam"
+        ],
+        "explain": "\"Sagbo\" with zẽedo: the everyday meal of the Moaaga family.",
+        "explainFr": "« Sagbo » avec le zẽedo : le repas de tous les jours de la famille moaaga."
+      },
+      {
+        "id": "mo-k6a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Sagbo\" mean?",
+        "questionFr": "Que veut dire « Sagbo » ?",
+        "correctAnswer": "To, millet paste",
+        "options": [
+          "To, millet paste",
+          "Beans",
+          "White rice",
+          "Groundnuts"
+        ],
+        "correctAnswerFr": "Tô, pâte de mil",
+        "optionsFr": [
+          "Tô, pâte de mil",
+          "Haricots",
+          "Riz blanc",
+          "Arachides"
+        ],
+        "explain": "\"Sagbo\" = tô: a firm paste of millet or maize flour, eaten every day with a sauce.",
+        "explainFr": "« Sagbo » = le tô : une pâte ferme de farine de mil ou de maïs, mangée chaque jour avec une sauce."
+      },
+      {
+        "id": "mo-k6a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Zom koom\" mean?",
+        "questionFr": "Que veut dire « Zom koom » ?",
+        "correctAnswer": "Flour water drink",
+        "options": [
+          "Flour water drink",
+          "Groundnuts",
+          "To, millet paste",
+          "Beans"
+        ],
+        "correctAnswerFr": "Eau farinée",
+        "optionsFr": [
+          "Eau farinée",
+          "Arachides",
+          "Tô, pâte de mil",
+          "Haricots"
+        ],
+        "explain": "\"Zom koom\" = water with millet flour: the dictionary calls it the traditional welcome drink.",
+        "explainFr": "« Zom koom » = de l'eau avec de la farine de mil : le dictionnaire l'appelle la boisson de bienvenue."
+      },
+      {
+        "id": "mo-k6a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Samsa\" mean?",
+        "questionFr": "Que veut dire « Samsa » ?",
+        "correctAnswer": "Bean fritters",
+        "options": [
+          "To, millet paste",
+          "Flour water drink",
+          "Bean fritters",
+          "White rice"
+        ],
+        "correctAnswerFr": "Beignets de haricot",
+        "optionsFr": [
+          "Tô, pâte de mil",
+          "Eau farinée",
+          "Beignets de haricot",
+          "Riz blanc"
+        ],
+        "explain": "\"Samsa\" = small fried bean fritters sold hot by the road in the morning.",
+        "explainFr": "« Samsa » = petits beignets de haricot frits, vendus chauds au bord de la route le matin."
+      },
+      {
+        "id": "mo-k6a3-q5",
+        "type": "multiple-choice",
+        "question": "A guest arrives. You offer the welcome drink of water and flour. Which one?",
+        "questionFr": "Un invité arrive. Tu offres la boisson de bienvenue, de l'eau et de la farine. Laquelle ?",
+        "correctAnswer": "Zom koom",
+        "options": [
+          "Zom koom",
+          "Sagbo",
+          "Samsa",
+          "Bɛnga"
+        ]
+      },
+      {
+        "id": "mo-k6a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Bɛnga\" mean?",
+        "questionFr": "Que veut dire « Bɛnga » ?",
+        "correctAnswer": "Beans",
+        "options": [
+          "Groundnuts",
+          "Beans",
+          "White rice",
+          "Bean fritters"
+        ],
+        "correctAnswerFr": "Haricots",
+        "optionsFr": [
+          "Arachides",
+          "Haricots",
+          "Riz blanc",
+          "Beignets de haricot"
+        ],
+        "explain": "\"Bɛnga\" = Beans.",
+        "explainFr": "« Bɛnga » = Haricots."
+      },
+      {
+        "id": "mo-k6a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Nanguri\" mean?",
+        "questionFr": "Que veut dire « Nanguri » ?",
+        "correctAnswer": "Groundnuts",
+        "options": [
+          "White rice",
+          "Groundnuts",
+          "Bean fritters",
+          "To, millet paste"
+        ],
+        "correctAnswerFr": "Arachides",
+        "optionsFr": [
+          "Riz blanc",
+          "Arachides",
+          "Beignets de haricot",
+          "Tô, pâte de mil"
+        ],
+        "explain": "\"Nanguri\" = Groundnuts.",
+        "explainFr": "« Nanguri » = Arachides."
+      },
+      {
+        "id": "mo-k6a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Alkam\" mean?",
+        "questionFr": "Que veut dire « Alkam » ?",
+        "correctAnswer": "White rice",
+        "options": [
+          "White rice",
+          "To, millet paste",
+          "Flour water drink",
+          "Bean fritters"
+        ],
+        "correctAnswerFr": "Riz blanc",
+        "optionsFr": [
+          "Riz blanc",
+          "Tô, pâte de mil",
+          "Eau farinée",
+          "Beignets de haricot"
+        ],
+        "explain": "\"Alkam\" = White rice.",
+        "explainFr": "« Alkam » = Riz blanc."
+      },
+      {
+        "id": "mo-k6a3-q9",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Rɩɩbã bɩɩme. Wa ne.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Rɩɩbã bɩɩme. Wa ne. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "The food is cooked: bring it.",
+        "explainFr": "Le repas est cuit : apporte-le.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Rɩɩbã bɩɩme. Wa ne.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k6a3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"To, millet paste\" in Mooré?",
+        "questionFr": "Comment dit-on « Tô, pâte de mil » en mooré ?",
+        "correctAnswer": "Sagbo",
+        "options": [
+          "Sagbo",
+          "Samsa",
+          "Zom koom",
+          "Bɛnga"
+        ],
+        "explain": "\"Sagbo\" = tô: a firm paste of millet or maize flour, eaten every day with a sauce.",
+        "explainFr": "« Sagbo » = le tô : une pâte ferme de farine de mil ou de maïs, mangée chaque jour avec une sauce."
+      },
+      {
+        "id": "mo-k6a3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bean fritters\" in Mooré?",
+        "questionFr": "Comment dit-on « Beignets de haricot » en mooré ?",
+        "correctAnswer": "Samsa",
+        "options": [
+          "Nanguri",
+          "Zom koom",
+          "Samsa",
+          "Bɛnga"
+        ],
+        "explain": "\"Samsa\" = small fried bean fritters sold hot by the road in the morning.",
+        "explainFr": "« Samsa » = petits beignets de haricot frits, vendus chauds au bord de la route le matin."
+      },
+      {
+        "id": "mo-k6a3-q12",
+        "type": "type-answer",
+        "question": "Type \"Bean fritters\" in Mooré",
+        "questionFr": "Écris « Beignets de haricot » en mooré",
+        "correctAnswer": "Samsa",
+        "explain": "\"Samsa\" = small fried bean fritters sold hot by the road in the morning.",
+        "explainFr": "« Samsa » = petits beignets de haricot frits, vendus chauds au bord de la route le matin."
+      },
+      {
+        "id": "mo-k6a3-q13",
+        "type": "multiple-choice",
+        "question": "Small fried bean fritters, sold hot in the morning. What are they?",
+        "questionFr": "De petits beignets de haricot frits, vendus chauds le matin. Qu'est-ce que c'est ?",
+        "correctAnswer": "Samsa",
+        "options": [
+          "Samsa",
+          "Sagbo",
+          "Alkam",
+          "Zom koom"
+        ]
+      },
+      {
+        "id": "mo-k6a3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"White rice\" in Mooré?",
+        "questionFr": "Comment dit-on « Riz blanc » en mooré ?",
+        "correctAnswer": "Alkam",
+        "options": [
+          "Bɛnga",
+          "Sagbo",
+          "Alkam",
+          "Zom koom"
+        ],
+        "explain": "\"Alkam\" = White rice.",
+        "explainFr": "« Alkam » = Riz blanc."
+      },
+      {
+        "id": "mo-k6a3-q15",
+        "type": "type-answer",
+        "question": "Type \"Flour water drink\" in Mooré",
+        "questionFr": "Écris « Eau farinée » en mooré",
+        "correctAnswer": "Zom koom",
+        "explain": "\"Zom koom\" = water with millet flour: the dictionary calls it the traditional welcome drink.",
+        "explainFr": "« Zom koom » = de l'eau avec de la farine de mil : le dictionnaire l'appelle la boisson de bienvenue."
+      },
+      {
+        "id": "mo-k6a3-q16",
+        "type": "type-answer",
+        "question": "Type \"To, millet paste\" in Mooré",
+        "questionFr": "Écris « Tô, pâte de mil » en mooré",
+        "correctAnswer": "Sagbo",
+        "explain": "\"Sagbo\" = tô: a firm paste of millet or maize flour, eaten every day with a sauce.",
+        "explainFr": "« Sagbo » = le tô : une pâte ferme de farine de mil ou de maïs, mangée chaque jour avec une sauce."
+      },
+      {
+        "id": "mo-k6a3-q17",
+        "type": "multiple-choice",
+        "question": "\"Nanguri\" are …?",
+        "questionFr": "« Nanguri », ce sont … ?",
+        "correctAnswer": "Groundnuts",
+        "options": [
+          "Groundnuts",
+          "Beans",
+          "Fish",
+          "Pepper"
+        ],
+        "correctAnswerFr": "Des arachides",
+        "optionsFr": [
+          "Des arachides",
+          "Des haricots",
+          "Du poisson",
+          "Du piment"
+        ]
+      },
+      {
+        "id": "mo-k6a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Groundnuts\" in Mooré?",
+        "questionFr": "Comment dit-on « Arachides » en mooré ?",
+        "correctAnswer": "Nanguri",
+        "options": [
+          "Samsa",
+          "Bɛnga",
+          "Zom koom",
+          "Nanguri"
+        ],
+        "explain": "\"Nanguri\" = Groundnuts.",
+        "explainFr": "« Nanguri » = Arachides."
+      },
+      {
+        "id": "mo-k6a3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Flour water drink\" in Mooré?",
+        "questionFr": "Comment dit-on « Eau farinée » en mooré ?",
+        "correctAnswer": "Zom koom",
+        "options": [
+          "Samsa",
+          "Nanguri",
+          "Alkam",
+          "Zom koom"
+        ],
+        "explain": "\"Zom koom\" = water with millet flour: the dictionary calls it the traditional welcome drink.",
+        "explainFr": "« Zom koom » = de l'eau avec de la farine de mil : le dictionnaire l'appelle la boisson de bienvenue."
+      },
+      {
+        "id": "mo-k6a3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Beans\" in Mooré?",
+        "questionFr": "Comment dit-on « Haricots » en mooré ?",
+        "correctAnswer": "Bɛnga",
+        "options": [
+          "Bɛnga",
+          "Zom koom",
+          "Sagbo",
+          "Samsa"
+        ],
+        "explain": "\"Bɛnga\" = Beans.",
+        "explainFr": "« Bɛnga » = Haricots."
+      }
+    ]
+  },
+  {
+    "id": "mo-k6a-4",
+    "stageId": "moore-stage-6",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "No-soaka to zaab rɩɩbo: meals",
+    "titleFr": "Du no-soaka au zaab rɩɩbo : les repas",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k6a4-q1",
+        "type": "multiple-choice",
+        "question": "Early morning, Rasmata eats samsa before school. Which meal is it?",
+        "questionFr": "Tôt le matin, Rasmata mange des samsa avant l'école. Quel repas ?",
+        "correctAnswer": "No-soaka",
+        "options": [
+          "No-soaka",
+          "Wĩndg rɩɩbo",
+          "Zaab rɩɩbo",
+          "Barka"
+        ]
+      },
+      {
+        "id": "mo-k6a4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"No-soaka\" mean?",
+        "questionFr": "Que veut dire « No-soaka » ?",
+        "correctAnswer": "Breakfast",
+        "options": [
+          "Breakfast",
+          "Let's eat",
+          "Food",
+          "Dinner"
+        ],
+        "correctAnswerFr": "Petit-déjeuner",
+        "optionsFr": [
+          "Petit-déjeuner",
+          "Mangeons",
+          "Nourriture",
+          "Dîner"
+        ],
+        "explain": "\"No-soaka\" = Breakfast.",
+        "explainFr": "« No-soaka » = Petit-déjeuner."
+      },
+      {
+        "id": "mo-k6a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Wĩndg rɩɩbo\" mean?",
+        "questionFr": "Que veut dire « Wĩndg rɩɩbo » ?",
+        "correctAnswer": "Lunch",
+        "options": [
+          "Let's eat",
+          "Breakfast",
+          "Lunch",
+          "Food"
+        ],
+        "correctAnswerFr": "Déjeuner",
+        "optionsFr": [
+          "Mangeons",
+          "Petit-déjeuner",
+          "Déjeuner",
+          "Nourriture"
+        ],
+        "explain": "\"Wĩndg rɩɩbo\" = the midday meal (\"wĩndga\" = midday, \"rɩɩbo\" = food).",
+        "explainFr": "« Wĩndg rɩɩbo » = le repas de midi (« wĩndga » = midi, « rɩɩbo » = nourriture)."
+      },
+      {
+        "id": "mo-k6a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Zaab rɩɩbo\" mean?",
+        "questionFr": "Que veut dire « Zaab rɩɩbo » ?",
+        "correctAnswer": "Dinner",
+        "options": [
+          "Lunch",
+          "Food",
+          "Eat breakfast",
+          "Dinner"
+        ],
+        "correctAnswerFr": "Dîner",
+        "optionsFr": [
+          "Déjeuner",
+          "Nourriture",
+          "Prendre le petit-déjeuner",
+          "Dîner"
+        ],
+        "explain": "\"Zaabre\" = evening: the evening meal, often sagbo again.",
+        "explainFr": "« Zaabre » = soir : le repas du soir, souvent encore du sagbo."
+      },
+      {
+        "id": "mo-k6a4-q5",
+        "type": "multiple-choice",
+        "question": "Rasmata asks: \"Wĩndg rɩɩbã bɩɩme! Tõnd yaa a nu.\" Give the right number.",
+        "questionFr": "Rasmata demande : « Wĩndg rɩɩbã bɩɩme! Tõnd yaa a nu. » Donne le bon nombre.",
+        "correctAnswer": "5",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "explain": "Lunch is ready! Five plates.",
+        "explainFr": "Le déjeuner est prêt ! Cinq assiettes.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Wĩndg rɩɩbã bɩɩme! Tõnd yaa a nu.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "mo-k6a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Rɩɩbo\" mean?",
+        "questionFr": "Que veut dire « Rɩɩbo » ?",
+        "correctAnswer": "Food",
+        "options": [
+          "Eat breakfast",
+          "Dinner",
+          "Breakfast",
+          "Food"
+        ],
+        "correctAnswerFr": "Nourriture",
+        "optionsFr": [
+          "Prendre le petit-déjeuner",
+          "Dîner",
+          "Petit-déjeuner",
+          "Nourriture"
+        ],
+        "explain": "\"Rɩɩbo\" = Food.",
+        "explainFr": "« Rɩɩbo » = Nourriture."
+      },
+      {
+        "id": "mo-k6a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Wa tɩ d rɩ\" mean?",
+        "questionFr": "Que veut dire « Wa tɩ d rɩ » ?",
+        "correctAnswer": "Let's eat",
+        "options": [
+          "Let's eat",
+          "Lunch",
+          "Eat breakfast",
+          "Breakfast"
+        ],
+        "correctAnswerFr": "Mangeons",
+        "optionsFr": [
+          "Mangeons",
+          "Déjeuner",
+          "Prendre le petit-déjeuner",
+          "Petit-déjeuner"
+        ],
+        "explain": "\"Wa tɩ d rɩ\" = Let's eat.",
+        "explainFr": "« Wa tɩ d rɩ » = Mangeons."
+      },
+      {
+        "id": "mo-k6a4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Soke noore\" mean?",
+        "questionFr": "Que veut dire « Soke noore » ?",
+        "correctAnswer": "Eat breakfast",
+        "options": [
+          "Dinner",
+          "Lunch",
+          "Breakfast",
+          "Eat breakfast"
+        ],
+        "correctAnswerFr": "Prendre le petit-déjeuner",
+        "optionsFr": [
+          "Dîner",
+          "Déjeuner",
+          "Petit-déjeuner",
+          "Prendre le petit-déjeuner"
+        ],
+        "explain": "The dictionary: \"M sokda m noore\" = I am eating my breakfast.",
+        "explainFr": "Le dictionnaire : « M sokda m noore » = je prends mon petit-déjeuner."
+      },
+      {
+        "id": "mo-k6a4-q9",
+        "type": "multiple-choice",
+        "question": "Someone walks past while you eat. Burkina custom: what do you say?",
+        "questionFr": "Quelqu'un passe pendant que tu manges. La coutume au Burkina : que dis-tu ?",
+        "correctAnswer": "Wa tɩ d rɩ",
+        "options": [
+          "Wa tɩ d rɩ",
+          "Kẽng yiri",
+          "M rɩɩme n tɩge",
+          "Kẽng ne laafɩ"
+        ],
+        "explain": "You invite a passer-by to share the food; a guest is always welcome at the bowl.",
+        "explainFr": "On invite un passant à partager le repas ; un invité est toujours le bienvenu au plat."
+      },
+      {
+        "id": "mo-k6a4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lunch\" in Mooré?",
+        "questionFr": "Comment dit-on « Déjeuner » en mooré ?",
+        "correctAnswer": "Wĩndg rɩɩbo",
+        "options": [
+          "No-soaka",
+          "Wa tɩ d rɩ",
+          "Wĩndg rɩɩbo",
+          "Zaab rɩɩbo"
+        ],
+        "explain": "\"Wĩndg rɩɩbo\" = the midday meal (\"wĩndga\" = midday, \"rɩɩbo\" = food).",
+        "explainFr": "« Wĩndg rɩɩbo » = le repas de midi (« wĩndga » = midi, « rɩɩbo » = nourriture)."
+      },
+      {
+        "id": "mo-k6a4-q11",
+        "type": "type-answer",
+        "question": "Type \"Breakfast\" in Mooré",
+        "questionFr": "Écris « Petit-déjeuner » en mooré",
+        "correctAnswer": "No-soaka",
+        "explain": "\"No-soaka\" = Breakfast.",
+        "explainFr": "« No-soaka » = Petit-déjeuner."
+      },
+      {
+        "id": "mo-k6a4-q12",
+        "type": "type-answer",
+        "question": "Type \"Dinner\" in Mooré",
+        "questionFr": "Écris « Dîner » en mooré",
+        "correctAnswer": "Zaab rɩɩbo",
+        "explain": "\"Zaabre\" = evening: the evening meal, often sagbo again.",
+        "explainFr": "« Zaabre » = soir : le repas du soir, souvent encore du sagbo."
+      },
+      {
+        "id": "mo-k6a4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Zaab rɩɩbã bɩɩme. Wa n rɩ!\"",
+        "questionFr": "Fais ce que demande Rasmata : « Zaab rɩɩbã bɩɩme. Wa n rɩ! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Dinner is ready: take it and sit.",
+        "explainFr": "Le dîner est prêt : prends-le et assieds-toi.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Zaab rɩɩbã bɩɩme. Wa n rɩ!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k6a4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Let's eat\" in Mooré?",
+        "questionFr": "Comment dit-on « Mangeons » en mooré ?",
+        "correctAnswer": "Wa tɩ d rɩ",
+        "options": [
+          "No-soaka",
+          "Zaab rɩɩbo",
+          "Wa tɩ d rɩ",
+          "Rɩɩbo"
+        ],
+        "explain": "\"Wa tɩ d rɩ\" = Let's eat.",
+        "explainFr": "« Wa tɩ d rɩ » = Mangeons."
+      },
+      {
+        "id": "mo-k6a4-q15",
+        "type": "type-answer",
+        "question": "Type \"Lunch\" in Mooré",
+        "questionFr": "Écris « Déjeuner » en mooré",
+        "correctAnswer": "Wĩndg rɩɩbo",
+        "explain": "\"Wĩndg rɩɩbo\" = the midday meal (\"wĩndga\" = midday, \"rɩɩbo\" = food).",
+        "explainFr": "« Wĩndg rɩɩbo » = le repas de midi (« wĩndga » = midi, « rɩɩbo » = nourriture)."
+      },
+      {
+        "id": "mo-k6a4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Breakfast\" in Mooré?",
+        "questionFr": "Comment dit-on « Petit-déjeuner » en mooré ?",
+        "correctAnswer": "No-soaka",
+        "options": [
+          "Soke noore",
+          "No-soaka",
+          "Wa tɩ d rɩ",
+          "Wĩndg rɩɩbo"
+        ],
+        "explain": "\"No-soaka\" = Breakfast.",
+        "explainFr": "« No-soaka » = Petit-déjeuner."
+      },
+      {
+        "id": "mo-k6a4-q17",
+        "type": "type-answer",
+        "question": "Say \"let's eat\".",
+        "questionFr": "Dis « mangeons ».",
+        "correctAnswer": "Wa tɩ d rɩ"
+      },
+      {
+        "id": "mo-k6a4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dinner\" in Mooré?",
+        "questionFr": "Comment dit-on « Dîner » en mooré ?",
+        "correctAnswer": "Zaab rɩɩbo",
+        "options": [
+          "No-soaka",
+          "Soke noore",
+          "Rɩɩbo",
+          "Zaab rɩɩbo"
+        ],
+        "explain": "\"Zaabre\" = evening: the evening meal, often sagbo again.",
+        "explainFr": "« Zaabre » = soir : le repas du soir, souvent encore du sagbo."
+      },
+      {
+        "id": "mo-k6a4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Food\" in Mooré?",
+        "questionFr": "Comment dit-on « Nourriture » en mooré ?",
+        "correctAnswer": "Rɩɩbo",
+        "options": [
+          "Wa tɩ d rɩ",
+          "Rɩɩbo",
+          "No-soaka",
+          "Wĩndg rɩɩbo"
+        ],
+        "explain": "\"Rɩɩbo\" = Food.",
+        "explainFr": "« Rɩɩbo » = Nourriture."
+      },
+      {
+        "id": "mo-k6a4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eat breakfast\" in Mooré?",
+        "questionFr": "Comment dit-on « Prendre le petit-déjeuner » en mooré ?",
+        "correctAnswer": "Soke noore",
+        "options": [
+          "No-soaka",
+          "Soke noore",
+          "Wa tɩ d rɩ",
+          "Rɩɩbo"
+        ],
+        "explain": "The dictionary: \"M sokda m noore\" = I am eating my breakfast.",
+        "explainFr": "Le dictionnaire : « M sokda m noore » = je prends mon petit-déjeuner."
+      }
+    ]
+  },
+  {
+    "id": "mo-k6a-5",
+    "stageId": "moore-stage-6",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the kitchen chest",
+    "titleFr": "Révision : le coffre de la cuisine",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k6a5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"White rice\" in Mooré?",
+        "questionFr": "Comment dit-on « Riz blanc » en mooré ?",
+        "correctAnswer": "Alkam",
+        "options": [
+          "Bɛnga",
+          "Sagbo",
+          "Alkam",
+          "Zom koom"
+        ],
+        "explain": "\"Alkam\" = White rice.",
+        "explainFr": "« Alkam » = Riz blanc."
+      },
+      {
+        "id": "mo-k6a5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Breakfast\" in Mooré?",
+        "questionFr": "Comment dit-on « Petit-déjeuner » en mooré ?",
+        "correctAnswer": "No-soaka",
+        "options": [
+          "Soke noore",
+          "No-soaka",
+          "Wa tɩ d rɩ",
+          "Wĩndg rɩɩbo"
+        ],
+        "explain": "\"No-soaka\" = Breakfast.",
+        "explainFr": "« No-soaka » = Petit-déjeuner."
+      },
+      {
+        "id": "mo-k6a5-q3",
+        "type": "multiple-choice",
+        "question": "Do what Noaga asks: \"Ko-yũud n tar-m. Wa ne koom.\"",
+        "questionFr": "Fais ce que demande Noaga : « Ko-yũud n tar-m. Wa ne koom. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "\"Ko-yũud n tar-m\" = I am thirsty.",
+        "explainFr": "« Ko-yũud n tar-m » = j'ai soif.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ko-yũud n tar-m. Wa ne koom.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "mo-k6a5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Rʋko\" mean?",
+        "questionFr": "Que veut dire « Rʋko » ?",
+        "correctAnswer": "Cooking pot",
+        "options": [
+          "Fire, light",
+          "Stir",
+          "Sauce",
+          "Cooking pot"
+        ],
+        "correctAnswerFr": "Marmite",
+        "optionsFr": [
+          "Feu, lumière",
+          "Remuer",
+          "Sauce",
+          "Marmite"
+        ],
+        "explain": "The dictionary: \"Pibl rʋkã\" = cover the cooking pot.",
+        "explainFr": "Le dictionnaire : « Pibl rʋkã » = couvre la marmite."
+      },
+      {
+        "id": "mo-k6a5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Wa tɩ d rɩ\" mean?",
+        "questionFr": "Que veut dire « Wa tɩ d rɩ » ?",
+        "correctAnswer": "Let's eat",
+        "options": [
+          "Let's eat",
+          "Lunch",
+          "Eat breakfast",
+          "Breakfast"
+        ],
+        "correctAnswerFr": "Mangeons",
+        "optionsFr": [
+          "Mangeons",
+          "Déjeuner",
+          "Prendre le petit-déjeuner",
+          "Petit-déjeuner"
+        ],
+        "explain": "\"Wa tɩ d rɩ\" = Let's eat.",
+        "explainFr": "« Wa tɩ d rɩ » = Mangeons."
+      },
+      {
+        "id": "mo-k6a5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stir\" in Mooré?",
+        "questionFr": "Comment dit-on « Remuer » en mooré ?",
+        "correctAnswer": "Lenge",
+        "options": [
+          "Lenge",
+          "Taablã zugu",
+          "Bugum",
+          "Rʋko"
+        ],
+        "explain": "\"Lenge\" = Stir.",
+        "explainFr": "« Lenge » = Remuer."
+      },
+      {
+        "id": "mo-k6a5-q7",
+        "type": "multiple-choice",
+        "question": "Someone walks past while you eat. Burkina custom: what do you say?",
+        "questionFr": "Quelqu'un passe pendant que tu manges. La coutume au Burkina : que dis-tu ?",
+        "correctAnswer": "Wa tɩ d rɩ",
+        "options": [
+          "Wa tɩ d rɩ",
+          "Kẽng yiri",
+          "M rɩɩme n tɩge",
+          "Kẽng ne laafɩ"
+        ],
+        "explain": "You invite a passer-by to share the food; a guest is always welcome at the bowl.",
+        "explainFr": "On invite un passant à partager le repas ; un invité est toujours le bienvenu au plat."
+      },
+      {
+        "id": "mo-k6a5-q8",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Rɩɩbã bɩɩme. Wa ne.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Rɩɩbã bɩɩme. Wa ne. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "The food is cooked: bring it.",
+        "explainFr": "Le repas est cuit : apporte-le.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Rɩɩbã bɩɩme. Wa ne.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k6a5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Sagbo\" mean?",
+        "questionFr": "Que veut dire « Sagbo » ?",
+        "correctAnswer": "To, millet paste",
+        "options": [
+          "To, millet paste",
+          "Beans",
+          "White rice",
+          "Groundnuts"
+        ],
+        "correctAnswerFr": "Tô, pâte de mil",
+        "optionsFr": [
+          "Tô, pâte de mil",
+          "Haricots",
+          "Riz blanc",
+          "Arachides"
+        ],
+        "explain": "\"Sagbo\" = tô: a firm paste of millet or maize flour, eaten every day with a sauce.",
+        "explainFr": "« Sagbo » = le tô : une pâte ferme de farine de mil ou de maïs, mangée chaque jour avec une sauce."
+      },
+      {
+        "id": "mo-k6a5-q10",
+        "type": "multiple-choice",
+        "question": "\"Nanguri\" are …?",
+        "questionFr": "« Nanguri », ce sont … ?",
+        "correctAnswer": "Groundnuts",
+        "options": [
+          "Groundnuts",
+          "Beans",
+          "Fish",
+          "Pepper"
+        ],
+        "correctAnswerFr": "Des arachides",
+        "optionsFr": [
+          "Des arachides",
+          "Des haricots",
+          "Du poisson",
+          "Du piment"
+        ]
+      },
+      {
+        "id": "mo-k6a5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Alkam\" mean?",
+        "questionFr": "Que veut dire « Alkam » ?",
+        "correctAnswer": "White rice",
+        "options": [
+          "White rice",
+          "To, millet paste",
+          "Flour water drink",
+          "Bean fritters"
+        ],
+        "correctAnswerFr": "Riz blanc",
+        "optionsFr": [
+          "Riz blanc",
+          "Tô, pâte de mil",
+          "Eau farinée",
+          "Beignets de haricot"
+        ],
+        "explain": "\"Alkam\" = White rice.",
+        "explainFr": "« Alkam » = Riz blanc."
+      },
+      {
+        "id": "mo-k6a5-q12",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Ning yamsem zẽedã pʋgẽ.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Ning yamsem zẽedã pʋgẽ. »",
+        "correctAnswer": "Put the salt in the soup",
+        "options": [
+          "Put the salt in the soup",
+          "Put the salt in the fire",
+          "Put the salt on the table",
+          "Put the pepper in the soup"
+        ],
+        "correctAnswerFr": "Mets le sel dans la soupe",
+        "optionsFr": [
+          "Mets le sel dans la soupe",
+          "Mets le sel dans le feu",
+          "Mets le sel sur la table",
+          "Mets le piment dans la soupe"
+        ],
+        "explain": "The dictionary: \"A ninga zẽedã yamsem\" = she put salt in the sauce.",
+        "explainFr": "Le dictionnaire : « A ninga zẽedã yamsem » = elle a mis du sel dans la sauce.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ning yamsem zẽedã pʋgẽ.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "mo-k6a5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cooking pot\" in Mooré?",
+        "questionFr": "Comment dit-on « Marmite » en mooré ?",
+        "correctAnswer": "Rʋko",
+        "options": [
+          "Zẽedo",
+          "Lenge",
+          "Rʋko",
+          "Taablã zugu"
+        ],
+        "explain": "The dictionary: \"Pibl rʋkã\" = cover the cooking pot.",
+        "explainFr": "Le dictionnaire : « Pibl rʋkã » = couvre la marmite."
+      },
+      {
+        "id": "mo-k6a5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Taablã zugu\" mean?",
+        "questionFr": "Que veut dire « Taablã zugu » ?",
+        "correctAnswer": "On the table",
+        "options": [
+          "Stir",
+          "Cooking pot",
+          "On the table",
+          "Fire, light"
+        ],
+        "correctAnswerFr": "Sur la table",
+        "optionsFr": [
+          "Remuer",
+          "Marmite",
+          "Sur la table",
+          "Feu, lumière"
+        ],
+        "explain": "\"Taablã zugu\" = On the table.",
+        "explainFr": "« Taablã zugu » = Sur la table."
+      },
+      {
+        "id": "mo-k6a5-q15",
+        "type": "type-answer",
+        "question": "Type \"Breakfast\" in Mooré",
+        "questionFr": "Écris « Petit-déjeuner » en mooré",
+        "correctAnswer": "No-soaka",
+        "explain": "\"No-soaka\" = Breakfast.",
+        "explainFr": "« No-soaka » = Petit-déjeuner."
+      },
+      {
+        "id": "mo-k6a5-q16",
+        "type": "multiple-choice",
+        "question": "Ma offers more sagbo. You are full. What do you say?",
+        "questionFr": "Ma propose encore du sagbo. Tu es rassasié. Que dis-tu ?",
+        "correctAnswer": "Ayo, m rɩɩme n tɩge, barka",
+        "options": [
+          "Ayo, m rɩɩme n tɩge, barka",
+          "N-ye, kom n tar-m",
+          "Ko-yũud n tar-m",
+          "M tadgame"
+        ]
+      },
+      {
+        "id": "mo-k6a5-q17",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Zaab rɩɩbã bɩɩme. Wa n rɩ!\"",
+        "questionFr": "Fais ce que demande Rasmata : « Zaab rɩɩbã bɩɩme. Wa n rɩ! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Dinner is ready: take it and sit.",
+        "explainFr": "Le dîner est prêt : prends-le et assieds-toi.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Zaab rɩɩbã bɩɩme. Wa n rɩ!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k6a5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am thirsty\" in Mooré?",
+        "questionFr": "Comment dit-on « J'ai soif » en mooré ?",
+        "correctAnswer": "Ko-yũud n tar-m",
+        "options": [
+          "Ko-yũud n tar-m",
+          "M rɩɩme n tɩge",
+          "Rɩ",
+          "Tɩge"
+        ],
+        "explain": "\"Ko-yũudu\" = thirst (stage 2): thirst has me, like \"Kom n tar-m\".",
+        "explainFr": "« Ko-yũudu » = la soif (étape 2) : la soif me tient, comme « Kom n tar-m »."
+      },
+      {
+        "id": "mo-k6a5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eat\" in Mooré?",
+        "questionFr": "Comment dit-on « Manger » en mooré ?",
+        "correctAnswer": "Rɩ",
+        "options": [
+          "M rɩɩme n tɩge",
+          "Ko-yũud n tar-m",
+          "Kom",
+          "Rɩ"
+        ],
+        "explain": "\"Rɩ\" = Eat.",
+        "explainFr": "« Rɩ » = Manger."
+      },
+      {
+        "id": "mo-k6a5-q20",
+        "type": "type-answer",
+        "question": "Type \"I am thirsty\" in Mooré",
+        "questionFr": "Écris « J'ai soif » en mooré",
+        "correctAnswer": "Ko-yũud n tar-m",
+        "explain": "\"Ko-yũudu\" = thirst (stage 2): thirst has me, like \"Kom n tar-m\".",
+        "explainFr": "« Ko-yũudu » = la soif (étape 2) : la soif me tient, comme « Kom n tar-m »."
+      }
+    ]
+  },
+  {
+    "id": "mo-k6a-6",
+    "stageId": "moore-stage-6",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Sunday family dinner",
+    "titleFr": "Le dîner du dimanche",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k6a6-q1",
+        "type": "multiple-choice",
+        "question": "Sunday: the whole family comes. Ma: \"Rũndã d na n dʋg sagbo ne zẽedo!\" What will you cook?",
+        "questionFr": "Dimanche : toute la famille vient. Ma : « Rũndã d na n dʋg sagbo ne zẽedo ! » Que vas-tu cuisiner ?",
+        "correctAnswer": "Millet paste and sauce",
+        "options": [
+          "Millet paste and sauce",
+          "Bread and tea",
+          "Only meat",
+          "Bean fritters"
+        ],
+        "correctAnswerFr": "Du tô et de la sauce",
+        "optionsFr": [
+          "Du tô et de la sauce",
+          "Du pain et du thé",
+          "Seulement de la viande",
+          "Des beignets de haricot"
+        ]
+      },
+      {
+        "id": "mo-k6a6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Tɩge\" mean?",
+        "questionFr": "Que veut dire « Tɩge » ?",
+        "correctAnswer": "Be full",
+        "options": [
+          "I am thirsty",
+          "Drink",
+          "Be full",
+          "Eat"
+        ],
+        "correctAnswerFr": "Être rassasié",
+        "optionsFr": [
+          "J'ai soif",
+          "Boire",
+          "Être rassasié",
+          "Manger"
+        ],
+        "explain": "\"Tɩge\" = Be full.",
+        "explainFr": "« Tɩge » = Être rassasié."
+      },
+      {
+        "id": "mo-k6a6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am thirsty\" in Mooré?",
+        "questionFr": "Comment dit-on « J'ai soif » en mooré ?",
+        "correctAnswer": "Ko-yũud n tar-m",
+        "options": [
+          "Ko-yũud n tar-m",
+          "M rɩɩme n tɩge",
+          "Rɩ",
+          "Tɩge"
+        ],
+        "explain": "\"Ko-yũudu\" = thirst (stage 2): thirst has me, like \"Kom n tar-m\".",
+        "explainFr": "« Ko-yũudu » = la soif (étape 2) : la soif me tient, comme « Kom n tar-m »."
+      },
+      {
+        "id": "mo-k6a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Ning raado bugmã pʋgẽ.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Ning raado bugmã pʋgẽ. »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the fire",
+          "Put the firewood on the table",
+          "Put the pepper in the fire",
+          "Put the plates in the soup"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans le feu",
+          "Mets le bois sur la table",
+          "Mets le piment dans le feu",
+          "Mets les assiettes dans la soupe"
+        ],
+        "explain": "Wood in the fire.",
+        "explainFr": "Du bois dans le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ning raado bugmã pʋgẽ.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "mo-k6a6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Groundnuts\" in Mooré?",
+        "questionFr": "Comment dit-on « Arachides » en mooré ?",
+        "correctAnswer": "Nanguri",
+        "options": [
+          "Samsa",
+          "Bɛnga",
+          "Zom koom",
+          "Nanguri"
+        ],
+        "explain": "\"Nanguri\" = Groundnuts.",
+        "explainFr": "« Nanguri » = Arachides."
+      },
+      {
+        "id": "mo-k6a6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"M rɩɩme n tɩge\" mean?",
+        "questionFr": "Que veut dire « M rɩɩme n tɩge » ?",
+        "correctAnswer": "I ate and I am full",
+        "options": [
+          "Hunger",
+          "Be full",
+          "I ate and I am full",
+          "Eat"
+        ],
+        "correctAnswerFr": "J'ai mangé, je suis rassasié",
+        "optionsFr": [
+          "Faim",
+          "Être rassasié",
+          "J'ai mangé, je suis rassasié",
+          "Manger"
+        ],
+        "explain": "The dictionary: \"A rɩɩme n tɩge\" = he ate and is full.",
+        "explainFr": "Le dictionnaire : « A rɩɩme n tɩge » = il a mangé et il est rassasié."
+      },
+      {
+        "id": "mo-k6a6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Ning kipare zẽedã pʋgẽ.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Ning kipare zẽedã pʋgẽ. »",
+        "correctAnswer": "Put the pepper in the soup",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the salt in the fire",
+          "Put the pepper in the soup",
+          "Put the pepper on the table"
+        ],
+        "correctAnswerFr": "Mets le piment dans la soupe",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le sel dans le feu",
+          "Mets le piment dans la soupe",
+          "Mets le piment sur la table"
+        ],
+        "explain": "Pepper into the sauce.",
+        "explainFr": "Le piment dans la sauce.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ning kipare zẽedã pʋgẽ.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "mo-k6a6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Bugum\" mean?",
+        "questionFr": "Que veut dire « Bugum » ?",
+        "correctAnswer": "Fire, light",
+        "options": [
+          "Fire, light",
+          "On the table",
+          "Cook",
+          "Cooking pot"
+        ],
+        "correctAnswerFr": "Feu, lumière",
+        "optionsFr": [
+          "Feu, lumière",
+          "Sur la table",
+          "Cuisiner",
+          "Marmite"
+        ],
+        "explain": "\"Bugum\" = Fire, light.",
+        "explainFr": "« Bugum » = Feu, lumière."
+      },
+      {
+        "id": "mo-k6a6-q9",
+        "type": "type-answer",
+        "question": "Type \"Hunger\" in Mooré",
+        "questionFr": "Écris « Faim » en mooré",
+        "correctAnswer": "Kom",
+        "explain": "\"Kom\" = Hunger.",
+        "explainFr": "« Kom » = Faim."
+      },
+      {
+        "id": "mo-k6a6-q10",
+        "type": "multiple-choice",
+        "question": "Rasmata asks: \"Tõnd yaa a yoobe. Wa ne laas a yoobe.\" Give the right number.",
+        "questionFr": "Rasmata demande : « Tõnd yaa a yoobe. Wa ne laas a yoobe. » Donne le bon nombre.",
+        "correctAnswer": "6",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "explain": "Six of us.",
+        "explainFr": "Nous sommes six.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Tõnd yaa a yoobe. Wa ne laas a yoobe.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "mo-k6a6-q11",
+        "type": "type-answer",
+        "question": "Say you are hungry.",
+        "questionFr": "Dis que tu as faim.",
+        "correctAnswer": "Kom n tar-m"
+      },
+      {
+        "id": "mo-k6a6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eat\" in Mooré?",
+        "questionFr": "Comment dit-on « Manger » en mooré ?",
+        "correctAnswer": "Rɩ",
+        "options": [
+          "M rɩɩme n tɩge",
+          "Ko-yũud n tar-m",
+          "Kom",
+          "Rɩ"
+        ],
+        "explain": "\"Rɩ\" = Eat.",
+        "explainFr": "« Rɩ » = Manger."
+      },
+      {
+        "id": "mo-k6a6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Rɩɩbã bɩɩme. Wa ne.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Rɩɩbã bɩɩme. Wa ne. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "Bring the food.",
+        "explainFr": "Apporte le repas.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Rɩɩbã bɩɩme. Wa ne.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k6a6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Yũ\" mean?",
+        "questionFr": "Que veut dire « Yũ » ?",
+        "correctAnswer": "Drink",
+        "options": [
+          "Be full",
+          "Hunger",
+          "Eat",
+          "Drink"
+        ],
+        "correctAnswerFr": "Boire",
+        "optionsFr": [
+          "Être rassasié",
+          "Faim",
+          "Manger",
+          "Boire"
+        ],
+        "explain": "\"Yũ\" = Drink.",
+        "explainFr": "« Yũ » = Boire."
+      },
+      {
+        "id": "mo-k6a6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Lenge\" mean?",
+        "questionFr": "Que veut dire « Lenge » ?",
+        "correctAnswer": "Stir",
+        "options": [
+          "On the table",
+          "Cook",
+          "Stir",
+          "Fire, light"
+        ],
+        "correctAnswerFr": "Remuer",
+        "optionsFr": [
+          "Sur la table",
+          "Cuisiner",
+          "Remuer",
+          "Feu, lumière"
+        ],
+        "explain": "\"Lenge\" = Stir.",
+        "explainFr": "« Lenge » = Remuer."
+      },
+      {
+        "id": "mo-k6a6-q16",
+        "type": "multiple-choice",
+        "question": "After the meal Yaaba says \"M rɩɩme n tɩge, barka Wẽnnaam!\" What does it mean?",
+        "questionFr": "Après le repas Yaaba dit « M rɩɩme n tɩge, barka Wẽnnaam ! » Que veut-il dire ?",
+        "correctAnswer": "I am full, thank God",
+        "options": [
+          "I am full, thank God",
+          "I am hungry",
+          "I am tired",
+          "I am sick"
+        ],
+        "correctAnswerFr": "J'ai assez mangé, Dieu merci",
+        "optionsFr": [
+          "J'ai assez mangé, Dieu merci",
+          "J'ai faim",
+          "Je suis fatigué",
+          "Je suis malade"
+        ]
+      },
+      {
+        "id": "mo-k6a6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Dʋge\" mean?",
+        "questionFr": "Que veut dire « Dʋge » ?",
+        "correctAnswer": "Cook",
+        "options": [
+          "Stir",
+          "Cooking pot",
+          "On the table",
+          "Cook"
+        ],
+        "correctAnswerFr": "Cuisiner",
+        "optionsFr": [
+          "Remuer",
+          "Marmite",
+          "Sur la table",
+          "Cuisiner"
+        ],
+        "explain": "\"Dʋge\" = cook, boil: the dictionary has \"n na n dʋg zẽedo\" = to cook a sauce.",
+        "explainFr": "« Dʋge » = cuire, bouillir : le dictionnaire a « n na n dʋg zẽedo » = pour préparer une sauce."
+      },
+      {
+        "id": "mo-k6a6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Let's eat\" in Mooré?",
+        "questionFr": "Comment dit-on « Mangeons » en mooré ?",
+        "correctAnswer": "Wa tɩ d rɩ",
+        "options": [
+          "No-soaka",
+          "Zaab rɩɩbo",
+          "Wa tɩ d rɩ",
+          "Rɩɩbo"
+        ],
+        "explain": "\"Wa tɩ d rɩ\" = Let's eat.",
+        "explainFr": "« Wa tɩ d rɩ » = Mangeons."
+      },
+      {
+        "id": "mo-k6a6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cooking pot\" in Mooré?",
+        "questionFr": "Comment dit-on « Marmite » en mooré ?",
+        "correctAnswer": "Rʋko",
+        "options": [
+          "Zẽedo",
+          "Lenge",
+          "Rʋko",
+          "Taablã zugu"
+        ],
+        "explain": "The dictionary: \"Pibl rʋkã\" = cover the cooking pot.",
+        "explainFr": "Le dictionnaire : « Pibl rʋkã » = couvre la marmite."
+      },
+      {
+        "id": "mo-k6a6-q20",
+        "type": "multiple-choice",
+        "question": "Ma says \"Leng zẽedã.\" What do you do?",
+        "questionFr": "Ma dit « Leng zẽedã. » Que fais-tu ?",
+        "correctAnswer": "Stir the sauce",
+        "options": [
+          "Stir the sauce",
+          "Drink the sauce",
+          "Throw the sauce",
+          "Sell the sauce"
+        ],
+        "correctAnswerFr": "Remuer la sauce",
+        "optionsFr": [
+          "Remuer la sauce",
+          "Boire la sauce",
+          "Jeter la sauce",
+          "Vendre la sauce"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mo-k6a-7",
+    "stageId": "moore-stage-6",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Ma's cooking test",
+    "titleFr": "L'épreuve de cuisine de Ma",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k6a7-q1",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Mak! Ning yamsem zẽedã pʋgẽ.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Mak! Ning yamsem zẽedã pʋgẽ. »",
+        "correctAnswer": "Put the salt in the soup",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the salt in the soup",
+          "Put the salt on the table",
+          "Put the pepper in the fire"
+        ],
+        "correctAnswerFr": "Mets le sel dans la soupe",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le sel dans la soupe",
+          "Mets le sel sur la table",
+          "Mets le piment dans le feu"
+        ],
+        "explain": "Ma's test (mak = try): salt into the sauce.",
+        "explainFr": "L'épreuve de Ma (mak = essaie) : le sel dans la sauce.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Mak! Ning yamsem zẽedã pʋgẽ.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "mo-k6a7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Rɩ\" mean?",
+        "questionFr": "Que veut dire « Rɩ » ?",
+        "correctAnswer": "Eat",
+        "options": [
+          "Drink",
+          "Eat",
+          "Hunger",
+          "I ate and I am full"
+        ],
+        "correctAnswerFr": "Manger",
+        "optionsFr": [
+          "Boire",
+          "Manger",
+          "Faim",
+          "J'ai mangé, je suis rassasié"
+        ],
+        "explain": "\"Rɩ\" = Eat.",
+        "explainFr": "« Rɩ » = Manger."
+      },
+      {
+        "id": "mo-k6a7-m2",
+        "type": "multiple-choice",
+        "question": "A guest arrives. You offer the welcome drink of water and flour. Which one?",
+        "questionFr": "Un invité arrive. Tu offres la boisson de bienvenue, de l'eau et de la farine. Laquelle ?",
+        "correctAnswer": "Zom koom",
+        "options": [
+          "Zom koom",
+          "Sagbo",
+          "Samsa",
+          "Bɛnga"
+        ]
+      },
+      {
+        "id": "mo-k6a7-m3",
+        "type": "multiple-choice",
+        "question": "Rasmata asks: \"Tõnd yaa a yoobe. Wa ne laas a yoobe.\" Give the right number.",
+        "questionFr": "Rasmata demande : « Tõnd yaa a yoobe. Wa ne laas a yoobe. » Donne le bon nombre.",
+        "correctAnswer": "6",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "explain": "Six of us.",
+        "explainFr": "Nous sommes six.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Tõnd yaa a yoobe. Wa ne laas a yoobe.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "mo-k6a7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Dʋge\" mean?",
+        "questionFr": "Que veut dire « Dʋge » ?",
+        "correctAnswer": "Cook",
+        "options": [
+          "Stir",
+          "Cooking pot",
+          "On the table",
+          "Cook"
+        ],
+        "correctAnswerFr": "Cuisiner",
+        "optionsFr": [
+          "Remuer",
+          "Marmite",
+          "Sur la table",
+          "Cuisiner"
+        ],
+        "explain": "\"Dʋge\" = cook, boil: the dictionary has \"n na n dʋg zẽedo\" = to cook a sauce.",
+        "explainFr": "« Dʋge » = cuire, bouillir : le dictionnaire a « n na n dʋg zẽedo » = pour préparer une sauce."
+      },
+      {
+        "id": "mo-k6a7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Groundnuts\" in Mooré?",
+        "questionFr": "Comment dit-on « Arachides » en mooré ?",
+        "correctAnswer": "Nanguri",
+        "options": [
+          "Samsa",
+          "Bɛnga",
+          "Zom koom",
+          "Nanguri"
+        ],
+        "explain": "\"Nanguri\" = Groundnuts.",
+        "explainFr": "« Nanguri » = Arachides."
+      },
+      {
+        "id": "mo-k6a7-m6",
+        "type": "type-answer",
+        "question": "Type \"Be full\" in Mooré",
+        "questionFr": "Écris « Être rassasié » en mooré",
+        "correctAnswer": "Tɩge",
+        "explain": "\"Tɩge\" = Be full.",
+        "explainFr": "« Tɩge » = Être rassasié."
+      },
+      {
+        "id": "mo-k6a7-m7",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Ning kipare zẽedã pʋgẽ.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Ning kipare zẽedã pʋgẽ. »",
+        "correctAnswer": "Put the pepper in the soup",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the salt in the fire",
+          "Put the pepper in the soup",
+          "Put the pepper on the table"
+        ],
+        "correctAnswerFr": "Mets le piment dans la soupe",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le sel dans le feu",
+          "Mets le piment dans la soupe",
+          "Mets le piment sur la table"
+        ],
+        "explain": "Pepper into the sauce.",
+        "explainFr": "Le piment dans la sauce.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ning kipare zẽedã pʋgẽ.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "mo-k6a7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"To, millet paste\" in Mooré?",
+        "questionFr": "Comment dit-on « Tô, pâte de mil » en mooré ?",
+        "correctAnswer": "Sagbo",
+        "options": [
+          "Sagbo",
+          "Samsa",
+          "Zom koom",
+          "Bɛnga"
+        ],
+        "explain": "\"Sagbo\" = tô: a firm paste of millet or maize flour, eaten every day with a sauce.",
+        "explainFr": "« Sagbo » = le tô : une pâte ferme de farine de mil ou de maïs, mangée chaque jour avec une sauce."
+      },
+      {
+        "id": "mo-k6a7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sauce\" in Mooré?",
+        "questionFr": "Comment dit-on « Sauce » en mooré ?",
+        "correctAnswer": "Zẽedo",
+        "options": [
+          "Rʋko",
+          "Dʋge",
+          "Lenge",
+          "Zẽedo"
+        ],
+        "explain": "\"Zẽedo\" = the sauce eaten with sagbo: baobab leaf, okra, groundnut.",
+        "explainFr": "« Zẽedo » = la sauce qu'on mange avec le sagbo : feuilles de baobab, gombo, arachide."
+      },
+      {
+        "id": "mo-k6a7-m10",
+        "type": "type-answer",
+        "question": "Type \"Breakfast\" in Mooré",
+        "questionFr": "Écris « Petit-déjeuner » en mooré",
+        "correctAnswer": "No-soaka",
+        "explain": "\"No-soaka\" = Breakfast.",
+        "explainFr": "« No-soaka » = Petit-déjeuner."
+      },
+      {
+        "id": "mo-k6a7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Taablã zugu\" mean?",
+        "questionFr": "Que veut dire « Taablã zugu » ?",
+        "correctAnswer": "On the table",
+        "options": [
+          "Stir",
+          "Cooking pot",
+          "On the table",
+          "Fire, light"
+        ],
+        "correctAnswerFr": "Sur la table",
+        "optionsFr": [
+          "Remuer",
+          "Marmite",
+          "Sur la table",
+          "Feu, lumière"
+        ],
+        "explain": "\"Taablã zugu\" = On the table.",
+        "explainFr": "« Taablã zugu » = Sur la table."
+      },
+      {
+        "id": "mo-k6a7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Rɩɩbo\" mean?",
+        "questionFr": "Que veut dire « Rɩɩbo » ?",
+        "correctAnswer": "Food",
+        "options": [
+          "Eat breakfast",
+          "Dinner",
+          "Breakfast",
+          "Food"
+        ],
+        "correctAnswerFr": "Nourriture",
+        "optionsFr": [
+          "Prendre le petit-déjeuner",
+          "Dîner",
+          "Petit-déjeuner",
+          "Nourriture"
+        ],
+        "explain": "\"Rɩɩbo\" = Food.",
+        "explainFr": "« Rɩɩbo » = Nourriture."
+      },
+      {
+        "id": "mo-k6a7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eat breakfast\" in Mooré?",
+        "questionFr": "Comment dit-on « Prendre le petit-déjeuner » en mooré ?",
+        "correctAnswer": "Soke noore",
+        "options": [
+          "No-soaka",
+          "Soke noore",
+          "Wa tɩ d rɩ",
+          "Rɩɩbo"
+        ],
+        "explain": "The dictionary: \"M sokda m noore\" = I am eating my breakfast.",
+        "explainFr": "Le dictionnaire : « M sokda m noore » = je prends mon petit-déjeuner."
+      },
+      {
+        "id": "mo-k6a7-m14",
+        "type": "multiple-choice",
+        "question": "Ma says \"Leng zẽedã.\" What do you do?",
+        "questionFr": "Ma dit « Leng zẽedã. » Que fais-tu ?",
+        "correctAnswer": "Stir the sauce",
+        "options": [
+          "Stir the sauce",
+          "Drink the sauce",
+          "Throw the sauce",
+          "Sell the sauce"
+        ],
+        "correctAnswerFr": "Remuer la sauce",
+        "optionsFr": [
+          "Remuer la sauce",
+          "Boire la sauce",
+          "Jeter la sauce",
+          "Vendre la sauce"
+        ]
+      },
+      {
+        "id": "mo-k6a7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Food\" in Mooré?",
+        "questionFr": "Comment dit-on « Nourriture » en mooré ?",
+        "correctAnswer": "Rɩɩbo",
+        "options": [
+          "Wa tɩ d rɩ",
+          "Rɩɩbo",
+          "No-soaka",
+          "Wĩndg rɩɩbo"
+        ],
+        "explain": "\"Rɩɩbo\" = Food.",
+        "explainFr": "« Rɩɩbo » = Nourriture."
+      },
+      {
+        "id": "mo-k6a7-m16",
+        "type": "type-answer",
+        "question": "Say you are hungry.",
+        "questionFr": "Dis que tu as faim.",
+        "correctAnswer": "Kom n tar-m"
+      },
+      {
+        "id": "mo-k6a7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Beans\" in Mooré?",
+        "questionFr": "Comment dit-on « Haricots » en mooré ?",
+        "correctAnswer": "Bɛnga",
+        "options": [
+          "Bɛnga",
+          "Zom koom",
+          "Sagbo",
+          "Samsa"
+        ],
+        "explain": "\"Bɛnga\" = Beans.",
+        "explainFr": "« Bɛnga » = Haricots."
+      },
+      {
+        "id": "mo-k6a7-m18",
+        "type": "type-answer",
+        "question": "Type \"Hunger\" in Mooré",
+        "questionFr": "Écris « Faim » en mooré",
+        "correctAnswer": "Kom",
+        "explain": "\"Kom\" = Hunger.",
+        "explainFr": "« Kom » = Faim."
+      },
+      {
+        "id": "mo-k6a7-q20",
+        "type": "multiple-choice",
+        "question": "Ma tastes: \"Fo mii dʋgre!\" What does she say?",
+        "questionFr": "Ma goûte : « Fo mii dʋgre ! » Que dit-elle ?",
+        "correctAnswer": "You know how to cook!",
+        "options": [
+          "You know how to cook!",
+          "You know how to trade!",
+          "You know how to drum!",
+          "You are a guest!"
+        ],
+        "correctAnswerFr": "Tu sais cuisiner !",
+        "optionsFr": [
+          "Tu sais cuisiner !",
+          "Tu sais faire du commerce !",
+          "Tu sais jouer du tambour !",
+          "Tu es un invité !"
+        ],
+        "explain": "\"Dʋgre\" = cooking: your title for this stage!",
+        "explainFr": "« Dʋgre » = la cuisine : ton titre !",
+        "talk": {
+          "who": "ada",
+          "line": "Fo mii dʋgre!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "mo-k6b-1",
+    "stageId": "moore-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Neke! Ne y yibeoogo: waking up",
+    "titleFr": "Neke ! Ne y yibeoogo : le réveil",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k6b1-q1",
+        "type": "multiple-choice",
+        "question": "Ma knocks: \"Rasmata, neke!\" What does she want?",
+        "questionFr": "Ma frappe : « Rasmata, neke ! » Que veut-elle ?",
+        "correctAnswer": "Rasmata to wake up",
+        "options": [
+          "Rasmata to wake up",
+          "Rasmata to sleep",
+          "Rasmata to cook",
+          "Rasmata to leave"
+        ],
+        "correctAnswerFr": "Que Rasmata se réveille",
+        "optionsFr": [
+          "Que Rasmata se réveille",
+          "Que Rasmata dorme",
+          "Que Rasmata cuisine",
+          "Que Rasmata parte"
+        ]
+      },
+      {
+        "id": "mo-k6b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Neke\" mean?",
+        "questionFr": "Que veut dire « Neke » ?",
+        "correctAnswer": "Wake up",
+        "options": [
+          "Morning",
+          "Oil lamp",
+          "Wake up",
+          "Open the door"
+        ],
+        "correctAnswerFr": "Réveille-toi",
+        "optionsFr": [
+          "Matin",
+          "Lampe à pétrole",
+          "Réveille-toi",
+          "Ouvre la porte"
+        ],
+        "explain": "The dictionary: \"A gũsame n neke\" = he slept and woke up.",
+        "explainFr": "Le dictionnaire : « A gũsame n neke » = il a dormi et s'est réveillé."
+      },
+      {
+        "id": "mo-k6b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Yibeoogo\" mean?",
+        "questionFr": "Que veut dire « Yibeoogo » ?",
+        "correctAnswer": "Morning",
+        "options": [
+          "Morning",
+          "Put out the lamp",
+          "Oil lamp",
+          "Wake up"
+        ],
+        "correctAnswerFr": "Matin",
+        "optionsFr": [
+          "Matin",
+          "Éteins la lampe",
+          "Lampe à pétrole",
+          "Réveille-toi"
+        ],
+        "explain": "\"Yibeoogo\" = Morning.",
+        "explainFr": "« Yibeoogo » = Matin."
+      },
+      {
+        "id": "mo-k6b1-q4",
+        "type": "multiple-choice",
+        "question": "Rasmata asks you to do something. Tap it in her room.",
+        "questionFr": "Rasmata te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Good morning: put out the lamp.",
+        "explainFr": "Bonjour : éteins la lampe.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Ne y yibeoogo! Kiis fɩtlã."
+        }
+      },
+      {
+        "id": "mo-k6b1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Fɩtla\" mean?",
+        "questionFr": "Que veut dire « Fɩtla » ?",
+        "correctAnswer": "Oil lamp",
+        "options": [
+          "Put out the lamp",
+          "Door",
+          "Oil lamp",
+          "Open the door"
+        ],
+        "correctAnswerFr": "Lampe à pétrole",
+        "optionsFr": [
+          "Éteins la lampe",
+          "Porte",
+          "Lampe à pétrole",
+          "Ouvre la porte"
+        ],
+        "explain": "\"Fɩtla\" = Oil lamp.",
+        "explainFr": "« Fɩtla » = Lampe à pétrole."
+      },
+      {
+        "id": "mo-k6b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kiis fɩtlã\" mean?",
+        "questionFr": "Que veut dire « Kiis fɩtlã » ?",
+        "correctAnswer": "Put out the lamp",
+        "options": [
+          "Morning",
+          "Put out the lamp",
+          "Oil lamp",
+          "Wake up"
+        ],
+        "correctAnswerFr": "Éteins la lampe",
+        "optionsFr": [
+          "Matin",
+          "Éteins la lampe",
+          "Lampe à pétrole",
+          "Réveille-toi"
+        ],
+        "explain": "\"Kiise\" = put out: the dictionary has \"Kiis bugmã\" = put out the fire.",
+        "explainFr": "« Kiise » = éteindre : le dictionnaire a « Kiis bugmã » = éteins le feu."
+      },
+      {
+        "id": "mo-k6b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Pak kʋlengã\" mean?",
+        "questionFr": "Que veut dire « Pak kʋlengã » ?",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Wake up",
+          "Morning",
+          "Door",
+          "Open the door"
+        ],
+        "correctAnswerFr": "Ouvre la porte",
+        "optionsFr": [
+          "Réveille-toi",
+          "Matin",
+          "Porte",
+          "Ouvre la porte"
+        ],
+        "explain": "\"Pak kʋlengã\" = Open the door.",
+        "explainFr": "« Pak kʋlengã » = Ouvre la porte."
+      },
+      {
+        "id": "mo-k6b1-q8",
+        "type": "multiple-choice",
+        "question": "Rasmata asks you to do something. Tap it in her room.",
+        "questionFr": "Rasmata te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "Open the door for the morning air.",
+        "explainFr": "Ouvre la porte pour l'air du matin.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "off"
+          },
+          "line": "Pak kʋlengã."
+        }
+      },
+      {
+        "id": "mo-k6b1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Kʋlenga\" mean?",
+        "questionFr": "Que veut dire « Kʋlenga » ?",
+        "correctAnswer": "Door",
+        "options": [
+          "Oil lamp",
+          "Door",
+          "Morning",
+          "Wake up"
+        ],
+        "correctAnswerFr": "Porte",
+        "optionsFr": [
+          "Lampe à pétrole",
+          "Porte",
+          "Matin",
+          "Réveille-toi"
+        ],
+        "explain": "\"Kʋlenga\" = Door.",
+        "explainFr": "« Kʋlenga » = Porte."
+      },
+      {
+        "id": "mo-k6b1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Morning\" in Mooré?",
+        "questionFr": "Comment dit-on « Matin » en mooré ?",
+        "correctAnswer": "Yibeoogo",
+        "options": [
+          "Fɩtla",
+          "Pak kʋlengã",
+          "Neke",
+          "Yibeoogo"
+        ],
+        "explain": "\"Yibeoogo\" = Morning.",
+        "explainFr": "« Yibeoogo » = Matin."
+      },
+      {
+        "id": "mo-k6b1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Oil lamp\" in Mooré?",
+        "questionFr": "Comment dit-on « Lampe à pétrole » en mooré ?",
+        "correctAnswer": "Fɩtla",
+        "options": [
+          "Neke",
+          "Kiis fɩtlã",
+          "Yibeoogo",
+          "Fɩtla"
+        ],
+        "explain": "\"Fɩtla\" = Oil lamp.",
+        "explainFr": "« Fɩtla » = Lampe à pétrole."
+      },
+      {
+        "id": "mo-k6b1-q12",
+        "type": "multiple-choice",
+        "question": "Rasmata greets Ma in the morning. Which greeting?",
+        "questionFr": "Rasmata salue Ma le matin. Quelle salutation ?",
+        "correctAnswer": "Ne y yibeoogo, Ma",
+        "options": [
+          "Ne y yibeoogo, Ma",
+          "Ne y yʋngo, Ma",
+          "Kẽng ne laafɩ, Ma",
+          "Ne y zaabre, Ma"
+        ]
+      },
+      {
+        "id": "mo-k6b1-q13",
+        "type": "type-answer",
+        "question": "Type \"Oil lamp\" in Mooré",
+        "questionFr": "Écris « Lampe à pétrole » en mooré",
+        "correctAnswer": "Fɩtla",
+        "explain": "\"Fɩtla\" = Oil lamp.",
+        "explainFr": "« Fɩtla » = Lampe à pétrole."
+      },
+      {
+        "id": "mo-k6b1-q14",
+        "type": "type-answer",
+        "question": "Type \"Morning\" in Mooré",
+        "questionFr": "Écris « Matin » en mooré",
+        "correctAnswer": "Yibeoogo",
+        "explain": "\"Yibeoogo\" = Morning.",
+        "explainFr": "« Yibeoogo » = Matin."
+      },
+      {
+        "id": "mo-k6b1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Door\" in Mooré?",
+        "questionFr": "Comment dit-on « Porte » en mooré ?",
+        "correctAnswer": "Kʋlenga",
+        "options": [
+          "Pak kʋlengã",
+          "Kʋlenga",
+          "Neke",
+          "Kiis fɩtlã"
+        ],
+        "explain": "\"Kʋlenga\" = Door.",
+        "explainFr": "« Kʋlenga » = Porte."
+      },
+      {
+        "id": "mo-k6b1-q16",
+        "type": "type-answer",
+        "question": "Say \"wake up\".",
+        "questionFr": "Dis « réveille-toi ».",
+        "correctAnswer": "Neke"
+      },
+      {
+        "id": "mo-k6b1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Open the door\" in Mooré?",
+        "questionFr": "Comment dit-on « Ouvre la porte » en mooré ?",
+        "correctAnswer": "Pak kʋlengã",
+        "options": [
+          "Neke",
+          "Fɩtla",
+          "Yibeoogo",
+          "Pak kʋlengã"
+        ],
+        "explain": "\"Pak kʋlengã\" = Open the door.",
+        "explainFr": "« Pak kʋlengã » = Ouvre la porte."
+      },
+      {
+        "id": "mo-k6b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Put out the lamp\" in Mooré?",
+        "questionFr": "Comment dit-on « Éteins la lampe » en mooré ?",
+        "correctAnswer": "Kiis fɩtlã",
+        "options": [
+          "Kiis fɩtlã",
+          "Yibeoogo",
+          "Kʋlenga",
+          "Fɩtla"
+        ],
+        "explain": "\"Kiise\" = put out: the dictionary has \"Kiis bugmã\" = put out the fire.",
+        "explainFr": "« Kiise » = éteindre : le dictionnaire a « Kiis bugmã » = éteins le feu."
+      },
+      {
+        "id": "mo-k6b1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wake up\" in Mooré?",
+        "questionFr": "Comment dit-on « Réveille-toi » en mooré ?",
+        "correctAnswer": "Neke",
+        "options": [
+          "Kiis fɩtlã",
+          "Yibeoogo",
+          "Neke",
+          "Kʋlenga"
+        ],
+        "explain": "The dictionary: \"A gũsame n neke\" = he slept and woke up.",
+        "explainFr": "Le dictionnaire : « A gũsame n neke » = il a dormi et s'est réveillé."
+      },
+      {
+        "id": "mo-k6b1-q20",
+        "type": "type-answer",
+        "question": "Type \"Wake up\" in Mooré",
+        "questionFr": "Écris « Réveille-toi » en mooré",
+        "correctAnswer": "Neke",
+        "explain": "The dictionary: \"A gũsame n neke\" = he slept and woke up.",
+        "explainFr": "Le dictionnaire : « A gũsame n neke » = il a dormi et s'est réveillé."
+      }
+    ]
+  },
+  {
+    "id": "mo-k6b-2",
+    "stageId": "moore-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "So koom, pɩɩge: morning chores",
+    "titleFr": "So koom, pɩɩge : les corvées du matin",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k6b2-q1",
+        "type": "multiple-choice",
+        "question": "First thing in the morning, Noaga takes the broom: \"M pɩɩgda zakã.\" What is he doing?",
+        "questionFr": "Tôt le matin, Noaga prend le balai : « M pɩɩgda zakã. » Que fait-il ?",
+        "correctAnswer": "Sweeping the yard",
+        "options": [
+          "Sweeping the yard",
+          "Bathing",
+          "Eating",
+          "Sleeping"
+        ],
+        "correctAnswerFr": "Il balaie la cour",
+        "optionsFr": [
+          "Il balaie la cour",
+          "Il se lave",
+          "Il mange",
+          "Il dort"
+        ],
+        "explain": "Children sweep the compound (zaka) before school.",
+        "explainFr": "Les enfants balaient la cour (zaka) avant l'école."
+      },
+      {
+        "id": "mo-k6b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"So koom\" mean?",
+        "questionFr": "Que veut dire « So koom » ?",
+        "correctAnswer": "Bathe, wash",
+        "options": [
+          "Sweep",
+          "Toothbrush",
+          "Teeth",
+          "Bathe, wash"
+        ],
+        "correctAnswerFr": "Se laver",
+        "optionsFr": [
+          "Balayer",
+          "Brosse à dents",
+          "Dents",
+          "Se laver"
+        ],
+        "explain": "\"So koom\" = Bathe, wash.",
+        "explainFr": "« So koom » = Se laver."
+      },
+      {
+        "id": "mo-k6b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Yẽn sẽsdga\" mean?",
+        "questionFr": "Que veut dire « Yẽn sẽsdga » ?",
+        "correctAnswer": "Toothbrush",
+        "options": [
+          "Bathe, wash",
+          "Work, chore",
+          "Sweep",
+          "Toothbrush"
+        ],
+        "correctAnswerFr": "Brosse à dents",
+        "optionsFr": [
+          "Se laver",
+          "Travail, corvée",
+          "Balayer",
+          "Brosse à dents"
+        ],
+        "explain": "\"Yẽna\" = teeth: many people still clean them with a chewing stick from the neem tree.",
+        "explainFr": "« Yẽna » = les dents : beaucoup les nettoient encore avec un bâtonnet de neem."
+      },
+      {
+        "id": "mo-k6b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Pɩɩge\" mean?",
+        "questionFr": "Que veut dire « Pɩɩge » ?",
+        "correctAnswer": "Sweep",
+        "options": [
+          "Sweep",
+          "Teeth",
+          "Toothbrush",
+          "Put on your clothes"
+        ],
+        "correctAnswerFr": "Balayer",
+        "optionsFr": [
+          "Balayer",
+          "Dents",
+          "Brosse à dents",
+          "Mets tes habits"
+        ],
+        "explain": "The dictionary: \"A pɩɩgda roogã\" = she is sweeping the room.",
+        "explainFr": "Le dictionnaire : « A pɩɩgda roogã » = elle balaie la chambre."
+      },
+      {
+        "id": "mo-k6b2-q5",
+        "type": "multiple-choice",
+        "question": "Ma: \"Kẽng n so koom!\" What should you do?",
+        "questionFr": "Ma : « Kẽng n so koom ! » Que dois-tu faire ?",
+        "correctAnswer": "Go and bathe",
+        "options": [
+          "Go and bathe",
+          "Go to sleep",
+          "Go to school",
+          "Go and eat"
+        ],
+        "correctAnswerFr": "Aller te laver",
+        "optionsFr": [
+          "Aller te laver",
+          "Aller dormir",
+          "Aller à l'école",
+          "Aller manger"
+        ]
+      },
+      {
+        "id": "mo-k6b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ning f fuugu\" mean?",
+        "questionFr": "Que veut dire « Ning f fuugu » ?",
+        "correctAnswer": "Put on your clothes",
+        "options": [
+          "Put on your clothes",
+          "Toothbrush",
+          "Teeth",
+          "Bathe, wash"
+        ],
+        "correctAnswerFr": "Mets tes habits",
+        "optionsFr": [
+          "Mets tes habits",
+          "Brosse à dents",
+          "Dents",
+          "Se laver"
+        ],
+        "explain": "\"Ning fuugu\" = dress (dictionary): put on the clothes.",
+        "explainFr": "« Ning fuugu » = habiller (dictionnaire) : mettre les habits."
+      },
+      {
+        "id": "mo-k6b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Yẽna\" mean?",
+        "questionFr": "Que veut dire « Yẽna » ?",
+        "correctAnswer": "Teeth",
+        "options": [
+          "Put on your clothes",
+          "Work, chore",
+          "Bathe, wash",
+          "Teeth"
+        ],
+        "correctAnswerFr": "Dents",
+        "optionsFr": [
+          "Mets tes habits",
+          "Travail, corvée",
+          "Se laver",
+          "Dents"
+        ],
+        "explain": "\"Yẽna\" = Teeth.",
+        "explainFr": "« Yẽna » = Dents."
+      },
+      {
+        "id": "mo-k6b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Tʋʋmde\" mean?",
+        "questionFr": "Que veut dire « Tʋʋmde » ?",
+        "correctAnswer": "Work, chore",
+        "options": [
+          "Work, chore",
+          "Bathe, wash",
+          "Teeth",
+          "Sweep"
+        ],
+        "correctAnswerFr": "Travail, corvée",
+        "optionsFr": [
+          "Travail, corvée",
+          "Se laver",
+          "Dents",
+          "Balayer"
+        ],
+        "explain": "\"Tʋʋmde\" = Work, chore.",
+        "explainFr": "« Tʋʋmde » = Travail, corvée."
+      },
+      {
+        "id": "mo-k6b2-q9",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Wa ne koom.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Wa ne koom. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "Fetch water: bring the water.",
+        "explainFr": "Va chercher de l'eau : apporte l'eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Wa ne koom.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k6b2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Toothbrush\" in Mooré?",
+        "questionFr": "Comment dit-on « Brosse à dents » en mooré ?",
+        "correctAnswer": "Yẽn sẽsdga",
+        "options": [
+          "Ning f fuugu",
+          "Yẽn sẽsdga",
+          "Tʋʋmde",
+          "So koom"
+        ],
+        "explain": "\"Yẽna\" = teeth: many people still clean them with a chewing stick from the neem tree.",
+        "explainFr": "« Yẽna » = les dents : beaucoup les nettoient encore avec un bâtonnet de neem."
+      },
+      {
+        "id": "mo-k6b2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Put on your clothes\" in Mooré?",
+        "questionFr": "Comment dit-on « Mets tes habits » en mooré ?",
+        "correctAnswer": "Ning f fuugu",
+        "options": [
+          "Ning f fuugu",
+          "Yẽna",
+          "Tʋʋmde",
+          "Yẽn sẽsdga"
+        ],
+        "explain": "\"Ning fuugu\" = dress (dictionary): put on the clothes.",
+        "explainFr": "« Ning fuugu » = habiller (dictionnaire) : mettre les habits."
+      },
+      {
+        "id": "mo-k6b2-q12",
+        "type": "type-answer",
+        "question": "Type \"Sweep\" in Mooré",
+        "questionFr": "Écris « Balayer » en mooré",
+        "correctAnswer": "Pɩɩge",
+        "explain": "The dictionary: \"A pɩɩgda roogã\" = she is sweeping the room.",
+        "explainFr": "Le dictionnaire : « A pɩɩgda roogã » = elle balaie la chambre."
+      },
+      {
+        "id": "mo-k6b2-q13",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Wilg-m f yẽna.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Wilg-m f yẽna. »",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Clean teeth? Show me your teeth: the mouth.",
+        "explainFr": "Dents propres ? Montre-moi tes dents : la bouche.",
+        "act": {
+          "scene": "body",
+          "line": "Wilg-m f yẽna.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k6b2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Work, chore\" in Mooré?",
+        "questionFr": "Comment dit-on « Travail, corvée » en mooré ?",
+        "correctAnswer": "Tʋʋmde",
+        "options": [
+          "Pɩɩge",
+          "Yẽna",
+          "Tʋʋmde",
+          "So koom"
+        ],
+        "explain": "\"Tʋʋmde\" = Work, chore.",
+        "explainFr": "« Tʋʋmde » = Travail, corvée."
+      },
+      {
+        "id": "mo-k6b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Teeth\" in Mooré?",
+        "questionFr": "Comment dit-on « Dents » en mooré ?",
+        "correctAnswer": "Yẽna",
+        "options": [
+          "Yẽna",
+          "So koom",
+          "Yẽn sẽsdga",
+          "Tʋʋmde"
+        ],
+        "explain": "\"Yẽna\" = Teeth.",
+        "explainFr": "« Yẽna » = Dents."
+      },
+      {
+        "id": "mo-k6b2-q16",
+        "type": "type-answer",
+        "question": "Type \"Toothbrush\" in Mooré",
+        "questionFr": "Écris « Brosse à dents » en mooré",
+        "correctAnswer": "Yẽn sẽsdga",
+        "explain": "\"Yẽna\" = teeth: many people still clean them with a chewing stick from the neem tree.",
+        "explainFr": "« Yẽna » = les dents : beaucoup les nettoient encore avec un bâtonnet de neem."
+      },
+      {
+        "id": "mo-k6b2-q17",
+        "type": "multiple-choice",
+        "question": "Before school you put on your uniform. Which words?",
+        "questionFr": "Avant l'école tu mets ton uniforme. Quels mots ?",
+        "correctAnswer": "Ning f fuugu",
+        "options": [
+          "Ning f fuugu",
+          "Pɩɩge",
+          "So koom",
+          "Neke"
+        ]
+      },
+      {
+        "id": "mo-k6b2-q18",
+        "type": "type-answer",
+        "question": "Type \"Bathe, wash\" in Mooré",
+        "questionFr": "Écris « Se laver » en mooré",
+        "correctAnswer": "So koom",
+        "explain": "\"So koom\" = Bathe, wash.",
+        "explainFr": "« So koom » = Se laver."
+      },
+      {
+        "id": "mo-k6b2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sweep\" in Mooré?",
+        "questionFr": "Comment dit-on « Balayer » en mooré ?",
+        "correctAnswer": "Pɩɩge",
+        "options": [
+          "So koom",
+          "Yẽna",
+          "Pɩɩge",
+          "Yẽn sẽsdga"
+        ],
+        "explain": "The dictionary: \"A pɩɩgda roogã\" = she is sweeping the room.",
+        "explainFr": "Le dictionnaire : « A pɩɩgda roogã » = elle balaie la chambre."
+      },
+      {
+        "id": "mo-k6b2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bathe, wash\" in Mooré?",
+        "questionFr": "Comment dit-on « Se laver » en mooré ?",
+        "correctAnswer": "So koom",
+        "options": [
+          "Yẽn sẽsdga",
+          "Pɩɩge",
+          "So koom",
+          "Tʋʋmde"
+        ],
+        "explain": "\"So koom\" = Bathe, wash.",
+        "explainFr": "« So koom » = Se laver."
+      }
+    ]
+  },
+  {
+    "id": "mo-k6b-3",
+    "stageId": "moore-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Fo rɩɩme? After school",
+    "titleFr": "Fo rɩɩme ? Après l'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k6b3-q1",
+        "type": "multiple-choice",
+        "question": "Noaga comes home from school. Ma asks \"Fo rɩɩme?\" What does she want to know?",
+        "questionFr": "Noaga rentre de l'école. Ma demande « Fo rɩɩme ? » Que veut-elle savoir ?",
+        "correctAnswer": "If he has eaten",
+        "options": [
+          "If he has eaten",
+          "If he has slept",
+          "If he has money",
+          "If he is sick"
+        ],
+        "correctAnswerFr": "S'il a mangé",
+        "optionsFr": [
+          "S'il a mangé",
+          "S'il a dormi",
+          "S'il a de l'argent",
+          "S'il est malade"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Fo rɩɩme?",
+          "reply": "Ayo, m ka rɩ ye!"
+        }
+      },
+      {
+        "id": "mo-k6b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Fo rɩɩme?\" mean?",
+        "questionFr": "Que veut dire « Fo rɩɩme? » ?",
+        "correctAnswer": "Have you eaten?",
+        "options": [
+          "Dream",
+          "Have you eaten?",
+          "Sleep, slumber",
+          "I am going to sleep"
+        ],
+        "correctAnswerFr": "As-tu mangé ?",
+        "optionsFr": [
+          "Rêve",
+          "As-tu mangé ?",
+          "Sommeil",
+          "Je vais dormir"
+        ],
+        "explain": "\"Fo rɩɩme?\" = have you eaten? An everyday sign of care.",
+        "explainFr": "« Fo rɩɩme ? » = as-tu mangé ? Un signe d'attention de tous les jours."
+      },
+      {
+        "id": "mo-k6b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"M rɩɩme\" mean?",
+        "questionFr": "Que veut dire « M rɩɩme » ?",
+        "correctAnswer": "I have eaten",
+        "options": [
+          "I have eaten",
+          "Have you eaten?",
+          "Sleep, slumber",
+          "I am going to sleep"
+        ],
+        "correctAnswerFr": "J'ai mangé",
+        "optionsFr": [
+          "J'ai mangé",
+          "As-tu mangé ?",
+          "Sommeil",
+          "Je vais dormir"
+        ],
+        "explain": "\"M rɩɩme\" = I have eaten.",
+        "explainFr": "« M rɩɩme » = J'ai mangé."
+      },
+      {
+        "id": "mo-k6b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"M ka rɩ ye\" mean?",
+        "questionFr": "Que veut dire « M ka rɩ ye » ?",
+        "correctAnswer": "I have not eaten",
+        "options": [
+          "Have you eaten?",
+          "I have eaten",
+          "I have not eaten",
+          "Dream"
+        ],
+        "correctAnswerFr": "Je n'ai pas mangé",
+        "optionsFr": [
+          "As-tu mangé ?",
+          "J'ai mangé",
+          "Je n'ai pas mangé",
+          "Rêve"
+        ],
+        "explain": "\"Ka … ye\" = not.",
+        "explainFr": "« Ka … ye » = ne … pas."
+      },
+      {
+        "id": "mo-k6b3-q5",
+        "type": "multiple-choice",
+        "question": "You ate at school. What do you answer?",
+        "questionFr": "Tu as mangé à l'école. Que réponds-tu ?",
+        "correctAnswer": "N-ye, m rɩɩme",
+        "options": [
+          "N-ye, m rɩɩme",
+          "Ayo, m ka rɩ ye",
+          "M na n gũs",
+          "Kom n tar-m"
+        ]
+      },
+      {
+        "id": "mo-k6b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"M na n gũs\" mean?",
+        "questionFr": "Que veut dire « M na n gũs » ?",
+        "correctAnswer": "I am going to sleep",
+        "options": [
+          "I am going to sleep",
+          "Dream",
+          "I have eaten",
+          "I have not eaten"
+        ],
+        "correctAnswerFr": "Je vais dormir",
+        "optionsFr": [
+          "Je vais dormir",
+          "Rêve",
+          "J'ai mangé",
+          "Je n'ai pas mangé"
+        ],
+        "explain": "\"Gũsi\" = sleep; \"na n\" = will.",
+        "explainFr": "« Gũsi » = dormir ; « na n » = va."
+      },
+      {
+        "id": "mo-k6b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Gõeem\" mean?",
+        "questionFr": "Que veut dire « Gõeem » ?",
+        "correctAnswer": "Sleep, slumber",
+        "options": [
+          "Have you eaten?",
+          "I have eaten",
+          "Sleep, slumber",
+          "I am going to sleep"
+        ],
+        "correctAnswerFr": "Sommeil",
+        "optionsFr": [
+          "As-tu mangé ?",
+          "J'ai mangé",
+          "Sommeil",
+          "Je vais dormir"
+        ],
+        "explain": "\"Gõeem\" = Sleep, slumber.",
+        "explainFr": "« Gõeem » = Sommeil."
+      },
+      {
+        "id": "mo-k6b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Zãmsdo\" mean?",
+        "questionFr": "Que veut dire « Zãmsdo » ?",
+        "correctAnswer": "Dream",
+        "options": [
+          "Sleep, slumber",
+          "Have you eaten?",
+          "Dream",
+          "I have eaten"
+        ],
+        "correctAnswerFr": "Rêve",
+        "optionsFr": [
+          "Sommeil",
+          "As-tu mangé ?",
+          "Rêve",
+          "J'ai mangé"
+        ],
+        "explain": "\"Zãmsdo\" = Dream.",
+        "explainFr": "« Zãmsdo » = Rêve."
+      },
+      {
+        "id": "mo-k6b3-q9",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Fo ka rɩ ye? Wa n rɩ!\"",
+        "questionFr": "Fais ce que demande Rasmata : « Fo ka rɩ ye? Wa n rɩ! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Not eaten? Come and eat!",
+        "explainFr": "Pas mangé ? Viens manger !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Fo ka rɩ ye? Wa n rɩ!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k6b3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sleep, slumber\" in Mooré?",
+        "questionFr": "Comment dit-on « Sommeil » en mooré ?",
+        "correctAnswer": "Gõeem",
+        "options": [
+          "M ka rɩ ye",
+          "Fo rɩɩme?",
+          "Gõeem",
+          "M na n gũs"
+        ],
+        "explain": "\"Gõeem\" = Sleep, slumber.",
+        "explainFr": "« Gõeem » = Sommeil."
+      },
+      {
+        "id": "mo-k6b3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have not eaten\" in Mooré?",
+        "questionFr": "Comment dit-on « Je n'ai pas mangé » en mooré ?",
+        "correctAnswer": "M ka rɩ ye",
+        "options": [
+          "M ka rɩ ye",
+          "Gõeem",
+          "M rɩɩme",
+          "Zãmsdo"
+        ],
+        "explain": "\"Ka … ye\" = not.",
+        "explainFr": "« Ka … ye » = ne … pas."
+      },
+      {
+        "id": "mo-k6b3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Have you eaten?\" in Mooré?",
+        "questionFr": "Comment dit-on « As-tu mangé ? » en mooré ?",
+        "correctAnswer": "Fo rɩɩme?",
+        "options": [
+          "Fo rɩɩme?",
+          "Gõeem",
+          "M ka rɩ ye",
+          "M na n gũs"
+        ],
+        "explain": "\"Fo rɩɩme?\" = have you eaten? An everyday sign of care.",
+        "explainFr": "« Fo rɩɩme ? » = as-tu mangé ? Un signe d'attention de tous les jours."
+      },
+      {
+        "id": "mo-k6b3-q13",
+        "type": "multiple-choice",
+        "question": "Rasmata yawns: \"M tadgame, m na n gũs.\" What does she want?",
+        "questionFr": "Rasmata bâille : « M tadgame, m na n gũs. » Que veut-elle ?",
+        "correctAnswer": "To sleep",
+        "options": [
+          "To sleep",
+          "To eat",
+          "To dance",
+          "To shop"
+        ],
+        "correctAnswerFr": "Dormir",
+        "optionsFr": [
+          "Dormir",
+          "Manger",
+          "Danser",
+          "Faire des courses"
+        ]
+      },
+      {
+        "id": "mo-k6b3-q14",
+        "type": "type-answer",
+        "question": "Type \"Sleep, slumber\" in Mooré",
+        "questionFr": "Écris « Sommeil » en mooré",
+        "correctAnswer": "Gõeem",
+        "explain": "\"Gõeem\" = Sleep, slumber.",
+        "explainFr": "« Gõeem » = Sommeil."
+      },
+      {
+        "id": "mo-k6b3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am going to sleep\" in Mooré?",
+        "questionFr": "Comment dit-on « Je vais dormir » en mooré ?",
+        "correctAnswer": "M na n gũs",
+        "options": [
+          "Gõeem",
+          "M na n gũs",
+          "Zãmsdo",
+          "M rɩɩme"
+        ],
+        "explain": "\"Gũsi\" = sleep; \"na n\" = will.",
+        "explainFr": "« Gũsi » = dormir ; « na n » = va."
+      },
+      {
+        "id": "mo-k6b3-q16",
+        "type": "type-answer",
+        "question": "Type \"I have eaten\" in Mooré",
+        "questionFr": "Écris « J'ai mangé » en mooré",
+        "correctAnswer": "M rɩɩme",
+        "explain": "\"M rɩɩme\" = I have eaten.",
+        "explainFr": "« M rɩɩme » = J'ai mangé."
+      },
+      {
+        "id": "mo-k6b3-q17",
+        "type": "type-answer",
+        "question": "Say you have eaten.",
+        "questionFr": "Dis que tu as mangé.",
+        "correctAnswer": "M rɩɩme"
+      },
+      {
+        "id": "mo-k6b3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dream\" in Mooré?",
+        "questionFr": "Comment dit-on « Rêve » en mooré ?",
+        "correctAnswer": "Zãmsdo",
+        "options": [
+          "Gõeem",
+          "Zãmsdo",
+          "M rɩɩme",
+          "Fo rɩɩme?"
+        ],
+        "explain": "\"Zãmsdo\" = Dream.",
+        "explainFr": "« Zãmsdo » = Rêve."
+      },
+      {
+        "id": "mo-k6b3-q19",
+        "type": "type-answer",
+        "question": "Type \"Have you eaten?\" in Mooré",
+        "questionFr": "Écris « As-tu mangé ? » en mooré",
+        "correctAnswer": "Fo rɩɩme",
+        "explain": "\"Fo rɩɩme?\" = have you eaten? An everyday sign of care.",
+        "explainFr": "« Fo rɩɩme ? » = as-tu mangé ? Un signe d'attention de tous les jours."
+      },
+      {
+        "id": "mo-k6b3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have eaten\" in Mooré?",
+        "questionFr": "Comment dit-on « J'ai mangé » en mooré ?",
+        "correctAnswer": "M rɩɩme",
+        "options": [
+          "Gõeem",
+          "M rɩɩme",
+          "M na n gũs",
+          "M ka rɩ ye"
+        ],
+        "explain": "\"M rɩɩme\" = I have eaten.",
+        "explainFr": "« M rɩɩme » = J'ai mangé."
+      }
+    ]
+  },
+  {
+    "id": "mo-k6b-4",
+    "stageId": "moore-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Wẽnd na kõ-d yʋ-sõngo: bedtime",
+    "titleFr": "Wẽnd na kõ-d yʋ-sõngo : le coucher",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k6b4-q1",
+        "type": "multiple-choice",
+        "question": "Rasmata asks you to do something. Tap it in her room.",
+        "questionFr": "Rasmata te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Light the lantern",
+        "options": [
+          "Close the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Allumer la lanterne",
+        "optionsFr": [
+          "Fermer la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "Night is coming: light the lamp.",
+        "explainFr": "La nuit arrive : allume la lampe.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "off"
+          },
+          "line": "Yʋngo watame. Kosg fɩtlã."
+        }
+      },
+      {
+        "id": "mo-k6b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Wẽnd na kõ-d yʋ-sõngo\" mean?",
+        "questionFr": "Que veut dire « Wẽnd na kõ-d yʋ-sõngo » ?",
+        "correctAnswer": "Good night",
+        "options": [
+          "Good night",
+          "Sleep",
+          "Bed",
+          "Light the lamp"
+        ],
+        "correctAnswerFr": "Bonne nuit",
+        "optionsFr": [
+          "Bonne nuit",
+          "Dormir",
+          "Lit",
+          "Allume la lampe"
+        ],
+        "explain": "From the dictionary: \"may God give us a good night\".",
+        "explainFr": "Du dictionnaire : « que Dieu nous donne une bonne nuit »."
+      },
+      {
+        "id": "mo-k6b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kosg fɩtlã\" mean?",
+        "questionFr": "Que veut dire « Kosg fɩtlã » ?",
+        "correctAnswer": "Light the lamp",
+        "options": [
+          "Light the lamp",
+          "Sleep",
+          "Bed",
+          "Close the door"
+        ],
+        "correctAnswerFr": "Allume la lampe",
+        "optionsFr": [
+          "Allume la lampe",
+          "Dormir",
+          "Lit",
+          "Ferme la porte"
+        ],
+        "explain": "\"Kosge\" = light, kindle.",
+        "explainFr": "« Kosge » = allumer."
+      },
+      {
+        "id": "mo-k6b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Pag kʋlengã\" mean?",
+        "questionFr": "Que veut dire « Pag kʋlengã » ?",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Light the lamp",
+          "Good night",
+          "Night"
+        ],
+        "correctAnswerFr": "Ferme la porte",
+        "optionsFr": [
+          "Ferme la porte",
+          "Allume la lampe",
+          "Bonne nuit",
+          "Nuit"
+        ],
+        "explain": "\"Page\" = close; \"pake\" = open.",
+        "explainFr": "« Page » = fermer ; « pake » = ouvrir."
+      },
+      {
+        "id": "mo-k6b4-q5",
+        "type": "multiple-choice",
+        "question": "Rasmata asks you to do something. Tap it in her room.",
+        "questionFr": "Rasmata te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Fermer la porte",
+        "optionsFr": [
+          "Fermer la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Close the door for the night.",
+        "explainFr": "Ferme la porte pour la nuit.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "on"
+          },
+          "line": "Pag kʋlengã."
+        }
+      },
+      {
+        "id": "mo-k6b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Yʋngo\" mean?",
+        "questionFr": "Que veut dire « Yʋngo » ?",
+        "correctAnswer": "Night",
+        "options": [
+          "Bed",
+          "Sleep",
+          "Night",
+          "Close the door"
+        ],
+        "correctAnswerFr": "Nuit",
+        "optionsFr": [
+          "Lit",
+          "Dormir",
+          "Nuit",
+          "Ferme la porte"
+        ],
+        "explain": "\"Yʋngo\" = Night.",
+        "explainFr": "« Yʋngo » = Nuit."
+      },
+      {
+        "id": "mo-k6b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Gaosgo\" mean?",
+        "questionFr": "Que veut dire « Gaosgo » ?",
+        "correctAnswer": "Bed",
+        "options": [
+          "Night",
+          "Bed",
+          "Sleep",
+          "Good night"
+        ],
+        "correctAnswerFr": "Lit",
+        "optionsFr": [
+          "Nuit",
+          "Lit",
+          "Dormir",
+          "Bonne nuit"
+        ],
+        "explain": "\"Gaosgo\" = Bed.",
+        "explainFr": "« Gaosgo » = Lit."
+      },
+      {
+        "id": "mo-k6b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Gũsi\" mean?",
+        "questionFr": "Que veut dire « Gũsi » ?",
+        "correctAnswer": "Sleep",
+        "options": [
+          "Night",
+          "Good night",
+          "Sleep",
+          "Close the door"
+        ],
+        "correctAnswerFr": "Dormir",
+        "optionsFr": [
+          "Nuit",
+          "Bonne nuit",
+          "Dormir",
+          "Ferme la porte"
+        ],
+        "explain": "\"Gũsi\" = Sleep.",
+        "explainFr": "« Gũsi » = Dormir."
+      },
+      {
+        "id": "mo-k6b4-q9",
+        "type": "multiple-choice",
+        "question": "Ma goes to bed. What do you say?",
+        "questionFr": "Ma va se coucher. Que dis-tu ?",
+        "correctAnswer": "Wẽnd na kõ-d yʋ-sõngo",
+        "options": [
+          "Wẽnd na kõ-d yʋ-sõngo",
+          "Ne y yibeoogo",
+          "Kẽng ne laafɩ",
+          "Wa tɩ d rɩ"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "M na n gũs.",
+          "reply": "Wẽnd na kõ-d yʋ-sõngo!"
+        }
+      },
+      {
+        "id": "mo-k6b4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bed\" in Mooré?",
+        "questionFr": "Comment dit-on « Lit » en mooré ?",
+        "correctAnswer": "Gaosgo",
+        "options": [
+          "Gaosgo",
+          "Kosg fɩtlã",
+          "Yʋngo",
+          "Wẽnd na kõ-d yʋ-sõngo"
+        ],
+        "explain": "\"Gaosgo\" = Bed.",
+        "explainFr": "« Gaosgo » = Lit."
+      },
+      {
+        "id": "mo-k6b4-q11",
+        "type": "type-answer",
+        "question": "Type \"Night\" in Mooré",
+        "questionFr": "Écris « Nuit » en mooré",
+        "correctAnswer": "Yʋngo",
+        "explain": "\"Yʋngo\" = Night.",
+        "explainFr": "« Yʋngo » = Nuit."
+      },
+      {
+        "id": "mo-k6b4-q12",
+        "type": "type-answer",
+        "question": "Type \"Close the door\" in Mooré",
+        "questionFr": "Écris « Ferme la porte » en mooré",
+        "correctAnswer": "Pag kʋlengã",
+        "explain": "\"Page\" = close; \"pake\" = open.",
+        "explainFr": "« Page » = fermer ; « pake » = ouvrir."
+      },
+      {
+        "id": "mo-k6b4-q13",
+        "type": "multiple-choice",
+        "question": "Rasmata asks you to do something. Tap it in her room.",
+        "questionFr": "Rasmata te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Lamp out and sleep.",
+        "explainFr": "Éteins la lampe et dors.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Kiis fɩtlã, gũsi."
+        }
+      },
+      {
+        "id": "mo-k6b4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sleep\" in Mooré?",
+        "questionFr": "Comment dit-on « Dormir » en mooré ?",
+        "correctAnswer": "Gũsi",
+        "options": [
+          "Gaosgo",
+          "Yʋngo",
+          "Pag kʋlengã",
+          "Gũsi"
+        ],
+        "explain": "\"Gũsi\" = Sleep.",
+        "explainFr": "« Gũsi » = Dormir."
+      },
+      {
+        "id": "mo-k6b4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Light the lamp\" in Mooré?",
+        "questionFr": "Comment dit-on « Allume la lampe » en mooré ?",
+        "correctAnswer": "Kosg fɩtlã",
+        "options": [
+          "Gaosgo",
+          "Pag kʋlengã",
+          "Kosg fɩtlã",
+          "Wẽnd na kõ-d yʋ-sõngo"
+        ],
+        "explain": "\"Kosge\" = light, kindle.",
+        "explainFr": "« Kosge » = allumer."
+      },
+      {
+        "id": "mo-k6b4-q16",
+        "type": "type-answer",
+        "question": "Type \"Light the lamp\" in Mooré",
+        "questionFr": "Écris « Allume la lampe » en mooré",
+        "correctAnswer": "Kosg fɩtlã",
+        "explain": "\"Kosge\" = light, kindle.",
+        "explainFr": "« Kosge » = allumer."
+      },
+      {
+        "id": "mo-k6b4-q17",
+        "type": "multiple-choice",
+        "question": "Where do you sleep?",
+        "questionFr": "Où dors-tu ?",
+        "correctAnswer": "Gaosgo",
+        "options": [
+          "Gaosgo",
+          "Rʋko",
+          "Raaga",
+          "Bugum"
+        ],
+        "explain": "\"Gaosgo\" = a bed on posts.",
+        "explainFr": "« Gaosgo » = un lit sur piquets."
+      },
+      {
+        "id": "mo-k6b4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Night\" in Mooré?",
+        "questionFr": "Comment dit-on « Nuit » en mooré ?",
+        "correctAnswer": "Yʋngo",
+        "options": [
+          "Pag kʋlengã",
+          "Kosg fɩtlã",
+          "Wẽnd na kõ-d yʋ-sõngo",
+          "Yʋngo"
+        ],
+        "explain": "\"Yʋngo\" = Night.",
+        "explainFr": "« Yʋngo » = Nuit."
+      },
+      {
+        "id": "mo-k6b4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Close the door\" in Mooré?",
+        "questionFr": "Comment dit-on « Ferme la porte » en mooré ?",
+        "correctAnswer": "Pag kʋlengã",
+        "options": [
+          "Gaosgo",
+          "Yʋngo",
+          "Pag kʋlengã",
+          "Wẽnd na kõ-d yʋ-sõngo"
+        ],
+        "explain": "\"Page\" = close; \"pake\" = open.",
+        "explainFr": "« Page » = fermer ; « pake » = ouvrir."
+      },
+      {
+        "id": "mo-k6b4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Good night\" in Mooré?",
+        "questionFr": "Comment dit-on « Bonne nuit » en mooré ?",
+        "correctAnswer": "Wẽnd na kõ-d yʋ-sõngo",
+        "options": [
+          "Yʋngo",
+          "Gũsi",
+          "Wẽnd na kõ-d yʋ-sõngo",
+          "Kosg fɩtlã"
+        ],
+        "explain": "From the dictionary: \"may God give us a good night\".",
+        "explainFr": "Du dictionnaire : « que Dieu nous donne une bonne nuit »."
+      }
+    ]
+  },
+  {
+    "id": "mo-k6b-5",
+    "stageId": "moore-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the routine chest",
+    "titleFr": "Révision : le coffre de la routine",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k6b5-q1",
+        "type": "multiple-choice",
+        "question": "First thing in the morning, Noaga takes the broom: \"M pɩɩgda zakã.\" What is he doing?",
+        "questionFr": "Tôt le matin, Noaga prend le balai : « M pɩɩgda zakã. » Que fait-il ?",
+        "correctAnswer": "Sweeping the yard",
+        "options": [
+          "Sweeping the yard",
+          "Bathing",
+          "Eating",
+          "Sleeping"
+        ],
+        "correctAnswerFr": "Il balaie la cour",
+        "optionsFr": [
+          "Il balaie la cour",
+          "Il se lave",
+          "Il mange",
+          "Il dort"
+        ],
+        "explain": "Children sweep the compound (zaka) before school.",
+        "explainFr": "Les enfants balaient la cour (zaka) avant l'école."
+      },
+      {
+        "id": "mo-k6b5-q2",
+        "type": "multiple-choice",
+        "question": "Rasmata asks you to do something. Tap it in her room.",
+        "questionFr": "Rasmata te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Light the lantern",
+        "options": [
+          "Close the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Allumer la lanterne",
+        "optionsFr": [
+          "Fermer la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "Night is coming: light the lamp.",
+        "explainFr": "La nuit arrive : allume la lampe.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "off"
+          },
+          "line": "Yʋngo watame. Kosg fɩtlã."
+        }
+      },
+      {
+        "id": "mo-k6b5-q3",
+        "type": "type-answer",
+        "question": "Type \"Night\" in Mooré",
+        "questionFr": "Écris « Nuit » en mooré",
+        "correctAnswer": "Yʋngo",
+        "explain": "\"Yʋngo\" = Night.",
+        "explainFr": "« Yʋngo » = Nuit."
+      },
+      {
+        "id": "mo-k6b5-q4",
+        "type": "type-answer",
+        "question": "Type \"Light the lamp\" in Mooré",
+        "questionFr": "Écris « Allume la lampe » en mooré",
+        "correctAnswer": "Kosg fɩtlã",
+        "explain": "\"Kosge\" = light, kindle.",
+        "explainFr": "« Kosge » = allumer."
+      },
+      {
+        "id": "mo-k6b5-q5",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Fo ka rɩ ye? Wa n rɩ!\"",
+        "questionFr": "Fais ce que demande Rasmata : « Fo ka rɩ ye? Wa n rɩ! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Not eaten? Come and eat!",
+        "explainFr": "Pas mangé ? Viens manger !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Fo ka rɩ ye? Wa n rɩ!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k6b5-q6",
+        "type": "type-answer",
+        "question": "Type \"Have you eaten?\" in Mooré",
+        "questionFr": "Écris « As-tu mangé ? » en mooré",
+        "correctAnswer": "Fo rɩɩme",
+        "explain": "\"Fo rɩɩme?\" = have you eaten? An everyday sign of care.",
+        "explainFr": "« Fo rɩɩme ? » = as-tu mangé ? Un signe d'attention de tous les jours."
+      },
+      {
+        "id": "mo-k6b5-q7",
+        "type": "multiple-choice",
+        "question": "Before school you put on your uniform. Which words?",
+        "questionFr": "Avant l'école tu mets ton uniforme. Quels mots ?",
+        "correctAnswer": "Ning f fuugu",
+        "options": [
+          "Ning f fuugu",
+          "Pɩɩge",
+          "So koom",
+          "Neke"
+        ]
+      },
+      {
+        "id": "mo-k6b5-q8",
+        "type": "multiple-choice",
+        "question": "Rasmata asks you to do something. Tap it in her room.",
+        "questionFr": "Rasmata te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "Open the door for the morning air.",
+        "explainFr": "Ouvre la porte pour l'air du matin.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "off"
+          },
+          "line": "Pak kʋlengã."
+        }
+      },
+      {
+        "id": "mo-k6b5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Morning\" in Mooré?",
+        "questionFr": "Comment dit-on « Matin » en mooré ?",
+        "correctAnswer": "Yibeoogo",
+        "options": [
+          "Fɩtla",
+          "Pak kʋlengã",
+          "Neke",
+          "Yibeoogo"
+        ],
+        "explain": "\"Yibeoogo\" = Morning.",
+        "explainFr": "« Yibeoogo » = Matin."
+      },
+      {
+        "id": "mo-k6b5-q10",
+        "type": "multiple-choice",
+        "question": "Rasmata greets Ma in the morning. Which greeting?",
+        "questionFr": "Rasmata salue Ma le matin. Quelle salutation ?",
+        "correctAnswer": "Ne y yibeoogo, Ma",
+        "options": [
+          "Ne y yibeoogo, Ma",
+          "Ne y yʋngo, Ma",
+          "Kẽng ne laafɩ, Ma",
+          "Ne y zaabre, Ma"
+        ]
+      },
+      {
+        "id": "mo-k6b5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Kiis fɩtlã\" mean?",
+        "questionFr": "Que veut dire « Kiis fɩtlã » ?",
+        "correctAnswer": "Put out the lamp",
+        "options": [
+          "Morning",
+          "Put out the lamp",
+          "Oil lamp",
+          "Wake up"
+        ],
+        "correctAnswerFr": "Éteins la lampe",
+        "optionsFr": [
+          "Matin",
+          "Éteins la lampe",
+          "Lampe à pétrole",
+          "Réveille-toi"
+        ],
+        "explain": "\"Kiise\" = put out: the dictionary has \"Kiis bugmã\" = put out the fire.",
+        "explainFr": "« Kiise » = éteindre : le dictionnaire a « Kiis bugmã » = éteins le feu."
+      },
+      {
+        "id": "mo-k6b5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wake up\" in Mooré?",
+        "questionFr": "Comment dit-on « Réveille-toi » en mooré ?",
+        "correctAnswer": "Neke",
+        "options": [
+          "Kiis fɩtlã",
+          "Yibeoogo",
+          "Neke",
+          "Kʋlenga"
+        ],
+        "explain": "The dictionary: \"A gũsame n neke\" = he slept and woke up.",
+        "explainFr": "Le dictionnaire : « A gũsame n neke » = il a dormi et s'est réveillé."
+      },
+      {
+        "id": "mo-k6b5-q13",
+        "type": "type-answer",
+        "question": "Type \"Sleep, slumber\" in Mooré",
+        "questionFr": "Écris « Sommeil » en mooré",
+        "correctAnswer": "Gõeem",
+        "explain": "\"Gõeem\" = Sleep, slumber.",
+        "explainFr": "« Gõeem » = Sommeil."
+      },
+      {
+        "id": "mo-k6b5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Gaosgo\" mean?",
+        "questionFr": "Que veut dire « Gaosgo » ?",
+        "correctAnswer": "Bed",
+        "options": [
+          "Night",
+          "Bed",
+          "Sleep",
+          "Good night"
+        ],
+        "correctAnswerFr": "Lit",
+        "optionsFr": [
+          "Nuit",
+          "Lit",
+          "Dormir",
+          "Bonne nuit"
+        ],
+        "explain": "\"Gaosgo\" = Bed.",
+        "explainFr": "« Gaosgo » = Lit."
+      },
+      {
+        "id": "mo-k6b5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Work, chore\" in Mooré?",
+        "questionFr": "Comment dit-on « Travail, corvée » en mooré ?",
+        "correctAnswer": "Tʋʋmde",
+        "options": [
+          "Pɩɩge",
+          "Yẽna",
+          "Tʋʋmde",
+          "So koom"
+        ],
+        "explain": "\"Tʋʋmde\" = Work, chore.",
+        "explainFr": "« Tʋʋmde » = Travail, corvée."
+      },
+      {
+        "id": "mo-k6b5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sweep\" in Mooré?",
+        "questionFr": "Comment dit-on « Balayer » en mooré ?",
+        "correctAnswer": "Pɩɩge",
+        "options": [
+          "So koom",
+          "Yẽna",
+          "Pɩɩge",
+          "Yẽn sẽsdga"
+        ],
+        "explain": "The dictionary: \"A pɩɩgda roogã\" = she is sweeping the room.",
+        "explainFr": "Le dictionnaire : « A pɩɩgda roogã » = elle balaie la chambre."
+      },
+      {
+        "id": "mo-k6b5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Zãmsdo\" mean?",
+        "questionFr": "Que veut dire « Zãmsdo » ?",
+        "correctAnswer": "Dream",
+        "options": [
+          "Sleep, slumber",
+          "Have you eaten?",
+          "Dream",
+          "I have eaten"
+        ],
+        "correctAnswerFr": "Rêve",
+        "optionsFr": [
+          "Sommeil",
+          "As-tu mangé ?",
+          "Rêve",
+          "J'ai mangé"
+        ],
+        "explain": "\"Zãmsdo\" = Dream.",
+        "explainFr": "« Zãmsdo » = Rêve."
+      },
+      {
+        "id": "mo-k6b5-q18",
+        "type": "multiple-choice",
+        "question": "You ate at school. What do you answer?",
+        "questionFr": "Tu as mangé à l'école. Que réponds-tu ?",
+        "correctAnswer": "N-ye, m rɩɩme",
+        "options": [
+          "N-ye, m rɩɩme",
+          "Ayo, m ka rɩ ye",
+          "M na n gũs",
+          "Kom n tar-m"
+        ]
+      },
+      {
+        "id": "mo-k6b5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Yʋngo\" mean?",
+        "questionFr": "Que veut dire « Yʋngo » ?",
+        "correctAnswer": "Night",
+        "options": [
+          "Bed",
+          "Sleep",
+          "Night",
+          "Close the door"
+        ],
+        "correctAnswerFr": "Nuit",
+        "optionsFr": [
+          "Lit",
+          "Dormir",
+          "Nuit",
+          "Ferme la porte"
+        ],
+        "explain": "\"Yʋngo\" = Night.",
+        "explainFr": "« Yʋngo » = Nuit."
+      },
+      {
+        "id": "mo-k6b5-q20",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Wa ne koom.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Wa ne koom. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "Fetch water: bring the water.",
+        "explainFr": "Va chercher de l'eau : apporte l'eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Wa ne koom.",
+          "npc": "woman"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mo-k6b-6",
+    "stageId": "moore-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A day in Rasmata's house",
+    "titleFr": "Une journée chez Rasmata",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k6b6-q1",
+        "type": "multiple-choice",
+        "question": "Rasmata asks you to do something. Tap it in her room.",
+        "questionFr": "Rasmata te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Morning: lamp out.",
+        "explainFr": "Le matin : éteins la lampe.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Rasmata, neke! Kiis fɩtlã."
+        }
+      },
+      {
+        "id": "mo-k6b6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Pag kʋlengã\" mean?",
+        "questionFr": "Que veut dire « Pag kʋlengã » ?",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Light the lamp",
+          "Good night",
+          "Night"
+        ],
+        "correctAnswerFr": "Ferme la porte",
+        "optionsFr": [
+          "Ferme la porte",
+          "Allume la lampe",
+          "Bonne nuit",
+          "Nuit"
+        ],
+        "explain": "\"Page\" = close; \"pake\" = open.",
+        "explainFr": "« Page » = fermer ; « pake » = ouvrir."
+      },
+      {
+        "id": "mo-k6b6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Night\" in Mooré?",
+        "questionFr": "Comment dit-on « Nuit » en mooré ?",
+        "correctAnswer": "Yʋngo",
+        "options": [
+          "Pag kʋlengã",
+          "Kosg fɩtlã",
+          "Wẽnd na kõ-d yʋ-sõngo",
+          "Yʋngo"
+        ],
+        "explain": "\"Yʋngo\" = Night.",
+        "explainFr": "« Yʋngo » = Nuit."
+      },
+      {
+        "id": "mo-k6b6-q4",
+        "type": "multiple-choice",
+        "question": "Rasmata asks you to do something. Tap it in her room.",
+        "questionFr": "Rasmata te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "Open the door.",
+        "explainFr": "Ouvre la porte.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "off"
+          },
+          "line": "Pak kʋlengã."
+        }
+      },
+      {
+        "id": "mo-k6b6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Work, chore\" in Mooré?",
+        "questionFr": "Comment dit-on « Travail, corvée » en mooré ?",
+        "correctAnswer": "Tʋʋmde",
+        "options": [
+          "Pɩɩge",
+          "Yẽna",
+          "Tʋʋmde",
+          "So koom"
+        ],
+        "explain": "\"Tʋʋmde\" = Work, chore.",
+        "explainFr": "« Tʋʋmde » = Travail, corvée."
+      },
+      {
+        "id": "mo-k6b6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Pɩɩge\" mean?",
+        "questionFr": "Que veut dire « Pɩɩge » ?",
+        "correctAnswer": "Sweep",
+        "options": [
+          "Sweep",
+          "Teeth",
+          "Toothbrush",
+          "Put on your clothes"
+        ],
+        "correctAnswerFr": "Balayer",
+        "optionsFr": [
+          "Balayer",
+          "Dents",
+          "Brosse à dents",
+          "Mets tes habits"
+        ],
+        "explain": "The dictionary: \"A pɩɩgda roogã\" = she is sweeping the room.",
+        "explainFr": "Le dictionnaire : « A pɩɩgda roogã » = elle balaie la chambre."
+      },
+      {
+        "id": "mo-k6b6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Wa ne koom.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Wa ne koom. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "Fetch water.",
+        "explainFr": "Va chercher de l'eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Wa ne koom.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k6b6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kʋlenga\" mean?",
+        "questionFr": "Que veut dire « Kʋlenga » ?",
+        "correctAnswer": "Door",
+        "options": [
+          "Oil lamp",
+          "Door",
+          "Morning",
+          "Wake up"
+        ],
+        "correctAnswerFr": "Porte",
+        "optionsFr": [
+          "Lampe à pétrole",
+          "Porte",
+          "Matin",
+          "Réveille-toi"
+        ],
+        "explain": "\"Kʋlenga\" = Door.",
+        "explainFr": "« Kʋlenga » = Porte."
+      },
+      {
+        "id": "mo-k6b6-q9",
+        "type": "type-answer",
+        "question": "Type \"Have you eaten?\" in Mooré",
+        "questionFr": "Écris « As-tu mangé ? » en mooré",
+        "correctAnswer": "Fo rɩɩme",
+        "explain": "\"Fo rɩɩme?\" = have you eaten? An everyday sign of care.",
+        "explainFr": "« Fo rɩɩme ? » = as-tu mangé ? Un signe d'attention de tous les jours."
+      },
+      {
+        "id": "mo-k6b6-q10",
+        "type": "multiple-choice",
+        "question": "After school: \"Fo rɩɩme?\" You have not eaten. You say:",
+        "questionFr": "Après l'école : « Fo rɩɩme ? » Tu n'as pas mangé. Tu dis :",
+        "correctAnswer": "Ayo, m ka rɩ ye",
+        "options": [
+          "Ayo, m ka rɩ ye",
+          "N-ye, m rɩɩme",
+          "M rɩɩme n tɩge",
+          "Wẽnd na kõ-d yʋ-sõngo"
+        ]
+      },
+      {
+        "id": "mo-k6b6-q11",
+        "type": "type-answer",
+        "question": "Type \"Bathe, wash\" in Mooré",
+        "questionFr": "Écris « Se laver » en mooré",
+        "correctAnswer": "So koom",
+        "explain": "\"So koom\" = Bathe, wash.",
+        "explainFr": "« So koom » = Se laver."
+      },
+      {
+        "id": "mo-k6b6-q12",
+        "type": "multiple-choice",
+        "question": "Before school you put on your uniform. Which words?",
+        "questionFr": "Avant l'école tu mets ton uniforme. Quels mots ?",
+        "correctAnswer": "Ning f fuugu",
+        "options": [
+          "Ning f fuugu",
+          "Pɩɩge",
+          "So koom",
+          "Neke"
+        ]
+      },
+      {
+        "id": "mo-k6b6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Wa n rɩ!\"",
+        "questionFr": "Fais ce que demande Rasmata : « Wa n rɩ! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Come and eat.",
+        "explainFr": "Viens manger.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Wa n rɩ!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k6b6-q14",
+        "type": "type-answer",
+        "question": "Say \"wake up\".",
+        "questionFr": "Dis « réveille-toi ».",
+        "correctAnswer": "Neke"
+      },
+      {
+        "id": "mo-k6b6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"M na n gũs\" mean?",
+        "questionFr": "Que veut dire « M na n gũs » ?",
+        "correctAnswer": "I am going to sleep",
+        "options": [
+          "I am going to sleep",
+          "Dream",
+          "I have eaten",
+          "I have not eaten"
+        ],
+        "correctAnswerFr": "Je vais dormir",
+        "optionsFr": [
+          "Je vais dormir",
+          "Rêve",
+          "J'ai mangé",
+          "Je n'ai pas mangé"
+        ],
+        "explain": "\"Gũsi\" = sleep; \"na n\" = will.",
+        "explainFr": "« Gũsi » = dormir ; « na n » = va."
+      },
+      {
+        "id": "mo-k6b6-q16",
+        "type": "multiple-choice",
+        "question": "Rasmata asks you to do something. Tap it in her room.",
+        "questionFr": "Rasmata te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Fermer la porte",
+        "optionsFr": [
+          "Fermer la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Night: close the door.",
+        "explainFr": "La nuit : ferme la porte.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "on"
+          },
+          "line": "Yʋngo watame. Pag kʋlengã."
+        }
+      },
+      {
+        "id": "mo-k6b6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Open the door\" in Mooré?",
+        "questionFr": "Comment dit-on « Ouvre la porte » en mooré ?",
+        "correctAnswer": "Pak kʋlengã",
+        "options": [
+          "Neke",
+          "Fɩtla",
+          "Yibeoogo",
+          "Pak kʋlengã"
+        ],
+        "explain": "\"Pak kʋlengã\" = Open the door.",
+        "explainFr": "« Pak kʋlengã » = Ouvre la porte."
+      },
+      {
+        "id": "mo-k6b6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Put on your clothes\" in Mooré?",
+        "questionFr": "Comment dit-on « Mets tes habits » en mooré ?",
+        "correctAnswer": "Ning f fuugu",
+        "options": [
+          "Ning f fuugu",
+          "Yẽna",
+          "Tʋʋmde",
+          "Yẽn sẽsdga"
+        ],
+        "explain": "\"Ning fuugu\" = dress (dictionary): put on the clothes.",
+        "explainFr": "« Ning fuugu » = habiller (dictionnaire) : mettre les habits."
+      },
+      {
+        "id": "mo-k6b6-q19",
+        "type": "type-answer",
+        "question": "Type \"Toothbrush\" in Mooré",
+        "questionFr": "Écris « Brosse à dents » en mooré",
+        "correctAnswer": "Yẽn sẽsdga",
+        "explain": "\"Yẽna\" = teeth: many people still clean them with a chewing stick from the neem tree.",
+        "explainFr": "« Yẽna » = les dents : beaucoup les nettoient encore avec un bâtonnet de neem."
+      },
+      {
+        "id": "mo-k6b6-q20",
+        "type": "multiple-choice",
+        "question": "Rasmata yawns: \"M tadgame, m na n gũs.\" What does she want?",
+        "questionFr": "Rasmata bâille : « M tadgame, m na n gũs. » Que veut-elle ?",
+        "correctAnswer": "To sleep",
+        "options": [
+          "To sleep",
+          "To eat",
+          "To dance",
+          "To shop"
+        ],
+        "correctAnswerFr": "Dormir",
+        "optionsFr": [
+          "Dormir",
+          "Manger",
+          "Danser",
+          "Faire des courses"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mo-k6b-7",
+    "stageId": "moore-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The routine test",
+    "titleFr": "L'épreuve de la routine",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k6b7-q1",
+        "type": "multiple-choice",
+        "question": "The routine test. Put the day in order: wake up, bathe, eat, sleep.",
+        "questionFr": "L'épreuve de la routine. Mets la journée dans l'ordre : réveil, toilette, repas, sommeil.",
+        "correctAnswer": "Neke, so koom, rɩ, gũsi",
+        "options": [
+          "Neke, so koom, rɩ, gũsi",
+          "Gũsi, rɩ, so koom, neke",
+          "Rɩ, gũsi, neke, so koom",
+          "So koom, gũsi, neke, rɩ"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Wilg-m!"
+        }
+      },
+      {
+        "id": "mo-k6b7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Pak kʋlengã\" mean?",
+        "questionFr": "Que veut dire « Pak kʋlengã » ?",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Wake up",
+          "Morning",
+          "Door",
+          "Open the door"
+        ],
+        "correctAnswerFr": "Ouvre la porte",
+        "optionsFr": [
+          "Réveille-toi",
+          "Matin",
+          "Porte",
+          "Ouvre la porte"
+        ],
+        "explain": "\"Pak kʋlengã\" = Open the door.",
+        "explainFr": "« Pak kʋlengã » = Ouvre la porte."
+      },
+      {
+        "id": "mo-k6b7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Teeth\" in Mooré?",
+        "questionFr": "Comment dit-on « Dents » en mooré ?",
+        "correctAnswer": "Yẽna",
+        "options": [
+          "Yẽna",
+          "So koom",
+          "Yẽn sẽsdga",
+          "Tʋʋmde"
+        ],
+        "explain": "\"Yẽna\" = Teeth.",
+        "explainFr": "« Yẽna » = Dents."
+      },
+      {
+        "id": "mo-k6b7-m3",
+        "type": "multiple-choice",
+        "question": "Before school you put on your uniform. Which words?",
+        "questionFr": "Avant l'école tu mets ton uniforme. Quels mots ?",
+        "correctAnswer": "Ning f fuugu",
+        "options": [
+          "Ning f fuugu",
+          "Pɩɩge",
+          "So koom",
+          "Neke"
+        ]
+      },
+      {
+        "id": "mo-k6b7-m4",
+        "type": "multiple-choice",
+        "question": "Where do you sleep?",
+        "questionFr": "Où dors-tu ?",
+        "correctAnswer": "Gaosgo",
+        "options": [
+          "Gaosgo",
+          "Rʋko",
+          "Raaga",
+          "Bugum"
+        ],
+        "explain": "\"Gaosgo\" = a bed on posts.",
+        "explainFr": "« Gaosgo » = un lit sur piquets."
+      },
+      {
+        "id": "mo-k6b7-m5",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata asks: \"Wa ne koom.\"",
+        "questionFr": "Fais ce que demande Rasmata : « Wa ne koom. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "Fetch water.",
+        "explainFr": "Va chercher de l'eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Wa ne koom.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "mo-k6b7-m6",
+        "type": "type-answer",
+        "question": "Type \"Have you eaten?\" in Mooré",
+        "questionFr": "Écris « As-tu mangé ? » en mooré",
+        "correctAnswer": "Fo rɩɩme",
+        "explain": "\"Fo rɩɩme?\" = have you eaten? An everyday sign of care.",
+        "explainFr": "« Fo rɩɩme ? » = as-tu mangé ? Un signe d'attention de tous les jours."
+      },
+      {
+        "id": "mo-k6b7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Yibeoogo\" mean?",
+        "questionFr": "Que veut dire « Yibeoogo » ?",
+        "correctAnswer": "Morning",
+        "options": [
+          "Morning",
+          "Put out the lamp",
+          "Oil lamp",
+          "Wake up"
+        ],
+        "correctAnswerFr": "Matin",
+        "optionsFr": [
+          "Matin",
+          "Éteins la lampe",
+          "Lampe à pétrole",
+          "Réveille-toi"
+        ],
+        "explain": "\"Yibeoogo\" = Morning.",
+        "explainFr": "« Yibeoogo » = Matin."
+      },
+      {
+        "id": "mo-k6b7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Yʋngo\" mean?",
+        "questionFr": "Que veut dire « Yʋngo » ?",
+        "correctAnswer": "Night",
+        "options": [
+          "Bed",
+          "Sleep",
+          "Night",
+          "Close the door"
+        ],
+        "correctAnswerFr": "Nuit",
+        "optionsFr": [
+          "Lit",
+          "Dormir",
+          "Nuit",
+          "Ferme la porte"
+        ],
+        "explain": "\"Yʋngo\" = Night.",
+        "explainFr": "« Yʋngo » = Nuit."
+      },
+      {
+        "id": "mo-k6b7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Close the door\" in Mooré?",
+        "questionFr": "Comment dit-on « Ferme la porte » en mooré ?",
+        "correctAnswer": "Pag kʋlengã",
+        "options": [
+          "Gaosgo",
+          "Yʋngo",
+          "Pag kʋlengã",
+          "Wẽnd na kõ-d yʋ-sõngo"
+        ],
+        "explain": "\"Page\" = close; \"pake\" = open.",
+        "explainFr": "« Page » = fermer ; « pake » = ouvrir."
+      },
+      {
+        "id": "mo-k6b7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"M na n gũs\" mean?",
+        "questionFr": "Que veut dire « M na n gũs » ?",
+        "correctAnswer": "I am going to sleep",
+        "options": [
+          "I am going to sleep",
+          "Dream",
+          "I have eaten",
+          "I have not eaten"
+        ],
+        "correctAnswerFr": "Je vais dormir",
+        "optionsFr": [
+          "Je vais dormir",
+          "Rêve",
+          "J'ai mangé",
+          "Je n'ai pas mangé"
+        ],
+        "explain": "\"Gũsi\" = sleep; \"na n\" = will.",
+        "explainFr": "« Gũsi » = dormir ; « na n » = va."
+      },
+      {
+        "id": "mo-k6b7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Morning\" in Mooré?",
+        "questionFr": "Comment dit-on « Matin » en mooré ?",
+        "correctAnswer": "Yibeoogo",
+        "options": [
+          "Fɩtla",
+          "Pak kʋlengã",
+          "Neke",
+          "Yibeoogo"
+        ],
+        "explain": "\"Yibeoogo\" = Morning.",
+        "explainFr": "« Yibeoogo » = Matin."
+      },
+      {
+        "id": "mo-k6b7-m12",
+        "type": "type-answer",
+        "question": "Type \"Bathe, wash\" in Mooré",
+        "questionFr": "Écris « Se laver » en mooré",
+        "correctAnswer": "So koom",
+        "explain": "\"So koom\" = Bathe, wash.",
+        "explainFr": "« So koom » = Se laver."
+      },
+      {
+        "id": "mo-k6b7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wake up\" in Mooré?",
+        "questionFr": "Comment dit-on « Réveille-toi » en mooré ?",
+        "correctAnswer": "Neke",
+        "options": [
+          "Kiis fɩtlã",
+          "Yibeoogo",
+          "Neke",
+          "Kʋlenga"
+        ],
+        "explain": "The dictionary: \"A gũsame n neke\" = he slept and woke up.",
+        "explainFr": "Le dictionnaire : « A gũsame n neke » = il a dormi et s'est réveillé."
+      },
+      {
+        "id": "mo-k6b7-m14",
+        "type": "multiple-choice",
+        "question": "Rasmata asks you to do something. Tap it in her room.",
+        "questionFr": "Rasmata te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Morning: lamp out.",
+        "explainFr": "Le matin : éteins la lampe.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Rasmata, neke! Kiis fɩtlã."
+        }
+      },
+      {
+        "id": "mo-k6b7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Pɩɩge\" mean?",
+        "questionFr": "Que veut dire « Pɩɩge » ?",
+        "correctAnswer": "Sweep",
+        "options": [
+          "Sweep",
+          "Teeth",
+          "Toothbrush",
+          "Put on your clothes"
+        ],
+        "correctAnswerFr": "Balayer",
+        "optionsFr": [
+          "Balayer",
+          "Dents",
+          "Brosse à dents",
+          "Mets tes habits"
+        ],
+        "explain": "The dictionary: \"A pɩɩgda roogã\" = she is sweeping the room.",
+        "explainFr": "Le dictionnaire : « A pɩɩgda roogã » = elle balaie la chambre."
+      },
+      {
+        "id": "mo-k6b7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"M ka rɩ ye\" mean?",
+        "questionFr": "Que veut dire « M ka rɩ ye » ?",
+        "correctAnswer": "I have not eaten",
+        "options": [
+          "Have you eaten?",
+          "I have eaten",
+          "I have not eaten",
+          "Dream"
+        ],
+        "correctAnswerFr": "Je n'ai pas mangé",
+        "optionsFr": [
+          "As-tu mangé ?",
+          "J'ai mangé",
+          "Je n'ai pas mangé",
+          "Rêve"
+        ],
+        "explain": "\"Ka … ye\" = not.",
+        "explainFr": "« Ka … ye » = ne … pas."
+      },
+      {
+        "id": "mo-k6b7-m17",
+        "type": "type-answer",
+        "question": "Type \"Close the door\" in Mooré",
+        "questionFr": "Écris « Ferme la porte » en mooré",
+        "correctAnswer": "Pag kʋlengã",
+        "explain": "\"Page\" = close; \"pake\" = open.",
+        "explainFr": "« Page » = fermer ; « pake » = ouvrir."
+      },
+      {
+        "id": "mo-k6b7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Gõeem\" mean?",
+        "questionFr": "Que veut dire « Gõeem » ?",
+        "correctAnswer": "Sleep, slumber",
+        "options": [
+          "Have you eaten?",
+          "I have eaten",
+          "Sleep, slumber",
+          "I am going to sleep"
+        ],
+        "correctAnswerFr": "Sommeil",
+        "optionsFr": [
+          "As-tu mangé ?",
+          "J'ai mangé",
+          "Sommeil",
+          "Je vais dormir"
+        ],
+        "explain": "\"Gõeem\" = Sleep, slumber.",
+        "explainFr": "« Gõeem » = Sommeil."
+      },
+      {
+        "id": "mo-k6b7-q20",
+        "type": "multiple-choice",
+        "question": "Ma: \"Fo maanda bũmb fãa sõama!\" What does she say?",
+        "questionFr": "Ma : « Fo maanda bũmb fãa sõama ! » Que dit-elle ?",
+        "correctAnswer": "You do everything well!",
+        "options": [
+          "You do everything well!",
+          "You are dirty!",
+          "You are late!",
+          "Go to sleep!"
+        ],
+        "correctAnswerFr": "Tu fais tout bien !",
+        "optionsFr": [
+          "Tu fais tout bien !",
+          "Tu es sale !",
+          "Tu es en retard !",
+          "Va dormir !"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Fo maanda bũmb fãa sõama!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "mo-k6c-1",
+    "stageId": "moore-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Zakã pʋga, yɩnga: inside and outside",
+    "titleFr": "Zakã pʋga, yɩnga : dedans et dehors",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k6c1-q1",
+        "type": "multiple-choice",
+        "question": "Round and square houses stand around one yard, inside a wall. What is it called?",
+        "questionFr": "Des cases rondes et carrées autour d'une cour, dans un mur. Comment ça se dit ?",
+        "correctAnswer": "Zaka",
+        "options": [
+          "Zaka",
+          "Gaosgo",
+          "Kʋlenga",
+          "Fɩtla"
+        ]
+      },
+      {
+        "id": "mo-k6c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Zaka\" mean?",
+        "questionFr": "Que veut dire « Zaka » ?",
+        "correctAnswer": "Compound, home",
+        "options": [
+          "Sleeping place",
+          "Compound, home",
+          "Front yard",
+          "Outside"
+        ],
+        "correctAnswerFr": "Concession, maison",
+        "optionsFr": [
+          "Couchette",
+          "Concession, maison",
+          "Cour de devant",
+          "Dehors"
+        ],
+        "explain": "\"Zaka\" = the family compound: round and square houses around one yard, inside a wall.",
+        "explainFr": "« Zaka » = la concession familiale : cases rondes et carrées autour d'une cour, dans un mur."
+      },
+      {
+        "id": "mo-k6c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Zakã pʋga\" mean?",
+        "questionFr": "Que veut dire « Zakã pʋga » ?",
+        "correctAnswer": "Inside the house",
+        "options": [
+          "Front yard",
+          "Inside the house",
+          "Room, hut",
+          "Sleeping place"
+        ],
+        "correctAnswerFr": "Dans la maison",
+        "optionsFr": [
+          "Cour de devant",
+          "Dans la maison",
+          "Chambre, case",
+          "Couchette"
+        ],
+        "explain": "The dictionary: \"A kẽe zakã pʋga\" = he went into the house.",
+        "explainFr": "Le dictionnaire : « A kẽe zakã pʋga » = il est entré dans la maison."
+      },
+      {
+        "id": "mo-k6c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Yɩnga\" mean?",
+        "questionFr": "Que veut dire « Yɩnga » ?",
+        "correctAnswer": "Outside",
+        "options": [
+          "Sleeping place",
+          "Room, hut",
+          "Outside",
+          "Front yard"
+        ],
+        "correctAnswerFr": "Dehors",
+        "optionsFr": [
+          "Couchette",
+          "Chambre, case",
+          "Dehors",
+          "Cour de devant"
+        ],
+        "explain": "\"Yɩnga\" = Outside.",
+        "explainFr": "« Yɩnga » = Dehors."
+      },
+      {
+        "id": "mo-k6c1-q5",
+        "type": "multiple-choice",
+        "question": "It is raining. Ma: \"Kẽ zakã pʋga!\" Where should you go?",
+        "questionFr": "Il pleut. Ma : « Kẽ zakã pʋga ! » Où dois-tu aller ?",
+        "correctAnswer": "Inside",
+        "options": [
+          "Inside",
+          "Outside",
+          "To the market",
+          "To school"
+        ],
+        "correctAnswerFr": "Dedans",
+        "optionsFr": [
+          "Dedans",
+          "Dehors",
+          "Au marché",
+          "À l'école"
+        ]
+      },
+      {
+        "id": "mo-k6c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Sɩmande\" mean?",
+        "questionFr": "Que veut dire « Sɩmande » ?",
+        "correctAnswer": "Front yard",
+        "options": [
+          "Outside",
+          "Sleeping place",
+          "Compound, home",
+          "Front yard"
+        ],
+        "correctAnswerFr": "Cour de devant",
+        "optionsFr": [
+          "Dehors",
+          "Couchette",
+          "Concession, maison",
+          "Cour de devant"
+        ],
+        "explain": "\"Sɩmande\" = the yard in front of the house, where people sit in the evening.",
+        "explainFr": "« Sɩmande » = la cour devant la maison, où l'on s'assoit le soir."
+      },
+      {
+        "id": "mo-k6c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Roogo\" mean?",
+        "questionFr": "Que veut dire « Roogo » ?",
+        "correctAnswer": "Room, hut",
+        "options": [
+          "Inside the house",
+          "Compound, home",
+          "Sleeping place",
+          "Room, hut"
+        ],
+        "correctAnswerFr": "Chambre, case",
+        "optionsFr": [
+          "Dans la maison",
+          "Concession, maison",
+          "Couchette",
+          "Chambre, case"
+        ],
+        "explain": "\"Roogo\" = Room, hut.",
+        "explainFr": "« Roogo » = Chambre, case."
+      },
+      {
+        "id": "mo-k6c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Gãaga\" mean?",
+        "questionFr": "Que veut dire « Gãaga » ?",
+        "correctAnswer": "Sleeping place",
+        "options": [
+          "Sleeping place",
+          "Outside",
+          "Room, hut",
+          "Inside the house"
+        ],
+        "correctAnswerFr": "Couchette",
+        "optionsFr": [
+          "Couchette",
+          "Dehors",
+          "Chambre, case",
+          "Dans la maison"
+        ],
+        "explain": "\"Gãaga\" = Sleeping place.",
+        "explainFr": "« Gãaga » = Couchette."
+      },
+      {
+        "id": "mo-k6c1-q9",
+        "type": "multiple-choice",
+        "question": "The children play … (outside)",
+        "questionFr": "Les enfants jouent … (dehors)",
+        "correctAnswer": "Yɩnga",
+        "options": [
+          "Yɩnga",
+          "Zakã pʋga",
+          "Gaosgo",
+          "Rʋko"
+        ]
+      },
+      {
+        "id": "mo-k6c1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sleeping place\" in Mooré?",
+        "questionFr": "Comment dit-on « Couchette » en mooré ?",
+        "correctAnswer": "Gãaga",
+        "options": [
+          "Yɩnga",
+          "Gãaga",
+          "Zaka",
+          "Roogo"
+        ],
+        "explain": "\"Gãaga\" = Sleeping place.",
+        "explainFr": "« Gãaga » = Couchette."
+      },
+      {
+        "id": "mo-k6c1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Room, hut\" in Mooré?",
+        "questionFr": "Comment dit-on « Chambre, case » en mooré ?",
+        "correctAnswer": "Roogo",
+        "options": [
+          "Zakã pʋga",
+          "Roogo",
+          "Zaka",
+          "Gãaga"
+        ],
+        "explain": "\"Roogo\" = Room, hut.",
+        "explainFr": "« Roogo » = Chambre, case."
+      },
+      {
+        "id": "mo-k6c1-q12",
+        "type": "type-answer",
+        "question": "Type \"Compound, home\" in Mooré",
+        "questionFr": "Écris « Concession, maison » en mooré",
+        "correctAnswer": "Zaka",
+        "explain": "\"Zaka\" = the family compound: round and square houses around one yard, inside a wall.",
+        "explainFr": "« Zaka » = la concession familiale : cases rondes et carrées autour d'une cour, dans un mur."
+      },
+      {
+        "id": "mo-k6c1-q13",
+        "type": "multiple-choice",
+        "question": "Rasmata asks you to do something. Tap it in her room.",
+        "questionFr": "Rasmata te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "\"Yi\" = go out: open the door and go out to play.",
+        "explainFr": "« Yi » = sortir : ouvre la porte et sors jouer.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Yi yɩnga n reem. Pak kʋlengã."
+        }
+      },
+      {
+        "id": "mo-k6c1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Front yard\" in Mooré?",
+        "questionFr": "Comment dit-on « Cour de devant » en mooré ?",
+        "correctAnswer": "Sɩmande",
+        "options": [
+          "Yɩnga",
+          "Zaka",
+          "Sɩmande",
+          "Roogo"
+        ],
+        "explain": "\"Sɩmande\" = the yard in front of the house, where people sit in the evening.",
+        "explainFr": "« Sɩmande » = la cour devant la maison, où l'on s'assoit le soir."
+      },
+      {
+        "id": "mo-k6c1-q15",
+        "type": "type-answer",
+        "question": "Type \"Outside\" in Mooré",
+        "questionFr": "Écris « Dehors » en mooré",
+        "correctAnswer": "Yɩnga",
+        "explain": "\"Yɩnga\" = Outside.",
+        "explainFr": "« Yɩnga » = Dehors."
+      },
+      {
+        "id": "mo-k6c1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Inside the house\" in Mooré?",
+        "questionFr": "Comment dit-on « Dans la maison » en mooré ?",
+        "correctAnswer": "Zakã pʋga",
+        "options": [
+          "Gãaga",
+          "Zaka",
+          "Yɩnga",
+          "Zakã pʋga"
+        ],
+        "explain": "The dictionary: \"A kẽe zakã pʋga\" = he went into the house.",
+        "explainFr": "Le dictionnaire : « A kẽe zakã pʋga » = il est entré dans la maison."
+      },
+      {
+        "id": "mo-k6c1-q17",
+        "type": "multiple-choice",
+        "question": "In the evening the family sits in front of the house. Where?",
+        "questionFr": "Le soir la famille s'assoit devant la maison. Où ?",
+        "correctAnswer": "Sɩmande",
+        "options": [
+          "Sɩmande",
+          "Rʋko",
+          "Raaga",
+          "Bugum"
+        ]
+      },
+      {
+        "id": "mo-k6c1-q18",
+        "type": "type-answer",
+        "question": "Type \"Inside the house\" in Mooré",
+        "questionFr": "Écris « Dans la maison » en mooré",
+        "correctAnswer": "Zakã pʋga",
+        "explain": "The dictionary: \"A kẽe zakã pʋga\" = he went into the house.",
+        "explainFr": "Le dictionnaire : « A kẽe zakã pʋga » = il est entré dans la maison."
+      },
+      {
+        "id": "mo-k6c1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Compound, home\" in Mooré?",
+        "questionFr": "Comment dit-on « Concession, maison » en mooré ?",
+        "correctAnswer": "Zaka",
+        "options": [
+          "Roogo",
+          "Gãaga",
+          "Sɩmande",
+          "Zaka"
+        ],
+        "explain": "\"Zaka\" = the family compound: round and square houses around one yard, inside a wall.",
+        "explainFr": "« Zaka » = la concession familiale : cases rondes et carrées autour d'une cour, dans un mur."
+      },
+      {
+        "id": "mo-k6c1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Outside\" in Mooré?",
+        "questionFr": "Comment dit-on « Dehors » en mooré ?",
+        "correctAnswer": "Yɩnga",
+        "options": [
+          "Roogo",
+          "Yɩnga",
+          "Sɩmande",
+          "Gãaga"
+        ],
+        "explain": "\"Yɩnga\" = Outside.",
+        "explainFr": "« Yɩnga » = Dehors."
+      }
+    ]
+  },
+  {
+    "id": "mo-k6c-2",
+    "stageId": "moore-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Goeele, taable: furniture",
+    "titleFr": "Goeele, taable : les meubles",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k6c2-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Goeele\" mean?",
+        "questionFr": "Que veut dire « Goeele » ?",
+        "correctAnswer": "Chair, stool, bench",
+        "options": [
+          "Basket",
+          "Small mat",
+          "Chair, stool, bench",
+          "Grandfather's seat"
+        ],
+        "correctAnswerFr": "Chaise, tabouret, banc",
+        "optionsFr": [
+          "Panier",
+          "Petite natte",
+          "Chaise, tabouret, banc",
+          "Le siège de grand-père"
+        ],
+        "explain": "\"Goeele\" = Chair, stool, bench.",
+        "explainFr": "« Goeele » = Chaise, tabouret, banc."
+      },
+      {
+        "id": "mo-k6c2-q2",
+        "type": "multiple-choice",
+        "question": "Yaaba comes in. The best seat is free. Who sits there?",
+        "questionFr": "Yaaba entre. Le meilleur siège est libre. Qui s'y assoit ?",
+        "correctAnswer": "Yaaba, the elder",
+        "options": [
+          "Yaaba, the elder",
+          "The youngest child",
+          "Nobody ever",
+          "The goat"
+        ],
+        "correctAnswerFr": "Yaaba, l'ancien",
+        "optionsFr": [
+          "Yaaba, l'ancien",
+          "Le plus jeune",
+          "Jamais personne",
+          "La chèvre"
+        ]
+      },
+      {
+        "id": "mo-k6c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Taable\" mean?",
+        "questionFr": "Que veut dire « Taable » ?",
+        "correctAnswer": "Table",
+        "options": [
+          "Small mat",
+          "Table",
+          "Grandfather's seat",
+          "Chair, stool, bench"
+        ],
+        "correctAnswerFr": "Table",
+        "optionsFr": [
+          "Petite natte",
+          "Table",
+          "Le siège de grand-père",
+          "Chaise, tabouret, banc"
+        ],
+        "explain": "\"Taable\" = Table.",
+        "explainFr": "« Taable » = Table."
+      },
+      {
+        "id": "mo-k6c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Gũndgu\" mean?",
+        "questionFr": "Que veut dire « Gũndgu » ?",
+        "correctAnswer": "Basket",
+        "options": [
+          "Chair, stool, bench",
+          "Grandfather's seat",
+          "Table",
+          "Basket"
+        ],
+        "correctAnswerFr": "Panier",
+        "optionsFr": [
+          "Chaise, tabouret, banc",
+          "Le siège de grand-père",
+          "Table",
+          "Panier"
+        ],
+        "explain": "\"Gũndgu\" = Basket.",
+        "explainFr": "« Gũndgu » = Panier."
+      },
+      {
+        "id": "mo-k6c2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Peem-lɛɛga\" mean?",
+        "questionFr": "Que veut dire « Peem-lɛɛga » ?",
+        "correctAnswer": "Window",
+        "options": [
+          "Small mat",
+          "Window",
+          "Table",
+          "Grandfather's seat"
+        ],
+        "correctAnswerFr": "Fenêtre",
+        "optionsFr": [
+          "Petite natte",
+          "Fenêtre",
+          "Table",
+          "Le siège de grand-père"
+        ],
+        "explain": "\"Peem-lɛɛga\" = Window.",
+        "explainFr": "« Peem-lɛɛga » = Fenêtre."
+      },
+      {
+        "id": "mo-k6c2-q6",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Ning safãndã taablã zugu.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Ning safãndã taablã zugu. »",
+        "correctAnswer": "Put the soap on the table",
+        "options": [
+          "Put the soap on the table",
+          "Put the soap in the basket",
+          "Put the soap under the bench",
+          "Put the bread on the table"
+        ],
+        "correctAnswerFr": "Mets le savon sur la table",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets le savon dans le panier",
+          "Mets le savon sous le banc",
+          "Mets le pain sur la table"
+        ],
+        "explain": "Soap on the table.",
+        "explainFr": "Le savon sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "Ning safãndã taablã zugu.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "mo-k6c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Pilga\" mean?",
+        "questionFr": "Que veut dire « Pilga » ?",
+        "correctAnswer": "Small mat",
+        "options": [
+          "Small mat",
+          "Basket",
+          "Window",
+          "Grandfather's seat"
+        ],
+        "correctAnswerFr": "Petite natte",
+        "optionsFr": [
+          "Petite natte",
+          "Panier",
+          "Fenêtre",
+          "Le siège de grand-père"
+        ],
+        "explain": "\"Pilga\" = Small mat.",
+        "explainFr": "« Pilga » = Petite natte."
+      },
+      {
+        "id": "mo-k6c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Yaabã goeele\" mean?",
+        "questionFr": "Que veut dire « Yaabã goeele » ?",
+        "correctAnswer": "Grandfather's seat",
+        "options": [
+          "Chair, stool, bench",
+          "Basket",
+          "Grandfather's seat",
+          "Small mat"
+        ],
+        "correctAnswerFr": "Le siège de grand-père",
+        "optionsFr": [
+          "Chaise, tabouret, banc",
+          "Panier",
+          "Le siège de grand-père",
+          "Petite natte"
+        ],
+        "explain": "The best seat is kept for the oldest person.",
+        "explainFr": "Le meilleur siège est gardé pour le plus âgé."
+      },
+      {
+        "id": "mo-k6c2-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Window\" in Mooré?",
+        "questionFr": "Comment dit-on « Fenêtre » en mooré ?",
+        "correctAnswer": "Peem-lɛɛga",
+        "options": [
+          "Pilga",
+          "Gũndgu",
+          "Taable",
+          "Peem-lɛɛga"
+        ],
+        "explain": "\"Peem-lɛɛga\" = Window.",
+        "explainFr": "« Peem-lɛɛga » = Fenêtre."
+      },
+      {
+        "id": "mo-k6c2-q10",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Ning burã gũndgã pʋgẽ.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Ning burã gũndgã pʋgẽ. »",
+        "correctAnswer": "Put the bread in the basket",
+        "options": [
+          "Put the bread on the table",
+          "Put the bread in the basket",
+          "Put the bread under the bench",
+          "Put the eggs in the basket"
+        ],
+        "correctAnswerFr": "Mets le pain dans le panier",
+        "optionsFr": [
+          "Mets le pain sur la table",
+          "Mets le pain dans le panier",
+          "Mets le pain sous le banc",
+          "Mets les œufs dans le panier"
+        ],
+        "explain": "Bread in the basket.",
+        "explainFr": "Le pain dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Ning burã gũndgã pʋgẽ.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "mo-k6c2-q11",
+        "type": "type-answer",
+        "question": "Type \"Table\" in Mooré",
+        "questionFr": "Écris « Table » en mooré",
+        "correctAnswer": "Taable",
+        "explain": "\"Taable\" = Table.",
+        "explainFr": "« Taable » = Table."
+      },
+      {
+        "id": "mo-k6c2-q12",
+        "type": "type-answer",
+        "question": "Type \"Basket\" in Mooré",
+        "questionFr": "Écris « Panier » en mooré",
+        "correctAnswer": "Gũndgu",
+        "explain": "\"Gũndgu\" = Basket.",
+        "explainFr": "« Gũndgu » = Panier."
+      },
+      {
+        "id": "mo-k6c2-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Small mat\" in Mooré?",
+        "questionFr": "Comment dit-on « Petite natte » en mooré ?",
+        "correctAnswer": "Pilga",
+        "options": [
+          "Pilga",
+          "Peem-lɛɛga",
+          "Taable",
+          "Goeele"
+        ],
+        "explain": "\"Pilga\" = Small mat.",
+        "explainFr": "« Pilga » = Petite natte."
+      },
+      {
+        "id": "mo-k6c2-q14",
+        "type": "multiple-choice",
+        "question": "Rasmata looks out at the rain. What does she open?",
+        "questionFr": "Rasmata regarde la pluie dehors. Qu'ouvre-t-elle ?",
+        "correctAnswer": "Peem-lɛɛga",
+        "options": [
+          "Peem-lɛɛga",
+          "Rʋko",
+          "Gaosgo",
+          "Goeele"
+        ]
+      },
+      {
+        "id": "mo-k6c2-q15",
+        "type": "type-answer",
+        "question": "Type \"Chair, stool, bench\" in Mooré",
+        "questionFr": "Écris « Chaise, tabouret, banc » en mooré",
+        "correctAnswer": "Goeele",
+        "explain": "\"Goeele\" = Chair, stool, bench.",
+        "explainFr": "« Goeele » = Chaise, tabouret, banc."
+      },
+      {
+        "id": "mo-k6c2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table\" in Mooré?",
+        "questionFr": "Comment dit-on « Table » en mooré ?",
+        "correctAnswer": "Taable",
+        "options": [
+          "Taable",
+          "Peem-lɛɛga",
+          "Yaabã goeele",
+          "Gũndgu"
+        ],
+        "explain": "\"Taable\" = Table.",
+        "explainFr": "« Taable » = Table."
+      },
+      {
+        "id": "mo-k6c2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Basket\" in Mooré?",
+        "questionFr": "Comment dit-on « Panier » en mooré ?",
+        "correctAnswer": "Gũndgu",
+        "options": [
+          "Yaabã goeele",
+          "Taable",
+          "Gũndgu",
+          "Peem-lɛɛga"
+        ],
+        "explain": "\"Gũndgu\" = Basket.",
+        "explainFr": "« Gũndgu » = Panier."
+      },
+      {
+        "id": "mo-k6c2-q18",
+        "type": "multiple-choice",
+        "question": "Do what Yaaba Kulga says: \"Ning kaamã goeelã tẽngre.\"",
+        "questionFr": "Fais ce que dit Yaaba Kulga : « Ning kaamã goeelã tẽngre. »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the oil on the table",
+          "Put the oil in the basket",
+          "Put the oil under the bench",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets l'huile sur la table",
+          "Mets l'huile dans le panier",
+          "Mets l'huile sous le banc",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Oil under the bench.",
+        "explainFr": "L'huile sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Ning kaamã goeelã tẽngre.",
+          "npc": "elder",
+          "put": true
+        }
+      },
+      {
+        "id": "mo-k6c2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chair, stool, bench\" in Mooré?",
+        "questionFr": "Comment dit-on « Chaise, tabouret, banc » en mooré ?",
+        "correctAnswer": "Goeele",
+        "options": [
+          "Peem-lɛɛga",
+          "Taable",
+          "Yaabã goeele",
+          "Goeele"
+        ],
+        "explain": "\"Goeele\" = Chair, stool, bench.",
+        "explainFr": "« Goeele » = Chaise, tabouret, banc."
+      },
+      {
+        "id": "mo-k6c2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Grandfather's seat\" in Mooré?",
+        "questionFr": "Comment dit-on « Le siège de grand-père » en mooré ?",
+        "correctAnswer": "Yaabã goeele",
+        "options": [
+          "Gũndgu",
+          "Goeele",
+          "Taable",
+          "Yaabã goeele"
+        ],
+        "explain": "The best seat is kept for the oldest person.",
+        "explainFr": "Le meilleur siège est gardé pour le plus âgé."
+      }
+    ]
+  },
+  {
+    "id": "mo-k6c-3",
+    "stageId": "moore-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Bʋʋga, naafo, soaamba: animals",
+    "titleFr": "Bʋʋga, naafo, soaamba : les animaux",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k6c3-q1",
+        "type": "multiple-choice",
+        "question": "Which animal says \"meh\" in the yard?",
+        "questionFr": "Quel animal fait « mêê » dans la cour ?",
+        "correctAnswer": "Bʋʋga",
+        "options": [
+          "Bʋʋga",
+          "Noaaga",
+          "Baaga",
+          "Yũuga"
+        ]
+      },
+      {
+        "id": "mo-k6c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Bʋʋga\" mean?",
+        "questionFr": "Que veut dire « Bʋʋga » ?",
+        "correctAnswer": "Goat",
+        "options": [
+          "Goat",
+          "Cat",
+          "Dog",
+          "Chicken"
+        ],
+        "correctAnswerFr": "Chèvre",
+        "optionsFr": [
+          "Chèvre",
+          "Chat",
+          "Chien",
+          "Poule"
+        ],
+        "explain": "\"Bʋʋga\" = Goat.",
+        "explainFr": "« Bʋʋga » = Chèvre."
+      },
+      {
+        "id": "mo-k6c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Noaaga\" mean?",
+        "questionFr": "Que veut dire « Noaaga » ?",
+        "correctAnswer": "Chicken",
+        "options": [
+          "Dog",
+          "Hare",
+          "Cat",
+          "Chicken"
+        ],
+        "correctAnswerFr": "Poule",
+        "optionsFr": [
+          "Chien",
+          "Lièvre",
+          "Chat",
+          "Poule"
+        ],
+        "explain": "\"Noaaga\" = Chicken.",
+        "explainFr": "« Noaaga » = Poule."
+      },
+      {
+        "id": "mo-k6c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Baaga\" mean?",
+        "questionFr": "Que veut dire « Baaga » ?",
+        "correctAnswer": "Dog",
+        "options": [
+          "Dog",
+          "Cat",
+          "Hare",
+          "Goat"
+        ],
+        "correctAnswerFr": "Chien",
+        "optionsFr": [
+          "Chien",
+          "Chat",
+          "Lièvre",
+          "Chèvre"
+        ],
+        "explain": "\"Baaga\" = Dog.",
+        "explainFr": "« Baaga » = Chien."
+      },
+      {
+        "id": "mo-k6c3-q5",
+        "type": "multiple-choice",
+        "question": "Herders take the niisi far into the bush for grass and water. What are they?",
+        "questionFr": "Les éleveurs mènent les niisi loin en brousse pour l'herbe et l'eau. Que sont-ils ?",
+        "correctAnswer": "Cattle",
+        "options": [
+          "Cattle",
+          "Goats",
+          "Cats",
+          "Chickens"
+        ],
+        "correctAnswerFr": "Des bovins",
+        "optionsFr": [
+          "Des bovins",
+          "Des chèvres",
+          "Des chats",
+          "Des poules"
+        ],
+        "explain": "\"Niisi\" = the plural of naafo.",
+        "explainFr": "« Niisi » = le pluriel de naafo."
+      },
+      {
+        "id": "mo-k6c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Yũuga\" mean?",
+        "questionFr": "Que veut dire « Yũuga » ?",
+        "correctAnswer": "Cat",
+        "options": [
+          "Cat",
+          "Cow, ox",
+          "Dog",
+          "Hare"
+        ],
+        "correctAnswerFr": "Chat",
+        "optionsFr": [
+          "Chat",
+          "Vache, bœuf",
+          "Chien",
+          "Lièvre"
+        ],
+        "explain": "\"Yũuga\" = Cat.",
+        "explainFr": "« Yũuga » = Chat."
+      },
+      {
+        "id": "mo-k6c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Naafo\" mean?",
+        "questionFr": "Que veut dire « Naafo » ?",
+        "correctAnswer": "Cow, ox",
+        "options": [
+          "Chicken",
+          "Cat",
+          "Hare",
+          "Cow, ox"
+        ],
+        "correctAnswerFr": "Vache, bœuf",
+        "optionsFr": [
+          "Poule",
+          "Chat",
+          "Lièvre",
+          "Vache, bœuf"
+        ],
+        "explain": "\"Naafo\" = cattle: herders take them far into the bush in the dry season.",
+        "explainFr": "« Naafo » = les bovins : les éleveurs les mènent loin en brousse en saison sèche."
+      },
+      {
+        "id": "mo-k6c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Soaamba\" mean?",
+        "questionFr": "Que veut dire « Soaamba » ?",
+        "correctAnswer": "Hare",
+        "options": [
+          "Dog",
+          "Cat",
+          "Hare",
+          "Chicken"
+        ],
+        "correctAnswerFr": "Lièvre",
+        "optionsFr": [
+          "Chien",
+          "Chat",
+          "Lièvre",
+          "Poule"
+        ],
+        "explain": "\"Soaamba\" = the hare, the clever one of many Mooré tales.",
+        "explainFr": "« Soaamba » = le lièvre, le malin de beaucoup de contes mooré."
+      },
+      {
+        "id": "mo-k6c3-q9",
+        "type": "multiple-choice",
+        "question": "Which animal is the clever one in many Mooré tales?",
+        "questionFr": "Quel animal est le malin de beaucoup de contes mooré ?",
+        "correctAnswer": "Soaamba",
+        "options": [
+          "Soaamba",
+          "Baaga",
+          "Naafo",
+          "Noaaga"
+        ]
+      },
+      {
+        "id": "mo-k6c3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cat\" in Mooré?",
+        "questionFr": "Comment dit-on « Chat » en mooré ?",
+        "correctAnswer": "Yũuga",
+        "options": [
+          "Yũuga",
+          "Soaamba",
+          "Bʋʋga",
+          "Naafo"
+        ],
+        "explain": "\"Yũuga\" = Cat.",
+        "explainFr": "« Yũuga » = Chat."
+      },
+      {
+        "id": "mo-k6c3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Goat\" in Mooré?",
+        "questionFr": "Comment dit-on « Chèvre » en mooré ?",
+        "correctAnswer": "Bʋʋga",
+        "options": [
+          "Bʋʋga",
+          "Soaamba",
+          "Noaaga",
+          "Naafo"
+        ],
+        "explain": "\"Bʋʋga\" = Goat.",
+        "explainFr": "« Bʋʋga » = Chèvre."
+      },
+      {
+        "id": "mo-k6c3-q12",
+        "type": "type-answer",
+        "question": "Type \"Goat\" in Mooré",
+        "questionFr": "Écris « Chèvre » en mooré",
+        "correctAnswer": "Bʋʋga",
+        "explain": "\"Bʋʋga\" = Goat.",
+        "explainFr": "« Bʋʋga » = Chèvre."
+      },
+      {
+        "id": "mo-k6c3-q13",
+        "type": "multiple-choice",
+        "question": "The baaga guards the house. What is it?",
+        "questionFr": "Le baaga garde la maison. Qu'est-ce que c'est ?",
+        "correctAnswer": "Dog",
+        "options": [
+          "Dog",
+          "Cat",
+          "Hare",
+          "Goat"
+        ],
+        "correctAnswerFr": "Chien",
+        "optionsFr": [
+          "Chien",
+          "Chat",
+          "Lièvre",
+          "Chèvre"
+        ]
+      },
+      {
+        "id": "mo-k6c3-q14",
+        "type": "type-answer",
+        "question": "Type \"Dog\" in Mooré",
+        "questionFr": "Écris « Chien » en mooré",
+        "correctAnswer": "Baaga",
+        "explain": "\"Baaga\" = Dog.",
+        "explainFr": "« Baaga » = Chien."
+      },
+      {
+        "id": "mo-k6c3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cow, ox\" in Mooré?",
+        "questionFr": "Comment dit-on « Vache, bœuf » en mooré ?",
+        "correctAnswer": "Naafo",
+        "options": [
+          "Baaga",
+          "Naafo",
+          "Bʋʋga",
+          "Yũuga"
+        ],
+        "explain": "\"Naafo\" = cattle: herders take them far into the bush in the dry season.",
+        "explainFr": "« Naafo » = les bovins : les éleveurs les mènent loin en brousse en saison sèche."
+      },
+      {
+        "id": "mo-k6c3-q16",
+        "type": "type-answer",
+        "question": "Type \"Chicken\" in Mooré",
+        "questionFr": "Écris « Poule » en mooré",
+        "correctAnswer": "Noaaga",
+        "explain": "\"Noaaga\" = Chicken.",
+        "explainFr": "« Noaaga » = Poule."
+      },
+      {
+        "id": "mo-k6c3-q17",
+        "type": "type-answer",
+        "question": "Type \"cat\" in Mooré.",
+        "questionFr": "Écris « chat » en mooré.",
+        "correctAnswer": "Yũuga"
+      },
+      {
+        "id": "mo-k6c3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chicken\" in Mooré?",
+        "questionFr": "Comment dit-on « Poule » en mooré ?",
+        "correctAnswer": "Noaaga",
+        "options": [
+          "Yũuga",
+          "Noaaga",
+          "Bʋʋga",
+          "Baaga"
+        ],
+        "explain": "\"Noaaga\" = Chicken.",
+        "explainFr": "« Noaaga » = Poule."
+      },
+      {
+        "id": "mo-k6c3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dog\" in Mooré?",
+        "questionFr": "Comment dit-on « Chien » en mooré ?",
+        "correctAnswer": "Baaga",
+        "options": [
+          "Yũuga",
+          "Noaaga",
+          "Baaga",
+          "Naafo"
+        ],
+        "explain": "\"Baaga\" = Dog.",
+        "explainFr": "« Baaga » = Chien."
+      },
+      {
+        "id": "mo-k6c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hare\" in Mooré?",
+        "questionFr": "Comment dit-on « Lièvre » en mooré ?",
+        "correctAnswer": "Soaamba",
+        "options": [
+          "Bʋʋga",
+          "Soaamba",
+          "Noaaga",
+          "Baaga"
+        ],
+        "explain": "\"Soaamba\" = the hare, the clever one of many Mooré tales.",
+        "explainFr": "« Soaamba » = le lièvre, le malin de beaucoup de contes mooré."
+      }
+    ]
+  },
+  {
+    "id": "mo-k6c-4",
+    "stageId": "moore-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "A bee yɛ? Where things are",
+    "titleFr": "A bee yɛ ? Où sont les choses",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k6c4-q1",
+        "type": "multiple-choice",
+        "question": "Ma: \"M fɩtlã bee yɛ?\" It is on the table. What do you say?",
+        "questionFr": "Ma : « M fɩtlã bee yɛ ? » Elle est sur la table. Que dis-tu ?",
+        "correctAnswer": "A bee taablã zugu",
+        "options": [
+          "A bee taablã zugu",
+          "A bee gũndgã pʋgẽ",
+          "A bee goeelã tẽngre",
+          "A yaa zãrga"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "M fɩtlã bee yɛ?"
+        }
+      },
+      {
+        "id": "mo-k6c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"A bee yɛ?\" mean?",
+        "questionFr": "Que veut dire « A bee yɛ? » ?",
+        "correctAnswer": "Where is it?",
+        "options": [
+          "It is under the chair",
+          "It is in the basket",
+          "Under, below",
+          "Where is it?"
+        ],
+        "correctAnswerFr": "Où est-ce ?",
+        "optionsFr": [
+          "C'est sous la chaise",
+          "C'est dans le panier",
+          "Sous, en bas",
+          "Où est-ce ?"
+        ],
+        "explain": "\"Bee\" = is (somewhere); \"yɛ\" = where.",
+        "explainFr": "« Bee » = être (quelque part) ; « yɛ » = où."
+      },
+      {
+        "id": "mo-k6c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"A bee taablã zugu\" mean?",
+        "questionFr": "Que veut dire « A bee taablã zugu » ?",
+        "correctAnswer": "It is on the table",
+        "options": [
+          "It is under the chair",
+          "It is on the table",
+          "Where",
+          "Where is it?"
+        ],
+        "correctAnswerFr": "C'est sur la table",
+        "optionsFr": [
+          "C'est sous la chaise",
+          "C'est sur la table",
+          "Où",
+          "Où est-ce ?"
+        ],
+        "explain": "\"A bee taablã zugu\" = It is on the table.",
+        "explainFr": "« A bee taablã zugu » = C'est sur la table."
+      },
+      {
+        "id": "mo-k6c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"A bee gũndgã pʋgẽ\" mean?",
+        "questionFr": "Que veut dire « A bee gũndgã pʋgẽ » ?",
+        "correctAnswer": "It is in the basket",
+        "options": [
+          "Under, below",
+          "It is under the chair",
+          "Where",
+          "It is in the basket"
+        ],
+        "correctAnswerFr": "C'est dans le panier",
+        "optionsFr": [
+          "Sous, en bas",
+          "C'est sous la chaise",
+          "Où",
+          "C'est dans le panier"
+        ],
+        "explain": "\"A bee gũndgã pʋgẽ\" = It is in the basket.",
+        "explainFr": "« A bee gũndgã pʋgẽ » = C'est dans le panier."
+      },
+      {
+        "id": "mo-k6c4-q5",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Ning gellã gũndgã pʋgẽ.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Ning gellã gũndgã pʋgẽ. »",
+        "correctAnswer": "Put the eggs in the basket",
+        "options": [
+          "Put the eggs on the table",
+          "Put the eggs in the basket",
+          "Put the eggs under the bench",
+          "Put the sugar in the basket"
+        ],
+        "correctAnswerFr": "Mets les œufs dans le panier",
+        "optionsFr": [
+          "Mets les œufs sur la table",
+          "Mets les œufs dans le panier",
+          "Mets les œufs sous le banc",
+          "Mets le sucre dans le panier"
+        ],
+        "explain": "Eggs in the basket.",
+        "explainFr": "Les œufs dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Ning gellã gũndgã pʋgẽ.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "mo-k6c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"A bee goeelã tẽngre\" mean?",
+        "questionFr": "Que veut dire « A bee goeelã tẽngre » ?",
+        "correctAnswer": "It is under the chair",
+        "options": [
+          "It is on the table",
+          "It is in the basket",
+          "It is under the chair",
+          "Under, below"
+        ],
+        "correctAnswerFr": "C'est sous la chaise",
+        "optionsFr": [
+          "C'est sur la table",
+          "C'est dans le panier",
+          "C'est sous la chaise",
+          "Sous, en bas"
+        ],
+        "explain": "\"A bee goeelã tẽngre\" = It is under the chair.",
+        "explainFr": "« A bee goeelã tẽngre » = C'est sous la chaise."
+      },
+      {
+        "id": "mo-k6c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Tẽngre\" mean?",
+        "questionFr": "Que veut dire « Tẽngre » ?",
+        "correctAnswer": "Under, below",
+        "options": [
+          "Where",
+          "Under, below",
+          "Where is it?",
+          "It is on the table"
+        ],
+        "correctAnswerFr": "Sous, en bas",
+        "optionsFr": [
+          "Où",
+          "Sous, en bas",
+          "Où est-ce ?",
+          "C'est sur la table"
+        ],
+        "explain": "\"Tẽngre\" = Under, below.",
+        "explainFr": "« Tẽngre » = Sous, en bas."
+      },
+      {
+        "id": "mo-k6c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Yɛ\" mean?",
+        "questionFr": "Que veut dire « Yɛ » ?",
+        "correctAnswer": "Where",
+        "options": [
+          "Where is it?",
+          "Where",
+          "It is in the basket",
+          "It is under the chair"
+        ],
+        "correctAnswerFr": "Où",
+        "optionsFr": [
+          "Où est-ce ?",
+          "Où",
+          "C'est dans le panier",
+          "C'est sous la chaise"
+        ],
+        "explain": "\"Yɛ\" = Where.",
+        "explainFr": "« Yɛ » = Où."
+      },
+      {
+        "id": "mo-k6c4-q9",
+        "type": "multiple-choice",
+        "question": "The cat sleeps under the chair. Which is right?",
+        "questionFr": "Le chat dort sous la chaise. Lequel est juste ?",
+        "correctAnswer": "Yũugã gũsda goeelã tẽngre",
+        "options": [
+          "Yũugã gũsda goeelã tẽngre",
+          "Yũugã gũsda taablã zugu",
+          "Yũugã gũsda gũndgã pʋgẽ",
+          "Yũugã bee raaga"
+        ]
+      },
+      {
+        "id": "mo-k6c4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is under the chair\" in Mooré?",
+        "questionFr": "Comment dit-on « C'est sous la chaise » en mooré ?",
+        "correctAnswer": "A bee goeelã tẽngre",
+        "options": [
+          "Yɛ",
+          "A bee goeelã tẽngre",
+          "Tẽngre",
+          "A bee yɛ?"
+        ],
+        "explain": "\"A bee goeelã tẽngre\" = It is under the chair.",
+        "explainFr": "« A bee goeelã tẽngre » = C'est sous la chaise."
+      },
+      {
+        "id": "mo-k6c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where is it?\" in Mooré?",
+        "questionFr": "Comment dit-on « Où est-ce ? » en mooré ?",
+        "correctAnswer": "A bee yɛ?",
+        "options": [
+          "Yɛ",
+          "A bee yɛ?",
+          "A bee taablã zugu",
+          "A bee gũndgã pʋgẽ"
+        ],
+        "explain": "\"Bee\" = is (somewhere); \"yɛ\" = where.",
+        "explainFr": "« Bee » = être (quelque part) ; « yɛ » = où."
+      },
+      {
+        "id": "mo-k6c4-q12",
+        "type": "type-answer",
+        "question": "Type \"Where\" in Mooré",
+        "questionFr": "Écris « Où » en mooré",
+        "correctAnswer": "Yɛ",
+        "explain": "\"Yɛ\" = Where.",
+        "explainFr": "« Yɛ » = Où."
+      },
+      {
+        "id": "mo-k6c4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Ning sʋkrã goeelã tẽngre.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Ning sʋkrã goeelã tẽngre. »",
+        "correctAnswer": "Put the sugar under the bench",
+        "options": [
+          "Put the soap under the bench",
+          "Put the sugar on the table",
+          "Put the sugar in the basket",
+          "Put the sugar under the bench"
+        ],
+        "correctAnswerFr": "Mets le sucre sous le banc",
+        "optionsFr": [
+          "Mets le savon sous le banc",
+          "Mets le sucre sur la table",
+          "Mets le sucre dans le panier",
+          "Mets le sucre sous le banc"
+        ],
+        "explain": "Sugar under the bench.",
+        "explainFr": "Le sucre sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Ning sʋkrã goeelã tẽngre.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "mo-k6c4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where\" in Mooré?",
+        "questionFr": "Comment dit-on « Où » en mooré ?",
+        "correctAnswer": "Yɛ",
+        "options": [
+          "A bee taablã zugu",
+          "Yɛ",
+          "A bee gũndgã pʋgẽ",
+          "A bee yɛ?"
+        ],
+        "explain": "\"Yɛ\" = Where.",
+        "explainFr": "« Yɛ » = Où."
+      },
+      {
+        "id": "mo-k6c4-q15",
+        "type": "type-answer",
+        "question": "Type \"Under, below\" in Mooré",
+        "questionFr": "Écris « Sous, en bas » en mooré",
+        "correctAnswer": "Tẽngre",
+        "explain": "\"Tẽngre\" = Under, below.",
+        "explainFr": "« Tẽngre » = Sous, en bas."
+      },
+      {
+        "id": "mo-k6c4-q16",
+        "type": "type-answer",
+        "question": "Type \"Where is it?\" in Mooré",
+        "questionFr": "Écris « Où est-ce ? » en mooré",
+        "correctAnswer": "A bee yɛ",
+        "explain": "\"Bee\" = is (somewhere); \"yɛ\" = where.",
+        "explainFr": "« Bee » = être (quelque part) ; « yɛ » = où."
+      },
+      {
+        "id": "mo-k6c4-q17",
+        "type": "multiple-choice",
+        "question": "Ma cannot find the soap. It is in the basket. Tell her.",
+        "questionFr": "Ma ne trouve pas le savon. Il est dans le panier. Dis-le-lui.",
+        "correctAnswer": "A bee gũndgã pʋgẽ",
+        "options": [
+          "A bee gũndgã pʋgẽ",
+          "A bee taablã zugu",
+          "A bee goeelã tẽngre",
+          "A ka be ye"
+        ]
+      },
+      {
+        "id": "mo-k6c4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Under, below\" in Mooré?",
+        "questionFr": "Comment dit-on « Sous, en bas » en mooré ?",
+        "correctAnswer": "Tẽngre",
+        "options": [
+          "Tẽngre",
+          "A bee taablã zugu",
+          "A bee goeelã tẽngre",
+          "A bee yɛ?"
+        ],
+        "explain": "\"Tẽngre\" = Under, below.",
+        "explainFr": "« Tẽngre » = Sous, en bas."
+      },
+      {
+        "id": "mo-k6c4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is in the basket\" in Mooré?",
+        "questionFr": "Comment dit-on « C'est dans le panier » en mooré ?",
+        "correctAnswer": "A bee gũndgã pʋgẽ",
+        "options": [
+          "A bee taablã zugu",
+          "A bee gũndgã pʋgẽ",
+          "Yɛ",
+          "A bee yɛ?"
+        ],
+        "explain": "\"A bee gũndgã pʋgẽ\" = It is in the basket.",
+        "explainFr": "« A bee gũndgã pʋgẽ » = C'est dans le panier."
+      },
+      {
+        "id": "mo-k6c4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is on the table\" in Mooré?",
+        "questionFr": "Comment dit-on « C'est sur la table » en mooré ?",
+        "correctAnswer": "A bee taablã zugu",
+        "options": [
+          "A bee taablã zugu",
+          "Yɛ",
+          "Tẽngre",
+          "A bee gũndgã pʋgẽ"
+        ],
+        "explain": "\"A bee taablã zugu\" = It is on the table.",
+        "explainFr": "« A bee taablã zugu » = C'est sur la table."
+      }
+    ]
+  },
+  {
+    "id": "mo-k6c-5",
+    "stageId": "moore-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the house chest",
+    "titleFr": "Révision : le coffre de la maison",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k6c5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where is it?\" in Mooré?",
+        "questionFr": "Comment dit-on « Où est-ce ? » en mooré ?",
+        "correctAnswer": "A bee yɛ?",
+        "options": [
+          "Yɛ",
+          "A bee yɛ?",
+          "A bee taablã zugu",
+          "A bee gũndgã pʋgẽ"
+        ],
+        "explain": "\"Bee\" = is (somewhere); \"yɛ\" = where.",
+        "explainFr": "« Bee » = être (quelque part) ; « yɛ » = où."
+      },
+      {
+        "id": "mo-k6c5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Bʋʋga\" mean?",
+        "questionFr": "Que veut dire « Bʋʋga » ?",
+        "correctAnswer": "Goat",
+        "options": [
+          "Goat",
+          "Cat",
+          "Dog",
+          "Chicken"
+        ],
+        "correctAnswerFr": "Chèvre",
+        "optionsFr": [
+          "Chèvre",
+          "Chat",
+          "Chien",
+          "Poule"
+        ],
+        "explain": "\"Bʋʋga\" = Goat.",
+        "explainFr": "« Bʋʋga » = Chèvre."
+      },
+      {
+        "id": "mo-k6c5-q3",
+        "type": "multiple-choice",
+        "question": "Rasmata asks you to do something. Tap it in her room.",
+        "questionFr": "Rasmata te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "\"Yi\" = go out: open the door and go out to play.",
+        "explainFr": "« Yi » = sortir : ouvre la porte et sors jouer.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Yi yɩnga n reem. Pak kʋlengã."
+        }
+      },
+      {
+        "id": "mo-k6c5-q4",
+        "type": "type-answer",
+        "question": "Type \"Under, below\" in Mooré",
+        "questionFr": "Écris « Sous, en bas » en mooré",
+        "correctAnswer": "Tẽngre",
+        "explain": "\"Tẽngre\" = Under, below.",
+        "explainFr": "« Tẽngre » = Sous, en bas."
+      },
+      {
+        "id": "mo-k6c5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Naafo\" mean?",
+        "questionFr": "Que veut dire « Naafo » ?",
+        "correctAnswer": "Cow, ox",
+        "options": [
+          "Chicken",
+          "Cat",
+          "Hare",
+          "Cow, ox"
+        ],
+        "correctAnswerFr": "Vache, bœuf",
+        "optionsFr": [
+          "Poule",
+          "Chat",
+          "Lièvre",
+          "Vache, bœuf"
+        ],
+        "explain": "\"Naafo\" = cattle: herders take them far into the bush in the dry season.",
+        "explainFr": "« Naafo » = les bovins : les éleveurs les mènent loin en brousse en saison sèche."
+      },
+      {
+        "id": "mo-k6c5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Zakã pʋga\" mean?",
+        "questionFr": "Que veut dire « Zakã pʋga » ?",
+        "correctAnswer": "Inside the house",
+        "options": [
+          "Front yard",
+          "Inside the house",
+          "Room, hut",
+          "Sleeping place"
+        ],
+        "correctAnswerFr": "Dans la maison",
+        "optionsFr": [
+          "Cour de devant",
+          "Dans la maison",
+          "Chambre, case",
+          "Couchette"
+        ],
+        "explain": "The dictionary: \"A kẽe zakã pʋga\" = he went into the house.",
+        "explainFr": "Le dictionnaire : « A kẽe zakã pʋga » = il est entré dans la maison."
+      },
+      {
+        "id": "mo-k6c5-q7",
+        "type": "type-answer",
+        "question": "Type \"Chair, stool, bench\" in Mooré",
+        "questionFr": "Écris « Chaise, tabouret, banc » en mooré",
+        "correctAnswer": "Goeele",
+        "explain": "\"Goeele\" = Chair, stool, bench.",
+        "explainFr": "« Goeele » = Chaise, tabouret, banc."
+      },
+      {
+        "id": "mo-k6c5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Yaabã goeele\" mean?",
+        "questionFr": "Que veut dire « Yaabã goeele » ?",
+        "correctAnswer": "Grandfather's seat",
+        "options": [
+          "Chair, stool, bench",
+          "Basket",
+          "Grandfather's seat",
+          "Small mat"
+        ],
+        "correctAnswerFr": "Le siège de grand-père",
+        "optionsFr": [
+          "Chaise, tabouret, banc",
+          "Panier",
+          "Le siège de grand-père",
+          "Petite natte"
+        ],
+        "explain": "The best seat is kept for the oldest person.",
+        "explainFr": "Le meilleur siège est gardé pour le plus âgé."
+      },
+      {
+        "id": "mo-k6c5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Under, below\" in Mooré?",
+        "questionFr": "Comment dit-on « Sous, en bas » en mooré ?",
+        "correctAnswer": "Tẽngre",
+        "options": [
+          "Tẽngre",
+          "A bee taablã zugu",
+          "A bee goeelã tẽngre",
+          "A bee yɛ?"
+        ],
+        "explain": "\"Tẽngre\" = Under, below.",
+        "explainFr": "« Tẽngre » = Sous, en bas."
+      },
+      {
+        "id": "mo-k6c5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Gũndgu\" mean?",
+        "questionFr": "Que veut dire « Gũndgu » ?",
+        "correctAnswer": "Basket",
+        "options": [
+          "Chair, stool, bench",
+          "Grandfather's seat",
+          "Table",
+          "Basket"
+        ],
+        "correctAnswerFr": "Panier",
+        "optionsFr": [
+          "Chaise, tabouret, banc",
+          "Le siège de grand-père",
+          "Table",
+          "Panier"
+        ],
+        "explain": "\"Gũndgu\" = Basket.",
+        "explainFr": "« Gũndgu » = Panier."
+      },
+      {
+        "id": "mo-k6c5-q11",
+        "type": "multiple-choice",
+        "question": "Round and square houses stand around one yard, inside a wall. What is it called?",
+        "questionFr": "Des cases rondes et carrées autour d'une cour, dans un mur. Comment ça se dit ?",
+        "correctAnswer": "Zaka",
+        "options": [
+          "Zaka",
+          "Gaosgo",
+          "Kʋlenga",
+          "Fɩtla"
+        ]
+      },
+      {
+        "id": "mo-k6c5-q12",
+        "type": "type-answer",
+        "question": "Type \"Outside\" in Mooré",
+        "questionFr": "Écris « Dehors » en mooré",
+        "correctAnswer": "Yɩnga",
+        "explain": "\"Yɩnga\" = Outside.",
+        "explainFr": "« Yɩnga » = Dehors."
+      },
+      {
+        "id": "mo-k6c5-q13",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Ning gellã gũndgã pʋgẽ.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Ning gellã gũndgã pʋgẽ. »",
+        "correctAnswer": "Put the eggs in the basket",
+        "options": [
+          "Put the eggs on the table",
+          "Put the eggs in the basket",
+          "Put the eggs under the bench",
+          "Put the sugar in the basket"
+        ],
+        "correctAnswerFr": "Mets les œufs dans le panier",
+        "optionsFr": [
+          "Mets les œufs sur la table",
+          "Mets les œufs dans le panier",
+          "Mets les œufs sous le banc",
+          "Mets le sucre dans le panier"
+        ],
+        "explain": "Eggs in the basket.",
+        "explainFr": "Les œufs dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Ning gellã gũndgã pʋgẽ.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "mo-k6c5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cow, ox\" in Mooré?",
+        "questionFr": "Comment dit-on « Vache, bœuf » en mooré ?",
+        "correctAnswer": "Naafo",
+        "options": [
+          "Baaga",
+          "Naafo",
+          "Bʋʋga",
+          "Yũuga"
+        ],
+        "explain": "\"Naafo\" = cattle: herders take them far into the bush in the dry season.",
+        "explainFr": "« Naafo » = les bovins : les éleveurs les mènent loin en brousse en saison sèche."
+      },
+      {
+        "id": "mo-k6c5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sleeping place\" in Mooré?",
+        "questionFr": "Comment dit-on « Couchette » en mooré ?",
+        "correctAnswer": "Gãaga",
+        "options": [
+          "Yɩnga",
+          "Gãaga",
+          "Zaka",
+          "Roogo"
+        ],
+        "explain": "\"Gãaga\" = Sleeping place.",
+        "explainFr": "« Gãaga » = Couchette."
+      },
+      {
+        "id": "mo-k6c5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Goat\" in Mooré?",
+        "questionFr": "Comment dit-on « Chèvre » en mooré ?",
+        "correctAnswer": "Bʋʋga",
+        "options": [
+          "Bʋʋga",
+          "Soaamba",
+          "Noaaga",
+          "Naafo"
+        ],
+        "explain": "\"Bʋʋga\" = Goat.",
+        "explainFr": "« Bʋʋga » = Chèvre."
+      },
+      {
+        "id": "mo-k6c5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"A bee taablã zugu\" mean?",
+        "questionFr": "Que veut dire « A bee taablã zugu » ?",
+        "correctAnswer": "It is on the table",
+        "options": [
+          "It is under the chair",
+          "It is on the table",
+          "Where",
+          "Where is it?"
+        ],
+        "correctAnswerFr": "C'est sur la table",
+        "optionsFr": [
+          "C'est sous la chaise",
+          "C'est sur la table",
+          "Où",
+          "Où est-ce ?"
+        ],
+        "explain": "\"A bee taablã zugu\" = It is on the table.",
+        "explainFr": "« A bee taablã zugu » = C'est sur la table."
+      },
+      {
+        "id": "mo-k6c5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cat\" in Mooré?",
+        "questionFr": "Comment dit-on « Chat » en mooré ?",
+        "correctAnswer": "Yũuga",
+        "options": [
+          "Yũuga",
+          "Soaamba",
+          "Bʋʋga",
+          "Naafo"
+        ],
+        "explain": "\"Yũuga\" = Cat.",
+        "explainFr": "« Yũuga » = Chat."
+      },
+      {
+        "id": "mo-k6c5-q19",
+        "type": "multiple-choice",
+        "question": "Do what Yaaba Kulga says: \"Ning kaamã goeelã tẽngre.\"",
+        "questionFr": "Fais ce que dit Yaaba Kulga : « Ning kaamã goeelã tẽngre. »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the oil on the table",
+          "Put the oil in the basket",
+          "Put the oil under the bench",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets l'huile sur la table",
+          "Mets l'huile dans le panier",
+          "Mets l'huile sous le banc",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Oil under the bench.",
+        "explainFr": "L'huile sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Ning kaamã goeelã tẽngre.",
+          "npc": "elder",
+          "put": true
+        }
+      },
+      {
+        "id": "mo-k6c5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Peem-lɛɛga\" mean?",
+        "questionFr": "Que veut dire « Peem-lɛɛga » ?",
+        "correctAnswer": "Window",
+        "options": [
+          "Small mat",
+          "Window",
+          "Table",
+          "Grandfather's seat"
+        ],
+        "correctAnswerFr": "Fenêtre",
+        "optionsFr": [
+          "Petite natte",
+          "Fenêtre",
+          "Table",
+          "Le siège de grand-père"
+        ],
+        "explain": "\"Peem-lɛɛga\" = Window.",
+        "explainFr": "« Peem-lɛɛga » = Fenêtre."
+      }
+    ]
+  },
+  {
+    "id": "mo-k6c-6",
+    "stageId": "moore-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Saturday cleaning",
+    "titleFr": "Le ménage du samedi",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k6c6-q1",
+        "type": "multiple-choice",
+        "question": "Saturday cleaning! Ma: \"Pɩɩg zakã.\" Where do you sweep?",
+        "questionFr": "Ménage du samedi ! Ma : « Pɩɩg zakã. » Où balaies-tu ?",
+        "correctAnswer": "The yard",
+        "options": [
+          "The yard",
+          "The road",
+          "The market",
+          "The school"
+        ],
+        "correctAnswerFr": "La cour",
+        "optionsFr": [
+          "La cour",
+          "La route",
+          "Le marché",
+          "L'école"
+        ]
+      },
+      {
+        "id": "mo-k6c6-q2",
+        "type": "type-answer",
+        "question": "Type \"Under, below\" in Mooré",
+        "questionFr": "Écris « Sous, en bas » en mooré",
+        "correctAnswer": "Tẽngre",
+        "explain": "\"Tẽngre\" = Under, below.",
+        "explainFr": "« Tẽngre » = Sous, en bas."
+      },
+      {
+        "id": "mo-k6c6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Gũndgu\" mean?",
+        "questionFr": "Que veut dire « Gũndgu » ?",
+        "correctAnswer": "Basket",
+        "options": [
+          "Chair, stool, bench",
+          "Grandfather's seat",
+          "Table",
+          "Basket"
+        ],
+        "correctAnswerFr": "Panier",
+        "optionsFr": [
+          "Chaise, tabouret, banc",
+          "Le siège de grand-père",
+          "Table",
+          "Panier"
+        ],
+        "explain": "\"Gũndgu\" = Basket.",
+        "explainFr": "« Gũndgu » = Panier."
+      },
+      {
+        "id": "mo-k6c6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Ning burã taablã zugu.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Ning burã taablã zugu. »",
+        "correctAnswer": "Put the bread on the table",
+        "options": [
+          "Put the bread on the table",
+          "Put the bread in the basket",
+          "Put the bread under the bench",
+          "Put the eggs on the table"
+        ],
+        "correctAnswerFr": "Mets le pain sur la table",
+        "optionsFr": [
+          "Mets le pain sur la table",
+          "Mets le pain dans le panier",
+          "Mets le pain sous le banc",
+          "Mets les œufs sur la table"
+        ],
+        "explain": "Bread on the table.",
+        "explainFr": "Le pain sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "Ning burã taablã zugu.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "mo-k6c6-q5",
+        "type": "type-answer",
+        "question": "Type \"Table\" in Mooré",
+        "questionFr": "Écris « Table » en mooré",
+        "correctAnswer": "Taable",
+        "explain": "\"Taable\" = Table.",
+        "explainFr": "« Taable » = Table."
+      },
+      {
+        "id": "mo-k6c6-q6",
+        "type": "multiple-choice",
+        "question": "The children play … (outside)",
+        "questionFr": "Les enfants jouent … (dehors)",
+        "correctAnswer": "Yɩnga",
+        "options": [
+          "Yɩnga",
+          "Zakã pʋga",
+          "Gaosgo",
+          "Rʋko"
+        ]
+      },
+      {
+        "id": "mo-k6c6-q7",
+        "type": "multiple-choice",
+        "question": "The goat came into the house! Where must it go?",
+        "questionFr": "La chèvre est entrée dans la maison ! Où doit-elle aller ?",
+        "correctAnswer": "Yɩnga",
+        "options": [
+          "Yɩnga",
+          "Zakã pʋga",
+          "Gaosgo",
+          "Rʋko"
+        ]
+      },
+      {
+        "id": "mo-k6c6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Basket\" in Mooré?",
+        "questionFr": "Comment dit-on « Panier » en mooré ?",
+        "correctAnswer": "Gũndgu",
+        "options": [
+          "Yaabã goeele",
+          "Taable",
+          "Gũndgu",
+          "Peem-lɛɛga"
+        ],
+        "explain": "\"Gũndgu\" = Basket.",
+        "explainFr": "« Gũndgu » = Panier."
+      },
+      {
+        "id": "mo-k6c6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is under the chair\" in Mooré?",
+        "questionFr": "Comment dit-on « C'est sous la chaise » en mooré ?",
+        "correctAnswer": "A bee goeelã tẽngre",
+        "options": [
+          "Yɛ",
+          "A bee goeelã tẽngre",
+          "Tẽngre",
+          "A bee yɛ?"
+        ],
+        "explain": "\"A bee goeelã tẽngre\" = It is under the chair.",
+        "explainFr": "« A bee goeelã tẽngre » = C'est sous la chaise."
+      },
+      {
+        "id": "mo-k6c6-q10",
+        "type": "multiple-choice",
+        "question": "Rasmata asks you to do something. Tap it in her room.",
+        "questionFr": "Rasmata te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Open the door so the goat goes out (\"yi\" = go out).",
+        "explainFr": "Ouvre la porte pour que la chèvre sorte (« yi » = sortir).",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Pak kʋlengã, bʋʋgã yi."
+        }
+      },
+      {
+        "id": "mo-k6c6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Pilga\" mean?",
+        "questionFr": "Que veut dire « Pilga » ?",
+        "correctAnswer": "Small mat",
+        "options": [
+          "Small mat",
+          "Basket",
+          "Window",
+          "Grandfather's seat"
+        ],
+        "correctAnswerFr": "Petite natte",
+        "optionsFr": [
+          "Petite natte",
+          "Panier",
+          "Fenêtre",
+          "Le siège de grand-père"
+        ],
+        "explain": "\"Pilga\" = Small mat.",
+        "explainFr": "« Pilga » = Petite natte."
+      },
+      {
+        "id": "mo-k6c6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chicken\" in Mooré?",
+        "questionFr": "Comment dit-on « Poule » en mooré ?",
+        "correctAnswer": "Noaaga",
+        "options": [
+          "Yũuga",
+          "Noaaga",
+          "Bʋʋga",
+          "Baaga"
+        ],
+        "explain": "\"Noaaga\" = Chicken.",
+        "explainFr": "« Noaaga » = Poule."
+      },
+      {
+        "id": "mo-k6c6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Ning kaamã goeelã tẽngre.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Ning kaamã goeelã tẽngre. »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the oil on the table",
+          "Put the oil in the basket",
+          "Put the oil under the bench",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets l'huile sur la table",
+          "Mets l'huile dans le panier",
+          "Mets l'huile sous le banc",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Oil under the bench.",
+        "explainFr": "L'huile sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Ning kaamã goeelã tẽngre.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "mo-k6c6-q14",
+        "type": "multiple-choice",
+        "question": "Rasmata looks out at the rain. What does she open?",
+        "questionFr": "Rasmata regarde la pluie dehors. Qu'ouvre-t-elle ?",
+        "correctAnswer": "Peem-lɛɛga",
+        "options": [
+          "Peem-lɛɛga",
+          "Rʋko",
+          "Gaosgo",
+          "Goeele"
+        ]
+      },
+      {
+        "id": "mo-k6c6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where\" in Mooré?",
+        "questionFr": "Comment dit-on « Où » en mooré ?",
+        "correctAnswer": "Yɛ",
+        "options": [
+          "A bee taablã zugu",
+          "Yɛ",
+          "A bee gũndgã pʋgẽ",
+          "A bee yɛ?"
+        ],
+        "explain": "\"Yɛ\" = Where.",
+        "explainFr": "« Yɛ » = Où."
+      },
+      {
+        "id": "mo-k6c6-q16",
+        "type": "multiple-choice",
+        "question": "Clean house! Ma: \"Fo maana sõama!\" You answer:",
+        "questionFr": "Maison propre ! Ma : « Fo maana sõama ! » Tu réponds :",
+        "correctAnswer": "Barka",
+        "options": [
+          "Barka",
+          "A bee yɛ?",
+          "Kom n tar-m",
+          "M na n gũs"
+        ]
+      },
+      {
+        "id": "mo-k6c6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Yɩnga\" mean?",
+        "questionFr": "Que veut dire « Yɩnga » ?",
+        "correctAnswer": "Outside",
+        "options": [
+          "Sleeping place",
+          "Room, hut",
+          "Outside",
+          "Front yard"
+        ],
+        "correctAnswerFr": "Dehors",
+        "optionsFr": [
+          "Couchette",
+          "Chambre, case",
+          "Dehors",
+          "Cour de devant"
+        ],
+        "explain": "\"Yɩnga\" = Outside.",
+        "explainFr": "« Yɩnga » = Dehors."
+      },
+      {
+        "id": "mo-k6c6-q18",
+        "type": "type-answer",
+        "question": "Type \"Where\" in Mooré",
+        "questionFr": "Écris « Où » en mooré",
+        "correctAnswer": "Yɛ",
+        "explain": "\"Yɛ\" = Where.",
+        "explainFr": "« Yɛ » = Où."
+      },
+      {
+        "id": "mo-k6c6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Under, below\" in Mooré?",
+        "questionFr": "Comment dit-on « Sous, en bas » en mooré ?",
+        "correctAnswer": "Tẽngre",
+        "options": [
+          "Tẽngre",
+          "A bee taablã zugu",
+          "A bee goeelã tẽngre",
+          "A bee yɛ?"
+        ],
+        "explain": "\"Tẽngre\" = Under, below.",
+        "explainFr": "« Tẽngre » = Sous, en bas."
+      },
+      {
+        "id": "mo-k6c6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is on the table\" in Mooré?",
+        "questionFr": "Comment dit-on « C'est sur la table » en mooré ?",
+        "correctAnswer": "A bee taablã zugu",
+        "options": [
+          "A bee taablã zugu",
+          "Yɛ",
+          "Tẽngre",
+          "A bee gũndgã pʋgẽ"
+        ],
+        "explain": "\"A bee taablã zugu\" = It is on the table.",
+        "explainFr": "« A bee taablã zugu » = C'est sur la table."
+      }
+    ]
+  },
+  {
+    "id": "mo-k6c-7",
+    "stageId": "moore-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The house test",
+    "titleFr": "L'épreuve de la maison",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "mo-k6c7-q1",
+        "type": "multiple-choice",
+        "question": "The house test. Ma cannot find the salt. It is in the basket. Tell her.",
+        "questionFr": "L'épreuve de la maison. Ma ne trouve pas le sel. Il est dans le panier. Dis-le-lui.",
+        "correctAnswer": "A bee gũndgã pʋgẽ",
+        "options": [
+          "A bee gũndgã pʋgẽ",
+          "A bee taablã zugu",
+          "A bee goeelã tẽngre",
+          "A bee yɩnga"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Yamsem bee yɛ?"
+        }
+      },
+      {
+        "id": "mo-k6c7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Pilga\" mean?",
+        "questionFr": "Que veut dire « Pilga » ?",
+        "correctAnswer": "Small mat",
+        "options": [
+          "Small mat",
+          "Basket",
+          "Window",
+          "Grandfather's seat"
+        ],
+        "correctAnswerFr": "Petite natte",
+        "optionsFr": [
+          "Petite natte",
+          "Panier",
+          "Fenêtre",
+          "Le siège de grand-père"
+        ],
+        "explain": "\"Pilga\" = Small mat.",
+        "explainFr": "« Pilga » = Petite natte."
+      },
+      {
+        "id": "mo-k6c7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is under the chair\" in Mooré?",
+        "questionFr": "Comment dit-on « C'est sous la chaise » en mooré ?",
+        "correctAnswer": "A bee goeelã tẽngre",
+        "options": [
+          "Yɛ",
+          "A bee goeelã tẽngre",
+          "Tẽngre",
+          "A bee yɛ?"
+        ],
+        "explain": "\"A bee goeelã tẽngre\" = It is under the chair.",
+        "explainFr": "« A bee goeelã tẽngre » = C'est sous la chaise."
+      },
+      {
+        "id": "mo-k6c7-m3",
+        "type": "multiple-choice",
+        "question": "Round and square houses stand around one yard, inside a wall. What is it called?",
+        "questionFr": "Des cases rondes et carrées autour d'une cour, dans un mur. Comment ça se dit ?",
+        "correctAnswer": "Zaka",
+        "options": [
+          "Zaka",
+          "Gaosgo",
+          "Kʋlenga",
+          "Fɩtla"
+        ]
+      },
+      {
+        "id": "mo-k6c7-m4",
+        "type": "type-answer",
+        "question": "Type \"Goat\" in Mooré",
+        "questionFr": "Écris « Chèvre » en mooré",
+        "correctAnswer": "Bʋʋga",
+        "explain": "\"Bʋʋga\" = Goat.",
+        "explainFr": "« Bʋʋga » = Chèvre."
+      },
+      {
+        "id": "mo-k6c7-m5",
+        "type": "multiple-choice",
+        "question": "It is raining. Ma: \"Kẽ zakã pʋga!\" Where should you go?",
+        "questionFr": "Il pleut. Ma : « Kẽ zakã pʋga ! » Où dois-tu aller ?",
+        "correctAnswer": "Inside",
+        "options": [
+          "Inside",
+          "Outside",
+          "To the market",
+          "To school"
+        ],
+        "correctAnswerFr": "Dedans",
+        "optionsFr": [
+          "Dedans",
+          "Dehors",
+          "Au marché",
+          "À l'école"
+        ]
+      },
+      {
+        "id": "mo-k6c7-m6",
+        "type": "type-answer",
+        "question": "Type \"Dog\" in Mooré",
+        "questionFr": "Écris « Chien » en mooré",
+        "correctAnswer": "Baaga",
+        "explain": "\"Baaga\" = Dog.",
+        "explainFr": "« Baaga » = Chien."
+      },
+      {
+        "id": "mo-k6c7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Gũndgu\" mean?",
+        "questionFr": "Que veut dire « Gũndgu » ?",
+        "correctAnswer": "Basket",
+        "options": [
+          "Chair, stool, bench",
+          "Grandfather's seat",
+          "Table",
+          "Basket"
+        ],
+        "correctAnswerFr": "Panier",
+        "optionsFr": [
+          "Chaise, tabouret, banc",
+          "Le siège de grand-père",
+          "Table",
+          "Panier"
+        ],
+        "explain": "\"Gũndgu\" = Basket.",
+        "explainFr": "« Gũndgu » = Panier."
+      },
+      {
+        "id": "mo-k6c7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"A bee gũndgã pʋgẽ\" mean?",
+        "questionFr": "Que veut dire « A bee gũndgã pʋgẽ » ?",
+        "correctAnswer": "It is in the basket",
+        "options": [
+          "Under, below",
+          "It is under the chair",
+          "Where",
+          "It is in the basket"
+        ],
+        "correctAnswerFr": "C'est dans le panier",
+        "optionsFr": [
+          "Sous, en bas",
+          "C'est sous la chaise",
+          "Où",
+          "C'est dans le panier"
+        ],
+        "explain": "\"A bee gũndgã pʋgẽ\" = It is in the basket.",
+        "explainFr": "« A bee gũndgã pʋgẽ » = C'est dans le panier."
+      },
+      {
+        "id": "mo-k6c7-m9",
+        "type": "multiple-choice",
+        "question": "Rasmata asks you to do something. Tap it in her room.",
+        "questionFr": "Rasmata te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Open the door so the goat goes out (\"yi\" = go out).",
+        "explainFr": "Ouvre la porte pour que la chèvre sorte (« yi » = sortir).",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Pak kʋlengã, bʋʋgã yi."
+        }
+      },
+      {
+        "id": "mo-k6c7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Zaka\" mean?",
+        "questionFr": "Que veut dire « Zaka » ?",
+        "correctAnswer": "Compound, home",
+        "options": [
+          "Sleeping place",
+          "Compound, home",
+          "Front yard",
+          "Outside"
+        ],
+        "correctAnswerFr": "Concession, maison",
+        "optionsFr": [
+          "Couchette",
+          "Concession, maison",
+          "Cour de devant",
+          "Dehors"
+        ],
+        "explain": "\"Zaka\" = the family compound: round and square houses around one yard, inside a wall.",
+        "explainFr": "« Zaka » = la concession familiale : cases rondes et carrées autour d'une cour, dans un mur."
+      },
+      {
+        "id": "mo-k6c7-m11",
+        "type": "multiple-choice",
+        "question": "Do what Rasmata says: \"Ning kaamã goeelã tẽngre.\"",
+        "questionFr": "Fais ce que dit Rasmata : « Ning kaamã goeelã tẽngre. »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the oil on the table",
+          "Put the oil in the basket",
+          "Put the oil under the bench",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets l'huile sur la table",
+          "Mets l'huile dans le panier",
+          "Mets l'huile sous le banc",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Oil under the bench.",
+        "explainFr": "L'huile sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Ning kaamã goeelã tẽngre.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "mo-k6c7-m12",
+        "type": "type-answer",
+        "question": "Type \"Under, below\" in Mooré",
+        "questionFr": "Écris « Sous, en bas » en mooré",
+        "correctAnswer": "Tẽngre",
+        "explain": "\"Tẽngre\" = Under, below.",
+        "explainFr": "« Tẽngre » = Sous, en bas."
+      },
+      {
+        "id": "mo-k6c7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Roogo\" mean?",
+        "questionFr": "Que veut dire « Roogo » ?",
+        "correctAnswer": "Room, hut",
+        "options": [
+          "Inside the house",
+          "Compound, home",
+          "Sleeping place",
+          "Room, hut"
+        ],
+        "correctAnswerFr": "Chambre, case",
+        "optionsFr": [
+          "Dans la maison",
+          "Concession, maison",
+          "Couchette",
+          "Chambre, case"
+        ],
+        "explain": "\"Roogo\" = Room, hut.",
+        "explainFr": "« Roogo » = Chambre, case."
+      },
+      {
+        "id": "mo-k6c7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table\" in Mooré?",
+        "questionFr": "Comment dit-on « Table » en mooré ?",
+        "correctAnswer": "Taable",
+        "options": [
+          "Taable",
+          "Peem-lɛɛga",
+          "Yaabã goeele",
+          "Gũndgu"
+        ],
+        "explain": "\"Taable\" = Table.",
+        "explainFr": "« Taable » = Table."
+      },
+      {
+        "id": "mo-k6c7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Peem-lɛɛga\" mean?",
+        "questionFr": "Que veut dire « Peem-lɛɛga » ?",
+        "correctAnswer": "Window",
+        "options": [
+          "Small mat",
+          "Window",
+          "Table",
+          "Grandfather's seat"
+        ],
+        "correctAnswerFr": "Fenêtre",
+        "optionsFr": [
+          "Petite natte",
+          "Fenêtre",
+          "Table",
+          "Le siège de grand-père"
+        ],
+        "explain": "\"Peem-lɛɛga\" = Window.",
+        "explainFr": "« Peem-lɛɛga » = Fenêtre."
+      },
+      {
+        "id": "mo-k6c7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Yɛ\" mean?",
+        "questionFr": "Que veut dire « Yɛ » ?",
+        "correctAnswer": "Where",
+        "options": [
+          "Where is it?",
+          "Where",
+          "It is in the basket",
+          "It is under the chair"
+        ],
+        "correctAnswerFr": "Où",
+        "optionsFr": [
+          "Où est-ce ?",
+          "Où",
+          "C'est dans le panier",
+          "C'est sous la chaise"
+        ],
+        "explain": "\"Yɛ\" = Where.",
+        "explainFr": "« Yɛ » = Où."
+      },
+      {
+        "id": "mo-k6c7-m17",
+        "type": "multiple-choice",
+        "question": "The baaga guards the house. What is it?",
+        "questionFr": "Le baaga garde la maison. Qu'est-ce que c'est ?",
+        "correctAnswer": "Dog",
+        "options": [
+          "Dog",
+          "Cat",
+          "Hare",
+          "Goat"
+        ],
+        "correctAnswerFr": "Chien",
+        "optionsFr": [
+          "Chien",
+          "Chat",
+          "Lièvre",
+          "Chèvre"
+        ]
+      },
+      {
+        "id": "mo-k6c7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Noaaga\" mean?",
+        "questionFr": "Que veut dire « Noaaga » ?",
+        "correctAnswer": "Chicken",
+        "options": [
+          "Dog",
+          "Hare",
+          "Cat",
+          "Chicken"
+        ],
+        "correctAnswerFr": "Poule",
+        "optionsFr": [
+          "Chien",
+          "Lièvre",
+          "Chat",
+          "Poule"
+        ],
+        "explain": "\"Noaaga\" = Chicken.",
+        "explainFr": "« Noaaga » = Poule."
+      },
+      {
+        "id": "mo-k6c7-q20",
+        "type": "multiple-choice",
+        "question": "Ma: \"Fo mii zakã sõama!\" What does she say?",
+        "questionFr": "Ma : « Fo mii zakã sõama ! » Que dit-elle ?",
+        "correctAnswer": "You know this house well!",
+        "options": [
+          "You know this house well!",
+          "You are lost!",
+          "Go outside!",
+          "Feed the goat!"
+        ],
+        "correctAnswerFr": "Tu connais bien cette maison !",
+        "optionsFr": [
+          "Tu connais bien cette maison !",
+          "Tu es perdu !",
+          "Va dehors !",
+          "Nourris la chèvre !"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Fo mii zakã sõama!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-6
   // <<< new course end
   // Stage 1, Mission 1: Basic Greetings
   // Stage 1, Mission 2: Common Phrases
